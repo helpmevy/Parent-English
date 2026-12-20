@@ -49,6 +49,13 @@ export class EnglishHome extends DurableObject {
   }
   run(q, ...args) { return this.sql.exec(q, ...args).toArray() }
   members() { return this.run('SELECT id, name FROM members ORDER BY created ASC') }
+  firstLogin() {
+    for (const name of ['Bố Chivas', 'Mẹ Chivas']) {
+      const member = this.run('SELECT id FROM members WHERE name = ?', name)[0]
+      if (member && !this.run('SELECT 1 FROM kv WHERE k = ?', 'claimed:' + member.id).length) return member.id
+    }
+    return null
+  }
   session(sid) {
     return this.run(
       'SELECT s.sid, s.mid, m.name FROM sessions s JOIN members m ON m.id = s.mid WHERE s.sid = ? AND s.expires > ?',
@@ -73,7 +80,7 @@ export class EnglishHome extends DurableObject {
     const sess = sid ? this.session(sid) : null
 
     if (req.method === 'GET' && url.pathname === '/api/state') {
-      if (!sess) return send({user: null, members: this.members()})
+      if (!sess) return send({user: null, members: this.members(), firstLogin: this.firstLogin()})
       const {state, updated} = this.progress(sess.mid)
       return send({user: {id: sess.mid, name: sess.name}, state, updated, members: this.members()})
     }
@@ -104,6 +111,8 @@ export class EnglishHome extends DurableObject {
     if (op === 'login') {
       const m = this.run('SELECT * FROM members WHERE id = ?', String(p.id || ''))[0]
       check(m, 'Không tìm thấy tài khoản.', 404)
+      const first = this.firstLogin()
+      if ((p.firstLogin && first !== p.firstLogin) || (first && m.id === first && !p.firstLogin)) return send({error: 'Tải lại để chọn đúng tài khoản.'}, 409)
       const bucket = 'try:' + m.id
       const row = this.run('SELECT v FROM kv WHERE k = ?', bucket)[0]
       let att = row ? JSON.parse(row.v) : {at: 0, n: 0}
@@ -117,20 +126,27 @@ export class EnglishHome extends DurableObject {
       const nextSid = await hash(nextTok)
       if (sid) this.run('DELETE FROM sessions WHERE sid = ?', sid)
       this.run('INSERT INTO sessions VALUES (?,?,?)', nextSid, m.id, Date.now() + COOKIE_LIFE * 1000)
+      if (p.firstLogin) {
+        check(this.firstLogin() === m.id, 'Tải lại để chọn đúng tài khoản.', 409)
+        this.run('INSERT OR REPLACE INTO kv VALUES (?,?)', 'claimed:' + m.id, '1')
+      }
       const {state, updated} = this.progress(m.id)
       return send({user: {id: m.id, name: m.name}, state, updated, members: this.members()}, 200, cookie(nextTok))
     }
 
     if (op === 'logout') {
       if (sid) this.run('DELETE FROM sessions WHERE sid = ?', sid)
-      return send({user: null, members: this.members()}, 200, cookie('', 0))
+      return send({user: null, members: this.members(), firstLogin: this.firstLogin()}, 200, cookie('', 0))
     }
 
     check(sess, 'Vui lòng đăng nhập lại.', 401)
 
     if (op === 'save') {
       check(p.state && typeof p.state === 'object' && !Array.isArray(p.state), 'Dữ liệu học không hợp lệ.')
-      const updated = Date.now()
+      check(p.mid === sess.mid, 'Vui lòng đăng nhập lại.', 401)
+      const prev = this.progress(sess.mid)
+      if (prev.updated !== p.updated) return send({conflict: true, ...prev}, 409)
+      const updated = Math.max(Date.now(), prev.updated + 1)
       this.run('INSERT OR REPLACE INTO progress VALUES (?,?,?)', sess.mid, JSON.stringify(p.state), updated)
       return send({ok: true, updated})
     }

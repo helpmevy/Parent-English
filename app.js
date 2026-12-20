@@ -1,11 +1,12 @@
 const $=s=>document.querySelector(s), main=$('main'), audio=$('audio')
-const key='parentEnglish.v1', range=n=>Array.from({length:n},(_,i)=>i)
+const range=n=>Array.from({length:n},(_,i)=>i)
 const escapeHTML=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 function today(){
  const t=new Date()
  return Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())/86400000
 }
-let state=JSON.parse(localStorage.getItem(key)||'null')||{days:{},backup:today(),speed:1,size:16}
+const emptyState=()=>({days:{},backup:today(),speed:1,size:16})
+let state=peRead()||emptyState()
 let lessons={},titles=[],day=1,tab=0,session=-1,index=0,chosen=[],left=-1,paired=[],reviews=[],timer,stamp=today()
 const tasks=['Từ và cụm từ','Mẫu câu và bài tập','Ôn tập','Nói với AI'], minutes=[15,15,10,speakingMinutes]
 
@@ -158,12 +159,11 @@ function calendarLegend(){
  return '<div class="calendarLegend">'+dayLabels.map((s,i)=>`<small><i class="status${i}">${i===4?"❄":""}</i>${s}</small>`).join('')+'</div>'
 }
 function save(){
- try{localStorage.setItem(key,JSON.stringify(state))}catch{alert('Không lưu được. Hãy xuất bản sao ngay.')}
- window.peCloudSave?.(state)
+ try{peCloudSave(state)}catch{alert('Không lưu được. Hãy xuất bản sao ngay.')}
 }
 window.peApplyState=next=>{
- state=next
- try{localStorage.setItem(key,JSON.stringify(state))}catch{}
+ state=next||emptyState()
+ checkIn()
  showStreak()
  if(titles.length){if(tab===0&&day!==current())start();else render()}
 }
@@ -230,11 +230,31 @@ function render(){
  main.querySelector('.report')?.setAttribute('aria-label','Xem thống kê')
  main.querySelectorAll('progress').forEach(p=>p.classList.add('progress'))
 }
+let quoteDay, quoteIndex=0, quoteButton=null
+function quoteFor(d){
+ if(quoteDay!==d.day){quoteDay=d.day;quoteIndex=0}
+ return d.patterns[quoteIndex]||d.vocab[0]
+}
+function advanceQuote(button){
+ if(!button || button!==quoteButton || !button.isConnected)return
+ quoteButton=null
+ const d=lessons[day]
+ quoteIndex=(quoteIndex+1)%Math.max(1,d.patterns.length)
+ const next=quoteFor(d)
+ $('.quote h2').textContent=next.en
+ $('.quote p').textContent=next.vi
+}
+function listenQuote(){
+ const button=$('.quote .player')
+ if(quoteButton===button)advanceQuote(button)
+ quoteButton=button
+ play(quoteFor(lessons[day]).id,state.speed,()=>advanceQuote(button))
+}
 function home(){
  const d=lessons[day],k=count(day),dates=complete()
  if(!d)return `<div class="box center empty">${art('🚀')}<h2>Ngày ${day} · ${escapeHTML(titles[day-1])}</h2><p>Chưa tải được bài học. Kiểm tra mạng hoặc thử lại sau.</p>${btn('Tải lại','location.reload()')}${day>1?btn('Xem lại bài trước','go(1)','primary'):''}</div>`
  const next=range(4).find(i=>!rec(day).parts?.[i])
- const phrase=d.patterns[0]||d.vocab[0]
+ const phrase=quoteFor(d)
  const desc=[d.vocab.length+' thẻ từ vựng',d.patterns.length+' mẫu câu · '+d.exercises.length+' bài tập','Ôn lại các cụm từ','Thực hành hội thoại']
  const goal=d.type==='test'?'Luyện nói và kiểm tra tổng hợp trong 20 phút để đánh giá tiến bộ.':d.goal.replace(/^Cuối ngày bạn có thể: */i,'')
  const done=k===4
@@ -253,7 +273,7 @@ function home(){
  <div class="journey"><div class="row"><strong>Lộ trình 180 ngày</strong><small>${dates.length}/180</small></div><progress value="${dates.length}" max="180"></progress>
  ${done?`<small>${day===180?'Bạn đã về đích!':day===current()?'Hoàn thành! Bài mới mở vào ngày mai.':'Đang xem bài đã học.'}</small>`:''}</div></div>
  <div class="quote box"><label>${icon(19)} CÂU NÓI TRONG NGÀY</label><h2>${phrase.en}</h2><p>${phrase.vi}</p>
- <button class="player" onclick="play('${phrase.id}')" aria-label="Nghe câu mẫu"><span>${icon(8)}</span><div>${range(42).map(i=>`<i style="height:${Math.round(6+Math.abs(Math.sin(i*9)*Math.cos(i/5))*26)}px;animation-delay:-${i*43}ms"></i>`).join('')}</div></button></div>
+ <button class="player" onclick="listenQuote()" aria-label="Nghe câu mẫu"><span>${icon(8)}</span><div>${range(42).map(i=>`<i style="height:${Math.round(6+Math.abs(Math.sin(i*9)*Math.cos(i/5))*26)}px;animation-delay:-${i*43}ms"></i>`).join('')}</div></button></div>
  ${today()-state.backup>=7?btn('Đến lúc sao lưu tiến độ','go(3)'):''}</section></div>`
 }
 
@@ -324,7 +344,8 @@ function finish(){
 }
 audio.onplaying=()=>document.body.classList.add('playing')
 audio.onpause=audio.onended=audio.onerror=()=>document.body.classList.remove('playing')
-function play(id,rate=state.speed){
+function play(id,rate=state.speed,done=null){
+ audio.onended=()=>{document.body.classList.remove('playing');done?.()}
  const d=lessons[day],v=[...d.vocab,...d.patterns,...reviews].find(x=>x.id===id.replace(/-reply$/,''))
  const phrase=id.endsWith('-reply')?v?.reply_en:v?.en||d.exercises.find(x=>x.audio_id===id)?.answer
  window.speechSynthesis?.cancel()
@@ -333,7 +354,7 @@ function play(id,rate=state.speed){
  if(err.name==='AbortError')return
  if(!window.speechSynthesis||!phrase)return toast('Không có giọng đọc. Hãy kết nối mạng và thử lại.')
  toast('Đang dùng giọng của trình duyệt')
- const u=new SpeechSynthesisUtterance(phrase);u.lang='en-US';u.rate=rate; speechSynthesis.speak(u)
+ const u=new SpeechSynthesisUtterance(phrase);u.lang='en-US';u.rate=rate;u.onend=done; speechSynthesis.speak(u)
  })
 }
 const listen=(id,title='Nghe',rate='state.speed')=>btn(icon(8)+title,`play('${id}',${rate})`, 'active listen').replace('<button ', '<button aria-label="'+(title||'Nghe câu mẫu')+'" ')
@@ -429,7 +450,7 @@ function settings(){
  return `<section class="study"><h1>Cài đặt</h1><div class="box">
  <div class="row setting">Âm thanh nút bấm<input aria-label="Âm thanh nút bấm" class="toggle" type="checkbox" ${state.muted?"":"checked"} onchange="toggleSound()"></div><div class="row setting">Giao diện ${btn(state.dark?icon(21)+' Tối':icon(22)+' Sáng','state.dark=!state.dark;save();render()')}</div>
  ${[['speed','Giọng đọc',[.75,1]],['size','Cỡ chữ',[16,18,20]]].map(([key,label,values])=>`<div class="row wrap">${label}<select onchange="state.${key}=Number(this.value);save();render()">${values.map(v=>`<option value="${v}" ${state[key]===v?'selected':''}>${v}${key==='speed'?'×':' px'}</option>`).join('')}</select></div>`).join('')}</div>
- <div class="box"><h2>Sao lưu tiến độ</h2><p>Dữ liệu chỉ lưu trên trình duyệt này. Hãy lưu một bản mỗi tuần, nhất là trước khi đổi thiết bị.</p>
+ <div class="box"><h2>Sao lưu tiến độ</h2><p>Bạn có thể lưu thêm một bản tiến độ vào máy.</p>
  <div class="wrap">${btn(icon(24)+' Xuất JSON','backup()','primary')}${btn(icon(25)+' Nhập JSON',"document.getElementById('restore').click()")}</div>
  <input hidden type="file" accept=".json" id="restore" onchange="restoreFile(this.files[0])"></div></section>`
 }
@@ -458,7 +479,7 @@ async function restoreFile(f){
  prev=r.date
  }else{if(r.date)throw Error();prev=null}
  }
- if(confirm('Thay thế tiến độ trên thiết bị này bằng bản sao đã chọn?')){localStorage.setItem(key,JSON.stringify(s));location.reload()}
+ if(confirm('Thay thế tiến độ trên thiết bị này bằng bản sao đã chọn?')){state=s;save();location.reload()}
  }catch{toast('Không thể nhập. Kiểm tra lại file sao lưu.')}
 }
 function showStreak(){
@@ -480,15 +501,7 @@ function onVisible(){
 document.addEventListener('visibilitychange',onVisible)
 window.addEventListener('pageshow',onVisible)
 setInterval(onVisible,30000)
-window.addEventListener('storage',event=>{
- if(event.key!==key||!event.newValue)return
- state=JSON.parse(event.newValue)
- showStreak()
- if(session<0&&titles.length){
-   if(tab===0&&day!==current())start()
-   else render()
- }
-})
+
 onVisible()
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>toast('Chưa bật được chế độ ngoại tuyến'))
 start()

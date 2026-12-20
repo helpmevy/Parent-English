@@ -23,10 +23,19 @@
   style.textContent = CSS;
   document.head.appendChild(style);
 
-  let currentUser = null;
-  let saveTimer = null;
-  let saving = false;
-  let pendingState = null;
+  const legacy = 'parentEnglish.v1'
+  const owner = 'pe.owner'
+  let currentUser = JSON.parse(localStorage.getItem(owner) || 'null')
+  const key = () => 'pe.progress.' + currentUser.id
+  const read = () => JSON.parse(localStorage.getItem(key()) || 'null')
+  const write = value => localStorage.setItem(key(), JSON.stringify(value))
+  let saveTimer, saving = false, retry = 1000, ready = false
+  window.peRead = () => currentUser ? read()?.state : JSON.parse(localStorage.getItem(legacy) || 'null')
+  window.peCloudSave = state => {
+    if (!currentUser) return localStorage.setItem(legacy, JSON.stringify(state))
+    write({state, updated: read()?.updated || 0, dirty: true})
+    schedule()
+  }
 
   async function api(url, body) {
     const res = await fetch(url, body ? {
@@ -35,7 +44,13 @@
       headers: {'Content-Type': 'application/json'},
       body: JSON.stringify(body)
     } : {credentials: 'same-origin'});
-    const data = await res.json().catch(() => ({}));
+    const data = await res.json()
+    if (res.status === 409 && data.conflict) return data
+    if (res.status === 409) {
+      location.reload()
+      throw new Error(data.error)
+    }
+    if (res.status === 401) ready = false
     if (!res.ok) throw new Error(data.error || 'Lỗi kết nối.');
     return data;
   }
@@ -55,9 +70,11 @@
       pill.addEventListener('click', async () => {
         if (!confirm(`Đăng xuất khỏi tài khoản "${currentUser.name}" để đổi người dùng?`)) return;
         await flushSave();
-        await api('/api/do', {op: 'logout'}).catch(() => {});
+        try { await api('/api/do', {op: 'logout'}) }
+        catch { return alert('Cần kết nối mạng để đổi người học.') }
+        localStorage.removeItem(owner)
         currentUser = null;
-        localStorage.removeItem('parentEnglish.v1');
+
         location.reload();
       });
       tools.prepend(pill);
@@ -65,19 +82,44 @@
     pill.textContent = '👤 ' + currentUser.name;
   }
 
-  function applyCloudState(cloudState) {
-    const localRaw = localStorage.getItem('parentEnglish.v1');
-    const localObj = localRaw ? JSON.parse(localRaw) : null;
-    if (cloudState && typeof cloudState === 'object') {
-      if (typeof window.peApplyState === 'function') window.peApplyState(cloudState);
-      else localStorage.setItem('parentEnglish.v1', JSON.stringify(cloudState));
-    } else if (localObj && localObj.days && Object.keys(localObj.days).length > 0) {
-      // First time logging into a fresh cloud account from a device with local progress
-      scheduleSave(localObj, 100);
+  // Preserve completed sessions and attendance when another device saved first.
+  function merge(remote, local) {
+    if (!remote) return local
+    const days = {...remote.days, ...local.days}
+    for (const [n, a] of Object.entries(remote.days)) {
+      const b = local.days[n]
+      if (!b) continue
+      const parts = {...b.parts, ...a.parts}
+      const item = days[n] = {...a, ...b, parts, steps: {...a.steps, ...b.steps}}
+      if (parts[2]) delete item.queue
+      if (Object.keys(parts).length === 4) item.date = a.date || b.date || Math.max(...Object.values(parts))
     }
+    const activity = {...remote.activity}
+    for (const [d, level] of Object.entries(local.activity || {})) activity[d] = Math.max(activity[d] || 0, level)
+    return {...remote, ...local, days, activity}
   }
 
-  function showAuth(members) {
+  function connect(data) {
+    currentUser = data.user
+    const saved = read()
+    const old = JSON.parse(localStorage.getItem(legacy) || 'null')
+    const local = saved?.dirty ? saved.state : (!saved && !data.state ? old : null)
+    const state = local && saved?.updated !== data.updated ? merge(data.state, local) : local || data.state || saved?.state
+    write({state, updated: data.updated, dirty: !!local})
+    localStorage.setItem(owner, JSON.stringify(currentUser))
+    if (old && local === old) localStorage.removeItem(legacy)
+    ready = true
+    window.peApplyState(state)
+    updatePill()
+    flushSave()
+  }
+
+  function showAuth(members, firstLogin) {
+    // A returning browser can sign back into its own account during family setup.
+    const known = members.find(m => localStorage.getItem('pe.progress.' + m.id))
+    const preferred = firstLogin && known ? known.id : firstLogin
+    if (preferred) members = members.filter(m => m.id === preferred)
+    if (preferred !== firstLogin) firstLogin = null
     let overlay = document.getElementById('pe-auth');
     if (!overlay) {
       overlay = document.createElement('div');
@@ -85,7 +127,7 @@
       document.body.appendChild(overlay);
     }
     let mode = members.length ? 'login' : 'register';
-    let selectedId = members[0]?.id || '';
+    let selectedId = preferred || '';
 
     function draw() {
       overlay.innerHTML = `
@@ -120,15 +162,14 @@
         err.textContent = '';
         btn.disabled = true;
         try {
+          if (mode === 'login' && !selectedId) throw new Error('Chọn tên của bạn trước khi đăng nhập.')
           const pass = overlay.querySelector('#pe-pass').value;
           const payload = mode === 'login'
-            ? {op: 'login', id: selectedId, pass}
+            ? {op: 'login', id: selectedId, firstLogin, pass}
             : {op: 'register', name: overlay.querySelector('#pe-name').value.trim(), pass};
           const res = await api('/api/do', payload);
-          currentUser = res.user;
-          overlay.remove();
-          applyCloudState(res.state);
-          updatePill();
+          connect(res)
+          overlay.remove()
         } catch (e) {
           err.textContent = e.message;
           btn.disabled = false;
@@ -138,46 +179,61 @@
     draw();
   }
 
+  function schedule(delay = 800) {
+    clearTimeout(saveTimer)
+    saveTimer = setTimeout(flushSave, delay)
+  }
+
   async function flushSave() {
-    if (saveTimer) { clearTimeout(saveTimer); saveTimer = null; }
-    if (!currentUser || !pendingState || saving) return;
-    const toSend = pendingState;
-    pendingState = null;
-    saving = true;
+    if (saving || !ready || !currentUser) return
+    const before = read()
+    if (!before?.dirty) return
+    saving = true
+    const id = currentUser.id
     try {
-      await api('/api/do', {op: 'save', state: toSend});
-    } catch {
-      pendingState = toSend;
-    } finally {
-      saving = false;
-    }
-  }
-
-  function scheduleSave(state, delay = 1200) {
-    if (!currentUser) return;
-    pendingState = state;
-    if (saveTimer) clearTimeout(saveTimer);
-    saveTimer = setTimeout(flushSave, delay);
-  }
-
-  window.peCloudSave = scheduleSave;
-  window.addEventListener('pagehide', flushSave);
-
-  async function init() {
-    try {
-      const data = await api('/api/state');
-      if (data.user) {
-        currentUser = data.user;
-        applyCloudState(data.state);
-        updatePill();
+      const res = await api('/api/do', {op: 'save', mid: id, state: before.state, updated: before.updated})
+      if (currentUser?.id !== id) return
+      const latest = read()
+      if (latest.updated !== before.updated) return
+      if (res.conflict) {
+        latest.state = merge(res.state, latest.state)
       } else {
-        showAuth(data.members || []);
+        latest.dirty = JSON.stringify(latest.state) !== JSON.stringify(before.state)
       }
+      latest.updated = res.updated
+      write(latest)
+      if (res.conflict) window.peApplyState(latest.state)
+      retry = 1000
+      if (latest.dirty) schedule(100)
     } catch {
-      // Offline fallback: keep local learning working without blocking
+      if (ready) schedule(retry)
+      else setTimeout(init, retry)
+      retry = Math.min(30000, retry * 2)
+    } finally {
+      saving = false
     }
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
-  else init();
-})();
+  let checking = false
+  async function init() {
+    if (ready) return flushSave()
+    if (checking || document.getElementById('pe-auth') || !window.peApplyState) return
+    checking = true
+    try {
+      const data = await api('/api/state')
+      if (data.user) connect(data)
+      else if (data.members) showAuth(data.members, data.firstLogin)
+    } catch {
+      if (location.hostname.endsWith('.workers.dev')) setTimeout(init, 15000)
+    } finally { checking = false }
+  }
+  window.addEventListener('online', init)
+  window.addEventListener('pagehide', flushSave)
+  document.addEventListener('visibilitychange', () => document.hidden ? flushSave() : init())
+  window.addEventListener('storage', e => {
+    if (e.key === owner) location.reload()
+    else if (currentUser && e.key === key() && e.newValue) window.peApplyState(read().state)
+  })
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init)
+  else init()
+})()
