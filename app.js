@@ -447,7 +447,7 @@ function stats(){
  <div class="box"><h2>Huy hiệu</h2>${[7,30,60,90,120,150,180].map(n=>`<p>${dates.length>=n?art('🏅'):icon(15)} Ngày ${n} ${n%30?'':' · '+(dates.length>=n?art('🏆'):icon(15))+' Kiểm tra tháng '+n/30}</p>`).join('')}</div></div>`
 }
 function settings(){
- return `<section class="study"><h1>Cài đặt</h1><div class="box">
+ return `<section class="study"><h1>Cài đặt</h1>${peAccountRow()}<div class="box">
  <div class="row setting">Âm thanh nút bấm<input aria-label="Âm thanh nút bấm" class="toggle" type="checkbox" ${state.muted?"":"checked"} onchange="toggleSound()"></div><div class="row setting">Giao diện ${btn(state.dark?icon(21)+' Tối':icon(22)+' Sáng','state.dark=!state.dark;save();render()')}</div>
  ${[['speed','Giọng đọc',[.75,1]],['size','Cỡ chữ',[16,18,20]]].map(([key,label,values])=>`<div class="row wrap">${label}<select onchange="state.${key}=Number(this.value);save();render()">${values.map(v=>`<option value="${v}" ${state[key]===v?'selected':''}>${v}${key==='speed'?'×':' px'}</option>`).join('')}</select></div>`).join('')}</div>
  <div class="box"><h2>Sao lưu tiến độ</h2><p>Bạn có thể lưu thêm một bản tiến độ vào máy.</p>

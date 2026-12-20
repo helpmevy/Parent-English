@@ -16,8 +16,6 @@
     #pe-submit{width:100%;margin-top:16px;padding:13px;border:0;border-radius:14px;background:#4058ed;color:#fff;font-size:1rem;font-weight:700;cursor:pointer}
     #pe-submit:disabled{opacity:.6}
     #pe-err{color:#c62828;font-size:.88rem;min-height:1.2em;margin-top:8px}
-    #pe-pill{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border-radius:99px;background:#eef1ff;color:#2b3fd6;border:1px solid #d8dffb;font-size:.82rem;font-weight:700;cursor:pointer;white-space:nowrap}
-    #pe-pill:hover{background:#e2e8ff}
   `;
   const style = document.createElement('style');
   style.textContent = CSS;
@@ -50,36 +48,157 @@
       location.reload()
       throw new Error(data.error)
     }
-    if (res.status === 401) ready = false
+    if (res.status === 401) { ready = false; setTimeout(init, 1000) }
     if (!res.ok) throw new Error(data.error || 'Lỗi kết nối.');
     return data;
   }
 
-  function updatePill() {
-    let pill = document.getElementById('pe-pill');
-    const tools = document.querySelector('header .tools');
-    if (!currentUser || !tools) {
-      if (pill) pill.remove();
-      return;
+  function avatar(node, user) {
+    node.textContent = user.name.split(/\s+/).slice(0,2).map(word => Array.from(word)[0]).join('').toUpperCase()
+    if (user.avatar) {
+      const img = new Image()
+      img.alt = ''
+      img.src = user.avatar
+      node.replaceChildren(img)
     }
-    if (!pill) {
-      pill = document.createElement('button');
-      pill.id = 'pe-pill';
-      pill.type = 'button';
-      pill.title = 'Tài khoản đang đăng nhập (bấm để đổi người)';
-      pill.addEventListener('click', async () => {
-        if (!confirm(`Đăng xuất khỏi tài khoản "${currentUser.name}" để đổi người dùng?`)) return;
-        await flushSave();
-        try { await api('/api/do', {op: 'logout'}) }
-        catch { return alert('Cần kết nối mạng để đổi người học.') }
-        localStorage.removeItem(owner)
-        currentUser = null;
+  }
 
-        location.reload();
-      });
-      tools.prepend(pill);
+  function updatePill() {
+    if (!currentUser) return
+    let pill = document.getElementById('pe-pill')
+    if (!pill) {
+      pill = document.createElement('button')
+      pill.id = 'pe-pill'
+      pill.className = 'pe-avatar'
+      pill.onclick = openProfile
+      document.querySelector('header .tools').append(pill)
     }
-    pill.textContent = '👤 ' + currentUser.name;
+    pill.title = 'Tài khoản · ' + currentUser.name
+    pill.setAttribute('aria-label', pill.title)
+    avatar(pill, currentUser)
+    const row = document.getElementById('pe-settings')
+    if (row) {
+      avatar(row.querySelector('.pe-avatar'), currentUser)
+      row.querySelector('small').textContent = currentUser.name
+    }
+  }
+  window.peAccountRow = () => {
+    if (!currentUser) return ''
+    queueMicrotask(updatePill)
+    return `<button id="pe-settings" onclick="peOpenProfile()"><span class="pe-avatar"></span>
+      <span>Tài khoản<small></small></span><span aria-hidden="true">›</span></button>`
+  }
+  window.peOpenProfile = openProfile
+
+  async function thumbnail(file) {
+    const img = new Image()
+    img.src = URL.createObjectURL(file)
+    try {
+      await img.decode()
+      const size = Math.min(img.naturalWidth, img.naturalHeight)
+      const canvas = document.createElement('canvas')
+      canvas.width = canvas.height = 192
+      const ctx = canvas.getContext('2d')
+      ctx.fillStyle = '#edf1ff'
+      ctx.fillRect(0,0,192,192)
+      ctx.drawImage(img,(img.naturalWidth-size)/2,(img.naturalHeight-size)/2,size,size,0,0,192,192)
+      return canvas.toDataURL('image/jpeg', .84)
+    } finally { URL.revokeObjectURL(img.src) }
+  }
+
+  function openProfile() {
+    const panel = document.createElement('dialog')
+    panel.id = 'pe-profile'
+    panel.setAttribute('aria-labelledby','pe-title')
+    panel.innerHTML = `
+      <div class="row"><h2 id="pe-title">Tài khoản</h2><button id="pe-close" aria-label="Đóng" autofocus>×</button></div>
+      <form id="pe-edit">
+        <div class="pe-photo"><span class="pe-avatar"></span>
+          <div><button type="button" id="pe-pick">Chọn ảnh</button>
+          <button type="button" id="pe-remove">Gỡ ảnh</button></div>
+          <input type="file" accept="image/*" hidden>
+        </div>
+        <label>Tên hiển thị<input name="nickname" maxlength="32" required autocomplete="nickname"></label>
+        <button class="primary">Lưu hồ sơ</button>
+        <div role="status"></div>
+      </form>
+      <details><summary>Đổi mật khẩu</summary>
+        <form id="pe-password">
+          <label>Mật khẩu hiện tại<input name="current" type="password" autocomplete="current-password" required maxlength="128"></label>
+          <label>Mật khẩu mới<input name="next" type="password" placeholder="Ít nhất 4 ký tự" autocomplete="new-password" required minlength="4" maxlength="128"></label>
+          <small>Các máy khác sẽ cần đăng nhập lại.</small>
+          <button class="primary">Lưu mật khẩu</button>
+          <div role="status"></div>
+        </form>
+      </details>
+      <button id="pe-add">＋ Tạo tài khoản mới</button>
+      <button id="pe-out">Đăng xuất</button>`
+    document.body.append(panel)
+    const find = selector => panel.querySelector(selector)
+    const edit = find('#pe-edit'), password = find('#pe-password')
+    const picker = find('[type=file]'), name = edit.elements.nickname
+    name.value = currentUser.name
+    let photo
+    const preview = value => {
+      avatar(find('.pe-avatar'), {name: currentUser.name, avatar: value})
+      find('#pe-remove').hidden = !value
+    }
+    preview(currentUser.avatar)
+    const message = (form, text, error = false) => {
+      const status = form.querySelector('[role=status]')
+      status.textContent = text
+      status.classList.toggle('error',error)
+    }
+    find('#pe-close').onclick = () => panel.close()
+    panel.onclose = () => panel.remove()
+    find('#pe-pick').onclick = () => picker.click()
+    find('#pe-remove').onclick = () => { preview(photo = ''); message(edit,'') }
+    picker.onchange = async () => {
+      const file = picker.files[0]
+      if (!file) return
+      const btn = edit.querySelector('.primary')
+      btn.disabled = true
+      message(edit,'')
+      try { preview(photo = await thumbnail(file)) }
+      catch { message(edit,'Không đọc được ảnh. Hãy chọn ảnh JPG hoặc PNG.',true) }
+      finally { picker.value = ''; btn.disabled = false }
+    }
+    async function submit(form, fields) {
+      const btn = form.querySelector('.primary')
+      btn.disabled = true
+      message(form,'')
+      try {
+        const res = await api('/api/do',{...fields, mid: currentUser.id})
+        currentUser = res.user
+        localStorage.setItem(owner, JSON.stringify(currentUser))
+        updatePill()
+        if (form === edit) {
+          name.value = currentUser.name
+          photo = undefined
+          preview(currentUser.avatar)
+          message(edit,'Đã lưu hồ sơ.')
+        } else {
+          password.reset()
+          message(password,'Đã đổi mật khẩu.')
+        }
+      } catch(e) { message(form,e instanceof TypeError ? 'Hãy kiểm tra kết nối mạng.' : e.message,true) }
+      finally { btn.disabled = false }
+    }
+    edit.onsubmit = e => { e.preventDefault(); submit(edit,{op:'profile', name:name.value.trim(), avatar:photo}) }
+    password.onsubmit = e => { e.preventDefault(); submit(password,{op:'password', ...Object.fromEntries(new FormData(password))}) }
+    find('#pe-add').onclick = () => {
+      panel.close()
+      showAuth([],null,true)
+    }
+    find('#pe-out').onclick = async () => {
+      if (!confirm('Đăng xuất khỏi ' + currentUser.name + '?')) return
+      await flushSave()
+      try { await api('/api/do', {op:'logout'}) }
+      catch { return alert('Cần kết nối mạng để đổi người học.') }
+      localStorage.removeItem(owner)
+      location.reload()
+    }
+    panel.showModal()
   }
 
   // Preserve completed sessions and attendance when another device saved first.
@@ -114,10 +233,12 @@
     flushSave()
   }
 
-  function showAuth(members, firstLogin) {
+  function showAuth(members, firstLogin, adding = false) {
     // A returning browser can sign back into its own account during family setup.
     const known = members.find(m => localStorage.getItem('pe.progress.' + m.id))
     const preferred = firstLogin && known ? known.id : firstLogin
+    // Keep the family setup choice separate from independently registered learners.
+    const others = firstLogin ? members.slice(2).filter(m => m.id !== preferred) : []
     if (preferred) members = members.filter(m => m.id === preferred)
     if (preferred !== firstLogin) firstLogin = null
     let overlay = document.getElementById('pe-auth');
@@ -133,15 +254,16 @@
       overlay.innerHTML = `
         <form id="pe-card">
           <h1><img src="mascot-192.png" width="36" height="36" style="border-radius:10px" alt=""> Parent English</h1>
-          <p>Đăng nhập 1 lần để lưu tiến độ học lên cloud. Lần sau mở trên máy này sẽ tự động vào đúng tài khoản của bạn.</p>
+          <p>${mode==='register'?'Tạo hồ sơ riêng cho người học mới. Mỗi người có tiến độ độc lập.':'Chọn tên của bạn để tiếp tục học trên máy này.'}</p>
           <div class="pe-tabs">
             ${members.length ? `<button type="button" data-m="login" class="${mode==='login'?'on':''}">Đăng nhập</button>` : ''}
-            <button type="button" data-m="register" class="${mode==='register'?'on':''}">Tạo mới</button>
+            <button type="button" data-m="register" class="${mode==='register'?'on':''}">Tạo tài khoản</button>
           </div>
           ${mode === 'login' ? `
             <div class="pe-members">
-              ${members.map(m => `<button type="button" class="pe-m ${m.id===selectedId?'on':''}" data-id="${m.id}">${m.name.replace(/[<>&"]/g,'')}</button>`).join('')}
+              ${members.map(m => `<button type="button" class="pe-m ${m.id===selectedId?'on':''}" data-id="${m.id}"></button>`).join('')}
             </div>
+            ${others.length ? '<button id="pe-others" type="button">Người học khác</button>' : ''}
           ` : `
             <label for="pe-name">Tên của bạn</label>
             <input id="pe-name" placeholder="Ví dụ: Bố, Mẹ, Cô Lan..." maxlength="32" required autocomplete="name">
@@ -150,10 +272,21 @@
           <input id="pe-pass" type="password" placeholder="Nhập mật khẩu" minlength="4" maxlength="128" required autocomplete="${mode==='login'?'current-password':'new-password'}">
           <div id="pe-err"></div>
           <button id="pe-submit" type="submit">${mode==='login'?'Vào học':'Tạo tài khoản & Vào học'}</button>
+          ${adding ? '<button type="button" id="pe-cancel">Quay lại</button>' : ''}
         </form>
       `;
+      if (adding) overlay.querySelector('#pe-cancel').onclick = () => { overlay.remove(); openProfile() }
       overlay.querySelectorAll('[data-m]').forEach(b => b.onclick = () => { mode = b.dataset.m; draw(); });
-      overlay.querySelectorAll('[data-id]').forEach(b => b.onclick = () => { selectedId = b.dataset.id; draw(); });
+      overlay.querySelectorAll('[data-id]').forEach((b,i) => {
+        b.textContent = members[i].name
+        b.onclick = () => { selectedId = b.dataset.id; draw() }
+      })
+      const more = overlay.querySelector('#pe-others')
+      if (more) more.onclick = () => {
+        members = [...members, ...others.splice(0)]
+        selectedId = ''
+        draw()
+      }
       const form = overlay.querySelector('form');
       form.onsubmit = async (ev) => {
         ev.preventDefault();
@@ -165,9 +298,18 @@
           if (mode === 'login' && !selectedId) throw new Error('Chọn tên của bạn trước khi đăng nhập.')
           const pass = overlay.querySelector('#pe-pass').value;
           const payload = mode === 'login'
-            ? {op: 'login', id: selectedId, firstLogin, pass}
+            ? {op: 'login', id: selectedId, firstLogin: selectedId === firstLogin ? firstLogin : null, pass}
             : {op: 'register', name: overlay.querySelector('#pe-name').value.trim(), pass};
+          if (adding) {
+            await flushSave()
+            if (read()?.dirty) throw new Error('Hãy thử lại khi tiến độ đã lưu xong.')
+          }
           const res = await api('/api/do', payload);
+          if (adding) {
+            localStorage.setItem(owner, JSON.stringify(res.user))
+            location.reload()
+            return
+          }
           connect(res)
           overlay.remove()
         } catch (e) {
@@ -234,6 +376,7 @@
     if (e.key === owner) location.reload()
     else if (currentUser && e.key === key() && e.newValue) window.peApplyState(read().state)
   })
+  updatePill()
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init)
   else init()
 })()

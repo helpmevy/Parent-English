@@ -49,6 +49,22 @@ export class EnglishHome extends DurableObject {
   }
   run(q, ...args) { return this.sql.exec(q, ...args).toArray() }
   members() { return this.run('SELECT id, name FROM members ORDER BY created ASC') }
+  profile(id) {
+    const {name} = this.run('SELECT name FROM members WHERE id=?', id)[0]
+    const avatar = this.run('SELECT v FROM kv WHERE k=?', 'avatar:' + id)[0]?.v || ''
+    return {id, name, avatar}
+  }
+  async verify(m, pass) {
+    const bucket = 'try:' + m.id
+    const row = this.run('SELECT v FROM kv WHERE k = ?', bucket)[0]
+    let att = row ? JSON.parse(row.v) : {at: 0, n: 0}
+    if (Date.now() - att.at > 300000) att = {at: Date.now(), n: 0}
+    check(att.n < 15, 'Thử lại sau 5 phút.', 429)
+    this.run('INSERT OR REPLACE INTO kv VALUES (?,?)', bucket, JSON.stringify({...att, n: att.n + 1}))
+    const candidate = await hashPass(pass, m.salt)
+    check(candidate.value === m.pass, 'Mật khẩu chưa đúng.', 400)
+    this.run('DELETE FROM kv WHERE k = ?', bucket)
+  }
   firstLogin() {
     for (const name of ['Bố Chivas', 'Mẹ Chivas']) {
       const member = this.run('SELECT id FROM members WHERE name = ?', name)[0]
@@ -82,7 +98,7 @@ export class EnglishHome extends DurableObject {
     if (req.method === 'GET' && url.pathname === '/api/state') {
       if (!sess) return send({user: null, members: this.members(), firstLogin: this.firstLogin()})
       const {state, updated} = this.progress(sess.mid)
-      return send({user: {id: sess.mid, name: sess.name}, state, updated, members: this.members()})
+      return send({user: this.profile(sess.mid), state, updated, members: this.members()})
     }
 
     check(req.method === 'POST' && url.pathname === '/api/do')
@@ -101,6 +117,7 @@ export class EnglishHome extends DurableObject {
       const hp = await hashPass(p.pass)
       const mid = uid()
       this.run('INSERT INTO members VALUES (?,?,?,?,?)', mid, name, hp.salt, hp.value, Date.now())
+      if (total >= 2) this.run('INSERT OR REPLACE INTO kv VALUES (?,?)', 'claimed:' + mid, '1')
       const nextTok = uid() + uid()
       const nextSid = await hash(nextTok)
       if (sid) this.run('DELETE FROM sessions WHERE sid = ?', sid)
@@ -113,15 +130,8 @@ export class EnglishHome extends DurableObject {
       check(m, 'Không tìm thấy tài khoản.', 404)
       const first = this.firstLogin()
       if ((p.firstLogin && first !== p.firstLogin) || (first && m.id === first && !p.firstLogin)) return send({error: 'Tải lại để chọn đúng tài khoản.'}, 409)
-      const bucket = 'try:' + m.id
-      const row = this.run('SELECT v FROM kv WHERE k = ?', bucket)[0]
-      let att = row ? JSON.parse(row.v) : {at: 0, n: 0}
-      if (Date.now() - att.at > 300000) att = {at: Date.now(), n: 0}
-      check(att.n < 15, 'Thử lại sau 5 phút.', 429)
-      this.run('INSERT OR REPLACE INTO kv VALUES (?,?)', bucket, JSON.stringify({...att, n: att.n + 1}))
-      const candidate = await hashPass(p.pass, m.salt)
-      check(candidate.value === m.pass, 'Mật khẩu chưa đúng.', 401)
-      this.run('DELETE FROM kv WHERE k = ?', bucket)
+      await this.verify(m, p.pass)
+      check(this.run('SELECT 1 FROM members WHERE id=? AND pass=?', m.id, m.pass).length, 'Vui lòng đăng nhập lại.')
       const nextTok = uid() + uid()
       const nextSid = await hash(nextTok)
       if (sid) this.run('DELETE FROM sessions WHERE sid = ?', sid)
@@ -131,7 +141,7 @@ export class EnglishHome extends DurableObject {
         this.run('INSERT OR REPLACE INTO kv VALUES (?,?)', 'claimed:' + m.id, '1')
       }
       const {state, updated} = this.progress(m.id)
-      return send({user: {id: m.id, name: m.name}, state, updated, members: this.members()}, 200, cookie(nextTok))
+      return send({user: this.profile(m.id), state, updated, members: this.members()}, 200, cookie(nextTok))
     }
 
     if (op === 'logout') {
@@ -140,6 +150,31 @@ export class EnglishHome extends DurableObject {
     }
 
     check(sess, 'Vui lòng đăng nhập lại.', 401)
+
+    if (op === 'profile' || op === 'password') {
+      check(p.mid === sess.mid, 'Vui lòng đăng nhập lại.', 401)
+      const id = sess.mid
+      if (op === 'password') {
+        const m = this.run('SELECT * FROM members WHERE id=?', id)[0]
+        await this.verify(m, p.current)
+        const hp = await hashPass(p.next)
+        check(this.session(sid) && this.run('SELECT 1 FROM members WHERE id=? AND pass=?', id, m.pass).length,
+          'Vui lòng đăng nhập lại.', 401)
+        this.run('UPDATE members SET salt=?, pass=? WHERE id=?', hp.salt, hp.value, id)
+        this.run('DELETE FROM sessions WHERE mid=? AND sid<>?', id, sid)
+      } else {
+        const name = String(p.name || '').trim()
+        check(name.length && name.length <= 32, 'Nhập tên từ 1 đến 32 ký tự.')
+        check(!this.run('SELECT 1 FROM members WHERE name=? AND id<>?', name, id).length, 'Tên này đã có người dùng.')
+        if (p.avatar !== undefined) {
+          check(typeof p.avatar === 'string' && p.avatar.length <= 100000 &&
+            (!p.avatar || /^data:image\/jpeg;base64,\/9j\/[A-Za-z0-9+/]+=*$/.test(p.avatar)), 'Ảnh không hợp lệ.')
+          this.run('INSERT OR REPLACE INTO kv VALUES (?,?)', 'avatar:' + id, p.avatar)
+        }
+        this.run('UPDATE members SET name=? WHERE id=?', name, id)
+      }
+      return send({user: this.profile(id)})
+    }
 
     if (op === 'save') {
       check(p.state && typeof p.state === 'object' && !Array.isArray(p.state), 'Dữ liệu học không hợp lệ.')
