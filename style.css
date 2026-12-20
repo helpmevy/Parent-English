@@ -87,8 +87,16 @@ h2{font-size:1.29rem}
 .week span{display:grid;place-items:center;gap:8px}
 .week small{font-size:.76rem}
 .week b,.heat span{background:var(--bg);border-radius:50%;width:33px;height:33px;display:grid;place-items:center;font-size:.83rem}
-.week .now{background:#4058ed;color:white;box-shadow:0 4px 10px #4058ed38}
-.week .yes,.heat .yes{background:#15997a;color:white}
+
+.calendarLegend{display:grid;grid-template-columns:1fr 1fr;gap:7px 10px;margin-top:18px}
+.calendarLegend small{display:flex;align-items:center;gap:7px;font-size:.76rem}
+.calendarLegend i{width:10px;height:10px;border-radius:50%;flex:none;background:#c9cfdf}
+.week .now,.heat .now{outline:2px solid var(--ink);outline-offset:2px}
+.week .status1,.heat .status1,.calendarLegend .status1{background:#ffd15d;color:#573803}
+.week .status2,.heat .status2,.calendarLegend .status2{background:#4058ed;color:white}
+.week .status3,.heat .status3,.calendarLegend .status3{background:#088362;color:white}
+.streakHint{margin:17px 0 0;font-size:.85rem}
+
 .journey{border-top:1px solid var(--line);margin-top:21px;padding-top:18px;font-size:.9rem}
 .progress{color:var(--accent);width:100%;margin:12px 0;height:8px;display:block}
 .journey progress{margin-bottom:3px}

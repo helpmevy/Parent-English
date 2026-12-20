@@ -55,10 +55,40 @@ function current(){
  const dates=complete()
  return Math.min(180,dates.length+(dates.at(-1)>=today()?0:1))
 }
+// Calendar activity is independent of lesson numbers and unlocks.
+function checkIn(studying=false){
+ const t=today()
+ let changed=!state.activity
+ if(!state.activity){
+   state.activity={}
+   for(const lesson of Object.values(state.days)){
+     for(const date of Object.values(lesson.parts))state.activity[date]=2
+   }
+ }
+ const level=studying?2:1
+ if((state.activity[t]||0)<level){state.activity[t]=level;changed=true}
+ if(changed)save()
+}
 function streak(){
  let run=0,best=0,last=0
- for(const d of complete()){run=d===last+1?run+1:1;best=Math.max(run,best);last=d}
- return [last>=today()-1?run:0,best]
+ for(const d of Object.keys(state.activity||{}).map(Number).filter(d=>d<=today()).sort((a,b)=>a-b)){
+   run=d===last+1?run+1:1
+   best=Math.max(run,best)
+   last=d
+ }
+ return [last===today()?run:0,best]
+}
+const dayLabels=['Chưa vào app','Đã điểm danh','Đang học','Hoàn thành']
+function calendarCell(t,dates,week=false){
+ const future=t>today(),date=new Date(t*86400000)
+ const level=dates.includes(t)?3:state.activity?.[t]||0
+ const title=date.getUTCDate()+'/'+(date.getUTCMonth()+1)+' · '+(future?'Sắp tới':dayLabels[level])
+ const tag=week?'b':'span'
+ const text=week&&level===3?icon(26):week||!future?date.getUTCDate():''
+ return `<${tag} title="${title}" aria-label="${title}" class="status${level} ${t===today()?'now':''}">${text}</${tag}>`
+}
+function calendarLegend(){
+ return '<div class="calendarLegend">'+dayLabels.map((s,i)=>`<small><i class="status${i}"></i>${s}</small>`).join('')+'</div>'
 }
 function save(){
  try{localStorage.setItem(key,JSON.stringify(state))}catch{alert('Không lưu được. Hãy xuất bản sao ngay.')}
@@ -106,7 +136,7 @@ function render(){
  $('nav').innerHTML=['Hôm nay','Lộ trình','Thống kê','Cài đặt'].map((s,i)=>btn(icon(i)+s,'go('+i+')',tab===i?'active':'')).join('')
 
  soundLabel()
- $('#fire').innerHTML=art('🔥')+streak()[0]+' ngày'
+ showStreak()
  main.innerHTML=session>=0?study():[home,map,stats,settings][tab]()
  main.querySelector('.report')?.setAttribute('aria-label','Xem thống kê')
  main.querySelectorAll('progress').forEach(p=>p.classList.add('progress'))
@@ -130,9 +160,10 @@ function home(){
  <section class="side"><div class="box tracking">
  <div class="row"><h2>Tiến độ ${day===current()?'hôm nay':'ngày '+day}</h2>${btn(icon(2),'go(2)','flat report')}</div>
  <div class="radial-progress" role="progressbar" aria-label="Hoàn thành" aria-valuenow="${k*25}" style="--value:${25*k}"><strong>${25*k}%</strong><small>${k} / 4 phiên</small></div>
- <div class="week">${range(7).map(i=>`<span><small>${i===6?'CN':'T'+(i+2)}</small><b class="${start+i===today()?'now':''} ${dates.includes(start+i)?'yes':''}">${dates.includes(start+i)?icon(26):new Date((start+i)*86400000).getUTCDate()}</b></span>`).join('')}</div>
+ <div class="week">${range(7).map(i=>`<span><small>${i===6?'CN':'T'+(i+2)}</small>${calendarCell(start+i,dates,true)}</span>`).join('')}</div>
+ ${calendarLegend()}
  <div class="journey"><div class="row"><strong>Lộ trình 180 ngày</strong><small>${dates.length}/180</small></div><progress value="${dates.length}" max="180"></progress>
- ${done||dates.length&&!streak()[0]?`<small>${done?(day===180?'Bạn đã về đích!':day===current()?'Hoàn thành! Bài mới mở vào ngày mai.':'Đang xem bài đã học.'):'Bắt đầu chuỗi mới nhé. Bài cũ vẫn ở đây!'}</small>`:''}</div></div>
+ ${done?`<small>${day===180?'Bạn đã về đích!':day===current()?'Hoàn thành! Bài mới mở vào ngày mai.':'Đang xem bài đã học.'}</small>`:''}</div></div>
  <div class="quote box"><label>${icon(19)} CÂU NÓI TRONG NGÀY</label><h2>${phrase.en}</h2><p>${phrase.vi}</p>
  <button class="player" onclick="play('${phrase.id}')" aria-label="Nghe câu mẫu"><span>${icon(8)}</span><div>${range(42).map(i=>`<i style="height:${Math.round(6+Math.abs(Math.sin(i*9)*Math.cos(i/5))*26)}px;animation-delay:-${i*43}ms"></i>`).join('')}</div></button></div>
  ${today()-state.backup>=7?btn('Đến lúc sao lưu tiến độ','go(3)'):''}</section></div>`
@@ -172,6 +203,7 @@ async function openPart(i){
  edit().queue=sources;save()
  reviews=all.size?[...all.values()]:d.vocab
  }
+ checkIn(true)
  session=i;index=rec(day).steps?.[i]||0
  if((i===2&&index>=reviews.length)||(i===0&&index>=d.vocab.length)||(i===1&&index>d.exercises.length))index=0
  resetQuestion();render();scrollTo(0,0)
@@ -194,6 +226,7 @@ function step(delta){
  edit().steps[session]=index;save();resetQuestion();render();scrollTo(0,0)
 }
 function finish(){
+ checkIn(true)
  const r=edit(),fresh=!r.parts[session]
  if(session===2){for(const n of r.queue)if(Number.isInteger(n)&&n>0&&n<day)rec(n).reviewed=today();delete r.queue}
  if(session===0)r.words=lessons[day].vocab.map(v=>v.id)
@@ -311,10 +344,7 @@ function stats(){
  const monday=today()-(new Date().getDay()+6)%7
  return `<h1>Thống kê</h1><div class="grid">${cards.map(([name,value],i)=>`<div class="box"><div class="metric">${art(["📆","🚀","📚","⏳","🔥","🏆"][i])}<h2>${value}</h2></div><small>${name}</small></div>`).join('')}</div>
  <div class="layout"><div class="box"><h2>8 tuần gần nhất</h2><div class="heat">${['T2','T3','T4','T5','T6','T7','CN'].join(' ').split(' ').map(s=>'<small>'+s+'</small>').join('')}
- ${range(56).map(i=>{
- const t=monday-49+i,done=dates.includes(t),active=rs.some(r=>Object.values(r.parts).includes(t))
- return `<span title="${new Date(t*86400000).toISOString().slice(0,10)}" class="${done?'yes':active?'active':''}" style="${active&&!done?'background:var(--pale)':''}">${t<=today()?new Date(t*86400000).getUTCDate():''}</span>`
- }).join('')}</div><small>Xanh nhạt · Đã học　 Xanh đậm · Đủ 4 phiên trong bài</small></div>
+ ${range(56).map(i=>calendarCell(monday-49+i,dates)).join('')}</div>${calendarLegend()}<p class="streakHint">Mở app mỗi ngày để giữ chuỗi. Hoàn thành cả 4 phiên để mở bài tiếp theo vào ngày mai.</p></div>
  <div class="box"><h2>Huy hiệu</h2>${[7,30,60,90,120,150,180].map(n=>`<p>${dates.length>=n?art('🏅'):icon(15)} Ngày ${n} ${n%30?'':' · '+(dates.length>=n?art('🏆'):icon(15))+' Kiểm tra tháng '+n/30}</p>`).join('')}</div></div>`
 }
 function settings(){
@@ -335,6 +365,8 @@ async function restoreFile(f){
  if(!f)return
  try{
  const s=JSON.parse(await f.text())
+ if(s.activity!==undefined&&(!s.activity||typeof s.activity!=='object'||Array.isArray(s.activity)||
+   Object.entries(s.activity).some(([d,v])=>!/^\d+$/.test(d)||Number(d)<1||Number(d)>today()||![1,2].includes(v))))throw Error()
  if(![16,18,20].includes(s.size)||![1,.75].includes(s.speed)||!Number.isInteger(s.backup)||!s.days||Array.isArray(s.days)||typeof s.days!=='object')throw Error()
  let prev=0,n=0
  for(const [id,r] of Object.entries(s.days)){
@@ -350,7 +382,35 @@ async function restoreFile(f){
  if(confirm('Thay thế tiến độ trên thiết bị này bằng bản sao đã chọn?')){localStorage.setItem(key,JSON.stringify(s));location.reload()}
  }catch{toast('Không thể nhập. Kiểm tra lại file sao lưu.')}
 }
-setInterval(()=>{if(stamp!==today()){stamp=today();if(session<0)start()}},30000)
+function showStreak(){
+ $('#fire').innerHTML=art('🔥')+streak()[0]+' ngày'
+ $('#fire').title='Số ngày liên tiếp mở app'
+}
+function onVisible(){
+ if(document.hidden)return
+ const changed=stamp!==today()
+ if(!changed&&state.activity?.[stamp])return
+ stamp=today()
+ checkIn(changed&&session>=0)
+ showStreak()
+ if(changed&&session<0){
+   if(tab===0)start()
+   else if(tab===1||tab===2)render()
+ }
+}
+document.addEventListener('visibilitychange',onVisible)
+window.addEventListener('pageshow',onVisible)
+setInterval(onVisible,30000)
+window.addEventListener('storage',event=>{
+ if(event.key!==key||!event.newValue)return
+ state=JSON.parse(event.newValue)
+ showStreak()
+ if(session<0&&titles.length){
+   if(tab===0&&day!==current())start()
+   else render()
+ }
+})
+onVisible()
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>toast('Chưa bật được chế độ ngoại tuyến'))
 start()
 
