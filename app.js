@@ -159,6 +159,13 @@ function calendarLegend(){
 }
 function save(){
  try{localStorage.setItem(key,JSON.stringify(state))}catch{alert('Không lưu được. Hãy xuất bản sao ngay.')}
+ window.peCloudSave?.(state)
+}
+window.peApplyState=next=>{
+ state=next
+ try{localStorage.setItem(key,JSON.stringify(state))}catch{}
+ showStreak()
+ if(titles.length){if(tab===0&&day!==current())start();else render()}
 }
 function toast(s){clearTimeout(timer);$('aside').textContent=s;timer=setTimeout(()=>$('aside').textContent='',3500)}
 const file=n=>'data/day-'+String(n).padStart(3,'0')+'.json'

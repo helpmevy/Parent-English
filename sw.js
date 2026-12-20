@@ -1,6 +1,6 @@
 importScripts('./ui/cache.js?v=180')
-const nameKey='parent-english-v2-'+self.registration.scope
-const files=['./','index.html','style.css?v=course180','app.js?v=course180','speaking.js?v=180','ui/cache.js?v=180',...uiFiles,'manifest.json','mascot-192.png','mascot-512.png','data/roadmap.json?v=180']
+const nameKey='parent-english-v3-'+self.registration.scope
+const files=['./','index.html','style.css?v=course180','cloud.js?v=1','app.js?v=course180','speaking.js?v=180','ui/cache.js?v=180',...uiFiles,'manifest.json','mascot-192.png','mascot-512.png','data/roadmap.json?v=180']
 files.push('data/day-001.json')
 self.oninstall=e=>e.waitUntil(caches.open(nameKey).then(c=>c.addAll(files.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting()))
 self.onactivate=e=>e.waitUntil(self.clients.claim())
@@ -26,7 +26,7 @@ self.onmessage=e=>e.waitUntil((async()=>{
 })())
 self.onfetch=e=>{
  const req=e.request
- if(!req.url.startsWith(self.registration.scope)||req.method!=='GET')return
+ if(!req.url.startsWith(self.registration.scope)||req.method!=='GET'||req.url.includes('/api/'))return
  e.respondWith((async()=>{
  const res=await get(req,req.url.endsWith('.mp3'))
  const match=/^bytes=(\d+)-(\d*)$/.exec(req.headers.get('range'))

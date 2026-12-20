@@ -1,0 +1,30 @@
+{
+  "name": "parent-english-family",
+  "main": "worker.js",
+  "compatibility_date": "2026-05-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "ENGLISH_HOME",
+        "class_name": "EnglishHome"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "EnglishHome"
+      ]
+    }
+  ],
+  "workers_dev": true,
+  "preview_urls": false
+}
