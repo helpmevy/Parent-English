@@ -1,0 +1,267 @@
+{
+  "day": 170,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Mô phỏng: tiệc ở nhà bạn",
+  "hero": "🎉",
+  "goal": "Cuối ngày bạn có thể: mô phỏng dự tiệc ở nhà bạn.",
+  "vocab": [
+    {
+      "id": "d170-v01",
+      "en": "thanks for inviting me",
+      "vi": "cảm ơn đã mời tôi",
+      "emoji": "🎉"
+    },
+    {
+      "id": "d170-v02",
+      "en": "make yourself at home",
+      "vi": "cứ tự nhiên",
+      "emoji": "🎉"
+    },
+    {
+      "id": "d170-v03",
+      "en": "help yourself",
+      "vi": "cứ tự nhiên dùng",
+      "emoji": "🎉"
+    },
+    {
+      "id": "d170-v04",
+      "en": "bring",
+      "vi": "mang theo",
+      "emoji": "🎉"
+    },
+    {
+      "id": "d170-v05",
+      "en": "introduce",
+      "vi": "giới thiệu",
+      "emoji": "🎉"
+    },
+    {
+      "id": "d170-v06",
+      "en": "I'd love some",
+      "vi": "tôi muốn một ít",
+      "emoji": "🎉"
+    },
+    {
+      "id": "d170-v07",
+      "en": "could I have",
+      "vi": "cho tôi xin",
+      "emoji": "🎉"
+    },
+    {
+      "id": "d170-v08",
+      "en": "it was a lovely evening",
+      "vi": "buổi tối thật tuyệt",
+      "emoji": "🎉"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d170-p01",
+      "en": "Thanks for inviting me. I brought some fruit.",
+      "vi": "Cảm ơn đã mời tôi. Tôi mang ít trái cây.",
+      "reply_en": "You shouldn't have!"
+    },
+    {
+      "id": "d170-p02",
+      "en": "This food is delicious. Could I have some more?",
+      "vi": "Đồ ăn ngon quá. Cho tôi thêm một ít được không?",
+      "reply_en": "Help yourself."
+    },
+    {
+      "id": "d170-p03",
+      "en": "Let me introduce you to my friend.",
+      "vi": "Để tôi giới thiệu bạn với bạn tôi.",
+      "reply_en": "Nice to meet you."
+    },
+    {
+      "id": "d170-p04",
+      "en": "It was a lovely evening. Thank you.",
+      "vi": "Buổi tối thật tuyệt. Cảm ơn bạn.",
+      "reply_en": "Come again soon."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Giao tiếp ở tiệc",
+    "explain_vi": "Chào chủ nhà, khen đồ ăn, giới thiệu bản thân, cảm ơn khi ra về. Cụm hữu ích: make yourself at home, help yourself, it was lovely.",
+    "examples": [
+      "It was lovely to meet you."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d170-v08",
+      "options": [
+        "thanks for inviting me",
+        "it was a lovely evening",
+        "help yourself"
+      ],
+      "answer": "it was a lovely evening"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d170-v06",
+      "options": [
+        "bring",
+        "I'd love some",
+        "make yourself at home"
+      ],
+      "answer": "I'd love some"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d170-v04",
+      "options": [
+        "bring",
+        "help yourself",
+        "make yourself at home"
+      ],
+      "answer": "bring"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d170-v01",
+      "options": [
+        "introduce",
+        "thanks for inviting me",
+        "bring"
+      ],
+      "answer": "thanks for inviting me"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "I'd love some",
+          "tôi muốn một ít"
+        ],
+        [
+          "introduce",
+          "giới thiệu"
+        ],
+        [
+          "bring",
+          "mang theo"
+        ],
+        [
+          "thanks for inviting me",
+          "cảm ơn đã mời tôi"
+        ],
+        [
+          "could I have",
+          "cho tôi xin"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "cho tôi xin",
+      "options": [
+        "introduce",
+        "could I have",
+        "bring"
+      ],
+      "answer": "could I have"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "giới thiệu",
+      "options": [
+        "could I have",
+        "bring",
+        "introduce"
+      ],
+      "answer": "introduce"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cảm ơn đã mời tôi. Tôi mang ít trái cây.",
+      "words": [
+        "brought",
+        "Thanks",
+        "for",
+        "me.",
+        "I",
+        "some",
+        "fruit.",
+        "inviting"
+      ],
+      "answer": "Thanks for inviting me. I brought some fruit."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đồ ăn ngon quá. Cho tôi thêm một ít được không?",
+      "words": [
+        "This",
+        "is",
+        "I",
+        "have",
+        "more?",
+        "food",
+        "some",
+        "delicious.",
+        "Could"
+      ],
+      "answer": "This food is delicious. Could I have some more?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Để tôi giới thiệu bạn với bạn tôi.",
+      "words": [
+        "to",
+        "Let",
+        "you",
+        "my",
+        "me",
+        "friend.",
+        "introduce"
+      ],
+      "answer": "Let me introduce you to my friend."
+    },
+    {
+      "type": "arrange",
+      "vi": "Buổi tối thật tuyệt. Cảm ơn bạn.",
+      "words": [
+        "a",
+        "you.",
+        "evening.",
+        "It",
+        "lovely",
+        "was",
+        "Thank"
+      ],
+      "answer": "It was a lovely evening. Thank you."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Thanks for inviting me. I brought some ____.",
+      "options": [
+        "introduce",
+        "bring",
+        "fruit"
+      ],
+      "answer": "fruit"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "This food is delicious. Could I ____ some more?",
+      "options": [
+        "have",
+        "introduce",
+        "bring"
+      ],
+      "answer": "have"
+    }
+  ],
+  "review_from": [
+    167,
+    169
+  ],
+  "speaking": {
+    "scenario_vi": "Mô phỏng dự tiệc ở nhà bạn",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 170/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Mô phỏng dự tiệc ở nhà bạn\nTÌNH HUỐNG: Mô phỏng dự tiệc ở nhà bạn. Bạn đóng vai chủ nhà; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Thanks for inviting me. I brought some fruit.; This food is delicious. Could I have some more?; Let me introduce you to my friend.; It was a lovely evening. Thank you.; thanks for inviting me; make yourself at home; help yourself; bring\nCỤM CŨ CẦN GÀI LẠI: I just arrived. Where can I buy a SIM card?; How does public transport work here?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

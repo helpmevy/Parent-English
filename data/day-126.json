@@ -1,0 +1,295 @@
+{
+  "day": 126,
+  "month": 5,
+  "type": "review",
+  "level": "B1",
+  "title": "Ôn tập ngày 121-125",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d121-v01",
+      "en": "in my opinion",
+      "vi": "theo ý kiến của tôi",
+      "emoji": "💭"
+    },
+    {
+      "id": "d121-v02",
+      "en": "I think that",
+      "vi": "tôi nghĩ rằng",
+      "emoji": "💭"
+    },
+    {
+      "id": "d122-v01",
+      "en": "I agree",
+      "vi": "tôi đồng ý",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d122-v02",
+      "en": "I totally agree",
+      "vi": "tôi hoàn toàn đồng ý",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d123-v01",
+      "en": "bigger than",
+      "vi": "lớn hơn",
+      "emoji": "📊"
+    },
+    {
+      "id": "d123-v02",
+      "en": "cheaper than",
+      "vi": "rẻ hơn",
+      "emoji": "📊"
+    },
+    {
+      "id": "d124-v01",
+      "en": "the biggest",
+      "vi": "lớn nhất",
+      "emoji": "🏆"
+    },
+    {
+      "id": "d124-v02",
+      "en": "the cheapest",
+      "vi": "rẻ nhất",
+      "emoji": "🏆"
+    },
+    {
+      "id": "d125-v01",
+      "en": "because",
+      "vi": "bởi vì",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d125-v02",
+      "en": "so",
+      "vi": "nên",
+      "emoji": "🧩"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d121-p01",
+      "en": "In my opinion, it's a good idea.",
+      "vi": "Theo tôi, đó là ý hay.",
+      "reply_en": "Why do you think so?"
+    },
+    {
+      "id": "d122-p01",
+      "en": "I totally agree with you.",
+      "vi": "Tôi hoàn toàn đồng ý với bạn.",
+      "reply_en": "Great minds think alike."
+    },
+    {
+      "id": "d123-p01",
+      "en": "This phone is cheaper than that one.",
+      "vi": "Chiếc điện thoại này rẻ hơn chiếc kia.",
+      "reply_en": "But is it better?"
+    },
+    {
+      "id": "d124-p01",
+      "en": "This is the best restaurant in town.",
+      "vi": "Đây là nhà hàng ngon nhất thành phố.",
+      "reply_en": "Really?"
+    },
+    {
+      "id": "d125-p01",
+      "en": "I like this city because it's quiet.",
+      "vi": "Tôi thích thành phố này vì nó yên tĩnh.",
+      "reply_en": "Me too."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d122-v01",
+      "options": [
+        "so",
+        "I totally agree",
+        "I agree"
+      ],
+      "answer": "I agree"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d123-v02",
+      "options": [
+        "in my opinion",
+        "so",
+        "cheaper than"
+      ],
+      "answer": "cheaper than"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d124-v02",
+      "options": [
+        "I think that",
+        "the cheapest",
+        "bigger than"
+      ],
+      "answer": "the cheapest"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d125-v02",
+      "options": [
+        "so",
+        "I think that",
+        "because"
+      ],
+      "answer": "so"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "the biggest",
+          "lớn nhất"
+        ],
+        [
+          "cheaper than",
+          "rẻ hơn"
+        ],
+        [
+          "in my opinion",
+          "theo ý kiến của tôi"
+        ],
+        [
+          "I totally agree",
+          "tôi hoàn toàn đồng ý"
+        ],
+        [
+          "I think that",
+          "tôi nghĩ rằng"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "rẻ hơn",
+      "options": [
+        "the biggest",
+        "bigger than",
+        "cheaper than"
+      ],
+      "answer": "cheaper than"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tôi hoàn toàn đồng ý",
+      "options": [
+        "I agree",
+        "I totally agree",
+        "I think that"
+      ],
+      "answer": "I totally agree"
+    },
+    {
+      "type": "arrange",
+      "vi": "Theo tôi, đó là ý hay.",
+      "words": [
+        "opinion,",
+        "In",
+        "idea.",
+        "a",
+        "good",
+        "it's",
+        "my"
+      ],
+      "answer": "In my opinion, it's a good idea."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi hoàn toàn đồng ý với bạn.",
+      "words": [
+        "agree",
+        "totally",
+        "I",
+        "with",
+        "you."
+      ],
+      "answer": "I totally agree with you."
+    },
+    {
+      "type": "arrange",
+      "vi": "Chiếc điện thoại này rẻ hơn chiếc kia.",
+      "words": [
+        "than",
+        "one.",
+        "is",
+        "that",
+        "cheaper",
+        "This",
+        "phone"
+      ],
+      "answer": "This phone is cheaper than that one."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đây là nhà hàng ngon nhất thành phố.",
+      "words": [
+        "is",
+        "the",
+        "in",
+        "town.",
+        "This",
+        "best",
+        "restaurant"
+      ],
+      "answer": "This is the best restaurant in town."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thích thành phố này vì nó yên tĩnh.",
+      "words": [
+        "this",
+        "I",
+        "like",
+        "city",
+        "because",
+        "it's",
+        "quiet."
+      ],
+      "answer": "I like this city because it's quiet."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "In my opinion, it's a good ____.",
+      "options": [
+        "idea",
+        "because",
+        "so"
+      ],
+      "answer": "idea"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I totally agree with ____.",
+      "options": [
+        "because",
+        "so",
+        "you"
+      ],
+      "answer": "you"
+    }
+  ],
+  "review_from": [
+    121,
+    122,
+    123,
+    124,
+    125
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Nêu ý kiến; Đồng ý, không đồng ý lịch sự; So sánh hơn; So sánh nhất; Nêu lý do",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 126/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Nêu ý kiến; Đồng ý, không đồng ý lịch sự; So sánh hơn; So sánh nhất; Nêu lý do. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): In my opinion, it's a good idea.; I totally agree with you.; This phone is cheaper than that one.; This is the best restaurant in town.; I like this city because it's quiet.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Nêu ý kiến, Đồng ý, không đồng ý lịch sự, So sánh hơn, So sánh nhất, Nêu lý do\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

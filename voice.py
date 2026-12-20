@@ -31,21 +31,40 @@ for name in (model,voices):
         urlretrieve('https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/'+name,tmp)
         tmp.replace(folder/name)
 opts=ort.SessionOptions()
-opts.intra_op_num_threads=5
+opts.intra_op_num_threads=1
 session=ort.InferenceSession(str(folder/model),sess_options=opts,providers=['CPUExecutionProvider'])
 voice=Kokoro.from_session(session,str(folder/voices))
-cache={}
-for i,(key,phrase) in enumerate(missing.items()):
-    if phrase not in cache:
-        samples,sr=voice.create(phrase,voice='af_heart',speed=1,lang='en-us')
-        assert len(samples)>2000 and np.isfinite(samples).all()
-        enc=lameenc.Encoder()
-        enc.set_bit_rate(64)
-        enc.set_in_sample_rate(sr)
-        enc.set_channels(1)
-        enc.set_quality(3)
-        cache[phrase]=enc.encode((np.clip(samples,-1,1)*31000).astype('<i2').tobytes())+enc.flush()
-    tmp=out/(key+'.part')
-    tmp.write_bytes(cache[phrase])
-    tmp.replace(out/(key+'.mp3'))
-    if i%50==0: print(i,key,flush=True)
+from concurrent.futures import ThreadPoolExecutor
+from collections import defaultdict
+from threading import Lock
+
+# eSpeak uses shared state. Only the ONNX and MP3 stages run concurrently.
+tokenizer_lock = Lock()
+groups=defaultdict(list)
+for key,phrase in missing.items():
+    groups[phrase].append(key)
+
+def generate(phrase):
+    with tokenizer_lock:
+        phones=voice.tokenizer.phonemize(phrase,'en-us')
+    samples,sr=voice.create(phones,voice='af_heart',speed=1,is_phonemes=True)
+    if len(samples)<=2000 or not np.isfinite(samples).all():
+        raise ValueError(groups[phrase])
+    enc=lameenc.Encoder()
+    enc.set_bit_rate(64)
+    enc.set_in_sample_rate(sr)
+    enc.set_channels(1)
+    enc.set_quality(3)
+    data=enc.encode((np.clip(samples,-1,1)*31000).astype('<i2').tobytes())+enc.flush()
+    for key in groups[phrase]:
+        tmp=out/(key+'.part')
+        tmp.write_bytes(data)
+        tmp.replace(out/(key+'.mp3'))
+    return len(groups[phrase])
+
+with ThreadPoolExecutor(max_workers=min(6,os.cpu_count() or 1)) as pool:
+    done=0
+    for i,count in enumerate(pool.map(generate,groups)):
+        done+=count
+        if i%100==0 or done==len(missing):
+            print(done,'/',len(missing),flush=True)

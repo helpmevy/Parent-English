@@ -1,0 +1,261 @@
+{
+  "day": 147,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Tiền bạc, tiết kiệm",
+  "hero": "💰",
+  "goal": "Cuối ngày bạn có thể: nói về tiền bạc và tiết kiệm.",
+  "vocab": [
+    {
+      "id": "d147-v01",
+      "en": "save money",
+      "vi": "tiết kiệm tiền",
+      "emoji": "💰"
+    },
+    {
+      "id": "d147-v02",
+      "en": "spend",
+      "vi": "tiêu",
+      "emoji": "💰"
+    },
+    {
+      "id": "d147-v03",
+      "en": "budget",
+      "vi": "ngân sách",
+      "emoji": "💰"
+    },
+    {
+      "id": "d147-v04",
+      "en": "afford",
+      "vi": "đủ khả năng mua",
+      "emoji": "💰"
+    },
+    {
+      "id": "d147-v05",
+      "en": "expensive",
+      "vi": "đắt",
+      "emoji": "💰"
+    },
+    {
+      "id": "d147-v06",
+      "en": "worth it",
+      "vi": "đáng tiền",
+      "emoji": "💰"
+    },
+    {
+      "id": "d147-v07",
+      "en": "borrow",
+      "vi": "vay, mượn",
+      "emoji": "💰"
+    },
+    {
+      "id": "d147-v08",
+      "en": "pay off",
+      "vi": "trả hết (nợ)",
+      "emoji": "💰"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d147-p01",
+      "en": "I try to save money every month.",
+      "vi": "Tôi cố tiết kiệm tiền mỗi tháng.",
+      "reply_en": "That's smart."
+    },
+    {
+      "id": "d147-p02",
+      "en": "I can't afford a new car.",
+      "vi": "Tôi không đủ tiền mua xe mới.",
+      "reply_en": "Me neither."
+    },
+    {
+      "id": "d147-p03",
+      "en": "It's expensive, but it's worth it.",
+      "vi": "Nó đắt nhưng đáng tiền.",
+      "reply_en": "Do you think so?"
+    },
+    {
+      "id": "d147-p04",
+      "en": "I spend too much on food.",
+      "vi": "Tôi tiêu quá nhiều cho ăn uống.",
+      "reply_en": "Maybe you should cook more."
+    }
+  ],
+  "grammar_tip": {
+    "title": "can / can't afford",
+    "explain_vi": "I can afford it = tôi đủ tiền mua. I can't afford it = tôi không đủ tiền. Dùng với danh từ hoặc to + V: I can't afford to travel.",
+    "examples": [
+      "I can't afford a house."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d147-v03",
+      "options": [
+        "afford",
+        "borrow",
+        "budget"
+      ],
+      "answer": "budget"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d147-v02",
+      "options": [
+        "spend",
+        "borrow",
+        "expensive"
+      ],
+      "answer": "spend"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d147-v07",
+      "options": [
+        "save money",
+        "spend",
+        "borrow"
+      ],
+      "answer": "borrow"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d147-v06",
+      "options": [
+        "save money",
+        "afford",
+        "worth it"
+      ],
+      "answer": "worth it"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "borrow",
+          "vay, mượn"
+        ],
+        [
+          "expensive",
+          "đắt"
+        ],
+        [
+          "save money",
+          "tiết kiệm tiền"
+        ],
+        [
+          "budget",
+          "ngân sách"
+        ],
+        [
+          "afford",
+          "đủ khả năng mua"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "vay, mượn",
+      "options": [
+        "spend",
+        "pay off",
+        "borrow"
+      ],
+      "answer": "borrow"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đắt",
+      "options": [
+        "expensive",
+        "worth it",
+        "spend"
+      ],
+      "answer": "expensive"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi cố tiết kiệm tiền mỗi tháng.",
+      "words": [
+        "money",
+        "save",
+        "try",
+        "I",
+        "every",
+        "month.",
+        "to"
+      ],
+      "answer": "I try to save money every month."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi không đủ tiền mua xe mới.",
+      "words": [
+        "afford",
+        "car.",
+        "can't",
+        "new",
+        "I",
+        "a"
+      ],
+      "answer": "I can't afford a new car."
+    },
+    {
+      "type": "arrange",
+      "vi": "Nó đắt nhưng đáng tiền.",
+      "words": [
+        "but",
+        "expensive,",
+        "worth",
+        "it.",
+        "It's",
+        "it's"
+      ],
+      "answer": "It's expensive, but it's worth it."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi tiêu quá nhiều cho ăn uống.",
+      "words": [
+        "food.",
+        "on",
+        "spend",
+        "much",
+        "I",
+        "too"
+      ],
+      "answer": "I spend too much on food."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I try to save money ____ month.",
+      "options": [
+        "budget",
+        "borrow",
+        "every"
+      ],
+      "answer": "every"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I can't afford a ____ car.",
+      "options": [
+        "spend",
+        "new",
+        "budget"
+      ],
+      "answer": "new"
+    }
+  ],
+  "review_from": [
+    145,
+    146
+  ],
+  "speaking": {
+    "scenario_vi": "Nói về tiền bạc và tiết kiệm",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 147/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nói về tiền bạc và tiết kiệm\nTÌNH HUỐNG: Nói về tiền bạc và tiết kiệm. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I try to save money every month.; I can't afford a new car.; It's expensive, but it's worth it.; I spend too much on food.; save money; spend; budget; afford\nCỤM CŨ CẦN GÀI LẠI: Air pollution is a big problem in the city.; We should recycle more plastic.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

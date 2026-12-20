@@ -1,0 +1,297 @@
+{
+  "day": 84,
+  "month": 3,
+  "type": "review",
+  "level": "A2",
+  "title": "Ôn tập ngày 79-83",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d079-v01",
+      "en": "head",
+      "vi": "đầu",
+      "pron_vi": "hét",
+      "emoji": "🧑"
+    },
+    {
+      "id": "d079-v02",
+      "en": "eye",
+      "vi": "mắt",
+      "pron_vi": "ai",
+      "emoji": "👁️"
+    },
+    {
+      "id": "d080-v01",
+      "en": "hurt",
+      "vi": "đau",
+      "pron_vi": "hớt",
+      "emoji": "🤕"
+    },
+    {
+      "id": "d080-v02",
+      "en": "pain",
+      "vi": "cơn đau",
+      "pron_vi": "pêin",
+      "emoji": "😣"
+    },
+    {
+      "id": "d081-v01",
+      "en": "doctor",
+      "vi": "bác sĩ",
+      "pron_vi": "đóc-tơ",
+      "emoji": "👨‍⚕️"
+    },
+    {
+      "id": "d081-v02",
+      "en": "hospital",
+      "vi": "bệnh viện",
+      "pron_vi": "hós-pi-tồ",
+      "emoji": "🏥"
+    },
+    {
+      "id": "d082-v01",
+      "en": "pharmacy",
+      "vi": "hiệu thuốc",
+      "pron_vi": "pha-ma-xi",
+      "emoji": "💊"
+    },
+    {
+      "id": "d082-v02",
+      "en": "pill",
+      "vi": "viên thuốc",
+      "pron_vi": "pil",
+      "emoji": "💊"
+    },
+    {
+      "id": "d083-v01",
+      "en": "healthy",
+      "vi": "khỏe mạnh",
+      "pron_vi": "hel-thi",
+      "emoji": "💪"
+    },
+    {
+      "id": "d083-v02",
+      "en": "exercise",
+      "vi": "tập thể dục",
+      "pron_vi": "éc-xơ-xai-z",
+      "emoji": "🏃"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d079-p01",
+      "en": "This is my head.",
+      "vi": "Đây là đầu tôi.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d080-p01",
+      "en": "My head hurts.",
+      "vi": "Tôi bị đau đầu.",
+      "reply_en": "How long?"
+    },
+    {
+      "id": "d081-p01",
+      "en": "I'd like to see a doctor.",
+      "vi": "Tôi muốn khám bác sĩ.",
+      "reply_en": "Do you have an appointment?"
+    },
+    {
+      "id": "d082-p01",
+      "en": "Do you have something for a cough?",
+      "vi": "Bạn có thuốc ho không?",
+      "reply_en": "Yes, try this syrup."
+    },
+    {
+      "id": "d083-p01",
+      "en": "How often do you exercise?",
+      "vi": "Bạn tập thể dục bao lâu một lần?",
+      "reply_en": "Three times a week."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d083-v01",
+      "options": [
+        "hurt",
+        "pharmacy",
+        "healthy"
+      ],
+      "answer": "healthy"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d081-v01",
+      "options": [
+        "pharmacy",
+        "hurt",
+        "doctor"
+      ],
+      "answer": "doctor"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d079-v01",
+      "options": [
+        "hospital",
+        "head",
+        "hurt"
+      ],
+      "answer": "head"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d082-v02",
+      "options": [
+        "eye",
+        "doctor",
+        "pill"
+      ],
+      "answer": "pill"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "pharmacy",
+          "hiệu thuốc"
+        ],
+        [
+          "pain",
+          "cơn đau"
+        ],
+        [
+          "doctor",
+          "bác sĩ"
+        ],
+        [
+          "hurt",
+          "đau"
+        ],
+        [
+          "eye",
+          "mắt"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "viên thuốc",
+      "options": [
+        "exercise",
+        "hospital",
+        "pill"
+      ],
+      "answer": "pill"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đầu",
+      "options": [
+        "hurt",
+        "pain",
+        "head"
+      ],
+      "answer": "head"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đây là đầu tôi.",
+      "words": [
+        "This",
+        "my",
+        "head.",
+        "is"
+      ],
+      "answer": "This is my head."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi bị đau đầu.",
+      "words": [
+        "hurts.",
+        "My",
+        "head"
+      ],
+      "answer": "My head hurts."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn khám bác sĩ.",
+      "words": [
+        "like",
+        "I'd",
+        "see",
+        "a",
+        "to",
+        "doctor."
+      ],
+      "answer": "I'd like to see a doctor."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn có thuốc ho không?",
+      "words": [
+        "you",
+        "Do",
+        "for",
+        "cough?",
+        "a",
+        "have",
+        "something"
+      ],
+      "answer": "Do you have something for a cough?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn tập thể dục bao lâu một lần?",
+      "words": [
+        "exercise?",
+        "you",
+        "often",
+        "How",
+        "do"
+      ],
+      "answer": "How often do you exercise?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "This is my ____.",
+      "options": [
+        "pharmacy",
+        "head",
+        "pill"
+      ],
+      "answer": "head"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "My head ____.",
+      "options": [
+        "pill",
+        "hurts",
+        "pharmacy"
+      ],
+      "answer": "hurts"
+    }
+  ],
+  "review_from": [
+    79,
+    80,
+    81,
+    82,
+    83
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Bộ phận cơ thể; Triệu chứng, đau ở đâu; Đi bác sĩ; Hiệu thuốc (should); Thói quen lành mạnh",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 84/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Bộ phận cơ thể; Triệu chứng, đau ở đâu; Đi bác sĩ; Hiệu thuốc (should); Thói quen lành mạnh. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): This is my head.; My head hurts.; I'd like to see a doctor.; Do you have something for a cough?; How often do you exercise?\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Bộ phận cơ thể, Triệu chứng, đau ở đâu, Đi bác sĩ, Hiệu thuốc (should), Thói quen lành mạnh\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "day": 141,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Đề xuất",
+  "hero": "🗨️",
+  "goal": "Cuối ngày bạn có thể: đề xuất ý tưởng và rủ mọi người làm gì.",
+  "vocab": [
+    {
+      "id": "d141-v01",
+      "en": "why don't we",
+      "vi": "sao mình không",
+      "emoji": "🗨️"
+    },
+    {
+      "id": "d141-v02",
+      "en": "how about",
+      "vi": "hay là",
+      "emoji": "🗨️"
+    },
+    {
+      "id": "d141-v03",
+      "en": "what about",
+      "vi": "còn... thì sao",
+      "emoji": "🗨️"
+    },
+    {
+      "id": "d141-v04",
+      "en": "let's",
+      "vi": "mình hãy",
+      "emoji": "🗨️"
+    },
+    {
+      "id": "d141-v05",
+      "en": "we could",
+      "vi": "chúng ta có thể",
+      "emoji": "🗨️"
+    },
+    {
+      "id": "d141-v06",
+      "en": "I'd rather",
+      "vi": "tôi thích... hơn",
+      "emoji": "🗨️"
+    },
+    {
+      "id": "d141-v07",
+      "en": "instead",
+      "vi": "thay vào đó",
+      "emoji": "🗨️"
+    },
+    {
+      "id": "d141-v08",
+      "en": "it's up to you",
+      "vi": "tùy bạn",
+      "emoji": "🗨️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d141-p01",
+      "en": "Why don't we have dinner outside?",
+      "vi": "Sao mình không ăn tối bên ngoài?",
+      "reply_en": "Good idea."
+    },
+    {
+      "id": "d141-p02",
+      "en": "How about going to the cinema?",
+      "vi": "Hay là mình đi xem phim?",
+      "reply_en": "I'd love to."
+    },
+    {
+      "id": "d141-p03",
+      "en": "We could take the train instead.",
+      "vi": "Chúng ta có thể đi tàu thay vào đó.",
+      "reply_en": "That's cheaper."
+    },
+    {
+      "id": "d141-p04",
+      "en": "It's up to you.",
+      "vi": "Tùy bạn.",
+      "reply_en": "OK, let's go."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Mẫu đề xuất",
+    "explain_vi": "Why don't we + V? How about + V-ing? Let's + V. We could + V. Mỗi mẫu có độ trang trọng khác nhau; trò chuyện bạn bè dùng Why don't we và How about.",
+    "examples": [
+      "How about eating out?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d141-v05",
+      "options": [
+        "we could",
+        "let's",
+        "it's up to you"
+      ],
+      "answer": "we could"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d141-v02",
+      "options": [
+        "let's",
+        "how about",
+        "instead"
+      ],
+      "answer": "how about"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d141-v08",
+      "options": [
+        "what about",
+        "instead",
+        "it's up to you"
+      ],
+      "answer": "it's up to you"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d141-v06",
+      "options": [
+        "let's",
+        "how about",
+        "I'd rather"
+      ],
+      "answer": "I'd rather"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "instead",
+          "thay vào đó"
+        ],
+        [
+          "how about",
+          "hay là"
+        ],
+        [
+          "why don't we",
+          "sao mình không"
+        ],
+        [
+          "let's",
+          "mình hãy"
+        ],
+        [
+          "it's up to you",
+          "tùy bạn"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "hay là",
+      "options": [
+        "why don't we",
+        "how about",
+        "we could"
+      ],
+      "answer": "how about"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chúng ta có thể",
+      "options": [
+        "we could",
+        "it's up to you",
+        "what about"
+      ],
+      "answer": "we could"
+    },
+    {
+      "type": "arrange",
+      "vi": "Sao mình không ăn tối bên ngoài?",
+      "words": [
+        "dinner",
+        "we",
+        "outside?",
+        "don't",
+        "Why",
+        "have"
+      ],
+      "answer": "Why don't we have dinner outside?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Hay là mình đi xem phim?",
+      "words": [
+        "How",
+        "the",
+        "about",
+        "to",
+        "going",
+        "cinema?"
+      ],
+      "answer": "How about going to the cinema?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng ta có thể đi tàu thay vào đó.",
+      "words": [
+        "instead.",
+        "take",
+        "train",
+        "the",
+        "could",
+        "We"
+      ],
+      "answer": "We could take the train instead."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tùy bạn.",
+      "words": [
+        "to",
+        "It's",
+        "up",
+        "you."
+      ],
+      "answer": "It's up to you."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Why ____ we have dinner outside?",
+      "options": [
+        "let's",
+        "instead",
+        "don't"
+      ],
+      "answer": "don't"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How about ____ to the cinema?",
+      "options": [
+        "going",
+        "instead",
+        "let's"
+      ],
+      "answer": "going"
+    }
+  ],
+  "review_from": [
+    139,
+    140
+  ],
+  "speaking": {
+    "scenario_vi": "Đề xuất ý tưởng và rủ mọi người làm gì",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 141/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Đề xuất ý tưởng và rủ mọi người làm gì\nTÌNH HUỐNG: Đề xuất ý tưởng và rủ mọi người làm gì. Bạn đóng vai bạn bè; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Why don't we have dinner outside?; How about going to the cinema?; We could take the train instead.; It's up to you.; why don't we; how about; what about; let's\nCỤM CŨ CẦN GÀI LẠI: If it rains, we'll stay home.; If you study every day, you will improve.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

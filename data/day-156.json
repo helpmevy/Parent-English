@@ -1,0 +1,304 @@
+{
+  "day": 156,
+  "month": 6,
+  "type": "review",
+  "level": "B1",
+  "title": "Ôn tập ngày 151-155",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d151-v01",
+      "en": "to start with",
+      "vi": "đầu tiên",
+      "emoji": "🗣️"
+    },
+    {
+      "id": "d151-v02",
+      "en": "after that",
+      "vi": "sau đó",
+      "emoji": "🗣️"
+    },
+    {
+      "id": "d152-v01",
+      "en": "it all started when",
+      "vi": "mọi chuyện bắt đầu khi",
+      "emoji": "📖"
+    },
+    {
+      "id": "d152-v02",
+      "en": "suddenly",
+      "vi": "đột nhiên",
+      "emoji": "📖"
+    },
+    {
+      "id": "d153-v01",
+      "en": "surrounded by",
+      "vi": "được bao quanh bởi",
+      "emoji": "🏞️"
+    },
+    {
+      "id": "d153-v02",
+      "en": "view",
+      "vi": "cảnh quan",
+      "emoji": "🏞️"
+    },
+    {
+      "id": "d154-v01",
+      "en": "describe",
+      "vi": "mô tả",
+      "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+      "id": "d154-v02",
+      "en": "personality",
+      "vi": "tính cách",
+      "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+      "id": "d155-v01",
+      "en": "first of all",
+      "vi": "trước hết",
+      "emoji": "🛠️"
+    },
+    {
+      "id": "d155-v02",
+      "en": "make sure",
+      "vi": "đảm bảo",
+      "emoji": "🛠️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d151-p01",
+      "en": "To start with, I get up at six and have breakfast.",
+      "vi": "Đầu tiên tôi dậy lúc sáu giờ và ăn sáng.",
+      "reply_en": "Go on."
+    },
+    {
+      "id": "d152-p01",
+      "en": "It all started when I missed my flight.",
+      "vi": "Mọi chuyện bắt đầu khi tôi lỡ chuyến bay.",
+      "reply_en": "What happened next?"
+    },
+    {
+      "id": "d153-p01",
+      "en": "My hometown is surrounded by mountains.",
+      "vi": "Quê tôi được bao quanh bởi núi.",
+      "reply_en": "It sounds beautiful."
+    },
+    {
+      "id": "d154-p01",
+      "en": "My grandmother is the person I admire most.",
+      "vi": "Bà tôi là người tôi ngưỡng mộ nhất.",
+      "reply_en": "Why?"
+    },
+    {
+      "id": "d155-p01",
+      "en": "First of all, make sure you have everything ready.",
+      "vi": "Trước hết, hãy đảm bảo mọi thứ đã sẵn sàng.",
+      "reply_en": "OK."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d152-v02",
+      "options": [
+        "to start with",
+        "suddenly",
+        "make sure"
+      ],
+      "answer": "suddenly"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d154-v01",
+      "options": [
+        "to start with",
+        "describe",
+        "personality"
+      ],
+      "answer": "describe"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d155-v02",
+      "options": [
+        "make sure",
+        "to start with",
+        "first of all"
+      ],
+      "answer": "make sure"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d153-v02",
+      "options": [
+        "make sure",
+        "view",
+        "after that"
+      ],
+      "answer": "view"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "surrounded by",
+          "được bao quanh bởi"
+        ],
+        [
+          "it all started when",
+          "mọi chuyện bắt đầu khi"
+        ],
+        [
+          "personality",
+          "tính cách"
+        ],
+        [
+          "suddenly",
+          "đột nhiên"
+        ],
+        [
+          "after that",
+          "sau đó"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tính cách",
+      "options": [
+        "personality",
+        "first of all",
+        "make sure"
+      ],
+      "answer": "personality"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "được bao quanh bởi",
+      "options": [
+        "after that",
+        "suddenly",
+        "surrounded by"
+      ],
+      "answer": "surrounded by"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đầu tiên tôi dậy lúc sáu giờ và ăn sáng.",
+      "words": [
+        "up",
+        "six",
+        "start",
+        "have",
+        "To",
+        "and",
+        "with,",
+        "get",
+        "I",
+        "breakfast.",
+        "at"
+      ],
+      "answer": "To start with, I get up at six and have breakfast."
+    },
+    {
+      "type": "arrange",
+      "vi": "Mọi chuyện bắt đầu khi tôi lỡ chuyến bay.",
+      "words": [
+        "all",
+        "missed",
+        "flight.",
+        "my",
+        "started",
+        "when",
+        "It",
+        "I"
+      ],
+      "answer": "It all started when I missed my flight."
+    },
+    {
+      "type": "arrange",
+      "vi": "Quê tôi được bao quanh bởi núi.",
+      "words": [
+        "surrounded",
+        "My",
+        "mountains.",
+        "by",
+        "is",
+        "hometown"
+      ],
+      "answer": "My hometown is surrounded by mountains."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bà tôi là người tôi ngưỡng mộ nhất.",
+      "words": [
+        "most.",
+        "the",
+        "person",
+        "admire",
+        "grandmother",
+        "My",
+        "I",
+        "is"
+      ],
+      "answer": "My grandmother is the person I admire most."
+    },
+    {
+      "type": "arrange",
+      "vi": "Trước hết, hãy đảm bảo mọi thứ đã sẵn sàng.",
+      "words": [
+        "of",
+        "ready.",
+        "everything",
+        "all,",
+        "sure",
+        "you",
+        "First",
+        "have",
+        "make"
+      ],
+      "answer": "First of all, make sure you have everything ready."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "To start with, I get up at ____ and have breakfast.",
+      "options": [
+        "six",
+        "suddenly",
+        "describe"
+      ],
+      "answer": "six"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "It all started ____ I missed my flight.",
+      "options": [
+        "when",
+        "view",
+        "describe"
+      ],
+      "answer": "when"
+    }
+  ],
+  "review_from": [
+    151,
+    152,
+    153,
+    154,
+    155
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Kể một ngày làm việc 3 phút; Kể chuyện có mốc thời gian; Mô tả một nơi; Mô tả người đáng nhớ; Giải thích cách làm một việc",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 156/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Kể một ngày làm việc 3 phút; Kể chuyện có mốc thời gian; Mô tả một nơi; Mô tả người đáng nhớ; Giải thích cách làm một việc. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): To start with, I get up at six and have breakfast.; It all started when I missed my flight.; My hometown is surrounded by mountains.; My grandmother is the person I admire most.; First of all, make sure you have everything ready.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Kể một ngày làm việc 3 phút, Kể chuyện có mốc thời gian, Mô tả một nơi, Mô tả người đáng nhớ, Giải thích cách làm một việc\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

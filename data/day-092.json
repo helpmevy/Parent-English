@@ -1,0 +1,255 @@
+{
+  "day": 92,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Chỉ đường",
+  "hero": "↪️",
+  "goal": "Cuối ngày bạn có thể: chỉ đường cho người khác.",
+  "vocab": [
+    {
+      "id": "d092-v01",
+      "en": "go straight",
+      "vi": "đi thẳng",
+      "emoji": "⬆️"
+    },
+    {
+      "id": "d092-v02",
+      "en": "turn left",
+      "vi": "rẽ trái",
+      "emoji": "⬅️"
+    },
+    {
+      "id": "d092-v03",
+      "en": "turn right",
+      "vi": "rẽ phải",
+      "emoji": "➡️"
+    },
+    {
+      "id": "d092-v04",
+      "en": "traffic light",
+      "vi": "đèn giao thông",
+      "emoji": "🚦"
+    },
+    {
+      "id": "d092-v05",
+      "en": "crossroad",
+      "vi": "ngã tư",
+      "emoji": "➕"
+    },
+    {
+      "id": "d092-v06",
+      "en": "opposite",
+      "vi": "đối diện",
+      "emoji": "↔️"
+    },
+    {
+      "id": "d092-v07",
+      "en": "behind",
+      "vi": "phía sau",
+      "emoji": "⏪"
+    },
+    {
+      "id": "d092-v08",
+      "en": "on your left",
+      "vi": "bên trái bạn",
+      "emoji": "👈"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d092-p01",
+      "en": "Go straight for two blocks.",
+      "vi": "Đi thẳng hai dãy nhà.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d092-p02",
+      "en": "Turn left at the traffic light.",
+      "vi": "Rẽ trái ở chỗ đèn giao thông.",
+      "reply_en": "Thank you."
+    },
+    {
+      "id": "d092-p03",
+      "en": "It's on your right.",
+      "vi": "Nó ở bên phải bạn.",
+      "reply_en": "I see it."
+    },
+    {
+      "id": "d092-p04",
+      "en": "It's opposite the market.",
+      "vi": "Nó đối diện cái chợ.",
+      "reply_en": "Great."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Câu mệnh lệnh khi chỉ đường",
+    "explain_vi": "Dùng động từ nguyên mẫu: Go straight. Turn left. Cross the street. Kết hợp: then, at the corner, after the bridge.",
+    "examples": [
+      "Turn left, then go straight."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d092-v03",
+      "options": [
+        "go straight",
+        "turn right",
+        "on your left"
+      ],
+      "answer": "turn right"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d092-v06",
+      "options": [
+        "opposite",
+        "traffic light",
+        "behind"
+      ],
+      "answer": "opposite"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d092-v08",
+      "options": [
+        "crossroad",
+        "on your left",
+        "opposite"
+      ],
+      "answer": "on your left"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d092-v07",
+      "options": [
+        "turn left",
+        "behind",
+        "crossroad"
+      ],
+      "answer": "behind"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "opposite",
+          "đối diện"
+        ],
+        [
+          "crossroad",
+          "ngã tư"
+        ],
+        [
+          "on your left",
+          "bên trái bạn"
+        ],
+        [
+          "behind",
+          "phía sau"
+        ],
+        [
+          "traffic light",
+          "đèn giao thông"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "rẽ phải",
+      "options": [
+        "go straight",
+        "traffic light",
+        "turn right"
+      ],
+      "answer": "turn right"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đi thẳng",
+      "options": [
+        "on your left",
+        "go straight",
+        "crossroad"
+      ],
+      "answer": "go straight"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đi thẳng hai dãy nhà.",
+      "words": [
+        "Go",
+        "blocks.",
+        "straight",
+        "two",
+        "for"
+      ],
+      "answer": "Go straight for two blocks."
+    },
+    {
+      "type": "arrange",
+      "vi": "Rẽ trái ở chỗ đèn giao thông.",
+      "words": [
+        "left",
+        "light.",
+        "Turn",
+        "traffic",
+        "the",
+        "at"
+      ],
+      "answer": "Turn left at the traffic light."
+    },
+    {
+      "type": "arrange",
+      "vi": "Nó ở bên phải bạn.",
+      "words": [
+        "on",
+        "right.",
+        "your",
+        "It's"
+      ],
+      "answer": "It's on your right."
+    },
+    {
+      "type": "arrange",
+      "vi": "Nó đối diện cái chợ.",
+      "words": [
+        "opposite",
+        "the",
+        "market.",
+        "It's"
+      ],
+      "answer": "It's opposite the market."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Go straight for two ____.",
+      "options": [
+        "behind",
+        "blocks",
+        "crossroad"
+      ],
+      "answer": "blocks"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Turn ____ at the traffic light.",
+      "options": [
+        "behind",
+        "left",
+        "opposite"
+      ],
+      "answer": "left"
+    }
+  ],
+  "review_from": [
+    89,
+    91
+  ],
+  "speaking": {
+    "scenario_vi": "Chỉ đường cho người khác",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 92/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Chỉ đường cho người khác\nTÌNH HUỐNG: Chỉ đường cho người khác. Bạn đóng vai người hỏi đường; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Go straight for two blocks.; Turn left at the traffic light.; It's on your right.; It's opposite the market.; go straight; turn left; turn right; traffic light\nCỤM CŨ CẦN GÀI LẠI: Excuse me, where is the bank?; Is it far from here?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "day": 165,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Sự cố nhà cửa",
+  "hero": "🔌",
+  "goal": "Cuối ngày bạn có thể: báo sự cố trong nhà và hẹn thợ.",
+  "vocab": [
+    {
+      "id": "d165-v01",
+      "en": "power cut",
+      "vi": "cúp điện",
+      "emoji": "🔌"
+    },
+    {
+      "id": "d165-v02",
+      "en": "blocked",
+      "vi": "bị nghẹt",
+      "emoji": "🔌"
+    },
+    {
+      "id": "d165-v03",
+      "en": "burst pipe",
+      "vi": "ống nước vỡ",
+      "emoji": "🔌"
+    },
+    {
+      "id": "d165-v04",
+      "en": "flood",
+      "vi": "ngập nước",
+      "emoji": "🔌"
+    },
+    {
+      "id": "d165-v05",
+      "en": "urgent",
+      "vi": "khẩn cấp",
+      "emoji": "🔌"
+    },
+    {
+      "id": "d165-v06",
+      "en": "as soon as possible",
+      "vi": "càng sớm càng tốt",
+      "emoji": "🔌"
+    },
+    {
+      "id": "d165-v07",
+      "en": "how long will it take",
+      "vi": "sẽ mất bao lâu",
+      "emoji": "🔌"
+    },
+    {
+      "id": "d165-v08",
+      "en": "cost estimate",
+      "vi": "báo giá",
+      "emoji": "🔌"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d165-p01",
+      "en": "There's a power cut in my house.",
+      "vi": "Nhà tôi bị cúp điện.",
+      "reply_en": "Is it the whole building?"
+    },
+    {
+      "id": "d165-p02",
+      "en": "The sink is blocked and water is coming out.",
+      "vi": "Bồn rửa bị nghẹt và nước tràn ra.",
+      "reply_en": "I can come this afternoon."
+    },
+    {
+      "id": "d165-p03",
+      "en": "Can you come as soon as possible?",
+      "vi": "Bạn đến càng sớm càng tốt được không?",
+      "reply_en": "I'll be there in an hour."
+    },
+    {
+      "id": "d165-p04",
+      "en": "How much will it cost?",
+      "vi": "Sẽ tốn bao nhiêu tiền?",
+      "reply_en": "I'll give you an estimate."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Báo sự cố khẩn",
+    "explain_vi": "There's a... / My... is... Giải thích mức độ (urgent) và yêu cầu thời gian: Can you come today? How long will it take? Hỏi giá trước khi sửa.",
+    "examples": [
+      "It's urgent. Can you come today?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d165-v05",
+      "options": [
+        "power cut",
+        "urgent",
+        "cost estimate"
+      ],
+      "answer": "urgent"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d165-v04",
+      "options": [
+        "as soon as possible",
+        "blocked",
+        "flood"
+      ],
+      "answer": "flood"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d165-v02",
+      "options": [
+        "flood",
+        "urgent",
+        "blocked"
+      ],
+      "answer": "blocked"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d165-v07",
+      "options": [
+        "how long will it take",
+        "as soon as possible",
+        "power cut"
+      ],
+      "answer": "how long will it take"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "as soon as possible",
+          "càng sớm càng tốt"
+        ],
+        [
+          "flood",
+          "ngập nước"
+        ],
+        [
+          "power cut",
+          "cúp điện"
+        ],
+        [
+          "burst pipe",
+          "ống nước vỡ"
+        ],
+        [
+          "cost estimate",
+          "báo giá"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "khẩn cấp",
+      "options": [
+        "how long will it take",
+        "blocked",
+        "urgent"
+      ],
+      "answer": "urgent"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "sẽ mất bao lâu",
+      "options": [
+        "how long will it take",
+        "blocked",
+        "cost estimate"
+      ],
+      "answer": "how long will it take"
+    },
+    {
+      "type": "arrange",
+      "vi": "Nhà tôi bị cúp điện.",
+      "words": [
+        "There's",
+        "house.",
+        "power",
+        "a",
+        "my",
+        "cut",
+        "in"
+      ],
+      "answer": "There's a power cut in my house."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bồn rửa bị nghẹt và nước tràn ra.",
+      "words": [
+        "sink",
+        "is",
+        "is",
+        "coming",
+        "and",
+        "out.",
+        "The",
+        "water",
+        "blocked"
+      ],
+      "answer": "The sink is blocked and water is coming out."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn đến càng sớm càng tốt được không?",
+      "words": [
+        "come",
+        "as",
+        "as",
+        "soon",
+        "possible?",
+        "you",
+        "Can"
+      ],
+      "answer": "Can you come as soon as possible?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Sẽ tốn bao nhiêu tiền?",
+      "words": [
+        "will",
+        "cost?",
+        "much",
+        "How",
+        "it"
+      ],
+      "answer": "How much will it cost?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "There's a power cut in my ____.",
+      "options": [
+        "blocked",
+        "house",
+        "urgent"
+      ],
+      "answer": "house"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "The ____ is blocked and water is coming out.",
+      "options": [
+        "blocked",
+        "flood",
+        "sink"
+      ],
+      "answer": "sink"
+    }
+  ],
+  "review_from": [
+    163,
+    164
+  ],
+  "speaking": {
+    "scenario_vi": "Báo sự cố trong nhà và hẹn thợ",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 165/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Báo sự cố trong nhà và hẹn thợ\nTÌNH HUỐNG: Báo sự cố trong nhà và hẹn thợ. Bạn đóng vai thợ sửa chữa; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): There's a power cut in my house.; The sink is blocked and water is coming out.; Can you come as soon as possible?; How much will it cost?; power cut; blocked; burst pipe; flood\nCỤM CŨ CẦN GÀI LẠI: I'd like to report a stolen phone.; I lost my wallet at the market.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

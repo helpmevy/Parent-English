@@ -1,0 +1,262 @@
+{
+  "day": 63,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Video call với người thân",
+  "hero": "🎥",
+  "goal": "Cuối ngày bạn có thể: video call hỏi thăm gia đình ở xa.",
+  "vocab": [
+    {
+      "id": "d063-v01",
+      "en": "video call",
+      "vi": "cuộc gọi video",
+      "pron_vi": "vi-đi-ô côl",
+      "emoji": "🎥"
+    },
+    {
+      "id": "d063-v02",
+      "en": "screen",
+      "vi": "màn hình",
+      "pron_vi": "xcrin",
+      "emoji": "📱"
+    },
+    {
+      "id": "d063-v03",
+      "en": "camera",
+      "vi": "máy ảnh, camera",
+      "pron_vi": "ca-mờ-rờ",
+      "emoji": "📷"
+    },
+    {
+      "id": "d063-v04",
+      "en": "sound",
+      "vi": "âm thanh",
+      "pron_vi": "xao-n-đ",
+      "emoji": "🔊"
+    },
+    {
+      "id": "d063-v05",
+      "en": "signal",
+      "vi": "sóng, tín hiệu",
+      "pron_vi": "xíc-nồ",
+      "emoji": "📶"
+    },
+    {
+      "id": "d063-v06",
+      "en": "miss",
+      "vi": "nhớ",
+      "pron_vi": "mít-x",
+      "emoji": "💗"
+    },
+    {
+      "id": "d063-v07",
+      "en": "hear",
+      "vi": "nghe thấy",
+      "pron_vi": "hi-ơ",
+      "emoji": "👂"
+    },
+    {
+      "id": "d063-v08",
+      "en": "see",
+      "vi": "nhìn thấy",
+      "pron_vi": "xi",
+      "emoji": "👀"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d063-p01",
+      "en": "Can you hear me?",
+      "vi": "Bạn nghe thấy tôi không?",
+      "reply_en": "Yes, I can."
+    },
+    {
+      "id": "d063-p02",
+      "en": "I can't see you.",
+      "vi": "Tôi không nhìn thấy bạn.",
+      "reply_en": "Wait, let me turn on the camera."
+    },
+    {
+      "id": "d063-p03",
+      "en": "The signal is bad.",
+      "vi": "Sóng yếu quá.",
+      "reply_en": "Let me move."
+    },
+    {
+      "id": "d063-p04",
+      "en": "I miss you so much.",
+      "vi": "Tôi nhớ bạn rất nhiều.",
+      "reply_en": "Me too."
+    }
+  ],
+  "grammar_tip": {
+    "title": "can với can hear/see",
+    "explain_vi": "Với động từ cảm giác (hear, see), người Anh hay nói can hear, can see: I can hear you. I can't see you.",
+    "examples": [
+      "I can hear you.",
+      "She can't see me."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d063-v04",
+      "options": [
+        "signal",
+        "sound",
+        "see"
+      ],
+      "answer": "sound"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d063-v02",
+      "options": [
+        "camera",
+        "miss",
+        "screen"
+      ],
+      "answer": "screen"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d063-v07",
+      "options": [
+        "signal",
+        "hear",
+        "video call"
+      ],
+      "answer": "hear"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d063-v03",
+      "options": [
+        "camera",
+        "screen",
+        "sound"
+      ],
+      "answer": "camera"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "signal",
+          "sóng, tín hiệu"
+        ],
+        [
+          "hear",
+          "nghe thấy"
+        ],
+        [
+          "miss",
+          "nhớ"
+        ],
+        [
+          "screen",
+          "màn hình"
+        ],
+        [
+          "video call",
+          "cuộc gọi video"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "nghe thấy",
+      "options": [
+        "hear",
+        "signal",
+        "see"
+      ],
+      "answer": "hear"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "máy ảnh, camera",
+      "options": [
+        "camera",
+        "see",
+        "video call"
+      ],
+      "answer": "camera"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn nghe thấy tôi không?",
+      "words": [
+        "hear",
+        "Can",
+        "you",
+        "me?"
+      ],
+      "answer": "Can you hear me?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi không nhìn thấy bạn.",
+      "words": [
+        "see",
+        "can't",
+        "you.",
+        "I"
+      ],
+      "answer": "I can't see you."
+    },
+    {
+      "type": "arrange",
+      "vi": "Sóng yếu quá.",
+      "words": [
+        "bad.",
+        "signal",
+        "The",
+        "is"
+      ],
+      "answer": "The signal is bad."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi nhớ bạn rất nhiều.",
+      "words": [
+        "much.",
+        "you",
+        "miss",
+        "so",
+        "I"
+      ],
+      "answer": "I miss you so much."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Can ____ hear me?",
+      "options": [
+        "sound",
+        "screen",
+        "you"
+      ],
+      "answer": "you"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I can't see ____.",
+      "options": [
+        "signal",
+        "you",
+        "screen"
+      ],
+      "answer": "you"
+    }
+  ],
+  "review_from": [
+    61,
+    62
+  ],
+  "speaking": {
+    "scenario_vi": "Video call hỏi thăm gia đình ở xa",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 63/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Video call hỏi thăm gia đình ở xa\nTÌNH HUỐNG: Video call hỏi thăm gia đình ở xa. Bạn đóng vai người thân ở xa; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Can you hear me?; I can't see you.; The signal is bad.; I miss you so much.; video call; screen; camera; sound\nCỤM CŨ CẦN GÀI LẠI: Hello, this is Linh.; Can I speak to Mai, please?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

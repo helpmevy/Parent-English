@@ -1,0 +1,262 @@
+{
+  "day": 148,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Giới thiệu văn hóa Việt Nam",
+  "hero": "🇻🇳",
+  "goal": "Cuối ngày bạn có thể: giới thiệu văn hóa và món ăn Việt Nam cho người nước ngoài.",
+  "vocab": [
+    {
+      "id": "d148-v01",
+      "en": "tradition",
+      "vi": "truyền thống",
+      "emoji": "🇻🇳"
+    },
+    {
+      "id": "d148-v02",
+      "en": "festival",
+      "vi": "lễ hội",
+      "emoji": "🇻🇳"
+    },
+    {
+      "id": "d148-v03",
+      "en": "Tet",
+      "vi": "Tết",
+      "emoji": "🇻🇳"
+    },
+    {
+      "id": "d148-v04",
+      "en": "pho",
+      "vi": "phở",
+      "emoji": "🇻🇳"
+    },
+    {
+      "id": "d148-v05",
+      "en": "ao dai",
+      "vi": "áo dài",
+      "emoji": "🇻🇳"
+    },
+    {
+      "id": "d148-v06",
+      "en": "visit",
+      "vi": "thăm",
+      "emoji": "🇻🇳"
+    },
+    {
+      "id": "d148-v07",
+      "en": "famous for",
+      "vi": "nổi tiếng về",
+      "emoji": "🇻🇳"
+    },
+    {
+      "id": "d148-v08",
+      "en": "you should try",
+      "vi": "bạn nên thử",
+      "emoji": "🇻🇳"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d148-p01",
+      "en": "Tet is the most important holiday in Vietnam.",
+      "vi": "Tết là dịp lễ quan trọng nhất ở Việt Nam.",
+      "reply_en": "What do people do?"
+    },
+    {
+      "id": "d148-p02",
+      "en": "Vietnam is famous for its food.",
+      "vi": "Việt Nam nổi tiếng về ẩm thực.",
+      "reply_en": "I love Vietnamese food."
+    },
+    {
+      "id": "d148-p03",
+      "en": "You should try pho and banh mi.",
+      "vi": "Bạn nên thử phở và bánh mì.",
+      "reply_en": "I will."
+    },
+    {
+      "id": "d148-p04",
+      "en": "Many families gather during Tet.",
+      "vi": "Nhiều gia đình sum họp trong dịp Tết.",
+      "reply_en": "That sounds lovely."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Giới thiệu văn hóa",
+    "explain_vi": "Dùng: is famous for, is the most + tính từ, you should try. Giải thích ngắn gọn, thân thiện, kèm ví dụ cụ thể.",
+    "examples": [
+      "It's famous for its coffee."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d148-v06",
+      "options": [
+        "visit",
+        "pho",
+        "you should try"
+      ],
+      "answer": "visit"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d148-v03",
+      "options": [
+        "Tet",
+        "famous for",
+        "ao dai"
+      ],
+      "answer": "Tet"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d148-v05",
+      "options": [
+        "you should try",
+        "visit",
+        "ao dai"
+      ],
+      "answer": "ao dai"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d148-v04",
+      "options": [
+        "you should try",
+        "pho",
+        "famous for"
+      ],
+      "answer": "pho"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "visit",
+          "thăm"
+        ],
+        [
+          "you should try",
+          "bạn nên thử"
+        ],
+        [
+          "Tet",
+          "Tết"
+        ],
+        [
+          "tradition",
+          "truyền thống"
+        ],
+        [
+          "ao dai",
+          "áo dài"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "lễ hội",
+      "options": [
+        "Tet",
+        "tradition",
+        "festival"
+      ],
+      "answer": "festival"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "áo dài",
+      "options": [
+        "tradition",
+        "you should try",
+        "ao dai"
+      ],
+      "answer": "ao dai"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tết là dịp lễ quan trọng nhất ở Việt Nam.",
+      "words": [
+        "holiday",
+        "in",
+        "Vietnam.",
+        "is",
+        "important",
+        "most",
+        "the",
+        "Tet"
+      ],
+      "answer": "Tet is the most important holiday in Vietnam."
+    },
+    {
+      "type": "arrange",
+      "vi": "Việt Nam nổi tiếng về ẩm thực.",
+      "words": [
+        "is",
+        "Vietnam",
+        "its",
+        "for",
+        "famous",
+        "food."
+      ],
+      "answer": "Vietnam is famous for its food."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn nên thử phở và bánh mì.",
+      "words": [
+        "You",
+        "mi.",
+        "try",
+        "banh",
+        "should",
+        "pho",
+        "and"
+      ],
+      "answer": "You should try pho and banh mi."
+    },
+    {
+      "type": "arrange",
+      "vi": "Nhiều gia đình sum họp trong dịp Tết.",
+      "words": [
+        "gather",
+        "Tet.",
+        "families",
+        "Many",
+        "during"
+      ],
+      "answer": "Many families gather during Tet."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Tet is ____ most important holiday in Vietnam.",
+      "options": [
+        "festival",
+        "tradition",
+        "the"
+      ],
+      "answer": "the"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Vietnam is famous for ____ food.",
+      "options": [
+        "visit",
+        "pho",
+        "its"
+      ],
+      "answer": "its"
+    }
+  ],
+  "review_from": [
+    146,
+    147
+  ],
+  "speaking": {
+    "scenario_vi": "Giới thiệu văn hóa và món ăn Việt Nam cho người nước ngoài",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 148/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Giới thiệu văn hóa và món ăn Việt Nam cho người nước ngoài\nTÌNH HUỐNG: Giới thiệu văn hóa và món ăn Việt Nam cho người nước ngoài. Bạn đóng vai du khách nước ngoài; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Tet is the most important holiday in Vietnam.; Vietnam is famous for its food.; You should try pho and banh mi.; Many families gather during Tet.; tradition; festival; Tet; pho\nCỤM CŨ CẦN GÀI LẠI: I try to save money every month.; I can't afford a new car.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

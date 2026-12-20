@@ -1,0 +1,288 @@
+{
+  "day": 138,
+  "month": 5,
+  "type": "review",
+  "level": "B1",
+  "title": "Ôn tập ngày 133-137",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d133-v01",
+      "en": "colleague",
+      "vi": "đồng nghiệp",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d133-v02",
+      "en": "boss",
+      "vi": "sếp",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d134-v01",
+      "en": "meeting",
+      "vi": "cuộc họp",
+      "emoji": "📋"
+    },
+    {
+      "id": "d134-v02",
+      "en": "agenda",
+      "vi": "chương trình họp",
+      "emoji": "📋"
+    },
+    {
+      "id": "d135-v01",
+      "en": "introduce yourself",
+      "vi": "tự giới thiệu",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d135-v02",
+      "en": "tell me about",
+      "vi": "hãy kể cho tôi về",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d136-v01",
+      "en": "goal",
+      "vi": "mục tiêu",
+      "emoji": "🚀"
+    },
+    {
+      "id": "d136-v02",
+      "en": "career",
+      "vi": "sự nghiệp",
+      "emoji": "🚀"
+    },
+    {
+      "id": "d137-v01",
+      "en": "I'm good at",
+      "vi": "tôi giỏi",
+      "emoji": "⚖️"
+    },
+    {
+      "id": "d137-v02",
+      "en": "I'm not good at",
+      "vi": "tôi không giỏi",
+      "emoji": "⚖️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d133-p01",
+      "en": "I get along well with my colleagues.",
+      "vi": "Tôi hòa hợp với đồng nghiệp.",
+      "reply_en": "That's important."
+    },
+    {
+      "id": "d134-p01",
+      "en": "Let's get started.",
+      "vi": "Chúng ta bắt đầu nhé.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d135-p01",
+      "en": "Tell me about yourself.",
+      "vi": "Hãy kể cho tôi về bản thân bạn.",
+      "reply_en": "Sure, my name is Linh."
+    },
+    {
+      "id": "d136-p01",
+      "en": "What are your goals for the future?",
+      "vi": "Mục tiêu tương lai của bạn là gì?",
+      "reply_en": "I want to improve my English."
+    },
+    {
+      "id": "d137-p01",
+      "en": "I'm good at solving problems.",
+      "vi": "Tôi giỏi giải quyết vấn đề.",
+      "reply_en": "That's a useful skill."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d134-v02",
+      "options": [
+        "agenda",
+        "I'm good at",
+        "tell me about"
+      ],
+      "answer": "agenda"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d134-v01",
+      "options": [
+        "I'm good at",
+        "goal",
+        "meeting"
+      ],
+      "answer": "meeting"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d137-v02",
+      "options": [
+        "goal",
+        "career",
+        "I'm not good at"
+      ],
+      "answer": "I'm not good at"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d133-v01",
+      "options": [
+        "agenda",
+        "colleague",
+        "career"
+      ],
+      "answer": "colleague"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "meeting",
+          "cuộc họp"
+        ],
+        [
+          "agenda",
+          "chương trình họp"
+        ],
+        [
+          "boss",
+          "sếp"
+        ],
+        [
+          "I'm good at",
+          "tôi giỏi"
+        ],
+        [
+          "tell me about",
+          "hãy kể cho tôi về"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tôi giỏi",
+      "options": [
+        "I'm good at",
+        "tell me about",
+        "goal"
+      ],
+      "answer": "I'm good at"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đồng nghiệp",
+      "options": [
+        "I'm good at",
+        "colleague",
+        "agenda"
+      ],
+      "answer": "colleague"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi hòa hợp với đồng nghiệp.",
+      "words": [
+        "colleagues.",
+        "get",
+        "with",
+        "my",
+        "I",
+        "along",
+        "well"
+      ],
+      "answer": "I get along well with my colleagues."
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng ta bắt đầu nhé.",
+      "words": [
+        "Let's",
+        "started.",
+        "get"
+      ],
+      "answer": "Let's get started."
+    },
+    {
+      "type": "arrange",
+      "vi": "Hãy kể cho tôi về bản thân bạn.",
+      "words": [
+        "yourself.",
+        "me",
+        "about",
+        "Tell"
+      ],
+      "answer": "Tell me about yourself."
+    },
+    {
+      "type": "arrange",
+      "vi": "Mục tiêu tương lai của bạn là gì?",
+      "words": [
+        "are",
+        "for",
+        "the",
+        "goals",
+        "your",
+        "future?",
+        "What"
+      ],
+      "answer": "What are your goals for the future?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi giỏi giải quyết vấn đề.",
+      "words": [
+        "good",
+        "at",
+        "solving",
+        "problems.",
+        "I'm"
+      ],
+      "answer": "I'm good at solving problems."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I get ____ well with my colleagues.",
+      "options": [
+        "meeting",
+        "along",
+        "agenda"
+      ],
+      "answer": "along"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Let's get ____.",
+      "options": [
+        "boss",
+        "colleague",
+        "started"
+      ],
+      "answer": "started"
+    }
+  ],
+  "review_from": [
+    133,
+    134,
+    135,
+    136,
+    137
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Công việc hằng ngày, đồng nghiệp; Họp, nhờ báo cáo; Phỏng vấn đơn giản; Kế hoạch nghề nghiệp; Điểm mạnh, điểm yếu",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 138/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Công việc hằng ngày, đồng nghiệp; Họp, nhờ báo cáo; Phỏng vấn đơn giản; Kế hoạch nghề nghiệp; Điểm mạnh, điểm yếu. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I get along well with my colleagues.; Let's get started.; Tell me about yourself.; What are your goals for the future?; I'm good at solving problems.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Công việc hằng ngày, đồng nghiệp, Họp, nhờ báo cáo, Phỏng vấn đơn giản, Kế hoạch nghề nghiệp, Điểm mạnh, điểm yếu\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

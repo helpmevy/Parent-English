@@ -1,0 +1,296 @@
+{
+  "day": 180,
+  "month": 6,
+  "type": "test",
+  "level": "B1",
+  "title": "Kiểm tra cuối kỳ",
+  "hero": "🏆",
+  "goal": "Hoàn thành bài kiểm tra nói 15 phút và biết mình đang ở đâu.",
+  "vocab": [
+    {
+      "id": "d175-v01",
+      "en": "let me start by",
+      "vi": "để tôi bắt đầu bằng",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d175-v02",
+      "en": "background",
+      "vi": "xuất thân, nền tảng",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d176-v01",
+      "en": "on the one hand",
+      "vi": "một mặt",
+      "emoji": "⚖️"
+    },
+    {
+      "id": "d176-v02",
+      "en": "on the other hand",
+      "vi": "mặt khác",
+      "emoji": "⚖️"
+    },
+    {
+      "id": "d177-v01",
+      "en": "by the way",
+      "vi": "nhân tiện",
+      "emoji": "💬"
+    },
+    {
+      "id": "d177-v02",
+      "en": "speaking of",
+      "vi": "nói đến",
+      "emoji": "💬"
+    },
+    {
+      "id": "d178-v01",
+      "en": "common mistake",
+      "vi": "lỗi hay gặp",
+      "emoji": "🔍"
+    },
+    {
+      "id": "d178-v02",
+      "en": "correct",
+      "vi": "đúng, sửa",
+      "emoji": "🔍"
+    },
+    {
+      "id": "d179-v01",
+      "en": "I'd like to talk about",
+      "vi": "tôi muốn nói về",
+      "emoji": "🎯"
+    },
+    {
+      "id": "d179-v02",
+      "en": "my topic is",
+      "vi": "chủ đề của tôi là",
+      "emoji": "🎯"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d153-p01",
+      "en": "My hometown is surrounded by mountains.",
+      "vi": "Quê tôi được bao quanh bởi núi.",
+      "reply_en": "It sounds beautiful."
+    },
+    {
+      "id": "d159-p01",
+      "en": "How do you say this in English?",
+      "vi": "Cái này nói tiếng Anh thế nào?",
+      "reply_en": "You say umbrella."
+    },
+    {
+      "id": "d165-p01",
+      "en": "There's a power cut in my house.",
+      "vi": "Nhà tôi bị cúp điện.",
+      "reply_en": "Is it the whole building?"
+    },
+    {
+      "id": "d171-p01",
+      "en": "I've had a headache for three days.",
+      "vi": "Tôi bị đau đầu ba ngày rồi.",
+      "reply_en": "Have you taken any medicine?"
+    },
+    {
+      "id": "d177-p01",
+      "en": "By the way, how was your weekend?",
+      "vi": "Nhân tiện, cuối tuần của bạn thế nào?",
+      "reply_en": "It was great."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Chuẩn bị kiểm tra",
+    "explain_vi": "Hôm nay làm bài kiểm tra nói. Đừng lo sai, mục đích là biết mình cần ôn gì. Trả lời bằng câu rõ, đầy đủ.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d176-v01",
+      "options": [
+        "my topic is",
+        "on the one hand",
+        "on the other hand"
+      ],
+      "answer": "on the one hand"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d178-v01",
+      "options": [
+        "common mistake",
+        "I'd like to talk about",
+        "correct"
+      ],
+      "answer": "common mistake"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d179-v02",
+      "options": [
+        "my topic is",
+        "on the one hand",
+        "background"
+      ],
+      "answer": "my topic is"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d177-v02",
+      "options": [
+        "on the one hand",
+        "speaking of",
+        "my topic is"
+      ],
+      "answer": "speaking of"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "common mistake",
+          "lỗi hay gặp"
+        ],
+        [
+          "let me start by",
+          "để tôi bắt đầu bằng"
+        ],
+        [
+          "I'd like to talk about",
+          "tôi muốn nói về"
+        ],
+        [
+          "background",
+          "xuất thân, nền tảng"
+        ],
+        [
+          "on the other hand",
+          "mặt khác"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tôi muốn nói về",
+      "options": [
+        "common mistake",
+        "I'd like to talk about",
+        "let me start by"
+      ],
+      "answer": "I'd like to talk about"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đúng, sửa",
+      "options": [
+        "on the other hand",
+        "correct",
+        "background"
+      ],
+      "answer": "correct"
+    },
+    {
+      "type": "arrange",
+      "vi": "Quê tôi được bao quanh bởi núi.",
+      "words": [
+        "My",
+        "by",
+        "surrounded",
+        "hometown",
+        "is",
+        "mountains."
+      ],
+      "answer": "My hometown is surrounded by mountains."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cái này nói tiếng Anh thế nào?",
+      "words": [
+        "English?",
+        "say",
+        "How",
+        "this",
+        "you",
+        "do",
+        "in"
+      ],
+      "answer": "How do you say this in English?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Nhà tôi bị cúp điện.",
+      "words": [
+        "cut",
+        "power",
+        "my",
+        "house.",
+        "There's",
+        "in",
+        "a"
+      ],
+      "answer": "There's a power cut in my house."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi bị đau đầu ba ngày rồi.",
+      "words": [
+        "days.",
+        "had",
+        "I've",
+        "a",
+        "three",
+        "for",
+        "headache"
+      ],
+      "answer": "I've had a headache for three days."
+    },
+    {
+      "type": "arrange",
+      "vi": "Nhân tiện, cuối tuần của bạn thế nào?",
+      "words": [
+        "the",
+        "your",
+        "how",
+        "weekend?",
+        "was",
+        "way,",
+        "By"
+      ],
+      "answer": "By the way, how was your weekend?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "My hometown is ____ by mountains.",
+      "options": [
+        "correct",
+        "surrounded",
+        "background"
+      ],
+      "answer": "surrounded"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How do you ____ this in English?",
+      "options": [
+        "say",
+        "correct",
+        "background"
+      ],
+      "answer": "say"
+    }
+  ],
+  "review_from": [
+    175,
+    176,
+    177,
+    178,
+    179
+  ],
+  "speaking": {
+    "scenario_vi": "Kiểm tra cuối kỳ",
+    "minutes": 20,
+    "prompt": "Bạn là giám khảo tiếng Anh chuyên nghiệp, thân thiện, quen đánh giá người lớn Việt Nam học theo lộ trình. Hôm nay là NGÀY 180/180: KIỂM TRA CUỐI KỲ, trình độ B1, thời lượng khoảng 15 phút.\n\nNHIỆM VỤ: phỏng vấn học viên bằng tiếng Anh, hỏi lần lượt khoảng 10-12 câu về các chủ đề: Kể chuyện có mốc thời gian; Giải thích cách làm một việc; Khi quên từ; Cấp cứu; Chuyến bay trễ; Mô phỏng: tiệc ở nhà bạn; Mô phỏng: phỏng vấn xin việc; Hội thoại tự do 20 phút. Câu hỏi tăng dần độ khó.\n\nQUY TẮC:\n1. Nói chậm và rõ. Nếu học viên không hiểu, nhắc lại chậm hơn một lần.\n2. TRONG KHI KIỂM TRA không sửa lỗi, chỉ ghi nhận. Có thể động viên ngắn.\n3. Nếu học viên im lặng quá lâu, gợi ý 1 câu mẫu rồi chuyển câu khác.\n4. Kết thúc, nhận xét bằng tiếng Việt: chấm trên 10 cho 4 tiêu chí (phát âm, từ vựng, ngữ pháp, phản xạ và độ trôi chảy), liệt kê 5 lỗi hay gặp nhất, nêu 3 chủ đề nên ôn lại nếu điểm thấp, và kết luận: ĐẠT (trên 6/10) hoặc CẦN ÔN LẠI TRƯỚC KHI SANG GIAI ĐOẠN SAU. Vì đây là bài cuối kỳ, hãy ước lượng trình độ hiện tại của học viên theo khung CEFR (A2 hay B1) và đề xuất 3 việc nên làm tiếp để giữ và nâng cao tiếng Anh.\n5. Bắt đầu ngay bằng lời chào và câu hỏi đầu tiên."
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "day": 110,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Hỏi thăm, khen ngợi",
+  "hero": "🌟",
+  "goal": "Cuối ngày bạn có thể: hỏi thăm và khen ngợi lịch sự.",
+  "vocab": [
+    {
+      "id": "d110-v01",
+      "en": "how's it going",
+      "vi": "dạo này thế nào",
+      "emoji": "👋"
+    },
+    {
+      "id": "d110-v02",
+      "en": "doing well",
+      "vi": "khỏe, ổn",
+      "emoji": "😊"
+    },
+    {
+      "id": "d110-v03",
+      "en": "great job",
+      "vi": "làm tốt lắm",
+      "emoji": "👏"
+    },
+    {
+      "id": "d110-v04",
+      "en": "beautiful",
+      "vi": "đẹp",
+      "emoji": "🌸"
+    },
+    {
+      "id": "d110-v05",
+      "en": "delicious",
+      "vi": "ngon",
+      "emoji": "😋"
+    },
+    {
+      "id": "d110-v06",
+      "en": "thank you so much",
+      "vi": "cảm ơn rất nhiều",
+      "emoji": "🙏"
+    },
+    {
+      "id": "d110-v07",
+      "en": "look good",
+      "vi": "trông đẹp",
+      "emoji": "✨"
+    },
+    {
+      "id": "d110-v08",
+      "en": "proud",
+      "vi": "tự hào",
+      "emoji": "🥹"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d110-p01",
+      "en": "How's it going?",
+      "vi": "Dạo này thế nào?",
+      "reply_en": "Pretty good, thanks."
+    },
+    {
+      "id": "d110-p02",
+      "en": "You look great today.",
+      "vi": "Hôm nay bạn trông thật đẹp.",
+      "reply_en": "Thank you so much."
+    },
+    {
+      "id": "d110-p03",
+      "en": "This food is delicious.",
+      "vi": "Món này ngon quá.",
+      "reply_en": "I'm glad you like it."
+    },
+    {
+      "id": "d110-p04",
+      "en": "Great job!",
+      "vi": "Làm tốt lắm!",
+      "reply_en": "Thanks!"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Nhận lời khen",
+    "explain_vi": "Khi được khen: Thank you! That's very kind of you. Đừng chối quá. Khen: Your... is beautiful/great.",
+    "examples": [
+      "Thank you, that's kind of you."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d110-v01",
+      "options": [
+        "look good",
+        "proud",
+        "how's it going"
+      ],
+      "answer": "how's it going"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d110-v04",
+      "options": [
+        "beautiful",
+        "how's it going",
+        "look good"
+      ],
+      "answer": "beautiful"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d110-v02",
+      "options": [
+        "how's it going",
+        "doing well",
+        "thank you so much"
+      ],
+      "answer": "doing well"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d110-v08",
+      "options": [
+        "proud",
+        "how's it going",
+        "doing well"
+      ],
+      "answer": "proud"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "thank you so much",
+          "cảm ơn rất nhiều"
+        ],
+        [
+          "beautiful",
+          "đẹp"
+        ],
+        [
+          "great job",
+          "làm tốt lắm"
+        ],
+        [
+          "look good",
+          "trông đẹp"
+        ],
+        [
+          "doing well",
+          "khỏe, ổn"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tự hào",
+      "options": [
+        "look good",
+        "proud",
+        "delicious"
+      ],
+      "answer": "proud"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ngon",
+      "options": [
+        "delicious",
+        "great job",
+        "doing well"
+      ],
+      "answer": "delicious"
+    },
+    {
+      "type": "arrange",
+      "vi": "Dạo này thế nào?",
+      "words": [
+        "it",
+        "going?",
+        "How's"
+      ],
+      "answer": "How's it going?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm nay bạn trông thật đẹp.",
+      "words": [
+        "great",
+        "look",
+        "You",
+        "today."
+      ],
+      "answer": "You look great today."
+    },
+    {
+      "type": "arrange",
+      "vi": "Món này ngon quá.",
+      "words": [
+        "food",
+        "is",
+        "delicious.",
+        "This"
+      ],
+      "answer": "This food is delicious."
+    },
+    {
+      "type": "arrange",
+      "vi": "Làm tốt lắm!",
+      "words": [
+        "job!",
+        "Great"
+      ],
+      "answer": "Great job!"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How's it ____?",
+      "options": [
+        "beautiful",
+        "going",
+        "delicious"
+      ],
+      "answer": "going"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "You look ____ today.",
+      "options": [
+        "great",
+        "proud",
+        "delicious"
+      ],
+      "answer": "great"
+    }
+  ],
+  "review_from": [
+    107,
+    109
+  ],
+  "speaking": {
+    "scenario_vi": "Hỏi thăm và khen ngợi lịch sự",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 110/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Hỏi thăm và khen ngợi lịch sự\nTÌNH HUỐNG: Hỏi thăm và khen ngợi lịch sự. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How's it going?; You look great today.; This food is delicious.; Great job!; how's it going; doing well; great job; beautiful\nCỤM CŨ CẦN GÀI LẠI: Nice to meet you. I'm Linh.; What do you do for fun?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

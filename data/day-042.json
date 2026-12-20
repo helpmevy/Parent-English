@@ -1,0 +1,296 @@
+{
+  "day": 42,
+  "month": 2,
+  "type": "review",
+  "level": "A1+",
+  "title": "Ôn tập ngày 37-41",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d037-v01",
+      "en": "sweep",
+      "vi": "quét",
+      "pron_vi": "xuýp",
+      "emoji": "🧹"
+    },
+    {
+      "id": "d037-v02",
+      "en": "mop",
+      "vi": "lau nhà",
+      "pron_vi": "móp",
+      "emoji": "🧽"
+    },
+    {
+      "id": "d038-v01",
+      "en": "chop",
+      "vi": "thái, chặt",
+      "pron_vi": "chóp",
+      "emoji": "🔪"
+    },
+    {
+      "id": "d038-v02",
+      "en": "boil",
+      "vi": "luộc, đun sôi",
+      "pron_vi": "boi-ồ",
+      "emoji": "♨️"
+    },
+    {
+      "id": "d039-v01",
+      "en": "supermarket",
+      "vi": "siêu thị",
+      "pron_vi": "xu-pơ-ma-kịt",
+      "emoji": "🏬"
+    },
+    {
+      "id": "d039-v02",
+      "en": "market",
+      "vi": "chợ",
+      "pron_vi": "ma-kịt",
+      "emoji": "🧺"
+    },
+    {
+      "id": "d040-v01",
+      "en": "electricity",
+      "vi": "điện",
+      "pron_vi": "i-léc-tri-xi-ti",
+      "emoji": "⚡"
+    },
+    {
+      "id": "d040-v02",
+      "en": "water",
+      "vi": "nước",
+      "pron_vi": "guo-tơ",
+      "emoji": "🚰"
+    },
+    {
+      "id": "d041-v01",
+      "en": "neighbor",
+      "vi": "hàng xóm",
+      "pron_vi": "nây-bơ",
+      "emoji": "🏘️"
+    },
+    {
+      "id": "d041-v02",
+      "en": "street",
+      "vi": "con đường",
+      "pron_vi": "xtrít",
+      "emoji": "🛣️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d037-p01",
+      "en": "I do the laundry on Sunday.",
+      "vi": "Tôi giặt đồ vào Chủ nhật.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d038-p01",
+      "en": "First, boil the water.",
+      "vi": "Đầu tiên, đun sôi nước.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d039-p01",
+      "en": "I need some vegetables.",
+      "vi": "Tôi cần ít rau.",
+      "reply_en": "OK, over there."
+    },
+    {
+      "id": "d040-p01",
+      "en": "The light doesn't work.",
+      "vi": "Cái đèn không hoạt động.",
+      "reply_en": "I'll check it."
+    },
+    {
+      "id": "d041-p01",
+      "en": "I live on a quiet street.",
+      "vi": "Tôi sống trên một con đường yên tĩnh.",
+      "reply_en": "Lucky you."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d041-v02",
+      "options": [
+        "mop",
+        "street",
+        "market"
+      ],
+      "answer": "street"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d040-v02",
+      "options": [
+        "mop",
+        "electricity",
+        "water"
+      ],
+      "answer": "water"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d041-v01",
+      "options": [
+        "electricity",
+        "neighbor",
+        "boil"
+      ],
+      "answer": "neighbor"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d037-v02",
+      "options": [
+        "sweep",
+        "boil",
+        "mop"
+      ],
+      "answer": "mop"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "sweep",
+          "quét"
+        ],
+        [
+          "electricity",
+          "điện"
+        ],
+        [
+          "boil",
+          "luộc, đun sôi"
+        ],
+        [
+          "street",
+          "con đường"
+        ],
+        [
+          "chop",
+          "thái, chặt"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "luộc, đun sôi",
+      "options": [
+        "supermarket",
+        "boil",
+        "market"
+      ],
+      "answer": "boil"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chợ",
+      "options": [
+        "street",
+        "neighbor",
+        "market"
+      ],
+      "answer": "market"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi giặt đồ vào Chủ nhật.",
+      "words": [
+        "on",
+        "laundry",
+        "I",
+        "the",
+        "do",
+        "Sunday."
+      ],
+      "answer": "I do the laundry on Sunday."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đầu tiên, đun sôi nước.",
+      "words": [
+        "the",
+        "water.",
+        "boil",
+        "First,"
+      ],
+      "answer": "First, boil the water."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi cần ít rau.",
+      "words": [
+        "vegetables.",
+        "need",
+        "I",
+        "some"
+      ],
+      "answer": "I need some vegetables."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cái đèn không hoạt động.",
+      "words": [
+        "work.",
+        "doesn't",
+        "The",
+        "light"
+      ],
+      "answer": "The light doesn't work."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi sống trên một con đường yên tĩnh.",
+      "words": [
+        "street.",
+        "live",
+        "on",
+        "I",
+        "quiet",
+        "a"
+      ],
+      "answer": "I live on a quiet street."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I do the ____ on Sunday.",
+      "options": [
+        "laundry",
+        "mop",
+        "water"
+      ],
+      "answer": "laundry"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "First, boil ____ water.",
+      "options": [
+        "the",
+        "chop",
+        "supermarket"
+      ],
+      "answer": "the"
+    }
+  ],
+  "review_from": [
+    37,
+    38,
+    39,
+    40,
+    41
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Dọn dẹp, giặt giũ; Nấu ăn: nguyên liệu, dụng cụ; Đi chợ, siêu thị; Điện nước, đồ hỏng, nhờ thợ sửa; Hàng xóm, khu phố",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 42/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Dọn dẹp, giặt giũ; Nấu ăn: nguyên liệu, dụng cụ; Đi chợ, siêu thị; Điện nước, đồ hỏng, nhờ thợ sửa; Hàng xóm, khu phố. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I do the laundry on Sunday.; First, boil the water.; I need some vegetables.; The light doesn't work.; I live on a quiet street.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Dọn dẹp, giặt giũ, Nấu ăn: nguyên liệu, dụng cụ, Đi chợ, siêu thị, Điện nước, đồ hỏng, nhờ thợ sửa, Hàng xóm, khu phố\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

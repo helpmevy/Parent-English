@@ -1,0 +1,267 @@
+{
+  "day": 58,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Mùa và việc theo thời tiết",
+  "hero": "🍂",
+  "goal": "Cuối ngày bạn có thể: nói về mùa yêu thích và việc làm theo thời tiết.",
+  "vocab": [
+    {
+      "id": "d058-v01",
+      "en": "spring",
+      "vi": "mùa xuân",
+      "pron_vi": "xờ-pring",
+      "emoji": "🌸"
+    },
+    {
+      "id": "d058-v02",
+      "en": "summer",
+      "vi": "mùa hè",
+      "pron_vi": "xăm-mơ",
+      "emoji": "🏖️"
+    },
+    {
+      "id": "d058-v03",
+      "en": "autumn",
+      "vi": "mùa thu",
+      "pron_vi": "ô-tầm",
+      "emoji": "🍂"
+    },
+    {
+      "id": "d058-v04",
+      "en": "winter",
+      "vi": "mùa đông",
+      "pron_vi": "guín-tơ",
+      "emoji": "❄️"
+    },
+    {
+      "id": "d058-v05",
+      "en": "rainy season",
+      "vi": "mùa mưa",
+      "pron_vi": "rây-ni xi-zần",
+      "emoji": "🌧️"
+    },
+    {
+      "id": "d058-v06",
+      "en": "dry season",
+      "vi": "mùa khô",
+      "pron_vi": "đrai xi-zần",
+      "emoji": "🌵"
+    },
+    {
+      "id": "d058-v07",
+      "en": "coat",
+      "vi": "áo khoác dày",
+      "pron_vi": "cốut",
+      "emoji": "🧥"
+    },
+    {
+      "id": "d058-v08",
+      "en": "stay home",
+      "vi": "ở nhà",
+      "pron_vi": "xtây hôm",
+      "emoji": "🏠"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d058-p01",
+      "en": "I like summer because it's warm.",
+      "vi": "Tôi thích mùa hè vì trời ấm.",
+      "reply_en": "Me too."
+    },
+    {
+      "id": "d058-p02",
+      "en": "In winter, I wear a coat.",
+      "vi": "Mùa đông tôi mặc áo khoác.",
+      "reply_en": "It's cold!"
+    },
+    {
+      "id": "d058-p03",
+      "en": "When it rains, I stay home.",
+      "vi": "Khi trời mưa, tôi ở nhà.",
+      "reply_en": "Same here."
+    },
+    {
+      "id": "d058-p04",
+      "en": "Which season do you like?",
+      "vi": "Bạn thích mùa nào?",
+      "reply_en": "I like autumn."
+    }
+  ],
+  "grammar_tip": {
+    "title": "When + mệnh đề",
+    "explain_vi": "When + chủ ngữ + động từ, chủ ngữ + động từ: When it rains, I stay home. Dùng để nói thói quen khi có điều kiện.",
+    "examples": [
+      "When it's hot, I drink water."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d058-v06",
+      "options": [
+        "summer",
+        "spring",
+        "dry season"
+      ],
+      "answer": "dry season"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d058-v05",
+      "options": [
+        "spring",
+        "dry season",
+        "rainy season"
+      ],
+      "answer": "rainy season"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d058-v08",
+      "options": [
+        "stay home",
+        "rainy season",
+        "autumn"
+      ],
+      "answer": "stay home"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d058-v03",
+      "options": [
+        "dry season",
+        "summer",
+        "autumn"
+      ],
+      "answer": "autumn"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "winter",
+          "mùa đông"
+        ],
+        [
+          "spring",
+          "mùa xuân"
+        ],
+        [
+          "stay home",
+          "ở nhà"
+        ],
+        [
+          "coat",
+          "áo khoác dày"
+        ],
+        [
+          "rainy season",
+          "mùa mưa"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "mùa xuân",
+      "options": [
+        "autumn",
+        "spring",
+        "stay home"
+      ],
+      "answer": "spring"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ở nhà",
+      "options": [
+        "summer",
+        "spring",
+        "stay home"
+      ],
+      "answer": "stay home"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thích mùa hè vì trời ấm.",
+      "words": [
+        "summer",
+        "it's",
+        "I",
+        "because",
+        "like",
+        "warm."
+      ],
+      "answer": "I like summer because it's warm."
+    },
+    {
+      "type": "arrange",
+      "vi": "Mùa đông tôi mặc áo khoác.",
+      "words": [
+        "a",
+        "coat.",
+        "wear",
+        "In",
+        "winter,",
+        "I"
+      ],
+      "answer": "In winter, I wear a coat."
+    },
+    {
+      "type": "arrange",
+      "vi": "Khi trời mưa, tôi ở nhà.",
+      "words": [
+        "When",
+        "I",
+        "it",
+        "stay",
+        "rains,",
+        "home."
+      ],
+      "answer": "When it rains, I stay home."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn thích mùa nào?",
+      "words": [
+        "do",
+        "like?",
+        "season",
+        "Which",
+        "you"
+      ],
+      "answer": "Which season do you like?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I like summer because it's ____.",
+      "options": [
+        "warm",
+        "winter",
+        "coat"
+      ],
+      "answer": "warm"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "In winter, I ____ a coat.",
+      "options": [
+        "wear",
+        "winter",
+        "summer"
+      ],
+      "answer": "wear"
+    }
+  ],
+  "review_from": [
+    56,
+    57
+  ],
+  "speaking": {
+    "scenario_vi": "Nói về mùa yêu thích và việc làm theo thời tiết",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 58/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nói về mùa yêu thích và việc làm theo thời tiết\nTÌNH HUỐNG: Nói về mùa yêu thích và việc làm theo thời tiết. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I like summer because it's warm.; In winter, I wear a coat.; When it rains, I stay home.; Which season do you like?; spring; summer; autumn; winter\nCỤM CŨ CẦN GÀI LẠI: It's sunny today.; What's the weather like?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

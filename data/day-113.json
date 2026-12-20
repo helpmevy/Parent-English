@@ -1,0 +1,261 @@
+{
+  "day": 113,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Xin phép",
+  "hero": "✋",
+  "goal": "Cuối ngày bạn có thể: xin phép trong nhiều tình huống.",
+  "vocab": [
+    {
+      "id": "d113-v01",
+      "en": "permission",
+      "vi": "sự cho phép",
+      "emoji": "✋"
+    },
+    {
+      "id": "d113-v02",
+      "en": "allowed",
+      "vi": "được phép",
+      "emoji": "✅"
+    },
+    {
+      "id": "d113-v03",
+      "en": "May I",
+      "vi": "tôi có thể (xin phép)",
+      "emoji": "🙋"
+    },
+    {
+      "id": "d113-v04",
+      "en": "sit here",
+      "vi": "ngồi ở đây",
+      "emoji": "🪑"
+    },
+    {
+      "id": "d113-v05",
+      "en": "open the window",
+      "vi": "mở cửa sổ",
+      "emoji": "🪟"
+    },
+    {
+      "id": "d113-v06",
+      "en": "use your phone",
+      "vi": "dùng điện thoại của bạn",
+      "emoji": "📱"
+    },
+    {
+      "id": "d113-v07",
+      "en": "smoke",
+      "vi": "hút thuốc",
+      "emoji": "🚬"
+    },
+    {
+      "id": "d113-v08",
+      "en": "leave early",
+      "vi": "về sớm",
+      "emoji": "🚪"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d113-p01",
+      "en": "May I sit here?",
+      "vi": "Tôi ngồi đây được không?",
+      "reply_en": "Sure, go ahead."
+    },
+    {
+      "id": "d113-p02",
+      "en": "Can I use your phone, please?",
+      "vi": "Tôi dùng điện thoại của bạn được không?",
+      "reply_en": "Of course."
+    },
+    {
+      "id": "d113-p03",
+      "en": "Is it OK if I open the window?",
+      "vi": "Tôi mở cửa sổ có được không?",
+      "reply_en": "Yes, it's fine."
+    },
+    {
+      "id": "d113-p04",
+      "en": "Am I allowed to take photos here?",
+      "vi": "Ở đây có được chụp ảnh không?",
+      "reply_en": "No, I'm sorry."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Xin phép",
+    "explain_vi": "May I...? Can I...? Is it OK if I...? Am I allowed to...? Mức lịch sự: May I và Is it OK if I trang trọng hơn Can I.",
+    "examples": [
+      "Is it OK if I sit here?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d113-v08",
+      "options": [
+        "leave early",
+        "allowed",
+        "smoke"
+      ],
+      "answer": "leave early"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d113-v03",
+      "options": [
+        "May I",
+        "leave early",
+        "open the window"
+      ],
+      "answer": "May I"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d113-v06",
+      "options": [
+        "use your phone",
+        "open the window",
+        "permission"
+      ],
+      "answer": "use your phone"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d113-v01",
+      "options": [
+        "smoke",
+        "May I",
+        "permission"
+      ],
+      "answer": "permission"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "smoke",
+          "hút thuốc"
+        ],
+        [
+          "May I",
+          "tôi có thể (xin phép)"
+        ],
+        [
+          "permission",
+          "sự cho phép"
+        ],
+        [
+          "open the window",
+          "mở cửa sổ"
+        ],
+        [
+          "sit here",
+          "ngồi ở đây"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "được phép",
+      "options": [
+        "permission",
+        "use your phone",
+        "allowed"
+      ],
+      "answer": "allowed"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ngồi ở đây",
+      "options": [
+        "May I",
+        "sit here",
+        "smoke"
+      ],
+      "answer": "sit here"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi ngồi đây được không?",
+      "words": [
+        "I",
+        "May",
+        "here?",
+        "sit"
+      ],
+      "answer": "May I sit here?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi dùng điện thoại của bạn được không?",
+      "words": [
+        "please?",
+        "phone,",
+        "use",
+        "Can",
+        "your",
+        "I"
+      ],
+      "answer": "Can I use your phone, please?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi mở cửa sổ có được không?",
+      "words": [
+        "OK",
+        "if",
+        "it",
+        "I",
+        "open",
+        "the",
+        "Is",
+        "window?"
+      ],
+      "answer": "Is it OK if I open the window?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Ở đây có được chụp ảnh không?",
+      "words": [
+        "to",
+        "here?",
+        "allowed",
+        "I",
+        "Am",
+        "take",
+        "photos"
+      ],
+      "answer": "Am I allowed to take photos here?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "May I ____ here?",
+      "options": [
+        "smoke",
+        "sit",
+        "allowed"
+      ],
+      "answer": "sit"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Can I use your ____, please?",
+      "options": [
+        "smoke",
+        "phone",
+        "allowed"
+      ],
+      "answer": "phone"
+    }
+  ],
+  "review_from": [
+    111,
+    112
+  ],
+  "speaking": {
+    "scenario_vi": "Xin phép trong nhiều tình huống",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 113/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Xin phép trong nhiều tình huống\nTÌNH HUỐNG: Xin phép trong nhiều tình huống. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): May I sit here?; Can I use your phone, please?; Is it OK if I open the window?; Am I allowed to take photos here?; permission; allowed; May I; sit here\nCỤM CŨ CẦN GÀI LẠI: Could you do me a favor?; Could I borrow your pen?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

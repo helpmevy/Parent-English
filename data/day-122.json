@@ -1,0 +1,258 @@
+{
+  "day": 122,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Đồng ý, không đồng ý lịch sự",
+  "hero": "🤝",
+  "goal": "Cuối ngày bạn có thể: đồng ý và bất đồng một cách lịch sự.",
+  "vocab": [
+    {
+      "id": "d122-v01",
+      "en": "I agree",
+      "vi": "tôi đồng ý",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d122-v02",
+      "en": "I totally agree",
+      "vi": "tôi hoàn toàn đồng ý",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d122-v03",
+      "en": "I see your point",
+      "vi": "tôi hiểu ý bạn",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d122-v04",
+      "en": "but",
+      "vi": "nhưng",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d122-v05",
+      "en": "on the other hand",
+      "vi": "mặt khác",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d122-v06",
+      "en": "I'm not sure about that",
+      "vi": "tôi không chắc về điều đó",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d122-v07",
+      "en": "I disagree",
+      "vi": "tôi không đồng ý",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d122-v08",
+      "en": "fair enough",
+      "vi": "có lý",
+      "emoji": "🤝"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d122-p01",
+      "en": "I totally agree with you.",
+      "vi": "Tôi hoàn toàn đồng ý với bạn.",
+      "reply_en": "Great minds think alike."
+    },
+    {
+      "id": "d122-p02",
+      "en": "I see your point, but I think differently.",
+      "vi": "Tôi hiểu ý bạn nhưng tôi nghĩ khác.",
+      "reply_en": "Why is that?"
+    },
+    {
+      "id": "d122-p03",
+      "en": "I'm not sure about that.",
+      "vi": "Tôi không chắc về điều đó.",
+      "reply_en": "Let me explain."
+    },
+    {
+      "id": "d122-p04",
+      "en": "Fair enough. Let's try your idea.",
+      "vi": "Có lý. Mình thử ý của bạn nhé.",
+      "reply_en": "Thanks."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Bất đồng lịch sự",
+    "explain_vi": "Công thức: I see your point, but... / I understand, however... Tránh nói thẳng You're wrong. Giữ giọng nhẹ và nêu lý do.",
+    "examples": [
+      "I see your point, but I'm worried."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d122-v02",
+      "options": [
+        "I totally agree",
+        "but",
+        "I see your point"
+      ],
+      "answer": "I totally agree"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d122-v01",
+      "options": [
+        "I see your point",
+        "I agree",
+        "on the other hand"
+      ],
+      "answer": "I agree"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d122-v06",
+      "options": [
+        "I agree",
+        "I see your point",
+        "I'm not sure about that"
+      ],
+      "answer": "I'm not sure about that"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d122-v03",
+      "options": [
+        "I see your point",
+        "I totally agree",
+        "but"
+      ],
+      "answer": "I see your point"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "I see your point",
+          "tôi hiểu ý bạn"
+        ],
+        [
+          "I disagree",
+          "tôi không đồng ý"
+        ],
+        [
+          "I totally agree",
+          "tôi hoàn toàn đồng ý"
+        ],
+        [
+          "on the other hand",
+          "mặt khác"
+        ],
+        [
+          "I'm not sure about that",
+          "tôi không chắc về điều đó"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tôi hiểu ý bạn",
+      "options": [
+        "I see your point",
+        "I disagree",
+        "fair enough"
+      ],
+      "answer": "I see your point"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tôi không đồng ý",
+      "options": [
+        "I agree",
+        "I disagree",
+        "on the other hand"
+      ],
+      "answer": "I disagree"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi hoàn toàn đồng ý với bạn.",
+      "words": [
+        "with",
+        "agree",
+        "I",
+        "you.",
+        "totally"
+      ],
+      "answer": "I totally agree with you."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi hiểu ý bạn nhưng tôi nghĩ khác.",
+      "words": [
+        "but",
+        "I",
+        "point,",
+        "think",
+        "your",
+        "differently.",
+        "see",
+        "I"
+      ],
+      "answer": "I see your point, but I think differently."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi không chắc về điều đó.",
+      "words": [
+        "about",
+        "not",
+        "sure",
+        "I'm",
+        "that."
+      ],
+      "answer": "I'm not sure about that."
+    },
+    {
+      "type": "arrange",
+      "vi": "Có lý. Mình thử ý của bạn nhé.",
+      "words": [
+        "Fair",
+        "your",
+        "enough.",
+        "idea.",
+        "Let's",
+        "try"
+      ],
+      "answer": "Fair enough. Let's try your idea."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I totally ____ with you.",
+      "options": [
+        "but",
+        "agree"
+      ],
+      "answer": "agree"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I see your point, but I ____ differently.",
+      "options": [
+        "think",
+        "but"
+      ],
+      "answer": "think"
+    }
+  ],
+  "review_from": [
+    119,
+    121
+  ],
+  "speaking": {
+    "scenario_vi": "Đồng ý và bất đồng một cách lịch sự",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 122/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Đồng ý và bất đồng một cách lịch sự\nTÌNH HUỐNG: Đồng ý và bất đồng một cách lịch sự. Bạn đóng vai đồng nghiệp; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I totally agree with you.; I see your point, but I think differently.; I'm not sure about that.; Fair enough. Let's try your idea.; I agree; I totally agree; I see your point; but\nCỤM CŨ CẦN GÀI LẠI: In my opinion, it's a good idea.; I think that learning English is important.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

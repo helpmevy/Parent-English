@@ -1,0 +1,254 @@
+{
+  "day": 99,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Ăn uống khi du lịch",
+  "hero": "🥘",
+  "goal": "Cuối ngày bạn có thể: gọi món và hỏi gợi ý khi đi du lịch.",
+  "vocab": [
+    {
+      "id": "d099-v01",
+      "en": "local food",
+      "vi": "món địa phương",
+      "emoji": "🍲"
+    },
+    {
+      "id": "d099-v02",
+      "en": "specialty",
+      "vi": "món đặc sản",
+      "emoji": "⭐"
+    },
+    {
+      "id": "d099-v03",
+      "en": "recommend",
+      "vi": "gợi ý",
+      "emoji": "👍"
+    },
+    {
+      "id": "d099-v04",
+      "en": "street food",
+      "vi": "đồ ăn đường phố",
+      "emoji": "🍢"
+    },
+    {
+      "id": "d099-v05",
+      "en": "vegetarian",
+      "vi": "chay",
+      "emoji": "🥬"
+    },
+    {
+      "id": "d099-v06",
+      "en": "mild",
+      "vi": "nhẹ (không cay)",
+      "emoji": "🙂"
+    },
+    {
+      "id": "d099-v07",
+      "en": "share",
+      "vi": "ăn chung",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d099-v08",
+      "en": "bill",
+      "vi": "hóa đơn",
+      "emoji": "🧾"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d099-p01",
+      "en": "What is the local specialty?",
+      "vi": "Món đặc sản của vùng này là gì?",
+      "reply_en": "Try the grilled fish."
+    },
+    {
+      "id": "d099-p02",
+      "en": "What do you recommend?",
+      "vi": "Bạn gợi ý món nào?",
+      "reply_en": "The noodle soup is popular."
+    },
+    {
+      "id": "d099-p03",
+      "en": "Is it very spicy?",
+      "vi": "Món này có cay không?",
+      "reply_en": "Not too spicy."
+    },
+    {
+      "id": "d099-p04",
+      "en": "Can we share this dish?",
+      "vi": "Chúng tôi ăn chung món này được không?",
+      "reply_en": "Of course."
+    }
+  ],
+  "grammar_tip": {
+    "title": "What do you recommend?",
+    "explain_vi": "Hỏi gợi ý: What do you recommend? What's popular here? What's your favorite? Dùng ở nhà hàng, cửa hàng, quán cà phê.",
+    "examples": [
+      "What's popular here?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d099-v05",
+      "options": [
+        "street food",
+        "vegetarian",
+        "mild"
+      ],
+      "answer": "vegetarian"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d099-v06",
+      "options": [
+        "mild",
+        "share",
+        "bill"
+      ],
+      "answer": "mild"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d099-v04",
+      "options": [
+        "street food",
+        "mild",
+        "recommend"
+      ],
+      "answer": "street food"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d099-v01",
+      "options": [
+        "local food",
+        "mild",
+        "specialty"
+      ],
+      "answer": "local food"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "street food",
+          "đồ ăn đường phố"
+        ],
+        [
+          "vegetarian",
+          "chay"
+        ],
+        [
+          "recommend",
+          "gợi ý"
+        ],
+        [
+          "local food",
+          "món địa phương"
+        ],
+        [
+          "bill",
+          "hóa đơn"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "gợi ý",
+      "options": [
+        "recommend",
+        "bill",
+        "vegetarian"
+      ],
+      "answer": "recommend"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "món đặc sản",
+      "options": [
+        "recommend",
+        "share",
+        "specialty"
+      ],
+      "answer": "specialty"
+    },
+    {
+      "type": "arrange",
+      "vi": "Món đặc sản của vùng này là gì?",
+      "words": [
+        "is",
+        "local",
+        "the",
+        "What",
+        "specialty?"
+      ],
+      "answer": "What is the local specialty?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn gợi ý món nào?",
+      "words": [
+        "What",
+        "recommend?",
+        "do",
+        "you"
+      ],
+      "answer": "What do you recommend?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Món này có cay không?",
+      "words": [
+        "it",
+        "very",
+        "spicy?",
+        "Is"
+      ],
+      "answer": "Is it very spicy?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng tôi ăn chung món này được không?",
+      "words": [
+        "Can",
+        "this",
+        "dish?",
+        "we",
+        "share"
+      ],
+      "answer": "Can we share this dish?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What is the local ____?",
+      "options": [
+        "mild",
+        "bill",
+        "specialty"
+      ],
+      "answer": "specialty"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What do ____ recommend?",
+      "options": [
+        "you",
+        "specialty",
+        "bill"
+      ],
+      "answer": "you"
+    }
+  ],
+  "review_from": [
+    97,
+    98
+  ],
+  "speaking": {
+    "scenario_vi": "Gọi món và hỏi gợi ý khi đi du lịch",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 99/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Gọi món và hỏi gợi ý khi đi du lịch\nTÌNH HUỐNG: Gọi món và hỏi gợi ý khi đi du lịch. Bạn đóng vai nhân viên nhà hàng địa phương; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What is the local specialty?; What do you recommend?; Is it very spicy?; Can we share this dish?; local food; specialty; recommend; street food\nCỤM CŨ CẦN GÀI LẠI: I have a reservation under Linh.; The air conditioner doesn't work.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

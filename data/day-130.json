@@ -1,0 +1,265 @@
+{
+  "day": 130,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Kể kinh nghiệm làm việc",
+  "hero": "💼",
+  "goal": "Cuối ngày bạn có thể: kể về kinh nghiệm công việc.",
+  "vocab": [
+    {
+      "id": "d130-v01",
+      "en": "experience",
+      "vi": "kinh nghiệm",
+      "emoji": "💼"
+    },
+    {
+      "id": "d130-v02",
+      "en": "I have worked as",
+      "vi": "tôi đã làm với vai trò",
+      "emoji": "💼"
+    },
+    {
+      "id": "d130-v03",
+      "en": "responsible for",
+      "vi": "chịu trách nhiệm về",
+      "emoji": "💼"
+    },
+    {
+      "id": "d130-v04",
+      "en": "manage",
+      "vi": "quản lý",
+      "emoji": "💼"
+    },
+    {
+      "id": "d130-v05",
+      "en": "team",
+      "vi": "nhóm",
+      "emoji": "💼"
+    },
+    {
+      "id": "d130-v06",
+      "en": "project",
+      "vi": "dự án",
+      "emoji": "💼"
+    },
+    {
+      "id": "d130-v07",
+      "en": "skill",
+      "vi": "kỹ năng",
+      "emoji": "💼"
+    },
+    {
+      "id": "d130-v08",
+      "en": "I learned",
+      "vi": "tôi đã học được",
+      "emoji": "💼"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d130-p01",
+      "en": "I have worked as a driver for ten years.",
+      "vi": "Tôi đã làm tài xế mười năm.",
+      "reply_en": "That's a lot of experience."
+    },
+    {
+      "id": "d130-p02",
+      "en": "I was responsible for the delivery team.",
+      "vi": "Tôi chịu trách nhiệm về đội giao hàng.",
+      "reply_en": "Interesting."
+    },
+    {
+      "id": "d130-p03",
+      "en": "I learned how to manage my time.",
+      "vi": "Tôi học được cách quản lý thời gian.",
+      "reply_en": "That's useful."
+    },
+    {
+      "id": "d130-p04",
+      "en": "I enjoy working in a team.",
+      "vi": "Tôi thích làm việc nhóm.",
+      "reply_en": "Good."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Kể kinh nghiệm",
+    "explain_vi": "Dùng present perfect cho tổng quan (I have worked...), quá khứ đơn cho việc cụ thể (I managed a project in 2022). Thêm kết quả: As a result, ...",
+    "examples": [
+      "I have worked here for 3 years."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d130-v06",
+      "options": [
+        "team",
+        "project",
+        "skill"
+      ],
+      "answer": "project"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d130-v07",
+      "options": [
+        "skill",
+        "I learned",
+        "I have worked as"
+      ],
+      "answer": "skill"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d130-v08",
+      "options": [
+        "I learned",
+        "skill",
+        "responsible for"
+      ],
+      "answer": "I learned"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d130-v04",
+      "options": [
+        "I have worked as",
+        "manage",
+        "responsible for"
+      ],
+      "answer": "manage"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "responsible for",
+          "chịu trách nhiệm về"
+        ],
+        [
+          "team",
+          "nhóm"
+        ],
+        [
+          "manage",
+          "quản lý"
+        ],
+        [
+          "I learned",
+          "tôi đã học được"
+        ],
+        [
+          "skill",
+          "kỹ năng"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chịu trách nhiệm về",
+      "options": [
+        "responsible for",
+        "I learned",
+        "skill"
+      ],
+      "answer": "responsible for"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "dự án",
+      "options": [
+        "I have worked as",
+        "team",
+        "project"
+      ],
+      "answer": "project"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi đã làm tài xế mười năm.",
+      "words": [
+        "years.",
+        "a",
+        "driver",
+        "worked",
+        "have",
+        "I",
+        "ten",
+        "as",
+        "for"
+      ],
+      "answer": "I have worked as a driver for ten years."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi chịu trách nhiệm về đội giao hàng.",
+      "words": [
+        "for",
+        "I",
+        "responsible",
+        "delivery",
+        "team.",
+        "the",
+        "was"
+      ],
+      "answer": "I was responsible for the delivery team."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi học được cách quản lý thời gian.",
+      "words": [
+        "to",
+        "I",
+        "time.",
+        "my",
+        "how",
+        "manage",
+        "learned"
+      ],
+      "answer": "I learned how to manage my time."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thích làm việc nhóm.",
+      "words": [
+        "enjoy",
+        "team.",
+        "I",
+        "in",
+        "working",
+        "a"
+      ],
+      "answer": "I enjoy working in a team."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I have worked as a ____ for ten years.",
+      "options": [
+        "team",
+        "driver",
+        "skill"
+      ],
+      "answer": "driver"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I ____ responsible for the delivery team.",
+      "options": [
+        "was",
+        "project",
+        "manage"
+      ],
+      "answer": "was"
+    }
+  ],
+  "review_from": [
+    128,
+    129
+  ],
+  "speaking": {
+    "scenario_vi": "Kể về kinh nghiệm công việc",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 130/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Kể về kinh nghiệm công việc\nTÌNH HUỐNG: Kể về kinh nghiệm công việc. Bạn đóng vai người phỏng vấn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I have worked as a driver for ten years.; I was responsible for the delivery team.; I learned how to manage my time.; I enjoy working in a team.; experience; I have worked as; responsible for; manage\nCỤM CŨ CẦN GÀI LẠI: It was my first time on a plane.; At first, I was scared, but later I enjoyed it.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

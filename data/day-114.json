@@ -1,0 +1,283 @@
+{
+  "day": 114,
+  "month": 4,
+  "type": "review",
+  "level": "A2+",
+  "title": "Ôn tập ngày 109-113",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d109-v01",
+      "en": "introduce",
+      "vi": "giới thiệu",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d109-v02",
+      "en": "small talk",
+      "vi": "chuyện xã giao",
+      "emoji": "💬"
+    },
+    {
+      "id": "d110-v01",
+      "en": "how's it going",
+      "vi": "dạo này thế nào",
+      "emoji": "👋"
+    },
+    {
+      "id": "d110-v02",
+      "en": "doing well",
+      "vi": "khỏe, ổn",
+      "emoji": "😊"
+    },
+    {
+      "id": "d111-v01",
+      "en": "birthday",
+      "vi": "sinh nhật",
+      "emoji": "🎂"
+    },
+    {
+      "id": "d111-v02",
+      "en": "wedding",
+      "vi": "đám cưới",
+      "emoji": "💒"
+    },
+    {
+      "id": "d112-v01",
+      "en": "favor",
+      "vi": "việc nhờ giúp",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d112-v02",
+      "en": "help",
+      "vi": "giúp",
+      "emoji": "🆘"
+    },
+    {
+      "id": "d113-v01",
+      "en": "permission",
+      "vi": "sự cho phép",
+      "emoji": "✋"
+    },
+    {
+      "id": "d113-v02",
+      "en": "allowed",
+      "vi": "được phép",
+      "emoji": "✅"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d109-p01",
+      "en": "Nice to meet you. I'm Linh.",
+      "vi": "Rất vui được gặp bạn. Tôi là Linh.",
+      "reply_en": "Nice to meet you, too."
+    },
+    {
+      "id": "d110-p01",
+      "en": "How's it going?",
+      "vi": "Dạo này thế nào?",
+      "reply_en": "Pretty good, thanks."
+    },
+    {
+      "id": "d111-p01",
+      "en": "Happy birthday!",
+      "vi": "Chúc mừng sinh nhật!",
+      "reply_en": "Thank you!"
+    },
+    {
+      "id": "d112-p01",
+      "en": "Could you do me a favor?",
+      "vi": "Bạn giúp tôi một việc được không?",
+      "reply_en": "Sure, what is it?"
+    },
+    {
+      "id": "d113-p01",
+      "en": "May I sit here?",
+      "vi": "Tôi ngồi đây được không?",
+      "reply_en": "Sure, go ahead."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d113-v02",
+      "options": [
+        "small talk",
+        "birthday",
+        "allowed"
+      ],
+      "answer": "allowed"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d109-v02",
+      "options": [
+        "help",
+        "small talk",
+        "doing well"
+      ],
+      "answer": "small talk"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d110-v01",
+      "options": [
+        "allowed",
+        "introduce",
+        "how's it going"
+      ],
+      "answer": "how's it going"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d109-v01",
+      "options": [
+        "introduce",
+        "wedding",
+        "doing well"
+      ],
+      "answer": "introduce"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "wedding",
+          "đám cưới"
+        ],
+        [
+          "help",
+          "giúp"
+        ],
+        [
+          "permission",
+          "sự cho phép"
+        ],
+        [
+          "birthday",
+          "sinh nhật"
+        ],
+        [
+          "favor",
+          "việc nhờ giúp"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "sinh nhật",
+      "options": [
+        "help",
+        "birthday",
+        "allowed"
+      ],
+      "answer": "birthday"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chuyện xã giao",
+      "options": [
+        "small talk",
+        "allowed",
+        "permission"
+      ],
+      "answer": "small talk"
+    },
+    {
+      "type": "arrange",
+      "vi": "Rất vui được gặp bạn. Tôi là Linh.",
+      "words": [
+        "you.",
+        "meet",
+        "I'm",
+        "Nice",
+        "Linh.",
+        "to"
+      ],
+      "answer": "Nice to meet you. I'm Linh."
+    },
+    {
+      "type": "arrange",
+      "vi": "Dạo này thế nào?",
+      "words": [
+        "going?",
+        "it",
+        "How's"
+      ],
+      "answer": "How's it going?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúc mừng sinh nhật!",
+      "words": [
+        "birthday!",
+        "Happy"
+      ],
+      "answer": "Happy birthday!"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn giúp tôi một việc được không?",
+      "words": [
+        "favor?",
+        "Could",
+        "you",
+        "me",
+        "do",
+        "a"
+      ],
+      "answer": "Could you do me a favor?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi ngồi đây được không?",
+      "words": [
+        "here?",
+        "sit",
+        "I",
+        "May"
+      ],
+      "answer": "May I sit here?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Nice to ____ you. I'm Linh.",
+      "options": [
+        "introduce",
+        "meet",
+        "wedding"
+      ],
+      "answer": "meet"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How's it ____?",
+      "options": [
+        "introduce",
+        "going",
+        "wedding"
+      ],
+      "answer": "going"
+    }
+  ],
+  "review_from": [
+    109,
+    110,
+    111,
+    112,
+    113
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Làm quen, small talk; Hỏi thăm, khen ngợi; Tiệc tùng, chúc mừng; Nhờ vả và cảm ơn; Xin phép",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 114/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Làm quen, small talk; Hỏi thăm, khen ngợi; Tiệc tùng, chúc mừng; Nhờ vả và cảm ơn; Xin phép. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Nice to meet you. I'm Linh.; How's it going?; Happy birthday!; Could you do me a favor?; May I sit here?\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Làm quen, small talk, Hỏi thăm, khen ngợi, Tiệc tùng, chúc mừng, Nhờ vả và cảm ơn, Xin phép\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

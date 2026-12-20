@@ -1,0 +1,261 @@
+{
+  "day": 131,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Kể về phim, sách, chương trình",
+  "hero": "🎬",
+  "goal": "Cuối ngày bạn có thể: tóm tắt phim, sách và nêu cảm nhận.",
+  "vocab": [
+    {
+      "id": "d131-v01",
+      "en": "it's about",
+      "vi": "nó nói về",
+      "emoji": "🎬"
+    },
+    {
+      "id": "d131-v02",
+      "en": "the main character",
+      "vi": "nhân vật chính",
+      "emoji": "🎬"
+    },
+    {
+      "id": "d131-v03",
+      "en": "the story",
+      "vi": "câu chuyện",
+      "emoji": "🎬"
+    },
+    {
+      "id": "d131-v04",
+      "en": "the ending",
+      "vi": "cái kết",
+      "emoji": "🎬"
+    },
+    {
+      "id": "d131-v05",
+      "en": "I recommend",
+      "vi": "tôi giới thiệu",
+      "emoji": "🎬"
+    },
+    {
+      "id": "d131-v06",
+      "en": "boring",
+      "vi": "nhàm chán",
+      "emoji": "🎬"
+    },
+    {
+      "id": "d131-v07",
+      "en": "exciting",
+      "vi": "hấp dẫn",
+      "emoji": "🎬"
+    },
+    {
+      "id": "d131-v08",
+      "en": "touching",
+      "vi": "cảm động",
+      "emoji": "🎬"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d131-p01",
+      "en": "It's about a family in the countryside.",
+      "vi": "Phim nói về một gia đình ở nông thôn.",
+      "reply_en": "Sounds nice."
+    },
+    {
+      "id": "d131-p02",
+      "en": "The main character is a kind woman.",
+      "vi": "Nhân vật chính là một người phụ nữ tốt bụng.",
+      "reply_en": "Who plays her?"
+    },
+    {
+      "id": "d131-p03",
+      "en": "I really liked the ending.",
+      "vi": "Tôi rất thích cái kết.",
+      "reply_en": "Did it make you cry?"
+    },
+    {
+      "id": "d131-p04",
+      "en": "I recommend this book to everyone.",
+      "vi": "Tôi giới thiệu cuốn sách này cho mọi người.",
+      "reply_en": "I'll read it."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Tóm tắt ngắn",
+    "explain_vi": "It's about + chủ đề. Giới thiệu nhân vật, 1-2 sự kiện chính, nêu cảm nhận (I found it + tính từ). Đừng tiết lộ cái kết nếu muốn giữ bất ngờ.",
+    "examples": [
+      "It's about a boy who..."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d131-v07",
+      "options": [
+        "boring",
+        "exciting",
+        "it's about"
+      ],
+      "answer": "exciting"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d131-v02",
+      "options": [
+        "the main character",
+        "I recommend",
+        "the ending"
+      ],
+      "answer": "the main character"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d131-v01",
+      "options": [
+        "touching",
+        "it's about",
+        "the main character"
+      ],
+      "answer": "it's about"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d131-v08",
+      "options": [
+        "touching",
+        "the ending",
+        "the story"
+      ],
+      "answer": "touching"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "the ending",
+          "cái kết"
+        ],
+        [
+          "boring",
+          "nhàm chán"
+        ],
+        [
+          "the story",
+          "câu chuyện"
+        ],
+        [
+          "exciting",
+          "hấp dẫn"
+        ],
+        [
+          "touching",
+          "cảm động"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tôi giới thiệu",
+      "options": [
+        "I recommend",
+        "boring",
+        "it's about"
+      ],
+      "answer": "I recommend"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "nhàm chán",
+      "options": [
+        "boring",
+        "it's about",
+        "the main character"
+      ],
+      "answer": "boring"
+    },
+    {
+      "type": "arrange",
+      "vi": "Phim nói về một gia đình ở nông thôn.",
+      "words": [
+        "the",
+        "a",
+        "It's",
+        "in",
+        "countryside.",
+        "about",
+        "family"
+      ],
+      "answer": "It's about a family in the countryside."
+    },
+    {
+      "type": "arrange",
+      "vi": "Nhân vật chính là một người phụ nữ tốt bụng.",
+      "words": [
+        "woman.",
+        "kind",
+        "The",
+        "character",
+        "main",
+        "a",
+        "is"
+      ],
+      "answer": "The main character is a kind woman."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi rất thích cái kết.",
+      "words": [
+        "liked",
+        "ending.",
+        "really",
+        "the",
+        "I"
+      ],
+      "answer": "I really liked the ending."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi giới thiệu cuốn sách này cho mọi người.",
+      "words": [
+        "to",
+        "I",
+        "this",
+        "everyone.",
+        "recommend",
+        "book"
+      ],
+      "answer": "I recommend this book to everyone."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "It's about a family in ____ countryside.",
+      "options": [
+        "boring",
+        "the",
+        "touching"
+      ],
+      "answer": "the"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "The main character is a ____ woman.",
+      "options": [
+        "exciting",
+        "kind",
+        "boring"
+      ],
+      "answer": "kind"
+    }
+  ],
+  "review_from": [
+    129,
+    130
+  ],
+  "speaking": {
+    "scenario_vi": "Tóm tắt phim, sách và nêu cảm nhận",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 131/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Tóm tắt phim, sách và nêu cảm nhận\nTÌNH HUỐNG: Tóm tắt phim, sách và nêu cảm nhận. Bạn đóng vai một người bạn thích phim; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): It's about a family in the countryside.; The main character is a kind woman.; I really liked the ending.; I recommend this book to everyone.; it's about; the main character; the story; the ending\nCỤM CŨ CẦN GÀI LẠI: I have worked as a driver for ten years.; I was responsible for the delivery team.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

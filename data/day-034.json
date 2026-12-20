@@ -1,0 +1,269 @@
+{
+  "day": 34,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Đi làm, đi học, phương tiện",
+  "hero": "🛵",
+  "goal": "Cuối ngày bạn có thể: hỏi và nói cách đi lại hằng ngày.",
+  "vocab": [
+    {
+      "id": "d034-v01",
+      "en": "bus",
+      "vi": "xe buýt",
+      "pron_vi": "bắs",
+      "emoji": "🚌"
+    },
+    {
+      "id": "d034-v02",
+      "en": "motorbike",
+      "vi": "xe máy",
+      "pron_vi": "mô-tơ-baik",
+      "emoji": "🛵"
+    },
+    {
+      "id": "d034-v03",
+      "en": "car",
+      "vi": "ô tô",
+      "pron_vi": "ca",
+      "emoji": "🚗"
+    },
+    {
+      "id": "d034-v04",
+      "en": "bicycle",
+      "vi": "xe đạp",
+      "pron_vi": "bai-xi-cồ",
+      "emoji": "🚲"
+    },
+    {
+      "id": "d034-v05",
+      "en": "on foot",
+      "vi": "đi bộ",
+      "pron_vi": "ôn phút",
+      "emoji": "🚶"
+    },
+    {
+      "id": "d034-v06",
+      "en": "traffic",
+      "vi": "giao thông, kẹt xe",
+      "pron_vi": "tra-phíc",
+      "emoji": "🚦"
+    },
+    {
+      "id": "d034-v07",
+      "en": "ride",
+      "vi": "đi (xe máy, xe đạp)",
+      "pron_vi": "rai-đ",
+      "emoji": "🏍️"
+    },
+    {
+      "id": "d034-v08",
+      "en": "take",
+      "vi": "mất (thời gian), đi (xe)",
+      "pron_vi": "têik",
+      "emoji": "⏱️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d034-p01",
+      "en": "How do you go to work?",
+      "vi": "Bạn đi làm bằng gì?",
+      "reply_en": "I go by motorbike."
+    },
+    {
+      "id": "d034-p02",
+      "en": "It takes thirty minutes.",
+      "vi": "Mất ba mươi phút.",
+      "reply_en": "That's not far."
+    },
+    {
+      "id": "d034-p03",
+      "en": "I go to school on foot.",
+      "vi": "Tôi đi học bằng chân.",
+      "reply_en": "Good exercise."
+    },
+    {
+      "id": "d034-p04",
+      "en": "The traffic is bad in the morning.",
+      "vi": "Buổi sáng kẹt xe lắm.",
+      "reply_en": "I know."
+    }
+  ],
+  "grammar_tip": {
+    "title": "by + phương tiện",
+    "explain_vi": "Dùng by + phương tiện: by bus, by car, by bike (không có a/the). Đi bộ nói on foot.",
+    "examples": [
+      "by bus",
+      "by motorbike",
+      "on foot"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d034-v04",
+      "options": [
+        "bicycle",
+        "take",
+        "bus"
+      ],
+      "answer": "bicycle"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d034-v01",
+      "options": [
+        "bus",
+        "on foot",
+        "traffic"
+      ],
+      "answer": "bus"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d034-v08",
+      "options": [
+        "take",
+        "car",
+        "bicycle"
+      ],
+      "answer": "take"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d034-v06",
+      "options": [
+        "motorbike",
+        "traffic",
+        "car"
+      ],
+      "answer": "traffic"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "ride",
+          "đi (xe máy, xe đạp)"
+        ],
+        [
+          "take",
+          "mất (thời gian), đi (xe)"
+        ],
+        [
+          "traffic",
+          "giao thông, kẹt xe"
+        ],
+        [
+          "bicycle",
+          "xe đạp"
+        ],
+        [
+          "car",
+          "ô tô"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đi bộ",
+      "options": [
+        "bicycle",
+        "bus",
+        "on foot"
+      ],
+      "answer": "on foot"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "giao thông, kẹt xe",
+      "options": [
+        "traffic",
+        "take",
+        "motorbike"
+      ],
+      "answer": "traffic"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn đi làm bằng gì?",
+      "words": [
+        "you",
+        "do",
+        "work?",
+        "go",
+        "to",
+        "How"
+      ],
+      "answer": "How do you go to work?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Mất ba mươi phút.",
+      "words": [
+        "takes",
+        "thirty",
+        "It",
+        "minutes."
+      ],
+      "answer": "It takes thirty minutes."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi đi học bằng chân.",
+      "words": [
+        "on",
+        "school",
+        "foot.",
+        "go",
+        "I",
+        "to"
+      ],
+      "answer": "I go to school on foot."
+    },
+    {
+      "type": "arrange",
+      "vi": "Buổi sáng kẹt xe lắm.",
+      "words": [
+        "the",
+        "traffic",
+        "in",
+        "is",
+        "morning.",
+        "bad",
+        "The"
+      ],
+      "answer": "The traffic is bad in the morning."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How do ____ go to work?",
+      "options": [
+        "bus",
+        "traffic",
+        "you"
+      ],
+      "answer": "you"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "It takes thirty ____.",
+      "options": [
+        "car",
+        "minutes",
+        "ride"
+      ],
+      "answer": "minutes"
+    }
+  ],
+  "review_from": [
+    32,
+    33
+  ],
+  "speaking": {
+    "scenario_vi": "Hỏi và nói cách đi lại hằng ngày",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 34/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Hỏi và nói cách đi lại hằng ngày\nTÌNH HUỐNG: Hỏi và nói cách đi lại hằng ngày. Bạn đóng vai đồng nghiệp; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How do you go to work?; It takes thirty minutes.; I go to school on foot.; The traffic is bad in the morning.; bus; motorbike; car; bicycle\nCỤM CŨ CẦN GÀI LẠI: What time do you have lunch?; My mother cooks dinner.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

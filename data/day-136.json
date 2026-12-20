@@ -1,0 +1,265 @@
+{
+  "day": 136,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Kế hoạch nghề nghiệp",
+  "hero": "🚀",
+  "goal": "Cuối ngày bạn có thể: nói về mục tiêu nghề nghiệp.",
+  "vocab": [
+    {
+      "id": "d136-v01",
+      "en": "goal",
+      "vi": "mục tiêu",
+      "emoji": "🚀"
+    },
+    {
+      "id": "d136-v02",
+      "en": "career",
+      "vi": "sự nghiệp",
+      "emoji": "🚀"
+    },
+    {
+      "id": "d136-v03",
+      "en": "improve",
+      "vi": "cải thiện",
+      "emoji": "🚀"
+    },
+    {
+      "id": "d136-v04",
+      "en": "promotion",
+      "vi": "thăng chức",
+      "emoji": "🚀"
+    },
+    {
+      "id": "d136-v05",
+      "en": "I'm planning to",
+      "vi": "tôi đang dự định",
+      "emoji": "🚀"
+    },
+    {
+      "id": "d136-v06",
+      "en": "in five years",
+      "vi": "trong năm năm nữa",
+      "emoji": "🚀"
+    },
+    {
+      "id": "d136-v07",
+      "en": "hope to",
+      "vi": "hy vọng sẽ",
+      "emoji": "🚀"
+    },
+    {
+      "id": "d136-v08",
+      "en": "open my own business",
+      "vi": "mở doanh nghiệp riêng",
+      "emoji": "🚀"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d136-p01",
+      "en": "What are your goals for the future?",
+      "vi": "Mục tiêu tương lai của bạn là gì?",
+      "reply_en": "I want to improve my English."
+    },
+    {
+      "id": "d136-p02",
+      "en": "I'm planning to change jobs.",
+      "vi": "Tôi đang dự định đổi việc.",
+      "reply_en": "Really?"
+    },
+    {
+      "id": "d136-p03",
+      "en": "In five years, I hope to open my own shop.",
+      "vi": "Năm năm nữa tôi hy vọng mở cửa hàng riêng.",
+      "reply_en": "That's a good goal."
+    },
+    {
+      "id": "d136-p04",
+      "en": "I'm working hard to get a promotion.",
+      "vi": "Tôi đang cố gắng để được thăng chức.",
+      "reply_en": "Good luck."
+    }
+  ],
+  "grammar_tip": {
+    "title": "hope to / plan to / want to",
+    "explain_vi": "Các động từ + to + V: hope to, plan to, want to, would like to. Dùng để nói dự định: I hope to travel next year.",
+    "examples": [
+      "I plan to learn more."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d136-v05",
+      "options": [
+        "goal",
+        "I'm planning to",
+        "improve"
+      ],
+      "answer": "I'm planning to"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d136-v08",
+      "options": [
+        "open my own business",
+        "career",
+        "hope to"
+      ],
+      "answer": "open my own business"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d136-v06",
+      "options": [
+        "in five years",
+        "open my own business",
+        "I'm planning to"
+      ],
+      "answer": "in five years"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d136-v07",
+      "options": [
+        "in five years",
+        "promotion",
+        "hope to"
+      ],
+      "answer": "hope to"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "improve",
+          "cải thiện"
+        ],
+        [
+          "in five years",
+          "trong năm năm nữa"
+        ],
+        [
+          "goal",
+          "mục tiêu"
+        ],
+        [
+          "hope to",
+          "hy vọng sẽ"
+        ],
+        [
+          "open my own business",
+          "mở doanh nghiệp riêng"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "hy vọng sẽ",
+      "options": [
+        "promotion",
+        "improve",
+        "hope to"
+      ],
+      "answer": "hope to"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "cải thiện",
+      "options": [
+        "improve",
+        "goal",
+        "I'm planning to"
+      ],
+      "answer": "improve"
+    },
+    {
+      "type": "arrange",
+      "vi": "Mục tiêu tương lai của bạn là gì?",
+      "words": [
+        "the",
+        "goals",
+        "What",
+        "for",
+        "are",
+        "future?",
+        "your"
+      ],
+      "answer": "What are your goals for the future?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi đang dự định đổi việc.",
+      "words": [
+        "I'm",
+        "jobs.",
+        "to",
+        "change",
+        "planning"
+      ],
+      "answer": "I'm planning to change jobs."
+    },
+    {
+      "type": "arrange",
+      "vi": "Năm năm nữa tôi hy vọng mở cửa hàng riêng.",
+      "words": [
+        "hope",
+        "five",
+        "to",
+        "shop.",
+        "years,",
+        "open",
+        "own",
+        "my",
+        "In",
+        "I"
+      ],
+      "answer": "In five years, I hope to open my own shop."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi đang cố gắng để được thăng chức.",
+      "words": [
+        "working",
+        "get",
+        "promotion.",
+        "I'm",
+        "to",
+        "a",
+        "hard"
+      ],
+      "answer": "I'm working hard to get a promotion."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What are your ____ for the future?",
+      "options": [
+        "goals",
+        "career",
+        "goal"
+      ],
+      "answer": "goals"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'm planning to change ____.",
+      "options": [
+        "improve",
+        "promotion",
+        "jobs"
+      ],
+      "answer": "jobs"
+    }
+  ],
+  "review_from": [
+    134,
+    135
+  ],
+  "speaking": {
+    "scenario_vi": "Nói về mục tiêu nghề nghiệp",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 136/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nói về mục tiêu nghề nghiệp\nTÌNH HUỐNG: Nói về mục tiêu nghề nghiệp. Bạn đóng vai một người bạn hỏi tương lai; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What are your goals for the future?; I'm planning to change jobs.; In five years, I hope to open my own shop.; I'm working hard to get a promotion.; goal; career; improve; promotion\nCỤM CŨ CẦN GÀI LẠI: Tell me about yourself.; Why do you want this job?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

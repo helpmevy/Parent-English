@@ -1,0 +1,297 @@
+{
+  "day": 48,
+  "month": 2,
+  "type": "review",
+  "level": "A1+",
+  "title": "Ôn tập ngày 43-47",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d043-v01",
+      "en": "feed",
+      "vi": "cho ăn",
+      "pron_vi": "phíd",
+      "emoji": "🍼"
+    },
+    {
+      "id": "d043-v02",
+      "en": "bathe",
+      "vi": "tắm cho",
+      "pron_vi": "bây-đ",
+      "emoji": "🛁"
+    },
+    {
+      "id": "d044-v01",
+      "en": "school",
+      "vi": "trường học",
+      "pron_vi": "xcun",
+      "emoji": "🏫"
+    },
+    {
+      "id": "d044-v02",
+      "en": "class",
+      "vi": "lớp học",
+      "pron_vi": "clát-x",
+      "emoji": "🧑‍🏫"
+    },
+    {
+      "id": "d045-v01",
+      "en": "toy",
+      "vi": "đồ chơi",
+      "pron_vi": "toi",
+      "emoji": "🧸"
+    },
+    {
+      "id": "d045-v02",
+      "en": "ball",
+      "vi": "quả bóng",
+      "pron_vi": "bôl",
+      "emoji": "⚽"
+    },
+    {
+      "id": "d046-v01",
+      "en": "rule",
+      "vi": "quy tắc",
+      "pron_vi": "ru-ồ",
+      "emoji": "📏"
+    },
+    {
+      "id": "d046-v02",
+      "en": "must",
+      "vi": "phải",
+      "pron_vi": "mắx-t",
+      "emoji": "❗"
+    },
+    {
+      "id": "d047-v01",
+      "en": "fever",
+      "vi": "sốt",
+      "pron_vi": "phi-vơ",
+      "emoji": "🤒"
+    },
+    {
+      "id": "d047-v02",
+      "en": "cough",
+      "vi": "ho",
+      "pron_vi": "cóf",
+      "emoji": "😷"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d043-p01",
+      "en": "I feed the baby at seven.",
+      "vi": "Tôi cho em bé ăn lúc bảy giờ.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d044-p01",
+      "en": "What subject do you like?",
+      "vi": "Con thích môn nào?",
+      "reply_en": "I like math."
+    },
+    {
+      "id": "d045-p01",
+      "en": "Can you ride a bike?",
+      "vi": "Bạn đi xe đạp được không?",
+      "reply_en": "Yes, I can."
+    },
+    {
+      "id": "d046-p01",
+      "en": "You must wash your hands.",
+      "vi": "Con phải rửa tay.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d047-p01",
+      "en": "He has a fever.",
+      "vi": "Cháu bị sốt.",
+      "reply_en": "Since when?"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d043-v01",
+      "options": [
+        "feed",
+        "fever",
+        "rule"
+      ],
+      "answer": "feed"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d044-v02",
+      "options": [
+        "cough",
+        "rule",
+        "class"
+      ],
+      "answer": "class"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d046-v02",
+      "options": [
+        "ball",
+        "toy",
+        "must"
+      ],
+      "answer": "must"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d043-v02",
+      "options": [
+        "bathe",
+        "feed",
+        "toy"
+      ],
+      "answer": "bathe"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "rule",
+          "quy tắc"
+        ],
+        [
+          "fever",
+          "sốt"
+        ],
+        [
+          "class",
+          "lớp học"
+        ],
+        [
+          "bathe",
+          "tắm cho"
+        ],
+        [
+          "toy",
+          "đồ chơi"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "lớp học",
+      "options": [
+        "toy",
+        "class",
+        "must"
+      ],
+      "answer": "class"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "quả bóng",
+      "options": [
+        "ball",
+        "feed",
+        "toy"
+      ],
+      "answer": "ball"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi cho em bé ăn lúc bảy giờ.",
+      "words": [
+        "baby",
+        "seven.",
+        "I",
+        "at",
+        "the",
+        "feed"
+      ],
+      "answer": "I feed the baby at seven."
+    },
+    {
+      "type": "arrange",
+      "vi": "Con thích môn nào?",
+      "words": [
+        "do",
+        "What",
+        "you",
+        "like?",
+        "subject"
+      ],
+      "answer": "What subject do you like?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn đi xe đạp được không?",
+      "words": [
+        "bike?",
+        "you",
+        "Can",
+        "ride",
+        "a"
+      ],
+      "answer": "Can you ride a bike?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Con phải rửa tay.",
+      "words": [
+        "You",
+        "your",
+        "wash",
+        "hands.",
+        "must"
+      ],
+      "answer": "You must wash your hands."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cháu bị sốt.",
+      "words": [
+        "has",
+        "a",
+        "He",
+        "fever."
+      ],
+      "answer": "He has a fever."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I ____ the baby at seven.",
+      "options": [
+        "feed",
+        "class",
+        "must"
+      ],
+      "answer": "feed"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What subject do ____ like?",
+      "options": [
+        "bathe",
+        "feed",
+        "you"
+      ],
+      "answer": "you"
+    }
+  ],
+  "review_from": [
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Chăm con; Trường học, bài tập; Đồ chơi, hoạt động của trẻ; Quy tắc trong nhà; Trẻ ốm, triệu chứng",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 48/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Chăm con; Trường học, bài tập; Đồ chơi, hoạt động của trẻ; Quy tắc trong nhà; Trẻ ốm, triệu chứng. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I feed the baby at seven.; What subject do you like?; Can you ride a bike?; You must wash your hands.; He has a fever.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Chăm con, Trường học, bài tập, Đồ chơi, hoạt động của trẻ, Quy tắc trong nhà, Trẻ ốm, triệu chứng\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

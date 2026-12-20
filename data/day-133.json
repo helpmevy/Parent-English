@@ -1,0 +1,259 @@
+{
+  "day": 133,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Công việc hằng ngày, đồng nghiệp",
+  "hero": "🧑‍💼",
+  "goal": "Cuối ngày bạn có thể: nói về công việc hằng ngày và đồng nghiệp.",
+  "vocab": [
+    {
+      "id": "d133-v01",
+      "en": "colleague",
+      "vi": "đồng nghiệp",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d133-v02",
+      "en": "boss",
+      "vi": "sếp",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d133-v03",
+      "en": "deadline",
+      "vi": "hạn chót",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d133-v04",
+      "en": "workload",
+      "vi": "khối lượng công việc",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d133-v05",
+      "en": "overtime",
+      "vi": "làm thêm giờ",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d133-v06",
+      "en": "break",
+      "vi": "giờ nghỉ",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d133-v07",
+      "en": "report",
+      "vi": "báo cáo",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d133-v08",
+      "en": "get along with",
+      "vi": "hòa hợp với",
+      "emoji": "🧑‍💼"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d133-p01",
+      "en": "I get along well with my colleagues.",
+      "vi": "Tôi hòa hợp với đồng nghiệp.",
+      "reply_en": "That's important."
+    },
+    {
+      "id": "d133-p02",
+      "en": "I have a deadline on Friday.",
+      "vi": "Tôi có hạn chót vào thứ Sáu.",
+      "reply_en": "Do you need help?"
+    },
+    {
+      "id": "d133-p03",
+      "en": "We sometimes work overtime.",
+      "vi": "Thỉnh thoảng chúng tôi làm thêm giờ.",
+      "reply_en": "That's tough."
+    },
+    {
+      "id": "d133-p04",
+      "en": "My boss is very supportive.",
+      "vi": "Sếp của tôi rất ủng hộ.",
+      "reply_en": "You're lucky."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Từ vựng công sở",
+    "explain_vi": "Combine: have a deadline, work overtime, get along with, take a break, write a report. Học cả cụm, không học từ lẻ.",
+    "examples": [
+      "take a break",
+      "write a report"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d133-v04",
+      "options": [
+        "colleague",
+        "workload",
+        "boss"
+      ],
+      "answer": "workload"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d133-v02",
+      "options": [
+        "boss",
+        "get along with",
+        "deadline"
+      ],
+      "answer": "boss"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d133-v07",
+      "options": [
+        "deadline",
+        "report",
+        "overtime"
+      ],
+      "answer": "report"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d133-v01",
+      "options": [
+        "colleague",
+        "report",
+        "break"
+      ],
+      "answer": "colleague"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "colleague",
+          "đồng nghiệp"
+        ],
+        [
+          "workload",
+          "khối lượng công việc"
+        ],
+        [
+          "break",
+          "giờ nghỉ"
+        ],
+        [
+          "deadline",
+          "hạn chót"
+        ],
+        [
+          "boss",
+          "sếp"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "hòa hợp với",
+      "options": [
+        "break",
+        "get along with",
+        "overtime"
+      ],
+      "answer": "get along with"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "khối lượng công việc",
+      "options": [
+        "break",
+        "boss",
+        "workload"
+      ],
+      "answer": "workload"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi hòa hợp với đồng nghiệp.",
+      "words": [
+        "my",
+        "well",
+        "I",
+        "get",
+        "with",
+        "colleagues.",
+        "along"
+      ],
+      "answer": "I get along well with my colleagues."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi có hạn chót vào thứ Sáu.",
+      "words": [
+        "have",
+        "on",
+        "a",
+        "Friday.",
+        "deadline",
+        "I"
+      ],
+      "answer": "I have a deadline on Friday."
+    },
+    {
+      "type": "arrange",
+      "vi": "Thỉnh thoảng chúng tôi làm thêm giờ.",
+      "words": [
+        "sometimes",
+        "work",
+        "overtime.",
+        "We"
+      ],
+      "answer": "We sometimes work overtime."
+    },
+    {
+      "type": "arrange",
+      "vi": "Sếp của tôi rất ủng hộ.",
+      "words": [
+        "is",
+        "My",
+        "very",
+        "boss",
+        "supportive."
+      ],
+      "answer": "My boss is very supportive."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I get ____ well with my colleagues.",
+      "options": [
+        "along",
+        "break",
+        "boss"
+      ],
+      "answer": "along"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I have a ____ on Friday.",
+      "options": [
+        "deadline",
+        "overtime",
+        "workload"
+      ],
+      "answer": "deadline"
+    }
+  ],
+  "review_from": [
+    130,
+    131
+  ],
+  "speaking": {
+    "scenario_vi": "Nói về công việc hằng ngày và đồng nghiệp",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 133/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nói về công việc hằng ngày và đồng nghiệp\nTÌNH HUỐNG: Nói về công việc hằng ngày và đồng nghiệp. Bạn đóng vai đồng nghiệp mới; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I get along well with my colleagues.; I have a deadline on Friday.; We sometimes work overtime.; My boss is very supportive.; colleague; boss; deadline; workload\nCỤM CŨ CẦN GÀI LẠI: It's about a family in the countryside.; The main character is a kind woman.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

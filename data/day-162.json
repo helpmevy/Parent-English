@@ -1,0 +1,294 @@
+{
+  "day": 162,
+  "month": 6,
+  "type": "review",
+  "level": "B1",
+  "title": "Ôn tập ngày 157-161",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d157-v01",
+      "en": "really",
+      "vi": "thật à",
+      "emoji": "🔄"
+    },
+    {
+      "id": "d157-v02",
+      "en": "how come",
+      "vi": "sao lại vậy",
+      "emoji": "🔄"
+    },
+    {
+      "id": "d158-v01",
+      "en": "sorry to interrupt",
+      "vi": "xin lỗi vì ngắt lời",
+      "emoji": "✋"
+    },
+    {
+      "id": "d158-v02",
+      "en": "can I add something",
+      "vi": "tôi bổ sung được không",
+      "emoji": "✋"
+    },
+    {
+      "id": "d159-v01",
+      "en": "how do you say",
+      "vi": "nói... thế nào",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d159-v02",
+      "en": "what's the word for",
+      "vi": "từ chỉ... là gì",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d160-v01",
+      "en": "could you repeat",
+      "vi": "bạn nhắc lại được không",
+      "emoji": "✅"
+    },
+    {
+      "id": "d160-v02",
+      "en": "do you mean",
+      "vi": "ý bạn là",
+      "emoji": "✅"
+    },
+    {
+      "id": "d161-v01",
+      "en": "could you speak up",
+      "vi": "bạn nói to hơn được không",
+      "emoji": "📞"
+    },
+    {
+      "id": "d161-v02",
+      "en": "the line is bad",
+      "vi": "đường truyền kém",
+      "emoji": "📞"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d157-p01",
+      "en": "Really? Tell me more.",
+      "vi": "Thật à? Kể thêm đi.",
+      "reply_en": "Well, it was last summer."
+    },
+    {
+      "id": "d158-p01",
+      "en": "Sorry to interrupt, but can I ask a question?",
+      "vi": "Xin lỗi vì ngắt lời, tôi hỏi một câu được không?",
+      "reply_en": "Of course."
+    },
+    {
+      "id": "d159-p01",
+      "en": "How do you say this in English?",
+      "vi": "Cái này nói tiếng Anh thế nào?",
+      "reply_en": "You say umbrella."
+    },
+    {
+      "id": "d160-p01",
+      "en": "Could you repeat that, please?",
+      "vi": "Bạn nhắc lại được không?",
+      "reply_en": "Sure, the meeting is at ten."
+    },
+    {
+      "id": "d161-p01",
+      "en": "Sorry, the line is bad. Could you speak up?",
+      "vi": "Xin lỗi, đường truyền kém. Bạn nói to hơn được không?",
+      "reply_en": "Can you hear me now?"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d160-v02",
+      "options": [
+        "the line is bad",
+        "how do you say",
+        "do you mean"
+      ],
+      "answer": "do you mean"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d160-v01",
+      "options": [
+        "could you repeat",
+        "sorry to interrupt",
+        "how come"
+      ],
+      "answer": "could you repeat"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d161-v01",
+      "options": [
+        "do you mean",
+        "could you speak up",
+        "how come"
+      ],
+      "answer": "could you speak up"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d159-v01",
+      "options": [
+        "what's the word for",
+        "how do you say",
+        "how come"
+      ],
+      "answer": "how do you say"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "do you mean",
+          "ý bạn là"
+        ],
+        [
+          "sorry to interrupt",
+          "xin lỗi vì ngắt lời"
+        ],
+        [
+          "could you speak up",
+          "bạn nói to hơn được không"
+        ],
+        [
+          "could you repeat",
+          "bạn nhắc lại được không"
+        ],
+        [
+          "the line is bad",
+          "đường truyền kém"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "thật à",
+      "options": [
+        "really",
+        "how come",
+        "sorry to interrupt"
+      ],
+      "answer": "really"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "xin lỗi vì ngắt lời",
+      "options": [
+        "sorry to interrupt",
+        "how come",
+        "how do you say"
+      ],
+      "answer": "sorry to interrupt"
+    },
+    {
+      "type": "arrange",
+      "vi": "Thật à? Kể thêm đi.",
+      "words": [
+        "more.",
+        "Tell",
+        "Really?",
+        "me"
+      ],
+      "answer": "Really? Tell me more."
+    },
+    {
+      "type": "arrange",
+      "vi": "Xin lỗi vì ngắt lời, tôi hỏi một câu được không?",
+      "words": [
+        "interrupt,",
+        "a",
+        "ask",
+        "to",
+        "but",
+        "can",
+        "question?",
+        "I",
+        "Sorry"
+      ],
+      "answer": "Sorry to interrupt, but can I ask a question?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cái này nói tiếng Anh thế nào?",
+      "words": [
+        "say",
+        "you",
+        "in",
+        "do",
+        "How",
+        "English?",
+        "this"
+      ],
+      "answer": "How do you say this in English?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn nhắc lại được không?",
+      "words": [
+        "Could",
+        "please?",
+        "that,",
+        "you",
+        "repeat"
+      ],
+      "answer": "Could you repeat that, please?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Xin lỗi, đường truyền kém. Bạn nói to hơn được không?",
+      "words": [
+        "is",
+        "speak",
+        "Could",
+        "Sorry,",
+        "you",
+        "line",
+        "up?",
+        "the",
+        "bad."
+      ],
+      "answer": "Sorry, the line is bad. Could you speak up?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Really? ____ me more.",
+      "options": [
+        "really",
+        "Tell"
+      ],
+      "answer": "Tell"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Sorry to interrupt, ____ can I ask a question?",
+      "options": [
+        "but",
+        "really"
+      ],
+      "answer": "but"
+    }
+  ],
+  "review_from": [
+    157,
+    158,
+    159,
+    160,
+    161
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Giữ cuộc trò chuyện đi tiếp; Chen lời lịch sự; Khi quên từ; Nhờ nhắc lại, xác nhận đã hiểu; Nghe điện thoại nhanh",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 162/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Giữ cuộc trò chuyện đi tiếp; Chen lời lịch sự; Khi quên từ; Nhờ nhắc lại, xác nhận đã hiểu; Nghe điện thoại nhanh. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Really? Tell me more.; Sorry to interrupt, but can I ask a question?; How do you say this in English?; Could you repeat that, please?; Sorry, the line is bad. Could you speak up?\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Giữ cuộc trò chuyện đi tiếp, Chen lời lịch sự, Khi quên từ, Nhờ nhắc lại, xác nhận đã hiểu, Nghe điện thoại nhanh\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

@@ -65,20 +65,48 @@ function checkIn(studying=false){
      for(const date of Object.values(lesson.parts))state.activity[date]=2
    }
  }
+ // Cover the gap since the last visit, leaving older history intact.
+ if(!Number.isInteger(state.freezeFrom)){
+   const previous=Object.keys(state.activity).map(Number).filter(d=>d<=t)
+   state.freezeFrom=previous.length?Math.max(...previous):t
+   changed=true
+ }
  const level=studying?2:1
  if((state.activity[t]||0)<level){state.activity[t]=level;changed=true}
  if(changed)save()
 }
-function streak(){
- let run=0,best=0,last=0
- for(const d of Object.keys(state.activity||{}).map(Number).filter(d=>d<=today()).sort((a,b)=>a-b)){
-   run=d===last+1?run+1:1
+const freezeLimit=3
+// Derive frozen dates from visits so reopening the app never spends another credit.
+function streakHistory(now=today()){
+ const visits=Object.keys(state.activity||{}).map(Number).filter(d=>d<=now).sort((a,b)=>a-b)
+ const frozen=new Set()
+ let run=0,best=0,last=null,left=freezeLimit
+ for(const d of visits){
+   if(last!==null){
+     const gap=d-last-1
+     const protectedDays=last>=state.freezeFrom?Math.min(gap,left):0
+     for(let offset=1;offset<=protectedDays;offset++)frozen.add(last+offset)
+     left-=protectedDays
+     if(gap>protectedDays){run=0;left=freezeLimit}
+   }
+   run++
    best=Math.max(run,best)
    last=d
  }
- return [last===today()?run:0,best]
+ return {run:last===now?run:0,best,frozen,left}
 }
-const dayLabels=['Chưa vào app','Đã điểm danh','Đang học','Hoàn thành']
+function streak(){
+ const {run,best}=streakHistory()
+ return [run,best]
+}
+const dayLabels=['Chưa vào app','Đã điểm danh','Đang học','Hoàn thành','Đóng băng']
+function freezePanel(left){
+ return `<details class="freezePanel">
+ <summary><span>${art('❄️')} Đóng băng chuỗi</span><b>Còn ${left}/${freezeLimit} ${icon(12)}</b></summary>
+ <p>Mỗi chuỗi có 3 lượt. Khi bạn quay lại, mỗi ngày bỏ lỡ tự dùng 1 lượt. Ngày có ❄ giữ chuỗi nhưng không cộng điểm danh hoặc hoàn thành bài.</p>
+ <p>Hết lượt mà nghỉ thêm, lần mở tiếp theo bắt đầu chuỗi mới với 3 lượt. Sang tháng mới không tự nạp lượt.</p>
+ </details>`
+}
 // Date navigation only replaces calendar markup. Lesson progress stays read-only.
 function studyCalendar(selected=today()){
  const now=today(),date=new Date(selected*86400000)
@@ -87,16 +115,17 @@ function studyCalendar(selected=today()){
  const first=monthStart(0),next=monthStart(1)
  const padding=(new Date(first*86400000).getUTCDay()+6)%7
  const completed=new Set(complete())
- const level=t=>completed.has(t)?3:state.activity?.[t]||0
+ const {frozen,left}=streakHistory(now)
+ const level=t=>frozen.has(t)?4:completed.has(t)?3:state.activity?.[t]||0
  const days=range(next-first).map(i=>first+i)
- const attended=days.filter(t=>level(t)>0).length
+ const attended=days.filter(t=>state.activity?.[t]).length
  const finished=days.filter(t=>completed.has(t)).length
  const label=t=>t>now?'Sắp tới':dayLabels[level(t)]
  const fmt=t=>new Date(t*86400000).toLocaleDateString('vi-VN',{weekday:'long',day:'numeric',month:'numeric',year:'numeric',timeZone:'UTC'})
  const controls=(t,title,content)=>`<button type="button" aria-label="${title}" onclick="browseCalendar(this,${t})">${content}</button>`
  const cells=days.map(t=>`<button type="button" onclick="browseCalendar(this,${t})"
    aria-label="${fmt(t)} · ${label(t)}" aria-pressed="${t===selected}"
-   ${t===now?'aria-current="date"':''} class="${t>now?'future':'status'+level(t)}">${t-first+1}</button>`).join('')
+   ${t===now?'aria-current="date"':''} class="${t>now?'future':'status'+level(t)}">${t-first+1}${frozen.has(t)?'<span aria-hidden="true">❄</span>':''}</button>`).join('')
  const parts=[]
  for(const [number,r] of Object.entries(state.days)){
    const codes=Object.entries(r.parts).filter(([,t])=>t===selected).map(([i])=>'ABCD'[i])
@@ -110,10 +139,12 @@ function studyCalendar(selected=today()){
    ${'<span></span>'.repeat(padding)}${cells}</div>
    <div class="dayInfo" aria-live="polite"><div><strong>${fmt(selected)}</strong>
    <small>${selected===now?'Hôm nay · ':''}${label(selected)}</small>
+   ${frozen.has(selected)?'<small>Đã dùng 1 lượt giữ chuỗi. Không cộng ngày học.</small>':''}
    ${parts.map(s=>'<small>'+s+'</small>').join('')}</div>
    ${selected===now?'':controls(now,'Về hôm nay','Hôm nay')}</div>
    <div class="monthTotals"><span><b>${attended}</b> ngày điểm danh</span><span><b>${finished}</b> ngày hoàn thành</span></div>
    ${calendarLegend()}
+   ${freezePanel(left)}
  </section>`
 }
 function browseCalendar(button,selected){
@@ -124,7 +155,7 @@ function browseCalendar(button,selected){
  document.querySelector('.calendar '+target)?.focus({preventScroll:true})
 }
 function calendarLegend(){
- return '<div class="calendarLegend">'+dayLabels.map((s,i)=>`<small><i class="status${i}"></i>${s}</small>`).join('')+'</div>'
+ return '<div class="calendarLegend">'+dayLabels.map((s,i)=>`<small><i class="status${i}">${i===4?"❄":""}</i>${s}</small>`).join('')+'</div>'
 }
 function save(){
  try{localStorage.setItem(key,JSON.stringify(state))}catch{alert('Không lưu được. Hãy xuất bản sao ngay.')}
@@ -142,27 +173,42 @@ async function load(n){
 }
 async function start(){
  try{
- let [a,b]=await Promise.all(['roadmap','future'].map(x=>fetch('data/'+x+'.json').then(r=>r.json())))
- titles=a.days.map(x=>x.title).concat(b)
+ const roadmap=await fetch('data/roadmap.json?v=180').then(r=>r.json())
+ titles=roadmap.days.map(x=>x.title)
  await load(current())
  go(0)
- for(let n=1;n<=Math.min(180,Math.max(30,current()+2));n++)await load(n)
- // Background lesson loading must not interrupt speech or replay entry animations.
+
  }catch{main.textContent='Không tải được dữ liệu. Hãy mở qua GitHub Pages hoặc máy chủ cục bộ rồi tải lại.'}
 }
 function go(t,n=current()){
  tab=t;day=n;session=-1;render();scrollTo(0,0)
  if(t===0)warm().catch(()=>{})
 }
-async function warm(){
+function needsReview(n,lesson,t){
+ const start=rec(n).parts?.[0]
+ if(!start)return false
+ if(rec(lesson.day).queue)return rec(lesson.day).queue.includes(n)
+ return lesson.review_from.includes(n)||
+   [1,3,7,14,30].some(gap=>start+gap<=t&&start+gap>(rec(n).reviewed||0))
+}
+async function warm(first=day){
  if(!navigator.serviceWorker||!navigator.onLine)return
  const reg=await navigator.serviceWorker.ready
- for(let n=day;n<=Math.min(180,day+2);n++){
+ const target=lessons[first]
+ if(!target)return
+ const queue=range(Math.min(3,181-first)).map(i=>first+i)
+ // A restored backup can reference review cards that this device has never seen.
+ for(let n=1;n<first;n++)if(needsReview(n,target,today()))queue.push(n)
+ for(const n of queue){
+ if(day!==first||!navigator.onLine)return
+ const known=lessons[n]
  const d=await load(n)
- if(!d)break
- await fetch(file(n)).catch(()=>{})
- const ids=[...d.vocab,...d.patterns].flatMap(x=>x.reply_en?[x.id,x.id+'-reply']:[x.id])
- reg.active?.postMessage(ids)
+ if(!d)continue
+ if(known&&!await caches.match(new URL(file(n),location.href)))await fetch(file(n)).catch(()=>{})
+ const items=n<first?d.vocab:[...d.vocab,...d.patterns]
+ const ids=items.flatMap(x=>x.reply_en?[x.id,x.id+'-reply']:[x.id])
+ const pictures=[d.hero,...d.vocab.map(v=>v.emoji)].map(ch=>illustrations[ch]).filter(Boolean)
+ reg.active?.postMessage({ids,pictures})
  }
 }
 function render(){
@@ -179,11 +225,11 @@ function render(){
 }
 function home(){
  const d=lessons[day],k=count(day),dates=complete()
- if(!d)return `<div class="box center empty">${art('🚀')}<h2>Ngày ${day} · ${escapeHTML(titles[day-1])}</h2><p>${day>30?'Sắp ra mắt':'Chưa tải được bài học'}. Kiểm tra mạng hoặc thử lại sau.</p>${btn('Tải lại','location.reload()')}${day>1?btn('Xem lại bài trước','go(1)','primary'):''}</div>`
+ if(!d)return `<div class="box center empty">${art('🚀')}<h2>Ngày ${day} · ${escapeHTML(titles[day-1])}</h2><p>Chưa tải được bài học. Kiểm tra mạng hoặc thử lại sau.</p>${btn('Tải lại','location.reload()')}${day>1?btn('Xem lại bài trước','go(1)','primary'):''}</div>`
  const next=range(4).find(i=>!rec(day).parts?.[i])
  const phrase=d.patterns[0]||d.vocab[0]
  const desc=[d.vocab.length+' thẻ từ vựng',d.patterns.length+' mẫu câu · '+d.exercises.length+' bài tập','Ôn lại các cụm từ','Thực hành hội thoại']
- const goal=d.goal.replace(/^Cuối ngày bạn có thể: */i,'')
+ const goal=d.type==='test'?'Luyện nói và kiểm tra tổng hợp trong 20 phút để đánh giá tiến bộ.':d.goal.replace(/^Cuối ngày bạn có thể: */i,'')
  const done=k===4
  return `<div class="dashboard"><section>
  <section class="hero"><div class="heroArt"></div>
@@ -205,18 +251,13 @@ function home(){
 }
 
 function map(){
- return '<h1>Lộ trình 180 ngày</h1><p>Hoàn thành 4 phiên để mở bài tiếp theo vào ngày mai.</p>'+['Nền tảng giao tiếp','Sinh hoạt hằng ngày','Kể chuyện','Ra ngoài xã hội và kế hoạch','Diễn đạt ý kiến và trải nghiệm','Phản xạ và tình huống thật'].map((t,i)=>`<details ${Math.ceil(current()/30)===i+1?'open':''} ontoggle="probe(this,${i})"><summary>Tháng ${i+1} · ${t}</summary><div class="grid">${range(30).map(j=>tile(i*30+j+1)).join('')}</div></details>`).join('')
+ return '<h1>Lộ trình 180 ngày</h1><p>Hoàn thành 4 phiên để mở bài tiếp theo vào ngày mai.</p>'+['Nền tảng giao tiếp','Sinh hoạt hằng ngày','Kể chuyện','Ra ngoài xã hội và kế hoạch','Diễn đạt ý kiến và trải nghiệm','Phản xạ và tình huống thật'].map((t,i)=>`<details ${Math.ceil(current()/30)===i+1?'open':''}><summary>Tháng ${i+1} · ${t}</summary><div class="grid">${range(30).map(j=>tile(i*30+j+1)).join('')}</div></details>`).join('')
 }
 function tile(n){
- const missing=n>30&&!lessons[n],locked=n>current()||missing
- return `<button id="n${n}" class="${n===current()?'active':count(n)===4?'done':''}" ${locked?'disabled':''} onclick="visit(${n})">${count(n)===4?icon(14):locked?icon(15):art(lessons[n]?.hero||'📖')} Ngày ${n}<small>${escapeHTML(titles[n-1])}</small>${missing?'<small>Sắp ra mắt</small>':''}</button>`
+ const locked=n>current()
+ return `<button id="n${n}" class="${n===current()?'active':count(n)===4?'done':''}" ${locked?'disabled':''} onclick="visit(${n})">${count(n)===4?icon(14):locked?icon(15):art(lessons[n]?.hero||'📖')} Ngày ${n}<small>${escapeHTML(titles[n-1])}</small></button>`
 }
-async function probe(el,i){
- if(!i||!el.open||!navigator.onLine)return
- for(let n=i*30+1;n<=i*30+30&&el.isConnected&&el.open;n++){
- if(await load(n)&&$('#n'+n))$('#n'+n).outerHTML=tile(n)
- }
-}
+
 async function visit(n){if(n<=current()&&await load(n))go(0,n);else toast('Chưa tải được bài')}
 
 function edit(){return state.days[day]??={parts:{},steps:{}}}
@@ -225,11 +266,7 @@ async function openPart(i){
  if(i===2){
  const all=new Map(),sources=[]
  for(let n=1;n<day;n++){
- if(edit().queue&&!edit().queue.includes(n))continue
- const start=rec(n).parts?.[0]
- if(!start)continue
- const due=[1,3,7,14,30].some(gap=>start+gap<=today()&&start+gap>(rec(n).reviewed||0))
- if(!edit().queue&&!due&&!d.review_from.includes(n))continue
+ if(!needsReview(n,d,today()))continue
  sources.push(n)
  const prior=await load(n)
  if(!prior)return toast('Cần tải lại bài ngày '+n+' để ôn tập')
@@ -299,7 +336,7 @@ function study(){
  if(session===0||session===2){
  const list=session===0?d.vocab:reviews,v=list[index]
  body=`<progress value="${index+1}" max="${list.length}"></progress><div class="box card"><div class="emoji">${art(v.emoji)}</div>
- <h1>${v.en}</h1><p>/ ${v.pron_vi||''} /</p>
+ <h1>${v.en}</h1>${v.pron_vi?'<p>/ '+escapeHTML(v.pron_vi)+' /</p>':''}
  <h2 id="meaning" ${session===2?'hidden':''}>${v.vi}</h2>
  ${session===2?btn('Xem nghĩa',"document.getElementById('meaning').hidden=false;this.remove()"):''}
  <div class="center wrap">${listen(v.id,'Chậm',.75)}${listen(v.id,'Thường',1)}</div>
@@ -347,7 +384,7 @@ function question(q){
  if(q.pairs){
  body='<h2>Nối từ với nghĩa</h2>'+q.pairs.map((pair,i)=>{
  let j=(i+2)%q.pairs.length
- return `<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:10px">${paired.includes(i)?'<span>✓ '+pair[0]+'</span>':btn(pair[0],'left='+i+';render()',left===i?'active':'')}${paired.includes(j)?'<span>✓ '+q.pairs[j][1]+'</span>':btn(q.pairs[j][1],'matchPair('+j+')')}</div>`
+ return `<div class="pair">${paired.includes(i)?'<span>✓ '+pair[0]+'</span>':btn(pair[0],'left='+i+';render()',left===i?'active':'')}${paired.includes(j)?'<span>✓ '+q.pairs[j][1]+'</span>':btn(q.pairs[j][1],'matchPair('+j+')')}</div>`
  }).join('')
  }else if(q.words){
  body=`<h2>Sắp xếp câu</h2><p>${q.vi}</p><div class="wrap">${chosen.map((id,i)=>btn(q.words[id],'chosen.splice('+i+',1);render()','active')).join('')||'Chọn từng từ bên dưới'}</div><hr><div class="wrap">${q.words.map((w,i)=>chosen.includes(i)?'':btn(w,'chosen.push('+i+');render()')).join('')}</div>${btn('Kiểm tra','checkAnswer()','primary')}`
@@ -378,7 +415,7 @@ function stats(){
  const cards=[['Ngày hoàn thành',dates.length],['Lộ trình',(rs.reduce((a,r)=>a+Object.keys(r.parts).length,0)/7.2).toFixed(1)+'%'],['Cụm đã học',new Set(rs.flatMap(r=>r.words||[])).size],['Phút theo giáo án',total],['Chuỗi hiện tại',run],['Kỷ lục',best]]
 
  return `<h1>Thống kê</h1><div class="grid">${cards.map(([name,value],i)=>`<div class="box"><div class="metric">${art(["📆","🚀","📚","⏳","🔥","🏆"][i])}<h2>${value}</h2></div><small>${name}</small></div>`).join('')}</div>
- <div class="layout"><div class="box"><h2>Lịch học</h2>${studyCalendar()}<p class="streakHint">Mở app mỗi ngày để giữ chuỗi. Hoàn thành cả 4 phiên để mở bài tiếp theo vào ngày mai.</p></div>
+ <div class="layout"><div class="box"><h2>Lịch học</h2>${studyCalendar()}<p class="streakHint">Ngày đóng băng giữ chuỗi nhưng không cộng số ngày điểm danh. Hoàn thành cả 4 phiên để mở bài tiếp theo vào ngày mai.</p></div>
  <div class="box"><h2>Huy hiệu</h2>${[7,30,60,90,120,150,180].map(n=>`<p>${dates.length>=n?art('🏅'):icon(15)} Ngày ${n} ${n%30?'':' · '+(dates.length>=n?art('🏆'):icon(15))+' Kiểm tra tháng '+n/30}</p>`).join('')}</div></div>`
 }
 function settings(){
@@ -399,6 +436,7 @@ async function restoreFile(f){
  if(!f)return
  try{
  const s=JSON.parse(await f.text())
+ if(s.freezeFrom!==undefined&&(!Number.isInteger(s.freezeFrom)||s.freezeFrom<1||s.freezeFrom>today()))throw Error()
  if(s.activity!==undefined&&(!s.activity||typeof s.activity!=='object'||Array.isArray(s.activity)||
    Object.entries(s.activity).some(([d,v])=>!/^\d+$/.test(d)||Number(d)<1||Number(d)>today()||![1,2].includes(v))))throw Error()
  if(![16,18,20].includes(s.size)||![1,.75].includes(s.speed)||!Number.isInteger(s.backup)||!s.days||Array.isArray(s.days)||typeof s.days!=='object')throw Error()
@@ -418,12 +456,12 @@ async function restoreFile(f){
 }
 function showStreak(){
  $('#fire').innerHTML=art('🔥')+streak()[0]+' ngày'
- $('#fire').title='Số ngày liên tiếp mở app'
+ $('#fire').title='Chuỗi điểm danh · Còn '+streakHistory().left+'/3 lượt đóng băng'
 }
 function onVisible(){
  if(document.hidden)return
  const changed=stamp!==today()
- if(!changed&&state.activity?.[stamp])return
+ if(!changed&&state.activity?.[stamp]&&Number.isInteger(state.freezeFrom))return
  stamp=today()
  checkIn(changed&&session>=0)
  showStreak()

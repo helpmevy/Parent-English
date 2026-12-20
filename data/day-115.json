@@ -1,0 +1,257 @@
+{
+  "day": 115,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Điện thoại, wifi, ứng dụng",
+  "hero": "📶",
+  "goal": "Cuối ngày bạn có thể: nói về điện thoại, wifi và ứng dụng.",
+  "vocab": [
+    {
+      "id": "d115-v01",
+      "en": "battery",
+      "vi": "pin",
+      "emoji": "🔋"
+    },
+    {
+      "id": "d115-v02",
+      "en": "charger",
+      "vi": "dây sạc",
+      "emoji": "🔌"
+    },
+    {
+      "id": "d115-v03",
+      "en": "wifi",
+      "vi": "wifi",
+      "emoji": "📶"
+    },
+    {
+      "id": "d115-v04",
+      "en": "download",
+      "vi": "tải xuống",
+      "emoji": "⬇️"
+    },
+    {
+      "id": "d115-v05",
+      "en": "update",
+      "vi": "cập nhật",
+      "emoji": "🔄"
+    },
+    {
+      "id": "d115-v06",
+      "en": "screen",
+      "vi": "màn hình",
+      "emoji": "📱"
+    },
+    {
+      "id": "d115-v07",
+      "en": "password",
+      "vi": "mật khẩu",
+      "emoji": "🔑"
+    },
+    {
+      "id": "d115-v08",
+      "en": "data",
+      "vi": "dữ liệu di động",
+      "emoji": "📊"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d115-p01",
+      "en": "My battery is low.",
+      "vi": "Pin của tôi sắp hết.",
+      "reply_en": "Do you have a charger?"
+    },
+    {
+      "id": "d115-p02",
+      "en": "Can I use the wifi here?",
+      "vi": "Tôi dùng wifi ở đây được không?",
+      "reply_en": "Sure, here's the password."
+    },
+    {
+      "id": "d115-p03",
+      "en": "I need to download an app.",
+      "vi": "Tôi cần tải một ứng dụng.",
+      "reply_en": "Which one?"
+    },
+    {
+      "id": "d115-p04",
+      "en": "My phone is very slow.",
+      "vi": "Điện thoại của tôi rất chậm.",
+      "reply_en": "Let me check."
+    }
+  ],
+  "grammar_tip": {
+    "title": "My + đồ vật + is/doesn't...",
+    "explain_vi": "Báo lỗi thiết bị: My phone is slow. My screen is broken. The app doesn't open. I can't connect to the wifi.",
+    "examples": [
+      "I can't connect to wifi."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d115-v02",
+      "options": [
+        "charger",
+        "update",
+        "password"
+      ],
+      "answer": "charger"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d115-v05",
+      "options": [
+        "update",
+        "battery",
+        "download"
+      ],
+      "answer": "update"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d115-v04",
+      "options": [
+        "data",
+        "download",
+        "wifi"
+      ],
+      "answer": "download"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d115-v01",
+      "options": [
+        "screen",
+        "charger",
+        "battery"
+      ],
+      "answer": "battery"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "charger",
+          "dây sạc"
+        ],
+        [
+          "password",
+          "mật khẩu"
+        ],
+        [
+          "download",
+          "tải xuống"
+        ],
+        [
+          "battery",
+          "pin"
+        ],
+        [
+          "wifi",
+          "wifi"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "cập nhật",
+      "options": [
+        "battery",
+        "update",
+        "password"
+      ],
+      "answer": "update"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tải xuống",
+      "options": [
+        "download",
+        "wifi",
+        "battery"
+      ],
+      "answer": "download"
+    },
+    {
+      "type": "arrange",
+      "vi": "Pin của tôi sắp hết.",
+      "words": [
+        "battery",
+        "My",
+        "low.",
+        "is"
+      ],
+      "answer": "My battery is low."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi dùng wifi ở đây được không?",
+      "words": [
+        "use",
+        "I",
+        "wifi",
+        "Can",
+        "here?",
+        "the"
+      ],
+      "answer": "Can I use the wifi here?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi cần tải một ứng dụng.",
+      "words": [
+        "an",
+        "download",
+        "to",
+        "app.",
+        "I",
+        "need"
+      ],
+      "answer": "I need to download an app."
+    },
+    {
+      "type": "arrange",
+      "vi": "Điện thoại của tôi rất chậm.",
+      "words": [
+        "is",
+        "very",
+        "slow.",
+        "My",
+        "phone"
+      ],
+      "answer": "My phone is very slow."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "My battery is ____.",
+      "options": [
+        "battery",
+        "password",
+        "low"
+      ],
+      "answer": "low"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Can I use the ____ here?",
+      "options": [
+        "update",
+        "password",
+        "wifi"
+      ],
+      "answer": "wifi"
+    }
+  ],
+  "review_from": [
+    112,
+    113
+  ],
+  "speaking": {
+    "scenario_vi": "Nói về điện thoại, wifi và ứng dụng",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 115/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Nói về điện thoại, wifi và ứng dụng\nTÌNH HUỐNG: Nói về điện thoại, wifi và ứng dụng. Bạn đóng vai nhân viên cửa hàng điện thoại; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): My battery is low.; Can I use the wifi here?; I need to download an app.; My phone is very slow.; battery; charger; wifi; download\nCỤM CŨ CẦN GÀI LẠI: May I sit here?; Can I use your phone, please?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

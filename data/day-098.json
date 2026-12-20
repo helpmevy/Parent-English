@@ -1,0 +1,257 @@
+{
+  "day": 98,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Nhận phòng, sự cố",
+  "hero": "🔑",
+  "goal": "Cuối ngày bạn có thể: nhận phòng và báo sự cố trong phòng.",
+  "vocab": [
+    {
+      "id": "d098-v01",
+      "en": "reservation",
+      "vi": "đặt phòng",
+      "emoji": "📋"
+    },
+    {
+      "id": "d098-v02",
+      "en": "key card",
+      "vi": "thẻ phòng",
+      "emoji": "🔑"
+    },
+    {
+      "id": "d098-v03",
+      "en": "elevator",
+      "vi": "thang máy",
+      "emoji": "🛗"
+    },
+    {
+      "id": "d098-v04",
+      "en": "towel",
+      "vi": "khăn tắm",
+      "emoji": "🧺"
+    },
+    {
+      "id": "d098-v05",
+      "en": "air conditioner",
+      "vi": "máy lạnh",
+      "emoji": "❄️"
+    },
+    {
+      "id": "d098-v06",
+      "en": "hot water",
+      "vi": "nước nóng",
+      "emoji": "🚿"
+    },
+    {
+      "id": "d098-v07",
+      "en": "wifi password",
+      "vi": "mật khẩu wifi",
+      "emoji": "📶"
+    },
+    {
+      "id": "d098-v08",
+      "en": "noisy",
+      "vi": "ồn ào",
+      "emoji": "🔊"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d098-p01",
+      "en": "I have a reservation under Linh.",
+      "vi": "Tôi có đặt phòng tên Linh.",
+      "reply_en": "Let me check."
+    },
+    {
+      "id": "d098-p02",
+      "en": "The air conditioner doesn't work.",
+      "vi": "Máy lạnh không hoạt động.",
+      "reply_en": "I'll send someone."
+    },
+    {
+      "id": "d098-p03",
+      "en": "Could I have an extra towel?",
+      "vi": "Cho tôi thêm một cái khăn được không?",
+      "reply_en": "Of course."
+    },
+    {
+      "id": "d098-p04",
+      "en": "What's the wifi password?",
+      "vi": "Mật khẩu wifi là gì?",
+      "reply_en": "It's on the card."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Báo sự cố",
+    "explain_vi": "There's no hot water. The TV doesn't work. It's too noisy. Kết thúc bằng Could you help me? hoặc Could you fix it?",
+    "examples": [
+      "There's no hot water."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d098-v06",
+      "options": [
+        "air conditioner",
+        "hot water",
+        "towel"
+      ],
+      "answer": "hot water"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d098-v08",
+      "options": [
+        "noisy",
+        "wifi password",
+        "hot water"
+      ],
+      "answer": "noisy"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d098-v01",
+      "options": [
+        "wifi password",
+        "reservation",
+        "towel"
+      ],
+      "answer": "reservation"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d098-v02",
+      "options": [
+        "key card",
+        "air conditioner",
+        "elevator"
+      ],
+      "answer": "key card"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "elevator",
+          "thang máy"
+        ],
+        [
+          "reservation",
+          "đặt phòng"
+        ],
+        [
+          "noisy",
+          "ồn ào"
+        ],
+        [
+          "key card",
+          "thẻ phòng"
+        ],
+        [
+          "wifi password",
+          "mật khẩu wifi"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ồn ào",
+      "options": [
+        "air conditioner",
+        "noisy",
+        "wifi password"
+      ],
+      "answer": "noisy"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "khăn tắm",
+      "options": [
+        "towel",
+        "wifi password",
+        "reservation"
+      ],
+      "answer": "towel"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi có đặt phòng tên Linh.",
+      "words": [
+        "Linh.",
+        "under",
+        "have",
+        "a",
+        "I",
+        "reservation"
+      ],
+      "answer": "I have a reservation under Linh."
+    },
+    {
+      "type": "arrange",
+      "vi": "Máy lạnh không hoạt động.",
+      "words": [
+        "doesn't",
+        "work.",
+        "The",
+        "conditioner",
+        "air"
+      ],
+      "answer": "The air conditioner doesn't work."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cho tôi thêm một cái khăn được không?",
+      "words": [
+        "I",
+        "Could",
+        "towel?",
+        "extra",
+        "have",
+        "an"
+      ],
+      "answer": "Could I have an extra towel?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Mật khẩu wifi là gì?",
+      "words": [
+        "What's",
+        "password?",
+        "the",
+        "wifi"
+      ],
+      "answer": "What's the wifi password?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I ____ a reservation under Linh.",
+      "options": [
+        "have",
+        "towel",
+        "reservation"
+      ],
+      "answer": "have"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "The air conditioner doesn't ____.",
+      "options": [
+        "elevator",
+        "work",
+        "reservation"
+      ],
+      "answer": "work"
+    }
+  ],
+  "review_from": [
+    95,
+    97
+  ],
+  "speaking": {
+    "scenario_vi": "Nhận phòng và báo sự cố trong phòng",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 98/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Nhận phòng và báo sự cố trong phòng\nTÌNH HUỐNG: Nhận phòng và báo sự cố trong phòng. Bạn đóng vai lễ tân khách sạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I have a reservation under Linh.; The air conditioner doesn't work.; Could I have an extra towel?; What's the wifi password?; reservation; key card; elevator; towel\nCỤM CŨ CẦN GÀI LẠI: I'd like to book a room for two nights.; Do you have any rooms available?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

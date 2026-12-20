@@ -1,0 +1,297 @@
+{
+  "day": 168,
+  "month": 6,
+  "type": "review",
+  "level": "B1",
+  "title": "Ôn tập ngày 163-167",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d163-v01",
+      "en": "emergency",
+      "vi": "khẩn cấp",
+      "emoji": "🚑"
+    },
+    {
+      "id": "d163-v02",
+      "en": "ambulance",
+      "vi": "xe cứu thương",
+      "emoji": "🚑"
+    },
+    {
+      "id": "d164-v01",
+      "en": "stolen",
+      "vi": "bị lấy cắp",
+      "emoji": "🚔"
+    },
+    {
+      "id": "d164-v02",
+      "en": "lost",
+      "vi": "bị mất",
+      "emoji": "🚔"
+    },
+    {
+      "id": "d165-v01",
+      "en": "power cut",
+      "vi": "cúp điện",
+      "emoji": "🔌"
+    },
+    {
+      "id": "d165-v02",
+      "en": "blocked",
+      "vi": "bị nghẹt",
+      "emoji": "🔌"
+    },
+    {
+      "id": "d166-v01",
+      "en": "delayed",
+      "vi": "bị trễ",
+      "emoji": "🛫"
+    },
+    {
+      "id": "d166-v02",
+      "en": "cancelled",
+      "vi": "bị hủy",
+      "emoji": "🛫"
+    },
+    {
+      "id": "d167-v01",
+      "en": "disappointed",
+      "vi": "thất vọng",
+      "emoji": "📢"
+    },
+    {
+      "id": "d167-v02",
+      "en": "unacceptable",
+      "vi": "không chấp nhận được",
+      "emoji": "📢"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d163-p01",
+      "en": "I need an ambulance. It's an emergency.",
+      "vi": "Tôi cần xe cứu thương. Đây là khẩn cấp.",
+      "reply_en": "What's the address?"
+    },
+    {
+      "id": "d164-p01",
+      "en": "I'd like to report a stolen phone.",
+      "vi": "Tôi muốn trình báo mất điện thoại.",
+      "reply_en": "When did it happen?"
+    },
+    {
+      "id": "d165-p01",
+      "en": "There's a power cut in my house.",
+      "vi": "Nhà tôi bị cúp điện.",
+      "reply_en": "Is it the whole building?"
+    },
+    {
+      "id": "d166-p01",
+      "en": "My flight has been delayed. What should I do?",
+      "vi": "Chuyến bay của tôi bị trễ. Tôi nên làm gì?",
+      "reply_en": "Let me check for you."
+    },
+    {
+      "id": "d167-p01",
+      "en": "I'm disappointed with the service.",
+      "vi": "Tôi thất vọng với dịch vụ.",
+      "reply_en": "I'm very sorry to hear that."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d165-v01",
+      "options": [
+        "power cut",
+        "delayed",
+        "cancelled"
+      ],
+      "answer": "power cut"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d163-v01",
+      "options": [
+        "disappointed",
+        "emergency",
+        "cancelled"
+      ],
+      "answer": "emergency"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d163-v02",
+      "options": [
+        "power cut",
+        "ambulance",
+        "lost"
+      ],
+      "answer": "ambulance"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d166-v02",
+      "options": [
+        "delayed",
+        "cancelled",
+        "emergency"
+      ],
+      "answer": "cancelled"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "stolen",
+          "bị lấy cắp"
+        ],
+        [
+          "disappointed",
+          "thất vọng"
+        ],
+        [
+          "delayed",
+          "bị trễ"
+        ],
+        [
+          "blocked",
+          "bị nghẹt"
+        ],
+        [
+          "emergency",
+          "khẩn cấp"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "bị lấy cắp",
+      "options": [
+        "emergency",
+        "lost",
+        "stolen"
+      ],
+      "answer": "stolen"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "không chấp nhận được",
+      "options": [
+        "unacceptable",
+        "delayed",
+        "cancelled"
+      ],
+      "answer": "unacceptable"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi cần xe cứu thương. Đây là khẩn cấp.",
+      "words": [
+        "ambulance.",
+        "an",
+        "an",
+        "I",
+        "need",
+        "emergency.",
+        "It's"
+      ],
+      "answer": "I need an ambulance. It's an emergency."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn trình báo mất điện thoại.",
+      "words": [
+        "report",
+        "stolen",
+        "phone.",
+        "a",
+        "I'd",
+        "like",
+        "to"
+      ],
+      "answer": "I'd like to report a stolen phone."
+    },
+    {
+      "type": "arrange",
+      "vi": "Nhà tôi bị cúp điện.",
+      "words": [
+        "my",
+        "in",
+        "cut",
+        "There's",
+        "a",
+        "house.",
+        "power"
+      ],
+      "answer": "There's a power cut in my house."
+    },
+    {
+      "type": "arrange",
+      "vi": "Chuyến bay của tôi bị trễ. Tôi nên làm gì?",
+      "words": [
+        "My",
+        "I",
+        "has",
+        "What",
+        "been",
+        "do?",
+        "delayed.",
+        "flight",
+        "should"
+      ],
+      "answer": "My flight has been delayed. What should I do?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thất vọng với dịch vụ.",
+      "words": [
+        "with",
+        "I'm",
+        "disappointed",
+        "service.",
+        "the"
+      ],
+      "answer": "I'm disappointed with the service."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I need an ambulance. It's an ____.",
+      "options": [
+        "emergency",
+        "stolen",
+        "lost"
+      ],
+      "answer": "emergency"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'd like to report a ____ phone.",
+      "options": [
+        "blocked",
+        "unacceptable",
+        "stolen"
+      ],
+      "answer": "stolen"
+    }
+  ],
+  "review_from": [
+    163,
+    164,
+    165,
+    166,
+    167
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Cấp cứu; Mất đồ, báo công an; Sự cố nhà cửa; Chuyến bay trễ; Phàn nàn dịch vụ",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 168/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Cấp cứu; Mất đồ, báo công an; Sự cố nhà cửa; Chuyến bay trễ; Phàn nàn dịch vụ. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I need an ambulance. It's an emergency.; I'd like to report a stolen phone.; There's a power cut in my house.; My flight has been delayed. What should I do?; I'm disappointed with the service.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Cấp cứu, Mất đồ, báo công an, Sự cố nhà cửa, Chuyến bay trễ, Phàn nàn dịch vụ\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

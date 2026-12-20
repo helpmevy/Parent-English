@@ -1,0 +1,260 @@
+{
+  "day": 79,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Bộ phận cơ thể",
+  "hero": "🧍",
+  "goal": "Cuối ngày bạn có thể: gọi tên bộ phận cơ thể và chỉ vào chỗ đau.",
+  "vocab": [
+    {
+      "id": "d079-v01",
+      "en": "head",
+      "vi": "đầu",
+      "pron_vi": "hét",
+      "emoji": "🧑"
+    },
+    {
+      "id": "d079-v02",
+      "en": "eye",
+      "vi": "mắt",
+      "pron_vi": "ai",
+      "emoji": "👁️"
+    },
+    {
+      "id": "d079-v03",
+      "en": "ear",
+      "vi": "tai",
+      "pron_vi": "i-ơ",
+      "emoji": "👂"
+    },
+    {
+      "id": "d079-v04",
+      "en": "nose",
+      "vi": "mũi",
+      "pron_vi": "nâuz",
+      "emoji": "👃"
+    },
+    {
+      "id": "d079-v05",
+      "en": "mouth",
+      "vi": "miệng",
+      "pron_vi": "mao-th",
+      "emoji": "👄"
+    },
+    {
+      "id": "d079-v06",
+      "en": "hand",
+      "vi": "bàn tay",
+      "pron_vi": "hánd",
+      "emoji": "✋"
+    },
+    {
+      "id": "d079-v07",
+      "en": "leg",
+      "vi": "chân",
+      "pron_vi": "lég",
+      "emoji": "🦵"
+    },
+    {
+      "id": "d079-v08",
+      "en": "back",
+      "vi": "lưng",
+      "pron_vi": "bác",
+      "emoji": "🔙"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d079-p01",
+      "en": "This is my head.",
+      "vi": "Đây là đầu tôi.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d079-p02",
+      "en": "My eyes are tired.",
+      "vi": "Mắt tôi mỏi.",
+      "reply_en": "Rest them."
+    },
+    {
+      "id": "d079-p03",
+      "en": "My back hurts.",
+      "vi": "Lưng tôi đau.",
+      "reply_en": "Since when?"
+    },
+    {
+      "id": "d079-p04",
+      "en": "Please open your mouth.",
+      "vi": "Làm ơn mở miệng ra.",
+      "reply_en": "Like this?"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Bộ phận số nhiều",
+    "explain_vi": "Hand, eye, ear, leg có số nhiều: hands, eyes. Dùng my/your trước bộ phận: my head, your eyes. Teeth là số nhiều của tooth.",
+    "examples": [
+      "two hands",
+      "my eyes"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d079-v08",
+      "options": [
+        "back",
+        "eye",
+        "mouth"
+      ],
+      "answer": "back"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d079-v02",
+      "options": [
+        "hand",
+        "eye",
+        "ear"
+      ],
+      "answer": "eye"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d079-v07",
+      "options": [
+        "leg",
+        "eye",
+        "nose"
+      ],
+      "answer": "leg"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d079-v01",
+      "options": [
+        "back",
+        "ear",
+        "head"
+      ],
+      "answer": "head"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "hand",
+          "bàn tay"
+        ],
+        [
+          "head",
+          "đầu"
+        ],
+        [
+          "nose",
+          "mũi"
+        ],
+        [
+          "leg",
+          "chân"
+        ],
+        [
+          "mouth",
+          "miệng"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chân",
+      "options": [
+        "leg",
+        "nose",
+        "mouth"
+      ],
+      "answer": "leg"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tai",
+      "options": [
+        "head",
+        "hand",
+        "ear"
+      ],
+      "answer": "ear"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đây là đầu tôi.",
+      "words": [
+        "This",
+        "head.",
+        "my",
+        "is"
+      ],
+      "answer": "This is my head."
+    },
+    {
+      "type": "arrange",
+      "vi": "Mắt tôi mỏi.",
+      "words": [
+        "eyes",
+        "tired.",
+        "are",
+        "My"
+      ],
+      "answer": "My eyes are tired."
+    },
+    {
+      "type": "arrange",
+      "vi": "Lưng tôi đau.",
+      "words": [
+        "hurts.",
+        "My",
+        "back"
+      ],
+      "answer": "My back hurts."
+    },
+    {
+      "type": "arrange",
+      "vi": "Làm ơn mở miệng ra.",
+      "words": [
+        "Please",
+        "mouth.",
+        "your",
+        "open"
+      ],
+      "answer": "Please open your mouth."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "This is my ____.",
+      "options": [
+        "leg",
+        "head",
+        "nose"
+      ],
+      "answer": "head"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "My ____ are tired.",
+      "options": [
+        "leg",
+        "eyes",
+        "head"
+      ],
+      "answer": "eyes"
+    }
+  ],
+  "review_from": [
+    76,
+    77
+  ],
+  "speaking": {
+    "scenario_vi": "Gọi tên bộ phận cơ thể và chỉ vào chỗ đau",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 79/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Gọi tên bộ phận cơ thể và chỉ vào chỗ đau\nTÌNH HUỐNG: Gọi tên bộ phận cơ thể và chỉ vào chỗ đau. Bạn đóng vai bác sĩ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): This is my head.; My eyes are tired.; My back hurts.; Please open your mouth.; head; eye; ear; nose\nCỤM CŨ CẦN GÀI LẠI: First, I woke up late.; Then I took a taxi to work.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

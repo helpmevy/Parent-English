@@ -1,0 +1,262 @@
+{
+  "day": 53,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Khẩu vị, dị ứng, ăn kiêng",
+  "hero": "🥗",
+  "goal": "Cuối ngày bạn có thể: nói về khẩu vị, món dị ứng, chế độ ăn.",
+  "vocab": [
+    {
+      "id": "d053-v01",
+      "en": "allergic",
+      "vi": "dị ứng",
+      "pron_vi": "ờ-lơ-jịc",
+      "emoji": "⚠️"
+    },
+    {
+      "id": "d053-v02",
+      "en": "vegetarian",
+      "vi": "người ăn chay",
+      "pron_vi": "vé-jì-te-ri-ần",
+      "emoji": "🥬"
+    },
+    {
+      "id": "d053-v03",
+      "en": "diet",
+      "vi": "chế độ ăn",
+      "pron_vi": "đai-ợt",
+      "emoji": "🥗"
+    },
+    {
+      "id": "d053-v04",
+      "en": "sweet",
+      "vi": "ngọt",
+      "pron_vi": "xuýt",
+      "emoji": "🍬"
+    },
+    {
+      "id": "d053-v05",
+      "en": "sour",
+      "vi": "chua",
+      "pron_vi": "xao-ơ",
+      "emoji": "🍋"
+    },
+    {
+      "id": "d053-v06",
+      "en": "salty",
+      "vi": "mặn",
+      "pron_vi": "xôl-ti",
+      "emoji": "🧂"
+    },
+    {
+      "id": "d053-v07",
+      "en": "bitter",
+      "vi": "đắng",
+      "pron_vi": "bí-tơ",
+      "emoji": "😖"
+    },
+    {
+      "id": "d053-v08",
+      "en": "without",
+      "vi": "không có",
+      "pron_vi": "guít-aot",
+      "emoji": "🚫"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d053-p01",
+      "en": "I'm allergic to seafood.",
+      "vi": "Tôi bị dị ứng hải sản.",
+      "reply_en": "OK, no seafood."
+    },
+    {
+      "id": "d053-p02",
+      "en": "I'm on a diet.",
+      "vi": "Tôi đang ăn kiêng.",
+      "reply_en": "I understand."
+    },
+    {
+      "id": "d053-p03",
+      "en": "Can I have it without sugar?",
+      "vi": "Cho tôi món này không đường được không?",
+      "reply_en": "Sure."
+    },
+    {
+      "id": "d053-p04",
+      "en": "It's too sweet.",
+      "vi": "Nó ngọt quá.",
+      "reply_en": "I'll change it."
+    }
+  ],
+  "grammar_tip": {
+    "title": "too + tính từ",
+    "explain_vi": "too + tính từ = quá mức không mong muốn: too sweet (quá ngọt), too expensive (quá đắt). Không nhầm với very (rất).",
+    "examples": [
+      "It's too hot.",
+      "The soup is too salty."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d053-v06",
+      "options": [
+        "vegetarian",
+        "diet",
+        "salty"
+      ],
+      "answer": "salty"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d053-v05",
+      "options": [
+        "diet",
+        "sour",
+        "allergic"
+      ],
+      "answer": "sour"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d053-v04",
+      "options": [
+        "vegetarian",
+        "sour",
+        "sweet"
+      ],
+      "answer": "sweet"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d053-v03",
+      "options": [
+        "allergic",
+        "diet",
+        "vegetarian"
+      ],
+      "answer": "diet"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "allergic",
+          "dị ứng"
+        ],
+        [
+          "vegetarian",
+          "người ăn chay"
+        ],
+        [
+          "diet",
+          "chế độ ăn"
+        ],
+        [
+          "sweet",
+          "ngọt"
+        ],
+        [
+          "sour",
+          "chua"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "mặn",
+      "options": [
+        "salty",
+        "sour",
+        "bitter"
+      ],
+      "answer": "salty"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chua",
+      "options": [
+        "sour",
+        "sweet",
+        "salty"
+      ],
+      "answer": "sour"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi bị dị ứng hải sản.",
+      "words": [
+        "I'm",
+        "seafood.",
+        "allergic",
+        "to"
+      ],
+      "answer": "I'm allergic to seafood."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi đang ăn kiêng.",
+      "words": [
+        "a",
+        "on",
+        "diet.",
+        "I'm"
+      ],
+      "answer": "I'm on a diet."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cho tôi món này không đường được không?",
+      "words": [
+        "it",
+        "sugar?",
+        "I",
+        "without",
+        "have",
+        "Can"
+      ],
+      "answer": "Can I have it without sugar?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Nó ngọt quá.",
+      "words": [
+        "sweet.",
+        "too",
+        "It's"
+      ],
+      "answer": "It's too sweet."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'm allergic to ____.",
+      "options": [
+        "seafood",
+        "diet",
+        "sour"
+      ],
+      "answer": "seafood"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'm on a ____.",
+      "options": [
+        "allergic",
+        "diet",
+        "bitter"
+      ],
+      "answer": "diet"
+    }
+  ],
+  "review_from": [
+    51,
+    52
+  ],
+  "speaking": {
+    "scenario_vi": "Nói về khẩu vị, món dị ứng, chế độ ăn",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 53/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nói về khẩu vị, món dị ứng, chế độ ăn\nTÌNH HUỐNG: Nói về khẩu vị, món dị ứng, chế độ ăn. Bạn đóng vai nhân viên phục vụ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'm allergic to seafood.; I'm on a diet.; Can I have it without sugar?; It's too sweet.; allergic; vegetarian; diet; sweet\nCỤM CŨ CẦN GÀI LẠI: I'd like to book a table for four.; Do you have a table by the window?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "day": 132,
+  "month": 5,
+  "type": "review",
+  "level": "B1",
+  "title": "Ôn tập ngày 127-131",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d127-v01",
+      "en": "have you ever",
+      "vi": "bạn đã bao giờ",
+      "emoji": "🌍"
+    },
+    {
+      "id": "d127-v02",
+      "en": "I have never",
+      "vi": "tôi chưa từng",
+      "emoji": "🌍"
+    },
+    {
+      "id": "d128-v01",
+      "en": "for + khoảng thời gian",
+      "vi": "trong (bao lâu)",
+      "emoji": "⏳"
+    },
+    {
+      "id": "d128-v02",
+      "en": "since + mốc thời gian",
+      "vi": "từ khi",
+      "emoji": "⏳"
+    },
+    {
+      "id": "d129-v01",
+      "en": "the first time",
+      "vi": "lần đầu tiên",
+      "emoji": "🌟"
+    },
+    {
+      "id": "d129-v02",
+      "en": "I was nervous",
+      "vi": "tôi đã lo lắng",
+      "emoji": "🌟"
+    },
+    {
+      "id": "d130-v01",
+      "en": "experience",
+      "vi": "kinh nghiệm",
+      "emoji": "💼"
+    },
+    {
+      "id": "d130-v02",
+      "en": "I have worked as",
+      "vi": "tôi đã làm với vai trò",
+      "emoji": "💼"
+    },
+    {
+      "id": "d131-v01",
+      "en": "it's about",
+      "vi": "nó nói về",
+      "emoji": "🎬"
+    },
+    {
+      "id": "d131-v02",
+      "en": "the main character",
+      "vi": "nhân vật chính",
+      "emoji": "🎬"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d127-p01",
+      "en": "Have you ever been to Japan?",
+      "vi": "Bạn đã từng đến Nhật chưa?",
+      "reply_en": "No, I haven't."
+    },
+    {
+      "id": "d128-p01",
+      "en": "How long have you lived here?",
+      "vi": "Bạn sống ở đây bao lâu rồi?",
+      "reply_en": "For five years."
+    },
+    {
+      "id": "d129-p01",
+      "en": "It was my first time on a plane.",
+      "vi": "Đó là lần đầu tôi đi máy bay.",
+      "reply_en": "Were you nervous?"
+    },
+    {
+      "id": "d130-p01",
+      "en": "I have worked as a driver for ten years.",
+      "vi": "Tôi đã làm tài xế mười năm.",
+      "reply_en": "That's a lot of experience."
+    },
+    {
+      "id": "d131-p01",
+      "en": "It's about a family in the countryside.",
+      "vi": "Phim nói về một gia đình ở nông thôn.",
+      "reply_en": "Sounds nice."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d131-v02",
+      "options": [
+        "the main character",
+        "have you ever",
+        "I have worked as"
+      ],
+      "answer": "the main character"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d127-v01",
+      "options": [
+        "for + khoảng thời gian",
+        "have you ever",
+        "I was nervous"
+      ],
+      "answer": "have you ever"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d130-v01",
+      "options": [
+        "the first time",
+        "since + mốc thời gian",
+        "experience"
+      ],
+      "answer": "experience"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d128-v02",
+      "options": [
+        "since + mốc thời gian",
+        "I was nervous",
+        "experience"
+      ],
+      "answer": "since + mốc thời gian"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "I have worked as",
+          "tôi đã làm với vai trò"
+        ],
+        [
+          "experience",
+          "kinh nghiệm"
+        ],
+        [
+          "have you ever",
+          "bạn đã bao giờ"
+        ],
+        [
+          "for + khoảng thời gian",
+          "trong (bao lâu)"
+        ],
+        [
+          "the first time",
+          "lần đầu tiên"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tôi chưa từng",
+      "options": [
+        "for + khoảng thời gian",
+        "I have never",
+        "the main character"
+      ],
+      "answer": "I have never"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "trong (bao lâu)",
+      "options": [
+        "for + khoảng thời gian",
+        "I was nervous",
+        "it's about"
+      ],
+      "answer": "for + khoảng thời gian"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn đã từng đến Nhật chưa?",
+      "words": [
+        "ever",
+        "you",
+        "been",
+        "to",
+        "Japan?",
+        "Have"
+      ],
+      "answer": "Have you ever been to Japan?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn sống ở đây bao lâu rồi?",
+      "words": [
+        "you",
+        "here?",
+        "How",
+        "long",
+        "have",
+        "lived"
+      ],
+      "answer": "How long have you lived here?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đó là lần đầu tôi đi máy bay.",
+      "words": [
+        "on",
+        "time",
+        "my",
+        "was",
+        "a",
+        "It",
+        "plane.",
+        "first"
+      ],
+      "answer": "It was my first time on a plane."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi đã làm tài xế mười năm.",
+      "words": [
+        "I",
+        "driver",
+        "worked",
+        "for",
+        "have",
+        "ten",
+        "as",
+        "years.",
+        "a"
+      ],
+      "answer": "I have worked as a driver for ten years."
+    },
+    {
+      "type": "arrange",
+      "vi": "Phim nói về một gia đình ở nông thôn.",
+      "words": [
+        "the",
+        "family",
+        "in",
+        "a",
+        "about",
+        "countryside.",
+        "It's"
+      ],
+      "answer": "It's about a family in the countryside."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Have you ever been to ____?",
+      "options": [
+        "experience",
+        "Japan"
+      ],
+      "answer": "Japan"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How long have you lived ____?",
+      "options": [
+        "experience",
+        "here"
+      ],
+      "answer": "here"
+    }
+  ],
+  "review_from": [
+    127,
+    128,
+    129,
+    130,
+    131
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Have you ever...?; For và since; Chuyện lần đầu tiên; Kể kinh nghiệm làm việc; Kể về phim, sách, chương trình",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 132/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Have you ever...?; For và since; Chuyện lần đầu tiên; Kể kinh nghiệm làm việc; Kể về phim, sách, chương trình. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Have you ever been to Japan?; How long have you lived here?; It was my first time on a plane.; I have worked as a driver for ten years.; It's about a family in the countryside.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Have you ever...?, For và since, Chuyện lần đầu tiên, Kể kinh nghiệm làm việc, Kể về phim, sách, chương trình\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

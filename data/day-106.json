@@ -1,0 +1,253 @@
+{
+  "day": 106,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Nhận lời, từ chối lịch sự",
+  "hero": "🙏",
+  "goal": "Cuối ngày bạn có thể: từ chối lịch sự và nhận lời.",
+  "vocab": [
+    {
+      "id": "d106-v01",
+      "en": "accept",
+      "vi": "nhận lời",
+      "emoji": "✅"
+    },
+    {
+      "id": "d106-v02",
+      "en": "refuse",
+      "vi": "từ chối",
+      "emoji": "❌"
+    },
+    {
+      "id": "d106-v03",
+      "en": "unfortunately",
+      "vi": "tiếc là",
+      "emoji": "😔"
+    },
+    {
+      "id": "d106-v04",
+      "en": "another time",
+      "vi": "dịp khác",
+      "emoji": "🔄"
+    },
+    {
+      "id": "d106-v05",
+      "en": "busy",
+      "vi": "bận",
+      "emoji": "⏰"
+    },
+    {
+      "id": "d106-v06",
+      "en": "maybe",
+      "vi": "có thể",
+      "emoji": "🤷"
+    },
+    {
+      "id": "d106-v07",
+      "en": "sounds great",
+      "vi": "nghe hay đấy",
+      "emoji": "👍"
+    },
+    {
+      "id": "d106-v08",
+      "en": "thanks anyway",
+      "vi": "dù sao cũng cảm ơn",
+      "emoji": "🙏"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d106-p01",
+      "en": "I'd love to, but I'm busy.",
+      "vi": "Tôi rất muốn nhưng tôi bận.",
+      "reply_en": "Maybe another time."
+    },
+    {
+      "id": "d106-p02",
+      "en": "Unfortunately, I can't come.",
+      "vi": "Tiếc là tôi không đến được.",
+      "reply_en": "That's OK."
+    },
+    {
+      "id": "d106-p03",
+      "en": "That sounds great!",
+      "vi": "Nghe hay đấy!",
+      "reply_en": "See you there."
+    },
+    {
+      "id": "d106-p04",
+      "en": "Thanks for inviting me.",
+      "vi": "Cảm ơn bạn đã mời tôi.",
+      "reply_en": "You're welcome."
+    }
+  ],
+  "grammar_tip": {
+    "title": "I'd love to, but...",
+    "explain_vi": "Từ chối lịch sự: lời cảm ơn + lý do ngắn + gợi ý lần sau. I'd love to, but I have to work. Maybe next time?",
+    "examples": [
+      "I'd love to, but I'm tired."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d106-v06",
+      "options": [
+        "another time",
+        "unfortunately",
+        "maybe"
+      ],
+      "answer": "maybe"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d106-v01",
+      "options": [
+        "busy",
+        "accept",
+        "thanks anyway"
+      ],
+      "answer": "accept"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d106-v03",
+      "options": [
+        "unfortunately",
+        "maybe",
+        "refuse"
+      ],
+      "answer": "unfortunately"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d106-v02",
+      "options": [
+        "refuse",
+        "another time",
+        "accept"
+      ],
+      "answer": "refuse"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "another time",
+          "dịp khác"
+        ],
+        [
+          "thanks anyway",
+          "dù sao cũng cảm ơn"
+        ],
+        [
+          "unfortunately",
+          "tiếc là"
+        ],
+        [
+          "busy",
+          "bận"
+        ],
+        [
+          "refuse",
+          "từ chối"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "dịp khác",
+      "options": [
+        "accept",
+        "another time",
+        "maybe"
+      ],
+      "answer": "another time"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "từ chối",
+      "options": [
+        "refuse",
+        "accept",
+        "thanks anyway"
+      ],
+      "answer": "refuse"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi rất muốn nhưng tôi bận.",
+      "words": [
+        "busy.",
+        "but",
+        "to,",
+        "I'm",
+        "I'd",
+        "love"
+      ],
+      "answer": "I'd love to, but I'm busy."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tiếc là tôi không đến được.",
+      "words": [
+        "can't",
+        "Unfortunately,",
+        "I",
+        "come."
+      ],
+      "answer": "Unfortunately, I can't come."
+    },
+    {
+      "type": "arrange",
+      "vi": "Nghe hay đấy!",
+      "words": [
+        "sounds",
+        "That",
+        "great!"
+      ],
+      "answer": "That sounds great!"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cảm ơn bạn đã mời tôi.",
+      "words": [
+        "me.",
+        "inviting",
+        "for",
+        "Thanks"
+      ],
+      "answer": "Thanks for inviting me."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'd love to, but ____ busy.",
+      "options": [
+        "I'm",
+        "unfortunately",
+        "accept"
+      ],
+      "answer": "I'm"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Unfortunately, I ____ come.",
+      "options": [
+        "accept",
+        "can't",
+        "busy"
+      ],
+      "answer": "can't"
+    }
+  ],
+  "review_from": [
+    104,
+    105
+  ],
+  "speaking": {
+    "scenario_vi": "Từ chối lịch sự và nhận lời",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 106/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Từ chối lịch sự và nhận lời\nTÌNH HUỐNG: Từ chối lịch sự và nhận lời. Bạn đóng vai một người bạn mời đi chơi; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd love to, but I'm busy.; Unfortunately, I can't come.; That sounds great!; Thanks for inviting me.; accept; refuse; unfortunately; another time\nCỤM CŨ CẦN GÀI LẠI: Would you like to have dinner with me?; Are you free on Saturday?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

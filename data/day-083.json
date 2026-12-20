@@ -1,0 +1,265 @@
+{
+  "day": 83,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Thói quen lành mạnh",
+  "hero": "🏃",
+  "goal": "Cuối ngày bạn có thể: nói về thói quen tốt cho sức khỏe.",
+  "vocab": [
+    {
+      "id": "d083-v01",
+      "en": "healthy",
+      "vi": "khỏe mạnh",
+      "pron_vi": "hel-thi",
+      "emoji": "💪"
+    },
+    {
+      "id": "d083-v02",
+      "en": "exercise",
+      "vi": "tập thể dục",
+      "pron_vi": "éc-xơ-xai-z",
+      "emoji": "🏃"
+    },
+    {
+      "id": "d083-v03",
+      "en": "walk",
+      "vi": "đi bộ",
+      "pron_vi": "guók",
+      "emoji": "🚶"
+    },
+    {
+      "id": "d083-v04",
+      "en": "junk food",
+      "vi": "đồ ăn vặt kém lành mạnh",
+      "pron_vi": "giăng-k phút",
+      "emoji": "🍔"
+    },
+    {
+      "id": "d083-v05",
+      "en": "vitamin",
+      "vi": "vi-ta-min",
+      "pron_vi": "vi-tờ-min",
+      "emoji": "💊"
+    },
+    {
+      "id": "d083-v06",
+      "en": "sleep",
+      "vi": "giấc ngủ",
+      "pron_vi": "xlíp",
+      "emoji": "😴"
+    },
+    {
+      "id": "d083-v07",
+      "en": "stress",
+      "vi": "căng thẳng",
+      "pron_vi": "xtrét-x",
+      "emoji": "😰"
+    },
+    {
+      "id": "d083-v08",
+      "en": "health",
+      "vi": "sức khỏe",
+      "pron_vi": "hel-th",
+      "emoji": "❤️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d083-p01",
+      "en": "How often do you exercise?",
+      "vi": "Bạn tập thể dục bao lâu một lần?",
+      "reply_en": "Three times a week."
+    },
+    {
+      "id": "d083-p02",
+      "en": "I try to eat healthy food.",
+      "vi": "Tôi cố gắng ăn đồ lành mạnh.",
+      "reply_en": "That's great."
+    },
+    {
+      "id": "d083-p03",
+      "en": "I don't sleep enough.",
+      "vi": "Tôi ngủ không đủ.",
+      "reply_en": "You should sleep earlier."
+    },
+    {
+      "id": "d083-p04",
+      "en": "Walking is good for your health.",
+      "vi": "Đi bộ tốt cho sức khỏe.",
+      "reply_en": "I agree."
+    }
+  ],
+  "grammar_tip": {
+    "title": "good for / bad for",
+    "explain_vi": "good for + danh từ: tốt cho; bad for: có hại cho. Sleep is good for your health. Junk food is bad for you.",
+    "examples": [
+      "Fruit is good for you."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d083-v02",
+      "options": [
+        "junk food",
+        "exercise",
+        "sleep"
+      ],
+      "answer": "exercise"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d083-v03",
+      "options": [
+        "vitamin",
+        "walk",
+        "sleep"
+      ],
+      "answer": "walk"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d083-v01",
+      "options": [
+        "healthy",
+        "vitamin",
+        "junk food"
+      ],
+      "answer": "healthy"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d083-v06",
+      "options": [
+        "sleep",
+        "healthy",
+        "junk food"
+      ],
+      "answer": "sleep"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "stress",
+          "căng thẳng"
+        ],
+        [
+          "healthy",
+          "khỏe mạnh"
+        ],
+        [
+          "sleep",
+          "giấc ngủ"
+        ],
+        [
+          "exercise",
+          "tập thể dục"
+        ],
+        [
+          "junk food",
+          "đồ ăn vặt kém lành mạnh"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đi bộ",
+      "options": [
+        "healthy",
+        "health",
+        "walk"
+      ],
+      "answer": "walk"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "giấc ngủ",
+      "options": [
+        "stress",
+        "junk food",
+        "sleep"
+      ],
+      "answer": "sleep"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn tập thể dục bao lâu một lần?",
+      "words": [
+        "you",
+        "exercise?",
+        "How",
+        "often",
+        "do"
+      ],
+      "answer": "How often do you exercise?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi cố gắng ăn đồ lành mạnh.",
+      "words": [
+        "to",
+        "eat",
+        "healthy",
+        "try",
+        "food.",
+        "I"
+      ],
+      "answer": "I try to eat healthy food."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi ngủ không đủ.",
+      "words": [
+        "sleep",
+        "I",
+        "enough.",
+        "don't"
+      ],
+      "answer": "I don't sleep enough."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đi bộ tốt cho sức khỏe.",
+      "words": [
+        "for",
+        "your",
+        "Walking",
+        "good",
+        "is",
+        "health."
+      ],
+      "answer": "Walking is good for your health."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How ____ do you exercise?",
+      "options": [
+        "often",
+        "sleep",
+        "healthy"
+      ],
+      "answer": "often"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I ____ to eat healthy food.",
+      "options": [
+        "try",
+        "exercise",
+        "stress"
+      ],
+      "answer": "try"
+    }
+  ],
+  "review_from": [
+    81,
+    82
+  ],
+  "speaking": {
+    "scenario_vi": "Nói về thói quen tốt cho sức khỏe",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 83/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Nói về thói quen tốt cho sức khỏe\nTÌNH HUỐNG: Nói về thói quen tốt cho sức khỏe. Bạn đóng vai người bạn quan tâm sức khỏe; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How often do you exercise?; I try to eat healthy food.; I don't sleep enough.; Walking is good for your health.; healthy; exercise; walk; junk food\nCỤM CŨ CẦN GÀI LẠI: Do you have something for a cough?; How often should I take it?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

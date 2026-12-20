@@ -1,0 +1,270 @@
+{
+  "day": 35,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Buổi tối, đi ngủ",
+  "hero": "🌙",
+  "goal": "Cuối ngày bạn có thể: kể buổi tối của mình và giờ đi ngủ.",
+  "vocab": [
+    {
+      "id": "d035-v01",
+      "en": "come home",
+      "vi": "về nhà",
+      "pron_vi": "căm hôm",
+      "emoji": "🏡"
+    },
+    {
+      "id": "d035-v02",
+      "en": "relax",
+      "vi": "thư giãn",
+      "pron_vi": "ri-láx",
+      "emoji": "🛋️"
+    },
+    {
+      "id": "d035-v03",
+      "en": "watch TV",
+      "vi": "xem ti vi",
+      "pron_vi": "goát ti-vi",
+      "emoji": "📺"
+    },
+    {
+      "id": "d035-v04",
+      "en": "read a book",
+      "vi": "đọc sách",
+      "pron_vi": "rít ờ búc",
+      "emoji": "📖"
+    },
+    {
+      "id": "d035-v05",
+      "en": "go to bed",
+      "vi": "đi ngủ",
+      "pron_vi": "gô tu bét",
+      "emoji": "🛏️"
+    },
+    {
+      "id": "d035-v06",
+      "en": "fall asleep",
+      "vi": "ngủ thiếp đi",
+      "pron_vi": "phôl ờ-xlíp",
+      "emoji": "😴"
+    },
+    {
+      "id": "d035-v07",
+      "en": "tired",
+      "vi": "mệt",
+      "pron_vi": "tai-ợt",
+      "emoji": "😩"
+    },
+    {
+      "id": "d035-v08",
+      "en": "sleepy",
+      "vi": "buồn ngủ",
+      "pron_vi": "xlí-pi",
+      "emoji": "🥱"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d035-p01",
+      "en": "I come home at six.",
+      "vi": "Tôi về nhà lúc sáu giờ.",
+      "reply_en": "Me too."
+    },
+    {
+      "id": "d035-p02",
+      "en": "I usually relax after dinner.",
+      "vi": "Tôi thường thư giãn sau bữa tối.",
+      "reply_en": "Good idea."
+    },
+    {
+      "id": "d035-p03",
+      "en": "What time do you go to bed?",
+      "vi": "Mấy giờ bạn đi ngủ?",
+      "reply_en": "About ten."
+    },
+    {
+      "id": "d035-p04",
+      "en": "I'm tired, so I go to bed early.",
+      "vi": "Tôi mệt nên đi ngủ sớm.",
+      "reply_en": "Sleep well!"
+    }
+  ],
+  "grammar_tip": {
+    "title": "so và because",
+    "explain_vi": "so chỉ kết quả (nên), because chỉ lý do (vì). I'm tired, so I go to bed. = I go to bed because I'm tired.",
+    "examples": [
+      "I'm hungry, so I eat.",
+      "I stay home because it rains."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d035-v03",
+      "options": [
+        "come home",
+        "watch TV",
+        "relax"
+      ],
+      "answer": "watch TV"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d035-v01",
+      "options": [
+        "come home",
+        "read a book",
+        "tired"
+      ],
+      "answer": "come home"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d035-v07",
+      "options": [
+        "go to bed",
+        "come home",
+        "tired"
+      ],
+      "answer": "tired"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d035-v02",
+      "options": [
+        "come home",
+        "read a book",
+        "relax"
+      ],
+      "answer": "relax"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "relax",
+          "thư giãn"
+        ],
+        [
+          "sleepy",
+          "buồn ngủ"
+        ],
+        [
+          "tired",
+          "mệt"
+        ],
+        [
+          "fall asleep",
+          "ngủ thiếp đi"
+        ],
+        [
+          "read a book",
+          "đọc sách"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ngủ thiếp đi",
+      "options": [
+        "fall asleep",
+        "go to bed",
+        "relax"
+      ],
+      "answer": "fall asleep"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "mệt",
+      "options": [
+        "fall asleep",
+        "tired",
+        "watch TV"
+      ],
+      "answer": "tired"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi về nhà lúc sáu giờ.",
+      "words": [
+        "at",
+        "I",
+        "come",
+        "home",
+        "six."
+      ],
+      "answer": "I come home at six."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thường thư giãn sau bữa tối.",
+      "words": [
+        "dinner.",
+        "I",
+        "usually",
+        "after",
+        "relax"
+      ],
+      "answer": "I usually relax after dinner."
+    },
+    {
+      "type": "arrange",
+      "vi": "Mấy giờ bạn đi ngủ?",
+      "words": [
+        "to",
+        "What",
+        "go",
+        "time",
+        "do",
+        "bed?",
+        "you"
+      ],
+      "answer": "What time do you go to bed?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi mệt nên đi ngủ sớm.",
+      "words": [
+        "bed",
+        "tired,",
+        "go",
+        "I'm",
+        "to",
+        "early.",
+        "so",
+        "I"
+      ],
+      "answer": "I'm tired, so I go to bed early."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I come home at ____.",
+      "options": [
+        "sleepy",
+        "tired",
+        "six"
+      ],
+      "answer": "six"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I usually relax ____ dinner.",
+      "options": [
+        "tired",
+        "relax",
+        "after"
+      ],
+      "answer": "after"
+    }
+  ],
+  "review_from": [
+    33,
+    34
+  ],
+  "speaking": {
+    "scenario_vi": "Kể buổi tối của mình và giờ đi ngủ",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 35/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Kể buổi tối của mình và giờ đi ngủ\nTÌNH HUỐNG: Kể buổi tối của mình và giờ đi ngủ. Bạn đóng vai người bạn cùng phòng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I come home at six.; I usually relax after dinner.; What time do you go to bed?; I'm tired, so I go to bed early.; come home; relax; watch TV; read a book\nCỤM CŨ CẦN GÀI LẠI: How do you go to work?; It takes thirty minutes.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

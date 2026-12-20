@@ -1,0 +1,267 @@
+{
+  "day": 85,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Cửa hàng, tìm hàng",
+  "hero": "🏪",
+  "goal": "Cuối ngày bạn có thể: hỏi tìm món hàng trong cửa hàng.",
+  "vocab": [
+    {
+      "id": "d085-v01",
+      "en": "shelf",
+      "vi": "kệ hàng",
+      "pron_vi": "xelf",
+      "emoji": "🗄️"
+    },
+    {
+      "id": "d085-v02",
+      "en": "aisle",
+      "vi": "lối đi giữa các kệ",
+      "pron_vi": "ai-ồ",
+      "emoji": "🛒"
+    },
+    {
+      "id": "d085-v03",
+      "en": "section",
+      "vi": "khu vực",
+      "pron_vi": "xếc-sần",
+      "emoji": "📍"
+    },
+    {
+      "id": "d085-v04",
+      "en": "brand",
+      "vi": "nhãn hiệu",
+      "pron_vi": "brănd",
+      "emoji": "🏷️"
+    },
+    {
+      "id": "d085-v05",
+      "en": "cheaper",
+      "vi": "rẻ hơn",
+      "pron_vi": "chí-pơ",
+      "emoji": "💸"
+    },
+    {
+      "id": "d085-v06",
+      "en": "in stock",
+      "vi": "còn hàng",
+      "pron_vi": "in xtóc",
+      "emoji": "📦"
+    },
+    {
+      "id": "d085-v07",
+      "en": "out of stock",
+      "vi": "hết hàng",
+      "pron_vi": "aot ốp xtóc",
+      "emoji": "❌"
+    },
+    {
+      "id": "d085-v08",
+      "en": "looking for",
+      "vi": "đang tìm",
+      "pron_vi": "lúc-kinh pho",
+      "emoji": "🔍"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d085-p01",
+      "en": "I'm looking for a rice cooker.",
+      "vi": "Tôi đang tìm nồi cơm điện.",
+      "reply_en": "It's in aisle five."
+    },
+    {
+      "id": "d085-p02",
+      "en": "Where can I find soap?",
+      "vi": "Tôi tìm xà phòng ở đâu?",
+      "reply_en": "Over there, on the left."
+    },
+    {
+      "id": "d085-p03",
+      "en": "Do you have this in stock?",
+      "vi": "Món này còn hàng không?",
+      "reply_en": "Let me check."
+    },
+    {
+      "id": "d085-p04",
+      "en": "Do you have a cheaper one?",
+      "vi": "Có cái nào rẻ hơn không?",
+      "reply_en": "Yes, this one."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Where can I find...?",
+    "explain_vi": "Hỏi chỗ tìm hàng: Where can I find...? Is there a... here? Trả lời: It's in aisle three. / It's over there.",
+    "examples": [
+      "Where can I find milk?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d085-v02",
+      "options": [
+        "aisle",
+        "in stock",
+        "brand"
+      ],
+      "answer": "aisle"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d085-v05",
+      "options": [
+        "aisle",
+        "cheaper",
+        "looking for"
+      ],
+      "answer": "cheaper"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d085-v04",
+      "options": [
+        "brand",
+        "aisle",
+        "out of stock"
+      ],
+      "answer": "brand"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d085-v03",
+      "options": [
+        "section",
+        "cheaper",
+        "looking for"
+      ],
+      "answer": "section"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "looking for",
+          "đang tìm"
+        ],
+        [
+          "aisle",
+          "lối đi giữa các kệ"
+        ],
+        [
+          "shelf",
+          "kệ hàng"
+        ],
+        [
+          "brand",
+          "nhãn hiệu"
+        ],
+        [
+          "in stock",
+          "còn hàng"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "rẻ hơn",
+      "options": [
+        "in stock",
+        "out of stock",
+        "cheaper"
+      ],
+      "answer": "cheaper"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "nhãn hiệu",
+      "options": [
+        "looking for",
+        "shelf",
+        "brand"
+      ],
+      "answer": "brand"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi đang tìm nồi cơm điện.",
+      "words": [
+        "I'm",
+        "a",
+        "looking",
+        "rice",
+        "for",
+        "cooker."
+      ],
+      "answer": "I'm looking for a rice cooker."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi tìm xà phòng ở đâu?",
+      "words": [
+        "I",
+        "can",
+        "find",
+        "soap?",
+        "Where"
+      ],
+      "answer": "Where can I find soap?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Món này còn hàng không?",
+      "words": [
+        "you",
+        "this",
+        "stock?",
+        "Do",
+        "have",
+        "in"
+      ],
+      "answer": "Do you have this in stock?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Có cái nào rẻ hơn không?",
+      "words": [
+        "you",
+        "one?",
+        "a",
+        "cheaper",
+        "Do",
+        "have"
+      ],
+      "answer": "Do you have a cheaper one?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'm looking for a rice ____.",
+      "options": [
+        "section",
+        "aisle",
+        "cooker"
+      ],
+      "answer": "cooker"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Where can I ____ soap?",
+      "options": [
+        "shelf",
+        "aisle",
+        "find"
+      ],
+      "answer": "find"
+    }
+  ],
+  "review_from": [
+    82,
+    83
+  ],
+  "speaking": {
+    "scenario_vi": "Hỏi tìm món hàng trong cửa hàng",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 85/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Hỏi tìm món hàng trong cửa hàng\nTÌNH HUỐNG: Hỏi tìm món hàng trong cửa hàng. Bạn đóng vai nhân viên cửa hàng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'm looking for a rice cooker.; Where can I find soap?; Do you have this in stock?; Do you have a cheaper one?; shelf; aisle; section; brand\nCỤM CŨ CẦN GÀI LẠI: How often do you exercise?; I try to eat healthy food.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "day": 36,
+  "month": 2,
+  "type": "review",
+  "level": "A1+",
+  "title": "Ôn tập ngày 31-35",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d031-v01",
+      "en": "cereal",
+      "vi": "ngũ cốc",
+      "pron_vi": "xi-ri-ồ",
+      "emoji": "🥣"
+    },
+    {
+      "id": "d031-v02",
+      "en": "noodles",
+      "vi": "mì, phở, bún",
+      "pron_vi": "nu-đồz",
+      "emoji": "🍜"
+    },
+    {
+      "id": "d032-v01",
+      "en": "wash my face",
+      "vi": "rửa mặt",
+      "pron_vi": "guốs mai phây-x",
+      "emoji": "🧼"
+    },
+    {
+      "id": "d032-v02",
+      "en": "comb my hair",
+      "vi": "chải tóc",
+      "pron_vi": "côm mai he-ơ",
+      "emoji": "💇"
+    },
+    {
+      "id": "d033-v01",
+      "en": "breakfast",
+      "vi": "bữa sáng",
+      "pron_vi": "brếch-phờ-xừ",
+      "emoji": "🍳"
+    },
+    {
+      "id": "d033-v02",
+      "en": "lunch",
+      "vi": "bữa trưa",
+      "pron_vi": "lăn-ch",
+      "emoji": "🍱"
+    },
+    {
+      "id": "d034-v01",
+      "en": "bus",
+      "vi": "xe buýt",
+      "pron_vi": "bắs",
+      "emoji": "🚌"
+    },
+    {
+      "id": "d034-v02",
+      "en": "motorbike",
+      "vi": "xe máy",
+      "pron_vi": "mô-tơ-baik",
+      "emoji": "🛵"
+    },
+    {
+      "id": "d035-v01",
+      "en": "come home",
+      "vi": "về nhà",
+      "pron_vi": "căm hôm",
+      "emoji": "🏡"
+    },
+    {
+      "id": "d035-v02",
+      "en": "relax",
+      "vi": "thư giãn",
+      "pron_vi": "ri-láx",
+      "emoji": "🛋️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d031-p01",
+      "en": "What do you have for breakfast?",
+      "vi": "Bạn ăn gì vào bữa sáng?",
+      "reply_en": "I usually have noodles."
+    },
+    {
+      "id": "d032-p01",
+      "en": "I wash my face every morning.",
+      "vi": "Tôi rửa mặt mỗi sáng.",
+      "reply_en": "Me too."
+    },
+    {
+      "id": "d033-p01",
+      "en": "What time do you have lunch?",
+      "vi": "Mấy giờ bạn ăn trưa?",
+      "reply_en": "At twelve."
+    },
+    {
+      "id": "d034-p01",
+      "en": "How do you go to work?",
+      "vi": "Bạn đi làm bằng gì?",
+      "reply_en": "I go by motorbike."
+    },
+    {
+      "id": "d035-p01",
+      "en": "I come home at six.",
+      "vi": "Tôi về nhà lúc sáu giờ.",
+      "reply_en": "Me too."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d032-v02",
+      "options": [
+        "bus",
+        "comb my hair",
+        "lunch"
+      ],
+      "answer": "comb my hair"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d035-v02",
+      "options": [
+        "wash my face",
+        "relax",
+        "bus"
+      ],
+      "answer": "relax"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d034-v01",
+      "options": [
+        "relax",
+        "bus",
+        "noodles"
+      ],
+      "answer": "bus"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d035-v01",
+      "options": [
+        "breakfast",
+        "bus",
+        "come home"
+      ],
+      "answer": "come home"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "relax",
+          "thư giãn"
+        ],
+        [
+          "motorbike",
+          "xe máy"
+        ],
+        [
+          "noodles",
+          "mì, phở, bún"
+        ],
+        [
+          "bus",
+          "xe buýt"
+        ],
+        [
+          "lunch",
+          "bữa trưa"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "rửa mặt",
+      "options": [
+        "breakfast",
+        "noodles",
+        "wash my face"
+      ],
+      "answer": "wash my face"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "thư giãn",
+      "options": [
+        "relax",
+        "motorbike",
+        "noodles"
+      ],
+      "answer": "relax"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn ăn gì vào bữa sáng?",
+      "words": [
+        "for",
+        "do",
+        "What",
+        "breakfast?",
+        "have",
+        "you"
+      ],
+      "answer": "What do you have for breakfast?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi rửa mặt mỗi sáng.",
+      "words": [
+        "I",
+        "every",
+        "my",
+        "wash",
+        "face",
+        "morning."
+      ],
+      "answer": "I wash my face every morning."
+    },
+    {
+      "type": "arrange",
+      "vi": "Mấy giờ bạn ăn trưa?",
+      "words": [
+        "have",
+        "time",
+        "lunch?",
+        "do",
+        "you",
+        "What"
+      ],
+      "answer": "What time do you have lunch?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn đi làm bằng gì?",
+      "words": [
+        "you",
+        "How",
+        "to",
+        "work?",
+        "do",
+        "go"
+      ],
+      "answer": "How do you go to work?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi về nhà lúc sáu giờ.",
+      "words": [
+        "home",
+        "I",
+        "at",
+        "come",
+        "six."
+      ],
+      "answer": "I come home at six."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What do ____ have for breakfast?",
+      "options": [
+        "you",
+        "bus",
+        "lunch"
+      ],
+      "answer": "you"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I wash my ____ every morning.",
+      "options": [
+        "face",
+        "noodles",
+        "bus"
+      ],
+      "answer": "face"
+    }
+  ],
+  "review_from": [
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Bữa sáng của tôi; Vệ sinh, tắm rửa, thay đồ; Các bữa ăn trong ngày; Đi làm, đi học, phương tiện; Buổi tối, đi ngủ",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 36/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Bữa sáng của tôi; Vệ sinh, tắm rửa, thay đồ; Các bữa ăn trong ngày; Đi làm, đi học, phương tiện; Buổi tối, đi ngủ. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What do you have for breakfast?; I wash my face every morning.; What time do you have lunch?; How do you go to work?; I come home at six.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Bữa sáng của tôi, Vệ sinh, tắm rửa, thay đồ, Các bữa ăn trong ngày, Đi làm, đi học, phương tiện, Buổi tối, đi ngủ\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

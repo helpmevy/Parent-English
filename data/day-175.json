@@ -1,0 +1,271 @@
+{
+  "day": 175,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Tự giới thiệu 3 phút",
+  "hero": "🎤",
+  "goal": "Cuối ngày bạn có thể: tự giới thiệu liền mạch trong 3 phút.",
+  "vocab": [
+    {
+      "id": "d175-v01",
+      "en": "let me start by",
+      "vi": "để tôi bắt đầu bằng",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d175-v02",
+      "en": "background",
+      "vi": "xuất thân, nền tảng",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d175-v03",
+      "en": "experience",
+      "vi": "kinh nghiệm",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d175-v04",
+      "en": "what I enjoy",
+      "vi": "điều tôi thích",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d175-v05",
+      "en": "looking forward to",
+      "vi": "mong chờ",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d175-v06",
+      "en": "to sum up",
+      "vi": "tóm lại",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d175-v07",
+      "en": "in my free time",
+      "vi": "lúc rảnh",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d175-v08",
+      "en": "one of my goals",
+      "vi": "một trong những mục tiêu",
+      "emoji": "🎤"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d175-p01",
+      "en": "Let me start by telling you about my background.",
+      "vi": "Để tôi bắt đầu bằng nền tảng của mình.",
+      "reply_en": "Please go ahead."
+    },
+    {
+      "id": "d175-p02",
+      "en": "I come from a small family and I work as a driver.",
+      "vi": "Tôi đến từ gia đình nhỏ và tôi làm tài xế.",
+      "reply_en": "Interesting."
+    },
+    {
+      "id": "d175-p03",
+      "en": "In my free time, I enjoy learning English.",
+      "vi": "Lúc rảnh tôi thích học tiếng Anh.",
+      "reply_en": "That's great."
+    },
+    {
+      "id": "d175-p04",
+      "en": "To sum up, I'm hardworking and friendly.",
+      "vi": "Tóm lại tôi chăm chỉ và thân thiện.",
+      "reply_en": "Thank you for sharing."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Bài nói 3 phút",
+    "explain_vi": "Chia ba phần: giới thiệu (tên, quê), phần chính (công việc, gia đình, sở thích), kết (mục tiêu). Mỗi phần 3-4 câu. Luyện cho tự nhiên chứ không cần thuộc lòng.",
+    "examples": [
+      "Let me tell you about myself."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d175-v02",
+      "options": [
+        "background",
+        "let me start by",
+        "to sum up"
+      ],
+      "answer": "background"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d175-v06",
+      "options": [
+        "one of my goals",
+        "in my free time",
+        "to sum up"
+      ],
+      "answer": "to sum up"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d175-v07",
+      "options": [
+        "looking forward to",
+        "one of my goals",
+        "in my free time"
+      ],
+      "answer": "in my free time"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d175-v04",
+      "options": [
+        "background",
+        "what I enjoy",
+        "let me start by"
+      ],
+      "answer": "what I enjoy"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "experience",
+          "kinh nghiệm"
+        ],
+        [
+          "one of my goals",
+          "một trong những mục tiêu"
+        ],
+        [
+          "to sum up",
+          "tóm lại"
+        ],
+        [
+          "in my free time",
+          "lúc rảnh"
+        ],
+        [
+          "looking forward to",
+          "mong chờ"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "điều tôi thích",
+      "options": [
+        "let me start by",
+        "background",
+        "what I enjoy"
+      ],
+      "answer": "what I enjoy"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "kinh nghiệm",
+      "options": [
+        "looking forward to",
+        "one of my goals",
+        "experience"
+      ],
+      "answer": "experience"
+    },
+    {
+      "type": "arrange",
+      "vi": "Để tôi bắt đầu bằng nền tảng của mình.",
+      "words": [
+        "about",
+        "me",
+        "background.",
+        "Let",
+        "by",
+        "telling",
+        "start",
+        "you",
+        "my"
+      ],
+      "answer": "Let me start by telling you about my background."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi đến từ gia đình nhỏ và tôi làm tài xế.",
+      "words": [
+        "as",
+        "work",
+        "driver.",
+        "I",
+        "and",
+        "a",
+        "come",
+        "a",
+        "family",
+        "from",
+        "I",
+        "small"
+      ],
+      "answer": "I come from a small family and I work as a driver."
+    },
+    {
+      "type": "arrange",
+      "vi": "Lúc rảnh tôi thích học tiếng Anh.",
+      "words": [
+        "English.",
+        "In",
+        "learning",
+        "I",
+        "time,",
+        "my",
+        "free",
+        "enjoy"
+      ],
+      "answer": "In my free time, I enjoy learning English."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tóm lại tôi chăm chỉ và thân thiện.",
+      "words": [
+        "I'm",
+        "and",
+        "sum",
+        "friendly.",
+        "To",
+        "hardworking",
+        "up,"
+      ],
+      "answer": "To sum up, I'm hardworking and friendly."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Let me start by telling you about my ____.",
+      "options": [
+        "experience",
+        "background"
+      ],
+      "answer": "background"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I come ____ a small family and I work as a driver.",
+      "options": [
+        "background",
+        "experience",
+        "from"
+      ],
+      "answer": "from"
+    }
+  ],
+  "review_from": [
+    172,
+    173
+  ],
+  "speaking": {
+    "scenario_vi": "Tự giới thiệu liền mạch trong 3 phút",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 175/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Tự giới thiệu liền mạch trong 3 phút\nTÌNH HUỐNG: Tự giới thiệu liền mạch trong 3 phút. Bạn đóng vai giám khảo thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Let me start by telling you about my background.; I come from a small family and I work as a driver.; In my free time, I enjoy learning English.; To sum up, I'm hardworking and friendly.; let me start by; background; experience; what I enjoy\nCỤM CŨ CẦN GÀI LẠI: I have five years of experience in sales.; One challenge was working under pressure.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

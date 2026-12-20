@@ -1,0 +1,230 @@
+{
+  "day": 161,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Nghe điện thoại nhanh",
+  "hero": "📞",
+  "goal": "Cuối ngày bạn có thể: nghe và hiểu điện thoại tốc độ thật.",
+  "vocab": [
+    {
+      "id": "d161-v01",
+      "en": "could you speak up",
+      "vi": "bạn nói to hơn được không",
+      "emoji": "📞"
+    },
+    {
+      "id": "d161-v02",
+      "en": "the line is bad",
+      "vi": "đường truyền kém",
+      "emoji": "📞"
+    },
+    {
+      "id": "d161-v03",
+      "en": "you're breaking up",
+      "vi": "tiếng bị đứt",
+      "emoji": "📞"
+    },
+    {
+      "id": "d161-v04",
+      "en": "I'll call you back",
+      "vi": "tôi gọi lại bạn",
+      "emoji": "📞"
+    },
+    {
+      "id": "d161-v05",
+      "en": "can you hear me",
+      "vi": "bạn nghe thấy không",
+      "emoji": "📞"
+    },
+    {
+      "id": "d161-v06",
+      "en": "let me write that down",
+      "vi": "để tôi ghi lại",
+      "emoji": "📞"
+    },
+    {
+      "id": "d161-v07",
+      "en": "one moment",
+      "vi": "chờ một chút",
+      "emoji": "📞"
+    },
+    {
+      "id": "d161-v08",
+      "en": "is that right",
+      "vi": "như vậy đúng không",
+      "emoji": "📞"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d161-p01",
+      "en": "Sorry, the line is bad. Could you speak up?",
+      "vi": "Xin lỗi, đường truyền kém. Bạn nói to hơn được không?",
+      "reply_en": "Can you hear me now?"
+    },
+    {
+      "id": "d161-p02",
+      "en": "You're breaking up. I'll call you back.",
+      "vi": "Tiếng bị đứt. Tôi gọi lại bạn nhé.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d161-p03",
+      "en": "Let me write that down.",
+      "vi": "Để tôi ghi lại.",
+      "reply_en": "Sure, take your time."
+    },
+    {
+      "id": "d161-p04",
+      "en": "So the number is 0912... Is that right?",
+      "vi": "Vậy số là 0912... đúng không?",
+      "reply_en": "Yes, that's right."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Nghe điện thoại",
+    "explain_vi": "Khi nghe không rõ: Could you speak up? Could you say that again more slowly? Ghi lại số và tên rồi đọc lại để xác nhận.",
+    "examples": [
+      "Could you say that again?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d161-v07",
+      "options": [
+        "let me write that down",
+        "the line is bad",
+        "one moment"
+      ],
+      "answer": "one moment"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d161-v05",
+      "options": [
+        "let me write that down",
+        "can you hear me",
+        "one moment"
+      ],
+      "answer": "can you hear me"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d161-v06",
+      "options": [
+        "could you speak up",
+        "one moment",
+        "let me write that down"
+      ],
+      "answer": "let me write that down"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d161-v02",
+      "options": [
+        "is that right",
+        "the line is bad",
+        "one moment"
+      ],
+      "answer": "the line is bad"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "let me write that down",
+          "để tôi ghi lại"
+        ],
+        [
+          "could you speak up",
+          "bạn nói to hơn được không"
+        ],
+        [
+          "one moment",
+          "chờ một chút"
+        ],
+        [
+          "you're breaking up",
+          "tiếng bị đứt"
+        ],
+        [
+          "can you hear me",
+          "bạn nghe thấy không"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "như vậy đúng không",
+      "options": [
+        "the line is bad",
+        "could you speak up",
+        "is that right"
+      ],
+      "answer": "is that right"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tôi gọi lại bạn",
+      "options": [
+        "one moment",
+        "let me write that down",
+        "I'll call you back"
+      ],
+      "answer": "I'll call you back"
+    },
+    {
+      "type": "arrange",
+      "vi": "Xin lỗi, đường truyền kém. Bạn nói to hơn được không?",
+      "words": [
+        "bad.",
+        "Could",
+        "up?",
+        "speak",
+        "you",
+        "the",
+        "Sorry,",
+        "line",
+        "is"
+      ],
+      "answer": "Sorry, the line is bad. Could you speak up?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tiếng bị đứt. Tôi gọi lại bạn nhé.",
+      "words": [
+        "up.",
+        "you",
+        "I'll",
+        "breaking",
+        "back.",
+        "You're",
+        "call"
+      ],
+      "answer": "You're breaking up. I'll call you back."
+    },
+    {
+      "type": "arrange",
+      "vi": "Để tôi ghi lại.",
+      "words": [
+        "down.",
+        "me",
+        "Let",
+        "that",
+        "write"
+      ],
+      "answer": "Let me write that down."
+    }
+  ],
+  "review_from": [
+    159,
+    160
+  ],
+  "speaking": {
+    "scenario_vi": "Nghe và hiểu điện thoại tốc độ thật",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 161/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nghe và hiểu điện thoại tốc độ thật\nTÌNH HUỐNG: Nghe và hiểu điện thoại tốc độ thật. Bạn đóng vai người gọi điện nói nhanh; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Sorry, the line is bad. Could you speak up?; You're breaking up. I'll call you back.; Let me write that down.; So the number is 0912... Is that right?; could you speak up; the line is bad; you're breaking up; I'll call you back\nCỤM CŨ CẦN GÀI LẠI: Could you repeat that, please?; Do you mean we start at ten?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

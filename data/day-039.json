@@ -1,0 +1,265 @@
+{
+  "day": 39,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Đi chợ, siêu thị",
+  "hero": "🛒",
+  "goal": "Cuối ngày bạn có thể: đi chợ, hỏi mua đồ và số lượng.",
+  "vocab": [
+    {
+      "id": "d039-v01",
+      "en": "supermarket",
+      "vi": "siêu thị",
+      "pron_vi": "xu-pơ-ma-kịt",
+      "emoji": "🏬"
+    },
+    {
+      "id": "d039-v02",
+      "en": "market",
+      "vi": "chợ",
+      "pron_vi": "ma-kịt",
+      "emoji": "🧺"
+    },
+    {
+      "id": "d039-v03",
+      "en": "basket",
+      "vi": "giỏ",
+      "pron_vi": "ba-xkịt",
+      "emoji": "🧺"
+    },
+    {
+      "id": "d039-v04",
+      "en": "shopping list",
+      "vi": "danh sách mua sắm",
+      "pron_vi": "sóp-pinh líxt",
+      "emoji": "📝"
+    },
+    {
+      "id": "d039-v05",
+      "en": "fresh",
+      "vi": "tươi",
+      "pron_vi": "phrés",
+      "emoji": "🥬"
+    },
+    {
+      "id": "d039-v06",
+      "en": "vegetables",
+      "vi": "rau củ",
+      "pron_vi": "vé-gi-tờ-bồz",
+      "emoji": "🥕"
+    },
+    {
+      "id": "d039-v07",
+      "en": "kilo",
+      "vi": "ký (kg)",
+      "pron_vi": "ki-lô",
+      "emoji": "⚖️"
+    },
+    {
+      "id": "d039-v08",
+      "en": "bag",
+      "vi": "túi",
+      "pron_vi": "bắg",
+      "emoji": "🛍️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d039-p01",
+      "en": "I need some vegetables.",
+      "vi": "Tôi cần ít rau.",
+      "reply_en": "OK, over there."
+    },
+    {
+      "id": "d039-p02",
+      "en": "How many eggs do you want?",
+      "vi": "Bạn muốn bao nhiêu quả trứng?",
+      "reply_en": "Ten, please."
+    },
+    {
+      "id": "d039-p03",
+      "en": "Do we have any rice?",
+      "vi": "Nhà mình còn gạo không?",
+      "reply_en": "No, we don't."
+    },
+    {
+      "id": "d039-p04",
+      "en": "Two kilos of tomatoes, please.",
+      "vi": "Cho tôi hai ký cà chua.",
+      "reply_en": "Sure."
+    }
+  ],
+  "grammar_tip": {
+    "title": "some và any",
+    "explain_vi": "some dùng trong câu khẳng định (I need some rice). any dùng trong câu hỏi và phủ định (Do you have any? I don't have any).",
+    "examples": [
+      "I have some eggs.",
+      "I don't have any milk."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d039-v05",
+      "options": [
+        "market",
+        "supermarket",
+        "fresh"
+      ],
+      "answer": "fresh"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d039-v06",
+      "options": [
+        "bag",
+        "supermarket",
+        "vegetables"
+      ],
+      "answer": "vegetables"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d039-v07",
+      "options": [
+        "market",
+        "kilo",
+        "fresh"
+      ],
+      "answer": "kilo"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d039-v08",
+      "options": [
+        "fresh",
+        "bag",
+        "shopping list"
+      ],
+      "answer": "bag"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "basket",
+          "giỏ"
+        ],
+        [
+          "fresh",
+          "tươi"
+        ],
+        [
+          "vegetables",
+          "rau củ"
+        ],
+        [
+          "kilo",
+          "ký (kg)"
+        ],
+        [
+          "market",
+          "chợ"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chợ",
+      "options": [
+        "kilo",
+        "vegetables",
+        "market"
+      ],
+      "answer": "market"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "giỏ",
+      "options": [
+        "basket",
+        "vegetables",
+        "supermarket"
+      ],
+      "answer": "basket"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi cần ít rau.",
+      "words": [
+        "some",
+        "need",
+        "vegetables.",
+        "I"
+      ],
+      "answer": "I need some vegetables."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn muốn bao nhiêu quả trứng?",
+      "words": [
+        "want?",
+        "do",
+        "you",
+        "many",
+        "How",
+        "eggs"
+      ],
+      "answer": "How many eggs do you want?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Nhà mình còn gạo không?",
+      "words": [
+        "we",
+        "have",
+        "Do",
+        "rice?",
+        "any"
+      ],
+      "answer": "Do we have any rice?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cho tôi hai ký cà chua.",
+      "words": [
+        "of",
+        "Two",
+        "tomatoes,",
+        "kilos",
+        "please."
+      ],
+      "answer": "Two kilos of tomatoes, please."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I need some ____.",
+      "options": [
+        "kilo",
+        "supermarket",
+        "vegetables"
+      ],
+      "answer": "vegetables"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How ____ eggs do you want?",
+      "options": [
+        "vegetables",
+        "many",
+        "basket"
+      ],
+      "answer": "many"
+    }
+  ],
+  "review_from": [
+    37,
+    38
+  ],
+  "speaking": {
+    "scenario_vi": "Đi chợ, hỏi mua đồ và số lượng",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 39/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Đi chợ, hỏi mua đồ và số lượng\nTÌNH HUỐNG: Đi chợ, hỏi mua đồ và số lượng. Bạn đóng vai người bán hàng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I need some vegetables.; How many eggs do you want?; Do we have any rice?; Two kilos of tomatoes, please.; supermarket; market; basket; shopping list\nCỤM CŨ CẦN GÀI LẠI: First, boil the water.; Can you pass me the salt?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "day": 135,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Phỏng vấn đơn giản",
+  "hero": "🎤",
+  "goal": "Cuối ngày bạn có thể: trả lời câu hỏi phỏng vấn cơ bản.",
+  "vocab": [
+    {
+      "id": "d135-v01",
+      "en": "introduce yourself",
+      "vi": "tự giới thiệu",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d135-v02",
+      "en": "tell me about",
+      "vi": "hãy kể cho tôi về",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d135-v03",
+      "en": "strength",
+      "vi": "điểm mạnh",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d135-v04",
+      "en": "weakness",
+      "vi": "điểm yếu",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d135-v05",
+      "en": "why do you want",
+      "vi": "vì sao bạn muốn",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d135-v06",
+      "en": "salary",
+      "vi": "lương",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d135-v07",
+      "en": "available",
+      "vi": "có thể bắt đầu",
+      "emoji": "🎤"
+    },
+    {
+      "id": "d135-v08",
+      "en": "thank you for your time",
+      "vi": "cảm ơn vì thời gian của bạn",
+      "emoji": "🎤"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d135-p01",
+      "en": "Tell me about yourself.",
+      "vi": "Hãy kể cho tôi về bản thân bạn.",
+      "reply_en": "Sure, my name is Linh."
+    },
+    {
+      "id": "d135-p02",
+      "en": "Why do you want this job?",
+      "vi": "Tại sao bạn muốn công việc này?",
+      "reply_en": "Because I enjoy working with people."
+    },
+    {
+      "id": "d135-p03",
+      "en": "What are your strengths?",
+      "vi": "Điểm mạnh của bạn là gì?",
+      "reply_en": "I'm hardworking and honest."
+    },
+    {
+      "id": "d135-p04",
+      "en": "When can you start?",
+      "vi": "Khi nào bạn có thể bắt đầu?",
+      "reply_en": "I can start next Monday."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Trả lời phỏng vấn",
+    "explain_vi": "Công thức: câu trả lời trực tiếp + lý do + ví dụ ngắn. Nói chậm, rõ, mỉm cười. Kết thúc: Thank you for your time.",
+    "examples": [
+      "I'm hardworking. For example, ..."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d135-v03",
+      "options": [
+        "why do you want",
+        "strength",
+        "available"
+      ],
+      "answer": "strength"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d135-v06",
+      "options": [
+        "weakness",
+        "introduce yourself",
+        "salary"
+      ],
+      "answer": "salary"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d135-v05",
+      "options": [
+        "why do you want",
+        "introduce yourself",
+        "strength"
+      ],
+      "answer": "why do you want"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d135-v04",
+      "options": [
+        "thank you for your time",
+        "salary",
+        "weakness"
+      ],
+      "answer": "weakness"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "salary",
+          "lương"
+        ],
+        [
+          "tell me about",
+          "hãy kể cho tôi về"
+        ],
+        [
+          "why do you want",
+          "vì sao bạn muốn"
+        ],
+        [
+          "weakness",
+          "điểm yếu"
+        ],
+        [
+          "strength",
+          "điểm mạnh"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "cảm ơn vì thời gian của bạn",
+      "options": [
+        "introduce yourself",
+        "thank you for your time",
+        "why do you want"
+      ],
+      "answer": "thank you for your time"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "điểm yếu",
+      "options": [
+        "weakness",
+        "strength",
+        "introduce yourself"
+      ],
+      "answer": "weakness"
+    },
+    {
+      "type": "arrange",
+      "vi": "Hãy kể cho tôi về bản thân bạn.",
+      "words": [
+        "yourself.",
+        "me",
+        "about",
+        "Tell"
+      ],
+      "answer": "Tell me about yourself."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tại sao bạn muốn công việc này?",
+      "words": [
+        "Why",
+        "want",
+        "you",
+        "job?",
+        "this",
+        "do"
+      ],
+      "answer": "Why do you want this job?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Điểm mạnh của bạn là gì?",
+      "words": [
+        "strengths?",
+        "your",
+        "What",
+        "are"
+      ],
+      "answer": "What are your strengths?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Khi nào bạn có thể bắt đầu?",
+      "words": [
+        "can",
+        "When",
+        "you",
+        "start?"
+      ],
+      "answer": "When can you start?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Tell me ____ yourself.",
+      "options": [
+        "about",
+        "weakness",
+        "available"
+      ],
+      "answer": "about"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Why do ____ want this job?",
+      "options": [
+        "strength",
+        "salary",
+        "you"
+      ],
+      "answer": "you"
+    }
+  ],
+  "review_from": [
+    133,
+    134
+  ],
+  "speaking": {
+    "scenario_vi": "Trả lời câu hỏi phỏng vấn cơ bản",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 135/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Trả lời câu hỏi phỏng vấn cơ bản\nTÌNH HUỐNG: Trả lời câu hỏi phỏng vấn cơ bản. Bạn đóng vai nhà tuyển dụng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Tell me about yourself.; Why do you want this job?; What are your strengths?; When can you start?; introduce yourself; tell me about; strength; weakness\nCỤM CŨ CẦN GÀI LẠI: Let's get started.; Could you give us an update on the project?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

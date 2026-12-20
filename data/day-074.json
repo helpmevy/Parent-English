@@ -1,0 +1,266 @@
+{
+  "day": 74,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Kỳ nghỉ, chuyến đi",
+  "hero": "🏖️",
+  "goal": "Cuối ngày bạn có thể: kể về một chuyến đi, kỳ nghỉ.",
+  "vocab": [
+    {
+      "id": "d074-v01",
+      "en": "trip",
+      "vi": "chuyến đi",
+      "pron_vi": "trip",
+      "emoji": "🧳"
+    },
+    {
+      "id": "d074-v02",
+      "en": "holiday",
+      "vi": "kỳ nghỉ",
+      "pron_vi": "hó-lơ-đây",
+      "emoji": "🏖️"
+    },
+    {
+      "id": "d074-v03",
+      "en": "beach",
+      "vi": "bãi biển",
+      "pron_vi": "bích",
+      "emoji": "🏝️"
+    },
+    {
+      "id": "d074-v04",
+      "en": "hotel",
+      "vi": "khách sạn",
+      "pron_vi": "hô-tel",
+      "emoji": "🏨"
+    },
+    {
+      "id": "d074-v05",
+      "en": "sightseeing",
+      "vi": "tham quan",
+      "pron_vi": "xai-xi-inh",
+      "emoji": "🗺️"
+    },
+    {
+      "id": "d074-v06",
+      "en": "souvenir",
+      "vi": "quà lưu niệm",
+      "pron_vi": "xu-vơ-ni-ơ",
+      "emoji": "🎁"
+    },
+    {
+      "id": "d074-v07",
+      "en": "photo",
+      "vi": "bức ảnh",
+      "pron_vi": "phô-tô",
+      "emoji": "📷"
+    },
+    {
+      "id": "d074-v08",
+      "en": "crowded",
+      "vi": "đông đúc",
+      "pron_vi": "crao-địd",
+      "emoji": "👥"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d074-p01",
+      "en": "Where did you go on holiday?",
+      "vi": "Kỳ nghỉ bạn đã đi đâu?",
+      "reply_en": "I went to Da Nang."
+    },
+    {
+      "id": "d074-p02",
+      "en": "We stayed in a small hotel.",
+      "vi": "Chúng tôi ở một khách sạn nhỏ.",
+      "reply_en": "Was it nice?"
+    },
+    {
+      "id": "d074-p03",
+      "en": "I took a lot of photos.",
+      "vi": "Tôi đã chụp rất nhiều ảnh.",
+      "reply_en": "Can I see them?"
+    },
+    {
+      "id": "d074-p04",
+      "en": "The beach was crowded.",
+      "vi": "Bãi biển rất đông.",
+      "reply_en": "It's the holiday season."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Kể chuyến đi",
+    "explain_vi": "Dùng quá khứ đơn và tính từ cảm nhận: The food was delicious. The hotel was clean. The beach was crowded.",
+    "examples": [
+      "The trip was great."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d074-v02",
+      "options": [
+        "souvenir",
+        "holiday",
+        "crowded"
+      ],
+      "answer": "holiday"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d074-v04",
+      "options": [
+        "holiday",
+        "hotel",
+        "crowded"
+      ],
+      "answer": "hotel"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d074-v01",
+      "options": [
+        "trip",
+        "photo",
+        "beach"
+      ],
+      "answer": "trip"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d074-v06",
+      "options": [
+        "souvenir",
+        "beach",
+        "sightseeing"
+      ],
+      "answer": "souvenir"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "souvenir",
+          "quà lưu niệm"
+        ],
+        [
+          "beach",
+          "bãi biển"
+        ],
+        [
+          "photo",
+          "bức ảnh"
+        ],
+        [
+          "crowded",
+          "đông đúc"
+        ],
+        [
+          "hotel",
+          "khách sạn"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "kỳ nghỉ",
+      "options": [
+        "holiday",
+        "hotel",
+        "beach"
+      ],
+      "answer": "holiday"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chuyến đi",
+      "options": [
+        "crowded",
+        "trip",
+        "sightseeing"
+      ],
+      "answer": "trip"
+    },
+    {
+      "type": "arrange",
+      "vi": "Kỳ nghỉ bạn đã đi đâu?",
+      "words": [
+        "you",
+        "go",
+        "holiday?",
+        "on",
+        "Where",
+        "did"
+      ],
+      "answer": "Where did you go on holiday?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng tôi ở một khách sạn nhỏ.",
+      "words": [
+        "stayed",
+        "We",
+        "a",
+        "small",
+        "in",
+        "hotel."
+      ],
+      "answer": "We stayed in a small hotel."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi đã chụp rất nhiều ảnh.",
+      "words": [
+        "of",
+        "lot",
+        "I",
+        "a",
+        "photos.",
+        "took"
+      ],
+      "answer": "I took a lot of photos."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bãi biển rất đông.",
+      "words": [
+        "crowded.",
+        "The",
+        "beach",
+        "was"
+      ],
+      "answer": "The beach was crowded."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Where did you go on ____?",
+      "options": [
+        "sightseeing",
+        "holiday",
+        "souvenir"
+      ],
+      "answer": "holiday"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "We ____ in a small hotel.",
+      "options": [
+        "crowded",
+        "stayed",
+        "souvenir"
+      ],
+      "answer": "stayed"
+    }
+  ],
+  "review_from": [
+    71,
+    73
+  ],
+  "speaking": {
+    "scenario_vi": "Kể về một chuyến đi, kỳ nghỉ",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 74/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Kể về một chuyến đi, kỳ nghỉ\nTÌNH HUỐNG: Kể về một chuyến đi, kỳ nghỉ. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Where did you go on holiday?; We stayed in a small hotel.; I took a lot of photos.; The beach was crowded.; trip; holiday; beach; hotel\nCỤM CŨ CẦN GÀI LẠI: How was your weekend?; I went shopping with my family.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "day": 54,
+  "month": 2,
+  "type": "review",
+  "level": "A1+",
+  "title": "Ôn tập ngày 49-53",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d049-v01",
+      "en": "tomato",
+      "vi": "cà chua",
+      "pron_vi": "tơ-mây-tô",
+      "emoji": "🍅"
+    },
+    {
+      "id": "d049-v02",
+      "en": "potato",
+      "vi": "khoai tây",
+      "pron_vi": "pờ-têi-tô",
+      "emoji": "🥔"
+    },
+    {
+      "id": "d050-v01",
+      "en": "pork",
+      "vi": "thịt heo",
+      "pron_vi": "pok",
+      "emoji": "🥩"
+    },
+    {
+      "id": "d050-v02",
+      "en": "beef",
+      "vi": "thịt bò",
+      "pron_vi": "bíf",
+      "emoji": "🥩"
+    },
+    {
+      "id": "d051-v01",
+      "en": "first",
+      "vi": "đầu tiên",
+      "pron_vi": "phớt",
+      "emoji": "1️⃣"
+    },
+    {
+      "id": "d051-v02",
+      "en": "then",
+      "vi": "sau đó",
+      "pron_vi": "đen",
+      "emoji": "2️⃣"
+    },
+    {
+      "id": "d052-v01",
+      "en": "reservation",
+      "vi": "việc đặt chỗ",
+      "pron_vi": "re-zơ-vê-sần",
+      "emoji": "📞"
+    },
+    {
+      "id": "d052-v02",
+      "en": "table for four",
+      "vi": "bàn cho bốn người",
+      "pron_vi": "têi-bồ pho pho",
+      "emoji": "🪑"
+    },
+    {
+      "id": "d053-v01",
+      "en": "allergic",
+      "vi": "dị ứng",
+      "pron_vi": "ờ-lơ-jịc",
+      "emoji": "⚠️"
+    },
+    {
+      "id": "d053-v02",
+      "en": "vegetarian",
+      "vi": "người ăn chay",
+      "pron_vi": "vé-jì-te-ri-ần",
+      "emoji": "🥬"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d049-p01",
+      "en": "I like fresh fruit.",
+      "vi": "Tôi thích trái cây tươi.",
+      "reply_en": "Me too."
+    },
+    {
+      "id": "d050-p01",
+      "en": "I'd like some beef.",
+      "vi": "Tôi muốn mua ít thịt bò.",
+      "reply_en": "How much?"
+    },
+    {
+      "id": "d051-p01",
+      "en": "First, wash the rice.",
+      "vi": "Đầu tiên, vo gạo.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d052-p01",
+      "en": "I'd like to book a table for four.",
+      "vi": "Tôi muốn đặt bàn cho bốn người.",
+      "reply_en": "For what time?"
+    },
+    {
+      "id": "d053-p01",
+      "en": "I'm allergic to seafood.",
+      "vi": "Tôi bị dị ứng hải sản.",
+      "reply_en": "OK, no seafood."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d049-v02",
+      "options": [
+        "vegetarian",
+        "potato",
+        "beef"
+      ],
+      "answer": "potato"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d053-v02",
+      "options": [
+        "then",
+        "vegetarian",
+        "pork"
+      ],
+      "answer": "vegetarian"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d050-v01",
+      "options": [
+        "reservation",
+        "pork",
+        "vegetarian"
+      ],
+      "answer": "pork"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d052-v01",
+      "options": [
+        "potato",
+        "reservation",
+        "tomato"
+      ],
+      "answer": "reservation"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "potato",
+          "khoai tây"
+        ],
+        [
+          "first",
+          "đầu tiên"
+        ],
+        [
+          "vegetarian",
+          "người ăn chay"
+        ],
+        [
+          "then",
+          "sau đó"
+        ],
+        [
+          "reservation",
+          "việc đặt chỗ"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "việc đặt chỗ",
+      "options": [
+        "table for four",
+        "tomato",
+        "reservation"
+      ],
+      "answer": "reservation"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "người ăn chay",
+      "options": [
+        "pork",
+        "reservation",
+        "vegetarian"
+      ],
+      "answer": "vegetarian"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thích trái cây tươi.",
+      "words": [
+        "fruit.",
+        "fresh",
+        "I",
+        "like"
+      ],
+      "answer": "I like fresh fruit."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn mua ít thịt bò.",
+      "words": [
+        "I'd",
+        "some",
+        "like",
+        "beef."
+      ],
+      "answer": "I'd like some beef."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đầu tiên, vo gạo.",
+      "words": [
+        "wash",
+        "rice.",
+        "First,",
+        "the"
+      ],
+      "answer": "First, wash the rice."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn đặt bàn cho bốn người.",
+      "words": [
+        "four.",
+        "like",
+        "book",
+        "I'd",
+        "to",
+        "table",
+        "a",
+        "for"
+      ],
+      "answer": "I'd like to book a table for four."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi bị dị ứng hải sản.",
+      "words": [
+        "allergic",
+        "I'm",
+        "seafood.",
+        "to"
+      ],
+      "answer": "I'm allergic to seafood."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I like ____ fruit.",
+      "options": [
+        "fresh",
+        "tomato",
+        "vegetarian"
+      ],
+      "answer": "fresh"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'd like some ____.",
+      "options": [
+        "tomato",
+        "beef",
+        "potato"
+      ],
+      "answer": "beef"
+    }
+  ],
+  "review_from": [
+    49,
+    50,
+    51,
+    52,
+    53
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Rau củ, trái cây; Thịt, cá, gia vị; Công thức đơn giản; Nhà hàng: đặt bàn, thanh toán; Khẩu vị, dị ứng, ăn kiêng",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 54/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Rau củ, trái cây; Thịt, cá, gia vị; Công thức đơn giản; Nhà hàng: đặt bàn, thanh toán; Khẩu vị, dị ứng, ăn kiêng. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I like fresh fruit.; I'd like some beef.; First, wash the rice.; I'd like to book a table for four.; I'm allergic to seafood.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Rau củ, trái cây, Thịt, cá, gia vị, Công thức đơn giản, Nhà hàng: đặt bàn, thanh toán, Khẩu vị, dị ứng, ăn kiêng\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

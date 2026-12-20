@@ -1,0 +1,265 @@
+{
+  "day": 38,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Nấu ăn: nguyên liệu, dụng cụ",
+  "hero": "🥘",
+  "goal": "Cuối ngày bạn có thể: nấu ăn cùng nhau, nhờ đưa đồ và nói thao tác.",
+  "vocab": [
+    {
+      "id": "d038-v01",
+      "en": "chop",
+      "vi": "thái, chặt",
+      "pron_vi": "chóp",
+      "emoji": "🔪"
+    },
+    {
+      "id": "d038-v02",
+      "en": "boil",
+      "vi": "luộc, đun sôi",
+      "pron_vi": "boi-ồ",
+      "emoji": "♨️"
+    },
+    {
+      "id": "d038-v03",
+      "en": "fry",
+      "vi": "chiên, rán",
+      "pron_vi": "phrai",
+      "emoji": "🍳"
+    },
+    {
+      "id": "d038-v04",
+      "en": "pan",
+      "vi": "chảo",
+      "pron_vi": "pan",
+      "emoji": "🍳"
+    },
+    {
+      "id": "d038-v05",
+      "en": "knife",
+      "vi": "con dao",
+      "pron_vi": "nai-ph",
+      "emoji": "🔪"
+    },
+    {
+      "id": "d038-v06",
+      "en": "oil",
+      "vi": "dầu ăn",
+      "pron_vi": "oi-ồ",
+      "emoji": "🫒"
+    },
+    {
+      "id": "d038-v07",
+      "en": "salt",
+      "vi": "muối",
+      "pron_vi": "xôlt",
+      "emoji": "🧂"
+    },
+    {
+      "id": "d038-v08",
+      "en": "sugar",
+      "vi": "đường",
+      "pron_vi": "xu-gơ",
+      "emoji": "🍬"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d038-p01",
+      "en": "First, boil the water.",
+      "vi": "Đầu tiên, đun sôi nước.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d038-p02",
+      "en": "Can you pass me the salt?",
+      "vi": "Bạn đưa tôi lọ muối được không?",
+      "reply_en": "Here you are."
+    },
+    {
+      "id": "d038-p03",
+      "en": "I fry the fish in oil.",
+      "vi": "Tôi chiên cá bằng dầu.",
+      "reply_en": "Smells good."
+    },
+    {
+      "id": "d038-p04",
+      "en": "The pan is hot.",
+      "vi": "Cái chảo đang nóng.",
+      "reply_en": "Be careful!"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Câu mệnh lệnh",
+    "explain_vi": "Khi hướng dẫn, bỏ chủ ngữ và dùng động từ nguyên mẫu: Boil the water. Phủ định: Don't touch the pan.",
+    "examples": [
+      "Chop the onion.",
+      "Don't touch it."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d038-v04",
+      "options": [
+        "sugar",
+        "oil",
+        "pan"
+      ],
+      "answer": "pan"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d038-v07",
+      "options": [
+        "oil",
+        "salt",
+        "boil"
+      ],
+      "answer": "salt"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d038-v06",
+      "options": [
+        "fry",
+        "oil",
+        "salt"
+      ],
+      "answer": "oil"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d038-v05",
+      "options": [
+        "sugar",
+        "oil",
+        "knife"
+      ],
+      "answer": "knife"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "chop",
+          "thái, chặt"
+        ],
+        [
+          "oil",
+          "dầu ăn"
+        ],
+        [
+          "pan",
+          "chảo"
+        ],
+        [
+          "sugar",
+          "đường"
+        ],
+        [
+          "fry",
+          "chiên, rán"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "con dao",
+      "options": [
+        "oil",
+        "knife",
+        "pan"
+      ],
+      "answer": "knife"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đường",
+      "options": [
+        "boil",
+        "sugar",
+        "oil"
+      ],
+      "answer": "sugar"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đầu tiên, đun sôi nước.",
+      "words": [
+        "water.",
+        "the",
+        "First,",
+        "boil"
+      ],
+      "answer": "First, boil the water."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn đưa tôi lọ muối được không?",
+      "words": [
+        "pass",
+        "the",
+        "salt?",
+        "you",
+        "Can",
+        "me"
+      ],
+      "answer": "Can you pass me the salt?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi chiên cá bằng dầu.",
+      "words": [
+        "oil.",
+        "fry",
+        "the",
+        "I",
+        "fish",
+        "in"
+      ],
+      "answer": "I fry the fish in oil."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cái chảo đang nóng.",
+      "words": [
+        "pan",
+        "hot.",
+        "is",
+        "The"
+      ],
+      "answer": "The pan is hot."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "First, ____ the water.",
+      "options": [
+        "boil",
+        "chop",
+        "fry"
+      ],
+      "answer": "boil"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Can ____ pass me the salt?",
+      "options": [
+        "you",
+        "chop",
+        "sugar"
+      ],
+      "answer": "you"
+    }
+  ],
+  "review_from": [
+    35,
+    37
+  ],
+  "speaking": {
+    "scenario_vi": "Nấu ăn cùng nhau, nhờ đưa đồ và nói thao tác",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 38/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nấu ăn cùng nhau, nhờ đưa đồ và nói thao tác\nTÌNH HUỐNG: Nấu ăn cùng nhau, nhờ đưa đồ và nói thao tác. Bạn đóng vai người bạn nấu ăn cùng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): First, boil the water.; Can you pass me the salt?; I fry the fish in oil.; The pan is hot.; chop; boil; fry; pan\nCỤM CŨ CẦN GÀI LẠI: I do the laundry on Sunday.; Who washes the dishes?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

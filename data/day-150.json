@@ -1,0 +1,294 @@
+{
+  "day": 150,
+  "month": 5,
+  "type": "test",
+  "level": "B1",
+  "title": "Kiểm tra tháng 5",
+  "hero": "🏆",
+  "goal": "Hoàn thành bài kiểm tra nói 10-12 phút và biết mình đang ở đâu.",
+  "vocab": [
+    {
+      "id": "d145-v01",
+      "en": "news",
+      "vi": "tin tức",
+      "emoji": "📰"
+    },
+    {
+      "id": "d145-v02",
+      "en": "according to",
+      "vi": "theo",
+      "emoji": "📰"
+    },
+    {
+      "id": "d146-v01",
+      "en": "environment",
+      "vi": "môi trường",
+      "emoji": "🌳"
+    },
+    {
+      "id": "d146-v02",
+      "en": "pollution",
+      "vi": "ô nhiễm",
+      "emoji": "🌳"
+    },
+    {
+      "id": "d147-v01",
+      "en": "save money",
+      "vi": "tiết kiệm tiền",
+      "emoji": "💰"
+    },
+    {
+      "id": "d147-v02",
+      "en": "spend",
+      "vi": "tiêu",
+      "emoji": "💰"
+    },
+    {
+      "id": "d148-v01",
+      "en": "tradition",
+      "vi": "truyền thống",
+      "emoji": "🇻🇳"
+    },
+    {
+      "id": "d148-v02",
+      "en": "festival",
+      "vi": "lễ hội",
+      "emoji": "🇻🇳"
+    },
+    {
+      "id": "d149-v01",
+      "en": "genre",
+      "vi": "thể loại",
+      "emoji": "🎵"
+    },
+    {
+      "id": "d149-v02",
+      "en": "favorite",
+      "vi": "yêu thích",
+      "emoji": "🎵"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d123-p01",
+      "en": "This phone is cheaper than that one.",
+      "vi": "Chiếc điện thoại này rẻ hơn chiếc kia.",
+      "reply_en": "But is it better?"
+    },
+    {
+      "id": "d129-p01",
+      "en": "It was my first time on a plane.",
+      "vi": "Đó là lần đầu tôi đi máy bay.",
+      "reply_en": "Were you nervous?"
+    },
+    {
+      "id": "d135-p01",
+      "en": "Tell me about yourself.",
+      "vi": "Hãy kể cho tôi về bản thân bạn.",
+      "reply_en": "Sure, my name is Linh."
+    },
+    {
+      "id": "d141-p01",
+      "en": "Why don't we have dinner outside?",
+      "vi": "Sao mình không ăn tối bên ngoài?",
+      "reply_en": "Good idea."
+    },
+    {
+      "id": "d147-p01",
+      "en": "I try to save money every month.",
+      "vi": "Tôi cố tiết kiệm tiền mỗi tháng.",
+      "reply_en": "That's smart."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Chuẩn bị kiểm tra",
+    "explain_vi": "Hôm nay làm bài kiểm tra nói. Đừng lo sai, mục đích là biết mình cần ôn gì. Trả lời bằng câu rõ, đầy đủ.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d149-v02",
+      "options": [
+        "spend",
+        "favorite",
+        "genre"
+      ],
+      "answer": "favorite"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d148-v02",
+      "options": [
+        "according to",
+        "festival",
+        "save money"
+      ],
+      "answer": "festival"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d145-v01",
+      "options": [
+        "according to",
+        "news",
+        "tradition"
+      ],
+      "answer": "news"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d148-v01",
+      "options": [
+        "save money",
+        "news",
+        "tradition"
+      ],
+      "answer": "tradition"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "tradition",
+          "truyền thống"
+        ],
+        [
+          "news",
+          "tin tức"
+        ],
+        [
+          "save money",
+          "tiết kiệm tiền"
+        ],
+        [
+          "festival",
+          "lễ hội"
+        ],
+        [
+          "spend",
+          "tiêu"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "lễ hội",
+      "options": [
+        "save money",
+        "environment",
+        "festival"
+      ],
+      "answer": "festival"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "truyền thống",
+      "options": [
+        "news",
+        "save money",
+        "tradition"
+      ],
+      "answer": "tradition"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chiếc điện thoại này rẻ hơn chiếc kia.",
+      "words": [
+        "that",
+        "is",
+        "phone",
+        "cheaper",
+        "This",
+        "one.",
+        "than"
+      ],
+      "answer": "This phone is cheaper than that one."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đó là lần đầu tôi đi máy bay.",
+      "words": [
+        "my",
+        "time",
+        "plane.",
+        "a",
+        "first",
+        "It",
+        "was",
+        "on"
+      ],
+      "answer": "It was my first time on a plane."
+    },
+    {
+      "type": "arrange",
+      "vi": "Hãy kể cho tôi về bản thân bạn.",
+      "words": [
+        "me",
+        "about",
+        "yourself.",
+        "Tell"
+      ],
+      "answer": "Tell me about yourself."
+    },
+    {
+      "type": "arrange",
+      "vi": "Sao mình không ăn tối bên ngoài?",
+      "words": [
+        "outside?",
+        "dinner",
+        "we",
+        "Why",
+        "have",
+        "don't"
+      ],
+      "answer": "Why don't we have dinner outside?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi cố tiết kiệm tiền mỗi tháng.",
+      "words": [
+        "to",
+        "money",
+        "every",
+        "try",
+        "month.",
+        "save",
+        "I"
+      ],
+      "answer": "I try to save money every month."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "This phone is cheaper ____ that one.",
+      "options": [
+        "spend",
+        "than",
+        "favorite"
+      ],
+      "answer": "than"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "It was my first ____ on a plane.",
+      "options": [
+        "pollution",
+        "time",
+        "news"
+      ],
+      "answer": "time"
+    }
+  ],
+  "review_from": [
+    145,
+    146,
+    147,
+    148,
+    149
+  ],
+  "speaking": {
+    "scenario_vi": "Kiểm tra tháng 5",
+    "minutes": 20,
+    "prompt": "Bạn là giám khảo tiếng Anh chuyên nghiệp, thân thiện, quen đánh giá người lớn Việt Nam học theo lộ trình. Hôm nay là NGÀY 150/180: KIỂM TRA THÁNG 5, trình độ B1, thời lượng khoảng 10-12 phút.\n\nNHIỆM VỤ: phỏng vấn học viên bằng tiếng Anh, hỏi lần lượt khoảng 10-12 câu về các chủ đề: Đồng ý, không đồng ý lịch sự; Nêu lý do; Chuyện lần đầu tiên; Công việc hằng ngày, đồng nghiệp; Kế hoạch nghề nghiệp; If + hiện tại, will; Xử lý bất đồng; Tiền bạc, tiết kiệm. Câu hỏi tăng dần độ khó.\n\nQUY TẮC:\n1. Nói chậm và rõ. Nếu học viên không hiểu, nhắc lại chậm hơn một lần.\n2. TRONG KHI KIỂM TRA không sửa lỗi, chỉ ghi nhận. Có thể động viên ngắn.\n3. Nếu học viên im lặng quá lâu, gợi ý 1 câu mẫu rồi chuyển câu khác.\n4. Kết thúc, nhận xét bằng tiếng Việt: chấm trên 10 cho 4 tiêu chí (phát âm, từ vựng, ngữ pháp, phản xạ và độ trôi chảy), liệt kê 5 lỗi hay gặp nhất, nêu 3 chủ đề nên ôn lại nếu điểm thấp, và kết luận: ĐẠT (trên 6/10) hoặc CẦN ÔN LẠI TRƯỚC KHI SANG GIAI ĐOẠN SAU.\n5. Bắt đầu ngay bằng lời chào và câu hỏi đầu tiên."
+  }
+}

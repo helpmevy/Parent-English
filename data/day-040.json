@@ -1,0 +1,266 @@
+{
+  "day": 40,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Điện nước, đồ hỏng, nhờ thợ sửa",
+  "hero": "🔧",
+  "goal": "Cuối ngày bạn có thể: báo đồ hỏng trong nhà và nhờ thợ sửa.",
+  "vocab": [
+    {
+      "id": "d040-v01",
+      "en": "electricity",
+      "vi": "điện",
+      "pron_vi": "i-léc-tri-xi-ti",
+      "emoji": "⚡"
+    },
+    {
+      "id": "d040-v02",
+      "en": "water",
+      "vi": "nước",
+      "pron_vi": "guo-tơ",
+      "emoji": "🚰"
+    },
+    {
+      "id": "d040-v03",
+      "en": "light",
+      "vi": "đèn",
+      "pron_vi": "lai-t",
+      "emoji": "💡"
+    },
+    {
+      "id": "d040-v04",
+      "en": "broken",
+      "vi": "bị hỏng",
+      "pron_vi": "brâu-cần",
+      "emoji": "💔"
+    },
+    {
+      "id": "d040-v05",
+      "en": "leak",
+      "vi": "chỗ rò rỉ",
+      "pron_vi": "lík",
+      "emoji": "💧"
+    },
+    {
+      "id": "d040-v06",
+      "en": "repair",
+      "vi": "sửa chữa",
+      "pron_vi": "ri-pe-ơ",
+      "emoji": "🛠️"
+    },
+    {
+      "id": "d040-v07",
+      "en": "plumber",
+      "vi": "thợ nước",
+      "pron_vi": "plăm-mơ",
+      "emoji": "👷"
+    },
+    {
+      "id": "d040-v08",
+      "en": "electrician",
+      "vi": "thợ điện",
+      "pron_vi": "i-léc-tri-sần",
+      "emoji": "👷"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d040-p01",
+      "en": "The light doesn't work.",
+      "vi": "Cái đèn không hoạt động.",
+      "reply_en": "I'll check it."
+    },
+    {
+      "id": "d040-p02",
+      "en": "There is a leak in the kitchen.",
+      "vi": "Có chỗ rò nước trong bếp.",
+      "reply_en": "Since when?"
+    },
+    {
+      "id": "d040-p03",
+      "en": "Can you fix it today?",
+      "vi": "Hôm nay bạn sửa được không?",
+      "reply_en": "Yes, I can."
+    },
+    {
+      "id": "d040-p04",
+      "en": "How much will it cost?",
+      "vi": "Sẽ tốn bao nhiêu tiền?",
+      "reply_en": "About two hundred thousand."
+    }
+  ],
+  "grammar_tip": {
+    "title": "doesn't work / is broken",
+    "explain_vi": "Nói đồ hỏng: It doesn't work. / It's broken. Nhờ sửa: Can you fix it? Hỏi giá: How much is it?",
+    "examples": [
+      "The fan doesn't work.",
+      "The door is broken."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d040-v01",
+      "options": [
+        "broken",
+        "electricity",
+        "electrician"
+      ],
+      "answer": "electricity"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d040-v04",
+      "options": [
+        "broken",
+        "leak",
+        "plumber"
+      ],
+      "answer": "broken"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d040-v08",
+      "options": [
+        "electrician",
+        "electricity",
+        "light"
+      ],
+      "answer": "electrician"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d040-v02",
+      "options": [
+        "water",
+        "electricity",
+        "electrician"
+      ],
+      "answer": "water"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "plumber",
+          "thợ nước"
+        ],
+        [
+          "repair",
+          "sửa chữa"
+        ],
+        [
+          "electrician",
+          "thợ điện"
+        ],
+        [
+          "electricity",
+          "điện"
+        ],
+        [
+          "water",
+          "nước"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "nước",
+      "options": [
+        "electricity",
+        "water",
+        "broken"
+      ],
+      "answer": "water"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "điện",
+      "options": [
+        "electricity",
+        "water",
+        "plumber"
+      ],
+      "answer": "electricity"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cái đèn không hoạt động.",
+      "words": [
+        "light",
+        "The",
+        "doesn't",
+        "work."
+      ],
+      "answer": "The light doesn't work."
+    },
+    {
+      "type": "arrange",
+      "vi": "Có chỗ rò nước trong bếp.",
+      "words": [
+        "There",
+        "in",
+        "kitchen.",
+        "the",
+        "is",
+        "a",
+        "leak"
+      ],
+      "answer": "There is a leak in the kitchen."
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm nay bạn sửa được không?",
+      "words": [
+        "Can",
+        "it",
+        "today?",
+        "fix",
+        "you"
+      ],
+      "answer": "Can you fix it today?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Sẽ tốn bao nhiêu tiền?",
+      "words": [
+        "it",
+        "will",
+        "cost?",
+        "How",
+        "much"
+      ],
+      "answer": "How much will it cost?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "The light doesn't ____.",
+      "options": [
+        "work",
+        "broken",
+        "water"
+      ],
+      "answer": "work"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "There is a leak in the ____.",
+      "options": [
+        "plumber",
+        "kitchen",
+        "electricity"
+      ],
+      "answer": "kitchen"
+    }
+  ],
+  "review_from": [
+    38,
+    39
+  ],
+  "speaking": {
+    "scenario_vi": "Báo đồ hỏng trong nhà và nhờ thợ sửa",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 40/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Báo đồ hỏng trong nhà và nhờ thợ sửa\nTÌNH HUỐNG: Báo đồ hỏng trong nhà và nhờ thợ sửa. Bạn đóng vai thợ sửa chữa; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): The light doesn't work.; There is a leak in the kitchen.; Can you fix it today?; How much will it cost?; electricity; water; light; broken\nCỤM CŨ CẦN GÀI LẠI: I need some vegetables.; How many eggs do you want?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

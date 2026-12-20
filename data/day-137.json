@@ -1,0 +1,261 @@
+{
+  "day": 137,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Điểm mạnh, điểm yếu",
+  "hero": "⚖️",
+  "goal": "Cuối ngày bạn có thể: mô tả điểm mạnh và điểm yếu của bản thân.",
+  "vocab": [
+    {
+      "id": "d137-v01",
+      "en": "I'm good at",
+      "vi": "tôi giỏi",
+      "emoji": "⚖️"
+    },
+    {
+      "id": "d137-v02",
+      "en": "I'm not good at",
+      "vi": "tôi không giỏi",
+      "emoji": "⚖️"
+    },
+    {
+      "id": "d137-v03",
+      "en": "hardworking",
+      "vi": "chăm chỉ",
+      "emoji": "⚖️"
+    },
+    {
+      "id": "d137-v04",
+      "en": "patient",
+      "vi": "kiên nhẫn",
+      "emoji": "⚖️"
+    },
+    {
+      "id": "d137-v05",
+      "en": "shy",
+      "vi": "nhút nhát",
+      "emoji": "⚖️"
+    },
+    {
+      "id": "d137-v06",
+      "en": "improve",
+      "vi": "cải thiện",
+      "emoji": "⚖️"
+    },
+    {
+      "id": "d137-v07",
+      "en": "I'm working on",
+      "vi": "tôi đang cố cải thiện",
+      "emoji": "⚖️"
+    },
+    {
+      "id": "d137-v08",
+      "en": "sometimes",
+      "vi": "thỉnh thoảng",
+      "emoji": "⚖️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d137-p01",
+      "en": "I'm good at solving problems.",
+      "vi": "Tôi giỏi giải quyết vấn đề.",
+      "reply_en": "That's a useful skill."
+    },
+    {
+      "id": "d137-p02",
+      "en": "I'm not good at speaking in public.",
+      "vi": "Tôi không giỏi nói trước đám đông.",
+      "reply_en": "Many people feel the same."
+    },
+    {
+      "id": "d137-p03",
+      "en": "I'm a bit shy, but I'm working on it.",
+      "vi": "Tôi hơi nhút nhát nhưng đang cố cải thiện.",
+      "reply_en": "Good attitude."
+    },
+    {
+      "id": "d137-p04",
+      "en": "I'm patient and hardworking.",
+      "vi": "Tôi kiên nhẫn và chăm chỉ.",
+      "reply_en": "Great."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Nói điểm yếu khéo léo",
+    "explain_vi": "Nêu điểm yếu thật + việc bạn đang làm để cải thiện: I'm not good at..., but I'm working on it. Tránh nói điểm yếu chí mạng với nghề.",
+    "examples": [
+      "I'm learning to be more confident."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d137-v08",
+      "options": [
+        "sometimes",
+        "patient",
+        "I'm not good at"
+      ],
+      "answer": "sometimes"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d137-v04",
+      "options": [
+        "shy",
+        "patient",
+        "I'm good at"
+      ],
+      "answer": "patient"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d137-v03",
+      "options": [
+        "patient",
+        "hardworking",
+        "improve"
+      ],
+      "answer": "hardworking"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d137-v07",
+      "options": [
+        "I'm working on",
+        "I'm not good at",
+        "hardworking"
+      ],
+      "answer": "I'm working on"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "I'm good at",
+          "tôi giỏi"
+        ],
+        [
+          "I'm not good at",
+          "tôi không giỏi"
+        ],
+        [
+          "sometimes",
+          "thỉnh thoảng"
+        ],
+        [
+          "shy",
+          "nhút nhát"
+        ],
+        [
+          "hardworking",
+          "chăm chỉ"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tôi không giỏi",
+      "options": [
+        "I'm not good at",
+        "patient",
+        "I'm good at"
+      ],
+      "answer": "I'm not good at"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "cải thiện",
+      "options": [
+        "I'm working on",
+        "improve",
+        "I'm good at"
+      ],
+      "answer": "improve"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi giỏi giải quyết vấn đề.",
+      "words": [
+        "good",
+        "at",
+        "solving",
+        "problems.",
+        "I'm"
+      ],
+      "answer": "I'm good at solving problems."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi không giỏi nói trước đám đông.",
+      "words": [
+        "in",
+        "not",
+        "at",
+        "good",
+        "speaking",
+        "public.",
+        "I'm"
+      ],
+      "answer": "I'm not good at speaking in public."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi hơi nhút nhát nhưng đang cố cải thiện.",
+      "words": [
+        "working",
+        "shy,",
+        "a",
+        "on",
+        "it.",
+        "I'm",
+        "bit",
+        "I'm",
+        "but"
+      ],
+      "answer": "I'm a bit shy, but I'm working on it."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi kiên nhẫn và chăm chỉ.",
+      "words": [
+        "I'm",
+        "hardworking.",
+        "and",
+        "patient"
+      ],
+      "answer": "I'm patient and hardworking."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'm ____ at solving problems.",
+      "options": [
+        "improve",
+        "patient",
+        "good"
+      ],
+      "answer": "good"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'm not good at speaking in ____.",
+      "options": [
+        "sometimes",
+        "hardworking",
+        "public"
+      ],
+      "answer": "public"
+    }
+  ],
+  "review_from": [
+    135,
+    136
+  ],
+  "speaking": {
+    "scenario_vi": "Mô tả điểm mạnh và điểm yếu của bản thân",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 137/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Mô tả điểm mạnh và điểm yếu của bản thân\nTÌNH HUỐNG: Mô tả điểm mạnh và điểm yếu của bản thân. Bạn đóng vai người phỏng vấn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'm good at solving problems.; I'm not good at speaking in public.; I'm a bit shy, but I'm working on it.; I'm patient and hardworking.; I'm good at; I'm not good at; hardworking; patient\nCỤM CŨ CẦN GÀI LẠI: What are your goals for the future?; I'm planning to change jobs.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

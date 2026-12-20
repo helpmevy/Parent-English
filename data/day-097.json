@@ -1,0 +1,260 @@
+{
+  "day": 97,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Đặt phòng khách sạn",
+  "hero": "🏨",
+  "goal": "Cuối ngày bạn có thể: đặt phòng khách sạn bằng điện thoại.",
+  "vocab": [
+    {
+      "id": "d097-v01",
+      "en": "book",
+      "vi": "đặt chỗ",
+      "emoji": "📅"
+    },
+    {
+      "id": "d097-v02",
+      "en": "single room",
+      "vi": "phòng đơn",
+      "emoji": "🛏️"
+    },
+    {
+      "id": "d097-v03",
+      "en": "double room",
+      "vi": "phòng đôi",
+      "emoji": "🛌"
+    },
+    {
+      "id": "d097-v04",
+      "en": "per night",
+      "vi": "mỗi đêm",
+      "emoji": "🌙"
+    },
+    {
+      "id": "d097-v05",
+      "en": "breakfast included",
+      "vi": "đã gồm bữa sáng",
+      "emoji": "🍳"
+    },
+    {
+      "id": "d097-v06",
+      "en": "available",
+      "vi": "còn trống",
+      "emoji": "✅"
+    },
+    {
+      "id": "d097-v07",
+      "en": "check-in",
+      "vi": "nhận phòng",
+      "emoji": "🔑"
+    },
+    {
+      "id": "d097-v08",
+      "en": "check-out",
+      "vi": "trả phòng",
+      "emoji": "🧳"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d097-p01",
+      "en": "I'd like to book a room for two nights.",
+      "vi": "Tôi muốn đặt một phòng hai đêm.",
+      "reply_en": "For which dates?"
+    },
+    {
+      "id": "d097-p02",
+      "en": "Do you have any rooms available?",
+      "vi": "Còn phòng trống không?",
+      "reply_en": "Yes, we do."
+    },
+    {
+      "id": "d097-p03",
+      "en": "How much is it per night?",
+      "vi": "Một đêm giá bao nhiêu?",
+      "reply_en": "Eight hundred thousand."
+    },
+    {
+      "id": "d097-p04",
+      "en": "Is breakfast included?",
+      "vi": "Có gồm bữa sáng không?",
+      "reply_en": "Yes, it is."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Hỏi về điều kiện",
+    "explain_vi": "Is... included? Is there...? Does it have...? Does the room have air conditioning? Is there free wifi?",
+    "examples": [
+      "Is there a pool?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d097-v06",
+      "options": [
+        "book",
+        "per night",
+        "available"
+      ],
+      "answer": "available"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d097-v04",
+      "options": [
+        "check-out",
+        "breakfast included",
+        "per night"
+      ],
+      "answer": "per night"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d097-v05",
+      "options": [
+        "available",
+        "double room",
+        "breakfast included"
+      ],
+      "answer": "breakfast included"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d097-v07",
+      "options": [
+        "check-in",
+        "book",
+        "per night"
+      ],
+      "answer": "check-in"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "breakfast included",
+          "đã gồm bữa sáng"
+        ],
+        [
+          "check-in",
+          "nhận phòng"
+        ],
+        [
+          "book",
+          "đặt chỗ"
+        ],
+        [
+          "per night",
+          "mỗi đêm"
+        ],
+        [
+          "single room",
+          "phòng đơn"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "mỗi đêm",
+      "options": [
+        "per night",
+        "available",
+        "check-out"
+      ],
+      "answer": "per night"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "nhận phòng",
+      "options": [
+        "book",
+        "check-in",
+        "check-out"
+      ],
+      "answer": "check-in"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn đặt một phòng hai đêm.",
+      "words": [
+        "for",
+        "to",
+        "a",
+        "I'd",
+        "book",
+        "room",
+        "like",
+        "two",
+        "nights."
+      ],
+      "answer": "I'd like to book a room for two nights."
+    },
+    {
+      "type": "arrange",
+      "vi": "Còn phòng trống không?",
+      "words": [
+        "any",
+        "Do",
+        "rooms",
+        "available?",
+        "have",
+        "you"
+      ],
+      "answer": "Do you have any rooms available?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Một đêm giá bao nhiêu?",
+      "words": [
+        "How",
+        "is",
+        "night?",
+        "much",
+        "per",
+        "it"
+      ],
+      "answer": "How much is it per night?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Có gồm bữa sáng không?",
+      "words": [
+        "included?",
+        "Is",
+        "breakfast"
+      ],
+      "answer": "Is breakfast included?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'd like to book a room for two ____.",
+      "options": [
+        "nights",
+        "book",
+        "check-in"
+      ],
+      "answer": "nights"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Do you have any ____ available?",
+      "options": [
+        "book",
+        "rooms",
+        "check-out"
+      ],
+      "answer": "rooms"
+    }
+  ],
+  "review_from": [
+    94,
+    95
+  ],
+  "speaking": {
+    "scenario_vi": "Đặt phòng khách sạn bằng điện thoại",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 97/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Đặt phòng khách sạn bằng điện thoại\nTÌNH HUỐNG: Đặt phòng khách sạn bằng điện thoại. Bạn đóng vai lễ tân khách sạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like to book a room for two nights.; Do you have any rooms available?; How much is it per night?; Is breakfast included?; book; single room; double room; per night\nCỤM CŨ CẦN GÀI LẠI: I'd like to check in, please.; Do you have any luggage?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

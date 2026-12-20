@@ -1,0 +1,264 @@
+{
+  "day": 88,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Ngân hàng, chuyển tiền",
+  "hero": "🏦",
+  "goal": "Cuối ngày bạn có thể: làm việc ở ngân hàng: mở tài khoản, chuyển tiền.",
+  "vocab": [
+    {
+      "id": "d088-v01",
+      "en": "bank",
+      "vi": "ngân hàng",
+      "pron_vi": "béng-k",
+      "emoji": "🏦"
+    },
+    {
+      "id": "d088-v02",
+      "en": "account",
+      "vi": "tài khoản",
+      "pron_vi": "ờ-caon-t",
+      "emoji": "💳"
+    },
+    {
+      "id": "d088-v03",
+      "en": "transfer",
+      "vi": "chuyển tiền",
+      "pron_vi": "tran-xphơ",
+      "emoji": "💸"
+    },
+    {
+      "id": "d088-v04",
+      "en": "deposit",
+      "vi": "gửi tiền",
+      "pron_vi": "đi-pó-zịt",
+      "emoji": "💰"
+    },
+    {
+      "id": "d088-v05",
+      "en": "withdraw",
+      "vi": "rút tiền",
+      "pron_vi": "guít-đrô",
+      "emoji": "🏧"
+    },
+    {
+      "id": "d088-v06",
+      "en": "balance",
+      "vi": "số dư",
+      "pron_vi": "ba-lần-x",
+      "emoji": "⚖️"
+    },
+    {
+      "id": "d088-v07",
+      "en": "interest",
+      "vi": "lãi suất",
+      "pron_vi": "in-trịx-t",
+      "emoji": "📈"
+    },
+    {
+      "id": "d088-v08",
+      "en": "ATM",
+      "vi": "máy ATM",
+      "pron_vi": "ây-ti-em",
+      "emoji": "🏧"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d088-p01",
+      "en": "I'd like to open an account.",
+      "vi": "Tôi muốn mở tài khoản.",
+      "reply_en": "Please fill in this form."
+    },
+    {
+      "id": "d088-p02",
+      "en": "I want to transfer money.",
+      "vi": "Tôi muốn chuyển tiền.",
+      "reply_en": "How much?"
+    },
+    {
+      "id": "d088-p03",
+      "en": "Where is the nearest ATM?",
+      "vi": "Máy ATM gần nhất ở đâu?",
+      "reply_en": "Next to the bank."
+    },
+    {
+      "id": "d088-p04",
+      "en": "What is my balance?",
+      "vi": "Số dư của tôi là bao nhiêu?",
+      "reply_en": "Let me check."
+    }
+  ],
+  "grammar_tip": {
+    "title": "I'd like to / I want to",
+    "explain_vi": "I'd like to + động từ lịch sự hơn I want to. Dùng ở ngân hàng, nhà hàng, khách sạn.",
+    "examples": [
+      "I'd like to deposit money."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d088-v07",
+      "options": [
+        "interest",
+        "transfer",
+        "account"
+      ],
+      "answer": "interest"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d088-v08",
+      "options": [
+        "bank",
+        "balance",
+        "ATM"
+      ],
+      "answer": "ATM"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d088-v01",
+      "options": [
+        "deposit",
+        "bank",
+        "balance"
+      ],
+      "answer": "bank"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d088-v04",
+      "options": [
+        "bank",
+        "withdraw",
+        "deposit"
+      ],
+      "answer": "deposit"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "deposit",
+          "gửi tiền"
+        ],
+        [
+          "account",
+          "tài khoản"
+        ],
+        [
+          "transfer",
+          "chuyển tiền"
+        ],
+        [
+          "withdraw",
+          "rút tiền"
+        ],
+        [
+          "interest",
+          "lãi suất"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tài khoản",
+      "options": [
+        "account",
+        "withdraw",
+        "bank"
+      ],
+      "answer": "account"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chuyển tiền",
+      "options": [
+        "balance",
+        "transfer",
+        "bank"
+      ],
+      "answer": "transfer"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn mở tài khoản.",
+      "words": [
+        "account.",
+        "like",
+        "to",
+        "an",
+        "open",
+        "I'd"
+      ],
+      "answer": "I'd like to open an account."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn chuyển tiền.",
+      "words": [
+        "I",
+        "to",
+        "transfer",
+        "want",
+        "money."
+      ],
+      "answer": "I want to transfer money."
+    },
+    {
+      "type": "arrange",
+      "vi": "Máy ATM gần nhất ở đâu?",
+      "words": [
+        "nearest",
+        "the",
+        "ATM?",
+        "is",
+        "Where"
+      ],
+      "answer": "Where is the nearest ATM?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Số dư của tôi là bao nhiêu?",
+      "words": [
+        "my",
+        "is",
+        "What",
+        "balance?"
+      ],
+      "answer": "What is my balance?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'd like to ____ an account.",
+      "options": [
+        "withdraw",
+        "account",
+        "open"
+      ],
+      "answer": "open"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I want to ____ money.",
+      "options": [
+        "transfer",
+        "interest",
+        "deposit"
+      ],
+      "answer": "transfer"
+    }
+  ],
+  "review_from": [
+    86,
+    87
+  ],
+  "speaking": {
+    "scenario_vi": "Làm việc ở ngân hàng: mở tài khoản, chuyển tiền",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 88/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Làm việc ở ngân hàng: mở tài khoản, chuyển tiền\nTÌNH HUỐNG: Làm việc ở ngân hàng: mở tài khoản, chuyển tiền. Bạn đóng vai nhân viên ngân hàng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like to open an account.; I want to transfer money.; Where is the nearest ATM?; What is my balance?; bank; account; transfer; deposit\nCỤM CŨ CẦN GÀI LẠI: I'd like to track my order.; When will my package arrive?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

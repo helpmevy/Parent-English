@@ -1,0 +1,246 @@
+{
+  "day": 70,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Quá khứ bất quy tắc 2",
+  "hero": "🔁",
+  "goal": "Cuối ngày bạn có thể: kể việc đã làm bằng động từ bất quy tắc nhóm 2.",
+  "vocab": [
+    {
+      "id": "d070-v01",
+      "en": "take, took",
+      "vi": "lấy, mất → đã lấy",
+      "pron_vi": "têik, túc",
+      "emoji": "✋"
+    },
+    {
+      "id": "d070-v02",
+      "en": "give, gave",
+      "vi": "cho → đã cho",
+      "pron_vi": "gív, gêiv",
+      "emoji": "🎁"
+    },
+    {
+      "id": "d070-v03",
+      "en": "write, wrote",
+      "vi": "viết → đã viết",
+      "pron_vi": "rai-t, rốut",
+      "emoji": "✍️"
+    },
+    {
+      "id": "d070-v04",
+      "en": "read, read",
+      "vi": "đọc → đã đọc",
+      "pron_vi": "rít, red",
+      "emoji": "📖"
+    },
+    {
+      "id": "d070-v05",
+      "en": "drink, drank",
+      "vi": "uống → đã uống",
+      "pron_vi": "đrinh-k, đranh-k",
+      "emoji": "🥤"
+    },
+    {
+      "id": "d070-v06",
+      "en": "sleep, slept",
+      "vi": "ngủ → đã ngủ",
+      "pron_vi": "xlíp, xlép-t",
+      "emoji": "😴"
+    },
+    {
+      "id": "d070-v07",
+      "en": "meet, met",
+      "vi": "gặp → đã gặp",
+      "pron_vi": "mít, mét",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d070-v08",
+      "en": "say, said",
+      "vi": "nói → đã nói",
+      "pron_vi": "xây, xéd",
+      "emoji": "💬"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d070-p01",
+      "en": "I took a taxi to work.",
+      "vi": "Tôi đã đi taxi đến chỗ làm.",
+      "reply_en": "Was it expensive?"
+    },
+    {
+      "id": "d070-p02",
+      "en": "She gave me a gift.",
+      "vi": "Cô ấy đã tặng tôi một món quà.",
+      "reply_en": "How nice!"
+    },
+    {
+      "id": "d070-p03",
+      "en": "I slept well last night.",
+      "vi": "Tối qua tôi ngủ ngon.",
+      "reply_en": "Good."
+    },
+    {
+      "id": "d070-p04",
+      "en": "We met at the station.",
+      "vi": "Chúng tôi đã gặp nhau ở nhà ga.",
+      "reply_en": "On time?"
+    }
+  ],
+  "grammar_tip": {
+    "title": "read: viết giống, đọc khác",
+    "explain_vi": "Quá khứ của read vẫn viết là read nhưng đọc là red. Một số động từ có quá khứ giống nguyên mẫu: put, cut, read.",
+    "examples": [
+      "I read a book.",
+      "He put it there."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d070-v04",
+      "options": [
+        "drink, drank",
+        "read, read",
+        "sleep, slept"
+      ],
+      "answer": "read, read"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d070-v03",
+      "options": [
+        "write, wrote",
+        "sleep, slept",
+        "drink, drank"
+      ],
+      "answer": "write, wrote"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d070-v01",
+      "options": [
+        "write, wrote",
+        "read, read",
+        "take, took"
+      ],
+      "answer": "take, took"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d070-v06",
+      "options": [
+        "sleep, slept",
+        "write, wrote",
+        "read, read"
+      ],
+      "answer": "sleep, slept"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "give, gave",
+          "cho → đã cho"
+        ],
+        [
+          "read, read",
+          "đọc → đã đọc"
+        ],
+        [
+          "meet, met",
+          "gặp → đã gặp"
+        ],
+        [
+          "sleep, slept",
+          "ngủ → đã ngủ"
+        ],
+        [
+          "take, took",
+          "lấy, mất → đã lấy"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "nói → đã nói",
+      "options": [
+        "say, said",
+        "drink, drank",
+        "write, wrote"
+      ],
+      "answer": "say, said"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "lấy, mất → đã lấy",
+      "options": [
+        "give, gave",
+        "meet, met",
+        "take, took"
+      ],
+      "answer": "take, took"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi đã đi taxi đến chỗ làm.",
+      "words": [
+        "I",
+        "taxi",
+        "took",
+        "a",
+        "work.",
+        "to"
+      ],
+      "answer": "I took a taxi to work."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cô ấy đã tặng tôi một món quà.",
+      "words": [
+        "a",
+        "gave",
+        "She",
+        "gift.",
+        "me"
+      ],
+      "answer": "She gave me a gift."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tối qua tôi ngủ ngon.",
+      "words": [
+        "I",
+        "night.",
+        "last",
+        "well",
+        "slept"
+      ],
+      "answer": "I slept well last night."
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng tôi đã gặp nhau ở nhà ga.",
+      "words": [
+        "met",
+        "station.",
+        "We",
+        "the",
+        "at"
+      ],
+      "answer": "We met at the station."
+    }
+  ],
+  "review_from": [
+    68,
+    69
+  ],
+  "speaking": {
+    "scenario_vi": "Kể việc đã làm bằng động từ bất quy tắc nhóm 2",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 70/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Kể việc đã làm bằng động từ bất quy tắc nhóm 2\nTÌNH HUỐNG: Kể việc đã làm bằng động từ bất quy tắc nhóm 2. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I took a taxi to work.; She gave me a gift.; I slept well last night.; We met at the station.; take, took; give, gave; write, wrote; read, read\nCỤM CŨ CẦN GÀI LẠI: I went to the market yesterday.; We ate rice and fish.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

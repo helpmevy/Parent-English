@@ -1,0 +1,256 @@
+{
+  "day": 116,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Hỏi hỗ trợ kỹ thuật",
+  "hero": "🛠️",
+  "goal": "Cuối ngày bạn có thể: gọi và mô tả vấn đề kỹ thuật.",
+  "vocab": [
+    {
+      "id": "d116-v01",
+      "en": "technical support",
+      "vi": "hỗ trợ kỹ thuật",
+      "emoji": "🛠️"
+    },
+    {
+      "id": "d116-v02",
+      "en": "problem",
+      "vi": "vấn đề",
+      "emoji": "⚠️"
+    },
+    {
+      "id": "d116-v03",
+      "en": "restart",
+      "vi": "khởi động lại",
+      "emoji": "🔄"
+    },
+    {
+      "id": "d116-v04",
+      "en": "error",
+      "vi": "lỗi",
+      "emoji": "❌"
+    },
+    {
+      "id": "d116-v05",
+      "en": "install",
+      "vi": "cài đặt",
+      "emoji": "💿"
+    },
+    {
+      "id": "d116-v06",
+      "en": "reset",
+      "vi": "đặt lại",
+      "emoji": "♻️"
+    },
+    {
+      "id": "d116-v07",
+      "en": "connect",
+      "vi": "kết nối",
+      "emoji": "🔗"
+    },
+    {
+      "id": "d116-v08",
+      "en": "internet",
+      "vi": "mạng internet",
+      "emoji": "🌐"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d116-p01",
+      "en": "I have a problem with my internet.",
+      "vi": "Tôi gặp vấn đề với mạng internet.",
+      "reply_en": "What's the problem?"
+    },
+    {
+      "id": "d116-p02",
+      "en": "It doesn't connect.",
+      "vi": "Nó không kết nối được.",
+      "reply_en": "Have you restarted it?"
+    },
+    {
+      "id": "d116-p03",
+      "en": "An error message appears.",
+      "vi": "Có thông báo lỗi hiện lên.",
+      "reply_en": "What does it say?"
+    },
+    {
+      "id": "d116-p04",
+      "en": "Could you help me fix it?",
+      "vi": "Bạn giúp tôi sửa được không?",
+      "reply_en": "Of course."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Mô tả vấn đề",
+    "explain_vi": "Nói rõ: What's wrong (nó không...), When (từ lúc nào), What you tried (bạn đã thử gì). It doesn't work since yesterday. I tried restarting it.",
+    "examples": [
+      "I tried restarting it."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d116-v07",
+      "options": [
+        "install",
+        "connect",
+        "error"
+      ],
+      "answer": "connect"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d116-v04",
+      "options": [
+        "error",
+        "internet",
+        "restart"
+      ],
+      "answer": "error"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d116-v05",
+      "options": [
+        "install",
+        "restart",
+        "error"
+      ],
+      "answer": "install"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d116-v02",
+      "options": [
+        "connect",
+        "restart",
+        "problem"
+      ],
+      "answer": "problem"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "technical support",
+          "hỗ trợ kỹ thuật"
+        ],
+        [
+          "install",
+          "cài đặt"
+        ],
+        [
+          "internet",
+          "mạng internet"
+        ],
+        [
+          "reset",
+          "đặt lại"
+        ],
+        [
+          "restart",
+          "khởi động lại"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đặt lại",
+      "options": [
+        "reset",
+        "error",
+        "technical support"
+      ],
+      "answer": "reset"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "kết nối",
+      "options": [
+        "install",
+        "technical support",
+        "connect"
+      ],
+      "answer": "connect"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi gặp vấn đề với mạng internet.",
+      "words": [
+        "my",
+        "problem",
+        "have",
+        "I",
+        "a",
+        "with",
+        "internet."
+      ],
+      "answer": "I have a problem with my internet."
+    },
+    {
+      "type": "arrange",
+      "vi": "Nó không kết nối được.",
+      "words": [
+        "connect.",
+        "It",
+        "doesn't"
+      ],
+      "answer": "It doesn't connect."
+    },
+    {
+      "type": "arrange",
+      "vi": "Có thông báo lỗi hiện lên.",
+      "words": [
+        "An",
+        "message",
+        "error",
+        "appears."
+      ],
+      "answer": "An error message appears."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn giúp tôi sửa được không?",
+      "words": [
+        "me",
+        "it?",
+        "help",
+        "you",
+        "fix",
+        "Could"
+      ],
+      "answer": "Could you help me fix it?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I have a ____ with my internet.",
+      "options": [
+        "problem",
+        "reset",
+        "restart"
+      ],
+      "answer": "problem"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "It doesn't ____.",
+      "options": [
+        "install",
+        "restart",
+        "connect"
+      ],
+      "answer": "connect"
+    }
+  ],
+  "review_from": [
+    113,
+    115
+  ],
+  "speaking": {
+    "scenario_vi": "Gọi và mô tả vấn đề kỹ thuật",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 116/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Gọi và mô tả vấn đề kỹ thuật\nTÌNH HUỐNG: Gọi và mô tả vấn đề kỹ thuật. Bạn đóng vai nhân viên hỗ trợ kỹ thuật; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I have a problem with my internet.; It doesn't connect.; An error message appears.; Could you help me fix it?; technical support; problem; restart; error\nCỤM CŨ CẦN GÀI LẠI: My battery is low.; Can I use the wifi here?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

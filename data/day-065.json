@@ -1,0 +1,269 @@
+{
+  "day": 65,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Mô tả ảnh gia đình",
+  "hero": "🖼️",
+  "goal": "Cuối ngày bạn có thể: mô tả một bức ảnh gia đình.",
+  "vocab": [
+    {
+      "id": "d065-v01",
+      "en": "in the photo",
+      "vi": "trong ảnh",
+      "pron_vi": "in đờ phô-tô",
+      "emoji": "🖼️"
+    },
+    {
+      "id": "d065-v02",
+      "en": "on the left",
+      "vi": "bên trái",
+      "pron_vi": "ôn đờ lépht",
+      "emoji": "⬅️"
+    },
+    {
+      "id": "d065-v03",
+      "en": "on the right",
+      "vi": "bên phải",
+      "pron_vi": "ôn đờ rai-t",
+      "emoji": "➡️"
+    },
+    {
+      "id": "d065-v04",
+      "en": "in the middle",
+      "vi": "ở giữa",
+      "pron_vi": "in đờ mí-đồ",
+      "emoji": "⏺️"
+    },
+    {
+      "id": "d065-v05",
+      "en": "smiling",
+      "vi": "đang cười",
+      "pron_vi": "xmai-linh",
+      "emoji": "😊"
+    },
+    {
+      "id": "d065-v06",
+      "en": "holding",
+      "vi": "đang cầm, ôm",
+      "pron_vi": "hôl-đinh",
+      "emoji": "🤗"
+    },
+    {
+      "id": "d065-v07",
+      "en": "sitting",
+      "vi": "đang ngồi",
+      "pron_vi": "xi-tinh",
+      "emoji": "🪑"
+    },
+    {
+      "id": "d065-v08",
+      "en": "standing",
+      "vi": "đang đứng",
+      "pron_vi": "xtan-đinh",
+      "emoji": "🧍"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d065-p01",
+      "en": "There is a boy in the photo.",
+      "vi": "Trong ảnh có một cậu bé.",
+      "reply_en": "Who is he?"
+    },
+    {
+      "id": "d065-p02",
+      "en": "My mother is sitting on the left.",
+      "vi": "Mẹ tôi đang ngồi bên trái.",
+      "reply_en": "She looks happy."
+    },
+    {
+      "id": "d065-p03",
+      "en": "The children are smiling.",
+      "vi": "Bọn trẻ đang cười.",
+      "reply_en": "They're so cute."
+    },
+    {
+      "id": "d065-p04",
+      "en": "Who is standing in the middle?",
+      "vi": "Ai đang đứng ở giữa?",
+      "reply_en": "That's my father."
+    }
+  ],
+  "grammar_tip": {
+    "title": "There is/are + V-ing",
+    "explain_vi": "Mô tả ảnh dùng There is/are và V-ing: There are two girls playing. Người đang làm gì: She is smiling.",
+    "examples": [
+      "There is a man sitting.",
+      "The kids are playing."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d065-v07",
+      "options": [
+        "on the left",
+        "on the right",
+        "sitting"
+      ],
+      "answer": "sitting"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d065-v02",
+      "options": [
+        "standing",
+        "on the left",
+        "in the photo"
+      ],
+      "answer": "on the left"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d065-v01",
+      "options": [
+        "on the left",
+        "smiling",
+        "in the photo"
+      ],
+      "answer": "in the photo"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d065-v06",
+      "options": [
+        "in the photo",
+        "in the middle",
+        "holding"
+      ],
+      "answer": "holding"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "holding",
+          "đang cầm, ôm"
+        ],
+        [
+          "standing",
+          "đang đứng"
+        ],
+        [
+          "on the left",
+          "bên trái"
+        ],
+        [
+          "smiling",
+          "đang cười"
+        ],
+        [
+          "in the photo",
+          "trong ảnh"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đang đứng",
+      "options": [
+        "sitting",
+        "holding",
+        "standing"
+      ],
+      "answer": "standing"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ở giữa",
+      "options": [
+        "in the middle",
+        "holding",
+        "on the left"
+      ],
+      "answer": "in the middle"
+    },
+    {
+      "type": "arrange",
+      "vi": "Trong ảnh có một cậu bé.",
+      "words": [
+        "is",
+        "boy",
+        "the",
+        "a",
+        "photo.",
+        "There",
+        "in"
+      ],
+      "answer": "There is a boy in the photo."
+    },
+    {
+      "type": "arrange",
+      "vi": "Mẹ tôi đang ngồi bên trái.",
+      "words": [
+        "My",
+        "on",
+        "the",
+        "left.",
+        "mother",
+        "is",
+        "sitting"
+      ],
+      "answer": "My mother is sitting on the left."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bọn trẻ đang cười.",
+      "words": [
+        "The",
+        "children",
+        "smiling.",
+        "are"
+      ],
+      "answer": "The children are smiling."
+    },
+    {
+      "type": "arrange",
+      "vi": "Ai đang đứng ở giữa?",
+      "words": [
+        "is",
+        "Who",
+        "middle?",
+        "in",
+        "standing",
+        "the"
+      ],
+      "answer": "Who is standing in the middle?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "There is a boy in ____ photo.",
+      "options": [
+        "the",
+        "standing",
+        "smiling"
+      ],
+      "answer": "the"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "My mother is sitting on the ____.",
+      "options": [
+        "standing",
+        "holding",
+        "left"
+      ],
+      "answer": "left"
+    }
+  ],
+  "review_from": [
+    63,
+    64
+  ],
+  "speaking": {
+    "scenario_vi": "Mô tả một bức ảnh gia đình",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 65/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Mô tả một bức ảnh gia đình\nTÌNH HUỐNG: Mô tả một bức ảnh gia đình. Bạn đóng vai người bạn xem ảnh; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): There is a boy in the photo.; My mother is sitting on the left.; The children are smiling.; Who is standing in the middle?; in the photo; on the left; on the right; in the middle\nCỤM CŨ CẦN GÀI LẠI: I usually walk, but today I'm taking a taxi.; She works at a bank, but she's studying now.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "day": 152,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Kể chuyện có mốc thời gian",
+  "hero": "📖",
+  "goal": "Cuối ngày bạn có thể: kể một câu chuyện có mở đầu, diễn biến, kết thúc.",
+  "vocab": [
+    {
+      "id": "d152-v01",
+      "en": "it all started when",
+      "vi": "mọi chuyện bắt đầu khi",
+      "emoji": "📖"
+    },
+    {
+      "id": "d152-v02",
+      "en": "suddenly",
+      "vi": "đột nhiên",
+      "emoji": "📖"
+    },
+    {
+      "id": "d152-v03",
+      "en": "while I was",
+      "vi": "trong khi tôi đang",
+      "emoji": "📖"
+    },
+    {
+      "id": "d152-v04",
+      "en": "at that moment",
+      "vi": "vào lúc đó",
+      "emoji": "📖"
+    },
+    {
+      "id": "d152-v05",
+      "en": "fortunately",
+      "vi": "may mắn là",
+      "emoji": "📖"
+    },
+    {
+      "id": "d152-v06",
+      "en": "as a result",
+      "vi": "kết quả là",
+      "emoji": "📖"
+    },
+    {
+      "id": "d152-v07",
+      "en": "eventually",
+      "vi": "cuối cùng thì",
+      "emoji": "📖"
+    },
+    {
+      "id": "d152-v08",
+      "en": "looking back",
+      "vi": "nhìn lại",
+      "emoji": "📖"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d152-p01",
+      "en": "It all started when I missed my flight.",
+      "vi": "Mọi chuyện bắt đầu khi tôi lỡ chuyến bay.",
+      "reply_en": "What happened next?"
+    },
+    {
+      "id": "d152-p02",
+      "en": "While I was waiting, I met an old friend.",
+      "vi": "Trong lúc đợi, tôi gặp một người bạn cũ.",
+      "reply_en": "What a coincidence!"
+    },
+    {
+      "id": "d152-p03",
+      "en": "Suddenly, they called my name.",
+      "vi": "Đột nhiên họ gọi tên tôi.",
+      "reply_en": "What did they say?"
+    },
+    {
+      "id": "d152-p04",
+      "en": "Eventually, everything worked out.",
+      "vi": "Cuối cùng mọi chuyện đều ổn.",
+      "reply_en": "I'm glad."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Quá khứ tiếp diễn và đơn",
+    "explain_vi": "While I was waiting (việc đang diễn ra), suddenly he called (việc xen vào). Was/were + V-ing cho nền, quá khứ đơn cho sự kiện chính.",
+    "examples": [
+      "While I was cooking, the phone rang."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d152-v05",
+      "options": [
+        "at that moment",
+        "fortunately",
+        "as a result"
+      ],
+      "answer": "fortunately"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d152-v04",
+      "options": [
+        "while I was",
+        "looking back",
+        "at that moment"
+      ],
+      "answer": "at that moment"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d152-v06",
+      "options": [
+        "suddenly",
+        "looking back",
+        "as a result"
+      ],
+      "answer": "as a result"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d152-v01",
+      "options": [
+        "as a result",
+        "it all started when",
+        "at that moment"
+      ],
+      "answer": "it all started when"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "as a result",
+          "kết quả là"
+        ],
+        [
+          "eventually",
+          "cuối cùng thì"
+        ],
+        [
+          "while I was",
+          "trong khi tôi đang"
+        ],
+        [
+          "at that moment",
+          "vào lúc đó"
+        ],
+        [
+          "suddenly",
+          "đột nhiên"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "trong khi tôi đang",
+      "options": [
+        "suddenly",
+        "at that moment",
+        "while I was"
+      ],
+      "answer": "while I was"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "may mắn là",
+      "options": [
+        "fortunately",
+        "suddenly",
+        "while I was"
+      ],
+      "answer": "fortunately"
+    },
+    {
+      "type": "arrange",
+      "vi": "Mọi chuyện bắt đầu khi tôi lỡ chuyến bay.",
+      "words": [
+        "flight.",
+        "It",
+        "missed",
+        "my",
+        "I",
+        "when",
+        "started",
+        "all"
+      ],
+      "answer": "It all started when I missed my flight."
+    },
+    {
+      "type": "arrange",
+      "vi": "Trong lúc đợi, tôi gặp một người bạn cũ.",
+      "words": [
+        "an",
+        "met",
+        "was",
+        "friend.",
+        "I",
+        "waiting,",
+        "I",
+        "old",
+        "While"
+      ],
+      "answer": "While I was waiting, I met an old friend."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đột nhiên họ gọi tên tôi.",
+      "words": [
+        "they",
+        "name.",
+        "Suddenly,",
+        "called",
+        "my"
+      ],
+      "answer": "Suddenly, they called my name."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cuối cùng mọi chuyện đều ổn.",
+      "words": [
+        "out.",
+        "everything",
+        "worked",
+        "Eventually,"
+      ],
+      "answer": "Eventually, everything worked out."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "It all started ____ I missed my flight.",
+      "options": [
+        "fortunately",
+        "when",
+        "eventually"
+      ],
+      "answer": "when"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "While I was ____, I met an old friend.",
+      "options": [
+        "eventually",
+        "waiting",
+        "suddenly"
+      ],
+      "answer": "waiting"
+    }
+  ],
+  "review_from": [
+    149,
+    151
+  ],
+  "speaking": {
+    "scenario_vi": "Kể một câu chuyện có mở đầu, diễn biến, kết thúc",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 152/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Kể một câu chuyện có mở đầu, diễn biến, kết thúc\nTÌNH HUỐNG: Kể một câu chuyện có mở đầu, diễn biến, kết thúc. Bạn đóng vai người bạn nghe chuyện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): It all started when I missed my flight.; While I was waiting, I met an old friend.; Suddenly, they called my name.; Eventually, everything worked out.; it all started when; suddenly; while I was; at that moment\nCỤM CŨ CẦN GÀI LẠI: To start with, I get up at six and have breakfast.; By lunchtime, I usually finish most of my work.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

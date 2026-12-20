@@ -1,0 +1,259 @@
+{
+  "day": 166,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Chuyến bay trễ",
+  "hero": "🛫",
+  "goal": "Cuối ngày bạn có thể: xử lý khi chuyến bay bị trễ hoặc hủy.",
+  "vocab": [
+    {
+      "id": "d166-v01",
+      "en": "delayed",
+      "vi": "bị trễ",
+      "emoji": "🛫"
+    },
+    {
+      "id": "d166-v02",
+      "en": "cancelled",
+      "vi": "bị hủy",
+      "emoji": "🛫"
+    },
+    {
+      "id": "d166-v03",
+      "en": "rebook",
+      "vi": "đổi chuyến",
+      "emoji": "🛫"
+    },
+    {
+      "id": "d166-v04",
+      "en": "compensation",
+      "vi": "bồi thường",
+      "emoji": "🛫"
+    },
+    {
+      "id": "d166-v05",
+      "en": "connecting flight",
+      "vi": "chuyến nối",
+      "emoji": "🛫"
+    },
+    {
+      "id": "d166-v06",
+      "en": "gate change",
+      "vi": "đổi cửa",
+      "emoji": "🛫"
+    },
+    {
+      "id": "d166-v07",
+      "en": "announcement",
+      "vi": "thông báo",
+      "emoji": "🛫"
+    },
+    {
+      "id": "d166-v08",
+      "en": "voucher",
+      "vi": "phiếu ăn, phiếu giảm giá",
+      "emoji": "🛫"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d166-p01",
+      "en": "My flight has been delayed. What should I do?",
+      "vi": "Chuyến bay của tôi bị trễ. Tôi nên làm gì?",
+      "reply_en": "Let me check for you."
+    },
+    {
+      "id": "d166-p02",
+      "en": "I'll miss my connecting flight.",
+      "vi": "Tôi sẽ lỡ chuyến nối.",
+      "reply_en": "We can rebook you."
+    },
+    {
+      "id": "d166-p03",
+      "en": "Is there any compensation?",
+      "vi": "Có bồi thường gì không?",
+      "reply_en": "We can offer a meal voucher."
+    },
+    {
+      "id": "d166-p04",
+      "en": "When is the next flight?",
+      "vi": "Chuyến tiếp theo là khi nào?",
+      "reply_en": "At six this evening."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Thương lượng lịch sự",
+    "explain_vi": "Nêu vấn đề, hỏi lựa chọn, và đề nghị: Could you rebook me on the next flight? Is there any compensation? Giữ giọng lịch sự nhưng kiên định.",
+    "examples": [
+      "Could you rebook me, please?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d166-v03",
+      "options": [
+        "delayed",
+        "gate change",
+        "rebook"
+      ],
+      "answer": "rebook"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d166-v07",
+      "options": [
+        "rebook",
+        "announcement",
+        "connecting flight"
+      ],
+      "answer": "announcement"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d166-v05",
+      "options": [
+        "connecting flight",
+        "compensation",
+        "rebook"
+      ],
+      "answer": "connecting flight"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d166-v04",
+      "options": [
+        "rebook",
+        "announcement",
+        "compensation"
+      ],
+      "answer": "compensation"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "delayed",
+          "bị trễ"
+        ],
+        [
+          "voucher",
+          "phiếu ăn, phiếu giảm giá"
+        ],
+        [
+          "rebook",
+          "đổi chuyến"
+        ],
+        [
+          "connecting flight",
+          "chuyến nối"
+        ],
+        [
+          "gate change",
+          "đổi cửa"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đổi chuyến",
+      "options": [
+        "compensation",
+        "gate change",
+        "rebook"
+      ],
+      "answer": "rebook"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "thông báo",
+      "options": [
+        "gate change",
+        "voucher",
+        "announcement"
+      ],
+      "answer": "announcement"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chuyến bay của tôi bị trễ. Tôi nên làm gì?",
+      "words": [
+        "I",
+        "My",
+        "What",
+        "been",
+        "should",
+        "delayed.",
+        "do?",
+        "flight",
+        "has"
+      ],
+      "answer": "My flight has been delayed. What should I do?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi sẽ lỡ chuyến nối.",
+      "words": [
+        "I'll",
+        "miss",
+        "flight.",
+        "connecting",
+        "my"
+      ],
+      "answer": "I'll miss my connecting flight."
+    },
+    {
+      "type": "arrange",
+      "vi": "Có bồi thường gì không?",
+      "words": [
+        "any",
+        "Is",
+        "compensation?",
+        "there"
+      ],
+      "answer": "Is there any compensation?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chuyến tiếp theo là khi nào?",
+      "words": [
+        "flight?",
+        "the",
+        "is",
+        "When",
+        "next"
+      ],
+      "answer": "When is the next flight?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "My flight ____ been delayed. What should I do?",
+      "options": [
+        "has",
+        "delayed",
+        "voucher"
+      ],
+      "answer": "has"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'll ____ my connecting flight.",
+      "options": [
+        "delayed",
+        "voucher",
+        "miss"
+      ],
+      "answer": "miss"
+    }
+  ],
+  "review_from": [
+    164,
+    165
+  ],
+  "speaking": {
+    "scenario_vi": "Xử lý khi chuyến bay bị trễ hoặc hủy",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 166/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Xử lý khi chuyến bay bị trễ hoặc hủy\nTÌNH HUỐNG: Xử lý khi chuyến bay bị trễ hoặc hủy. Bạn đóng vai nhân viên hãng bay; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): My flight has been delayed. What should I do?; I'll miss my connecting flight.; Is there any compensation?; When is the next flight?; delayed; cancelled; rebook; compensation\nCỤM CŨ CẦN GÀI LẠI: There's a power cut in my house.; The sink is blocked and water is coming out.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

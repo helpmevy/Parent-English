@@ -1,0 +1,301 @@
+{
+  "day": 90,
+  "month": 3,
+  "type": "test",
+  "level": "A2",
+  "title": "Kiểm tra tháng 3",
+  "hero": "🏆",
+  "goal": "Hoàn thành bài kiểm tra nói 7-10 phút và biết mình đang ở đâu.",
+  "vocab": [
+    {
+      "id": "d085-v01",
+      "en": "shelf",
+      "vi": "kệ hàng",
+      "pron_vi": "xelf",
+      "emoji": "🗄️"
+    },
+    {
+      "id": "d085-v02",
+      "en": "aisle",
+      "vi": "lối đi giữa các kệ",
+      "pron_vi": "ai-ồ",
+      "emoji": "🛒"
+    },
+    {
+      "id": "d086-v01",
+      "en": "How much?",
+      "vi": "bao nhiêu tiền?",
+      "pron_vi": "hao măt-ch",
+      "emoji": "💵"
+    },
+    {
+      "id": "d086-v02",
+      "en": "discount",
+      "vi": "giảm giá",
+      "pron_vi": "đít-caot",
+      "emoji": "🏷️"
+    },
+    {
+      "id": "d087-v01",
+      "en": "order",
+      "vi": "đơn hàng, đặt hàng",
+      "pron_vi": "o-đơ",
+      "emoji": "🛒"
+    },
+    {
+      "id": "d087-v02",
+      "en": "delivery",
+      "vi": "giao hàng",
+      "pron_vi": "đi-li-vơ-ri",
+      "emoji": "🚚"
+    },
+    {
+      "id": "d088-v01",
+      "en": "bank",
+      "vi": "ngân hàng",
+      "pron_vi": "béng-k",
+      "emoji": "🏦"
+    },
+    {
+      "id": "d088-v02",
+      "en": "account",
+      "vi": "tài khoản",
+      "pron_vi": "ờ-caon-t",
+      "emoji": "💳"
+    },
+    {
+      "id": "d089-v01",
+      "en": "complaint",
+      "vi": "lời phàn nàn",
+      "pron_vi": "cầm-plên-t",
+      "emoji": "😠"
+    },
+    {
+      "id": "d089-v02",
+      "en": "problem",
+      "vi": "vấn đề",
+      "pron_vi": "pró-blầm",
+      "emoji": "⚠️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d063-p01",
+      "en": "Can you hear me?",
+      "vi": "Bạn nghe thấy tôi không?",
+      "reply_en": "Yes, I can."
+    },
+    {
+      "id": "d069-p01",
+      "en": "I went to the market yesterday.",
+      "vi": "Hôm qua tôi đã đi chợ.",
+      "reply_en": "What did you buy?"
+    },
+    {
+      "id": "d075-p01",
+      "en": "I used to live in a village.",
+      "vi": "Hồi nhỏ tôi sống ở làng quê.",
+      "reply_en": "Did you like it?"
+    },
+    {
+      "id": "d081-p01",
+      "en": "I'd like to see a doctor.",
+      "vi": "Tôi muốn khám bác sĩ.",
+      "reply_en": "Do you have an appointment?"
+    },
+    {
+      "id": "d087-p01",
+      "en": "I'd like to track my order.",
+      "vi": "Tôi muốn theo dõi đơn hàng.",
+      "reply_en": "What's your order number?"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Chuẩn bị kiểm tra",
+    "explain_vi": "Hôm nay làm bài kiểm tra nói. Đừng lo sai, mục đích là biết mình cần ôn gì. Trả lời bằng câu rõ, đầy đủ.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d085-v02",
+      "options": [
+        "discount",
+        "aisle",
+        "bank"
+      ],
+      "answer": "aisle"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d088-v02",
+      "options": [
+        "account",
+        "problem",
+        "discount"
+      ],
+      "answer": "account"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d086-v02",
+      "options": [
+        "account",
+        "shelf",
+        "discount"
+      ],
+      "answer": "discount"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d085-v01",
+      "options": [
+        "aisle",
+        "shelf",
+        "order"
+      ],
+      "answer": "shelf"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "complaint",
+          "lời phàn nàn"
+        ],
+        [
+          "delivery",
+          "giao hàng"
+        ],
+        [
+          "How much?",
+          "bao nhiêu tiền?"
+        ],
+        [
+          "shelf",
+          "kệ hàng"
+        ],
+        [
+          "order",
+          "đơn hàng, đặt hàng"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đơn hàng, đặt hàng",
+      "options": [
+        "order",
+        "problem",
+        "bank"
+      ],
+      "answer": "order"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "giao hàng",
+      "options": [
+        "shelf",
+        "order",
+        "delivery"
+      ],
+      "answer": "delivery"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn nghe thấy tôi không?",
+      "words": [
+        "hear",
+        "you",
+        "Can",
+        "me?"
+      ],
+      "answer": "Can you hear me?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm qua tôi đã đi chợ.",
+      "words": [
+        "yesterday.",
+        "to",
+        "went",
+        "I",
+        "the",
+        "market"
+      ],
+      "answer": "I went to the market yesterday."
+    },
+    {
+      "type": "arrange",
+      "vi": "Hồi nhỏ tôi sống ở làng quê.",
+      "words": [
+        "village.",
+        "a",
+        "to",
+        "in",
+        "used",
+        "live",
+        "I"
+      ],
+      "answer": "I used to live in a village."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn khám bác sĩ.",
+      "words": [
+        "a",
+        "like",
+        "doctor.",
+        "to",
+        "see",
+        "I'd"
+      ],
+      "answer": "I'd like to see a doctor."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn theo dõi đơn hàng.",
+      "words": [
+        "like",
+        "to",
+        "I'd",
+        "track",
+        "my",
+        "order."
+      ],
+      "answer": "I'd like to track my order."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Can you ____ me?",
+      "options": [
+        "order",
+        "delivery",
+        "hear"
+      ],
+      "answer": "hear"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I ____ to the market yesterday.",
+      "options": [
+        "complaint",
+        "shelf",
+        "went"
+      ],
+      "answer": "went"
+    }
+  ],
+  "review_from": [
+    85,
+    86,
+    87,
+    88,
+    89
+  ],
+  "speaking": {
+    "scenario_vi": "Kiểm tra tháng 3",
+    "minutes": 20,
+    "prompt": "Bạn là giám khảo tiếng Anh chuyên nghiệp, thân thiện, quen đánh giá người lớn Việt Nam học theo lộ trình. Hôm nay là NGÀY 90/180: KIỂM TRA THÁNG 3, trình độ A2, thời lượng khoảng 7-10 phút.\n\nNHIỆM VỤ: phỏng vấn học viên bằng tiếng Anh, hỏi lần lượt khoảng 10-12 câu về các chủ đề: Gọi điện, nhắn tin; Mô tả ảnh gia đình; Quá khứ bất quy tắc 1; Cuối tuần vừa rồi; Kể sự cố; Triệu chứng, đau ở đâu; Thói quen lành mạnh; Mua online, giao hàng. Câu hỏi tăng dần độ khó.\n\nQUY TẮC:\n1. Nói chậm và rõ. Nếu học viên không hiểu, nhắc lại chậm hơn một lần.\n2. TRONG KHI KIỂM TRA không sửa lỗi, chỉ ghi nhận. Có thể động viên ngắn.\n3. Nếu học viên im lặng quá lâu, gợi ý 1 câu mẫu rồi chuyển câu khác.\n4. Kết thúc, nhận xét bằng tiếng Việt: chấm trên 10 cho 4 tiêu chí (phát âm, từ vựng, ngữ pháp, phản xạ và độ trôi chảy), liệt kê 5 lỗi hay gặp nhất, nêu 3 chủ đề nên ôn lại nếu điểm thấp, và kết luận: ĐẠT (trên 6/10) hoặc CẦN ÔN LẠI TRƯỚC KHI SANG GIAI ĐOẠN SAU.\n5. Bắt đầu ngay bằng lời chào và câu hỏi đầu tiên."
+  }
+}

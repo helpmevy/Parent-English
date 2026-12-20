@@ -1,0 +1,245 @@
+{
+  "day": 179,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Tự chọn chủ đề",
+  "hero": "🎯",
+  "goal": "Cuối ngày bạn có thể: chọn chủ đề mình muốn luyện và nói tự tin.",
+  "vocab": [
+    {
+      "id": "d179-v01",
+      "en": "I'd like to talk about",
+      "vi": "tôi muốn nói về",
+      "emoji": "🎯"
+    },
+    {
+      "id": "d179-v02",
+      "en": "my topic is",
+      "vi": "chủ đề của tôi là",
+      "emoji": "🎯"
+    },
+    {
+      "id": "d179-v03",
+      "en": "let me explain",
+      "vi": "để tôi giải thích",
+      "emoji": "🎯"
+    },
+    {
+      "id": "d179-v04",
+      "en": "for instance",
+      "vi": "ví dụ",
+      "emoji": "🎯"
+    },
+    {
+      "id": "d179-v05",
+      "en": "that's why",
+      "vi": "đó là lý do",
+      "emoji": "🎯"
+    },
+    {
+      "id": "d179-v06",
+      "en": "in conclusion",
+      "vi": "kết luận",
+      "emoji": "🎯"
+    },
+    {
+      "id": "d179-v07",
+      "en": "thank you for listening",
+      "vi": "cảm ơn đã lắng nghe",
+      "emoji": "🎯"
+    },
+    {
+      "id": "d179-v08",
+      "en": "any feedback",
+      "vi": "có góp ý nào không",
+      "emoji": "🎯"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d179-p01",
+      "en": "I'd like to talk about my daily routine.",
+      "vi": "Tôi muốn nói về thói quen hằng ngày.",
+      "reply_en": "Please go ahead."
+    },
+    {
+      "id": "d179-p02",
+      "en": "Let me explain why it's important to me.",
+      "vi": "Để tôi giải thích vì sao nó quan trọng với tôi.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d179-p03",
+      "en": "For instance, I exercise every morning.",
+      "vi": "Ví dụ, tôi tập thể dục mỗi sáng.",
+      "reply_en": "That's great."
+    },
+    {
+      "id": "d179-p04",
+      "en": "Do you have any feedback for me?",
+      "vi": "Bạn có góp ý gì cho tôi không?",
+      "reply_en": "Yes, you spoke very clearly."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Tự quyết chủ đề",
+    "explain_vi": "Chọn chủ đề bạn thật sự muốn nói (gia đình, công việc, sở thích). Chuẩn bị 5 cụm quan trọng rồi nói không giấy. Xin phản hồi: Any feedback?",
+    "examples": [
+      "Any feedback for me?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d179-v05",
+      "options": [
+        "let me explain",
+        "any feedback",
+        "that's why"
+      ],
+      "answer": "that's why"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d179-v03",
+      "options": [
+        "let me explain",
+        "I'd like to talk about",
+        "that's why"
+      ],
+      "answer": "let me explain"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d179-v04",
+      "options": [
+        "in conclusion",
+        "for instance",
+        "that's why"
+      ],
+      "answer": "for instance"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d179-v01",
+      "options": [
+        "for instance",
+        "that's why",
+        "I'd like to talk about"
+      ],
+      "answer": "I'd like to talk about"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "for instance",
+          "ví dụ"
+        ],
+        [
+          "that's why",
+          "đó là lý do"
+        ],
+        [
+          "any feedback",
+          "có góp ý nào không"
+        ],
+        [
+          "thank you for listening",
+          "cảm ơn đã lắng nghe"
+        ],
+        [
+          "my topic is",
+          "chủ đề của tôi là"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ví dụ",
+      "options": [
+        "for instance",
+        "in conclusion",
+        "thank you for listening"
+      ],
+      "answer": "for instance"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đó là lý do",
+      "options": [
+        "for instance",
+        "that's why",
+        "any feedback"
+      ],
+      "answer": "that's why"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn nói về thói quen hằng ngày.",
+      "words": [
+        "daily",
+        "about",
+        "talk",
+        "I'd",
+        "to",
+        "like",
+        "my",
+        "routine."
+      ],
+      "answer": "I'd like to talk about my daily routine."
+    },
+    {
+      "type": "arrange",
+      "vi": "Để tôi giải thích vì sao nó quan trọng với tôi.",
+      "words": [
+        "important",
+        "me.",
+        "Let",
+        "why",
+        "it's",
+        "to",
+        "me",
+        "explain"
+      ],
+      "answer": "Let me explain why it's important to me."
+    },
+    {
+      "type": "arrange",
+      "vi": "Ví dụ, tôi tập thể dục mỗi sáng.",
+      "words": [
+        "For",
+        "every",
+        "I",
+        "instance,",
+        "exercise",
+        "morning."
+      ],
+      "answer": "For instance, I exercise every morning."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn có góp ý gì cho tôi không?",
+      "words": [
+        "for",
+        "you",
+        "me?",
+        "Do",
+        "any",
+        "have",
+        "feedback"
+      ],
+      "answer": "Do you have any feedback for me?"
+    }
+  ],
+  "review_from": [
+    177,
+    178
+  ],
+  "speaking": {
+    "scenario_vi": "Chọn chủ đề mình muốn luyện và nói tự tin",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 179/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Chọn chủ đề mình muốn luyện và nói tự tin\nTÌNH HUỐNG: Chọn chủ đề mình muốn luyện và nói tự tin. Bạn đóng vai giáo viên thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like to talk about my daily routine.; Let me explain why it's important to me.; For instance, I exercise every morning.; Do you have any feedback for me?; I'd like to talk about; my topic is; let me explain; for instance\nCỤM CŨ CẦN GÀI LẠI: I keep saying he go instead of he goes.; My pronunciation of this word is wrong.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "day": 151,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Kể một ngày làm việc 3 phút",
+  "hero": "🗣️",
+  "goal": "Cuối ngày bạn có thể: kể liền mạch một ngày làm việc trong khoảng 3 phút.",
+  "vocab": [
+    {
+      "id": "d151-v01",
+      "en": "to start with",
+      "vi": "đầu tiên",
+      "emoji": "🗣️"
+    },
+    {
+      "id": "d151-v02",
+      "en": "after that",
+      "vi": "sau đó",
+      "emoji": "🗣️"
+    },
+    {
+      "id": "d151-v03",
+      "en": "in the meantime",
+      "vi": "trong lúc đó",
+      "emoji": "🗣️"
+    },
+    {
+      "id": "d151-v04",
+      "en": "by lunchtime",
+      "vi": "đến giờ ăn trưa",
+      "emoji": "🗣️"
+    },
+    {
+      "id": "d151-v05",
+      "en": "in the afternoon",
+      "vi": "vào buổi chiều",
+      "emoji": "🗣️"
+    },
+    {
+      "id": "d151-v06",
+      "en": "at the end of the day",
+      "vi": "cuối ngày",
+      "emoji": "🗣️"
+    },
+    {
+      "id": "d151-v07",
+      "en": "overall",
+      "vi": "nhìn chung",
+      "emoji": "🗣️"
+    },
+    {
+      "id": "d151-v08",
+      "en": "all in all",
+      "vi": "tóm lại",
+      "emoji": "🗣️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d151-p01",
+      "en": "To start with, I get up at six and have breakfast.",
+      "vi": "Đầu tiên tôi dậy lúc sáu giờ và ăn sáng.",
+      "reply_en": "Go on."
+    },
+    {
+      "id": "d151-p02",
+      "en": "By lunchtime, I usually finish most of my work.",
+      "vi": "Đến giờ ăn trưa tôi thường xong phần lớn công việc.",
+      "reply_en": "Impressive."
+    },
+    {
+      "id": "d151-p03",
+      "en": "In the afternoon, I attend meetings.",
+      "vi": "Buổi chiều tôi tham dự các cuộc họp.",
+      "reply_en": "Are they long?"
+    },
+    {
+      "id": "d151-p04",
+      "en": "All in all, it was a busy but good day.",
+      "vi": "Tóm lại là một ngày bận nhưng tốt.",
+      "reply_en": "Sounds like it."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Kể liền mạch",
+    "explain_vi": "Dùng các từ nối thời gian (to start with, after that, by lunchtime, at the end of the day). Mỗi ý 1-2 câu, không dừng lâu, nếu bí thì dùng I mean... hoặc Let me think...",
+    "examples": [
+      "After that, I went to work."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d151-v04",
+      "options": [
+        "after that",
+        "by lunchtime",
+        "overall"
+      ],
+      "answer": "by lunchtime"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d151-v06",
+      "options": [
+        "in the afternoon",
+        "in the meantime",
+        "at the end of the day"
+      ],
+      "answer": "at the end of the day"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d151-v03",
+      "options": [
+        "in the meantime",
+        "overall",
+        "at the end of the day"
+      ],
+      "answer": "in the meantime"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d151-v02",
+      "options": [
+        "in the meantime",
+        "after that",
+        "overall"
+      ],
+      "answer": "after that"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "to start with",
+          "đầu tiên"
+        ],
+        [
+          "by lunchtime",
+          "đến giờ ăn trưa"
+        ],
+        [
+          "in the meantime",
+          "trong lúc đó"
+        ],
+        [
+          "after that",
+          "sau đó"
+        ],
+        [
+          "in the afternoon",
+          "vào buổi chiều"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "sau đó",
+      "options": [
+        "to start with",
+        "after that",
+        "by lunchtime"
+      ],
+      "answer": "after that"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "nhìn chung",
+      "options": [
+        "to start with",
+        "overall",
+        "at the end of the day"
+      ],
+      "answer": "overall"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đầu tiên tôi dậy lúc sáu giờ và ăn sáng.",
+      "words": [
+        "with,",
+        "start",
+        "get",
+        "at",
+        "To",
+        "and",
+        "up",
+        "breakfast.",
+        "I",
+        "six",
+        "have"
+      ],
+      "answer": "To start with, I get up at six and have breakfast."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đến giờ ăn trưa tôi thường xong phần lớn công việc.",
+      "words": [
+        "By",
+        "usually",
+        "finish",
+        "most",
+        "I",
+        "my",
+        "work.",
+        "of",
+        "lunchtime,"
+      ],
+      "answer": "By lunchtime, I usually finish most of my work."
+    },
+    {
+      "type": "arrange",
+      "vi": "Buổi chiều tôi tham dự các cuộc họp.",
+      "words": [
+        "meetings.",
+        "attend",
+        "afternoon,",
+        "the",
+        "I",
+        "In"
+      ],
+      "answer": "In the afternoon, I attend meetings."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tóm lại là một ngày bận nhưng tốt.",
+      "words": [
+        "day.",
+        "good",
+        "all,",
+        "a",
+        "busy",
+        "in",
+        "it",
+        "All",
+        "but",
+        "was"
+      ],
+      "answer": "All in all, it was a busy but good day."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "To start with, I get up at six ____ have breakfast.",
+      "options": [
+        "overall",
+        "and"
+      ],
+      "answer": "and"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "By lunchtime, I usually ____ most of my work.",
+      "options": [
+        "overall",
+        "finish"
+      ],
+      "answer": "finish"
+    }
+  ],
+  "review_from": [
+    148,
+    149
+  ],
+  "speaking": {
+    "scenario_vi": "Kể liền mạch một ngày làm việc trong khoảng 3 phút",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 151/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Kể liền mạch một ngày làm việc trong khoảng 3 phút\nTÌNH HUỐNG: Kể liền mạch một ngày làm việc trong khoảng 3 phút. Bạn đóng vai người nghe kiên nhẫn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): To start with, I get up at six and have breakfast.; By lunchtime, I usually finish most of my work.; In the afternoon, I attend meetings.; All in all, it was a busy but good day.; to start with; after that; in the meantime; by lunchtime\nCỤM CŨ CẦN GÀI LẠI: What kind of music do you like?; I'm a big fan of comedy movies.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

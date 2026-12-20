@@ -1,0 +1,253 @@
+{
+  "day": 157,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Giữ cuộc trò chuyện đi tiếp",
+  "hero": "🔄",
+  "goal": "Cuối ngày bạn có thể: duy trì cuộc trò chuyện bằng câu hỏi tiếp.",
+  "vocab": [
+    {
+      "id": "d157-v01",
+      "en": "really",
+      "vi": "thật à",
+      "emoji": "🔄"
+    },
+    {
+      "id": "d157-v02",
+      "en": "how come",
+      "vi": "sao lại vậy",
+      "emoji": "🔄"
+    },
+    {
+      "id": "d157-v03",
+      "en": "what happened next",
+      "vi": "rồi chuyện gì xảy ra",
+      "emoji": "🔄"
+    },
+    {
+      "id": "d157-v04",
+      "en": "tell me more",
+      "vi": "kể thêm đi",
+      "emoji": "🔄"
+    },
+    {
+      "id": "d157-v05",
+      "en": "that's interesting",
+      "vi": "thú vị đấy",
+      "emoji": "🔄"
+    },
+    {
+      "id": "d157-v06",
+      "en": "I see",
+      "vi": "tôi hiểu rồi",
+      "emoji": "🔄"
+    },
+    {
+      "id": "d157-v07",
+      "en": "and then",
+      "vi": "và rồi",
+      "emoji": "🔄"
+    },
+    {
+      "id": "d157-v08",
+      "en": "so what did you do",
+      "vi": "vậy bạn đã làm gì",
+      "emoji": "🔄"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d157-p01",
+      "en": "Really? Tell me more.",
+      "vi": "Thật à? Kể thêm đi.",
+      "reply_en": "Well, it was last summer."
+    },
+    {
+      "id": "d157-p02",
+      "en": "How come you moved here?",
+      "vi": "Sao bạn lại chuyển đến đây?",
+      "reply_en": "For my job."
+    },
+    {
+      "id": "d157-p03",
+      "en": "And what happened next?",
+      "vi": "Rồi chuyện gì xảy ra tiếp?",
+      "reply_en": "I got lost, of course."
+    },
+    {
+      "id": "d157-p04",
+      "en": "That's interesting. What did you do?",
+      "vi": "Thú vị đấy. Bạn đã làm gì?",
+      "reply_en": "I called a friend."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Câu hỏi nối tiếp",
+    "explain_vi": "Thay vì chỉ Yes/No, hỏi: How come...? What happened next? Tell me more. Cho thấy bạn quan tâm và giúp cuộc trò chuyện kéo dài.",
+    "examples": [
+      "Tell me more about it."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d157-v02",
+      "options": [
+        "how come",
+        "that's interesting",
+        "so what did you do"
+      ],
+      "answer": "how come"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d157-v07",
+      "options": [
+        "tell me more",
+        "what happened next",
+        "and then"
+      ],
+      "answer": "and then"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d157-v03",
+      "options": [
+        "what happened next",
+        "that's interesting",
+        "and then"
+      ],
+      "answer": "what happened next"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d157-v08",
+      "options": [
+        "how come",
+        "so what did you do",
+        "really"
+      ],
+      "answer": "so what did you do"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "really",
+          "thật à"
+        ],
+        [
+          "tell me more",
+          "kể thêm đi"
+        ],
+        [
+          "how come",
+          "sao lại vậy"
+        ],
+        [
+          "what happened next",
+          "rồi chuyện gì xảy ra"
+        ],
+        [
+          "I see",
+          "tôi hiểu rồi"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "thú vị đấy",
+      "options": [
+        "that's interesting",
+        "so what did you do",
+        "how come"
+      ],
+      "answer": "that's interesting"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "thật à",
+      "options": [
+        "I see",
+        "tell me more",
+        "really"
+      ],
+      "answer": "really"
+    },
+    {
+      "type": "arrange",
+      "vi": "Thật à? Kể thêm đi.",
+      "words": [
+        "more.",
+        "Really?",
+        "Tell",
+        "me"
+      ],
+      "answer": "Really? Tell me more."
+    },
+    {
+      "type": "arrange",
+      "vi": "Sao bạn lại chuyển đến đây?",
+      "words": [
+        "moved",
+        "How",
+        "you",
+        "come",
+        "here?"
+      ],
+      "answer": "How come you moved here?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Rồi chuyện gì xảy ra tiếp?",
+      "words": [
+        "next?",
+        "what",
+        "happened",
+        "And"
+      ],
+      "answer": "And what happened next?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Thú vị đấy. Bạn đã làm gì?",
+      "words": [
+        "did",
+        "That's",
+        "What",
+        "you",
+        "do?",
+        "interesting."
+      ],
+      "answer": "That's interesting. What did you do?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Really? Tell me ____.",
+      "options": [
+        "more",
+        "really"
+      ],
+      "answer": "more"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How come you moved ____?",
+      "options": [
+        "here",
+        "really"
+      ],
+      "answer": "here"
+    }
+  ],
+  "review_from": [
+    154,
+    155
+  ],
+  "speaking": {
+    "scenario_vi": "Duy trì cuộc trò chuyện bằng câu hỏi tiếp",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 157/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Duy trì cuộc trò chuyện bằng câu hỏi tiếp\nTÌNH HUỐNG: Duy trì cuộc trò chuyện bằng câu hỏi tiếp. Bạn đóng vai người mới quen; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Really? Tell me more.; How come you moved here?; And what happened next?; That's interesting. What did you do?; really; how come; what happened next; tell me more\nCỤM CŨ CẦN GÀI LẠI: First of all, make sure you have everything ready.; Once you've finished, check it again.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

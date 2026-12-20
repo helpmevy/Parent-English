@@ -1,0 +1,260 @@
+{
+  "day": 128,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "For và since",
+  "hero": "⏳",
+  "goal": "Cuối ngày bạn có thể: nói việc đã kéo dài bao lâu.",
+  "vocab": [
+    {
+      "id": "d128-v01",
+      "en": "for + khoảng thời gian",
+      "vi": "trong (bao lâu)",
+      "emoji": "⏳"
+    },
+    {
+      "id": "d128-v02",
+      "en": "since + mốc thời gian",
+      "vi": "từ khi",
+      "emoji": "⏳"
+    },
+    {
+      "id": "d128-v03",
+      "en": "how long",
+      "vi": "bao lâu",
+      "emoji": "⏳"
+    },
+    {
+      "id": "d128-v04",
+      "en": "for two years",
+      "vi": "trong hai năm",
+      "emoji": "⏳"
+    },
+    {
+      "id": "d128-v05",
+      "en": "since 2020",
+      "vi": "từ năm 2020",
+      "emoji": "⏳"
+    },
+    {
+      "id": "d128-v06",
+      "en": "since Monday",
+      "vi": "từ thứ Hai",
+      "emoji": "⏳"
+    },
+    {
+      "id": "d128-v07",
+      "en": "already",
+      "vi": "đã rồi",
+      "emoji": "⏳"
+    },
+    {
+      "id": "d128-v08",
+      "en": "yet",
+      "vi": "chưa",
+      "emoji": "⏳"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d128-p01",
+      "en": "How long have you lived here?",
+      "vi": "Bạn sống ở đây bao lâu rồi?",
+      "reply_en": "For five years."
+    },
+    {
+      "id": "d128-p02",
+      "en": "I have worked here since 2020.",
+      "vi": "Tôi làm việc ở đây từ năm 2020.",
+      "reply_en": "That's a long time."
+    },
+    {
+      "id": "d128-p03",
+      "en": "I have known her for ten years.",
+      "vi": "Tôi quen cô ấy mười năm rồi.",
+      "reply_en": "Good friends."
+    },
+    {
+      "id": "d128-p04",
+      "en": "Have you finished yet?",
+      "vi": "Bạn xong chưa?",
+      "reply_en": "Not yet."
+    }
+  ],
+  "grammar_tip": {
+    "title": "for và since",
+    "explain_vi": "for + khoảng thời gian (for two years). since + mốc thời gian (since 2020). Dùng với have/has + V3 để nói việc kéo dài đến hiện tại.",
+    "examples": [
+      "for three days",
+      "since last week"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d128-v01",
+      "options": [
+        "for + khoảng thời gian",
+        "for two years",
+        "already"
+      ],
+      "answer": "for + khoảng thời gian"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d128-v03",
+      "options": [
+        "yet",
+        "since + mốc thời gian",
+        "how long"
+      ],
+      "answer": "how long"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d128-v02",
+      "options": [
+        "since 2020",
+        "since + mốc thời gian",
+        "how long"
+      ],
+      "answer": "since + mốc thời gian"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d128-v05",
+      "options": [
+        "already",
+        "how long",
+        "since 2020"
+      ],
+      "answer": "since 2020"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "for + khoảng thời gian",
+          "trong (bao lâu)"
+        ],
+        [
+          "how long",
+          "bao lâu"
+        ],
+        [
+          "since Monday",
+          "từ thứ Hai"
+        ],
+        [
+          "already",
+          "đã rồi"
+        ],
+        [
+          "since + mốc thời gian",
+          "từ khi"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "trong hai năm",
+      "options": [
+        "for two years",
+        "since + mốc thời gian",
+        "yet"
+      ],
+      "answer": "for two years"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "từ năm 2020",
+      "options": [
+        "already",
+        "since + mốc thời gian",
+        "since 2020"
+      ],
+      "answer": "since 2020"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn sống ở đây bao lâu rồi?",
+      "words": [
+        "long",
+        "here?",
+        "How",
+        "lived",
+        "you",
+        "have"
+      ],
+      "answer": "How long have you lived here?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi làm việc ở đây từ năm 2020.",
+      "words": [
+        "since",
+        "2020.",
+        "I",
+        "here",
+        "worked",
+        "have"
+      ],
+      "answer": "I have worked here since 2020."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi quen cô ấy mười năm rồi.",
+      "words": [
+        "years.",
+        "have",
+        "her",
+        "ten",
+        "I",
+        "for",
+        "known"
+      ],
+      "answer": "I have known her for ten years."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn xong chưa?",
+      "words": [
+        "yet?",
+        "Have",
+        "you",
+        "finished"
+      ],
+      "answer": "Have you finished yet?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How ____ have you lived here?",
+      "options": [
+        "already",
+        "yet",
+        "long"
+      ],
+      "answer": "long"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I have worked here ____ 2020.",
+      "options": [
+        "since",
+        "already",
+        "yet"
+      ],
+      "answer": "since"
+    }
+  ],
+  "review_from": [
+    125,
+    127
+  ],
+  "speaking": {
+    "scenario_vi": "Nói việc đã kéo dài bao lâu",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 128/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nói việc đã kéo dài bao lâu\nTÌNH HUỐNG: Nói việc đã kéo dài bao lâu. Bạn đóng vai một người bạn tò mò; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How long have you lived here?; I have worked here since 2020.; I have known her for ten years.; Have you finished yet?; for + khoảng thời gian; since + mốc thời gian; how long; for two years\nCỤM CŨ CẦN GÀI LẠI: Have you ever been to Japan?; I have never eaten sushi.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

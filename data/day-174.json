@@ -1,0 +1,302 @@
+{
+  "day": 174,
+  "month": 6,
+  "type": "review",
+  "level": "B1",
+  "title": "Ôn tập ngày 169-173",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d169-v01",
+      "en": "settle in",
+      "vi": "ổn định cuộc sống",
+      "emoji": "🌏"
+    },
+    {
+      "id": "d169-v02",
+      "en": "SIM card",
+      "vi": "thẻ SIM",
+      "emoji": "🌏"
+    },
+    {
+      "id": "d170-v01",
+      "en": "thanks for inviting me",
+      "vi": "cảm ơn đã mời tôi",
+      "emoji": "🎉"
+    },
+    {
+      "id": "d170-v02",
+      "en": "make yourself at home",
+      "vi": "cứ tự nhiên",
+      "emoji": "🎉"
+    },
+    {
+      "id": "d171-v01",
+      "en": "symptoms",
+      "vi": "triệu chứng",
+      "emoji": "🏥"
+    },
+    {
+      "id": "d171-v02",
+      "en": "how long",
+      "vi": "bao lâu",
+      "emoji": "🏥"
+    },
+    {
+      "id": "d172-v01",
+      "en": "rent",
+      "vi": "tiền thuê, thuê",
+      "emoji": "🏠"
+    },
+    {
+      "id": "d172-v02",
+      "en": "deposit",
+      "vi": "tiền đặt cọc",
+      "emoji": "🏠"
+    },
+    {
+      "id": "d173-v01",
+      "en": "resume",
+      "vi": "sơ yếu lý lịch",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d173-v02",
+      "en": "qualification",
+      "vi": "bằng cấp, trình độ",
+      "emoji": "🧑‍💼"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d169-p01",
+      "en": "I just arrived. Where can I buy a SIM card?",
+      "vi": "Tôi vừa đến. Tôi mua thẻ SIM ở đâu?",
+      "reply_en": "There's a shop over there."
+    },
+    {
+      "id": "d170-p01",
+      "en": "Thanks for inviting me. I brought some fruit.",
+      "vi": "Cảm ơn đã mời tôi. Tôi mang ít trái cây.",
+      "reply_en": "You shouldn't have!"
+    },
+    {
+      "id": "d171-p01",
+      "en": "I've had a headache for three days.",
+      "vi": "Tôi bị đau đầu ba ngày rồi.",
+      "reply_en": "Have you taken any medicine?"
+    },
+    {
+      "id": "d172-p01",
+      "en": "How much is the rent per month?",
+      "vi": "Tiền thuê mỗi tháng là bao nhiêu?",
+      "reply_en": "Eight million dong."
+    },
+    {
+      "id": "d173-p01",
+      "en": "I have five years of experience in sales.",
+      "vi": "Tôi có năm năm kinh nghiệm bán hàng.",
+      "reply_en": "Tell me about an achievement."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d170-v02",
+      "options": [
+        "settle in",
+        "symptoms",
+        "make yourself at home"
+      ],
+      "answer": "make yourself at home"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d169-v02",
+      "options": [
+        "how long",
+        "resume",
+        "SIM card"
+      ],
+      "answer": "SIM card"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d173-v01",
+      "options": [
+        "resume",
+        "make yourself at home",
+        "thanks for inviting me"
+      ],
+      "answer": "resume"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d172-v01",
+      "options": [
+        "rent",
+        "how long",
+        "symptoms"
+      ],
+      "answer": "rent"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "how long",
+          "bao lâu"
+        ],
+        [
+          "symptoms",
+          "triệu chứng"
+        ],
+        [
+          "make yourself at home",
+          "cứ tự nhiên"
+        ],
+        [
+          "rent",
+          "tiền thuê, thuê"
+        ],
+        [
+          "thanks for inviting me",
+          "cảm ơn đã mời tôi"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "thẻ SIM",
+      "options": [
+        "resume",
+        "SIM card",
+        "deposit"
+      ],
+      "answer": "SIM card"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "triệu chứng",
+      "options": [
+        "resume",
+        "symptoms",
+        "qualification"
+      ],
+      "answer": "symptoms"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi vừa đến. Tôi mua thẻ SIM ở đâu?",
+      "words": [
+        "can",
+        "buy",
+        "SIM",
+        "I",
+        "just",
+        "arrived.",
+        "card?",
+        "I",
+        "a",
+        "Where"
+      ],
+      "answer": "I just arrived. Where can I buy a SIM card?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cảm ơn đã mời tôi. Tôi mang ít trái cây.",
+      "words": [
+        "inviting",
+        "brought",
+        "some",
+        "I",
+        "Thanks",
+        "fruit.",
+        "for",
+        "me."
+      ],
+      "answer": "Thanks for inviting me. I brought some fruit."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi bị đau đầu ba ngày rồi.",
+      "words": [
+        "for",
+        "had",
+        "I've",
+        "a",
+        "headache",
+        "three",
+        "days."
+      ],
+      "answer": "I've had a headache for three days."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tiền thuê mỗi tháng là bao nhiêu?",
+      "words": [
+        "is",
+        "per",
+        "month?",
+        "much",
+        "rent",
+        "How",
+        "the"
+      ],
+      "answer": "How much is the rent per month?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi có năm năm kinh nghiệm bán hàng.",
+      "words": [
+        "years",
+        "five",
+        "of",
+        "have",
+        "in",
+        "sales.",
+        "I",
+        "experience"
+      ],
+      "answer": "I have five years of experience in sales."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I just arrived. Where can I buy a ____ card?",
+      "options": [
+        "rent",
+        "resume",
+        "SIM"
+      ],
+      "answer": "SIM"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Thanks for ____ me. I brought some fruit.",
+      "options": [
+        "deposit",
+        "rent",
+        "inviting"
+      ],
+      "answer": "inviting"
+    }
+  ],
+  "review_from": [
+    169,
+    170,
+    171,
+    172,
+    173
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Mô phỏng: ngày đầu ở nước ngoài; Mô phỏng: tiệc ở nhà bạn; Mô phỏng: đi khám bệnh; Mô phỏng: thuê nhà; Mô phỏng: phỏng vấn xin việc",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 174/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Mô phỏng: ngày đầu ở nước ngoài; Mô phỏng: tiệc ở nhà bạn; Mô phỏng: đi khám bệnh; Mô phỏng: thuê nhà; Mô phỏng: phỏng vấn xin việc. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I just arrived. Where can I buy a SIM card?; Thanks for inviting me. I brought some fruit.; I've had a headache for three days.; How much is the rent per month?; I have five years of experience in sales.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Mô phỏng: ngày đầu ở nước ngoài, Mô phỏng: tiệc ở nhà bạn, Mô phỏng: đi khám bệnh, Mô phỏng: thuê nhà, Mô phỏng: phỏng vấn xin việc\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

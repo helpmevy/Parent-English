@@ -1,0 +1,265 @@
+{
+  "day": 56,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Mua quần áo, hỏi size",
+  "hero": "🛍️",
+  "goal": "Cuối ngày bạn có thể: thử đồ, hỏi size, hỏi giảm giá.",
+  "vocab": [
+    {
+      "id": "d056-v01",
+      "en": "size",
+      "vi": "cỡ",
+      "pron_vi": "xai-z",
+      "emoji": "📏"
+    },
+    {
+      "id": "d056-v02",
+      "en": "try on",
+      "vi": "thử (đồ)",
+      "pron_vi": "trai ôn",
+      "emoji": "👗"
+    },
+    {
+      "id": "d056-v03",
+      "en": "fitting room",
+      "vi": "phòng thử đồ",
+      "pron_vi": "phi-tinh rum",
+      "emoji": "🚪"
+    },
+    {
+      "id": "d056-v04",
+      "en": "too big",
+      "vi": "quá rộng",
+      "pron_vi": "tu big",
+      "emoji": "⬆️"
+    },
+    {
+      "id": "d056-v05",
+      "en": "too tight",
+      "vi": "quá chật",
+      "pron_vi": "tu tai-t",
+      "emoji": "⬇️"
+    },
+    {
+      "id": "d056-v06",
+      "en": "a bigger size",
+      "vi": "cỡ lớn hơn",
+      "pron_vi": "ờ bí-gơ xai-z",
+      "emoji": "📏"
+    },
+    {
+      "id": "d056-v07",
+      "en": "discount",
+      "vi": "giảm giá",
+      "pron_vi": "đíx-caot",
+      "emoji": "🏷️"
+    },
+    {
+      "id": "d056-v08",
+      "en": "return",
+      "vi": "trả lại",
+      "pron_vi": "ri-tớn",
+      "emoji": "↩️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d056-p01",
+      "en": "Can I try this on?",
+      "vi": "Tôi thử cái này được không?",
+      "reply_en": "Of course."
+    },
+    {
+      "id": "d056-p02",
+      "en": "Do you have this in a larger size?",
+      "vi": "Có cỡ lớn hơn không?",
+      "reply_en": "Let me check."
+    },
+    {
+      "id": "d056-p03",
+      "en": "It doesn't fit.",
+      "vi": "Nó không vừa.",
+      "reply_en": "Try this one."
+    },
+    {
+      "id": "d056-p04",
+      "en": "Is there a discount?",
+      "vi": "Có giảm giá không?",
+      "reply_en": "Yes, ten percent."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Do you have this in...?",
+    "explain_vi": "Hỏi cỡ, màu: Do you have this in blue? Do you have this in size M? Trả lời: Yes, we do. / Sorry, we don't.",
+    "examples": [
+      "Do you have this in red?",
+      "Do you have this in a smaller size?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d056-v05",
+      "options": [
+        "too tight",
+        "a bigger size",
+        "fitting room"
+      ],
+      "answer": "too tight"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d056-v02",
+      "options": [
+        "discount",
+        "try on",
+        "a bigger size"
+      ],
+      "answer": "try on"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d056-v08",
+      "options": [
+        "size",
+        "fitting room",
+        "return"
+      ],
+      "answer": "return"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d056-v07",
+      "options": [
+        "discount",
+        "try on",
+        "too tight"
+      ],
+      "answer": "discount"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "size",
+          "cỡ"
+        ],
+        [
+          "too big",
+          "quá rộng"
+        ],
+        [
+          "try on",
+          "thử (đồ)"
+        ],
+        [
+          "return",
+          "trả lại"
+        ],
+        [
+          "fitting room",
+          "phòng thử đồ"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "thử (đồ)",
+      "options": [
+        "try on",
+        "discount",
+        "too tight"
+      ],
+      "answer": "try on"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "phòng thử đồ",
+      "options": [
+        "fitting room",
+        "discount",
+        "a bigger size"
+      ],
+      "answer": "fitting room"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thử cái này được không?",
+      "words": [
+        "this",
+        "Can",
+        "I",
+        "on?",
+        "try"
+      ],
+      "answer": "Can I try this on?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Có cỡ lớn hơn không?",
+      "words": [
+        "size?",
+        "Do",
+        "this",
+        "a",
+        "larger",
+        "you",
+        "in",
+        "have"
+      ],
+      "answer": "Do you have this in a larger size?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Nó không vừa.",
+      "words": [
+        "fit.",
+        "It",
+        "doesn't"
+      ],
+      "answer": "It doesn't fit."
+    },
+    {
+      "type": "arrange",
+      "vi": "Có giảm giá không?",
+      "words": [
+        "discount?",
+        "a",
+        "Is",
+        "there"
+      ],
+      "answer": "Is there a discount?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Can I ____ this on?",
+      "options": [
+        "try",
+        "discount",
+        "size"
+      ],
+      "answer": "try"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Do you have ____ in a larger size?",
+      "options": [
+        "size",
+        "this",
+        "return"
+      ],
+      "answer": "this"
+    }
+  ],
+  "review_from": [
+    53,
+    55
+  ],
+  "speaking": {
+    "scenario_vi": "Thử đồ, hỏi size, hỏi giảm giá",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 56/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Thử đồ, hỏi size, hỏi giảm giá\nTÌNH HUỐNG: Thử đồ, hỏi size, hỏi giảm giá. Bạn đóng vai nhân viên cửa hàng quần áo; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Can I try this on?; Do you have this in a larger size?; It doesn't fit.; Is there a discount?; size; try on; fitting room; too big\nCỤM CŨ CẦN GÀI LẠI: I'm wearing a blue shirt.; She wears a dress to work.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

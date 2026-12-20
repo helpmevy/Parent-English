@@ -1,0 +1,262 @@
+{
+  "day": 171,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Mô phỏng: đi khám bệnh",
+  "hero": "🏥",
+  "goal": "Cuối ngày bạn có thể: mô phỏng một buổi khám bệnh hoàn chỉnh.",
+  "vocab": [
+    {
+      "id": "d171-v01",
+      "en": "symptoms",
+      "vi": "triệu chứng",
+      "emoji": "🏥"
+    },
+    {
+      "id": "d171-v02",
+      "en": "how long",
+      "vi": "bao lâu",
+      "emoji": "🏥"
+    },
+    {
+      "id": "d171-v03",
+      "en": "sharp pain",
+      "vi": "đau nhói",
+      "emoji": "🏥"
+    },
+    {
+      "id": "d171-v04",
+      "en": "allergic to",
+      "vi": "dị ứng với",
+      "emoji": "🏥"
+    },
+    {
+      "id": "d171-v05",
+      "en": "prescription",
+      "vi": "đơn thuốc",
+      "emoji": "🏥"
+    },
+    {
+      "id": "d171-v06",
+      "en": "side effects",
+      "vi": "tác dụng phụ",
+      "emoji": "🏥"
+    },
+    {
+      "id": "d171-v07",
+      "en": "follow-up",
+      "vi": "tái khám",
+      "emoji": "🏥"
+    },
+    {
+      "id": "d171-v08",
+      "en": "take it easy",
+      "vi": "nghỉ ngơi",
+      "emoji": "🏥"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d171-p01",
+      "en": "I've had a headache for three days.",
+      "vi": "Tôi bị đau đầu ba ngày rồi.",
+      "reply_en": "Have you taken any medicine?"
+    },
+    {
+      "id": "d171-p02",
+      "en": "It's a sharp pain on the right side.",
+      "vi": "Đó là cơn đau nhói ở bên phải.",
+      "reply_en": "Does it get worse when you move?"
+    },
+    {
+      "id": "d171-p03",
+      "en": "Are there any side effects?",
+      "vi": "Có tác dụng phụ nào không?",
+      "reply_en": "You might feel sleepy."
+    },
+    {
+      "id": "d171-p04",
+      "en": "Should I come back next week?",
+      "vi": "Tôi có nên tái khám tuần sau không?",
+      "reply_en": "Yes, for a follow-up."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Kể bệnh rõ ràng",
+    "explain_vi": "Triệu chứng + từ khi nào + mức độ + đã làm gì. I've had... for... Tôi đã thử... Hỏi về thuốc: Are there any side effects? How often should I take it?",
+    "examples": [
+      "I've had a cough for a week."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d171-v01",
+      "options": [
+        "sharp pain",
+        "symptoms",
+        "follow-up"
+      ],
+      "answer": "symptoms"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d171-v02",
+      "options": [
+        "sharp pain",
+        "side effects",
+        "how long"
+      ],
+      "answer": "how long"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d171-v08",
+      "options": [
+        "side effects",
+        "take it easy",
+        "prescription"
+      ],
+      "answer": "take it easy"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d171-v03",
+      "options": [
+        "symptoms",
+        "sharp pain",
+        "side effects"
+      ],
+      "answer": "sharp pain"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "how long",
+          "bao lâu"
+        ],
+        [
+          "symptoms",
+          "triệu chứng"
+        ],
+        [
+          "take it easy",
+          "nghỉ ngơi"
+        ],
+        [
+          "prescription",
+          "đơn thuốc"
+        ],
+        [
+          "allergic to",
+          "dị ứng với"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tác dụng phụ",
+      "options": [
+        "how long",
+        "follow-up",
+        "side effects"
+      ],
+      "answer": "side effects"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "nghỉ ngơi",
+      "options": [
+        "how long",
+        "take it easy",
+        "follow-up"
+      ],
+      "answer": "take it easy"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi bị đau đầu ba ngày rồi.",
+      "words": [
+        "for",
+        "days.",
+        "headache",
+        "three",
+        "a",
+        "I've",
+        "had"
+      ],
+      "answer": "I've had a headache for three days."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đó là cơn đau nhói ở bên phải.",
+      "words": [
+        "side.",
+        "right",
+        "the",
+        "sharp",
+        "on",
+        "a",
+        "It's",
+        "pain"
+      ],
+      "answer": "It's a sharp pain on the right side."
+    },
+    {
+      "type": "arrange",
+      "vi": "Có tác dụng phụ nào không?",
+      "words": [
+        "Are",
+        "any",
+        "there",
+        "side",
+        "effects?"
+      ],
+      "answer": "Are there any side effects?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi có nên tái khám tuần sau không?",
+      "words": [
+        "next",
+        "back",
+        "I",
+        "week?",
+        "come",
+        "Should"
+      ],
+      "answer": "Should I come back next week?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I've ____ a headache for three days.",
+      "options": [
+        "follow-up",
+        "symptoms",
+        "had"
+      ],
+      "answer": "had"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "It's a sharp pain on ____ right side.",
+      "options": [
+        "the",
+        "follow-up",
+        "symptoms"
+      ],
+      "answer": "the"
+    }
+  ],
+  "review_from": [
+    169,
+    170
+  ],
+  "speaking": {
+    "scenario_vi": "Mô phỏng một buổi khám bệnh hoàn chỉnh",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 171/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Mô phỏng một buổi khám bệnh hoàn chỉnh\nTÌNH HUỐNG: Mô phỏng một buổi khám bệnh hoàn chỉnh. Bạn đóng vai bác sĩ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I've had a headache for three days.; It's a sharp pain on the right side.; Are there any side effects?; Should I come back next week?; symptoms; how long; sharp pain; allergic to\nCỤM CŨ CẦN GÀI LẠI: Thanks for inviting me. I brought some fruit.; This food is delicious. Could I have some more?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

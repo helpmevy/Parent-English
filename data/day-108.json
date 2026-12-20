@@ -1,0 +1,289 @@
+{
+  "day": 108,
+  "month": 4,
+  "type": "review",
+  "level": "A2+",
+  "title": "Ôn tập ngày 103-107",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d103-v01",
+      "en": "plan",
+      "vi": "kế hoạch",
+      "emoji": "📌"
+    },
+    {
+      "id": "d103-v02",
+      "en": "going to",
+      "vi": "sẽ (đã định)",
+      "emoji": "🎯"
+    },
+    {
+      "id": "d104-v01",
+      "en": "will",
+      "vi": "sẽ",
+      "emoji": "🔮"
+    },
+    {
+      "id": "d104-v02",
+      "en": "probably",
+      "vi": "có lẽ",
+      "emoji": "🤔"
+    },
+    {
+      "id": "d105-v01",
+      "en": "invite",
+      "vi": "mời",
+      "emoji": "💌"
+    },
+    {
+      "id": "d105-v02",
+      "en": "join",
+      "vi": "tham gia",
+      "emoji": "🙌"
+    },
+    {
+      "id": "d106-v01",
+      "en": "accept",
+      "vi": "nhận lời",
+      "emoji": "✅"
+    },
+    {
+      "id": "d106-v02",
+      "en": "refuse",
+      "vi": "từ chối",
+      "emoji": "❌"
+    },
+    {
+      "id": "d107-v02",
+      "en": "decide",
+      "vi": "quyết định",
+      "emoji": "✅"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d103-p01",
+      "en": "I'm going to visit my parents next week.",
+      "vi": "Tuần sau tôi định thăm bố mẹ.",
+      "reply_en": "That's nice."
+    },
+    {
+      "id": "d104-p01",
+      "en": "I'll help you with that.",
+      "vi": "Tôi sẽ giúp bạn việc đó.",
+      "reply_en": "Thank you."
+    },
+    {
+      "id": "d105-p01",
+      "en": "Would you like to have dinner with me?",
+      "vi": "Bạn muốn ăn tối cùng tôi không?",
+      "reply_en": "I'd love to."
+    },
+    {
+      "id": "d106-p01",
+      "en": "I'd love to, but I'm busy.",
+      "vi": "Tôi rất muốn nhưng tôi bận.",
+      "reply_en": "Maybe another time."
+    },
+    {
+      "id": "d107-p01",
+      "en": "What shall we do this weekend?",
+      "vi": "Cuối tuần này chúng ta làm gì?",
+      "reply_en": "Let's go to the beach."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d105-v01",
+      "options": [
+        "probably",
+        "plan",
+        "invite"
+      ],
+      "answer": "invite"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d104-v01",
+      "options": [
+        "accept",
+        "will",
+        "going to"
+      ],
+      "answer": "will"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d104-v02",
+      "options": [
+        "plan",
+        "will",
+        "probably"
+      ],
+      "answer": "probably"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d106-v02",
+      "options": [
+        "plan",
+        "accept",
+        "refuse"
+      ],
+      "answer": "refuse"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "accept",
+          "nhận lời"
+        ],
+        [
+          "plan",
+          "lên kế hoạch"
+        ],
+        [
+          "join",
+          "tham gia"
+        ],
+        [
+          "refuse",
+          "từ chối"
+        ],
+        [
+          "invite",
+          "mời"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "mời",
+      "options": [
+        "will",
+        "invite",
+        "accept"
+      ],
+      "answer": "invite"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "quyết định",
+      "options": [
+        "plan",
+        "probably",
+        "decide"
+      ],
+      "answer": "decide"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tuần sau tôi định thăm bố mẹ.",
+      "words": [
+        "going",
+        "parents",
+        "my",
+        "visit",
+        "week.",
+        "next",
+        "to",
+        "I'm"
+      ],
+      "answer": "I'm going to visit my parents next week."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi sẽ giúp bạn việc đó.",
+      "words": [
+        "you",
+        "with",
+        "that.",
+        "I'll",
+        "help"
+      ],
+      "answer": "I'll help you with that."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn muốn ăn tối cùng tôi không?",
+      "words": [
+        "have",
+        "me?",
+        "with",
+        "dinner",
+        "to",
+        "Would",
+        "like",
+        "you"
+      ],
+      "answer": "Would you like to have dinner with me?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi rất muốn nhưng tôi bận.",
+      "words": [
+        "but",
+        "love",
+        "I'd",
+        "to,",
+        "I'm",
+        "busy."
+      ],
+      "answer": "I'd love to, but I'm busy."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cuối tuần này chúng ta làm gì?",
+      "words": [
+        "shall",
+        "this",
+        "weekend?",
+        "do",
+        "we",
+        "What"
+      ],
+      "answer": "What shall we do this weekend?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'm going to ____ my parents next week.",
+      "options": [
+        "visit",
+        "accept",
+        "probably"
+      ],
+      "answer": "visit"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'll ____ you with that.",
+      "options": [
+        "probably",
+        "help",
+        "plan"
+      ],
+      "answer": "help"
+    }
+  ],
+  "review_from": [
+    103,
+    104,
+    105,
+    106,
+    107
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Kế hoạch (going to); Quyết định, dự đoán (will); Mời và hẹn gặp; Nhận lời, từ chối lịch sự; Lên kế hoạch cuối tuần, kỳ nghỉ",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 108/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Kế hoạch (going to); Quyết định, dự đoán (will); Mời và hẹn gặp; Nhận lời, từ chối lịch sự; Lên kế hoạch cuối tuần, kỳ nghỉ. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'm going to visit my parents next week.; I'll help you with that.; Would you like to have dinner with me?; I'd love to, but I'm busy.; What shall we do this weekend?\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Kế hoạch (going to), Quyết định, dự đoán (will), Mời và hẹn gặp, Nhận lời, từ chối lịch sự, Lên kế hoạch cuối tuần, kỳ nghỉ\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

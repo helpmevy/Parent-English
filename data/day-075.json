@@ -1,0 +1,270 @@
+{
+  "day": 75,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Thời thơ ấu (used to)",
+  "hero": "🧒",
+  "goal": "Cuối ngày bạn có thể: kể về thời thơ ấu.",
+  "vocab": [
+    {
+      "id": "d075-v01",
+      "en": "childhood",
+      "vi": "thời thơ ấu",
+      "pron_vi": "chai-lđ-hút",
+      "emoji": "🧒"
+    },
+    {
+      "id": "d075-v02",
+      "en": "used to",
+      "vi": "đã từng (thói quen cũ)",
+      "pron_vi": "iu-xt tu",
+      "emoji": "⏮️"
+    },
+    {
+      "id": "d075-v03",
+      "en": "village",
+      "vi": "làng quê",
+      "pron_vi": "vi-lịj",
+      "emoji": "🌾"
+    },
+    {
+      "id": "d075-v04",
+      "en": "grandparents",
+      "vi": "ông bà",
+      "pron_vi": "grăn-pe-rần-ts",
+      "emoji": "👴"
+    },
+    {
+      "id": "d075-v05",
+      "en": "neighbor",
+      "vi": "hàng xóm",
+      "pron_vi": "nây-bơ",
+      "emoji": "🏘️"
+    },
+    {
+      "id": "d075-v06",
+      "en": "play outside",
+      "vi": "chơi ngoài trời",
+      "pron_vi": "plây aot-xai-đ",
+      "emoji": "⚽"
+    },
+    {
+      "id": "d075-v07",
+      "en": "rice field",
+      "vi": "ruộng lúa",
+      "pron_vi": "rai-x phi-lđ",
+      "emoji": "🌾"
+    },
+    {
+      "id": "d075-v08",
+      "en": "ride a buffalo",
+      "vi": "cưỡi trâu",
+      "pron_vi": "rai-đ ờ băng-phờ-lô",
+      "emoji": "🐃"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d075-p01",
+      "en": "I used to live in a village.",
+      "vi": "Hồi nhỏ tôi sống ở làng quê.",
+      "reply_en": "Did you like it?"
+    },
+    {
+      "id": "d075-p02",
+      "en": "We used to play outside every day.",
+      "vi": "Chúng tôi từng chơi ngoài trời mỗi ngày.",
+      "reply_en": "Fun!"
+    },
+    {
+      "id": "d075-p03",
+      "en": "I didn't use to watch TV.",
+      "vi": "Hồi đó tôi không xem ti vi.",
+      "reply_en": "There was no TV."
+    },
+    {
+      "id": "d075-p04",
+      "en": "What did you use to do?",
+      "vi": "Hồi nhỏ bạn hay làm gì?",
+      "reply_en": "I used to swim in the river."
+    }
+  ],
+  "grammar_tip": {
+    "title": "used to + động từ",
+    "explain_vi": "used to + động từ nguyên mẫu: thói quen trong quá khứ, bây giờ không còn. Hỏi và phủ định: Did you use to...? I didn't use to...",
+    "examples": [
+      "I used to walk to school."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d075-v06",
+      "options": [
+        "used to",
+        "play outside",
+        "childhood"
+      ],
+      "answer": "play outside"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d075-v02",
+      "options": [
+        "grandparents",
+        "used to",
+        "rice field"
+      ],
+      "answer": "used to"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d075-v04",
+      "options": [
+        "grandparents",
+        "rice field",
+        "childhood"
+      ],
+      "answer": "grandparents"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d075-v03",
+      "options": [
+        "village",
+        "play outside",
+        "rice field"
+      ],
+      "answer": "village"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "grandparents",
+          "ông bà"
+        ],
+        [
+          "used to",
+          "đã từng (thói quen cũ)"
+        ],
+        [
+          "rice field",
+          "ruộng lúa"
+        ],
+        [
+          "neighbor",
+          "hàng xóm"
+        ],
+        [
+          "play outside",
+          "chơi ngoài trời"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "hàng xóm",
+      "options": [
+        "childhood",
+        "play outside",
+        "neighbor"
+      ],
+      "answer": "neighbor"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "làng quê",
+      "options": [
+        "village",
+        "used to",
+        "grandparents"
+      ],
+      "answer": "village"
+    },
+    {
+      "type": "arrange",
+      "vi": "Hồi nhỏ tôi sống ở làng quê.",
+      "words": [
+        "I",
+        "a",
+        "to",
+        "live",
+        "in",
+        "used",
+        "village."
+      ],
+      "answer": "I used to live in a village."
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng tôi từng chơi ngoài trời mỗi ngày.",
+      "words": [
+        "We",
+        "every",
+        "day.",
+        "outside",
+        "to",
+        "used",
+        "play"
+      ],
+      "answer": "We used to play outside every day."
+    },
+    {
+      "type": "arrange",
+      "vi": "Hồi đó tôi không xem ti vi.",
+      "words": [
+        "to",
+        "watch",
+        "TV.",
+        "didn't",
+        "I",
+        "use"
+      ],
+      "answer": "I didn't use to watch TV."
+    },
+    {
+      "type": "arrange",
+      "vi": "Hồi nhỏ bạn hay làm gì?",
+      "words": [
+        "to",
+        "you",
+        "did",
+        "use",
+        "What",
+        "do?"
+      ],
+      "answer": "What did you use to do?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I ____ to live in a village.",
+      "options": [
+        "childhood",
+        "used",
+        "grandparents"
+      ],
+      "answer": "used"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "We used to play outside ____ day.",
+      "options": [
+        "grandparents",
+        "every",
+        "neighbor"
+      ],
+      "answer": "every"
+    }
+  ],
+  "review_from": [
+    73,
+    74
+  ],
+  "speaking": {
+    "scenario_vi": "Kể về thời thơ ấu",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 75/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Kể về thời thơ ấu\nTÌNH HUỐNG: Kể về thời thơ ấu. Bạn đóng vai một người bạn cũ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I used to live in a village.; We used to play outside every day.; I didn't use to watch TV.; What did you use to do?; childhood; used to; village; grandparents\nCỤM CŨ CẦN GÀI LẠI: Where did you go on holiday?; We stayed in a small hotel.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

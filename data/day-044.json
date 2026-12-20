@@ -1,0 +1,264 @@
+{
+  "day": 44,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Trường học, bài tập",
+  "hero": "🎒",
+  "goal": "Cuối ngày bạn có thể: hỏi về trường lớp, môn học và bài tập của con.",
+  "vocab": [
+    {
+      "id": "d044-v01",
+      "en": "school",
+      "vi": "trường học",
+      "pron_vi": "xcun",
+      "emoji": "🏫"
+    },
+    {
+      "id": "d044-v02",
+      "en": "class",
+      "vi": "lớp học",
+      "pron_vi": "clát-x",
+      "emoji": "🧑‍🏫"
+    },
+    {
+      "id": "d044-v03",
+      "en": "subject",
+      "vi": "môn học",
+      "pron_vi": "xắp-giịct",
+      "emoji": "📚"
+    },
+    {
+      "id": "d044-v04",
+      "en": "homework",
+      "vi": "bài tập về nhà",
+      "pron_vi": "hâum-guớc",
+      "emoji": "📝"
+    },
+    {
+      "id": "d044-v05",
+      "en": "math",
+      "vi": "toán",
+      "pron_vi": "mát",
+      "emoji": "➗"
+    },
+    {
+      "id": "d044-v06",
+      "en": "exam",
+      "vi": "kỳ thi",
+      "pron_vi": "ig-dam",
+      "emoji": "📋"
+    },
+    {
+      "id": "d044-v07",
+      "en": "notebook",
+      "vi": "vở",
+      "pron_vi": "nốt-búc",
+      "emoji": "📓"
+    },
+    {
+      "id": "d044-v08",
+      "en": "pencil",
+      "vi": "bút chì",
+      "pron_vi": "pen-xồ",
+      "emoji": "✏️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d044-p01",
+      "en": "What subject do you like?",
+      "vi": "Con thích môn nào?",
+      "reply_en": "I like math."
+    },
+    {
+      "id": "d044-p02",
+      "en": "I have math today.",
+      "vi": "Hôm nay tôi có tiết toán.",
+      "reply_en": "Good luck."
+    },
+    {
+      "id": "d044-p03",
+      "en": "Do you have homework today?",
+      "vi": "Hôm nay con có bài tập không?",
+      "reply_en": "Yes, a little."
+    },
+    {
+      "id": "d044-p04",
+      "en": "The exam is next week.",
+      "vi": "Tuần sau thi.",
+      "reply_en": "Study hard."
+    }
+  ],
+  "grammar_tip": {
+    "title": "What + danh từ...?",
+    "explain_vi": "What subject/color/time...? dùng để hỏi cụ thể về một loại thông tin: What subject do you like?",
+    "examples": [
+      "What color is it?",
+      "What time is class?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d044-v03",
+      "options": [
+        "school",
+        "exam",
+        "subject"
+      ],
+      "answer": "subject"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d044-v04",
+      "options": [
+        "notebook",
+        "school",
+        "homework"
+      ],
+      "answer": "homework"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d044-v02",
+      "options": [
+        "homework",
+        "class",
+        "school"
+      ],
+      "answer": "class"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d044-v06",
+      "options": [
+        "exam",
+        "math",
+        "homework"
+      ],
+      "answer": "exam"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "pencil",
+          "bút chì"
+        ],
+        [
+          "exam",
+          "kỳ thi"
+        ],
+        [
+          "school",
+          "trường học"
+        ],
+        [
+          "class",
+          "lớp học"
+        ],
+        [
+          "subject",
+          "môn học"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "trường học",
+      "options": [
+        "subject",
+        "class",
+        "school"
+      ],
+      "answer": "school"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "vở",
+      "options": [
+        "class",
+        "school",
+        "notebook"
+      ],
+      "answer": "notebook"
+    },
+    {
+      "type": "arrange",
+      "vi": "Con thích môn nào?",
+      "words": [
+        "you",
+        "like?",
+        "do",
+        "What",
+        "subject"
+      ],
+      "answer": "What subject do you like?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm nay tôi có tiết toán.",
+      "words": [
+        "I",
+        "today.",
+        "have",
+        "math"
+      ],
+      "answer": "I have math today."
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm nay con có bài tập không?",
+      "words": [
+        "you",
+        "have",
+        "homework",
+        "Do",
+        "today?"
+      ],
+      "answer": "Do you have homework today?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tuần sau thi.",
+      "words": [
+        "week.",
+        "exam",
+        "next",
+        "is",
+        "The"
+      ],
+      "answer": "The exam is next week."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What ____ do you like?",
+      "options": [
+        "math",
+        "exam",
+        "subject"
+      ],
+      "answer": "subject"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I have math ____.",
+      "options": [
+        "school",
+        "today",
+        "subject"
+      ],
+      "answer": "today"
+    }
+  ],
+  "review_from": [
+    41,
+    43
+  ],
+  "speaking": {
+    "scenario_vi": "Hỏi về trường lớp, môn học và bài tập của con",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 44/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Hỏi về trường lớp, môn học và bài tập của con\nTÌNH HUỐNG: Hỏi về trường lớp, môn học và bài tập của con. Bạn đóng vai giáo viên của con; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What subject do you like?; I have math today.; Do you have homework today?; The exam is next week.; school; class; subject; homework\nCỤM CŨ CẦN GÀI LẠI: I feed the baby at seven.; Please wash your hands.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "day": 71,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Hỏi và phủ định ở quá khứ",
+  "hero": "❓",
+  "goal": "Cuối ngày bạn có thể: hỏi và trả lời về việc đã làm.",
+  "vocab": [
+    {
+      "id": "d071-v01",
+      "en": "did",
+      "vi": "(trợ động từ quá khứ)",
+      "pron_vi": "đít",
+      "emoji": "❓"
+    },
+    {
+      "id": "d071-v02",
+      "en": "didn't",
+      "vi": "không (quá khứ)",
+      "pron_vi": "đí-đần-t",
+      "emoji": "🚫"
+    },
+    {
+      "id": "d071-v03",
+      "en": "yesterday",
+      "vi": "hôm qua",
+      "pron_vi": "ye-xờ-tờ-đây",
+      "emoji": "⏪"
+    },
+    {
+      "id": "d071-v04",
+      "en": "ago",
+      "vi": "cách đây",
+      "pron_vi": "ờ-gô",
+      "emoji": "⏳"
+    },
+    {
+      "id": "d071-v05",
+      "en": "last Sunday",
+      "vi": "Chủ nhật tuần trước",
+      "pron_vi": "lát xăn-đây",
+      "emoji": "📅"
+    },
+    {
+      "id": "d071-v06",
+      "en": "why",
+      "vi": "tại sao",
+      "pron_vi": "goai",
+      "emoji": "🤔"
+    },
+    {
+      "id": "d071-v07",
+      "en": "how",
+      "vi": "như thế nào",
+      "pron_vi": "hao",
+      "emoji": "💭"
+    },
+    {
+      "id": "d071-v08",
+      "en": "where",
+      "vi": "ở đâu",
+      "pron_vi": "guê-ơ",
+      "emoji": "📍"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d071-p01",
+      "en": "Did you go to work yesterday?",
+      "vi": "Hôm qua bạn có đi làm không?",
+      "reply_en": "Yes, I did."
+    },
+    {
+      "id": "d071-p02",
+      "en": "I didn't go out last night.",
+      "vi": "Tối qua tôi không ra ngoài.",
+      "reply_en": "Why not?"
+    },
+    {
+      "id": "d071-p03",
+      "en": "Where did you go?",
+      "vi": "Bạn đã đi đâu?",
+      "reply_en": "I went to the park."
+    },
+    {
+      "id": "d071-p04",
+      "en": "What did you eat?",
+      "vi": "Bạn đã ăn gì?",
+      "reply_en": "I ate noodles."
+    }
+  ],
+  "grammar_tip": {
+    "title": "did + động từ nguyên mẫu",
+    "explain_vi": "Hỏi và phủ định quá khứ dùng did/didn't + động từ nguyên mẫu (không chia lại): Did you go? I didn't go. Không nói Did you went.",
+    "examples": [
+      "Did she call?",
+      "I didn't know."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d071-v05",
+      "options": [
+        "did",
+        "last Sunday",
+        "didn't"
+      ],
+      "answer": "last Sunday"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d071-v02",
+      "options": [
+        "how",
+        "didn't",
+        "why"
+      ],
+      "answer": "didn't"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d071-v04",
+      "options": [
+        "ago",
+        "didn't",
+        "yesterday"
+      ],
+      "answer": "ago"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d071-v01",
+      "options": [
+        "did",
+        "how",
+        "where"
+      ],
+      "answer": "did"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "didn't",
+          "không (quá khứ)"
+        ],
+        [
+          "why",
+          "tại sao"
+        ],
+        [
+          "how",
+          "như thế nào"
+        ],
+        [
+          "ago",
+          "cách đây"
+        ],
+        [
+          "did",
+          "(trợ động từ quá khứ)"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ở đâu",
+      "options": [
+        "ago",
+        "last Sunday",
+        "where"
+      ],
+      "answer": "where"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "hôm qua",
+      "options": [
+        "did",
+        "yesterday",
+        "last Sunday"
+      ],
+      "answer": "yesterday"
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm qua bạn có đi làm không?",
+      "words": [
+        "Did",
+        "to",
+        "work",
+        "you",
+        "yesterday?",
+        "go"
+      ],
+      "answer": "Did you go to work yesterday?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tối qua tôi không ra ngoài.",
+      "words": [
+        "didn't",
+        "go",
+        "night.",
+        "out",
+        "last",
+        "I"
+      ],
+      "answer": "I didn't go out last night."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn đã đi đâu?",
+      "words": [
+        "you",
+        "Where",
+        "did",
+        "go?"
+      ],
+      "answer": "Where did you go?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn đã ăn gì?",
+      "words": [
+        "you",
+        "eat?",
+        "did",
+        "What"
+      ],
+      "answer": "What did you eat?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Did you go to work ____?",
+      "options": [
+        "ago",
+        "yesterday",
+        "where"
+      ],
+      "answer": "yesterday"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I didn't go out ____ night.",
+      "options": [
+        "didn't",
+        "why",
+        "last"
+      ],
+      "answer": "last"
+    }
+  ],
+  "review_from": [
+    69,
+    70
+  ],
+  "speaking": {
+    "scenario_vi": "Hỏi và trả lời về việc đã làm",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 71/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Hỏi và trả lời về việc đã làm\nTÌNH HUỐNG: Hỏi và trả lời về việc đã làm. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Did you go to work yesterday?; I didn't go out last night.; Where did you go?; What did you eat?; did; didn't; yesterday; ago\nCỤM CŨ CẦN GÀI LẠI: I took a taxi to work.; She gave me a gift.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

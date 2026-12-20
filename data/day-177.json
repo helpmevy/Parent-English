@@ -1,0 +1,264 @@
+{
+  "day": 177,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Hội thoại tự do 20 phút",
+  "hero": "💬",
+  "goal": "Cuối ngày bạn có thể: trò chuyện tự do 20 phút không kịch bản.",
+  "vocab": [
+    {
+      "id": "d177-v01",
+      "en": "by the way",
+      "vi": "nhân tiện",
+      "emoji": "💬"
+    },
+    {
+      "id": "d177-v02",
+      "en": "speaking of",
+      "vi": "nói đến",
+      "emoji": "💬"
+    },
+    {
+      "id": "d177-v03",
+      "en": "that reminds me",
+      "vi": "điều đó làm tôi nhớ",
+      "emoji": "💬"
+    },
+    {
+      "id": "d177-v04",
+      "en": "I was wondering",
+      "vi": "tôi đang tự hỏi",
+      "emoji": "💬"
+    },
+    {
+      "id": "d177-v05",
+      "en": "what do you mean",
+      "vi": "ý bạn là gì",
+      "emoji": "💬"
+    },
+    {
+      "id": "d177-v06",
+      "en": "guess what",
+      "vi": "đoán xem",
+      "emoji": "💬"
+    },
+    {
+      "id": "d177-v07",
+      "en": "anyway",
+      "vi": "dù sao đi nữa",
+      "emoji": "💬"
+    },
+    {
+      "id": "d177-v08",
+      "en": "to be honest",
+      "vi": "nói thật",
+      "emoji": "💬"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d177-p01",
+      "en": "By the way, how was your weekend?",
+      "vi": "Nhân tiện, cuối tuần của bạn thế nào?",
+      "reply_en": "It was great."
+    },
+    {
+      "id": "d177-p02",
+      "en": "Speaking of weekends, I went to the beach.",
+      "vi": "Nói đến cuối tuần, tôi đã đi biển.",
+      "reply_en": "Lucky you."
+    },
+    {
+      "id": "d177-p03",
+      "en": "That reminds me, I need to book a hotel.",
+      "vi": "Điều đó làm tôi nhớ, tôi cần đặt khách sạn.",
+      "reply_en": "Do you need help?"
+    },
+    {
+      "id": "d177-p04",
+      "en": "Anyway, what are you doing tomorrow?",
+      "vi": "Dù sao, ngày mai bạn làm gì?",
+      "reply_en": "I'm free."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Chuyển chủ đề tự nhiên",
+    "explain_vi": "By the way, Speaking of..., That reminds me... giúp chuyển chủ đề mượt như người bản xứ. Đừng im lặng quá lâu, bí thì hỏi lại.",
+    "examples": [
+      "By the way, ..."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d177-v04",
+      "options": [
+        "to be honest",
+        "by the way",
+        "I was wondering"
+      ],
+      "answer": "I was wondering"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d177-v08",
+      "options": [
+        "anyway",
+        "what do you mean",
+        "to be honest"
+      ],
+      "answer": "to be honest"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d177-v06",
+      "options": [
+        "guess what",
+        "anyway",
+        "to be honest"
+      ],
+      "answer": "guess what"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d177-v07",
+      "options": [
+        "to be honest",
+        "anyway",
+        "that reminds me"
+      ],
+      "answer": "anyway"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "to be honest",
+          "nói thật"
+        ],
+        [
+          "what do you mean",
+          "ý bạn là gì"
+        ],
+        [
+          "speaking of",
+          "nói đến"
+        ],
+        [
+          "I was wondering",
+          "tôi đang tự hỏi"
+        ],
+        [
+          "by the way",
+          "nhân tiện"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "điều đó làm tôi nhớ",
+      "options": [
+        "guess what",
+        "that reminds me",
+        "what do you mean"
+      ],
+      "answer": "that reminds me"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tôi đang tự hỏi",
+      "options": [
+        "anyway",
+        "by the way",
+        "I was wondering"
+      ],
+      "answer": "I was wondering"
+    },
+    {
+      "type": "arrange",
+      "vi": "Nhân tiện, cuối tuần của bạn thế nào?",
+      "words": [
+        "was",
+        "how",
+        "weekend?",
+        "By",
+        "way,",
+        "your",
+        "the"
+      ],
+      "answer": "By the way, how was your weekend?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Nói đến cuối tuần, tôi đã đi biển.",
+      "words": [
+        "to",
+        "the",
+        "I",
+        "weekends,",
+        "Speaking",
+        "of",
+        "beach.",
+        "went"
+      ],
+      "answer": "Speaking of weekends, I went to the beach."
+    },
+    {
+      "type": "arrange",
+      "vi": "Điều đó làm tôi nhớ, tôi cần đặt khách sạn.",
+      "words": [
+        "reminds",
+        "That",
+        "need",
+        "I",
+        "book",
+        "a",
+        "me,",
+        "to",
+        "hotel."
+      ],
+      "answer": "That reminds me, I need to book a hotel."
+    },
+    {
+      "type": "arrange",
+      "vi": "Dù sao, ngày mai bạn làm gì?",
+      "words": [
+        "what",
+        "are",
+        "you",
+        "Anyway,",
+        "doing",
+        "tomorrow?"
+      ],
+      "answer": "Anyway, what are you doing tomorrow?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "By the way, how was ____ weekend?",
+      "options": [
+        "your",
+        "anyway"
+      ],
+      "answer": "your"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Speaking of weekends, I went to ____ beach.",
+      "options": [
+        "the",
+        "anyway"
+      ],
+      "answer": "the"
+    }
+  ],
+  "review_from": [
+    175,
+    176
+  ],
+  "speaking": {
+    "scenario_vi": "Trò chuyện tự do 20 phút không kịch bản",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 177/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Trò chuyện tự do 20 phút không kịch bản\nTÌNH HUỐNG: Trò chuyện tự do 20 phút không kịch bản. Bạn đóng vai người bạn trò chuyện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): By the way, how was your weekend?; Speaking of weekends, I went to the beach.; That reminds me, I need to book a hotel.; Anyway, what are you doing tomorrow?; by the way; speaking of; that reminds me; I was wondering\nCỤM CŨ CẦN GÀI LẠI: On the one hand, it saves time. On the other hand, it costs more.; That's a good point, but I'd argue that it's worth it.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "day": 178,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Tổng ôn lỗi hay sai của chính mình",
+  "hero": "🔍",
+  "goal": "Cuối ngày bạn có thể: ôn lại các lỗi bản thân hay mắc.",
+  "vocab": [
+    {
+      "id": "d178-v01",
+      "en": "common mistake",
+      "vi": "lỗi hay gặp",
+      "emoji": "🔍"
+    },
+    {
+      "id": "d178-v02",
+      "en": "correct",
+      "vi": "đúng, sửa",
+      "emoji": "🔍"
+    },
+    {
+      "id": "d178-v03",
+      "en": "I keep saying",
+      "vi": "tôi cứ nói sai",
+      "emoji": "🔍"
+    },
+    {
+      "id": "d178-v04",
+      "en": "should be",
+      "vi": "đáng lẽ là",
+      "emoji": "🔍"
+    },
+    {
+      "id": "d178-v05",
+      "en": "grammar",
+      "vi": "ngữ pháp",
+      "emoji": "🔍"
+    },
+    {
+      "id": "d178-v06",
+      "en": "pronunciation",
+      "vi": "phát âm",
+      "emoji": "🔍"
+    },
+    {
+      "id": "d178-v07",
+      "en": "practice",
+      "vi": "luyện tập",
+      "emoji": "🔍"
+    },
+    {
+      "id": "d178-v08",
+      "en": "improve",
+      "vi": "cải thiện",
+      "emoji": "🔍"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d178-p01",
+      "en": "I keep saying he go instead of he goes.",
+      "vi": "Tôi cứ nói he go thay vì he goes.",
+      "reply_en": "Let's practice it."
+    },
+    {
+      "id": "d178-p02",
+      "en": "My pronunciation of this word is wrong.",
+      "vi": "Phát âm từ này của tôi bị sai.",
+      "reply_en": "Say it again slowly."
+    },
+    {
+      "id": "d178-p03",
+      "en": "It should be \"I went\", not \"I goed\".",
+      "vi": "Phải là I went, không phải I goed.",
+      "reply_en": "Exactly."
+    },
+    {
+      "id": "d178-p04",
+      "en": "I want to improve my speaking speed.",
+      "vi": "Tôi muốn cải thiện tốc độ nói.",
+      "reply_en": "Let's try some drills."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Tự sửa lỗi",
+    "explain_vi": "Ghi lại 5 lỗi hay mắc nhất (từ ghi chú các ngày trước). Tự đặt 3 câu đúng cho mỗi lỗi, đọc to. Lặp lại 3 ngày liên tiếp là nhớ.",
+    "examples": [
+      "It should be..."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d178-v02",
+      "options": [
+        "pronunciation",
+        "should be",
+        "correct"
+      ],
+      "answer": "correct"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d178-v04",
+      "options": [
+        "practice",
+        "should be",
+        "grammar"
+      ],
+      "answer": "should be"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d178-v01",
+      "options": [
+        "pronunciation",
+        "common mistake",
+        "practice"
+      ],
+      "answer": "common mistake"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d178-v03",
+      "options": [
+        "should be",
+        "common mistake",
+        "I keep saying"
+      ],
+      "answer": "I keep saying"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "practice",
+          "luyện tập"
+        ],
+        [
+          "should be",
+          "đáng lẽ là"
+        ],
+        [
+          "common mistake",
+          "lỗi hay gặp"
+        ],
+        [
+          "improve",
+          "cải thiện"
+        ],
+        [
+          "correct",
+          "đúng, sửa"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đúng, sửa",
+      "options": [
+        "pronunciation",
+        "improve",
+        "correct"
+      ],
+      "answer": "correct"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "luyện tập",
+      "options": [
+        "practice",
+        "grammar",
+        "common mistake"
+      ],
+      "answer": "practice"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi cứ nói he go thay vì he goes.",
+      "words": [
+        "saying",
+        "goes.",
+        "keep",
+        "of",
+        "he",
+        "go",
+        "instead",
+        "I",
+        "he"
+      ],
+      "answer": "I keep saying he go instead of he goes."
+    },
+    {
+      "type": "arrange",
+      "vi": "Phát âm từ này của tôi bị sai.",
+      "words": [
+        "word",
+        "wrong.",
+        "of",
+        "pronunciation",
+        "is",
+        "My",
+        "this"
+      ],
+      "answer": "My pronunciation of this word is wrong."
+    },
+    {
+      "type": "arrange",
+      "vi": "Phải là I went, không phải I goed.",
+      "words": [
+        "It",
+        "went\",",
+        "not",
+        "be",
+        "\"I",
+        "\"I",
+        "goed\".",
+        "should"
+      ],
+      "answer": "It should be \"I went\", not \"I goed\"."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn cải thiện tốc độ nói.",
+      "words": [
+        "speed.",
+        "want",
+        "improve",
+        "to",
+        "I",
+        "speaking",
+        "my"
+      ],
+      "answer": "I want to improve my speaking speed."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I keep ____ he go instead of he goes.",
+      "options": [
+        "improve",
+        "saying",
+        "pronunciation"
+      ],
+      "answer": "saying"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "My pronunciation of this ____ is wrong.",
+      "options": [
+        "practice",
+        "pronunciation",
+        "word"
+      ],
+      "answer": "word"
+    }
+  ],
+  "review_from": [
+    176,
+    177
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn lại các lỗi bản thân hay mắc",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 178/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Ôn lại các lỗi bản thân hay mắc\nTÌNH HUỐNG: Ôn lại các lỗi bản thân hay mắc. Bạn đóng vai giáo viên; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I keep saying he go instead of he goes.; My pronunciation of this word is wrong.; It should be \"I went\", not \"I goed\".; I want to improve my speaking speed.; common mistake; correct; I keep saying; should be\nCỤM CŨ CẦN GÀI LẠI: By the way, how was your weekend?; Speaking of weekends, I went to the beach.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

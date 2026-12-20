@@ -1,0 +1,266 @@
+{
+  "day": 67,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Hôm qua (was/were)",
+  "hero": "⏪",
+  "goal": "Cuối ngày bạn có thể: kể về hôm qua bằng was và were.",
+  "vocab": [
+    {
+      "id": "d067-v01",
+      "en": "yesterday",
+      "vi": "hôm qua",
+      "pron_vi": "ye-xờ-tờ-đây",
+      "emoji": "⏪"
+    },
+    {
+      "id": "d067-v02",
+      "en": "last night",
+      "vi": "tối qua",
+      "pron_vi": "lát nai-t",
+      "emoji": "🌙"
+    },
+    {
+      "id": "d067-v03",
+      "en": "last week",
+      "vi": "tuần trước",
+      "pron_vi": "lát uýc",
+      "emoji": "📆"
+    },
+    {
+      "id": "d067-v04",
+      "en": "at home",
+      "vi": "ở nhà",
+      "pron_vi": "át hôm",
+      "emoji": "🏠"
+    },
+    {
+      "id": "d067-v05",
+      "en": "at work",
+      "vi": "ở chỗ làm",
+      "pron_vi": "át guớc",
+      "emoji": "💼"
+    },
+    {
+      "id": "d067-v06",
+      "en": "tired",
+      "vi": "mệt",
+      "pron_vi": "tai-ợt",
+      "emoji": "😩"
+    },
+    {
+      "id": "d067-v07",
+      "en": "happy",
+      "vi": "vui",
+      "pron_vi": "ha-pi",
+      "emoji": "😊"
+    },
+    {
+      "id": "d067-v08",
+      "en": "late",
+      "vi": "trễ",
+      "pron_vi": "lây-t",
+      "emoji": "⏰"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d067-p01",
+      "en": "I was at home yesterday.",
+      "vi": "Hôm qua tôi ở nhà.",
+      "reply_en": "Did you rest?"
+    },
+    {
+      "id": "d067-p02",
+      "en": "We were at the market last week.",
+      "vi": "Tuần trước chúng tôi ở chợ.",
+      "reply_en": "Nice."
+    },
+    {
+      "id": "d067-p03",
+      "en": "She wasn't at work.",
+      "vi": "Cô ấy không có ở chỗ làm.",
+      "reply_en": "Where was she?"
+    },
+    {
+      "id": "d067-p04",
+      "en": "Were you tired last night?",
+      "vi": "Tối qua bạn có mệt không?",
+      "reply_en": "Yes, I was."
+    }
+  ],
+  "grammar_tip": {
+    "title": "was / were",
+    "explain_vi": "Quá khứ của am/is là was; của are là were. I/he/she/it was, you/we/they were. Phủ định: wasn't, weren't.",
+    "examples": [
+      "I was late.",
+      "They were happy."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d067-v02",
+      "options": [
+        "happy",
+        "last night",
+        "at home"
+      ],
+      "answer": "last night"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d067-v01",
+      "options": [
+        "yesterday",
+        "tired",
+        "at work"
+      ],
+      "answer": "yesterday"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d067-v05",
+      "options": [
+        "at work",
+        "yesterday",
+        "happy"
+      ],
+      "answer": "at work"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d067-v03",
+      "options": [
+        "at work",
+        "last week",
+        "last night"
+      ],
+      "answer": "last week"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "at home",
+          "ở nhà"
+        ],
+        [
+          "happy",
+          "vui"
+        ],
+        [
+          "tired",
+          "mệt"
+        ],
+        [
+          "at work",
+          "ở chỗ làm"
+        ],
+        [
+          "last week",
+          "tuần trước"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tối qua",
+      "options": [
+        "last night",
+        "yesterday",
+        "happy"
+      ],
+      "answer": "last night"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "trễ",
+      "options": [
+        "happy",
+        "late",
+        "last week"
+      ],
+      "answer": "late"
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm qua tôi ở nhà.",
+      "words": [
+        "yesterday.",
+        "at",
+        "home",
+        "I",
+        "was"
+      ],
+      "answer": "I was at home yesterday."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tuần trước chúng tôi ở chợ.",
+      "words": [
+        "week.",
+        "were",
+        "market",
+        "last",
+        "We",
+        "at",
+        "the"
+      ],
+      "answer": "We were at the market last week."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cô ấy không có ở chỗ làm.",
+      "words": [
+        "She",
+        "at",
+        "work.",
+        "wasn't"
+      ],
+      "answer": "She wasn't at work."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tối qua bạn có mệt không?",
+      "words": [
+        "last",
+        "tired",
+        "night?",
+        "you",
+        "Were"
+      ],
+      "answer": "Were you tired last night?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I was at home ____.",
+      "options": [
+        "yesterday",
+        "late",
+        "tired"
+      ],
+      "answer": "yesterday"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "We were at the ____ last week.",
+      "options": [
+        "market",
+        "yesterday",
+        "happy"
+      ],
+      "answer": "market"
+    }
+  ],
+  "review_from": [
+    64,
+    65
+  ],
+  "speaking": {
+    "scenario_vi": "Kể về hôm qua bằng was và were",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 67/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Kể về hôm qua bằng was và were\nTÌNH HUỐNG: Kể về hôm qua bằng was và were. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I was at home yesterday.; We were at the market last week.; She wasn't at work.; Were you tired last night?; yesterday; last night; last week; at home\nCỤM CŨ CẦN GÀI LẠI: There is a boy in the photo.; My mother is sitting on the left.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "day": 124,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "So sánh nhất",
+  "hero": "🏆",
+  "goal": "Cuối ngày bạn có thể: nói về cái nhất, người nhất.",
+  "vocab": [
+    {
+      "id": "d124-v01",
+      "en": "the biggest",
+      "vi": "lớn nhất",
+      "emoji": "🏆"
+    },
+    {
+      "id": "d124-v02",
+      "en": "the cheapest",
+      "vi": "rẻ nhất",
+      "emoji": "🏆"
+    },
+    {
+      "id": "d124-v03",
+      "en": "the best",
+      "vi": "tốt nhất",
+      "emoji": "🏆"
+    },
+    {
+      "id": "d124-v04",
+      "en": "the worst",
+      "vi": "tệ nhất",
+      "emoji": "🏆"
+    },
+    {
+      "id": "d124-v05",
+      "en": "the most popular",
+      "vi": "phổ biến nhất",
+      "emoji": "🏆"
+    },
+    {
+      "id": "d124-v06",
+      "en": "the most beautiful",
+      "vi": "đẹp nhất",
+      "emoji": "🏆"
+    },
+    {
+      "id": "d124-v07",
+      "en": "the oldest",
+      "vi": "lâu đời nhất",
+      "emoji": "🏆"
+    },
+    {
+      "id": "d124-v08",
+      "en": "one of the...",
+      "vi": "một trong những...",
+      "emoji": "🏆"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d124-p01",
+      "en": "This is the best restaurant in town.",
+      "vi": "Đây là nhà hàng ngon nhất thành phố.",
+      "reply_en": "Really?"
+    },
+    {
+      "id": "d124-p02",
+      "en": "Which is the most popular dish here?",
+      "vi": "Món nào được ưa chuộng nhất ở đây?",
+      "reply_en": "The grilled fish."
+    },
+    {
+      "id": "d124-p03",
+      "en": "It's the cheapest hotel I know.",
+      "vi": "Đó là khách sạn rẻ nhất tôi biết.",
+      "reply_en": "Is it clean?"
+    },
+    {
+      "id": "d124-p04",
+      "en": "He is one of the smartest people I know.",
+      "vi": "Anh ấy là một trong những người thông minh nhất tôi biết.",
+      "reply_en": "Wow."
+    }
+  ],
+  "grammar_tip": {
+    "title": "So sánh nhất",
+    "explain_vi": "the + tính từ ngắn + est (the biggest). the most + tính từ dài (the most popular). Bất quy tắc: the best, the worst. Thường kèm in/of: the best in town.",
+    "examples": [
+      "the oldest building"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d124-v05",
+      "options": [
+        "the worst",
+        "one of the...",
+        "the most popular"
+      ],
+      "answer": "the most popular"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d124-v07",
+      "options": [
+        "the oldest",
+        "the cheapest",
+        "the worst"
+      ],
+      "answer": "the oldest"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d124-v06",
+      "options": [
+        "the most beautiful",
+        "the cheapest",
+        "the worst"
+      ],
+      "answer": "the most beautiful"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d124-v08",
+      "options": [
+        "one of the...",
+        "the worst",
+        "the biggest"
+      ],
+      "answer": "one of the..."
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "the most beautiful",
+          "đẹp nhất"
+        ],
+        [
+          "the worst",
+          "tệ nhất"
+        ],
+        [
+          "the best",
+          "tốt nhất"
+        ],
+        [
+          "the most popular",
+          "phổ biến nhất"
+        ],
+        [
+          "the biggest",
+          "lớn nhất"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đẹp nhất",
+      "options": [
+        "the biggest",
+        "the best",
+        "the most beautiful"
+      ],
+      "answer": "the most beautiful"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tệ nhất",
+      "options": [
+        "one of the...",
+        "the worst",
+        "the most beautiful"
+      ],
+      "answer": "the worst"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đây là nhà hàng ngon nhất thành phố.",
+      "words": [
+        "the",
+        "restaurant",
+        "best",
+        "This",
+        "town.",
+        "is",
+        "in"
+      ],
+      "answer": "This is the best restaurant in town."
+    },
+    {
+      "type": "arrange",
+      "vi": "Món nào được ưa chuộng nhất ở đây?",
+      "words": [
+        "dish",
+        "here?",
+        "Which",
+        "the",
+        "is",
+        "most",
+        "popular"
+      ],
+      "answer": "Which is the most popular dish here?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đó là khách sạn rẻ nhất tôi biết.",
+      "words": [
+        "know.",
+        "cheapest",
+        "the",
+        "hotel",
+        "I",
+        "It's"
+      ],
+      "answer": "It's the cheapest hotel I know."
+    },
+    {
+      "type": "arrange",
+      "vi": "Anh ấy là một trong những người thông minh nhất tôi biết.",
+      "words": [
+        "I",
+        "people",
+        "of",
+        "He",
+        "know.",
+        "smartest",
+        "is",
+        "the",
+        "one"
+      ],
+      "answer": "He is one of the smartest people I know."
+    }
+  ],
+  "review_from": [
+    122,
+    123
+  ],
+  "speaking": {
+    "scenario_vi": "Nói về cái nhất, người nhất",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 124/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nói về cái nhất, người nhất\nTÌNH HUỐNG: Nói về cái nhất, người nhất. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): This is the best restaurant in town.; Which is the most popular dish here?; It's the cheapest hotel I know.; He is one of the smartest people I know.; the biggest; the cheapest; the best; the worst\nCỤM CŨ CẦN GÀI LẠI: This phone is cheaper than that one.; My house is bigger than his.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "day": 103,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Kế hoạch (going to)",
+  "hero": "📌",
+  "goal": "Cuối ngày bạn có thể: nói về dự định sắp tới.",
+  "vocab": [
+    {
+      "id": "d103-v01",
+      "en": "plan",
+      "vi": "kế hoạch",
+      "emoji": "📌"
+    },
+    {
+      "id": "d103-v02",
+      "en": "going to",
+      "vi": "sẽ (đã định)",
+      "emoji": "🎯"
+    },
+    {
+      "id": "d103-v03",
+      "en": "next week",
+      "vi": "tuần sau",
+      "emoji": "📆"
+    },
+    {
+      "id": "d103-v04",
+      "en": "next month",
+      "vi": "tháng sau",
+      "emoji": "🗓️"
+    },
+    {
+      "id": "d103-v05",
+      "en": "visit",
+      "vi": "thăm",
+      "emoji": "🏡"
+    },
+    {
+      "id": "d103-v06",
+      "en": "travel",
+      "vi": "đi du lịch",
+      "emoji": "🧳"
+    },
+    {
+      "id": "d103-v07",
+      "en": "start",
+      "vi": "bắt đầu",
+      "emoji": "▶️"
+    },
+    {
+      "id": "d103-v08",
+      "en": "save money",
+      "vi": "tiết kiệm tiền",
+      "emoji": "💰"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d103-p01",
+      "en": "I'm going to visit my parents next week.",
+      "vi": "Tuần sau tôi định thăm bố mẹ.",
+      "reply_en": "That's nice."
+    },
+    {
+      "id": "d103-p02",
+      "en": "What are you going to do this weekend?",
+      "vi": "Cuối tuần này bạn định làm gì?",
+      "reply_en": "I'm going to rest."
+    },
+    {
+      "id": "d103-p03",
+      "en": "We aren't going to travel this year.",
+      "vi": "Năm nay chúng tôi sẽ không đi du lịch.",
+      "reply_en": "Why not?"
+    },
+    {
+      "id": "d103-p04",
+      "en": "She's going to start a new job.",
+      "vi": "Cô ấy sắp bắt đầu công việc mới.",
+      "reply_en": "Good for her."
+    }
+  ],
+  "grammar_tip": {
+    "title": "be going to + động từ",
+    "explain_vi": "Dự định đã quyết từ trước: I'm going to... Hỏi: What are you going to do? Phủ định: I'm not going to...",
+    "examples": [
+      "I'm going to cook tonight."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d103-v06",
+      "options": [
+        "travel",
+        "going to",
+        "save money"
+      ],
+      "answer": "travel"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d103-v07",
+      "options": [
+        "going to",
+        "start",
+        "save money"
+      ],
+      "answer": "start"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d103-v04",
+      "options": [
+        "next month",
+        "travel",
+        "plan"
+      ],
+      "answer": "next month"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d103-v05",
+      "options": [
+        "going to",
+        "visit",
+        "travel"
+      ],
+      "answer": "visit"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "plan",
+          "kế hoạch"
+        ],
+        [
+          "going to",
+          "sẽ (đã định)"
+        ],
+        [
+          "start",
+          "bắt đầu"
+        ],
+        [
+          "visit",
+          "thăm"
+        ],
+        [
+          "save money",
+          "tiết kiệm tiền"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tháng sau",
+      "options": [
+        "save money",
+        "next month",
+        "next week"
+      ],
+      "answer": "next month"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "thăm",
+      "options": [
+        "start",
+        "going to",
+        "visit"
+      ],
+      "answer": "visit"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tuần sau tôi định thăm bố mẹ.",
+      "words": [
+        "visit",
+        "week.",
+        "parents",
+        "I'm",
+        "going",
+        "to",
+        "my",
+        "next"
+      ],
+      "answer": "I'm going to visit my parents next week."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cuối tuần này bạn định làm gì?",
+      "words": [
+        "weekend?",
+        "going",
+        "to",
+        "What",
+        "are",
+        "do",
+        "this",
+        "you"
+      ],
+      "answer": "What are you going to do this weekend?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Năm nay chúng tôi sẽ không đi du lịch.",
+      "words": [
+        "going",
+        "aren't",
+        "We",
+        "travel",
+        "to",
+        "this",
+        "year."
+      ],
+      "answer": "We aren't going to travel this year."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cô ấy sắp bắt đầu công việc mới.",
+      "words": [
+        "start",
+        "She's",
+        "a",
+        "new",
+        "to",
+        "job.",
+        "going"
+      ],
+      "answer": "She's going to start a new job."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'm ____ to visit my parents next week.",
+      "options": [
+        "travel",
+        "going",
+        "start"
+      ],
+      "answer": "going"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What ____ you going to do this weekend?",
+      "options": [
+        "visit",
+        "plan",
+        "are"
+      ],
+      "answer": "are"
+    }
+  ],
+  "review_from": [
+    100,
+    101
+  ],
+  "speaking": {
+    "scenario_vi": "Nói về dự định sắp tới",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 103/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Nói về dự định sắp tới\nTÌNH HUỐNG: Nói về dự định sắp tới. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'm going to visit my parents next week.; What are you going to do this weekend?; We aren't going to travel this year.; She's going to start a new job.; plan; going to; next week; next month\nCỤM CŨ CẦN GÀI LẠI: Could you take a photo of us, please?; Is this place safe at night?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "day": 62,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Gọi điện, nhắn tin",
+  "hero": "☎️",
+  "goal": "Cuối ngày bạn có thể: gọi điện và nhắn tin cho bạn bè, người thân.",
+  "vocab": [
+    {
+      "id": "d062-v01",
+      "en": "call",
+      "vi": "gọi điện",
+      "pron_vi": "côl",
+      "emoji": "📞"
+    },
+    {
+      "id": "d062-v02",
+      "en": "text",
+      "vi": "nhắn tin",
+      "pron_vi": "tếch-x",
+      "emoji": "💬"
+    },
+    {
+      "id": "d062-v03",
+      "en": "message",
+      "vi": "tin nhắn",
+      "pron_vi": "mét-xịj",
+      "emoji": "✉️"
+    },
+    {
+      "id": "d062-v04",
+      "en": "answer",
+      "vi": "trả lời, nghe máy",
+      "pron_vi": "an-xơ",
+      "emoji": "📲"
+    },
+    {
+      "id": "d062-v05",
+      "en": "busy",
+      "vi": "bận",
+      "pron_vi": "bi-di",
+      "emoji": "⏰"
+    },
+    {
+      "id": "d062-v06",
+      "en": "hang up",
+      "vi": "cúp máy",
+      "pron_vi": "háng ắp",
+      "emoji": "📴"
+    },
+    {
+      "id": "d062-v07",
+      "en": "call back",
+      "vi": "gọi lại",
+      "pron_vi": "côl bác",
+      "emoji": "↩️"
+    },
+    {
+      "id": "d062-v08",
+      "en": "voicemail",
+      "vi": "hộp thư thoại",
+      "pron_vi": "voi-x-mêi-ồ",
+      "emoji": "📼"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d062-p01",
+      "en": "Hello, this is Linh.",
+      "vi": "A lô, tôi là Linh đây.",
+      "reply_en": "Hi, Linh."
+    },
+    {
+      "id": "d062-p02",
+      "en": "Can I speak to Mai, please?",
+      "vi": "Cho tôi nói chuyện với Mai được không?",
+      "reply_en": "Hold on, please."
+    },
+    {
+      "id": "d062-p03",
+      "en": "I'll call you back later.",
+      "vi": "Lát nữa tôi gọi lại cho bạn.",
+      "reply_en": "OK, talk to you later."
+    },
+    {
+      "id": "d062-p04",
+      "en": "I'll text you the address.",
+      "vi": "Tôi sẽ nhắn địa chỉ cho bạn.",
+      "reply_en": "Thanks."
+    }
+  ],
+  "grammar_tip": {
+    "title": "I'll + động từ",
+    "explain_vi": "I'll = I will, dùng khi hứa hoặc quyết định ngay lúc nói: I'll call you. I'll send it.",
+    "examples": [
+      "I'll help you.",
+      "I'll be there at six."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d062-v06",
+      "options": [
+        "hang up",
+        "answer",
+        "voicemail"
+      ],
+      "answer": "hang up"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d062-v07",
+      "options": [
+        "call back",
+        "answer",
+        "busy"
+      ],
+      "answer": "call back"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d062-v05",
+      "options": [
+        "busy",
+        "hang up",
+        "answer"
+      ],
+      "answer": "busy"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d062-v04",
+      "options": [
+        "message",
+        "answer",
+        "busy"
+      ],
+      "answer": "answer"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "voicemail",
+          "hộp thư thoại"
+        ],
+        [
+          "call",
+          "gọi điện"
+        ],
+        [
+          "answer",
+          "trả lời, nghe máy"
+        ],
+        [
+          "text",
+          "nhắn tin"
+        ],
+        [
+          "call back",
+          "gọi lại"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tin nhắn",
+      "options": [
+        "text",
+        "message",
+        "call back"
+      ],
+      "answer": "message"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "hộp thư thoại",
+      "options": [
+        "hang up",
+        "voicemail",
+        "answer"
+      ],
+      "answer": "voicemail"
+    },
+    {
+      "type": "arrange",
+      "vi": "A lô, tôi là Linh đây.",
+      "words": [
+        "this",
+        "Linh.",
+        "is",
+        "Hello,"
+      ],
+      "answer": "Hello, this is Linh."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cho tôi nói chuyện với Mai được không?",
+      "words": [
+        "I",
+        "Can",
+        "to",
+        "Mai,",
+        "speak",
+        "please?"
+      ],
+      "answer": "Can I speak to Mai, please?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Lát nữa tôi gọi lại cho bạn.",
+      "words": [
+        "back",
+        "I'll",
+        "later.",
+        "you",
+        "call"
+      ],
+      "answer": "I'll call you back later."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi sẽ nhắn địa chỉ cho bạn.",
+      "words": [
+        "text",
+        "you",
+        "address.",
+        "the",
+        "I'll"
+      ],
+      "answer": "I'll text you the address."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Hello, ____ is Linh.",
+      "options": [
+        "this",
+        "text",
+        "answer"
+      ],
+      "answer": "this"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Can I speak to ____, please?",
+      "options": [
+        "Mai",
+        "call",
+        "answer"
+      ],
+      "answer": "Mai"
+    }
+  ],
+  "review_from": [
+    59,
+    61
+  ],
+  "speaking": {
+    "scenario_vi": "Gọi điện và nhắn tin cho bạn bè, người thân",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 62/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Gọi điện và nhắn tin cho bạn bè, người thân\nTÌNH HUỐNG: Gọi điện và nhắn tin cho bạn bè, người thân. Bạn đóng vai người bạn nghe điện thoại; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Hello, this is Linh.; Can I speak to Mai, please?; I'll call you back later.; I'll text you the address.; call; text; message; answer\nCỤM CŨ CẦN GÀI LẠI: What are you doing?; I'm waiting for the bus.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

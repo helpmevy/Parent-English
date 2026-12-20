@@ -1,0 +1,262 @@
+{
+  "day": 117,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Đặt lịch hẹn",
+  "hero": "📅",
+  "goal": "Cuối ngày bạn có thể: đặt, đổi, hủy lịch hẹn.",
+  "vocab": [
+    {
+      "id": "d117-v01",
+      "en": "appointment",
+      "vi": "cuộc hẹn",
+      "emoji": "📋"
+    },
+    {
+      "id": "d117-v02",
+      "en": "available",
+      "vi": "có thể (còn trống)",
+      "emoji": "✅"
+    },
+    {
+      "id": "d117-v03",
+      "en": "cancel",
+      "vi": "hủy",
+      "emoji": "❌"
+    },
+    {
+      "id": "d117-v04",
+      "en": "change",
+      "vi": "đổi",
+      "emoji": "🔄"
+    },
+    {
+      "id": "d117-v05",
+      "en": "morning",
+      "vi": "buổi sáng",
+      "emoji": "🌅"
+    },
+    {
+      "id": "d117-v06",
+      "en": "afternoon",
+      "vi": "buổi chiều",
+      "emoji": "☀️"
+    },
+    {
+      "id": "d117-v07",
+      "en": "next Monday",
+      "vi": "thứ Hai tới",
+      "emoji": "📆"
+    },
+    {
+      "id": "d117-v08",
+      "en": "confirm",
+      "vi": "xác nhận",
+      "emoji": "✔️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d117-p01",
+      "en": "I'd like to make an appointment.",
+      "vi": "Tôi muốn đặt lịch hẹn.",
+      "reply_en": "What day would you like?"
+    },
+    {
+      "id": "d117-p02",
+      "en": "Do you have anything available on Friday?",
+      "vi": "Thứ Sáu còn lịch trống không?",
+      "reply_en": "Yes, at ten."
+    },
+    {
+      "id": "d117-p03",
+      "en": "Could I change my appointment to Monday?",
+      "vi": "Tôi đổi lịch sang thứ Hai được không?",
+      "reply_en": "Let me check."
+    },
+    {
+      "id": "d117-p04",
+      "en": "I need to cancel my appointment.",
+      "vi": "Tôi cần hủy lịch hẹn.",
+      "reply_en": "OK, no problem."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Hẹn giờ",
+    "explain_vi": "at + giờ cụ thể, on + thứ/ngày, in the morning/afternoon. Nhắc lại để xác nhận: So that's Monday at ten, right?",
+    "examples": [
+      "That's Monday at ten, right?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d117-v06",
+      "options": [
+        "appointment",
+        "afternoon",
+        "available"
+      ],
+      "answer": "afternoon"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d117-v02",
+      "options": [
+        "confirm",
+        "appointment",
+        "available"
+      ],
+      "answer": "available"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d117-v04",
+      "options": [
+        "appointment",
+        "change",
+        "confirm"
+      ],
+      "answer": "change"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d117-v03",
+      "options": [
+        "cancel",
+        "confirm",
+        "morning"
+      ],
+      "answer": "cancel"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "afternoon",
+          "buổi chiều"
+        ],
+        [
+          "cancel",
+          "hủy"
+        ],
+        [
+          "next Monday",
+          "thứ Hai tới"
+        ],
+        [
+          "confirm",
+          "xác nhận"
+        ],
+        [
+          "morning",
+          "buổi sáng"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "buổi sáng",
+      "options": [
+        "change",
+        "morning",
+        "afternoon"
+      ],
+      "answer": "morning"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "cuộc hẹn",
+      "options": [
+        "next Monday",
+        "cancel",
+        "appointment"
+      ],
+      "answer": "appointment"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn đặt lịch hẹn.",
+      "words": [
+        "appointment.",
+        "I'd",
+        "to",
+        "like",
+        "make",
+        "an"
+      ],
+      "answer": "I'd like to make an appointment."
+    },
+    {
+      "type": "arrange",
+      "vi": "Thứ Sáu còn lịch trống không?",
+      "words": [
+        "on",
+        "have",
+        "Do",
+        "anything",
+        "Friday?",
+        "you",
+        "available"
+      ],
+      "answer": "Do you have anything available on Friday?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi đổi lịch sang thứ Hai được không?",
+      "words": [
+        "to",
+        "appointment",
+        "change",
+        "I",
+        "Monday?",
+        "Could",
+        "my"
+      ],
+      "answer": "Could I change my appointment to Monday?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi cần hủy lịch hẹn.",
+      "words": [
+        "appointment.",
+        "to",
+        "I",
+        "need",
+        "cancel",
+        "my"
+      ],
+      "answer": "I need to cancel my appointment."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'd like to ____ an appointment.",
+      "options": [
+        "available",
+        "morning",
+        "make"
+      ],
+      "answer": "make"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Do you have anything ____ on Friday?",
+      "options": [
+        "appointment",
+        "morning",
+        "available"
+      ],
+      "answer": "available"
+    }
+  ],
+  "review_from": [
+    115,
+    116
+  ],
+  "speaking": {
+    "scenario_vi": "Đặt, đổi, hủy lịch hẹn",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 117/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Đặt, đổi, hủy lịch hẹn\nTÌNH HUỐNG: Đặt, đổi, hủy lịch hẹn. Bạn đóng vai lễ tân phòng khám; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like to make an appointment.; Do you have anything available on Friday?; Could I change my appointment to Monday?; I need to cancel my appointment.; appointment; available; cancel; change\nCỤM CŨ CẦN GÀI LẠI: I have a problem with my internet.; It doesn't connect.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

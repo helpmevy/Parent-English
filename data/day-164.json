@@ -1,0 +1,262 @@
+{
+  "day": 164,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Mất đồ, báo công an",
+  "hero": "🚔",
+  "goal": "Cuối ngày bạn có thể: báo mất đồ và mô tả món đồ.",
+  "vocab": [
+    {
+      "id": "d164-v01",
+      "en": "stolen",
+      "vi": "bị lấy cắp",
+      "emoji": "🚔"
+    },
+    {
+      "id": "d164-v02",
+      "en": "lost",
+      "vi": "bị mất",
+      "emoji": "🚔"
+    },
+    {
+      "id": "d164-v03",
+      "en": "report",
+      "vi": "báo cáo, trình báo",
+      "emoji": "🚔"
+    },
+    {
+      "id": "d164-v04",
+      "en": "describe",
+      "vi": "mô tả",
+      "emoji": "🚔"
+    },
+    {
+      "id": "d164-v05",
+      "en": "wallet",
+      "vi": "ví",
+      "emoji": "🚔"
+    },
+    {
+      "id": "d164-v06",
+      "en": "last seen",
+      "vi": "lần cuối thấy",
+      "emoji": "🚔"
+    },
+    {
+      "id": "d164-v07",
+      "en": "contact number",
+      "vi": "số liên lạc",
+      "emoji": "🚔"
+    },
+    {
+      "id": "d164-v08",
+      "en": "file a report",
+      "vi": "làm biên bản",
+      "emoji": "🚔"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d164-p01",
+      "en": "I'd like to report a stolen phone.",
+      "vi": "Tôi muốn trình báo mất điện thoại.",
+      "reply_en": "When did it happen?"
+    },
+    {
+      "id": "d164-p02",
+      "en": "I lost my wallet at the market.",
+      "vi": "Tôi làm mất ví ở chợ.",
+      "reply_en": "What does it look like?"
+    },
+    {
+      "id": "d164-p03",
+      "en": "It's black leather with a gold zipper.",
+      "vi": "Nó bằng da đen có khóa kéo màu vàng.",
+      "reply_en": "What was inside?"
+    },
+    {
+      "id": "d164-p04",
+      "en": "This is my contact number.",
+      "vi": "Đây là số liên lạc của tôi.",
+      "reply_en": "We'll call you."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Mô tả đồ vật",
+    "explain_vi": "Màu sắc, chất liệu, kích thước, đặc điểm riêng, nơi và lúc mất. Dùng It's + tính từ + danh từ. Thêm there was/were inside để liệt kê đồ bên trong.",
+    "examples": [
+      "It's a small blue bag."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d164-v01",
+      "options": [
+        "describe",
+        "contact number",
+        "stolen"
+      ],
+      "answer": "stolen"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d164-v03",
+      "options": [
+        "contact number",
+        "report",
+        "wallet"
+      ],
+      "answer": "report"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d164-v06",
+      "options": [
+        "stolen",
+        "last seen",
+        "describe"
+      ],
+      "answer": "last seen"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d164-v07",
+      "options": [
+        "file a report",
+        "lost",
+        "contact number"
+      ],
+      "answer": "contact number"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "contact number",
+          "số liên lạc"
+        ],
+        [
+          "lost",
+          "bị mất"
+        ],
+        [
+          "last seen",
+          "lần cuối thấy"
+        ],
+        [
+          "wallet",
+          "ví"
+        ],
+        [
+          "file a report",
+          "làm biên bản"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "bị lấy cắp",
+      "options": [
+        "last seen",
+        "report",
+        "stolen"
+      ],
+      "answer": "stolen"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ví",
+      "options": [
+        "wallet",
+        "report",
+        "file a report"
+      ],
+      "answer": "wallet"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn trình báo mất điện thoại.",
+      "words": [
+        "phone.",
+        "I'd",
+        "like",
+        "report",
+        "to",
+        "a",
+        "stolen"
+      ],
+      "answer": "I'd like to report a stolen phone."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi làm mất ví ở chợ.",
+      "words": [
+        "lost",
+        "at",
+        "wallet",
+        "market.",
+        "the",
+        "my",
+        "I"
+      ],
+      "answer": "I lost my wallet at the market."
+    },
+    {
+      "type": "arrange",
+      "vi": "Nó bằng da đen có khóa kéo màu vàng.",
+      "words": [
+        "zipper.",
+        "leather",
+        "gold",
+        "It's",
+        "a",
+        "with",
+        "black"
+      ],
+      "answer": "It's black leather with a gold zipper."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đây là số liên lạc của tôi.",
+      "words": [
+        "number.",
+        "my",
+        "contact",
+        "This",
+        "is"
+      ],
+      "answer": "This is my contact number."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'd like to report a stolen ____.",
+      "options": [
+        "stolen",
+        "wallet",
+        "phone"
+      ],
+      "answer": "phone"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I lost my wallet at the ____.",
+      "options": [
+        "market",
+        "wallet",
+        "describe"
+      ],
+      "answer": "market"
+    }
+  ],
+  "review_from": [
+    161,
+    163
+  ],
+  "speaking": {
+    "scenario_vi": "Báo mất đồ và mô tả món đồ",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 164/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Báo mất đồ và mô tả món đồ\nTÌNH HUỐNG: Báo mất đồ và mô tả món đồ. Bạn đóng vai nhân viên công an; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like to report a stolen phone.; I lost my wallet at the market.; It's black leather with a gold zipper.; This is my contact number.; stolen; lost; report; describe\nCỤM CŨ CẦN GÀI LẠI: I need an ambulance. It's an emergency.; He is unconscious and not breathing.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

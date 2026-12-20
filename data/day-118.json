@@ -1,0 +1,264 @@
+{
+  "day": 118,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Gọi điện đặt chỗ, để lại lời nhắn",
+  "hero": "📲",
+  "goal": "Cuối ngày bạn có thể: gọi điện đặt chỗ và để lại lời nhắn.",
+  "vocab": [
+    {
+      "id": "d118-v01",
+      "en": "speak to",
+      "vi": "nói chuyện với",
+      "emoji": "☎️"
+    },
+    {
+      "id": "d118-v02",
+      "en": "hold on",
+      "vi": "chờ máy",
+      "emoji": "⏳"
+    },
+    {
+      "id": "d118-v03",
+      "en": "leave a message",
+      "vi": "để lại lời nhắn",
+      "emoji": "📝"
+    },
+    {
+      "id": "d118-v04",
+      "en": "take a message",
+      "vi": "ghi lời nhắn",
+      "emoji": "✍️"
+    },
+    {
+      "id": "d118-v05",
+      "en": "call back",
+      "vi": "gọi lại",
+      "emoji": "↩️"
+    },
+    {
+      "id": "d118-v06",
+      "en": "available",
+      "vi": "có mặt",
+      "emoji": "✅"
+    },
+    {
+      "id": "d118-v07",
+      "en": "spell",
+      "vi": "đánh vần",
+      "emoji": "🔡"
+    },
+    {
+      "id": "d118-v08",
+      "en": "number",
+      "vi": "số",
+      "emoji": "🔢"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d118-p01",
+      "en": "Could I speak to Mr. Nam, please?",
+      "vi": "Cho tôi nói chuyện với ông Nam.",
+      "reply_en": "Hold on, please."
+    },
+    {
+      "id": "d118-p02",
+      "en": "He isn't available. Can I take a message?",
+      "vi": "Ông ấy không có mặt. Tôi ghi lời nhắn nhé?",
+      "reply_en": "Yes, please."
+    },
+    {
+      "id": "d118-p03",
+      "en": "Please ask him to call me back.",
+      "vi": "Nhờ ông ấy gọi lại cho tôi.",
+      "reply_en": "Sure."
+    },
+    {
+      "id": "d118-p04",
+      "en": "Could you spell your name, please?",
+      "vi": "Bạn đánh vần tên giúp tôi được không?",
+      "reply_en": "L-I-N-H."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Gọi điện lịch sự",
+    "explain_vi": "Could I speak to...? Can I take a message? Please ask him/her to call me back. This is + tên (khi tự giới thiệu qua điện thoại).",
+    "examples": [
+      "This is Linh speaking."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d118-v02",
+      "options": [
+        "call back",
+        "hold on",
+        "leave a message"
+      ],
+      "answer": "hold on"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d118-v08",
+      "options": [
+        "take a message",
+        "number",
+        "leave a message"
+      ],
+      "answer": "number"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d118-v01",
+      "options": [
+        "speak to",
+        "number",
+        "spell"
+      ],
+      "answer": "speak to"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d118-v07",
+      "options": [
+        "take a message",
+        "spell",
+        "hold on"
+      ],
+      "answer": "spell"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "take a message",
+          "ghi lời nhắn"
+        ],
+        [
+          "leave a message",
+          "để lại lời nhắn"
+        ],
+        [
+          "hold on",
+          "chờ máy"
+        ],
+        [
+          "number",
+          "số"
+        ],
+        [
+          "available",
+          "có mặt"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "để lại lời nhắn",
+      "options": [
+        "leave a message",
+        "available",
+        "speak to"
+      ],
+      "answer": "leave a message"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đánh vần",
+      "options": [
+        "leave a message",
+        "hold on",
+        "spell"
+      ],
+      "answer": "spell"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cho tôi nói chuyện với ông Nam.",
+      "words": [
+        "Mr.",
+        "speak",
+        "to",
+        "I",
+        "Nam,",
+        "Could",
+        "please?"
+      ],
+      "answer": "Could I speak to Mr. Nam, please?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Ông ấy không có mặt. Tôi ghi lời nhắn nhé?",
+      "words": [
+        "take",
+        "a",
+        "message?",
+        "He",
+        "available.",
+        "isn't",
+        "Can",
+        "I"
+      ],
+      "answer": "He isn't available. Can I take a message?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Nhờ ông ấy gọi lại cho tôi.",
+      "words": [
+        "call",
+        "to",
+        "ask",
+        "him",
+        "back.",
+        "Please",
+        "me"
+      ],
+      "answer": "Please ask him to call me back."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn đánh vần tên giúp tôi được không?",
+      "words": [
+        "your",
+        "name,",
+        "spell",
+        "Could",
+        "please?",
+        "you"
+      ],
+      "answer": "Could you spell your name, please?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Could I speak to Mr. Nam, ____?",
+      "options": [
+        "number",
+        "please",
+        "available"
+      ],
+      "answer": "please"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "He isn't ____. Can I take a message?",
+      "options": [
+        "number",
+        "available",
+        "spell"
+      ],
+      "answer": "available"
+    }
+  ],
+  "review_from": [
+    116,
+    117
+  ],
+  "speaking": {
+    "scenario_vi": "Gọi điện đặt chỗ và để lại lời nhắn",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 118/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Gọi điện đặt chỗ và để lại lời nhắn\nTÌNH HUỐNG: Gọi điện đặt chỗ và để lại lời nhắn. Bạn đóng vai nhân viên nghe điện thoại; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Could I speak to Mr. Nam, please?; He isn't available. Can I take a message?; Please ask him to call me back.; Could you spell your name, please?; speak to; hold on; leave a message; take a message\nCỤM CŨ CẦN GÀI LẠI: I'd like to make an appointment.; Do you have anything available on Friday?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

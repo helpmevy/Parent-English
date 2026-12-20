@@ -1,0 +1,261 @@
+{
+  "day": 50,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Thịt, cá, gia vị",
+  "hero": "🥩",
+  "goal": "Cuối ngày bạn có thể: mua thịt cá và nêm nếm gia vị.",
+  "vocab": [
+    {
+      "id": "d050-v01",
+      "en": "pork",
+      "vi": "thịt heo",
+      "pron_vi": "pok",
+      "emoji": "🥩"
+    },
+    {
+      "id": "d050-v02",
+      "en": "beef",
+      "vi": "thịt bò",
+      "pron_vi": "bíf",
+      "emoji": "🥩"
+    },
+    {
+      "id": "d050-v03",
+      "en": "shrimp",
+      "vi": "tôm",
+      "pron_vi": "xrimp",
+      "emoji": "🦐"
+    },
+    {
+      "id": "d050-v04",
+      "en": "pepper",
+      "vi": "tiêu",
+      "pron_vi": "pé-pơ",
+      "emoji": "🌶️"
+    },
+    {
+      "id": "d050-v05",
+      "en": "garlic",
+      "vi": "tỏi",
+      "pron_vi": "ga-lịc",
+      "emoji": "🧄"
+    },
+    {
+      "id": "d050-v06",
+      "en": "sauce",
+      "vi": "nước sốt",
+      "pron_vi": "xôx",
+      "emoji": "🥫"
+    },
+    {
+      "id": "d050-v07",
+      "en": "fish sauce",
+      "vi": "nước mắm",
+      "pron_vi": "phịs xôx",
+      "emoji": "🐟"
+    },
+    {
+      "id": "d050-v08",
+      "en": "soup",
+      "vi": "món canh, súp",
+      "pron_vi": "xúp",
+      "emoji": "🍲"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d050-p01",
+      "en": "I'd like some beef.",
+      "vi": "Tôi muốn mua ít thịt bò.",
+      "reply_en": "How much?"
+    },
+    {
+      "id": "d050-p02",
+      "en": "Is the soup salty?",
+      "vi": "Canh có mặn không?",
+      "reply_en": "A little."
+    },
+    {
+      "id": "d050-p03",
+      "en": "Add a little pepper.",
+      "vi": "Thêm một chút tiêu.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d050-p04",
+      "en": "It needs more salt.",
+      "vi": "Nó cần thêm muối.",
+      "reply_en": "Here you go."
+    }
+  ],
+  "grammar_tip": {
+    "title": "a little và a few",
+    "explain_vi": "a little + danh từ không đếm được (a little salt). a few + danh từ đếm được số nhiều (a few eggs).",
+    "examples": [
+      "a little sugar",
+      "a few onions"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d050-v06",
+      "options": [
+        "beef",
+        "sauce",
+        "pepper"
+      ],
+      "answer": "sauce"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d050-v04",
+      "options": [
+        "pork",
+        "pepper",
+        "fish sauce"
+      ],
+      "answer": "pepper"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d050-v01",
+      "options": [
+        "soup",
+        "pork",
+        "fish sauce"
+      ],
+      "answer": "pork"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d050-v08",
+      "options": [
+        "shrimp",
+        "soup",
+        "sauce"
+      ],
+      "answer": "soup"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "beef",
+          "thịt bò"
+        ],
+        [
+          "garlic",
+          "tỏi"
+        ],
+        [
+          "sauce",
+          "nước sốt"
+        ],
+        [
+          "soup",
+          "món canh, súp"
+        ],
+        [
+          "shrimp",
+          "tôm"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tiêu",
+      "options": [
+        "pepper",
+        "soup",
+        "sauce"
+      ],
+      "answer": "pepper"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "món canh, súp",
+      "options": [
+        "soup",
+        "beef",
+        "fish sauce"
+      ],
+      "answer": "soup"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn mua ít thịt bò.",
+      "words": [
+        "some",
+        "like",
+        "beef.",
+        "I'd"
+      ],
+      "answer": "I'd like some beef."
+    },
+    {
+      "type": "arrange",
+      "vi": "Canh có mặn không?",
+      "words": [
+        "soup",
+        "the",
+        "Is",
+        "salty?"
+      ],
+      "answer": "Is the soup salty?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Thêm một chút tiêu.",
+      "words": [
+        "pepper.",
+        "little",
+        "Add",
+        "a"
+      ],
+      "answer": "Add a little pepper."
+    },
+    {
+      "type": "arrange",
+      "vi": "Nó cần thêm muối.",
+      "words": [
+        "salt.",
+        "needs",
+        "more",
+        "It"
+      ],
+      "answer": "It needs more salt."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'd like some ____.",
+      "options": [
+        "beef",
+        "sauce",
+        "shrimp"
+      ],
+      "answer": "beef"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Is the ____ salty?",
+      "options": [
+        "pepper",
+        "shrimp",
+        "soup"
+      ],
+      "answer": "soup"
+    }
+  ],
+  "review_from": [
+    47,
+    49
+  ],
+  "speaking": {
+    "scenario_vi": "Mua thịt cá và nêm nếm gia vị",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 50/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Mua thịt cá và nêm nếm gia vị\nTÌNH HUỐNG: Mua thịt cá và nêm nếm gia vị. Bạn đóng vai người bán thịt ở chợ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like some beef.; Is the soup salty?; Add a little pepper.; It needs more salt.; pork; beef; shrimp; pepper\nCỤM CŨ CẦN GÀI LẠI: I like fresh fruit.; Do you eat vegetables every day?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

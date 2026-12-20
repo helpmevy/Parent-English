@@ -1,0 +1,267 @@
+{
+  "day": 81,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Đi bác sĩ",
+  "hero": "🩺",
+  "goal": "Cuối ngày bạn có thể: đi khám và trả lời câu hỏi của bác sĩ.",
+  "vocab": [
+    {
+      "id": "d081-v01",
+      "en": "doctor",
+      "vi": "bác sĩ",
+      "pron_vi": "đóc-tơ",
+      "emoji": "👨‍⚕️"
+    },
+    {
+      "id": "d081-v02",
+      "en": "hospital",
+      "vi": "bệnh viện",
+      "pron_vi": "hós-pi-tồ",
+      "emoji": "🏥"
+    },
+    {
+      "id": "d081-v03",
+      "en": "clinic",
+      "vi": "phòng khám",
+      "pron_vi": "clí-nịc",
+      "emoji": "🏥"
+    },
+    {
+      "id": "d081-v04",
+      "en": "appointment",
+      "vi": "cuộc hẹn",
+      "pron_vi": "ờ-poin-mần",
+      "emoji": "📋"
+    },
+    {
+      "id": "d081-v05",
+      "en": "symptom",
+      "vi": "triệu chứng",
+      "pron_vi": "xim-thầm",
+      "emoji": "🌡️"
+    },
+    {
+      "id": "d081-v06",
+      "en": "temperature",
+      "vi": "nhiệt độ",
+      "pron_vi": "tem-pơ-rờ-chơ",
+      "emoji": "🌡️"
+    },
+    {
+      "id": "d081-v07",
+      "en": "blood test",
+      "vi": "xét nghiệm máu",
+      "pron_vi": "blăd tést",
+      "emoji": "🩸"
+    },
+    {
+      "id": "d081-v08",
+      "en": "prescription",
+      "vi": "đơn thuốc",
+      "pron_vi": "prì-xcríp-sần",
+      "emoji": "📄"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d081-p01",
+      "en": "I'd like to see a doctor.",
+      "vi": "Tôi muốn khám bác sĩ.",
+      "reply_en": "Do you have an appointment?"
+    },
+    {
+      "id": "d081-p02",
+      "en": "How long have you been sick?",
+      "vi": "Bạn bị ốm bao lâu rồi?",
+      "reply_en": "Since Monday."
+    },
+    {
+      "id": "d081-p03",
+      "en": "Do you have any allergies?",
+      "vi": "Bạn có bị dị ứng gì không?",
+      "reply_en": "No, I don't."
+    },
+    {
+      "id": "d081-p04",
+      "en": "Take this prescription to the pharmacy.",
+      "vi": "Mang đơn thuốc này ra hiệu thuốc.",
+      "reply_en": "Thank you, doctor."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Trả lời bác sĩ",
+    "explain_vi": "Nói rõ: triệu chứng (I have...), thời gian (since Monday, for two days), mức độ (a little, very). Hỏi lại: Is it serious?",
+    "examples": [
+      "I've been sick for two days."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d081-v07",
+      "options": [
+        "clinic",
+        "temperature",
+        "blood test"
+      ],
+      "answer": "blood test"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d081-v03",
+      "options": [
+        "temperature",
+        "clinic",
+        "prescription"
+      ],
+      "answer": "clinic"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d081-v02",
+      "options": [
+        "doctor",
+        "hospital",
+        "clinic"
+      ],
+      "answer": "hospital"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d081-v08",
+      "options": [
+        "doctor",
+        "appointment",
+        "prescription"
+      ],
+      "answer": "prescription"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "clinic",
+          "phòng khám"
+        ],
+        [
+          "appointment",
+          "cuộc hẹn"
+        ],
+        [
+          "symptom",
+          "triệu chứng"
+        ],
+        [
+          "blood test",
+          "xét nghiệm máu"
+        ],
+        [
+          "temperature",
+          "nhiệt độ"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "bác sĩ",
+      "options": [
+        "blood test",
+        "temperature",
+        "doctor"
+      ],
+      "answer": "doctor"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "xét nghiệm máu",
+      "options": [
+        "clinic",
+        "blood test",
+        "appointment"
+      ],
+      "answer": "blood test"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn khám bác sĩ.",
+      "words": [
+        "to",
+        "see",
+        "like",
+        "doctor.",
+        "I'd",
+        "a"
+      ],
+      "answer": "I'd like to see a doctor."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn bị ốm bao lâu rồi?",
+      "words": [
+        "have",
+        "you",
+        "sick?",
+        "How",
+        "been",
+        "long"
+      ],
+      "answer": "How long have you been sick?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn có bị dị ứng gì không?",
+      "words": [
+        "allergies?",
+        "have",
+        "Do",
+        "any",
+        "you"
+      ],
+      "answer": "Do you have any allergies?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Mang đơn thuốc này ra hiệu thuốc.",
+      "words": [
+        "to",
+        "pharmacy.",
+        "prescription",
+        "Take",
+        "the",
+        "this"
+      ],
+      "answer": "Take this prescription to the pharmacy."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'd ____ to see a doctor.",
+      "options": [
+        "like",
+        "symptom",
+        "prescription"
+      ],
+      "answer": "like"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How long have you been ____?",
+      "options": [
+        "symptom",
+        "sick",
+        "doctor"
+      ],
+      "answer": "sick"
+    }
+  ],
+  "review_from": [
+    79,
+    80
+  ],
+  "speaking": {
+    "scenario_vi": "Đi khám và trả lời câu hỏi của bác sĩ",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 81/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Đi khám và trả lời câu hỏi của bác sĩ\nTÌNH HUỐNG: Đi khám và trả lời câu hỏi của bác sĩ. Bạn đóng vai bác sĩ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like to see a doctor.; How long have you been sick?; Do you have any allergies?; Take this prescription to the pharmacy.; doctor; hospital; clinic; appointment\nCỤM CŨ CẦN GÀI LẠI: My head hurts.; I have a sore throat.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

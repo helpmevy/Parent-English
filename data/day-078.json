@@ -1,0 +1,298 @@
+{
+  "day": 78,
+  "month": 3,
+  "type": "review",
+  "level": "A2",
+  "title": "Ôn tập ngày 73-77",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d073-v01",
+      "en": "on Saturday",
+      "vi": "vào thứ Bảy",
+      "pron_vi": "ôn xát-tơ-đây",
+      "emoji": "📅"
+    },
+    {
+      "id": "d073-v02",
+      "en": "in the morning",
+      "vi": "vào buổi sáng",
+      "pron_vi": "in đờ mó-ninh",
+      "emoji": "🌅"
+    },
+    {
+      "id": "d074-v01",
+      "en": "trip",
+      "vi": "chuyến đi",
+      "pron_vi": "trip",
+      "emoji": "🧳"
+    },
+    {
+      "id": "d074-v02",
+      "en": "holiday",
+      "vi": "kỳ nghỉ",
+      "pron_vi": "hó-lơ-đây",
+      "emoji": "🏖️"
+    },
+    {
+      "id": "d075-v01",
+      "en": "childhood",
+      "vi": "thời thơ ấu",
+      "pron_vi": "chai-lđ-hút",
+      "emoji": "🧒"
+    },
+    {
+      "id": "d075-v02",
+      "en": "used to",
+      "vi": "đã từng (thói quen cũ)",
+      "pron_vi": "iu-xt tu",
+      "emoji": "⏮️"
+    },
+    {
+      "id": "d076-v01",
+      "en": "get lost",
+      "vi": "bị lạc",
+      "pron_vi": "get lóst",
+      "emoji": "🧭"
+    },
+    {
+      "id": "d076-v02",
+      "en": "lose",
+      "vi": "làm mất",
+      "pron_vi": "luz",
+      "emoji": "😟"
+    },
+    {
+      "id": "d077-v01",
+      "en": "first",
+      "vi": "đầu tiên",
+      "pron_vi": "phớt",
+      "emoji": "1️⃣"
+    },
+    {
+      "id": "d077-v02",
+      "en": "then",
+      "vi": "sau đó",
+      "pron_vi": "đen",
+      "emoji": "2️⃣"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d073-p01",
+      "en": "How was your weekend?",
+      "vi": "Cuối tuần của bạn thế nào?",
+      "reply_en": "It was great."
+    },
+    {
+      "id": "d074-p01",
+      "en": "Where did you go on holiday?",
+      "vi": "Kỳ nghỉ bạn đã đi đâu?",
+      "reply_en": "I went to Da Nang."
+    },
+    {
+      "id": "d075-p01",
+      "en": "I used to live in a village.",
+      "vi": "Hồi nhỏ tôi sống ở làng quê.",
+      "reply_en": "Did you like it?"
+    },
+    {
+      "id": "d076-p01",
+      "en": "I got lost yesterday.",
+      "vi": "Hôm qua tôi bị lạc đường.",
+      "reply_en": "What happened?"
+    },
+    {
+      "id": "d077-p01",
+      "en": "First, I woke up late.",
+      "vi": "Đầu tiên, tôi dậy trễ.",
+      "reply_en": "Oh no."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d077-v01",
+      "options": [
+        "in the morning",
+        "first",
+        "on Saturday"
+      ],
+      "answer": "first"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d073-v01",
+      "options": [
+        "in the morning",
+        "on Saturday",
+        "childhood"
+      ],
+      "answer": "on Saturday"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d074-v02",
+      "options": [
+        "trip",
+        "holiday",
+        "used to"
+      ],
+      "answer": "holiday"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d076-v01",
+      "options": [
+        "get lost",
+        "holiday",
+        "childhood"
+      ],
+      "answer": "get lost"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "in the morning",
+          "vào buổi sáng"
+        ],
+        [
+          "get lost",
+          "bị lạc"
+        ],
+        [
+          "then",
+          "sau đó"
+        ],
+        [
+          "lose",
+          "làm mất"
+        ],
+        [
+          "used to",
+          "đã từng (thói quen cũ)"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "vào thứ Bảy",
+      "options": [
+        "lose",
+        "get lost",
+        "on Saturday"
+      ],
+      "answer": "on Saturday"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "sau đó",
+      "options": [
+        "first",
+        "then",
+        "on Saturday"
+      ],
+      "answer": "then"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cuối tuần của bạn thế nào?",
+      "words": [
+        "was",
+        "How",
+        "weekend?",
+        "your"
+      ],
+      "answer": "How was your weekend?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Kỳ nghỉ bạn đã đi đâu?",
+      "words": [
+        "holiday?",
+        "you",
+        "go",
+        "did",
+        "Where",
+        "on"
+      ],
+      "answer": "Where did you go on holiday?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Hồi nhỏ tôi sống ở làng quê.",
+      "words": [
+        "to",
+        "village.",
+        "in",
+        "used",
+        "I",
+        "live",
+        "a"
+      ],
+      "answer": "I used to live in a village."
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm qua tôi bị lạc đường.",
+      "words": [
+        "lost",
+        "yesterday.",
+        "got",
+        "I"
+      ],
+      "answer": "I got lost yesterday."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đầu tiên, tôi dậy trễ.",
+      "words": [
+        "late.",
+        "up",
+        "I",
+        "First,",
+        "woke"
+      ],
+      "answer": "First, I woke up late."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How ____ your weekend?",
+      "options": [
+        "was",
+        "first",
+        "holiday"
+      ],
+      "answer": "was"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Where ____ you go on holiday?",
+      "options": [
+        "did",
+        "childhood",
+        "trip"
+      ],
+      "answer": "did"
+    }
+  ],
+  "review_from": [
+    73,
+    74,
+    75,
+    76,
+    77
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Cuối tuần vừa rồi; Kỳ nghỉ, chuyến đi; Thời thơ ấu (used to); Kể sự cố; Thứ tự sự kiện",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 78/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Cuối tuần vừa rồi; Kỳ nghỉ, chuyến đi; Thời thơ ấu (used to); Kể sự cố; Thứ tự sự kiện. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How was your weekend?; Where did you go on holiday?; I used to live in a village.; I got lost yesterday.; First, I woke up late.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Cuối tuần vừa rồi, Kỳ nghỉ, chuyến đi, Thời thơ ấu (used to), Kể sự cố, Thứ tự sự kiện\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

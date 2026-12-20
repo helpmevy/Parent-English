@@ -1,0 +1,264 @@
+{
+  "day": 160,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Nhờ nhắc lại, xác nhận đã hiểu",
+  "hero": "✅",
+  "goal": "Cuối ngày bạn có thể: xác nhận mình đã hiểu đúng.",
+  "vocab": [
+    {
+      "id": "d160-v01",
+      "en": "could you repeat",
+      "vi": "bạn nhắc lại được không",
+      "emoji": "✅"
+    },
+    {
+      "id": "d160-v02",
+      "en": "do you mean",
+      "vi": "ý bạn là",
+      "emoji": "✅"
+    },
+    {
+      "id": "d160-v03",
+      "en": "so you're saying",
+      "vi": "vậy là bạn đang nói",
+      "emoji": "✅"
+    },
+    {
+      "id": "d160-v04",
+      "en": "let me check",
+      "vi": "để tôi xác nhận",
+      "emoji": "✅"
+    },
+    {
+      "id": "d160-v05",
+      "en": "if I understand correctly",
+      "vi": "nếu tôi hiểu đúng",
+      "emoji": "✅"
+    },
+    {
+      "id": "d160-v06",
+      "en": "just to confirm",
+      "vi": "chỉ để xác nhận",
+      "emoji": "✅"
+    },
+    {
+      "id": "d160-v07",
+      "en": "I'm not sure I got that",
+      "vi": "tôi không chắc mình hiểu",
+      "emoji": "✅"
+    },
+    {
+      "id": "d160-v08",
+      "en": "exactly",
+      "vi": "chính xác",
+      "emoji": "✅"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d160-p01",
+      "en": "Could you repeat that, please?",
+      "vi": "Bạn nhắc lại được không?",
+      "reply_en": "Sure, the meeting is at ten."
+    },
+    {
+      "id": "d160-p02",
+      "en": "Do you mean we start at ten?",
+      "vi": "Ý bạn là chúng ta bắt đầu lúc mười giờ?",
+      "reply_en": "Exactly."
+    },
+    {
+      "id": "d160-p03",
+      "en": "If I understand correctly, I need to send the file today.",
+      "vi": "Nếu tôi hiểu đúng, tôi cần gửi file hôm nay.",
+      "reply_en": "That's right."
+    },
+    {
+      "id": "d160-p04",
+      "en": "Just to confirm, it's room 305, right?",
+      "vi": "Chỉ để xác nhận, là phòng 305 đúng không?",
+      "reply_en": "Yes."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Xác nhận lại",
+    "explain_vi": "Nhắc lại bằng lời của mình: So you're saying...? Do you mean...? If I understand correctly... Cách này giúp tránh hiểu nhầm và cho người kia cơ hội sửa.",
+    "examples": [
+      "So you mean it's free?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d160-v03",
+      "options": [
+        "just to confirm",
+        "let me check",
+        "so you're saying"
+      ],
+      "answer": "so you're saying"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d160-v02",
+      "options": [
+        "do you mean",
+        "just to confirm",
+        "let me check"
+      ],
+      "answer": "do you mean"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d160-v01",
+      "options": [
+        "could you repeat",
+        "so you're saying",
+        "if I understand correctly"
+      ],
+      "answer": "could you repeat"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d160-v06",
+      "options": [
+        "exactly",
+        "could you repeat",
+        "just to confirm"
+      ],
+      "answer": "just to confirm"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "exactly",
+          "chính xác"
+        ],
+        [
+          "could you repeat",
+          "bạn nhắc lại được không"
+        ],
+        [
+          "let me check",
+          "để tôi xác nhận"
+        ],
+        [
+          "if I understand correctly",
+          "nếu tôi hiểu đúng"
+        ],
+        [
+          "do you mean",
+          "ý bạn là"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chính xác",
+      "options": [
+        "if I understand correctly",
+        "could you repeat",
+        "exactly"
+      ],
+      "answer": "exactly"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chỉ để xác nhận",
+      "options": [
+        "if I understand correctly",
+        "exactly",
+        "just to confirm"
+      ],
+      "answer": "just to confirm"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn nhắc lại được không?",
+      "words": [
+        "Could",
+        "please?",
+        "repeat",
+        "that,",
+        "you"
+      ],
+      "answer": "Could you repeat that, please?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Ý bạn là chúng ta bắt đầu lúc mười giờ?",
+      "words": [
+        "mean",
+        "we",
+        "at",
+        "ten?",
+        "Do",
+        "start",
+        "you"
+      ],
+      "answer": "Do you mean we start at ten?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Nếu tôi hiểu đúng, tôi cần gửi file hôm nay.",
+      "words": [
+        "understand",
+        "to",
+        "file",
+        "If",
+        "I",
+        "send",
+        "the",
+        "correctly,",
+        "I",
+        "today.",
+        "need"
+      ],
+      "answer": "If I understand correctly, I need to send the file today."
+    },
+    {
+      "type": "arrange",
+      "vi": "Chỉ để xác nhận, là phòng 305 đúng không?",
+      "words": [
+        "to",
+        "Just",
+        "confirm,",
+        "right?",
+        "it's",
+        "room",
+        "305,"
+      ],
+      "answer": "Just to confirm, it's room 305, right?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Could you ____ that, please?",
+      "options": [
+        "exactly",
+        "repeat"
+      ],
+      "answer": "repeat"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Do you mean we start at ____?",
+      "options": [
+        "exactly",
+        "ten"
+      ],
+      "answer": "ten"
+    }
+  ],
+  "review_from": [
+    158,
+    159
+  ],
+  "speaking": {
+    "scenario_vi": "Xác nhận mình đã hiểu đúng",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 160/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Xác nhận mình đã hiểu đúng\nTÌNH HUỐNG: Xác nhận mình đã hiểu đúng. Bạn đóng vai người giao việc; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Could you repeat that, please?; Do you mean we start at ten?; If I understand correctly, I need to send the file today.; Just to confirm, it's room 305, right?; could you repeat; do you mean; so you're saying; let me check\nCỤM CŨ CẦN GÀI LẠI: How do you say this in English?; What's the word for a person who fixes cars?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

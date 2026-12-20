@@ -1,0 +1,261 @@
+{
+  "day": 121,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Nêu ý kiến",
+  "hero": "💭",
+  "goal": "Cuối ngày bạn có thể: nêu ý kiến của mình về một vấn đề.",
+  "vocab": [
+    {
+      "id": "d121-v01",
+      "en": "in my opinion",
+      "vi": "theo ý kiến của tôi",
+      "emoji": "💭"
+    },
+    {
+      "id": "d121-v02",
+      "en": "I think that",
+      "vi": "tôi nghĩ rằng",
+      "emoji": "💭"
+    },
+    {
+      "id": "d121-v03",
+      "en": "personally",
+      "vi": "cá nhân tôi thấy",
+      "emoji": "💭"
+    },
+    {
+      "id": "d121-v04",
+      "en": "as far as I know",
+      "vi": "theo như tôi biết",
+      "emoji": "💭"
+    },
+    {
+      "id": "d121-v05",
+      "en": "it seems to me",
+      "vi": "với tôi thì có vẻ",
+      "emoji": "💭"
+    },
+    {
+      "id": "d121-v06",
+      "en": "I believe",
+      "vi": "tôi tin rằng",
+      "emoji": "💭"
+    },
+    {
+      "id": "d121-v07",
+      "en": "what do you think",
+      "vi": "bạn nghĩ sao",
+      "emoji": "💭"
+    },
+    {
+      "id": "d121-v08",
+      "en": "to be honest",
+      "vi": "nói thật là",
+      "emoji": "💭"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d121-p01",
+      "en": "In my opinion, it's a good idea.",
+      "vi": "Theo tôi, đó là ý hay.",
+      "reply_en": "Why do you think so?"
+    },
+    {
+      "id": "d121-p02",
+      "en": "I think that learning English is important.",
+      "vi": "Tôi nghĩ học tiếng Anh rất quan trọng.",
+      "reply_en": "I agree."
+    },
+    {
+      "id": "d121-p03",
+      "en": "What do you think about this plan?",
+      "vi": "Bạn nghĩ gì về kế hoạch này?",
+      "reply_en": "I think it's OK."
+    },
+    {
+      "id": "d121-p04",
+      "en": "To be honest, I'm not sure.",
+      "vi": "Nói thật, tôi không chắc.",
+      "reply_en": "That's fine."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Mở đầu nêu ý kiến",
+    "explain_vi": "In my opinion/I think/I believe + mệnh đề. Có thể thêm lý do bằng because. Không dùng I think + not mà nói I don't think + mệnh đề.",
+    "examples": [
+      "I don't think it's expensive."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d121-v08",
+      "options": [
+        "what do you think",
+        "personally",
+        "to be honest"
+      ],
+      "answer": "to be honest"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d121-v07",
+      "options": [
+        "what do you think",
+        "it seems to me",
+        "I believe"
+      ],
+      "answer": "what do you think"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d121-v01",
+      "options": [
+        "in my opinion",
+        "to be honest",
+        "I believe"
+      ],
+      "answer": "in my opinion"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d121-v04",
+      "options": [
+        "what do you think",
+        "as far as I know",
+        "to be honest"
+      ],
+      "answer": "as far as I know"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "what do you think",
+          "bạn nghĩ sao"
+        ],
+        [
+          "personally",
+          "cá nhân tôi thấy"
+        ],
+        [
+          "I think that",
+          "tôi nghĩ rằng"
+        ],
+        [
+          "to be honest",
+          "nói thật là"
+        ],
+        [
+          "it seems to me",
+          "với tôi thì có vẻ"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "cá nhân tôi thấy",
+      "options": [
+        "what do you think",
+        "personally",
+        "I believe"
+      ],
+      "answer": "personally"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "bạn nghĩ sao",
+      "options": [
+        "in my opinion",
+        "it seems to me",
+        "what do you think"
+      ],
+      "answer": "what do you think"
+    },
+    {
+      "type": "arrange",
+      "vi": "Theo tôi, đó là ý hay.",
+      "words": [
+        "idea.",
+        "it's",
+        "a",
+        "In",
+        "good",
+        "opinion,",
+        "my"
+      ],
+      "answer": "In my opinion, it's a good idea."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi nghĩ học tiếng Anh rất quan trọng.",
+      "words": [
+        "important.",
+        "think",
+        "English",
+        "is",
+        "I",
+        "learning",
+        "that"
+      ],
+      "answer": "I think that learning English is important."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn nghĩ gì về kế hoạch này?",
+      "words": [
+        "this",
+        "do",
+        "What",
+        "plan?",
+        "you",
+        "about",
+        "think"
+      ],
+      "answer": "What do you think about this plan?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Nói thật, tôi không chắc.",
+      "words": [
+        "sure.",
+        "honest,",
+        "I'm",
+        "To",
+        "be",
+        "not"
+      ],
+      "answer": "To be honest, I'm not sure."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "In my opinion, ____ a good idea.",
+      "options": [
+        "personally",
+        "it's"
+      ],
+      "answer": "it's"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I think that learning ____ is important.",
+      "options": [
+        "English",
+        "personally"
+      ],
+      "answer": "English"
+    }
+  ],
+  "review_from": [
+    118,
+    119
+  ],
+  "speaking": {
+    "scenario_vi": "Nêu ý kiến của mình về một vấn đề",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 121/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nêu ý kiến của mình về một vấn đề\nTÌNH HUỐNG: Nêu ý kiến của mình về một vấn đề. Bạn đóng vai một người bạn thích trò chuyện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): In my opinion, it's a good idea.; I think that learning English is important.; What do you think about this plan?; To be honest, I'm not sure.; in my opinion; I think that; personally; as far as I know\nCỤM CŨ CẦN GÀI LẠI: Dear Ms. Lan, I hope you are well.; Please find the file attached.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "day": 100,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Điểm tham quan, mua vé",
+  "hero": "🏛️",
+  "goal": "Cuối ngày bạn có thể: hỏi thông tin và mua vé tham quan.",
+  "vocab": [
+    {
+      "id": "d100-v01",
+      "en": "museum",
+      "vi": "bảo tàng",
+      "emoji": "🏛️"
+    },
+    {
+      "id": "d100-v02",
+      "en": "temple",
+      "vi": "chùa, đền",
+      "emoji": "⛩️"
+    },
+    {
+      "id": "d100-v03",
+      "en": "entrance fee",
+      "vi": "phí vào cửa",
+      "emoji": "🎟️"
+    },
+    {
+      "id": "d100-v04",
+      "en": "opening hours",
+      "vi": "giờ mở cửa",
+      "emoji": "🕘"
+    },
+    {
+      "id": "d100-v05",
+      "en": "guide",
+      "vi": "hướng dẫn viên",
+      "emoji": "🧑‍🏫"
+    },
+    {
+      "id": "d100-v06",
+      "en": "tour",
+      "vi": "chuyến tham quan",
+      "emoji": "🚌"
+    },
+    {
+      "id": "d100-v07",
+      "en": "student ticket",
+      "vi": "vé sinh viên",
+      "emoji": "🎓"
+    },
+    {
+      "id": "d100-v08",
+      "en": "audio guide",
+      "vi": "thuyết minh tự động",
+      "emoji": "🎧"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d100-p01",
+      "en": "What are the opening hours?",
+      "vi": "Giờ mở cửa là khi nào?",
+      "reply_en": "From eight to five."
+    },
+    {
+      "id": "d100-p02",
+      "en": "How much is the entrance fee?",
+      "vi": "Phí vào cửa là bao nhiêu?",
+      "reply_en": "Fifty thousand per person."
+    },
+    {
+      "id": "d100-p03",
+      "en": "Two adult tickets, please.",
+      "vi": "Cho tôi hai vé người lớn.",
+      "reply_en": "Here you go."
+    },
+    {
+      "id": "d100-p04",
+      "en": "Is there a guided tour?",
+      "vi": "Có tour có hướng dẫn viên không?",
+      "reply_en": "Yes, at ten o'clock."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Số lượng và loại vé",
+    "explain_vi": "Two adult tickets, one child ticket. Dùng please để lịch sự. Hỏi: Is there a discount for students/children?",
+    "examples": [
+      "Two tickets, please."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d100-v01",
+      "options": [
+        "student ticket",
+        "museum",
+        "entrance fee"
+      ],
+      "answer": "museum"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d100-v02",
+      "options": [
+        "entrance fee",
+        "temple",
+        "guide"
+      ],
+      "answer": "temple"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d100-v03",
+      "options": [
+        "student ticket",
+        "entrance fee",
+        "opening hours"
+      ],
+      "answer": "entrance fee"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d100-v07",
+      "options": [
+        "museum",
+        "student ticket",
+        "entrance fee"
+      ],
+      "answer": "student ticket"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "audio guide",
+          "thuyết minh tự động"
+        ],
+        [
+          "temple",
+          "chùa, đền"
+        ],
+        [
+          "opening hours",
+          "giờ mở cửa"
+        ],
+        [
+          "guide",
+          "hướng dẫn viên"
+        ],
+        [
+          "tour",
+          "chuyến tham quan"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "vé sinh viên",
+      "options": [
+        "student ticket",
+        "museum",
+        "guide"
+      ],
+      "answer": "student ticket"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "giờ mở cửa",
+      "options": [
+        "student ticket",
+        "audio guide",
+        "opening hours"
+      ],
+      "answer": "opening hours"
+    },
+    {
+      "type": "arrange",
+      "vi": "Giờ mở cửa là khi nào?",
+      "words": [
+        "What",
+        "the",
+        "hours?",
+        "are",
+        "opening"
+      ],
+      "answer": "What are the opening hours?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Phí vào cửa là bao nhiêu?",
+      "words": [
+        "How",
+        "is",
+        "the",
+        "entrance",
+        "fee?",
+        "much"
+      ],
+      "answer": "How much is the entrance fee?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cho tôi hai vé người lớn.",
+      "words": [
+        "please.",
+        "adult",
+        "Two",
+        "tickets,"
+      ],
+      "answer": "Two adult tickets, please."
+    },
+    {
+      "type": "arrange",
+      "vi": "Có tour có hướng dẫn viên không?",
+      "words": [
+        "tour?",
+        "there",
+        "Is",
+        "a",
+        "guided"
+      ],
+      "answer": "Is there a guided tour?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What are the opening ____?",
+      "options": [
+        "guide",
+        "hours",
+        "museum"
+      ],
+      "answer": "hours"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How much is the ____ fee?",
+      "options": [
+        "guide",
+        "entrance",
+        "museum"
+      ],
+      "answer": "entrance"
+    }
+  ],
+  "review_from": [
+    98,
+    99
+  ],
+  "speaking": {
+    "scenario_vi": "Hỏi thông tin và mua vé tham quan",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 100/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Hỏi thông tin và mua vé tham quan\nTÌNH HUỐNG: Hỏi thông tin và mua vé tham quan. Bạn đóng vai nhân viên bán vé; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What are the opening hours?; How much is the entrance fee?; Two adult tickets, please.; Is there a guided tour?; museum; temple; entrance fee; opening hours\nCỤM CŨ CẦN GÀI LẠI: What is the local specialty?; What do you recommend?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

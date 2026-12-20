@@ -1,0 +1,266 @@
+{
+  "day": 173,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Mô phỏng: phỏng vấn xin việc",
+  "hero": "🧑‍💼",
+  "goal": "Cuối ngày bạn có thể: mô phỏng một buổi phỏng vấn xin việc.",
+  "vocab": [
+    {
+      "id": "d173-v01",
+      "en": "resume",
+      "vi": "sơ yếu lý lịch",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d173-v02",
+      "en": "qualification",
+      "vi": "bằng cấp, trình độ",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d173-v03",
+      "en": "challenge",
+      "vi": "thử thách",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d173-v04",
+      "en": "achievement",
+      "vi": "thành tựu",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d173-v05",
+      "en": "team player",
+      "vi": "người làm việc nhóm tốt",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d173-v06",
+      "en": "work under pressure",
+      "vi": "làm việc dưới áp lực",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d173-v07",
+      "en": "notice period",
+      "vi": "thời gian báo trước",
+      "emoji": "🧑‍💼"
+    },
+    {
+      "id": "d173-v08",
+      "en": "do you have any questions",
+      "vi": "bạn có câu hỏi không",
+      "emoji": "🧑‍💼"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d173-p01",
+      "en": "I have five years of experience in sales.",
+      "vi": "Tôi có năm năm kinh nghiệm bán hàng.",
+      "reply_en": "Tell me about an achievement."
+    },
+    {
+      "id": "d173-p02",
+      "en": "One challenge was working under pressure.",
+      "vi": "Một thử thách là làm việc dưới áp lực.",
+      "reply_en": "How did you handle it?"
+    },
+    {
+      "id": "d173-p03",
+      "en": "I'm a team player and I learn quickly.",
+      "vi": "Tôi làm việc nhóm tốt và học nhanh.",
+      "reply_en": "That's what we need."
+    },
+    {
+      "id": "d173-p04",
+      "en": "Could you tell me more about the team?",
+      "vi": "Bạn kể thêm về đội ngũ được không?",
+      "reply_en": "Sure."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Phỏng vấn ở mức khá hơn",
+    "explain_vi": "Dùng STAR: Situation (tình huống), Task (nhiệm vụ), Action (hành động), Result (kết quả). Trả lời có số liệu hoặc ví dụ. Cuối buổi luôn hỏi lại 1 câu hỏi.",
+    "examples": [
+      "One challenge was..."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d173-v03",
+      "options": [
+        "team player",
+        "achievement",
+        "challenge"
+      ],
+      "answer": "challenge"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d173-v07",
+      "options": [
+        "notice period",
+        "achievement",
+        "qualification"
+      ],
+      "answer": "notice period"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d173-v08",
+      "options": [
+        "achievement",
+        "do you have any questions",
+        "team player"
+      ],
+      "answer": "do you have any questions"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d173-v06",
+      "options": [
+        "resume",
+        "achievement",
+        "work under pressure"
+      ],
+      "answer": "work under pressure"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "resume",
+          "sơ yếu lý lịch"
+        ],
+        [
+          "achievement",
+          "thành tựu"
+        ],
+        [
+          "challenge",
+          "thử thách"
+        ],
+        [
+          "notice period",
+          "thời gian báo trước"
+        ],
+        [
+          "work under pressure",
+          "làm việc dưới áp lực"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "làm việc dưới áp lực",
+      "options": [
+        "notice period",
+        "challenge",
+        "work under pressure"
+      ],
+      "answer": "work under pressure"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "bằng cấp, trình độ",
+      "options": [
+        "team player",
+        "qualification",
+        "do you have any questions"
+      ],
+      "answer": "qualification"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi có năm năm kinh nghiệm bán hàng.",
+      "words": [
+        "have",
+        "of",
+        "five",
+        "in",
+        "experience",
+        "years",
+        "I",
+        "sales."
+      ],
+      "answer": "I have five years of experience in sales."
+    },
+    {
+      "type": "arrange",
+      "vi": "Một thử thách là làm việc dưới áp lực.",
+      "words": [
+        "pressure.",
+        "challenge",
+        "One",
+        "was",
+        "working",
+        "under"
+      ],
+      "answer": "One challenge was working under pressure."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi làm việc nhóm tốt và học nhanh.",
+      "words": [
+        "player",
+        "team",
+        "and",
+        "I'm",
+        "a",
+        "I",
+        "quickly.",
+        "learn"
+      ],
+      "answer": "I'm a team player and I learn quickly."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn kể thêm về đội ngũ được không?",
+      "words": [
+        "you",
+        "the",
+        "about",
+        "team?",
+        "more",
+        "Could",
+        "me",
+        "tell"
+      ],
+      "answer": "Could you tell me more about the team?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I have ____ years of experience in sales.",
+      "options": [
+        "achievement",
+        "five",
+        "challenge"
+      ],
+      "answer": "five"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "One challenge ____ working under pressure.",
+      "options": [
+        "challenge",
+        "resume",
+        "was"
+      ],
+      "answer": "was"
+    }
+  ],
+  "review_from": [
+    171,
+    172
+  ],
+  "speaking": {
+    "scenario_vi": "Mô phỏng một buổi phỏng vấn xin việc",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 173/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Mô phỏng một buổi phỏng vấn xin việc\nTÌNH HUỐNG: Mô phỏng một buổi phỏng vấn xin việc. Bạn đóng vai nhà tuyển dụng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I have five years of experience in sales.; One challenge was working under pressure.; I'm a team player and I learn quickly.; Could you tell me more about the team?; resume; qualification; challenge; achievement\nCỤM CŨ CẦN GÀI LẠI: How much is the rent per month?; Is the apartment furnished?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "day": 102,
+  "month": 4,
+  "type": "review",
+  "level": "A2+",
+  "title": "Ôn tập ngày 97-101",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d097-v01",
+      "en": "book",
+      "vi": "đặt chỗ",
+      "emoji": "📅"
+    },
+    {
+      "id": "d097-v02",
+      "en": "single room",
+      "vi": "phòng đơn",
+      "emoji": "🛏️"
+    },
+    {
+      "id": "d098-v01",
+      "en": "reservation",
+      "vi": "đặt phòng",
+      "emoji": "📋"
+    },
+    {
+      "id": "d098-v02",
+      "en": "key card",
+      "vi": "thẻ phòng",
+      "emoji": "🔑"
+    },
+    {
+      "id": "d099-v01",
+      "en": "local food",
+      "vi": "món địa phương",
+      "emoji": "🍲"
+    },
+    {
+      "id": "d099-v02",
+      "en": "specialty",
+      "vi": "món đặc sản",
+      "emoji": "⭐"
+    },
+    {
+      "id": "d100-v01",
+      "en": "museum",
+      "vi": "bảo tàng",
+      "emoji": "🏛️"
+    },
+    {
+      "id": "d100-v02",
+      "en": "temple",
+      "vi": "chùa, đền",
+      "emoji": "⛩️"
+    },
+    {
+      "id": "d101-v01",
+      "en": "take a photo",
+      "vi": "chụp ảnh",
+      "emoji": "📸"
+    },
+    {
+      "id": "d101-v02",
+      "en": "local",
+      "vi": "người địa phương",
+      "emoji": "🧑"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d097-p01",
+      "en": "I'd like to book a room for two nights.",
+      "vi": "Tôi muốn đặt một phòng hai đêm.",
+      "reply_en": "For which dates?"
+    },
+    {
+      "id": "d098-p01",
+      "en": "I have a reservation under Linh.",
+      "vi": "Tôi có đặt phòng tên Linh.",
+      "reply_en": "Let me check."
+    },
+    {
+      "id": "d099-p01",
+      "en": "What is the local specialty?",
+      "vi": "Món đặc sản của vùng này là gì?",
+      "reply_en": "Try the grilled fish."
+    },
+    {
+      "id": "d100-p01",
+      "en": "What are the opening hours?",
+      "vi": "Giờ mở cửa là khi nào?",
+      "reply_en": "From eight to five."
+    },
+    {
+      "id": "d101-p01",
+      "en": "Could you take a photo of us, please?",
+      "vi": "Bạn chụp giúp chúng tôi một tấm ảnh được không?",
+      "reply_en": "Sure."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d100-v01",
+      "options": [
+        "museum",
+        "local food",
+        "temple"
+      ],
+      "answer": "museum"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d101-v01",
+      "options": [
+        "temple",
+        "take a photo",
+        "book"
+      ],
+      "answer": "take a photo"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d097-v01",
+      "options": [
+        "local food",
+        "reservation",
+        "book"
+      ],
+      "answer": "book"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d099-v02",
+      "options": [
+        "local food",
+        "key card",
+        "specialty"
+      ],
+      "answer": "specialty"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "museum",
+          "bảo tàng"
+        ],
+        [
+          "local food",
+          "món địa phương"
+        ],
+        [
+          "temple",
+          "chùa, đền"
+        ],
+        [
+          "local",
+          "người địa phương"
+        ],
+        [
+          "single room",
+          "phòng đơn"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "người địa phương",
+      "options": [
+        "museum",
+        "local",
+        "book"
+      ],
+      "answer": "local"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chùa, đền",
+      "options": [
+        "take a photo",
+        "single room",
+        "temple"
+      ],
+      "answer": "temple"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn đặt một phòng hai đêm.",
+      "words": [
+        "a",
+        "book",
+        "for",
+        "like",
+        "two",
+        "I'd",
+        "nights.",
+        "to",
+        "room"
+      ],
+      "answer": "I'd like to book a room for two nights."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi có đặt phòng tên Linh.",
+      "words": [
+        "under",
+        "have",
+        "Linh.",
+        "I",
+        "a",
+        "reservation"
+      ],
+      "answer": "I have a reservation under Linh."
+    },
+    {
+      "type": "arrange",
+      "vi": "Món đặc sản của vùng này là gì?",
+      "words": [
+        "is",
+        "local",
+        "specialty?",
+        "the",
+        "What"
+      ],
+      "answer": "What is the local specialty?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Giờ mở cửa là khi nào?",
+      "words": [
+        "What",
+        "opening",
+        "are",
+        "hours?",
+        "the"
+      ],
+      "answer": "What are the opening hours?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn chụp giúp chúng tôi một tấm ảnh được không?",
+      "words": [
+        "please?",
+        "a",
+        "of",
+        "take",
+        "photo",
+        "us,",
+        "you",
+        "Could"
+      ],
+      "answer": "Could you take a photo of us, please?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'd ____ to book a room for two nights.",
+      "options": [
+        "reservation",
+        "like",
+        "book"
+      ],
+      "answer": "like"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I have a ____ under Linh.",
+      "options": [
+        "specialty",
+        "museum",
+        "reservation"
+      ],
+      "answer": "reservation"
+    }
+  ],
+  "review_from": [
+    97,
+    98,
+    99,
+    100,
+    101
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Đặt phòng khách sạn; Nhận phòng, sự cố; Ăn uống khi du lịch; Điểm tham quan, mua vé; Hỏi người địa phương, nhờ chụp ảnh",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 102/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Đặt phòng khách sạn; Nhận phòng, sự cố; Ăn uống khi du lịch; Điểm tham quan, mua vé; Hỏi người địa phương, nhờ chụp ảnh. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like to book a room for two nights.; I have a reservation under Linh.; What is the local specialty?; What are the opening hours?; Could you take a photo of us, please?\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Đặt phòng khách sạn, Nhận phòng, sự cố, Ăn uống khi du lịch, Điểm tham quan, mua vé, Hỏi người địa phương, nhờ chụp ảnh\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

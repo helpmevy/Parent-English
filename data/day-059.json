@@ -1,0 +1,266 @@
+{
+  "day": 59,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Sở thích, cuối tuần",
+  "hero": "🎣",
+  "goal": "Cuối ngày bạn có thể: nói về sở thích và việc làm cuối tuần.",
+  "vocab": [
+    {
+      "id": "d059-v01",
+      "en": "hiking",
+      "vi": "đi bộ đường dài",
+      "pron_vi": "hai-kinh",
+      "emoji": "🥾"
+    },
+    {
+      "id": "d059-v02",
+      "en": "cooking",
+      "vi": "nấu ăn (sở thích)",
+      "pron_vi": "cúc-kinh",
+      "emoji": "👩‍🍳"
+    },
+    {
+      "id": "d059-v03",
+      "en": "gardening",
+      "vi": "làm vườn",
+      "pron_vi": "ga-đờ-ninh",
+      "emoji": "🌱"
+    },
+    {
+      "id": "d059-v04",
+      "en": "fishing",
+      "vi": "câu cá",
+      "pron_vi": "phí-sinh",
+      "emoji": "🎣"
+    },
+    {
+      "id": "d059-v05",
+      "en": "swimming",
+      "vi": "bơi lội",
+      "pron_vi": "xuy-minh",
+      "emoji": "🏊"
+    },
+    {
+      "id": "d059-v06",
+      "en": "reading",
+      "vi": "đọc sách",
+      "pron_vi": "rí-đinh",
+      "emoji": "📖"
+    },
+    {
+      "id": "d059-v07",
+      "en": "traveling",
+      "vi": "du lịch",
+      "pron_vi": "trá-vơ-linh",
+      "emoji": "✈️"
+    },
+    {
+      "id": "d059-v08",
+      "en": "relax",
+      "vi": "thư giãn",
+      "pron_vi": "ri-láx",
+      "emoji": "😌"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d059-p01",
+      "en": "I enjoy cooking.",
+      "vi": "Tôi thích nấu ăn.",
+      "reply_en": "What do you cook?"
+    },
+    {
+      "id": "d059-p02",
+      "en": "What do you do at the weekend?",
+      "vi": "Cuối tuần bạn làm gì?",
+      "reply_en": "I go fishing."
+    },
+    {
+      "id": "d059-p03",
+      "en": "I like going to the park.",
+      "vi": "Tôi thích đi công viên.",
+      "reply_en": "Nice."
+    },
+    {
+      "id": "d059-p04",
+      "en": "We often visit my parents.",
+      "vi": "Chúng tôi hay thăm bố mẹ.",
+      "reply_en": "That's lovely."
+    }
+  ],
+  "grammar_tip": {
+    "title": "enjoy / like + V-ing",
+    "explain_vi": "Sau enjoy, like, love, hate có thể dùng động từ thêm -ing: I enjoy cooking. I like swimming.",
+    "examples": [
+      "I enjoy reading.",
+      "She likes traveling."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d059-v03",
+      "options": [
+        "gardening",
+        "fishing",
+        "hiking"
+      ],
+      "answer": "gardening"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d059-v08",
+      "options": [
+        "relax",
+        "fishing",
+        "gardening"
+      ],
+      "answer": "relax"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d059-v05",
+      "options": [
+        "gardening",
+        "cooking",
+        "swimming"
+      ],
+      "answer": "swimming"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d059-v06",
+      "options": [
+        "hiking",
+        "traveling",
+        "reading"
+      ],
+      "answer": "reading"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "hiking",
+          "đi bộ đường dài"
+        ],
+        [
+          "relax",
+          "thư giãn"
+        ],
+        [
+          "swimming",
+          "bơi lội"
+        ],
+        [
+          "traveling",
+          "du lịch"
+        ],
+        [
+          "fishing",
+          "câu cá"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đọc sách",
+      "options": [
+        "fishing",
+        "reading",
+        "cooking"
+      ],
+      "answer": "reading"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "du lịch",
+      "options": [
+        "gardening",
+        "traveling",
+        "reading"
+      ],
+      "answer": "traveling"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thích nấu ăn.",
+      "words": [
+        "enjoy",
+        "cooking.",
+        "I"
+      ],
+      "answer": "I enjoy cooking."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cuối tuần bạn làm gì?",
+      "words": [
+        "the",
+        "you",
+        "do",
+        "at",
+        "weekend?",
+        "do",
+        "What"
+      ],
+      "answer": "What do you do at the weekend?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thích đi công viên.",
+      "words": [
+        "the",
+        "like",
+        "park.",
+        "to",
+        "going",
+        "I"
+      ],
+      "answer": "I like going to the park."
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng tôi hay thăm bố mẹ.",
+      "words": [
+        "my",
+        "often",
+        "parents.",
+        "We",
+        "visit"
+      ],
+      "answer": "We often visit my parents."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I ____ cooking.",
+      "options": [
+        "swimming",
+        "enjoy",
+        "traveling"
+      ],
+      "answer": "enjoy"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What do you do at the ____?",
+      "options": [
+        "cooking",
+        "hiking",
+        "weekend"
+      ],
+      "answer": "weekend"
+    }
+  ],
+  "review_from": [
+    57,
+    58
+  ],
+  "speaking": {
+    "scenario_vi": "Nói về sở thích và việc làm cuối tuần",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 59/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nói về sở thích và việc làm cuối tuần\nTÌNH HUỐNG: Nói về sở thích và việc làm cuối tuần. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I enjoy cooking.; What do you do at the weekend?; I like going to the park.; We often visit my parents.; hiking; cooking; gardening; fishing\nCỤM CŨ CẦN GÀI LẠI: I like summer because it's warm.; In winter, I wear a coat.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

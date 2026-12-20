@@ -1,0 +1,257 @@
+{
+  "day": 95,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Sân bay, check-in",
+  "hero": "✈️",
+  "goal": "Cuối ngày bạn có thể: làm thủ tục ở sân bay.",
+  "vocab": [
+    {
+      "id": "d095-v01",
+      "en": "check in",
+      "vi": "làm thủ tục",
+      "emoji": "🛂"
+    },
+    {
+      "id": "d095-v02",
+      "en": "boarding pass",
+      "vi": "thẻ lên máy bay",
+      "emoji": "🎫"
+    },
+    {
+      "id": "d095-v03",
+      "en": "passport",
+      "vi": "hộ chiếu",
+      "emoji": "🛂"
+    },
+    {
+      "id": "d095-v04",
+      "en": "luggage",
+      "vi": "hành lý",
+      "emoji": "🧳"
+    },
+    {
+      "id": "d095-v05",
+      "en": "gate",
+      "vi": "cửa ra máy bay",
+      "emoji": "🚪"
+    },
+    {
+      "id": "d095-v06",
+      "en": "flight",
+      "vi": "chuyến bay",
+      "emoji": "✈️"
+    },
+    {
+      "id": "d095-v07",
+      "en": "security",
+      "vi": "an ninh",
+      "emoji": "🔒"
+    },
+    {
+      "id": "d095-v08",
+      "en": "window seat",
+      "vi": "ghế cạnh cửa sổ",
+      "emoji": "🪟"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d095-p01",
+      "en": "I'd like to check in, please.",
+      "vi": "Tôi muốn làm thủ tục.",
+      "reply_en": "May I see your passport?"
+    },
+    {
+      "id": "d095-p02",
+      "en": "Do you have any luggage?",
+      "vi": "Bạn có hành lý không?",
+      "reply_en": "Yes, one suitcase."
+    },
+    {
+      "id": "d095-p03",
+      "en": "Could I have a window seat?",
+      "vi": "Cho tôi ghế cạnh cửa sổ được không?",
+      "reply_en": "Sure."
+    },
+    {
+      "id": "d095-p04",
+      "en": "Which gate is it?",
+      "vi": "Cửa số mấy vậy?",
+      "reply_en": "Gate twelve."
+    }
+  ],
+  "grammar_tip": {
+    "title": "May I...? / Could I...?",
+    "explain_vi": "Xin phép lịch sự: May I see your passport? Could I have a window seat? Trả lời: Sure. / Of course. / I'm sorry, but...",
+    "examples": [
+      "Could I have some water?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d095-v06",
+      "options": [
+        "window seat",
+        "security",
+        "flight"
+      ],
+      "answer": "flight"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d095-v03",
+      "options": [
+        "window seat",
+        "passport",
+        "security"
+      ],
+      "answer": "passport"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d095-v04",
+      "options": [
+        "check in",
+        "flight",
+        "luggage"
+      ],
+      "answer": "luggage"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d095-v08",
+      "options": [
+        "security",
+        "window seat",
+        "check in"
+      ],
+      "answer": "window seat"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "gate",
+          "cửa ra máy bay"
+        ],
+        [
+          "flight",
+          "chuyến bay"
+        ],
+        [
+          "window seat",
+          "ghế cạnh cửa sổ"
+        ],
+        [
+          "check in",
+          "làm thủ tục"
+        ],
+        [
+          "passport",
+          "hộ chiếu"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "hộ chiếu",
+      "options": [
+        "flight",
+        "passport",
+        "check in"
+      ],
+      "answer": "passport"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "làm thủ tục",
+      "options": [
+        "window seat",
+        "check in",
+        "boarding pass"
+      ],
+      "answer": "check in"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn làm thủ tục.",
+      "words": [
+        "check",
+        "please.",
+        "to",
+        "in,",
+        "like",
+        "I'd"
+      ],
+      "answer": "I'd like to check in, please."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn có hành lý không?",
+      "words": [
+        "have",
+        "luggage?",
+        "Do",
+        "any",
+        "you"
+      ],
+      "answer": "Do you have any luggage?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cho tôi ghế cạnh cửa sổ được không?",
+      "words": [
+        "seat?",
+        "a",
+        "have",
+        "I",
+        "Could",
+        "window"
+      ],
+      "answer": "Could I have a window seat?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cửa số mấy vậy?",
+      "words": [
+        "Which",
+        "it?",
+        "gate",
+        "is"
+      ],
+      "answer": "Which gate is it?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'd like to ____ in, please.",
+      "options": [
+        "check",
+        "luggage",
+        "gate"
+      ],
+      "answer": "check"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Do ____ have any luggage?",
+      "options": [
+        "you",
+        "luggage",
+        "passport"
+      ],
+      "answer": "you"
+    }
+  ],
+  "review_from": [
+    93,
+    94
+  ],
+  "speaking": {
+    "scenario_vi": "Làm thủ tục ở sân bay",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 95/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Làm thủ tục ở sân bay\nTÌNH HUỐNG: Làm thủ tục ở sân bay. Bạn đóng vai nhân viên sân bay; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like to check in, please.; Do you have any luggage?; Could I have a window seat?; Which gate is it?; check in; boarding pass; passport; luggage\nCỤM CŨ CẦN GÀI LẠI: Fill it up, please.; Is there parking near here?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

@@ -304,3 +304,33 @@ aside:empty{display:none}
  .tracking .radial-progress{--size:120px;--thickness:10px;margin:12px auto 17px}
  .dashboard .tasks{gap:18px}
 }
+
+/* Frozen days keep the streak but remain distinct from real visits. */
+.monthDays .status4,.calendarLegend .status4{
+ background:#d2f4ff;color:#06547e;box-shadow:inset 0 0 0 1px #81d4f5
+}
+.monthDays .status4{position:relative;padding-bottom:9px}
+.monthDays .status4 span{
+ position:absolute;bottom:1px;left:50%;transform:translateX(-50%);
+ font:700 13px/1 "Segoe UI Symbol",sans-serif;color:#076b9c
+}
+.calendarLegend .status4{display:grid;place-items:center;width:16px;height:16px;font:700 13px/1 "Segoe UI Symbol",sans-serif}
+.freezePanel{background:#e9f8ff;color:#124c75;border:1px solid #c5e9fa;box-shadow:none;margin:14px 0 0;padding:8px 10px;border-radius:14px}
+.freezePanel summary,.freezePanel summary span,.freezePanel summary b{display:flex;align-items:center;gap:5px}
+.freezePanel summary{justify-content:space-between;padding:0;flex-wrap:wrap;min-height:32px;font-size:.82rem}
+.freezePanel summary::-webkit-details-marker{display:none}
+.freezePanel .art{width:25px}
+.freezePanel summary svg{width:15px;height:15px}
+.freezePanel[open] summary svg{transform:rotate(90deg)}
+.freezePanel p{color:inherit;font-size:.8rem;margin:7px 3px}
+.dark .freezePanel{background:#163e5b;color:#c1eeff;border-color:#275576}
+.dark .monthDays .status4,.dark .calendarLegend .status4{background:#234d68;color:#d9f7ff}
+.dark .monthDays .status4 span{color:#8ee4ff}
+@container (max-width:305px){.freezePanel summary{font-size:min(.8rem,4.2cqw)}}
+#exercise button,.speech>div,.reply>div{min-width:0;overflow-wrap:anywhere;white-space:normal}
+#exercise .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}
+#exercise .pair>*{min-width:0;overflow-wrap:anywhere;font-size:.94rem;padding:10px}
+@media(max-width:540px){
+ #exercise .pair>*{padding:8px 5px;font-size:.88rem}
+ .card h1{font-size:clamp(1.45rem,7.3vw,2rem)}
+}

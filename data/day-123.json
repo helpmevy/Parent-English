@@ -1,0 +1,243 @@
+{
+  "day": 123,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "So sánh hơn",
+  "hero": "📊",
+  "goal": "Cuối ngày bạn có thể: so sánh hai sự vật, hai người.",
+  "vocab": [
+    {
+      "id": "d123-v01",
+      "en": "bigger than",
+      "vi": "lớn hơn",
+      "emoji": "📊"
+    },
+    {
+      "id": "d123-v02",
+      "en": "cheaper than",
+      "vi": "rẻ hơn",
+      "emoji": "📊"
+    },
+    {
+      "id": "d123-v03",
+      "en": "more expensive than",
+      "vi": "đắt hơn",
+      "emoji": "📊"
+    },
+    {
+      "id": "d123-v04",
+      "en": "better than",
+      "vi": "tốt hơn",
+      "emoji": "📊"
+    },
+    {
+      "id": "d123-v05",
+      "en": "worse than",
+      "vi": "tệ hơn",
+      "emoji": "📊"
+    },
+    {
+      "id": "d123-v06",
+      "en": "easier than",
+      "vi": "dễ hơn",
+      "emoji": "📊"
+    },
+    {
+      "id": "d123-v07",
+      "en": "more comfortable",
+      "vi": "thoải mái hơn",
+      "emoji": "📊"
+    },
+    {
+      "id": "d123-v08",
+      "en": "as ... as",
+      "vi": "bằng, như",
+      "emoji": "📊"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d123-p01",
+      "en": "This phone is cheaper than that one.",
+      "vi": "Chiếc điện thoại này rẻ hơn chiếc kia.",
+      "reply_en": "But is it better?"
+    },
+    {
+      "id": "d123-p02",
+      "en": "My house is bigger than his.",
+      "vi": "Nhà tôi lớn hơn nhà anh ấy.",
+      "reply_en": "Really?"
+    },
+    {
+      "id": "d123-p03",
+      "en": "Is English harder than Vietnamese?",
+      "vi": "Tiếng Anh khó hơn tiếng Việt à?",
+      "reply_en": "It depends."
+    },
+    {
+      "id": "d123-p04",
+      "en": "This chair is as comfortable as the sofa.",
+      "vi": "Cái ghế này thoải mái như sô-pha.",
+      "reply_en": "I agree."
+    }
+  ],
+  "grammar_tip": {
+    "title": "So sánh hơn",
+    "explain_vi": "Tính từ ngắn + er + than (bigger than). Tính từ dài: more + tính từ + than (more expensive than). Bất quy tắc: good thành better, bad thành worse.",
+    "examples": [
+      "taller than",
+      "more interesting than"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d123-v05",
+      "options": [
+        "worse than",
+        "cheaper than",
+        "better than"
+      ],
+      "answer": "worse than"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d123-v03",
+      "options": [
+        "as ... as",
+        "bigger than",
+        "more expensive than"
+      ],
+      "answer": "more expensive than"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d123-v02",
+      "options": [
+        "more expensive than",
+        "worse than",
+        "cheaper than"
+      ],
+      "answer": "cheaper than"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d123-v07",
+      "options": [
+        "more expensive than",
+        "more comfortable",
+        "better than"
+      ],
+      "answer": "more comfortable"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "more comfortable",
+          "thoải mái hơn"
+        ],
+        [
+          "as ... as",
+          "bằng, như"
+        ],
+        [
+          "easier than",
+          "dễ hơn"
+        ],
+        [
+          "cheaper than",
+          "rẻ hơn"
+        ],
+        [
+          "worse than",
+          "tệ hơn"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "rẻ hơn",
+      "options": [
+        "worse than",
+        "more expensive than",
+        "cheaper than"
+      ],
+      "answer": "cheaper than"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "thoải mái hơn",
+      "options": [
+        "more comfortable",
+        "better than",
+        "easier than"
+      ],
+      "answer": "more comfortable"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chiếc điện thoại này rẻ hơn chiếc kia.",
+      "words": [
+        "is",
+        "than",
+        "cheaper",
+        "that",
+        "one.",
+        "This",
+        "phone"
+      ],
+      "answer": "This phone is cheaper than that one."
+    },
+    {
+      "type": "arrange",
+      "vi": "Nhà tôi lớn hơn nhà anh ấy.",
+      "words": [
+        "is",
+        "bigger",
+        "house",
+        "My",
+        "his.",
+        "than"
+      ],
+      "answer": "My house is bigger than his."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tiếng Anh khó hơn tiếng Việt à?",
+      "words": [
+        "than",
+        "Is",
+        "English",
+        "harder",
+        "Vietnamese?"
+      ],
+      "answer": "Is English harder than Vietnamese?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cái ghế này thoải mái như sô-pha.",
+      "words": [
+        "is",
+        "as",
+        "This",
+        "chair",
+        "the",
+        "as",
+        "sofa.",
+        "comfortable"
+      ],
+      "answer": "This chair is as comfortable as the sofa."
+    }
+  ],
+  "review_from": [
+    121,
+    122
+  ],
+  "speaking": {
+    "scenario_vi": "So sánh hai sự vật, hai người",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 123/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: So sánh hai sự vật, hai người\nTÌNH HUỐNG: So sánh hai sự vật, hai người. Bạn đóng vai người bạn khi mua sắm; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): This phone is cheaper than that one.; My house is bigger than his.; Is English harder than Vietnamese?; This chair is as comfortable as the sofa.; bigger than; cheaper than; more expensive than; better than\nCỤM CŨ CẦN GÀI LẠI: I totally agree with you.; I see your point, but I think differently.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

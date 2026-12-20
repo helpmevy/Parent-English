@@ -1,0 +1,243 @@
+{
+  "day": 68,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Quá khứ đơn có quy tắc",
+  "hero": "🕰️",
+  "goal": "Cuối ngày bạn có thể: kể việc đã làm bằng động từ có quy tắc.",
+  "vocab": [
+    {
+      "id": "d068-v01",
+      "en": "work, worked",
+      "vi": "làm việc → đã làm",
+      "pron_vi": "guớc, guớc-t",
+      "emoji": "💼"
+    },
+    {
+      "id": "d068-v02",
+      "en": "cook, cooked",
+      "vi": "nấu → đã nấu",
+      "pron_vi": "cúc, cúc-t",
+      "emoji": "🍳"
+    },
+    {
+      "id": "d068-v03",
+      "en": "clean, cleaned",
+      "vi": "dọn → đã dọn",
+      "pron_vi": "clin, clin-d",
+      "emoji": "🧹"
+    },
+    {
+      "id": "d068-v04",
+      "en": "watch, watched",
+      "vi": "xem → đã xem",
+      "pron_vi": "goát-ch, goát-ch-t",
+      "emoji": "📺"
+    },
+    {
+      "id": "d068-v05",
+      "en": "visit, visited",
+      "vi": "thăm → đã thăm",
+      "pron_vi": "vi-zịt, vi-zí-tịd",
+      "emoji": "🏡"
+    },
+    {
+      "id": "d068-v06",
+      "en": "walk, walked",
+      "vi": "đi bộ → đã đi bộ",
+      "pron_vi": "guók, guók-t",
+      "emoji": "🚶"
+    },
+    {
+      "id": "d068-v07",
+      "en": "call, called",
+      "vi": "gọi → đã gọi",
+      "pron_vi": "côl, côl-d",
+      "emoji": "📞"
+    },
+    {
+      "id": "d068-v08",
+      "en": "study, studied",
+      "vi": "học → đã học",
+      "pron_vi": "xtă-đi, xtă-đíd",
+      "emoji": "📚"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d068-p01",
+      "en": "I cooked dinner last night.",
+      "vi": "Tối qua tôi đã nấu bữa tối.",
+      "reply_en": "What did you cook?"
+    },
+    {
+      "id": "d068-p02",
+      "en": "We visited my grandmother.",
+      "vi": "Chúng tôi đã thăm bà.",
+      "reply_en": "How is she?"
+    },
+    {
+      "id": "d068-p03",
+      "en": "She walked to the market.",
+      "vi": "Cô ấy đã đi bộ ra chợ.",
+      "reply_en": "It's not far."
+    },
+    {
+      "id": "d068-p04",
+      "en": "He studied English yesterday.",
+      "vi": "Hôm qua anh ấy học tiếng Anh.",
+      "reply_en": "Good."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Động từ có quy tắc + ed",
+    "explain_vi": "Quá khứ đơn: động từ + ed (work thành worked). Tận cùng e chỉ thêm d (live thành lived). Tận cùng phụ âm + y đổi y thành ied (study thành studied).",
+    "examples": [
+      "I worked.",
+      "She lived there."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d068-v03",
+      "options": [
+        "cook, cooked",
+        "walk, walked",
+        "clean, cleaned"
+      ],
+      "answer": "clean, cleaned"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d068-v04",
+      "options": [
+        "study, studied",
+        "watch, watched",
+        "call, called"
+      ],
+      "answer": "watch, watched"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d068-v08",
+      "options": [
+        "study, studied",
+        "work, worked",
+        "cook, cooked"
+      ],
+      "answer": "study, studied"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d068-v02",
+      "options": [
+        "cook, cooked",
+        "visit, visited",
+        "watch, watched"
+      ],
+      "answer": "cook, cooked"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "walk, walked",
+          "đi bộ → đã đi bộ"
+        ],
+        [
+          "work, worked",
+          "làm việc → đã làm"
+        ],
+        [
+          "clean, cleaned",
+          "dọn → đã dọn"
+        ],
+        [
+          "study, studied",
+          "học → đã học"
+        ],
+        [
+          "cook, cooked",
+          "nấu → đã nấu"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "thăm → đã thăm",
+      "options": [
+        "visit, visited",
+        "watch, watched",
+        "clean, cleaned"
+      ],
+      "answer": "visit, visited"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "xem → đã xem",
+      "options": [
+        "call, called",
+        "watch, watched",
+        "clean, cleaned"
+      ],
+      "answer": "watch, watched"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tối qua tôi đã nấu bữa tối.",
+      "words": [
+        "last",
+        "dinner",
+        "cooked",
+        "I",
+        "night."
+      ],
+      "answer": "I cooked dinner last night."
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng tôi đã thăm bà.",
+      "words": [
+        "visited",
+        "grandmother.",
+        "my",
+        "We"
+      ],
+      "answer": "We visited my grandmother."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cô ấy đã đi bộ ra chợ.",
+      "words": [
+        "She",
+        "to",
+        "market.",
+        "walked",
+        "the"
+      ],
+      "answer": "She walked to the market."
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm qua anh ấy học tiếng Anh.",
+      "words": [
+        "English",
+        "He",
+        "yesterday.",
+        "studied"
+      ],
+      "answer": "He studied English yesterday."
+    }
+  ],
+  "review_from": [
+    65,
+    67
+  ],
+  "speaking": {
+    "scenario_vi": "Kể việc đã làm bằng động từ có quy tắc",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 68/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Kể việc đã làm bằng động từ có quy tắc\nTÌNH HUỐNG: Kể việc đã làm bằng động từ có quy tắc. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I cooked dinner last night.; We visited my grandmother.; She walked to the market.; He studied English yesterday.; work, worked; cook, cooked; clean, cleaned; watch, watched\nCỤM CŨ CẦN GÀI LẠI: I was at home yesterday.; We were at the market last week.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

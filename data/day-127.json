@@ -1,0 +1,259 @@
+{
+  "day": 127,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Have you ever...?",
+  "hero": "🌍",
+  "goal": "Cuối ngày bạn có thể: hỏi và kể về những trải nghiệm đã có.",
+  "vocab": [
+    {
+      "id": "d127-v01",
+      "en": "have you ever",
+      "vi": "bạn đã bao giờ",
+      "emoji": "🌍"
+    },
+    {
+      "id": "d127-v02",
+      "en": "I have never",
+      "vi": "tôi chưa từng",
+      "emoji": "🌍"
+    },
+    {
+      "id": "d127-v03",
+      "en": "I have been to",
+      "vi": "tôi đã từng đến",
+      "emoji": "🌍"
+    },
+    {
+      "id": "d127-v04",
+      "en": "I have tried",
+      "vi": "tôi đã thử",
+      "emoji": "🌍"
+    },
+    {
+      "id": "d127-v05",
+      "en": "once",
+      "vi": "một lần",
+      "emoji": "🌍"
+    },
+    {
+      "id": "d127-v06",
+      "en": "twice",
+      "vi": "hai lần",
+      "emoji": "🌍"
+    },
+    {
+      "id": "d127-v07",
+      "en": "many times",
+      "vi": "nhiều lần",
+      "emoji": "🌍"
+    },
+    {
+      "id": "d127-v08",
+      "en": "never",
+      "vi": "chưa bao giờ",
+      "emoji": "🌍"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d127-p01",
+      "en": "Have you ever been to Japan?",
+      "vi": "Bạn đã từng đến Nhật chưa?",
+      "reply_en": "No, I haven't."
+    },
+    {
+      "id": "d127-p02",
+      "en": "I have never eaten sushi.",
+      "vi": "Tôi chưa bao giờ ăn sushi.",
+      "reply_en": "You should try it."
+    },
+    {
+      "id": "d127-p03",
+      "en": "I've been to Da Nang twice.",
+      "vi": "Tôi đã đến Đà Nẵng hai lần.",
+      "reply_en": "How was it?"
+    },
+    {
+      "id": "d127-p04",
+      "en": "Have you ever tried durian?",
+      "vi": "Bạn đã bao giờ thử sầu riêng chưa?",
+      "reply_en": "Yes, once."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Present perfect: have + V3",
+    "explain_vi": "Kinh nghiệm sống: have/has + quá khứ phân từ (V3). Hỏi: Have you ever...? Trả lời: Yes, I have. / No, I haven't. been, eaten, seen là V3 của be, eat, see.",
+    "examples": [
+      "I have seen it.",
+      "She has been there."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d127-v06",
+      "options": [
+        "twice",
+        "I have been to",
+        "have you ever"
+      ],
+      "answer": "twice"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d127-v03",
+      "options": [
+        "I have tried",
+        "I have been to",
+        "I have never"
+      ],
+      "answer": "I have been to"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d127-v08",
+      "options": [
+        "many times",
+        "never",
+        "once"
+      ],
+      "answer": "never"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d127-v05",
+      "options": [
+        "I have been to",
+        "I have never",
+        "once"
+      ],
+      "answer": "once"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "I have been to",
+          "tôi đã từng đến"
+        ],
+        [
+          "twice",
+          "hai lần"
+        ],
+        [
+          "many times",
+          "nhiều lần"
+        ],
+        [
+          "I have tried",
+          "tôi đã thử"
+        ],
+        [
+          "have you ever",
+          "bạn đã bao giờ"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tôi chưa từng",
+      "options": [
+        "I have never",
+        "have you ever",
+        "twice"
+      ],
+      "answer": "I have never"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "một lần",
+      "options": [
+        "I have never",
+        "once",
+        "I have been to"
+      ],
+      "answer": "once"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn đã từng đến Nhật chưa?",
+      "words": [
+        "been",
+        "Have",
+        "ever",
+        "you",
+        "Japan?",
+        "to"
+      ],
+      "answer": "Have you ever been to Japan?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi chưa bao giờ ăn sushi.",
+      "words": [
+        "sushi.",
+        "eaten",
+        "I",
+        "have",
+        "never"
+      ],
+      "answer": "I have never eaten sushi."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi đã đến Đà Nẵng hai lần.",
+      "words": [
+        "I've",
+        "Nang",
+        "Da",
+        "to",
+        "been",
+        "twice."
+      ],
+      "answer": "I've been to Da Nang twice."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn đã bao giờ thử sầu riêng chưa?",
+      "words": [
+        "Have",
+        "durian?",
+        "ever",
+        "tried",
+        "you"
+      ],
+      "answer": "Have you ever tried durian?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Have ____ ever been to Japan?",
+      "options": [
+        "you",
+        "twice",
+        "never"
+      ],
+      "answer": "you"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I have never ____ sushi.",
+      "options": [
+        "twice",
+        "never",
+        "eaten"
+      ],
+      "answer": "eaten"
+    }
+  ],
+  "review_from": [
+    124,
+    125
+  ],
+  "speaking": {
+    "scenario_vi": "Hỏi và kể về những trải nghiệm đã có",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 127/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Hỏi và kể về những trải nghiệm đã có\nTÌNH HUỐNG: Hỏi và kể về những trải nghiệm đã có. Bạn đóng vai một người bạn thích du lịch; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Have you ever been to Japan?; I have never eaten sushi.; I've been to Da Nang twice.; Have you ever tried durian?; have you ever; I have never; I have been to; I have tried\nCỤM CŨ CẦN GÀI LẠI: I like this city because it's quiet.; It was raining, so we stayed home.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

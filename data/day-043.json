@@ -1,0 +1,263 @@
+{
+  "day": 43,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Chăm con",
+  "hero": "🍼",
+  "goal": "Cuối ngày bạn có thể: nói chuyện với con và nhờ người giúp chăm con.",
+  "vocab": [
+    {
+      "id": "d043-v01",
+      "en": "feed",
+      "vi": "cho ăn",
+      "pron_vi": "phíd",
+      "emoji": "🍼"
+    },
+    {
+      "id": "d043-v02",
+      "en": "bathe",
+      "vi": "tắm cho",
+      "pron_vi": "bây-đ",
+      "emoji": "🛁"
+    },
+    {
+      "id": "d043-v03",
+      "en": "play with",
+      "vi": "chơi cùng",
+      "pron_vi": "plêi guít",
+      "emoji": "🧸"
+    },
+    {
+      "id": "d043-v04",
+      "en": "put to sleep",
+      "vi": "dỗ ngủ",
+      "pron_vi": "pút tu xlíp",
+      "emoji": "😴"
+    },
+    {
+      "id": "d043-v05",
+      "en": "diaper",
+      "vi": "tã",
+      "pron_vi": "đai-pơ",
+      "emoji": "👶"
+    },
+    {
+      "id": "d043-v06",
+      "en": "bottle",
+      "vi": "bình sữa",
+      "pron_vi": "bó-tồ",
+      "emoji": "🍼"
+    },
+    {
+      "id": "d043-v07",
+      "en": "bedtime story",
+      "vi": "truyện kể trước khi ngủ",
+      "pron_vi": "bét-taim xtó-ri",
+      "emoji": "📚"
+    },
+    {
+      "id": "d043-v08",
+      "en": "cry",
+      "vi": "khóc",
+      "pron_vi": "crai",
+      "emoji": "😢"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d043-p01",
+      "en": "I feed the baby at seven.",
+      "vi": "Tôi cho em bé ăn lúc bảy giờ.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d043-p02",
+      "en": "Please wash your hands.",
+      "vi": "Làm ơn rửa tay đi.",
+      "reply_en": "OK, Mom."
+    },
+    {
+      "id": "d043-p03",
+      "en": "It's time for bed.",
+      "vi": "Đến giờ đi ngủ rồi.",
+      "reply_en": "Five more minutes!"
+    },
+    {
+      "id": "d043-p04",
+      "en": "Let's read a story.",
+      "vi": "Mình đọc truyện nhé.",
+      "reply_en": "Yes!"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Let's + động từ",
+    "explain_vi": "Let's + động từ nguyên mẫu = chúng ta hãy... Dùng để rủ rê, đề nghị: Let's play. Let's go.",
+    "examples": [
+      "Let's eat.",
+      "Let's read a book."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d043-v01",
+      "options": [
+        "cry",
+        "bedtime story",
+        "feed"
+      ],
+      "answer": "feed"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d043-v07",
+      "options": [
+        "diaper",
+        "bedtime story",
+        "put to sleep"
+      ],
+      "answer": "bedtime story"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d043-v06",
+      "options": [
+        "put to sleep",
+        "bathe",
+        "bottle"
+      ],
+      "answer": "bottle"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d043-v02",
+      "options": [
+        "bedtime story",
+        "bathe",
+        "cry"
+      ],
+      "answer": "bathe"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "play with",
+          "chơi cùng"
+        ],
+        [
+          "bottle",
+          "bình sữa"
+        ],
+        [
+          "bedtime story",
+          "truyện kể trước khi ngủ"
+        ],
+        [
+          "bathe",
+          "tắm cho"
+        ],
+        [
+          "feed",
+          "cho ăn"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tã",
+      "options": [
+        "bathe",
+        "bottle",
+        "diaper"
+      ],
+      "answer": "diaper"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "truyện kể trước khi ngủ",
+      "options": [
+        "diaper",
+        "put to sleep",
+        "bedtime story"
+      ],
+      "answer": "bedtime story"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi cho em bé ăn lúc bảy giờ.",
+      "words": [
+        "seven.",
+        "feed",
+        "I",
+        "at",
+        "baby",
+        "the"
+      ],
+      "answer": "I feed the baby at seven."
+    },
+    {
+      "type": "arrange",
+      "vi": "Làm ơn rửa tay đi.",
+      "words": [
+        "wash",
+        "your",
+        "Please",
+        "hands."
+      ],
+      "answer": "Please wash your hands."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đến giờ đi ngủ rồi.",
+      "words": [
+        "for",
+        "It's",
+        "bed.",
+        "time"
+      ],
+      "answer": "It's time for bed."
+    },
+    {
+      "type": "arrange",
+      "vi": "Mình đọc truyện nhé.",
+      "words": [
+        "a",
+        "read",
+        "Let's",
+        "story."
+      ],
+      "answer": "Let's read a story."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I feed ____ baby at seven.",
+      "options": [
+        "diaper",
+        "bathe",
+        "the"
+      ],
+      "answer": "the"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Please ____ your hands.",
+      "options": [
+        "bathe",
+        "wash",
+        "diaper"
+      ],
+      "answer": "wash"
+    }
+  ],
+  "review_from": [
+    40,
+    41
+  ],
+  "speaking": {
+    "scenario_vi": "Nói chuyện với con và nhờ người giúp chăm con",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 43/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nói chuyện với con và nhờ người giúp chăm con\nTÌNH HUỐNG: Nói chuyện với con và nhờ người giúp chăm con. Bạn đóng vai người thân giúp trông con; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I feed the baby at seven.; Please wash your hands.; It's time for bed.; Let's read a story.; feed; bathe; play with; put to sleep\nCỤM CŨ CẦN GÀI LẠI: I live on a quiet street.; Is there a market near here?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

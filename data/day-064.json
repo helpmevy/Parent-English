@@ -1,0 +1,273 @@
+{
+  "day": 64,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Hiện tại đơn vs tiếp diễn",
+  "hero": "⚖️",
+  "goal": "Cuối ngày bạn có thể: phân biệt thói quen và việc đang làm.",
+  "vocab": [
+    {
+      "id": "d064-v01",
+      "en": "usually",
+      "vi": "thường",
+      "pron_vi": "iu-gi-ờ-li",
+      "emoji": "🔁"
+    },
+    {
+      "id": "d064-v02",
+      "en": "now",
+      "vi": "bây giờ",
+      "pron_vi": "nao",
+      "emoji": "⏱️"
+    },
+    {
+      "id": "d064-v03",
+      "en": "today",
+      "vi": "hôm nay",
+      "pron_vi": "tu-đây",
+      "emoji": "📆"
+    },
+    {
+      "id": "d064-v04",
+      "en": "these days",
+      "vi": "dạo này",
+      "pron_vi": "đíz đêyz",
+      "emoji": "🗓️"
+    },
+    {
+      "id": "d064-v05",
+      "en": "always",
+      "vi": "luôn luôn",
+      "pron_vi": "ôn-guêyz",
+      "emoji": "💯"
+    },
+    {
+      "id": "d064-v06",
+      "en": "tonight",
+      "vi": "tối nay",
+      "pron_vi": "tu-nai-t",
+      "emoji": "🌙"
+    },
+    {
+      "id": "d064-v07",
+      "en": "work from home",
+      "vi": "làm việc ở nhà",
+      "pron_vi": "guớc phờ-rôm hôm",
+      "emoji": "💻"
+    },
+    {
+      "id": "d064-v08",
+      "en": "look for",
+      "vi": "tìm kiếm",
+      "pron_vi": "lúc pho",
+      "emoji": "🔍"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d064-p01",
+      "en": "I usually walk, but today I'm taking a taxi.",
+      "vi": "Tôi thường đi bộ, nhưng hôm nay tôi đi taxi.",
+      "reply_en": "Why?"
+    },
+    {
+      "id": "d064-p02",
+      "en": "She works at a bank, but she's studying now.",
+      "vi": "Cô ấy làm ở ngân hàng, nhưng bây giờ đang học.",
+      "reply_en": "Interesting."
+    },
+    {
+      "id": "d064-p03",
+      "en": "Are you working today?",
+      "vi": "Hôm nay bạn đi làm không?",
+      "reply_en": "No, I'm at home."
+    },
+    {
+      "id": "d064-p04",
+      "en": "I'm working from home these days.",
+      "vi": "Dạo này tôi làm việc ở nhà.",
+      "reply_en": "That's convenient."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Thói quen và việc đang làm",
+    "explain_vi": "Hiện tại đơn: thói quen, sự thật (I work). Hiện tại tiếp diễn: đang xảy ra, tạm thời (I'm working now). Dấu hiệu: usually, every day và now, today.",
+    "examples": [
+      "I cook every day.",
+      "I'm cooking now."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d064-v05",
+      "options": [
+        "tonight",
+        "always",
+        "usually"
+      ],
+      "answer": "always"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d064-v03",
+      "options": [
+        "these days",
+        "tonight",
+        "today"
+      ],
+      "answer": "today"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d064-v08",
+      "options": [
+        "today",
+        "look for",
+        "usually"
+      ],
+      "answer": "look for"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d064-v02",
+      "options": [
+        "work from home",
+        "these days",
+        "now"
+      ],
+      "answer": "now"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "these days",
+          "dạo này"
+        ],
+        [
+          "look for",
+          "tìm kiếm"
+        ],
+        [
+          "today",
+          "hôm nay"
+        ],
+        [
+          "work from home",
+          "làm việc ở nhà"
+        ],
+        [
+          "tonight",
+          "tối nay"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tối nay",
+      "options": [
+        "usually",
+        "tonight",
+        "always"
+      ],
+      "answer": "tonight"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "dạo này",
+      "options": [
+        "work from home",
+        "these days",
+        "tonight"
+      ],
+      "answer": "these days"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thường đi bộ, nhưng hôm nay tôi đi taxi.",
+      "words": [
+        "today",
+        "a",
+        "I",
+        "usually",
+        "taking",
+        "walk,",
+        "but",
+        "taxi.",
+        "I'm"
+      ],
+      "answer": "I usually walk, but today I'm taking a taxi."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cô ấy làm ở ngân hàng, nhưng bây giờ đang học.",
+      "words": [
+        "she's",
+        "bank,",
+        "studying",
+        "at",
+        "a",
+        "works",
+        "She",
+        "but",
+        "now."
+      ],
+      "answer": "She works at a bank, but she's studying now."
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm nay bạn đi làm không?",
+      "words": [
+        "you",
+        "today?",
+        "working",
+        "Are"
+      ],
+      "answer": "Are you working today?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Dạo này tôi làm việc ở nhà.",
+      "words": [
+        "I'm",
+        "home",
+        "days.",
+        "from",
+        "working",
+        "these"
+      ],
+      "answer": "I'm working from home these days."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I usually walk, but today I'm ____ a taxi.",
+      "options": [
+        "now",
+        "usually",
+        "taking"
+      ],
+      "answer": "taking"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "She works at a bank, ____ she's studying now.",
+      "options": [
+        "today",
+        "tonight",
+        "but"
+      ],
+      "answer": "but"
+    }
+  ],
+  "review_from": [
+    62,
+    63
+  ],
+  "speaking": {
+    "scenario_vi": "Phân biệt thói quen và việc đang làm",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 64/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Phân biệt thói quen và việc đang làm\nTÌNH HUỐNG: Phân biệt thói quen và việc đang làm. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I usually walk, but today I'm taking a taxi.; She works at a bank, but she's studying now.; Are you working today?; I'm working from home these days.; usually; now; today; these days\nCỤM CŨ CẦN GÀI LẠI: Can you hear me?; I can't see you.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

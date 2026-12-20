@@ -1,0 +1,265 @@
+{
+  "day": 73,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Cuối tuần vừa rồi",
+  "hero": "🎈",
+  "goal": "Cuối ngày bạn có thể: kể lại cuối tuần vừa rồi.",
+  "vocab": [
+    {
+      "id": "d073-v01",
+      "en": "on Saturday",
+      "vi": "vào thứ Bảy",
+      "pron_vi": "ôn xát-tơ-đây",
+      "emoji": "📅"
+    },
+    {
+      "id": "d073-v02",
+      "en": "in the morning",
+      "vi": "vào buổi sáng",
+      "pron_vi": "in đờ mó-ninh",
+      "emoji": "🌅"
+    },
+    {
+      "id": "d073-v03",
+      "en": "in the evening",
+      "vi": "vào buổi tối",
+      "pron_vi": "in đi í-vơ-ninh",
+      "emoji": "🌆"
+    },
+    {
+      "id": "d073-v04",
+      "en": "with my family",
+      "vi": "cùng gia đình",
+      "pron_vi": "guít mai phăm-mờ-li",
+      "emoji": "👨‍👩‍👧"
+    },
+    {
+      "id": "d073-v05",
+      "en": "relax",
+      "vi": "thư giãn",
+      "pron_vi": "ri-láx",
+      "emoji": "😌"
+    },
+    {
+      "id": "d073-v06",
+      "en": "shopping",
+      "vi": "đi mua sắm",
+      "pron_vi": "sóp-pinh",
+      "emoji": "🛍️"
+    },
+    {
+      "id": "d073-v07",
+      "en": "movie",
+      "vi": "bộ phim",
+      "pron_vi": "mu-vi",
+      "emoji": "🎬"
+    },
+    {
+      "id": "d073-v08",
+      "en": "nice weekend",
+      "vi": "cuối tuần vui",
+      "pron_vi": "nai-x uýc-kend",
+      "emoji": "🎉"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d073-p01",
+      "en": "How was your weekend?",
+      "vi": "Cuối tuần của bạn thế nào?",
+      "reply_en": "It was great."
+    },
+    {
+      "id": "d073-p02",
+      "en": "I went shopping with my family.",
+      "vi": "Tôi đã đi mua sắm cùng gia đình.",
+      "reply_en": "Did you buy anything?"
+    },
+    {
+      "id": "d073-p03",
+      "en": "We watched a movie on Saturday.",
+      "vi": "Chúng tôi đã xem phim vào thứ Bảy.",
+      "reply_en": "Which movie?"
+    },
+    {
+      "id": "d073-p04",
+      "en": "I stayed home and relaxed.",
+      "vi": "Tôi ở nhà và thư giãn.",
+      "reply_en": "Sounds nice."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Kể chuyện quá khứ ngắn",
+    "explain_vi": "Mở đầu bằng How was...? Trả lời bằng It was + tính từ, rồi kể 2-3 việc bằng quá khứ đơn.",
+    "examples": [
+      "It was fun. We went out."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d073-v07",
+      "options": [
+        "with my family",
+        "on Saturday",
+        "movie"
+      ],
+      "answer": "movie"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d073-v08",
+      "options": [
+        "nice weekend",
+        "on Saturday",
+        "with my family"
+      ],
+      "answer": "nice weekend"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d073-v06",
+      "options": [
+        "shopping",
+        "on Saturday",
+        "in the evening"
+      ],
+      "answer": "shopping"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d073-v03",
+      "options": [
+        "nice weekend",
+        "in the evening",
+        "with my family"
+      ],
+      "answer": "in the evening"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "movie",
+          "bộ phim"
+        ],
+        [
+          "relax",
+          "thư giãn"
+        ],
+        [
+          "on Saturday",
+          "vào thứ Bảy"
+        ],
+        [
+          "in the morning",
+          "vào buổi sáng"
+        ],
+        [
+          "in the evening",
+          "vào buổi tối"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "vào buổi tối",
+      "options": [
+        "shopping",
+        "in the evening",
+        "with my family"
+      ],
+      "answer": "in the evening"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "vào buổi sáng",
+      "options": [
+        "in the morning",
+        "with my family",
+        "nice weekend"
+      ],
+      "answer": "in the morning"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cuối tuần của bạn thế nào?",
+      "words": [
+        "How",
+        "was",
+        "weekend?",
+        "your"
+      ],
+      "answer": "How was your weekend?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi đã đi mua sắm cùng gia đình.",
+      "words": [
+        "with",
+        "went",
+        "I",
+        "family.",
+        "my",
+        "shopping"
+      ],
+      "answer": "I went shopping with my family."
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng tôi đã xem phim vào thứ Bảy.",
+      "words": [
+        "We",
+        "movie",
+        "a",
+        "Saturday.",
+        "on",
+        "watched"
+      ],
+      "answer": "We watched a movie on Saturday."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi ở nhà và thư giãn.",
+      "words": [
+        "I",
+        "relaxed.",
+        "stayed",
+        "home",
+        "and"
+      ],
+      "answer": "I stayed home and relaxed."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How was your ____?",
+      "options": [
+        "weekend",
+        "movie",
+        "shopping"
+      ],
+      "answer": "weekend"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I went shopping with my ____.",
+      "options": [
+        "shopping",
+        "family",
+        "relax"
+      ],
+      "answer": "family"
+    }
+  ],
+  "review_from": [
+    70,
+    71
+  ],
+  "speaking": {
+    "scenario_vi": "Kể lại cuối tuần vừa rồi",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 73/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Kể lại cuối tuần vừa rồi\nTÌNH HUỐNG: Kể lại cuối tuần vừa rồi. Bạn đóng vai một người bạn tò mò; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How was your weekend?; I went shopping with my family.; We watched a movie on Saturday.; I stayed home and relaxed.; on Saturday; in the morning; in the evening; with my family\nCỤM CŨ CẦN GÀI LẠI: Did you go to work yesterday?; I didn't go out last night.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

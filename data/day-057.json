@@ -1,0 +1,260 @@
+{
+  "day": 57,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Thời tiết",
+  "hero": "⛅",
+  "goal": "Cuối ngày bạn có thể: hỏi và nói về thời tiết hôm nay.",
+  "vocab": [
+    {
+      "id": "d057-v01",
+      "en": "sunny",
+      "vi": "có nắng",
+      "pron_vi": "xăn-ni",
+      "emoji": "☀️"
+    },
+    {
+      "id": "d057-v02",
+      "en": "rainy",
+      "vi": "có mưa",
+      "pron_vi": "rây-ni",
+      "emoji": "🌧️"
+    },
+    {
+      "id": "d057-v03",
+      "en": "cloudy",
+      "vi": "nhiều mây",
+      "pron_vi": "clao-đi",
+      "emoji": "☁️"
+    },
+    {
+      "id": "d057-v04",
+      "en": "windy",
+      "vi": "có gió",
+      "pron_vi": "guin-đi",
+      "emoji": "💨"
+    },
+    {
+      "id": "d057-v05",
+      "en": "hot",
+      "vi": "nóng",
+      "pron_vi": "hót",
+      "emoji": "🥵"
+    },
+    {
+      "id": "d057-v06",
+      "en": "cold",
+      "vi": "lạnh",
+      "pron_vi": "cổuld",
+      "emoji": "🥶"
+    },
+    {
+      "id": "d057-v07",
+      "en": "storm",
+      "vi": "bão, giông",
+      "pron_vi": "xtom",
+      "emoji": "⛈️"
+    },
+    {
+      "id": "d057-v08",
+      "en": "umbrella",
+      "vi": "cái ô",
+      "pron_vi": "ăm-bre-lờ",
+      "emoji": "☂️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d057-p01",
+      "en": "It's sunny today.",
+      "vi": "Hôm nay trời nắng.",
+      "reply_en": "It's beautiful."
+    },
+    {
+      "id": "d057-p02",
+      "en": "What's the weather like?",
+      "vi": "Thời tiết thế nào?",
+      "reply_en": "It's cloudy."
+    },
+    {
+      "id": "d057-p03",
+      "en": "It's raining now.",
+      "vi": "Bây giờ đang mưa.",
+      "reply_en": "Take an umbrella."
+    },
+    {
+      "id": "d057-p04",
+      "en": "It's very hot in summer.",
+      "vi": "Mùa hè rất nóng.",
+      "reply_en": "I know."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Dùng it nói thời tiết",
+    "explain_vi": "Nói thời tiết luôn dùng it: It's sunny. It's raining. Hỏi: What's the weather like? hoặc How's the weather?",
+    "examples": [
+      "It's cold today.",
+      "It's windy."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d057-v06",
+      "options": [
+        "storm",
+        "cloudy",
+        "cold"
+      ],
+      "answer": "cold"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d057-v03",
+      "options": [
+        "windy",
+        "cloudy",
+        "hot"
+      ],
+      "answer": "cloudy"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d057-v08",
+      "options": [
+        "cold",
+        "storm",
+        "umbrella"
+      ],
+      "answer": "umbrella"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d057-v01",
+      "options": [
+        "rainy",
+        "cold",
+        "sunny"
+      ],
+      "answer": "sunny"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "storm",
+          "bão, giông"
+        ],
+        [
+          "umbrella",
+          "cái ô"
+        ],
+        [
+          "cold",
+          "lạnh"
+        ],
+        [
+          "hot",
+          "nóng"
+        ],
+        [
+          "rainy",
+          "có mưa"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "cái ô",
+      "options": [
+        "sunny",
+        "windy",
+        "umbrella"
+      ],
+      "answer": "umbrella"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "có mưa",
+      "options": [
+        "rainy",
+        "cloudy",
+        "windy"
+      ],
+      "answer": "rainy"
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm nay trời nắng.",
+      "words": [
+        "today.",
+        "It's",
+        "sunny"
+      ],
+      "answer": "It's sunny today."
+    },
+    {
+      "type": "arrange",
+      "vi": "Thời tiết thế nào?",
+      "words": [
+        "What's",
+        "weather",
+        "the",
+        "like?"
+      ],
+      "answer": "What's the weather like?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bây giờ đang mưa.",
+      "words": [
+        "now.",
+        "It's",
+        "raining"
+      ],
+      "answer": "It's raining now."
+    },
+    {
+      "type": "arrange",
+      "vi": "Mùa hè rất nóng.",
+      "words": [
+        "very",
+        "hot",
+        "in",
+        "It's",
+        "summer."
+      ],
+      "answer": "It's very hot in summer."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "It's sunny ____.",
+      "options": [
+        "cloudy",
+        "today",
+        "hot"
+      ],
+      "answer": "today"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What's the weather ____?",
+      "options": [
+        "like",
+        "cold",
+        "umbrella"
+      ],
+      "answer": "like"
+    }
+  ],
+  "review_from": [
+    55,
+    56
+  ],
+  "speaking": {
+    "scenario_vi": "Hỏi và nói về thời tiết hôm nay",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 57/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Hỏi và nói về thời tiết hôm nay\nTÌNH HUỐNG: Hỏi và nói về thời tiết hôm nay. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): It's sunny today.; What's the weather like?; It's raining now.; It's very hot in summer.; sunny; rainy; cloudy; windy\nCỤM CŨ CẦN GÀI LẠI: Can I try this on?; Do you have this in a larger size?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "day": 33,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Các bữa ăn trong ngày",
+  "hero": "🍽️",
+  "goal": "Cuối ngày bạn có thể: hỏi và kể về các bữa ăn của mình và gia đình.",
+  "vocab": [
+    {
+      "id": "d033-v01",
+      "en": "breakfast",
+      "vi": "bữa sáng",
+      "pron_vi": "brếch-phờ-xừ",
+      "emoji": "🍳"
+    },
+    {
+      "id": "d033-v02",
+      "en": "lunch",
+      "vi": "bữa trưa",
+      "pron_vi": "lăn-ch",
+      "emoji": "🍱"
+    },
+    {
+      "id": "d033-v03",
+      "en": "dinner",
+      "vi": "bữa tối",
+      "pron_vi": "đin-nơ",
+      "emoji": "🍽️"
+    },
+    {
+      "id": "d033-v04",
+      "en": "snack",
+      "vi": "đồ ăn vặt",
+      "pron_vi": "xnác",
+      "emoji": "🍪"
+    },
+    {
+      "id": "d033-v05",
+      "en": "hungry",
+      "vi": "đói",
+      "pron_vi": "hăng-gri",
+      "emoji": "😋"
+    },
+    {
+      "id": "d033-v06",
+      "en": "full",
+      "vi": "no",
+      "pron_vi": "phul",
+      "emoji": "😌"
+    },
+    {
+      "id": "d033-v07",
+      "en": "cook",
+      "vi": "nấu ăn",
+      "pron_vi": "cúc",
+      "emoji": "👩‍🍳"
+    },
+    {
+      "id": "d033-v08",
+      "en": "eat out",
+      "vi": "ăn ngoài",
+      "pron_vi": "ít aot",
+      "emoji": "🍴"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d033-p01",
+      "en": "What time do you have lunch?",
+      "vi": "Mấy giờ bạn ăn trưa?",
+      "reply_en": "At twelve."
+    },
+    {
+      "id": "d033-p02",
+      "en": "My mother cooks dinner.",
+      "vi": "Mẹ tôi nấu bữa tối.",
+      "reply_en": "She must be a good cook."
+    },
+    {
+      "id": "d033-p03",
+      "en": "Does he eat out often?",
+      "vi": "Anh ấy có hay ăn ngoài không?",
+      "reply_en": "No, he doesn't."
+    },
+    {
+      "id": "d033-p04",
+      "en": "We have dinner together.",
+      "vi": "Chúng tôi ăn tối cùng nhau.",
+      "reply_en": "That's nice."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Does he/she...?",
+    "explain_vi": "Hỏi với he/she/it: Does + chủ ngữ + động từ nguyên mẫu? Trả lời: Yes, he does. / No, she doesn't.",
+    "examples": [
+      "Does she cook?",
+      "Does he work here?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d033-v03",
+      "options": [
+        "breakfast",
+        "dinner",
+        "cook"
+      ],
+      "answer": "dinner"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d033-v05",
+      "options": [
+        "hungry",
+        "dinner",
+        "full"
+      ],
+      "answer": "hungry"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d033-v06",
+      "options": [
+        "dinner",
+        "full",
+        "hungry"
+      ],
+      "answer": "full"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d033-v04",
+      "options": [
+        "eat out",
+        "dinner",
+        "snack"
+      ],
+      "answer": "snack"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "dinner",
+          "bữa tối"
+        ],
+        [
+          "eat out",
+          "ăn ngoài"
+        ],
+        [
+          "hungry",
+          "đói"
+        ],
+        [
+          "snack",
+          "đồ ăn vặt"
+        ],
+        [
+          "lunch",
+          "bữa trưa"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "bữa tối",
+      "options": [
+        "breakfast",
+        "dinner",
+        "snack"
+      ],
+      "answer": "dinner"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "no",
+      "options": [
+        "full",
+        "hungry",
+        "lunch"
+      ],
+      "answer": "full"
+    },
+    {
+      "type": "arrange",
+      "vi": "Mấy giờ bạn ăn trưa?",
+      "words": [
+        "you",
+        "have",
+        "time",
+        "What",
+        "do",
+        "lunch?"
+      ],
+      "answer": "What time do you have lunch?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Mẹ tôi nấu bữa tối.",
+      "words": [
+        "cooks",
+        "mother",
+        "dinner.",
+        "My"
+      ],
+      "answer": "My mother cooks dinner."
+    },
+    {
+      "type": "arrange",
+      "vi": "Anh ấy có hay ăn ngoài không?",
+      "words": [
+        "eat",
+        "often?",
+        "out",
+        "Does",
+        "he"
+      ],
+      "answer": "Does he eat out often?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng tôi ăn tối cùng nhau.",
+      "words": [
+        "dinner",
+        "have",
+        "We",
+        "together."
+      ],
+      "answer": "We have dinner together."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What time do you ____ lunch?",
+      "options": [
+        "snack",
+        "have",
+        "hungry"
+      ],
+      "answer": "have"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "My mother cooks ____.",
+      "options": [
+        "snack",
+        "dinner",
+        "full"
+      ],
+      "answer": "dinner"
+    }
+  ],
+  "review_from": [
+    31,
+    32
+  ],
+  "speaking": {
+    "scenario_vi": "Hỏi và kể về các bữa ăn của mình và gia đình",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 33/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Hỏi và kể về các bữa ăn của mình và gia đình\nTÌNH HUỐNG: Hỏi và kể về các bữa ăn của mình và gia đình. Bạn đóng vai một người bạn tò mò; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What time do you have lunch?; My mother cooks dinner.; Does he eat out often?; We have dinner together.; breakfast; lunch; dinner; snack\nCỤM CŨ CẦN GÀI LẠI: I wash my face every morning.; She combs her hair before work.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "day": 134,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Họp, nhờ báo cáo",
+  "hero": "📋",
+  "goal": "Cuối ngày bạn có thể: tham gia họp và nhờ đồng nghiệp báo cáo.",
+  "vocab": [
+    {
+      "id": "d134-v01",
+      "en": "meeting",
+      "vi": "cuộc họp",
+      "emoji": "📋"
+    },
+    {
+      "id": "d134-v02",
+      "en": "agenda",
+      "vi": "chương trình họp",
+      "emoji": "📋"
+    },
+    {
+      "id": "d134-v03",
+      "en": "update",
+      "vi": "cập nhật",
+      "emoji": "📋"
+    },
+    {
+      "id": "d134-v04",
+      "en": "progress",
+      "vi": "tiến độ",
+      "emoji": "📋"
+    },
+    {
+      "id": "d134-v05",
+      "en": "could you send me",
+      "vi": "bạn gửi cho tôi được không",
+      "emoji": "📋"
+    },
+    {
+      "id": "d134-v06",
+      "en": "by the end of the day",
+      "vi": "trước cuối ngày",
+      "emoji": "📋"
+    },
+    {
+      "id": "d134-v07",
+      "en": "let's get started",
+      "vi": "bắt đầu nhé",
+      "emoji": "📋"
+    },
+    {
+      "id": "d134-v08",
+      "en": "any questions",
+      "vi": "có câu hỏi nào không",
+      "emoji": "📋"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d134-p01",
+      "en": "Let's get started.",
+      "vi": "Chúng ta bắt đầu nhé.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d134-p02",
+      "en": "Could you give us an update on the project?",
+      "vi": "Bạn cập nhật cho chúng tôi về dự án được không?",
+      "reply_en": "Sure."
+    },
+    {
+      "id": "d134-p03",
+      "en": "Could you send me the report by the end of the day?",
+      "vi": "Bạn gửi tôi báo cáo trước cuối ngày được không?",
+      "reply_en": "No problem."
+    },
+    {
+      "id": "d134-p04",
+      "en": "Any questions?",
+      "vi": "Có câu hỏi nào không?",
+      "reply_en": "No, that's clear."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Nhờ vả trong công việc",
+    "explain_vi": "Could you + động từ + thời hạn? Could you send me the file by Friday? Trả lời: Sure, no problem. / I'll do my best.",
+    "examples": [
+      "Could you finish it by Monday?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d134-v08",
+      "options": [
+        "let's get started",
+        "progress",
+        "any questions"
+      ],
+      "answer": "any questions"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d134-v05",
+      "options": [
+        "update",
+        "agenda",
+        "could you send me"
+      ],
+      "answer": "could you send me"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d134-v03",
+      "options": [
+        "meeting",
+        "by the end of the day",
+        "update"
+      ],
+      "answer": "update"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d134-v04",
+      "options": [
+        "by the end of the day",
+        "update",
+        "progress"
+      ],
+      "answer": "progress"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "any questions",
+          "có câu hỏi nào không"
+        ],
+        [
+          "update",
+          "cập nhật"
+        ],
+        [
+          "progress",
+          "tiến độ"
+        ],
+        [
+          "let's get started",
+          "bắt đầu nhé"
+        ],
+        [
+          "could you send me",
+          "bạn gửi cho tôi được không"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tiến độ",
+      "options": [
+        "any questions",
+        "progress",
+        "meeting"
+      ],
+      "answer": "progress"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "trước cuối ngày",
+      "options": [
+        "meeting",
+        "update",
+        "by the end of the day"
+      ],
+      "answer": "by the end of the day"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng ta bắt đầu nhé.",
+      "words": [
+        "get",
+        "Let's",
+        "started."
+      ],
+      "answer": "Let's get started."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn cập nhật cho chúng tôi về dự án được không?",
+      "words": [
+        "the",
+        "you",
+        "project?",
+        "Could",
+        "us",
+        "on",
+        "give",
+        "update",
+        "an"
+      ],
+      "answer": "Could you give us an update on the project?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn gửi tôi báo cáo trước cuối ngày được không?",
+      "words": [
+        "end",
+        "the",
+        "Could",
+        "by",
+        "day?",
+        "send",
+        "the",
+        "the",
+        "you",
+        "report",
+        "me",
+        "of"
+      ],
+      "answer": "Could you send me the report by the end of the day?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Có câu hỏi nào không?",
+      "words": [
+        "questions?",
+        "Any"
+      ],
+      "answer": "Any questions?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Let's ____ started.",
+      "options": [
+        "agenda",
+        "progress",
+        "get"
+      ],
+      "answer": "get"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Could you give us an update on the ____?",
+      "options": [
+        "agenda",
+        "project",
+        "update"
+      ],
+      "answer": "project"
+    }
+  ],
+  "review_from": [
+    131,
+    133
+  ],
+  "speaking": {
+    "scenario_vi": "Tham gia họp và nhờ đồng nghiệp báo cáo",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 134/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Tham gia họp và nhờ đồng nghiệp báo cáo\nTÌNH HUỐNG: Tham gia họp và nhờ đồng nghiệp báo cáo. Bạn đóng vai đồng nghiệp trong cuộc họp; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Let's get started.; Could you give us an update on the project?; Could you send me the report by the end of the day?; Any questions?; meeting; agenda; update; progress\nCỤM CŨ CẦN GÀI LẠI: I get along well with my colleagues.; I have a deadline on Friday.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "day": 69,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Quá khứ bất quy tắc 1",
+  "hero": "🔀",
+  "goal": "Cuối ngày bạn có thể: kể việc đã làm bằng động từ bất quy tắc nhóm 1.",
+  "vocab": [
+    {
+      "id": "d069-v01",
+      "en": "go, went",
+      "vi": "đi → đã đi",
+      "pron_vi": "gô, guen-t",
+      "emoji": "🚶"
+    },
+    {
+      "id": "d069-v02",
+      "en": "eat, ate",
+      "vi": "ăn → đã ăn",
+      "pron_vi": "ít, ết",
+      "emoji": "🍽️"
+    },
+    {
+      "id": "d069-v03",
+      "en": "see, saw",
+      "vi": "thấy → đã thấy",
+      "pron_vi": "xi, xô",
+      "emoji": "👀"
+    },
+    {
+      "id": "d069-v04",
+      "en": "have, had",
+      "vi": "có → đã có",
+      "pron_vi": "hav, hát",
+      "emoji": "✋"
+    },
+    {
+      "id": "d069-v05",
+      "en": "buy, bought",
+      "vi": "mua → đã mua",
+      "pron_vi": "bai, bốt",
+      "emoji": "🛒"
+    },
+    {
+      "id": "d069-v06",
+      "en": "make, made",
+      "vi": "làm ra → đã làm",
+      "pron_vi": "mêik, mêi-đ",
+      "emoji": "🛠️"
+    },
+    {
+      "id": "d069-v07",
+      "en": "come, came",
+      "vi": "đến → đã đến",
+      "pron_vi": "căm, kêim",
+      "emoji": "🚪"
+    },
+    {
+      "id": "d069-v08",
+      "en": "get, got",
+      "vi": "lấy → đã lấy",
+      "pron_vi": "get, gót",
+      "emoji": "📥"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d069-p01",
+      "en": "I went to the market yesterday.",
+      "vi": "Hôm qua tôi đã đi chợ.",
+      "reply_en": "What did you buy?"
+    },
+    {
+      "id": "d069-p02",
+      "en": "We ate rice and fish.",
+      "vi": "Chúng tôi đã ăn cơm và cá.",
+      "reply_en": "Sounds good."
+    },
+    {
+      "id": "d069-p03",
+      "en": "She bought a new dress.",
+      "vi": "Cô ấy đã mua một cái váy mới.",
+      "reply_en": "Nice!"
+    },
+    {
+      "id": "d069-p04",
+      "en": "I saw my friend last week.",
+      "vi": "Tuần trước tôi đã gặp bạn.",
+      "reply_en": "How is he?"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Động từ bất quy tắc",
+    "explain_vi": "Một số động từ có dạng quá khứ riêng, phải học thuộc: go thành went, eat thành ate, buy thành bought. Hãy ghi âm và nói to mỗi ngày.",
+    "examples": [
+      "I went home.",
+      "We ate lunch."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d069-v05",
+      "options": [
+        "buy, bought",
+        "come, came",
+        "eat, ate"
+      ],
+      "answer": "buy, bought"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d069-v06",
+      "options": [
+        "see, saw",
+        "buy, bought",
+        "make, made"
+      ],
+      "answer": "make, made"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d069-v04",
+      "options": [
+        "buy, bought",
+        "eat, ate",
+        "have, had"
+      ],
+      "answer": "have, had"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d069-v01",
+      "options": [
+        "buy, bought",
+        "see, saw",
+        "go, went"
+      ],
+      "answer": "go, went"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "buy, bought",
+          "mua → đã mua"
+        ],
+        [
+          "eat, ate",
+          "ăn → đã ăn"
+        ],
+        [
+          "get, got",
+          "lấy → đã lấy"
+        ],
+        [
+          "have, had",
+          "có → đã có"
+        ],
+        [
+          "make, made",
+          "làm ra → đã làm"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "làm ra → đã làm",
+      "options": [
+        "get, got",
+        "buy, bought",
+        "make, made"
+      ],
+      "answer": "make, made"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đi → đã đi",
+      "options": [
+        "come, came",
+        "make, made",
+        "go, went"
+      ],
+      "answer": "go, went"
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm qua tôi đã đi chợ.",
+      "words": [
+        "to",
+        "yesterday.",
+        "I",
+        "went",
+        "market",
+        "the"
+      ],
+      "answer": "I went to the market yesterday."
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng tôi đã ăn cơm và cá.",
+      "words": [
+        "rice",
+        "and",
+        "ate",
+        "fish.",
+        "We"
+      ],
+      "answer": "We ate rice and fish."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cô ấy đã mua một cái váy mới.",
+      "words": [
+        "bought",
+        "She",
+        "a",
+        "dress.",
+        "new"
+      ],
+      "answer": "She bought a new dress."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tuần trước tôi đã gặp bạn.",
+      "words": [
+        "friend",
+        "last",
+        "I",
+        "saw",
+        "my",
+        "week."
+      ],
+      "answer": "I saw my friend last week."
+    }
+  ],
+  "review_from": [
+    67,
+    68
+  ],
+  "speaking": {
+    "scenario_vi": "Kể việc đã làm bằng động từ bất quy tắc nhóm 1",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 69/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Kể việc đã làm bằng động từ bất quy tắc nhóm 1\nTÌNH HUỐNG: Kể việc đã làm bằng động từ bất quy tắc nhóm 1. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I went to the market yesterday.; We ate rice and fish.; She bought a new dress.; I saw my friend last week.; go, went; eat, ate; see, saw; have, had\nCỤM CŨ CẦN GÀI LẠI: I cooked dinner last night.; We visited my grandmother.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

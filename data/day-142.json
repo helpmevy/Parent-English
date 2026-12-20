@@ -1,0 +1,260 @@
+{
+  "day": 142,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Giải thích vấn đề, tìm giải pháp",
+  "hero": "🧠",
+  "goal": "Cuối ngày bạn có thể: nêu vấn đề và cùng tìm giải pháp.",
+  "vocab": [
+    {
+      "id": "d142-v01",
+      "en": "the problem is",
+      "vi": "vấn đề là",
+      "emoji": "🧠"
+    },
+    {
+      "id": "d142-v02",
+      "en": "the reason",
+      "vi": "lý do",
+      "emoji": "🧠"
+    },
+    {
+      "id": "d142-v03",
+      "en": "solution",
+      "vi": "giải pháp",
+      "emoji": "🧠"
+    },
+    {
+      "id": "d142-v04",
+      "en": "option",
+      "vi": "lựa chọn",
+      "emoji": "🧠"
+    },
+    {
+      "id": "d142-v05",
+      "en": "as a result",
+      "vi": "kết quả là",
+      "emoji": "🧠"
+    },
+    {
+      "id": "d142-v06",
+      "en": "what should we do",
+      "vi": "chúng ta nên làm gì",
+      "emoji": "🧠"
+    },
+    {
+      "id": "d142-v07",
+      "en": "one way is to",
+      "vi": "một cách là",
+      "emoji": "🧠"
+    },
+    {
+      "id": "d142-v08",
+      "en": "let's try",
+      "vi": "mình thử nhé",
+      "emoji": "🧠"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d142-p01",
+      "en": "The problem is that we don't have enough time.",
+      "vi": "Vấn đề là chúng ta không đủ thời gian.",
+      "reply_en": "I see."
+    },
+    {
+      "id": "d142-p02",
+      "en": "What should we do?",
+      "vi": "Chúng ta nên làm gì?",
+      "reply_en": "One option is to ask for help."
+    },
+    {
+      "id": "d142-p03",
+      "en": "One solution is to start earlier.",
+      "vi": "Một giải pháp là bắt đầu sớm hơn.",
+      "reply_en": "Good idea."
+    },
+    {
+      "id": "d142-p04",
+      "en": "Let's try that and see.",
+      "vi": "Mình thử cách đó xem.",
+      "reply_en": "OK."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Nêu vấn đề và giải pháp",
+    "explain_vi": "The problem is that + mệnh đề. One solution is to + V. Dùng As a result để nói kết quả. Giúp nói gọn, rõ khi họp hoặc bàn việc.",
+    "examples": [
+      "One option is to wait."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d142-v04",
+      "options": [
+        "the reason",
+        "option",
+        "the problem is"
+      ],
+      "answer": "option"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d142-v02",
+      "options": [
+        "the problem is",
+        "as a result",
+        "the reason"
+      ],
+      "answer": "the reason"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d142-v03",
+      "options": [
+        "solution",
+        "option",
+        "the reason"
+      ],
+      "answer": "solution"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d142-v06",
+      "options": [
+        "what should we do",
+        "one way is to",
+        "the reason"
+      ],
+      "answer": "what should we do"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "option",
+          "lựa chọn"
+        ],
+        [
+          "what should we do",
+          "chúng ta nên làm gì"
+        ],
+        [
+          "as a result",
+          "kết quả là"
+        ],
+        [
+          "solution",
+          "giải pháp"
+        ],
+        [
+          "the reason",
+          "lý do"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "kết quả là",
+      "options": [
+        "what should we do",
+        "as a result",
+        "option"
+      ],
+      "answer": "as a result"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chúng ta nên làm gì",
+      "options": [
+        "as a result",
+        "solution",
+        "what should we do"
+      ],
+      "answer": "what should we do"
+    },
+    {
+      "type": "arrange",
+      "vi": "Vấn đề là chúng ta không đủ thời gian.",
+      "words": [
+        "problem",
+        "enough",
+        "don't",
+        "The",
+        "that",
+        "time.",
+        "we",
+        "is",
+        "have"
+      ],
+      "answer": "The problem is that we don't have enough time."
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng ta nên làm gì?",
+      "words": [
+        "What",
+        "do?",
+        "should",
+        "we"
+      ],
+      "answer": "What should we do?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Một giải pháp là bắt đầu sớm hơn.",
+      "words": [
+        "solution",
+        "start",
+        "is",
+        "earlier.",
+        "One",
+        "to"
+      ],
+      "answer": "One solution is to start earlier."
+    },
+    {
+      "type": "arrange",
+      "vi": "Mình thử cách đó xem.",
+      "words": [
+        "try",
+        "see.",
+        "Let's",
+        "that",
+        "and"
+      ],
+      "answer": "Let's try that and see."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "The problem is ____ we don't have enough time.",
+      "options": [
+        "that",
+        "option",
+        "solution"
+      ],
+      "answer": "that"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What ____ we do?",
+      "options": [
+        "should",
+        "option",
+        "solution"
+      ],
+      "answer": "should"
+    }
+  ],
+  "review_from": [
+    140,
+    141
+  ],
+  "speaking": {
+    "scenario_vi": "Nêu vấn đề và cùng tìm giải pháp",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 142/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nêu vấn đề và cùng tìm giải pháp\nTÌNH HUỐNG: Nêu vấn đề và cùng tìm giải pháp. Bạn đóng vai đồng nghiệp; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): The problem is that we don't have enough time.; What should we do?; One solution is to start earlier.; Let's try that and see.; the problem is; the reason; solution; option\nCỤM CŨ CẦN GÀI LẠI: Why don't we have dinner outside?; How about going to the cinema?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

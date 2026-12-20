@@ -1,0 +1,259 @@
+{
+  "day": 107,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Lên kế hoạch cuối tuần, kỳ nghỉ",
+  "hero": "🗓️",
+  "goal": "Cuối ngày bạn có thể: cùng bạn lên kế hoạch cuối tuần hoặc kỳ nghỉ.",
+  "vocab": [
+    {
+      "id": "d107-v01",
+      "en": "plan",
+      "vi": "lên kế hoạch",
+      "emoji": "📌"
+    },
+    {
+      "id": "d107-v02",
+      "en": "decide",
+      "vi": "quyết định",
+      "emoji": "✅"
+    },
+    {
+      "id": "d107-v03",
+      "en": "choose",
+      "vi": "chọn",
+      "emoji": "👆"
+    },
+    {
+      "id": "d107-v04",
+      "en": "budget",
+      "vi": "ngân sách",
+      "emoji": "💰"
+    },
+    {
+      "id": "d107-v05",
+      "en": "book",
+      "vi": "đặt chỗ",
+      "emoji": "📅"
+    },
+    {
+      "id": "d107-v06",
+      "en": "leave",
+      "vi": "khởi hành",
+      "emoji": "🚗"
+    },
+    {
+      "id": "d107-v07",
+      "en": "return",
+      "vi": "trở về",
+      "emoji": "↩️"
+    },
+    {
+      "id": "d107-v08",
+      "en": "together",
+      "vi": "cùng nhau",
+      "emoji": "🤝"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d107-p01",
+      "en": "What shall we do this weekend?",
+      "vi": "Cuối tuần này chúng ta làm gì?",
+      "reply_en": "Let's go to the beach."
+    },
+    {
+      "id": "d107-p02",
+      "en": "How long are we going to stay?",
+      "vi": "Chúng ta sẽ ở bao lâu?",
+      "reply_en": "Three days."
+    },
+    {
+      "id": "d107-p03",
+      "en": "We should book the hotel soon.",
+      "vi": "Chúng ta nên đặt khách sạn sớm.",
+      "reply_en": "Good idea."
+    },
+    {
+      "id": "d107-p04",
+      "en": "Let's leave at seven.",
+      "vi": "Mình khởi hành lúc bảy giờ nhé.",
+      "reply_en": "OK."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Cùng bàn kế hoạch",
+    "explain_vi": "Let's + động từ, Shall we...?, We should..., How about...? giúp đề xuất và quyết định cùng nhau.",
+    "examples": [
+      "How about Saturday?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d107-v07",
+      "options": [
+        "return",
+        "leave",
+        "together"
+      ],
+      "answer": "return"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d107-v03",
+      "options": [
+        "choose",
+        "budget",
+        "leave"
+      ],
+      "answer": "choose"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d107-v01",
+      "options": [
+        "decide",
+        "book",
+        "plan"
+      ],
+      "answer": "plan"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d107-v02",
+      "options": [
+        "decide",
+        "together",
+        "book"
+      ],
+      "answer": "decide"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "together",
+          "cùng nhau"
+        ],
+        [
+          "choose",
+          "chọn"
+        ],
+        [
+          "budget",
+          "ngân sách"
+        ],
+        [
+          "plan",
+          "lên kế hoạch"
+        ],
+        [
+          "return",
+          "trở về"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đặt chỗ",
+      "options": [
+        "budget",
+        "choose",
+        "book"
+      ],
+      "answer": "book"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ngân sách",
+      "options": [
+        "return",
+        "leave",
+        "budget"
+      ],
+      "answer": "budget"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cuối tuần này chúng ta làm gì?",
+      "words": [
+        "this",
+        "shall",
+        "do",
+        "we",
+        "weekend?",
+        "What"
+      ],
+      "answer": "What shall we do this weekend?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng ta sẽ ở bao lâu?",
+      "words": [
+        "long",
+        "to",
+        "we",
+        "stay?",
+        "How",
+        "are",
+        "going"
+      ],
+      "answer": "How long are we going to stay?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng ta nên đặt khách sạn sớm.",
+      "words": [
+        "the",
+        "hotel",
+        "book",
+        "should",
+        "soon.",
+        "We"
+      ],
+      "answer": "We should book the hotel soon."
+    },
+    {
+      "type": "arrange",
+      "vi": "Mình khởi hành lúc bảy giờ nhé.",
+      "words": [
+        "Let's",
+        "seven.",
+        "at",
+        "leave"
+      ],
+      "answer": "Let's leave at seven."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What shall we do this ____?",
+      "options": [
+        "weekend",
+        "return",
+        "choose"
+      ],
+      "answer": "weekend"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How ____ are we going to stay?",
+      "options": [
+        "leave",
+        "choose",
+        "long"
+      ],
+      "answer": "long"
+    }
+  ],
+  "review_from": [
+    105,
+    106
+  ],
+  "speaking": {
+    "scenario_vi": "Cùng bạn lên kế hoạch cuối tuần hoặc kỳ nghỉ",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 107/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Cùng bạn lên kế hoạch cuối tuần hoặc kỳ nghỉ\nTÌNH HUỐNG: Cùng bạn lên kế hoạch cuối tuần hoặc kỳ nghỉ. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What shall we do this weekend?; How long are we going to stay?; We should book the hotel soon.; Let's leave at seven.; plan; decide; choose; budget\nCỤM CŨ CẦN GÀI LẠI: I'd love to, but I'm busy.; Unfortunately, I can't come.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

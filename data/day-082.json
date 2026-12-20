@@ -1,0 +1,269 @@
+{
+  "day": 82,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Hiệu thuốc (should)",
+  "hero": "💊",
+  "goal": "Cuối ngày bạn có thể: mua thuốc và hỏi cách dùng.",
+  "vocab": [
+    {
+      "id": "d082-v01",
+      "en": "pharmacy",
+      "vi": "hiệu thuốc",
+      "pron_vi": "pha-ma-xi",
+      "emoji": "💊"
+    },
+    {
+      "id": "d082-v02",
+      "en": "pill",
+      "vi": "viên thuốc",
+      "pron_vi": "pil",
+      "emoji": "💊"
+    },
+    {
+      "id": "d082-v03",
+      "en": "cough syrup",
+      "vi": "siro ho",
+      "pron_vi": "cóf xi-rờp",
+      "emoji": "🧴"
+    },
+    {
+      "id": "d082-v04",
+      "en": "painkiller",
+      "vi": "thuốc giảm đau",
+      "pron_vi": "pêin-ki-lơ",
+      "emoji": "💊"
+    },
+    {
+      "id": "d082-v05",
+      "en": "twice a day",
+      "vi": "hai lần một ngày",
+      "pron_vi": "tuai-x ờ đây",
+      "emoji": "2️⃣"
+    },
+    {
+      "id": "d082-v06",
+      "en": "after meals",
+      "vi": "sau bữa ăn",
+      "pron_vi": "áp-tơ mi-ồz",
+      "emoji": "🍽️"
+    },
+    {
+      "id": "d082-v07",
+      "en": "drink water",
+      "vi": "uống nhiều nước",
+      "pron_vi": "đrinh-k guo-tơ",
+      "emoji": "💧"
+    },
+    {
+      "id": "d082-v08",
+      "en": "should",
+      "vi": "nên",
+      "pron_vi": "sút",
+      "emoji": "👍"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d082-p01",
+      "en": "Do you have something for a cough?",
+      "vi": "Bạn có thuốc ho không?",
+      "reply_en": "Yes, try this syrup."
+    },
+    {
+      "id": "d082-p02",
+      "en": "How often should I take it?",
+      "vi": "Tôi nên uống bao lâu một lần?",
+      "reply_en": "Twice a day."
+    },
+    {
+      "id": "d082-p03",
+      "en": "Should I take it after meals?",
+      "vi": "Tôi nên uống sau bữa ăn không?",
+      "reply_en": "Yes, you should."
+    },
+    {
+      "id": "d082-p04",
+      "en": "You should drink more water.",
+      "vi": "Bạn nên uống nhiều nước hơn.",
+      "reply_en": "OK, thank you."
+    }
+  ],
+  "grammar_tip": {
+    "title": "should / shouldn't",
+    "explain_vi": "should + động từ = nên. shouldn't = không nên. Dùng để khuyên: You should rest. You shouldn't smoke.",
+    "examples": [
+      "You should sleep more.",
+      "You shouldn't eat late."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d082-v07",
+      "options": [
+        "drink water",
+        "after meals",
+        "twice a day"
+      ],
+      "answer": "drink water"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d082-v01",
+      "options": [
+        "pharmacy",
+        "twice a day",
+        "drink water"
+      ],
+      "answer": "pharmacy"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d082-v08",
+      "options": [
+        "painkiller",
+        "pharmacy",
+        "should"
+      ],
+      "answer": "should"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d082-v06",
+      "options": [
+        "should",
+        "pharmacy",
+        "after meals"
+      ],
+      "answer": "after meals"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "pharmacy",
+          "hiệu thuốc"
+        ],
+        [
+          "after meals",
+          "sau bữa ăn"
+        ],
+        [
+          "pill",
+          "viên thuốc"
+        ],
+        [
+          "should",
+          "nên"
+        ],
+        [
+          "cough syrup",
+          "siro ho"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "sau bữa ăn",
+      "options": [
+        "pill",
+        "after meals",
+        "painkiller"
+      ],
+      "answer": "after meals"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "viên thuốc",
+      "options": [
+        "painkiller",
+        "pill",
+        "pharmacy"
+      ],
+      "answer": "pill"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn có thuốc ho không?",
+      "words": [
+        "something",
+        "for",
+        "have",
+        "Do",
+        "cough?",
+        "a",
+        "you"
+      ],
+      "answer": "Do you have something for a cough?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi nên uống bao lâu một lần?",
+      "words": [
+        "it?",
+        "should",
+        "How",
+        "take",
+        "often",
+        "I"
+      ],
+      "answer": "How often should I take it?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi nên uống sau bữa ăn không?",
+      "words": [
+        "take",
+        "it",
+        "I",
+        "meals?",
+        "after",
+        "Should"
+      ],
+      "answer": "Should I take it after meals?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn nên uống nhiều nước hơn.",
+      "words": [
+        "more",
+        "drink",
+        "You",
+        "should",
+        "water."
+      ],
+      "answer": "You should drink more water."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Do you ____ something for a cough?",
+      "options": [
+        "pharmacy",
+        "painkiller",
+        "have"
+      ],
+      "answer": "have"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How often should I ____ it?",
+      "options": [
+        "should",
+        "painkiller",
+        "take"
+      ],
+      "answer": "take"
+    }
+  ],
+  "review_from": [
+    80,
+    81
+  ],
+  "speaking": {
+    "scenario_vi": "Mua thuốc và hỏi cách dùng",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 82/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Mua thuốc và hỏi cách dùng\nTÌNH HUỐNG: Mua thuốc và hỏi cách dùng. Bạn đóng vai dược sĩ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Do you have something for a cough?; How often should I take it?; Should I take it after meals?; You should drink more water.; pharmacy; pill; cough syrup; painkiller\nCỤM CŨ CẦN GÀI LẠI: I'd like to see a doctor.; How long have you been sick?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

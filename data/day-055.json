@@ -1,0 +1,265 @@
+{
+  "day": 55,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Quần áo",
+  "hero": "👕",
+  "goal": "Cuối ngày bạn có thể: nói về quần áo mình đang mặc và món mình thích.",
+  "vocab": [
+    {
+      "id": "d055-v01",
+      "en": "shirt",
+      "vi": "áo sơ mi",
+      "pron_vi": "sớt",
+      "emoji": "👔"
+    },
+    {
+      "id": "d055-v02",
+      "en": "pants",
+      "vi": "quần dài",
+      "pron_vi": "pan-x",
+      "emoji": "👖"
+    },
+    {
+      "id": "d055-v03",
+      "en": "dress",
+      "vi": "váy liền",
+      "pron_vi": "đrét-x",
+      "emoji": "👗"
+    },
+    {
+      "id": "d055-v04",
+      "en": "skirt",
+      "vi": "chân váy",
+      "pron_vi": "xcớt",
+      "emoji": "👚"
+    },
+    {
+      "id": "d055-v05",
+      "en": "jacket",
+      "vi": "áo khoác",
+      "pron_vi": "giá-kịt",
+      "emoji": "🧥"
+    },
+    {
+      "id": "d055-v06",
+      "en": "shoes",
+      "vi": "giày",
+      "pron_vi": "xúz",
+      "emoji": "👟"
+    },
+    {
+      "id": "d055-v07",
+      "en": "socks",
+      "vi": "tất",
+      "pron_vi": "xóc-x",
+      "emoji": "🧦"
+    },
+    {
+      "id": "d055-v08",
+      "en": "hat",
+      "vi": "mũ",
+      "pron_vi": "hát",
+      "emoji": "🧢"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d055-p01",
+      "en": "I'm wearing a blue shirt.",
+      "vi": "Tôi đang mặc áo sơ mi xanh.",
+      "reply_en": "It looks nice."
+    },
+    {
+      "id": "d055-p02",
+      "en": "She wears a dress to work.",
+      "vi": "Cô ấy mặc váy đi làm.",
+      "reply_en": "Pretty!"
+    },
+    {
+      "id": "d055-p03",
+      "en": "Do you like this jacket?",
+      "vi": "Bạn thích áo khoác này không?",
+      "reply_en": "Yes, it's great."
+    },
+    {
+      "id": "d055-p04",
+      "en": "These shoes are comfortable.",
+      "vi": "Đôi giày này thoải mái.",
+      "reply_en": "Where did you buy them?"
+    }
+  ],
+  "grammar_tip": {
+    "title": "pants và shoes luôn số nhiều",
+    "explain_vi": "Pants, shoes, socks, glasses thường ở dạng số nhiều: These pants are new. Muốn nói một cái: a pair of pants.",
+    "examples": [
+      "a pair of shoes",
+      "These pants are big."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d055-v03",
+      "options": [
+        "pants",
+        "hat",
+        "dress"
+      ],
+      "answer": "dress"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d055-v07",
+      "options": [
+        "socks",
+        "jacket",
+        "dress"
+      ],
+      "answer": "socks"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d055-v08",
+      "options": [
+        "skirt",
+        "hat",
+        "shoes"
+      ],
+      "answer": "hat"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d055-v04",
+      "options": [
+        "shoes",
+        "skirt",
+        "dress"
+      ],
+      "answer": "skirt"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "shirt",
+          "áo sơ mi"
+        ],
+        [
+          "pants",
+          "quần dài"
+        ],
+        [
+          "shoes",
+          "giày"
+        ],
+        [
+          "hat",
+          "mũ"
+        ],
+        [
+          "jacket",
+          "áo khoác"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "áo khoác",
+      "options": [
+        "jacket",
+        "hat",
+        "pants"
+      ],
+      "answer": "jacket"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chân váy",
+      "options": [
+        "skirt",
+        "jacket",
+        "shirt"
+      ],
+      "answer": "skirt"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi đang mặc áo sơ mi xanh.",
+      "words": [
+        "shirt.",
+        "a",
+        "blue",
+        "I'm",
+        "wearing"
+      ],
+      "answer": "I'm wearing a blue shirt."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cô ấy mặc váy đi làm.",
+      "words": [
+        "to",
+        "dress",
+        "wears",
+        "work.",
+        "a",
+        "She"
+      ],
+      "answer": "She wears a dress to work."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn thích áo khoác này không?",
+      "words": [
+        "jacket?",
+        "this",
+        "like",
+        "you",
+        "Do"
+      ],
+      "answer": "Do you like this jacket?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đôi giày này thoải mái.",
+      "words": [
+        "comfortable.",
+        "shoes",
+        "These",
+        "are"
+      ],
+      "answer": "These shoes are comfortable."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'm wearing a ____ shirt.",
+      "options": [
+        "socks",
+        "blue",
+        "shoes"
+      ],
+      "answer": "blue"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "She wears a dress to ____.",
+      "options": [
+        "pants",
+        "socks",
+        "work"
+      ],
+      "answer": "work"
+    }
+  ],
+  "review_from": [
+    52,
+    53
+  ],
+  "speaking": {
+    "scenario_vi": "Nói về quần áo mình đang mặc và món mình thích",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 55/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nói về quần áo mình đang mặc và món mình thích\nTÌNH HUỐNG: Nói về quần áo mình đang mặc và món mình thích. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'm wearing a blue shirt.; She wears a dress to work.; Do you like this jacket?; These shoes are comfortable.; shirt; pants; dress; skirt\nCỤM CŨ CẦN GÀI LẠI: I'm allergic to seafood.; I'm on a diet.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

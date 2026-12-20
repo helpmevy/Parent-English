@@ -1,0 +1,300 @@
+{
+  "day": 66,
+  "month": 3,
+  "type": "review",
+  "level": "A2",
+  "title": "Ôn tập ngày 61-65",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d061-v01",
+      "en": "right now",
+      "vi": "ngay bây giờ",
+      "pron_vi": "rai-t nao",
+      "emoji": "⏱️"
+    },
+    {
+      "id": "d061-v02",
+      "en": "at the moment",
+      "vi": "vào lúc này",
+      "pron_vi": "át đờ mô-mần",
+      "emoji": "⏳"
+    },
+    {
+      "id": "d062-v01",
+      "en": "call",
+      "vi": "gọi điện",
+      "pron_vi": "côl",
+      "emoji": "📞"
+    },
+    {
+      "id": "d062-v02",
+      "en": "text",
+      "vi": "nhắn tin",
+      "pron_vi": "tếch-x",
+      "emoji": "💬"
+    },
+    {
+      "id": "d063-v01",
+      "en": "video call",
+      "vi": "cuộc gọi video",
+      "pron_vi": "vi-đi-ô côl",
+      "emoji": "🎥"
+    },
+    {
+      "id": "d063-v02",
+      "en": "screen",
+      "vi": "màn hình",
+      "pron_vi": "xcrin",
+      "emoji": "📱"
+    },
+    {
+      "id": "d064-v01",
+      "en": "usually",
+      "vi": "thường",
+      "pron_vi": "iu-gi-ờ-li",
+      "emoji": "🔁"
+    },
+    {
+      "id": "d064-v02",
+      "en": "now",
+      "vi": "bây giờ",
+      "pron_vi": "nao",
+      "emoji": "⏱️"
+    },
+    {
+      "id": "d065-v01",
+      "en": "in the photo",
+      "vi": "trong ảnh",
+      "pron_vi": "in đờ phô-tô",
+      "emoji": "🖼️"
+    },
+    {
+      "id": "d065-v02",
+      "en": "on the left",
+      "vi": "bên trái",
+      "pron_vi": "ôn đờ lépht",
+      "emoji": "⬅️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d061-p01",
+      "en": "What are you doing?",
+      "vi": "Bạn đang làm gì vậy?",
+      "reply_en": "I'm cooking dinner."
+    },
+    {
+      "id": "d062-p01",
+      "en": "Hello, this is Linh.",
+      "vi": "A lô, tôi là Linh đây.",
+      "reply_en": "Hi, Linh."
+    },
+    {
+      "id": "d063-p01",
+      "en": "Can you hear me?",
+      "vi": "Bạn nghe thấy tôi không?",
+      "reply_en": "Yes, I can."
+    },
+    {
+      "id": "d064-p01",
+      "en": "I usually walk, but today I'm taking a taxi.",
+      "vi": "Tôi thường đi bộ, nhưng hôm nay tôi đi taxi.",
+      "reply_en": "Why?"
+    },
+    {
+      "id": "d065-p01",
+      "en": "There is a boy in the photo.",
+      "vi": "Trong ảnh có một cậu bé.",
+      "reply_en": "Who is he?"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d062-v01",
+      "options": [
+        "video call",
+        "usually",
+        "call"
+      ],
+      "answer": "call"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d064-v01",
+      "options": [
+        "call",
+        "usually",
+        "screen"
+      ],
+      "answer": "usually"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d065-v01",
+      "options": [
+        "now",
+        "video call",
+        "in the photo"
+      ],
+      "answer": "in the photo"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d064-v02",
+      "options": [
+        "now",
+        "text",
+        "right now"
+      ],
+      "answer": "now"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "video call",
+          "cuộc gọi video"
+        ],
+        [
+          "on the left",
+          "bên trái"
+        ],
+        [
+          "call",
+          "gọi điện"
+        ],
+        [
+          "usually",
+          "thường"
+        ],
+        [
+          "screen",
+          "màn hình"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "gọi điện",
+      "options": [
+        "now",
+        "screen",
+        "call"
+      ],
+      "answer": "call"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ngay bây giờ",
+      "options": [
+        "right now",
+        "in the photo",
+        "text"
+      ],
+      "answer": "right now"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn đang làm gì vậy?",
+      "words": [
+        "What",
+        "doing?",
+        "are",
+        "you"
+      ],
+      "answer": "What are you doing?"
+    },
+    {
+      "type": "arrange",
+      "vi": "A lô, tôi là Linh đây.",
+      "words": [
+        "this",
+        "is",
+        "Linh.",
+        "Hello,"
+      ],
+      "answer": "Hello, this is Linh."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn nghe thấy tôi không?",
+      "words": [
+        "you",
+        "Can",
+        "hear",
+        "me?"
+      ],
+      "answer": "Can you hear me?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thường đi bộ, nhưng hôm nay tôi đi taxi.",
+      "words": [
+        "I",
+        "taking",
+        "taxi.",
+        "today",
+        "I'm",
+        "walk,",
+        "a",
+        "but",
+        "usually"
+      ],
+      "answer": "I usually walk, but today I'm taking a taxi."
+    },
+    {
+      "type": "arrange",
+      "vi": "Trong ảnh có một cậu bé.",
+      "words": [
+        "is",
+        "boy",
+        "photo.",
+        "a",
+        "in",
+        "the",
+        "There"
+      ],
+      "answer": "There is a boy in the photo."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What ____ you doing?",
+      "options": [
+        "call",
+        "are",
+        "usually"
+      ],
+      "answer": "are"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Hello, ____ is Linh.",
+      "options": [
+        "text",
+        "usually",
+        "this"
+      ],
+      "answer": "this"
+    }
+  ],
+  "review_from": [
+    61,
+    62,
+    63,
+    64,
+    65
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Bạn đang làm gì (hiện tại tiếp diễn); Gọi điện, nhắn tin; Video call với người thân; Hiện tại đơn vs tiếp diễn; Mô tả ảnh gia đình",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 66/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Bạn đang làm gì (hiện tại tiếp diễn); Gọi điện, nhắn tin; Video call với người thân; Hiện tại đơn vs tiếp diễn; Mô tả ảnh gia đình. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What are you doing?; Hello, this is Linh.; Can you hear me?; I usually walk, but today I'm taking a taxi.; There is a boy in the photo.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Bạn đang làm gì (hiện tại tiếp diễn), Gọi điện, nhắn tin, Video call với người thân, Hiện tại đơn vs tiếp diễn, Mô tả ảnh gia đình\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "day": 158,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Chen lời lịch sự",
+  "hero": "✋",
+  "goal": "Cuối ngày bạn có thể: ngắt lời lịch sự và quay lại ý chính.",
+  "vocab": [
+    {
+      "id": "d158-v01",
+      "en": "sorry to interrupt",
+      "vi": "xin lỗi vì ngắt lời",
+      "emoji": "✋"
+    },
+    {
+      "id": "d158-v02",
+      "en": "can I add something",
+      "vi": "tôi bổ sung được không",
+      "emoji": "✋"
+    },
+    {
+      "id": "d158-v03",
+      "en": "may I say",
+      "vi": "tôi xin nói",
+      "emoji": "✋"
+    },
+    {
+      "id": "d158-v04",
+      "en": "going back to",
+      "vi": "quay lại chuyện",
+      "emoji": "✋"
+    },
+    {
+      "id": "d158-v05",
+      "en": "as I was saying",
+      "vi": "như tôi đang nói",
+      "emoji": "✋"
+    },
+    {
+      "id": "d158-v06",
+      "en": "let me finish",
+      "vi": "để tôi nói hết",
+      "emoji": "✋"
+    },
+    {
+      "id": "d158-v07",
+      "en": "hold on",
+      "vi": "chờ một chút",
+      "emoji": "✋"
+    },
+    {
+      "id": "d158-v08",
+      "en": "one more thing",
+      "vi": "thêm một điều nữa",
+      "emoji": "✋"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d158-p01",
+      "en": "Sorry to interrupt, but can I ask a question?",
+      "vi": "Xin lỗi vì ngắt lời, tôi hỏi một câu được không?",
+      "reply_en": "Of course."
+    },
+    {
+      "id": "d158-p02",
+      "en": "Can I add something?",
+      "vi": "Tôi bổ sung một điều được không?",
+      "reply_en": "Please do."
+    },
+    {
+      "id": "d158-p03",
+      "en": "Going back to what you said earlier...",
+      "vi": "Quay lại điều bạn nói lúc nãy...",
+      "reply_en": "Yes?"
+    },
+    {
+      "id": "d158-p04",
+      "en": "As I was saying, I think we should wait.",
+      "vi": "Như tôi đang nói, tôi nghĩ ta nên đợi.",
+      "reply_en": "OK, go on."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Chen lời lịch sự",
+    "explain_vi": "Sorry to interrupt, but... / Can I just add...? / May I say something? Luôn xin lỗi trước, sau đó nêu ý ngắn gọn.",
+    "examples": [
+      "Sorry to interrupt, but..."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d158-v08",
+      "options": [
+        "let me finish",
+        "one more thing",
+        "sorry to interrupt"
+      ],
+      "answer": "one more thing"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d158-v06",
+      "options": [
+        "as I was saying",
+        "one more thing",
+        "let me finish"
+      ],
+      "answer": "let me finish"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d158-v03",
+      "options": [
+        "going back to",
+        "let me finish",
+        "may I say"
+      ],
+      "answer": "may I say"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d158-v02",
+      "options": [
+        "going back to",
+        "can I add something",
+        "hold on"
+      ],
+      "answer": "can I add something"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "let me finish",
+          "để tôi nói hết"
+        ],
+        [
+          "as I was saying",
+          "như tôi đang nói"
+        ],
+        [
+          "sorry to interrupt",
+          "xin lỗi vì ngắt lời"
+        ],
+        [
+          "may I say",
+          "tôi xin nói"
+        ],
+        [
+          "one more thing",
+          "thêm một điều nữa"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "như tôi đang nói",
+      "options": [
+        "as I was saying",
+        "can I add something",
+        "sorry to interrupt"
+      ],
+      "answer": "as I was saying"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tôi bổ sung được không",
+      "options": [
+        "can I add something",
+        "sorry to interrupt",
+        "let me finish"
+      ],
+      "answer": "can I add something"
+    },
+    {
+      "type": "arrange",
+      "vi": "Xin lỗi vì ngắt lời, tôi hỏi một câu được không?",
+      "words": [
+        "ask",
+        "to",
+        "I",
+        "can",
+        "question?",
+        "but",
+        "Sorry",
+        "a",
+        "interrupt,"
+      ],
+      "answer": "Sorry to interrupt, but can I ask a question?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi bổ sung một điều được không?",
+      "words": [
+        "I",
+        "Can",
+        "something?",
+        "add"
+      ],
+      "answer": "Can I add something?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Như tôi đang nói, tôi nghĩ ta nên đợi.",
+      "words": [
+        "As",
+        "I",
+        "think",
+        "we",
+        "I",
+        "wait.",
+        "saying,",
+        "was",
+        "should"
+      ],
+      "answer": "As I was saying, I think we should wait."
+    }
+  ],
+  "review_from": [
+    155,
+    157
+  ],
+  "speaking": {
+    "scenario_vi": "Ngắt lời lịch sự và quay lại ý chính",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 158/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Ngắt lời lịch sự và quay lại ý chính\nTÌNH HUỐNG: Ngắt lời lịch sự và quay lại ý chính. Bạn đóng vai người nói nhiều; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Sorry to interrupt, but can I ask a question?; Can I add something?; Going back to what you said earlier...; As I was saying, I think we should wait.; sorry to interrupt; can I add something; may I say; going back to\nCỤM CŨ CẦN GÀI LẠI: Really? Tell me more.; How come you moved here?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

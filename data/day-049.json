@@ -1,0 +1,263 @@
+{
+  "day": 49,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Rau củ, trái cây",
+  "hero": "🥕",
+  "goal": "Cuối ngày bạn có thể: nói thích gì và mua rau củ, trái cây.",
+  "vocab": [
+    {
+      "id": "d049-v01",
+      "en": "tomato",
+      "vi": "cà chua",
+      "pron_vi": "tơ-mây-tô",
+      "emoji": "🍅"
+    },
+    {
+      "id": "d049-v02",
+      "en": "potato",
+      "vi": "khoai tây",
+      "pron_vi": "pờ-têi-tô",
+      "emoji": "🥔"
+    },
+    {
+      "id": "d049-v03",
+      "en": "carrot",
+      "vi": "cà rốt",
+      "pron_vi": "ca-rờt",
+      "emoji": "🥕"
+    },
+    {
+      "id": "d049-v04",
+      "en": "onion",
+      "vi": "hành tây",
+      "pron_vi": "ăn-niần",
+      "emoji": "🧅"
+    },
+    {
+      "id": "d049-v05",
+      "en": "apple",
+      "vi": "quả táo",
+      "pron_vi": "áp-pồ",
+      "emoji": "🍎"
+    },
+    {
+      "id": "d049-v06",
+      "en": "banana",
+      "vi": "quả chuối",
+      "pron_vi": "bờ-na-nờ",
+      "emoji": "🍌"
+    },
+    {
+      "id": "d049-v07",
+      "en": "orange",
+      "vi": "quả cam",
+      "pron_vi": "o-rịnj",
+      "emoji": "🍊"
+    },
+    {
+      "id": "d049-v08",
+      "en": "mango",
+      "vi": "quả xoài",
+      "pron_vi": "măng-gô",
+      "emoji": "🥭"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d049-p01",
+      "en": "I like fresh fruit.",
+      "vi": "Tôi thích trái cây tươi.",
+      "reply_en": "Me too."
+    },
+    {
+      "id": "d049-p02",
+      "en": "Do you eat vegetables every day?",
+      "vi": "Bạn có ăn rau mỗi ngày không?",
+      "reply_en": "Yes, I do."
+    },
+    {
+      "id": "d049-p03",
+      "en": "These bananas are sweet.",
+      "vi": "Chuối này ngọt.",
+      "reply_en": "They look good."
+    },
+    {
+      "id": "d049-p04",
+      "en": "I don't like onions.",
+      "vi": "Tôi không thích hành tây.",
+      "reply_en": "Why not?"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Danh từ số nhiều",
+    "explain_vi": "Thêm s: banana thành bananas. Tận cùng o, s, ch, sh thêm es: tomato thành tomatoes. Hỏi số lượng: How many bananas?",
+    "examples": [
+      "two tomatoes",
+      "three potatoes"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d049-v07",
+      "options": [
+        "orange",
+        "banana",
+        "mango"
+      ],
+      "answer": "orange"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d049-v03",
+      "options": [
+        "orange",
+        "carrot",
+        "onion"
+      ],
+      "answer": "carrot"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d049-v06",
+      "options": [
+        "onion",
+        "orange",
+        "banana"
+      ],
+      "answer": "banana"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d049-v05",
+      "options": [
+        "carrot",
+        "onion",
+        "apple"
+      ],
+      "answer": "apple"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "potato",
+          "khoai tây"
+        ],
+        [
+          "banana",
+          "quả chuối"
+        ],
+        [
+          "orange",
+          "quả cam"
+        ],
+        [
+          "onion",
+          "hành tây"
+        ],
+        [
+          "mango",
+          "quả xoài"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "quả chuối",
+      "options": [
+        "orange",
+        "banana",
+        "onion"
+      ],
+      "answer": "banana"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "cà chua",
+      "options": [
+        "orange",
+        "tomato",
+        "carrot"
+      ],
+      "answer": "tomato"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thích trái cây tươi.",
+      "words": [
+        "fresh",
+        "I",
+        "like",
+        "fruit."
+      ],
+      "answer": "I like fresh fruit."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn có ăn rau mỗi ngày không?",
+      "words": [
+        "eat",
+        "day?",
+        "vegetables",
+        "Do",
+        "every",
+        "you"
+      ],
+      "answer": "Do you eat vegetables every day?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chuối này ngọt.",
+      "words": [
+        "bananas",
+        "sweet.",
+        "These",
+        "are"
+      ],
+      "answer": "These bananas are sweet."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi không thích hành tây.",
+      "words": [
+        "like",
+        "I",
+        "don't",
+        "onions."
+      ],
+      "answer": "I don't like onions."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I like ____ fruit.",
+      "options": [
+        "fresh",
+        "orange",
+        "onion"
+      ],
+      "answer": "fresh"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Do you eat vegetables ____ day?",
+      "options": [
+        "orange",
+        "tomato",
+        "every"
+      ],
+      "answer": "every"
+    }
+  ],
+  "review_from": [
+    46,
+    47
+  ],
+  "speaking": {
+    "scenario_vi": "Nói thích gì và mua rau củ, trái cây",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 49/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nói thích gì và mua rau củ, trái cây\nTÌNH HUỐNG: Nói thích gì và mua rau củ, trái cây. Bạn đóng vai người bán rau củ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I like fresh fruit.; Do you eat vegetables every day?; These bananas are sweet.; I don't like onions.; tomato; potato; carrot; onion\nCỤM CŨ CẦN GÀI LẠI: He has a fever.; She has a cough.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

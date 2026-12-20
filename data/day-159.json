@@ -1,0 +1,248 @@
+{
+  "day": 159,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Khi quên từ",
+  "hero": "🧩",
+  "goal": "Cuối ngày bạn có thể: diễn đạt khi quên từ bằng cách nói vòng.",
+  "vocab": [
+    {
+      "id": "d159-v01",
+      "en": "how do you say",
+      "vi": "nói... thế nào",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d159-v02",
+      "en": "what's the word for",
+      "vi": "từ chỉ... là gì",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d159-v03",
+      "en": "it's a kind of",
+      "vi": "nó là một loại",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d159-v04",
+      "en": "it's something you use",
+      "vi": "nó là thứ bạn dùng",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d159-v05",
+      "en": "I mean",
+      "vi": "ý tôi là",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d159-v06",
+      "en": "you know",
+      "vi": "bạn biết đấy",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d159-v07",
+      "en": "how can I put it",
+      "vi": "nên nói sao nhỉ",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d159-v08",
+      "en": "something like",
+      "vi": "giống như",
+      "emoji": "🧩"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d159-p01",
+      "en": "How do you say this in English?",
+      "vi": "Cái này nói tiếng Anh thế nào?",
+      "reply_en": "You say umbrella."
+    },
+    {
+      "id": "d159-p02",
+      "en": "What's the word for a person who fixes cars?",
+      "vi": "Từ chỉ người sửa ô tô là gì?",
+      "reply_en": "A mechanic."
+    },
+    {
+      "id": "d159-p03",
+      "en": "It's something you use to cut vegetables.",
+      "vi": "Đó là thứ bạn dùng để thái rau.",
+      "reply_en": "A knife?"
+    },
+    {
+      "id": "d159-p04",
+      "en": "It's a kind of fruit, it's yellow and long.",
+      "vi": "Đó là một loại trái cây, màu vàng và dài.",
+      "reply_en": "A banana!"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Nói vòng khi quên từ",
+    "explain_vi": "Mô tả bằng: it's a kind of..., it's something you use to..., it's a place where... Cách này giúp bạn không bao giờ bị kẹt, và người nghe sẽ nói từ đúng cho bạn.",
+    "examples": [
+      "It's a place where you buy medicine."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d159-v03",
+      "options": [
+        "I mean",
+        "how can I put it",
+        "it's a kind of"
+      ],
+      "answer": "it's a kind of"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d159-v08",
+      "options": [
+        "you know",
+        "how can I put it",
+        "something like"
+      ],
+      "answer": "something like"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d159-v02",
+      "options": [
+        "it's something you use",
+        "what's the word for",
+        "something like"
+      ],
+      "answer": "what's the word for"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d159-v01",
+      "options": [
+        "something like",
+        "how do you say",
+        "it's a kind of"
+      ],
+      "answer": "how do you say"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "it's a kind of",
+          "nó là một loại"
+        ],
+        [
+          "what's the word for",
+          "từ chỉ... là gì"
+        ],
+        [
+          "it's something you use",
+          "nó là thứ bạn dùng"
+        ],
+        [
+          "how can I put it",
+          "nên nói sao nhỉ"
+        ],
+        [
+          "how do you say",
+          "nói... thế nào"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "nó là thứ bạn dùng",
+      "options": [
+        "something like",
+        "it's a kind of",
+        "it's something you use"
+      ],
+      "answer": "it's something you use"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "nói... thế nào",
+      "options": [
+        "I mean",
+        "it's something you use",
+        "how do you say"
+      ],
+      "answer": "how do you say"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cái này nói tiếng Anh thế nào?",
+      "words": [
+        "say",
+        "How",
+        "this",
+        "you",
+        "do",
+        "English?",
+        "in"
+      ],
+      "answer": "How do you say this in English?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Từ chỉ người sửa ô tô là gì?",
+      "words": [
+        "a",
+        "fixes",
+        "for",
+        "the",
+        "What's",
+        "cars?",
+        "person",
+        "who",
+        "word"
+      ],
+      "answer": "What's the word for a person who fixes cars?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đó là thứ bạn dùng để thái rau.",
+      "words": [
+        "you",
+        "It's",
+        "to",
+        "cut",
+        "use",
+        "vegetables.",
+        "something"
+      ],
+      "answer": "It's something you use to cut vegetables."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đó là một loại trái cây, màu vàng và dài.",
+      "words": [
+        "long.",
+        "fruit,",
+        "a",
+        "of",
+        "and",
+        "it's",
+        "It's",
+        "yellow",
+        "kind"
+      ],
+      "answer": "It's a kind of fruit, it's yellow and long."
+    }
+  ],
+  "review_from": [
+    157,
+    158
+  ],
+  "speaking": {
+    "scenario_vi": "Diễn đạt khi quên từ bằng cách nói vòng",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 159/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Diễn đạt khi quên từ bằng cách nói vòng\nTÌNH HUỐNG: Diễn đạt khi quên từ bằng cách nói vòng. Bạn đóng vai người bạn hay giúp từ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How do you say this in English?; What's the word for a person who fixes cars?; It's something you use to cut vegetables.; It's a kind of fruit, it's yellow and long.; how do you say; what's the word for; it's a kind of; it's something you use\nCỤM CŨ CẦN GÀI LẠI: Sorry to interrupt, but can I ask a question?; Can I add something?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

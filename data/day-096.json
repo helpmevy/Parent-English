@@ -1,0 +1,290 @@
+{
+  "day": 96,
+  "month": 4,
+  "type": "review",
+  "level": "A2+",
+  "title": "Ôn tập ngày 91-95",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d091-v01",
+      "en": "excuse me",
+      "vi": "xin lỗi (để hỏi)",
+      "emoji": "🙋"
+    },
+    {
+      "id": "d091-v02",
+      "en": "far",
+      "vi": "xa",
+      "emoji": "📏"
+    },
+    {
+      "id": "d092-v01",
+      "en": "go straight",
+      "vi": "đi thẳng",
+      "emoji": "⬆️"
+    },
+    {
+      "id": "d092-v02",
+      "en": "turn left",
+      "vi": "rẽ trái",
+      "emoji": "⬅️"
+    },
+    {
+      "id": "d093-v01",
+      "en": "ticket",
+      "vi": "vé",
+      "emoji": "🎫"
+    },
+    {
+      "id": "d093-v02",
+      "en": "one-way",
+      "vi": "một chiều",
+      "emoji": "➡️"
+    },
+    {
+      "id": "d094-v01",
+      "en": "gas station",
+      "vi": "trạm xăng",
+      "emoji": "⛽"
+    },
+    {
+      "id": "d094-v02",
+      "en": "fill up",
+      "vi": "đổ đầy",
+      "emoji": "⛽"
+    },
+    {
+      "id": "d095-v01",
+      "en": "check in",
+      "vi": "làm thủ tục",
+      "emoji": "🛂"
+    },
+    {
+      "id": "d095-v02",
+      "en": "boarding pass",
+      "vi": "thẻ lên máy bay",
+      "emoji": "🎫"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d091-p01",
+      "en": "Excuse me, where is the bank?",
+      "vi": "Xin lỗi, ngân hàng ở đâu?",
+      "reply_en": "It's on the next street."
+    },
+    {
+      "id": "d092-p01",
+      "en": "Go straight for two blocks.",
+      "vi": "Đi thẳng hai dãy nhà.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d093-p01",
+      "en": "One ticket to the city center, please.",
+      "vi": "Cho tôi một vé vào trung tâm.",
+      "reply_en": "One-way or return?"
+    },
+    {
+      "id": "d094-p01",
+      "en": "Fill it up, please.",
+      "vi": "Làm ơn đổ đầy bình.",
+      "reply_en": "Regular or premium?"
+    },
+    {
+      "id": "d095-p01",
+      "en": "I'd like to check in, please.",
+      "vi": "Tôi muốn làm thủ tục.",
+      "reply_en": "May I see your passport?"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d093-v02",
+      "options": [
+        "excuse me",
+        "one-way",
+        "fill up"
+      ],
+      "answer": "one-way"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d092-v01",
+      "options": [
+        "one-way",
+        "far",
+        "go straight"
+      ],
+      "answer": "go straight"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d094-v01",
+      "options": [
+        "gas station",
+        "far",
+        "turn left"
+      ],
+      "answer": "gas station"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d095-v02",
+      "options": [
+        "boarding pass",
+        "ticket",
+        "excuse me"
+      ],
+      "answer": "boarding pass"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "check in",
+          "làm thủ tục"
+        ],
+        [
+          "boarding pass",
+          "thẻ lên máy bay"
+        ],
+        [
+          "ticket",
+          "vé"
+        ],
+        [
+          "far",
+          "xa"
+        ],
+        [
+          "fill up",
+          "đổ đầy"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "thẻ lên máy bay",
+      "options": [
+        "far",
+        "boarding pass",
+        "gas station"
+      ],
+      "answer": "boarding pass"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "rẽ trái",
+      "options": [
+        "one-way",
+        "excuse me",
+        "turn left"
+      ],
+      "answer": "turn left"
+    },
+    {
+      "type": "arrange",
+      "vi": "Xin lỗi, ngân hàng ở đâu?",
+      "words": [
+        "the",
+        "bank?",
+        "is",
+        "Excuse",
+        "me,",
+        "where"
+      ],
+      "answer": "Excuse me, where is the bank?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đi thẳng hai dãy nhà.",
+      "words": [
+        "Go",
+        "blocks.",
+        "two",
+        "straight",
+        "for"
+      ],
+      "answer": "Go straight for two blocks."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cho tôi một vé vào trung tâm.",
+      "words": [
+        "center,",
+        "please.",
+        "city",
+        "to",
+        "ticket",
+        "One",
+        "the"
+      ],
+      "answer": "One ticket to the city center, please."
+    },
+    {
+      "type": "arrange",
+      "vi": "Làm ơn đổ đầy bình.",
+      "words": [
+        "Fill",
+        "please.",
+        "it",
+        "up,"
+      ],
+      "answer": "Fill it up, please."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn làm thủ tục.",
+      "words": [
+        "I'd",
+        "check",
+        "to",
+        "like",
+        "in,",
+        "please."
+      ],
+      "answer": "I'd like to check in, please."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Excuse me, where is ____ bank?",
+      "options": [
+        "the",
+        "one-way",
+        "ticket"
+      ],
+      "answer": "the"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Go straight for ____ blocks.",
+      "options": [
+        "ticket",
+        "one-way",
+        "two"
+      ],
+      "answer": "two"
+    }
+  ],
+  "review_from": [
+    91,
+    92,
+    93,
+    94,
+    95
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Hỏi đường; Chỉ đường; Xe buýt, tàu, taxi, Grab; Lái xe, đổ xăng, đỗ xe; Sân bay, check-in",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 96/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Hỏi đường; Chỉ đường; Xe buýt, tàu, taxi, Grab; Lái xe, đổ xăng, đỗ xe; Sân bay, check-in. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Excuse me, where is the bank?; Go straight for two blocks.; One ticket to the city center, please.; Fill it up, please.; I'd like to check in, please.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Hỏi đường, Chỉ đường, Xe buýt, tàu, taxi, Grab, Lái xe, đổ xăng, đỗ xe, Sân bay, check-in\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

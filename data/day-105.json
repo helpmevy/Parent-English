@@ -1,0 +1,261 @@
+{
+  "day": 105,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Mời và hẹn gặp",
+  "hero": "🤝",
+  "goal": "Cuối ngày bạn có thể: mời bạn đi chơi, đi ăn và hẹn gặp.",
+  "vocab": [
+    {
+      "id": "d105-v01",
+      "en": "invite",
+      "vi": "mời",
+      "emoji": "💌"
+    },
+    {
+      "id": "d105-v02",
+      "en": "join",
+      "vi": "tham gia",
+      "emoji": "🙌"
+    },
+    {
+      "id": "d105-v03",
+      "en": "meet",
+      "vi": "gặp",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d105-v04",
+      "en": "place",
+      "vi": "địa điểm",
+      "emoji": "📍"
+    },
+    {
+      "id": "d105-v05",
+      "en": "time",
+      "vi": "thời gian",
+      "emoji": "🕐"
+    },
+    {
+      "id": "d105-v06",
+      "en": "free",
+      "vi": "rảnh",
+      "emoji": "🆓"
+    },
+    {
+      "id": "d105-v07",
+      "en": "come over",
+      "vi": "ghé qua",
+      "emoji": "🚪"
+    },
+    {
+      "id": "d105-v08",
+      "en": "party",
+      "vi": "buổi tiệc",
+      "emoji": "🎉"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d105-p01",
+      "en": "Would you like to have dinner with me?",
+      "vi": "Bạn muốn ăn tối cùng tôi không?",
+      "reply_en": "I'd love to."
+    },
+    {
+      "id": "d105-p02",
+      "en": "Are you free on Saturday?",
+      "vi": "Thứ Bảy bạn rảnh không?",
+      "reply_en": "Yes, I am."
+    },
+    {
+      "id": "d105-p03",
+      "en": "Where shall we meet?",
+      "vi": "Chúng ta gặp ở đâu?",
+      "reply_en": "In front of the cinema."
+    },
+    {
+      "id": "d105-p04",
+      "en": "I'd like to invite you to my party.",
+      "vi": "Tôi muốn mời bạn đến tiệc của tôi.",
+      "reply_en": "Thank you."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Would you like to...?",
+    "explain_vi": "Would you like to + động từ? là lời mời lịch sự. Trả lời nhận: I'd love to. Gợi ý: Shall we...? = Mình... nhé?",
+    "examples": [
+      "Shall we go?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d105-v08",
+      "options": [
+        "time",
+        "free",
+        "party"
+      ],
+      "answer": "party"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d105-v02",
+      "options": [
+        "party",
+        "join",
+        "invite"
+      ],
+      "answer": "join"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d105-v04",
+      "options": [
+        "place",
+        "time",
+        "free"
+      ],
+      "answer": "place"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d105-v03",
+      "options": [
+        "time",
+        "place",
+        "meet"
+      ],
+      "answer": "meet"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "free",
+          "rảnh"
+        ],
+        [
+          "come over",
+          "ghé qua"
+        ],
+        [
+          "join",
+          "tham gia"
+        ],
+        [
+          "place",
+          "địa điểm"
+        ],
+        [
+          "party",
+          "buổi tiệc"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tham gia",
+      "options": [
+        "come over",
+        "join",
+        "time"
+      ],
+      "answer": "join"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "rảnh",
+      "options": [
+        "invite",
+        "place",
+        "free"
+      ],
+      "answer": "free"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn muốn ăn tối cùng tôi không?",
+      "words": [
+        "to",
+        "you",
+        "me?",
+        "have",
+        "like",
+        "Would",
+        "dinner",
+        "with"
+      ],
+      "answer": "Would you like to have dinner with me?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Thứ Bảy bạn rảnh không?",
+      "words": [
+        "Saturday?",
+        "on",
+        "free",
+        "Are",
+        "you"
+      ],
+      "answer": "Are you free on Saturday?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng ta gặp ở đâu?",
+      "words": [
+        "shall",
+        "Where",
+        "meet?",
+        "we"
+      ],
+      "answer": "Where shall we meet?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn mời bạn đến tiệc của tôi.",
+      "words": [
+        "to",
+        "invite",
+        "my",
+        "like",
+        "I'd",
+        "you",
+        "to",
+        "party."
+      ],
+      "answer": "I'd like to invite you to my party."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Would ____ like to have dinner with me?",
+      "options": [
+        "invite",
+        "party",
+        "you"
+      ],
+      "answer": "you"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Are you free on ____?",
+      "options": [
+        "join",
+        "Saturday",
+        "time"
+      ],
+      "answer": "Saturday"
+    }
+  ],
+  "review_from": [
+    103,
+    104
+  ],
+  "speaking": {
+    "scenario_vi": "Mời bạn đi chơi, đi ăn và hẹn gặp",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 105/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Mời bạn đi chơi, đi ăn và hẹn gặp\nTÌNH HUỐNG: Mời bạn đi chơi, đi ăn và hẹn gặp. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Would you like to have dinner with me?; Are you free on Saturday?; Where shall we meet?; I'd like to invite you to my party.; invite; join; meet; place\nCỤM CŨ CẦN GÀI LẠI: I'll help you with that.; I think it will rain tomorrow.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

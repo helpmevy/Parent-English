@@ -1,0 +1,261 @@
+{
+  "day": 47,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Trẻ ốm, triệu chứng",
+  "hero": "🤒",
+  "goal": "Cuối ngày bạn có thể: nói về triệu chứng khi con bị ốm.",
+  "vocab": [
+    {
+      "id": "d047-v01",
+      "en": "fever",
+      "vi": "sốt",
+      "pron_vi": "phi-vơ",
+      "emoji": "🤒"
+    },
+    {
+      "id": "d047-v02",
+      "en": "cough",
+      "vi": "ho",
+      "pron_vi": "cóf",
+      "emoji": "😷"
+    },
+    {
+      "id": "d047-v03",
+      "en": "cold",
+      "vi": "cảm lạnh",
+      "pron_vi": "cổuld",
+      "emoji": "🤧"
+    },
+    {
+      "id": "d047-v04",
+      "en": "headache",
+      "vi": "đau đầu",
+      "pron_vi": "hét-êik",
+      "emoji": "🤕"
+    },
+    {
+      "id": "d047-v05",
+      "en": "stomachache",
+      "vi": "đau bụng",
+      "pron_vi": "xtắ-mạc-êik",
+      "emoji": "🤢"
+    },
+    {
+      "id": "d047-v06",
+      "en": "sick",
+      "vi": "ốm",
+      "pron_vi": "xíc",
+      "emoji": "🤒"
+    },
+    {
+      "id": "d047-v07",
+      "en": "medicine",
+      "vi": "thuốc",
+      "pron_vi": "mét-xần",
+      "emoji": "💊"
+    },
+    {
+      "id": "d047-v08",
+      "en": "rest",
+      "vi": "nghỉ ngơi",
+      "pron_vi": "rét-xt",
+      "emoji": "🛌"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d047-p01",
+      "en": "He has a fever.",
+      "vi": "Cháu bị sốt.",
+      "reply_en": "Since when?"
+    },
+    {
+      "id": "d047-p02",
+      "en": "She has a cough.",
+      "vi": "Cháu bị ho.",
+      "reply_en": "How long?"
+    },
+    {
+      "id": "d047-p03",
+      "en": "My child is sick.",
+      "vi": "Con tôi bị ốm.",
+      "reply_en": "I'm sorry to hear that."
+    },
+    {
+      "id": "d047-p04",
+      "en": "He needs to rest.",
+      "vi": "Cháu cần nghỉ ngơi.",
+      "reply_en": "Yes, he does."
+    }
+  ],
+  "grammar_tip": {
+    "title": "have + bệnh",
+    "explain_vi": "Nói bị bệnh: have a fever, have a cold, have a headache. Dùng has với he/she: She has a cold.",
+    "examples": [
+      "I have a cold.",
+      "He has a headache."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d047-v01",
+      "options": [
+        "cold",
+        "fever",
+        "cough"
+      ],
+      "answer": "fever"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d047-v07",
+      "options": [
+        "cough",
+        "medicine",
+        "headache"
+      ],
+      "answer": "medicine"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d047-v03",
+      "options": [
+        "cough",
+        "cold",
+        "headache"
+      ],
+      "answer": "cold"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d047-v08",
+      "options": [
+        "cold",
+        "rest",
+        "cough"
+      ],
+      "answer": "rest"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "headache",
+          "đau đầu"
+        ],
+        [
+          "rest",
+          "nghỉ ngơi"
+        ],
+        [
+          "cough",
+          "ho"
+        ],
+        [
+          "cold",
+          "cảm lạnh"
+        ],
+        [
+          "stomachache",
+          "đau bụng"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ho",
+      "options": [
+        "medicine",
+        "stomachache",
+        "cough"
+      ],
+      "answer": "cough"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "cảm lạnh",
+      "options": [
+        "cold",
+        "sick",
+        "medicine"
+      ],
+      "answer": "cold"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cháu bị sốt.",
+      "words": [
+        "has",
+        "He",
+        "fever.",
+        "a"
+      ],
+      "answer": "He has a fever."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cháu bị ho.",
+      "words": [
+        "She",
+        "cough.",
+        "a",
+        "has"
+      ],
+      "answer": "She has a cough."
+    },
+    {
+      "type": "arrange",
+      "vi": "Con tôi bị ốm.",
+      "words": [
+        "sick.",
+        "child",
+        "My",
+        "is"
+      ],
+      "answer": "My child is sick."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cháu cần nghỉ ngơi.",
+      "words": [
+        "to",
+        "rest.",
+        "needs",
+        "He"
+      ],
+      "answer": "He needs to rest."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "He ____ a fever.",
+      "options": [
+        "fever",
+        "has",
+        "cough"
+      ],
+      "answer": "has"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "She ____ a cough.",
+      "options": [
+        "has",
+        "cough",
+        "medicine"
+      ],
+      "answer": "has"
+    }
+  ],
+  "review_from": [
+    45,
+    46
+  ],
+  "speaking": {
+    "scenario_vi": "Nói về triệu chứng khi con bị ốm",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 47/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nói về triệu chứng khi con bị ốm\nTÌNH HUỐNG: Nói về triệu chứng khi con bị ốm. Bạn đóng vai bác sĩ nhi; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): He has a fever.; She has a cough.; My child is sick.; He needs to rest.; fever; cough; cold; headache\nCỤM CŨ CẦN GÀI LẠI: You must wash your hands.; You mustn't run in the house.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

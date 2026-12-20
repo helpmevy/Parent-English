@@ -1,0 +1,259 @@
+{
+  "day": 80,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Triệu chứng, đau ở đâu",
+  "hero": "🤕",
+  "goal": "Cuối ngày bạn có thể: nói đau ở đâu và triệu chứng.",
+  "vocab": [
+    {
+      "id": "d080-v01",
+      "en": "hurt",
+      "vi": "đau",
+      "pron_vi": "hớt",
+      "emoji": "🤕"
+    },
+    {
+      "id": "d080-v02",
+      "en": "pain",
+      "vi": "cơn đau",
+      "pron_vi": "pêin",
+      "emoji": "😣"
+    },
+    {
+      "id": "d080-v03",
+      "en": "sore throat",
+      "vi": "đau họng",
+      "pron_vi": "xo-r thrốut",
+      "emoji": "🗣️"
+    },
+    {
+      "id": "d080-v04",
+      "en": "dizzy",
+      "vi": "chóng mặt",
+      "pron_vi": "đi-zi",
+      "emoji": "😵"
+    },
+    {
+      "id": "d080-v05",
+      "en": "fever",
+      "vi": "sốt",
+      "pron_vi": "phi-vơ",
+      "emoji": "🤒"
+    },
+    {
+      "id": "d080-v06",
+      "en": "cough",
+      "vi": "ho",
+      "pron_vi": "cóf",
+      "emoji": "😷"
+    },
+    {
+      "id": "d080-v07",
+      "en": "runny nose",
+      "vi": "chảy mũi",
+      "pron_vi": "răn-ni nâuz",
+      "emoji": "🤧"
+    },
+    {
+      "id": "d080-v08",
+      "en": "tired",
+      "vi": "mệt",
+      "pron_vi": "tai-ợt",
+      "emoji": "😩"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d080-p01",
+      "en": "My head hurts.",
+      "vi": "Tôi bị đau đầu.",
+      "reply_en": "How long?"
+    },
+    {
+      "id": "d080-p02",
+      "en": "I have a sore throat.",
+      "vi": "Tôi bị đau họng.",
+      "reply_en": "Open your mouth, please."
+    },
+    {
+      "id": "d080-p03",
+      "en": "I feel dizzy.",
+      "vi": "Tôi thấy chóng mặt.",
+      "reply_en": "Sit down, please."
+    },
+    {
+      "id": "d080-p04",
+      "en": "It hurts here.",
+      "vi": "Đau ở chỗ này.",
+      "reply_en": "Show me where."
+    }
+  ],
+  "grammar_tip": {
+    "title": "hurt / have + bệnh / feel",
+    "explain_vi": "Nói đau: My head hurts. Có bệnh: I have a cough. Cảm giác: I feel dizzy/tired. Dùng feel + tính từ.",
+    "examples": [
+      "My leg hurts.",
+      "I feel sick."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d080-v07",
+      "options": [
+        "sore throat",
+        "runny nose",
+        "pain"
+      ],
+      "answer": "runny nose"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d080-v01",
+      "options": [
+        "runny nose",
+        "pain",
+        "hurt"
+      ],
+      "answer": "hurt"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d080-v06",
+      "options": [
+        "hurt",
+        "cough",
+        "dizzy"
+      ],
+      "answer": "cough"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d080-v05",
+      "options": [
+        "fever",
+        "hurt",
+        "runny nose"
+      ],
+      "answer": "fever"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "pain",
+          "cơn đau"
+        ],
+        [
+          "fever",
+          "sốt"
+        ],
+        [
+          "runny nose",
+          "chảy mũi"
+        ],
+        [
+          "hurt",
+          "đau"
+        ],
+        [
+          "dizzy",
+          "chóng mặt"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đau họng",
+      "options": [
+        "tired",
+        "sore throat",
+        "cough"
+      ],
+      "answer": "sore throat"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chảy mũi",
+      "options": [
+        "tired",
+        "dizzy",
+        "runny nose"
+      ],
+      "answer": "runny nose"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi bị đau đầu.",
+      "words": [
+        "head",
+        "My",
+        "hurts."
+      ],
+      "answer": "My head hurts."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi bị đau họng.",
+      "words": [
+        "sore",
+        "a",
+        "I",
+        "have",
+        "throat."
+      ],
+      "answer": "I have a sore throat."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thấy chóng mặt.",
+      "words": [
+        "feel",
+        "dizzy.",
+        "I"
+      ],
+      "answer": "I feel dizzy."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đau ở chỗ này.",
+      "words": [
+        "hurts",
+        "It",
+        "here."
+      ],
+      "answer": "It hurts here."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "My ____ hurts.",
+      "options": [
+        "head",
+        "dizzy",
+        "hurt"
+      ],
+      "answer": "head"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I have a sore ____.",
+      "options": [
+        "fever",
+        "tired",
+        "throat"
+      ],
+      "answer": "throat"
+    }
+  ],
+  "review_from": [
+    77,
+    79
+  ],
+  "speaking": {
+    "scenario_vi": "Nói đau ở đâu và triệu chứng",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 80/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Nói đau ở đâu và triệu chứng\nTÌNH HUỐNG: Nói đau ở đâu và triệu chứng. Bạn đóng vai bác sĩ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): My head hurts.; I have a sore throat.; I feel dizzy.; It hurts here.; hurt; pain; sore throat; dizzy\nCỤM CŨ CẦN GÀI LẠI: This is my head.; My eyes are tired.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "day": 31,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Bữa sáng của tôi",
+  "hero": "🍳",
+  "goal": "Cuối ngày bạn có thể: nói và hỏi về món ăn sáng hằng ngày.",
+  "vocab": [
+    {
+      "id": "d031-v01",
+      "en": "cereal",
+      "vi": "ngũ cốc",
+      "pron_vi": "xi-ri-ồ",
+      "emoji": "🥣"
+    },
+    {
+      "id": "d031-v02",
+      "en": "noodles",
+      "vi": "mì, phở, bún",
+      "pron_vi": "nu-đồz",
+      "emoji": "🍜"
+    },
+    {
+      "id": "d031-v03",
+      "en": "sandwich",
+      "vi": "bánh mì kẹp",
+      "pron_vi": "xan-guịch",
+      "emoji": "🥪"
+    },
+    {
+      "id": "d031-v04",
+      "en": "milk",
+      "vi": "sữa",
+      "pron_vi": "mịlk",
+      "emoji": "🥛"
+    },
+    {
+      "id": "d031-v05",
+      "en": "juice",
+      "vi": "nước ép",
+      "pron_vi": "giu-x",
+      "emoji": "🧃"
+    },
+    {
+      "id": "d031-v06",
+      "en": "fruit",
+      "vi": "trái cây",
+      "pron_vi": "phrut",
+      "emoji": "🍎"
+    },
+    {
+      "id": "d031-v07",
+      "en": "yogurt",
+      "vi": "sữa chua",
+      "pron_vi": "giô-gịt",
+      "emoji": "🍦"
+    },
+    {
+      "id": "d031-v08",
+      "en": "porridge",
+      "vi": "cháo",
+      "pron_vi": "po-rịj",
+      "emoji": "🥣"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d031-p01",
+      "en": "What do you have for breakfast?",
+      "vi": "Bạn ăn gì vào bữa sáng?",
+      "reply_en": "I usually have noodles."
+    },
+    {
+      "id": "d031-p02",
+      "en": "I usually have noodles for breakfast.",
+      "vi": "Tôi thường ăn mì vào bữa sáng.",
+      "reply_en": "That sounds good."
+    },
+    {
+      "id": "d031-p03",
+      "en": "We don't eat breakfast at home.",
+      "vi": "Chúng tôi không ăn sáng ở nhà.",
+      "reply_en": "Where do you eat?"
+    },
+    {
+      "id": "d031-p04",
+      "en": "They drink milk every morning.",
+      "vi": "Họ uống sữa mỗi sáng.",
+      "reply_en": "Healthy!"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Phủ định với don't",
+    "explain_vi": "Phủ định hiện tại đơn: I/you/we/they + don't + động từ nguyên mẫu. Không thêm s vào động từ sau don't.",
+    "examples": [
+      "I don't eat meat.",
+      "We don't drink coffee."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d031-v05",
+      "options": [
+        "juice",
+        "sandwich",
+        "fruit"
+      ],
+      "answer": "juice"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d031-v07",
+      "options": [
+        "juice",
+        "sandwich",
+        "yogurt"
+      ],
+      "answer": "yogurt"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d031-v01",
+      "options": [
+        "milk",
+        "juice",
+        "cereal"
+      ],
+      "answer": "cereal"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d031-v06",
+      "options": [
+        "juice",
+        "milk",
+        "fruit"
+      ],
+      "answer": "fruit"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "noodles",
+          "mì, phở, bún"
+        ],
+        [
+          "fruit",
+          "trái cây"
+        ],
+        [
+          "milk",
+          "sữa"
+        ],
+        [
+          "yogurt",
+          "sữa chua"
+        ],
+        [
+          "cereal",
+          "ngũ cốc"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "sữa chua",
+      "options": [
+        "porridge",
+        "cereal",
+        "yogurt"
+      ],
+      "answer": "yogurt"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "bánh mì kẹp",
+      "options": [
+        "fruit",
+        "sandwich",
+        "milk"
+      ],
+      "answer": "sandwich"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn ăn gì vào bữa sáng?",
+      "words": [
+        "What",
+        "breakfast?",
+        "have",
+        "you",
+        "do",
+        "for"
+      ],
+      "answer": "What do you have for breakfast?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thường ăn mì vào bữa sáng.",
+      "words": [
+        "usually",
+        "I",
+        "noodles",
+        "breakfast.",
+        "have",
+        "for"
+      ],
+      "answer": "I usually have noodles for breakfast."
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng tôi không ăn sáng ở nhà.",
+      "words": [
+        "We",
+        "at",
+        "eat",
+        "home.",
+        "don't",
+        "breakfast"
+      ],
+      "answer": "We don't eat breakfast at home."
+    },
+    {
+      "type": "arrange",
+      "vi": "Họ uống sữa mỗi sáng.",
+      "words": [
+        "milk",
+        "every",
+        "They",
+        "morning.",
+        "drink"
+      ],
+      "answer": "They drink milk every morning."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What do you ____ for breakfast?",
+      "options": [
+        "cereal",
+        "noodles",
+        "have"
+      ],
+      "answer": "have"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I ____ have noodles for breakfast.",
+      "options": [
+        "usually",
+        "porridge",
+        "juice"
+      ],
+      "answer": "usually"
+    }
+  ],
+  "review_from": [
+    29
+  ],
+  "speaking": {
+    "scenario_vi": "Nói và hỏi về món ăn sáng hằng ngày",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 31/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nói và hỏi về món ăn sáng hằng ngày\nTÌNH HUỐNG: Nói và hỏi về món ăn sáng hằng ngày. Bạn đóng vai người bạn cùng phòng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What do you have for breakfast?; I usually have noodles for breakfast.; We don't eat breakfast at home.; They drink milk every morning.; cereal; noodles; sandwich; milk\nCỤM CŨ CẦN GÀI LẠI: Let me introduce myself.; My name is ... and I'm ... years old.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

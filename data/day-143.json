@@ -1,0 +1,256 @@
+{
+  "day": 143,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Xử lý bất đồng",
+  "hero": "🕊️",
+  "goal": "Cuối ngày bạn có thể: giữ bình tĩnh khi có bất đồng.",
+  "vocab": [
+    {
+      "id": "d143-v01",
+      "en": "calm down",
+      "vi": "bình tĩnh",
+      "emoji": "🕊️"
+    },
+    {
+      "id": "d143-v02",
+      "en": "misunderstanding",
+      "vi": "hiểu lầm",
+      "emoji": "🕊️"
+    },
+    {
+      "id": "d143-v03",
+      "en": "I understand how you feel",
+      "vi": "tôi hiểu cảm giác của bạn",
+      "emoji": "🕊️"
+    },
+    {
+      "id": "d143-v04",
+      "en": "let's talk",
+      "vi": "mình nói chuyện nhé",
+      "emoji": "🕊️"
+    },
+    {
+      "id": "d143-v05",
+      "en": "compromise",
+      "vi": "thỏa hiệp",
+      "emoji": "🕊️"
+    },
+    {
+      "id": "d143-v06",
+      "en": "I apologize",
+      "vi": "tôi xin lỗi",
+      "emoji": "🕊️"
+    },
+    {
+      "id": "d143-v07",
+      "en": "that's not what I meant",
+      "vi": "ý tôi không phải vậy",
+      "emoji": "🕊️"
+    },
+    {
+      "id": "d143-v08",
+      "en": "let's find a solution",
+      "vi": "mình tìm giải pháp nhé",
+      "emoji": "🕊️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d143-p01",
+      "en": "I understand how you feel.",
+      "vi": "Tôi hiểu cảm giác của bạn.",
+      "reply_en": "Thank you."
+    },
+    {
+      "id": "d143-p02",
+      "en": "That's not what I meant.",
+      "vi": "Ý tôi không phải như vậy.",
+      "reply_en": "Oh, I'm sorry."
+    },
+    {
+      "id": "d143-p03",
+      "en": "Let's calm down and talk.",
+      "vi": "Mình bình tĩnh nói chuyện nhé.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d143-p04",
+      "en": "Let's find a solution together.",
+      "vi": "Cùng tìm giải pháp nhé.",
+      "reply_en": "Yes, please."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Giữ bình tĩnh khi bất đồng",
+    "explain_vi": "Công thức: thừa nhận cảm xúc (I understand...) + nêu quan điểm bằng I (I feel...) + đề xuất cùng giải quyết (Let's...). Tránh You always...",
+    "examples": [
+      "I feel worried when..."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d143-v04",
+      "options": [
+        "misunderstanding",
+        "compromise",
+        "let's talk"
+      ],
+      "answer": "let's talk"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d143-v02",
+      "options": [
+        "compromise",
+        "I understand how you feel",
+        "misunderstanding"
+      ],
+      "answer": "misunderstanding"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d143-v05",
+      "options": [
+        "compromise",
+        "I apologize",
+        "misunderstanding"
+      ],
+      "answer": "compromise"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d143-v08",
+      "options": [
+        "let's find a solution",
+        "I understand how you feel",
+        "that's not what I meant"
+      ],
+      "answer": "let's find a solution"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "compromise",
+          "thỏa hiệp"
+        ],
+        [
+          "that's not what I meant",
+          "ý tôi không phải vậy"
+        ],
+        [
+          "let's talk",
+          "mình nói chuyện nhé"
+        ],
+        [
+          "let's find a solution",
+          "mình tìm giải pháp nhé"
+        ],
+        [
+          "calm down",
+          "bình tĩnh"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tôi hiểu cảm giác của bạn",
+      "options": [
+        "let's talk",
+        "I understand how you feel",
+        "let's find a solution"
+      ],
+      "answer": "I understand how you feel"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ý tôi không phải vậy",
+      "options": [
+        "that's not what I meant",
+        "calm down",
+        "let's talk"
+      ],
+      "answer": "that's not what I meant"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi hiểu cảm giác của bạn.",
+      "words": [
+        "understand",
+        "you",
+        "how",
+        "feel.",
+        "I"
+      ],
+      "answer": "I understand how you feel."
+    },
+    {
+      "type": "arrange",
+      "vi": "Ý tôi không phải như vậy.",
+      "words": [
+        "meant.",
+        "not",
+        "I",
+        "That's",
+        "what"
+      ],
+      "answer": "That's not what I meant."
+    },
+    {
+      "type": "arrange",
+      "vi": "Mình bình tĩnh nói chuyện nhé.",
+      "words": [
+        "down",
+        "Let's",
+        "calm",
+        "talk.",
+        "and"
+      ],
+      "answer": "Let's calm down and talk."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cùng tìm giải pháp nhé.",
+      "words": [
+        "solution",
+        "a",
+        "together.",
+        "find",
+        "Let's"
+      ],
+      "answer": "Let's find a solution together."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I understand how you ____.",
+      "options": [
+        "feel",
+        "misunderstanding",
+        "compromise"
+      ],
+      "answer": "feel"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "That's not ____ I meant.",
+      "options": [
+        "compromise",
+        "misunderstanding",
+        "what"
+      ],
+      "answer": "what"
+    }
+  ],
+  "review_from": [
+    141,
+    142
+  ],
+  "speaking": {
+    "scenario_vi": "Giữ bình tĩnh khi có bất đồng",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 143/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Giữ bình tĩnh khi có bất đồng\nTÌNH HUỐNG: Giữ bình tĩnh khi có bất đồng. Bạn đóng vai người đối thoại đang bực bội; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I understand how you feel.; That's not what I meant.; Let's calm down and talk.; Let's find a solution together.; calm down; misunderstanding; I understand how you feel; let's talk\nCỤM CŨ CẦN GÀI LẠI: The problem is that we don't have enough time.; What should we do?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

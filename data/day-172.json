@@ -1,0 +1,255 @@
+{
+  "day": 172,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Mô phỏng: thuê nhà",
+  "hero": "🏠",
+  "goal": "Cuối ngày bạn có thể: mô phỏng xem và thuê một căn nhà.",
+  "vocab": [
+    {
+      "id": "d172-v01",
+      "en": "rent",
+      "vi": "tiền thuê, thuê",
+      "emoji": "🏠"
+    },
+    {
+      "id": "d172-v02",
+      "en": "deposit",
+      "vi": "tiền đặt cọc",
+      "emoji": "🏠"
+    },
+    {
+      "id": "d172-v03",
+      "en": "lease",
+      "vi": "hợp đồng thuê",
+      "emoji": "🏠"
+    },
+    {
+      "id": "d172-v04",
+      "en": "furnished",
+      "vi": "có đồ nội thất",
+      "emoji": "🏠"
+    },
+    {
+      "id": "d172-v05",
+      "en": "utilities",
+      "vi": "điện nước",
+      "emoji": "🏠"
+    },
+    {
+      "id": "d172-v06",
+      "en": "landlord",
+      "vi": "chủ nhà",
+      "emoji": "🏠"
+    },
+    {
+      "id": "d172-v07",
+      "en": "move in",
+      "vi": "chuyển vào",
+      "emoji": "🏠"
+    },
+    {
+      "id": "d172-v08",
+      "en": "available from",
+      "vi": "có thể ở từ",
+      "emoji": "🏠"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d172-p01",
+      "en": "How much is the rent per month?",
+      "vi": "Tiền thuê mỗi tháng là bao nhiêu?",
+      "reply_en": "Eight million dong."
+    },
+    {
+      "id": "d172-p02",
+      "en": "Is the apartment furnished?",
+      "vi": "Căn hộ có nội thất không?",
+      "reply_en": "Yes, it has basic furniture."
+    },
+    {
+      "id": "d172-p03",
+      "en": "Are utilities included?",
+      "vi": "Điện nước đã gồm chưa?",
+      "reply_en": "No, you pay separately."
+    },
+    {
+      "id": "d172-p04",
+      "en": "When can I move in?",
+      "vi": "Khi nào tôi có thể chuyển vào?",
+      "reply_en": "From next Monday."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Thương lượng thuê nhà",
+    "explain_vi": "Hỏi tiền thuê, đặt cọc, thời hạn hợp đồng, điện nước. Thương lượng: Could you lower the rent a little? Would you accept...? Hỏi rõ trước khi ký.",
+    "examples": [
+      "Is the deposit refundable?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d172-v01",
+      "options": [
+        "rent",
+        "furnished",
+        "move in"
+      ],
+      "answer": "rent"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d172-v03",
+      "options": [
+        "lease",
+        "available from",
+        "landlord"
+      ],
+      "answer": "lease"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d172-v04",
+      "options": [
+        "move in",
+        "deposit",
+        "furnished"
+      ],
+      "answer": "furnished"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d172-v06",
+      "options": [
+        "furnished",
+        "lease",
+        "landlord"
+      ],
+      "answer": "landlord"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "available from",
+          "có thể ở từ"
+        ],
+        [
+          "rent",
+          "tiền thuê, thuê"
+        ],
+        [
+          "landlord",
+          "chủ nhà"
+        ],
+        [
+          "move in",
+          "chuyển vào"
+        ],
+        [
+          "deposit",
+          "tiền đặt cọc"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "có thể ở từ",
+      "options": [
+        "move in",
+        "available from",
+        "rent"
+      ],
+      "answer": "available from"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chủ nhà",
+      "options": [
+        "available from",
+        "landlord",
+        "move in"
+      ],
+      "answer": "landlord"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tiền thuê mỗi tháng là bao nhiêu?",
+      "words": [
+        "per",
+        "the",
+        "much",
+        "is",
+        "How",
+        "month?",
+        "rent"
+      ],
+      "answer": "How much is the rent per month?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Căn hộ có nội thất không?",
+      "words": [
+        "Is",
+        "apartment",
+        "the",
+        "furnished?"
+      ],
+      "answer": "Is the apartment furnished?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Điện nước đã gồm chưa?",
+      "words": [
+        "Are",
+        "included?",
+        "utilities"
+      ],
+      "answer": "Are utilities included?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Khi nào tôi có thể chuyển vào?",
+      "words": [
+        "in?",
+        "can",
+        "I",
+        "When",
+        "move"
+      ],
+      "answer": "When can I move in?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How much is the rent per ____?",
+      "options": [
+        "rent",
+        "deposit",
+        "month"
+      ],
+      "answer": "month"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Is ____ apartment furnished?",
+      "options": [
+        "rent",
+        "lease",
+        "the"
+      ],
+      "answer": "the"
+    }
+  ],
+  "review_from": [
+    170,
+    171
+  ],
+  "speaking": {
+    "scenario_vi": "Mô phỏng xem và thuê một căn nhà",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 172/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Mô phỏng xem và thuê một căn nhà\nTÌNH HUỐNG: Mô phỏng xem và thuê một căn nhà. Bạn đóng vai chủ nhà; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How much is the rent per month?; Is the apartment furnished?; Are utilities included?; When can I move in?; rent; deposit; lease; furnished\nCỤM CŨ CẦN GÀI LẠI: I've had a headache for three days.; It's a sharp pain on the right side.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

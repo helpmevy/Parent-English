@@ -1,0 +1,264 @@
+{
+  "day": 140,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "If + hiện tại, will",
+  "hero": "🔀",
+  "goal": "Cuối ngày bạn có thể: nói điều kiện có thể xảy ra.",
+  "vocab": [
+    {
+      "id": "d140-v01",
+      "en": "if",
+      "vi": "nếu",
+      "emoji": "🔀"
+    },
+    {
+      "id": "d140-v02",
+      "en": "unless",
+      "vi": "trừ khi",
+      "emoji": "🔀"
+    },
+    {
+      "id": "d140-v03",
+      "en": "will",
+      "vi": "sẽ",
+      "emoji": "🔀"
+    },
+    {
+      "id": "d140-v04",
+      "en": "won't",
+      "vi": "sẽ không",
+      "emoji": "🔀"
+    },
+    {
+      "id": "d140-v05",
+      "en": "maybe",
+      "vi": "có lẽ",
+      "emoji": "🔀"
+    },
+    {
+      "id": "d140-v06",
+      "en": "in case",
+      "vi": "phòng khi",
+      "emoji": "🔀"
+    },
+    {
+      "id": "d140-v07",
+      "en": "as soon as",
+      "vi": "ngay khi",
+      "emoji": "🔀"
+    },
+    {
+      "id": "d140-v08",
+      "en": "when",
+      "vi": "khi",
+      "emoji": "🔀"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d140-p01",
+      "en": "If it rains, we'll stay home.",
+      "vi": "Nếu trời mưa, chúng ta sẽ ở nhà.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d140-p02",
+      "en": "If you study every day, you will improve.",
+      "vi": "Nếu bạn học mỗi ngày, bạn sẽ tiến bộ.",
+      "reply_en": "I hope so."
+    },
+    {
+      "id": "d140-p03",
+      "en": "I won't go unless you come.",
+      "vi": "Tôi sẽ không đi trừ khi bạn đi.",
+      "reply_en": "OK, I'll come."
+    },
+    {
+      "id": "d140-p04",
+      "en": "I'll call you as soon as I arrive.",
+      "vi": "Tôi sẽ gọi bạn ngay khi tới nơi.",
+      "reply_en": "Great."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Câu điều kiện loại 1",
+    "explain_vi": "If + hiện tại đơn, will + động từ. Dùng cho điều có thể xảy ra ở tương lai. Không dùng will sau if: If it rains, (không nói if it will rain).",
+    "examples": [
+      "If I have time, I'll help you."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d140-v02",
+      "options": [
+        "maybe",
+        "unless",
+        "won't"
+      ],
+      "answer": "unless"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d140-v04",
+      "options": [
+        "when",
+        "maybe",
+        "won't"
+      ],
+      "answer": "won't"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d140-v07",
+      "options": [
+        "as soon as",
+        "if",
+        "unless"
+      ],
+      "answer": "as soon as"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d140-v05",
+      "options": [
+        "maybe",
+        "when",
+        "if"
+      ],
+      "answer": "maybe"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "if",
+          "nếu"
+        ],
+        [
+          "will",
+          "sẽ"
+        ],
+        [
+          "unless",
+          "trừ khi"
+        ],
+        [
+          "as soon as",
+          "ngay khi"
+        ],
+        [
+          "won't",
+          "sẽ không"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "khi",
+      "options": [
+        "as soon as",
+        "won't",
+        "when"
+      ],
+      "answer": "when"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "sẽ không",
+      "options": [
+        "in case",
+        "won't",
+        "will"
+      ],
+      "answer": "won't"
+    },
+    {
+      "type": "arrange",
+      "vi": "Nếu trời mưa, chúng ta sẽ ở nhà.",
+      "words": [
+        "we'll",
+        "it",
+        "home.",
+        "rains,",
+        "stay",
+        "If"
+      ],
+      "answer": "If it rains, we'll stay home."
+    },
+    {
+      "type": "arrange",
+      "vi": "Nếu bạn học mỗi ngày, bạn sẽ tiến bộ.",
+      "words": [
+        "you",
+        "every",
+        "study",
+        "will",
+        "improve.",
+        "If",
+        "you",
+        "day,"
+      ],
+      "answer": "If you study every day, you will improve."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi sẽ không đi trừ khi bạn đi.",
+      "words": [
+        "come.",
+        "unless",
+        "you",
+        "won't",
+        "go",
+        "I"
+      ],
+      "answer": "I won't go unless you come."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi sẽ gọi bạn ngay khi tới nơi.",
+      "words": [
+        "I",
+        "arrive.",
+        "call",
+        "as",
+        "soon",
+        "you",
+        "as",
+        "I'll"
+      ],
+      "answer": "I'll call you as soon as I arrive."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "If it rains, we'll ____ home.",
+      "options": [
+        "will",
+        "stay",
+        "maybe"
+      ],
+      "answer": "stay"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "If you study every day, you will ____.",
+      "options": [
+        "improve",
+        "will",
+        "unless"
+      ],
+      "answer": "improve"
+    }
+  ],
+  "review_from": [
+    137,
+    139
+  ],
+  "speaking": {
+    "scenario_vi": "Nói điều kiện có thể xảy ra",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 140/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nói điều kiện có thể xảy ra\nTÌNH HUỐNG: Nói điều kiện có thể xảy ra. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): If it rains, we'll stay home.; If you study every day, you will improve.; I won't go unless you come.; I'll call you as soon as I arrive.; if; unless; will; won't\nCỤM CŨ CẦN GÀI LẠI: You should talk to him.; If I were you, I would take a rest.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "day": 145,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Tin tức, chuyện xã hội",
+  "hero": "📰",
+  "goal": "Cuối ngày bạn có thể: nói về tin tức đơn giản.",
+  "vocab": [
+    {
+      "id": "d145-v01",
+      "en": "news",
+      "vi": "tin tức",
+      "emoji": "📰"
+    },
+    {
+      "id": "d145-v02",
+      "en": "according to",
+      "vi": "theo",
+      "emoji": "📰"
+    },
+    {
+      "id": "d145-v03",
+      "en": "report",
+      "vi": "đưa tin, báo cáo",
+      "emoji": "📰"
+    },
+    {
+      "id": "d145-v04",
+      "en": "happen",
+      "vi": "xảy ra",
+      "emoji": "📰"
+    },
+    {
+      "id": "d145-v05",
+      "en": "accident",
+      "vi": "tai nạn",
+      "emoji": "📰"
+    },
+    {
+      "id": "d145-v06",
+      "en": "election",
+      "vi": "bầu cử",
+      "emoji": "📰"
+    },
+    {
+      "id": "d145-v07",
+      "en": "economy",
+      "vi": "kinh tế",
+      "emoji": "📰"
+    },
+    {
+      "id": "d145-v08",
+      "en": "I heard that",
+      "vi": "tôi nghe nói rằng",
+      "emoji": "📰"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d145-p01",
+      "en": "Did you hear the news?",
+      "vi": "Bạn nghe tin chưa?",
+      "reply_en": "No, what happened?"
+    },
+    {
+      "id": "d145-p02",
+      "en": "I heard that prices are going up.",
+      "vi": "Tôi nghe nói giá cả đang tăng.",
+      "reply_en": "It's true."
+    },
+    {
+      "id": "d145-p03",
+      "en": "According to the news, it will rain tomorrow.",
+      "vi": "Theo bản tin, ngày mai sẽ mưa.",
+      "reply_en": "Thanks for telling me."
+    },
+    {
+      "id": "d145-p04",
+      "en": "It was reported on TV.",
+      "vi": "Điều đó được đưa tin trên ti vi.",
+      "reply_en": "I didn't see it."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Nói về tin tức",
+    "explain_vi": "I heard that... According to + nguồn, ... It was reported that... Luôn nói rõ nguồn tin khi kể lại.",
+    "examples": [
+      "According to my friend, ..."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d145-v05",
+      "options": [
+        "report",
+        "I heard that",
+        "accident"
+      ],
+      "answer": "accident"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d145-v03",
+      "options": [
+        "happen",
+        "I heard that",
+        "report"
+      ],
+      "answer": "report"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d145-v04",
+      "options": [
+        "happen",
+        "election",
+        "according to"
+      ],
+      "answer": "happen"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d145-v06",
+      "options": [
+        "election",
+        "news",
+        "economy"
+      ],
+      "answer": "election"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "happen",
+          "xảy ra"
+        ],
+        [
+          "according to",
+          "theo"
+        ],
+        [
+          "economy",
+          "kinh tế"
+        ],
+        [
+          "I heard that",
+          "tôi nghe nói rằng"
+        ],
+        [
+          "report",
+          "đưa tin, báo cáo"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "kinh tế",
+      "options": [
+        "economy",
+        "happen",
+        "according to"
+      ],
+      "answer": "economy"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tôi nghe nói rằng",
+      "options": [
+        "economy",
+        "happen",
+        "I heard that"
+      ],
+      "answer": "I heard that"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn nghe tin chưa?",
+      "words": [
+        "you",
+        "news?",
+        "Did",
+        "hear",
+        "the"
+      ],
+      "answer": "Did you hear the news?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi nghe nói giá cả đang tăng.",
+      "words": [
+        "heard",
+        "are",
+        "that",
+        "I",
+        "going",
+        "up.",
+        "prices"
+      ],
+      "answer": "I heard that prices are going up."
+    },
+    {
+      "type": "arrange",
+      "vi": "Theo bản tin, ngày mai sẽ mưa.",
+      "words": [
+        "the",
+        "rain",
+        "news,",
+        "tomorrow.",
+        "to",
+        "According",
+        "it",
+        "will"
+      ],
+      "answer": "According to the news, it will rain tomorrow."
+    },
+    {
+      "type": "arrange",
+      "vi": "Điều đó được đưa tin trên ti vi.",
+      "words": [
+        "was",
+        "It",
+        "TV.",
+        "reported",
+        "on"
+      ],
+      "answer": "It was reported on TV."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Did you hear the ____?",
+      "options": [
+        "accident",
+        "economy",
+        "news"
+      ],
+      "answer": "news"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I heard ____ prices are going up.",
+      "options": [
+        "election",
+        "report",
+        "that"
+      ],
+      "answer": "that"
+    }
+  ],
+  "review_from": [
+    142,
+    143
+  ],
+  "speaking": {
+    "scenario_vi": "Nói về tin tức đơn giản",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 145/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nói về tin tức đơn giản\nTÌNH HUỐNG: Nói về tin tức đơn giản. Bạn đóng vai một người bạn đọc tin; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Did you hear the news?; I heard that prices are going up.; According to the news, it will rain tomorrow.; It was reported on TV.; news; according to; report; happen\nCỤM CŨ CẦN GÀI LẠI: I understand how you feel.; That's not what I meant.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

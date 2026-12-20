@@ -1,0 +1,267 @@
+{
+  "day": 32,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Vệ sinh, tắm rửa, thay đồ",
+  "hero": "🧼",
+  "goal": "Cuối ngày bạn có thể: kể các việc vệ sinh cá nhân buổi sáng và tối.",
+  "vocab": [
+    {
+      "id": "d032-v01",
+      "en": "wash my face",
+      "vi": "rửa mặt",
+      "pron_vi": "guốs mai phây-x",
+      "emoji": "🧼"
+    },
+    {
+      "id": "d032-v02",
+      "en": "comb my hair",
+      "vi": "chải tóc",
+      "pron_vi": "côm mai he-ơ",
+      "emoji": "💇"
+    },
+    {
+      "id": "d032-v03",
+      "en": "toothpaste",
+      "vi": "kem đánh răng",
+      "pron_vi": "tuth-pây-xt",
+      "emoji": "🪥"
+    },
+    {
+      "id": "d032-v04",
+      "en": "shampoo",
+      "vi": "dầu gội",
+      "pron_vi": "sam-pu",
+      "emoji": "🧴"
+    },
+    {
+      "id": "d032-v05",
+      "en": "change clothes",
+      "vi": "thay quần áo",
+      "pron_vi": "chêinj clâuz",
+      "emoji": "👕"
+    },
+    {
+      "id": "d032-v06",
+      "en": "put on",
+      "vi": "mặc vào",
+      "pron_vi": "pút ôn",
+      "emoji": "👗"
+    },
+    {
+      "id": "d032-v07",
+      "en": "take off",
+      "vi": "cởi ra",
+      "pron_vi": "têik óp",
+      "emoji": "🧥"
+    },
+    {
+      "id": "d032-v08",
+      "en": "dry",
+      "vi": "làm khô, lau khô",
+      "pron_vi": "drai",
+      "emoji": "🌬️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d032-p01",
+      "en": "I wash my face every morning.",
+      "vi": "Tôi rửa mặt mỗi sáng.",
+      "reply_en": "Me too."
+    },
+    {
+      "id": "d032-p02",
+      "en": "She combs her hair before work.",
+      "vi": "Cô ấy chải tóc trước khi đi làm.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d032-p03",
+      "en": "He takes a shower at night.",
+      "vi": "Anh ấy tắm vào buổi tối.",
+      "reply_en": "Why at night?"
+    },
+    {
+      "id": "d032-p04",
+      "en": "Please put on your shoes.",
+      "vi": "Làm ơn mang giày vào.",
+      "reply_en": "OK, I'm ready."
+    }
+  ],
+  "grammar_tip": {
+    "title": "he/she/it thêm s/es",
+    "explain_vi": "Với he, she, it, động từ thêm s: comb thành combs. Động từ tận cùng -sh, -ch, -o thêm es: wash thành washes, go thành goes.",
+    "examples": [
+      "She washes her face.",
+      "He goes to work."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d032-v02",
+      "options": [
+        "shampoo",
+        "comb my hair",
+        "change clothes"
+      ],
+      "answer": "comb my hair"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d032-v03",
+      "options": [
+        "shampoo",
+        "comb my hair",
+        "toothpaste"
+      ],
+      "answer": "toothpaste"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d032-v07",
+      "options": [
+        "shampoo",
+        "put on",
+        "take off"
+      ],
+      "answer": "take off"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d032-v05",
+      "options": [
+        "put on",
+        "change clothes",
+        "comb my hair"
+      ],
+      "answer": "change clothes"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "take off",
+          "cởi ra"
+        ],
+        [
+          "comb my hair",
+          "chải tóc"
+        ],
+        [
+          "shampoo",
+          "dầu gội"
+        ],
+        [
+          "wash my face",
+          "rửa mặt"
+        ],
+        [
+          "change clothes",
+          "thay quần áo"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "cởi ra",
+      "options": [
+        "wash my face",
+        "comb my hair",
+        "take off"
+      ],
+      "answer": "take off"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "dầu gội",
+      "options": [
+        "take off",
+        "comb my hair",
+        "shampoo"
+      ],
+      "answer": "shampoo"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi rửa mặt mỗi sáng.",
+      "words": [
+        "face",
+        "wash",
+        "every",
+        "my",
+        "I",
+        "morning."
+      ],
+      "answer": "I wash my face every morning."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cô ấy chải tóc trước khi đi làm.",
+      "words": [
+        "her",
+        "before",
+        "work.",
+        "She",
+        "combs",
+        "hair"
+      ],
+      "answer": "She combs her hair before work."
+    },
+    {
+      "type": "arrange",
+      "vi": "Anh ấy tắm vào buổi tối.",
+      "words": [
+        "He",
+        "a",
+        "night.",
+        "takes",
+        "at",
+        "shower"
+      ],
+      "answer": "He takes a shower at night."
+    },
+    {
+      "type": "arrange",
+      "vi": "Làm ơn mang giày vào.",
+      "words": [
+        "shoes.",
+        "on",
+        "your",
+        "Please",
+        "put"
+      ],
+      "answer": "Please put on your shoes."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I wash my ____ every morning.",
+      "options": [
+        "toothpaste",
+        "face",
+        "shampoo"
+      ],
+      "answer": "face"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "She ____ her hair before work.",
+      "options": [
+        "combs",
+        "shampoo",
+        "dry"
+      ],
+      "answer": "combs"
+    }
+  ],
+  "review_from": [
+    31
+  ],
+  "speaking": {
+    "scenario_vi": "Kể các việc vệ sinh cá nhân buổi sáng và tối",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 32/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Kể các việc vệ sinh cá nhân buổi sáng và tối\nTÌNH HUỐNG: Kể các việc vệ sinh cá nhân buổi sáng và tối. Bạn đóng vai người bạn ở chung nhà; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I wash my face every morning.; She combs her hair before work.; He takes a shower at night.; Please put on your shoes.; wash my face; comb my hair; toothpaste; shampoo\nCỤM CŨ CẦN GÀI LẠI: What do you have for breakfast?; I usually have noodles for breakfast.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

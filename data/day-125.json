@@ -1,0 +1,266 @@
+{
+  "day": 125,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Nêu lý do",
+  "hero": "🧩",
+  "goal": "Cuối ngày bạn có thể: giải thích lý do cho quyết định của mình.",
+  "vocab": [
+    {
+      "id": "d125-v01",
+      "en": "because",
+      "vi": "bởi vì",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d125-v02",
+      "en": "so",
+      "vi": "nên",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d125-v03",
+      "en": "that's why",
+      "vi": "đó là lý do",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d125-v04",
+      "en": "the reason is",
+      "vi": "lý do là",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d125-v05",
+      "en": "therefore",
+      "vi": "do đó",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d125-v06",
+      "en": "for example",
+      "vi": "ví dụ",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d125-v07",
+      "en": "also",
+      "vi": "cũng, hơn nữa",
+      "emoji": "🧩"
+    },
+    {
+      "id": "d125-v08",
+      "en": "in addition",
+      "vi": "ngoài ra",
+      "emoji": "🧩"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d125-p01",
+      "en": "I like this city because it's quiet.",
+      "vi": "Tôi thích thành phố này vì nó yên tĩnh.",
+      "reply_en": "Me too."
+    },
+    {
+      "id": "d125-p02",
+      "en": "It was raining, so we stayed home.",
+      "vi": "Trời mưa nên chúng tôi ở nhà.",
+      "reply_en": "Makes sense."
+    },
+    {
+      "id": "d125-p03",
+      "en": "The reason is that I don't have time.",
+      "vi": "Lý do là tôi không có thời gian.",
+      "reply_en": "I understand."
+    },
+    {
+      "id": "d125-p04",
+      "en": "For example, I walk to work every day.",
+      "vi": "Ví dụ, ngày nào tôi cũng đi bộ đi làm.",
+      "reply_en": "Good habit."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Because / so / that's why",
+    "explain_vi": "Because + lý do. So + kết quả. That's why + kết quả (nhấn mạnh). I was tired, so I slept. = I slept because I was tired.",
+    "examples": [
+      "I was late because of the traffic."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d125-v07",
+      "options": [
+        "also",
+        "the reason is",
+        "because"
+      ],
+      "answer": "also"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d125-v08",
+      "options": [
+        "in addition",
+        "therefore",
+        "for example"
+      ],
+      "answer": "in addition"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d125-v06",
+      "options": [
+        "therefore",
+        "because",
+        "for example"
+      ],
+      "answer": "for example"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d125-v04",
+      "options": [
+        "also",
+        "the reason is",
+        "that's why"
+      ],
+      "answer": "the reason is"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "also",
+          "cũng, hơn nữa"
+        ],
+        [
+          "therefore",
+          "do đó"
+        ],
+        [
+          "that's why",
+          "đó là lý do"
+        ],
+        [
+          "for example",
+          "ví dụ"
+        ],
+        [
+          "the reason is",
+          "lý do là"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đó là lý do",
+      "options": [
+        "therefore",
+        "that's why",
+        "in addition"
+      ],
+      "answer": "that's why"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ví dụ",
+      "options": [
+        "because",
+        "for example",
+        "also"
+      ],
+      "answer": "for example"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thích thành phố này vì nó yên tĩnh.",
+      "words": [
+        "I",
+        "because",
+        "like",
+        "quiet.",
+        "city",
+        "this",
+        "it's"
+      ],
+      "answer": "I like this city because it's quiet."
+    },
+    {
+      "type": "arrange",
+      "vi": "Trời mưa nên chúng tôi ở nhà.",
+      "words": [
+        "It",
+        "home.",
+        "was",
+        "we",
+        "raining,",
+        "stayed",
+        "so"
+      ],
+      "answer": "It was raining, so we stayed home."
+    },
+    {
+      "type": "arrange",
+      "vi": "Lý do là tôi không có thời gian.",
+      "words": [
+        "that",
+        "The",
+        "I",
+        "reason",
+        "don't",
+        "time.",
+        "have",
+        "is"
+      ],
+      "answer": "The reason is that I don't have time."
+    },
+    {
+      "type": "arrange",
+      "vi": "Ví dụ, ngày nào tôi cũng đi bộ đi làm.",
+      "words": [
+        "For",
+        "day.",
+        "to",
+        "I",
+        "example,",
+        "work",
+        "walk",
+        "every"
+      ],
+      "answer": "For example, I walk to work every day."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I like ____ city because it's quiet.",
+      "options": [
+        "so",
+        "this",
+        "therefore"
+      ],
+      "answer": "this"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "It was ____, so we stayed home.",
+      "options": [
+        "therefore",
+        "also",
+        "raining"
+      ],
+      "answer": "raining"
+    }
+  ],
+  "review_from": [
+    123,
+    124
+  ],
+  "speaking": {
+    "scenario_vi": "Giải thích lý do cho quyết định của mình",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 125/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Giải thích lý do cho quyết định của mình\nTÌNH HUỐNG: Giải thích lý do cho quyết định của mình. Bạn đóng vai một người bạn hỏi tại sao; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I like this city because it's quiet.; It was raining, so we stayed home.; The reason is that I don't have time.; For example, I walk to work every day.; because; so; that's why; the reason is\nCỤM CŨ CẦN GÀI LẠI: This is the best restaurant in town.; Which is the most popular dish here?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

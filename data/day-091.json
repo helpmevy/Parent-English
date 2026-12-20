@@ -1,0 +1,261 @@
+{
+  "day": 91,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Hỏi đường",
+  "hero": "🧭",
+  "goal": "Cuối ngày bạn có thể: hỏi đường người lạ một cách lịch sự.",
+  "vocab": [
+    {
+      "id": "d091-v01",
+      "en": "excuse me",
+      "vi": "xin lỗi (để hỏi)",
+      "emoji": "🙋"
+    },
+    {
+      "id": "d091-v02",
+      "en": "far",
+      "vi": "xa",
+      "emoji": "📏"
+    },
+    {
+      "id": "d091-v03",
+      "en": "near",
+      "vi": "gần",
+      "emoji": "📍"
+    },
+    {
+      "id": "d091-v04",
+      "en": "station",
+      "vi": "nhà ga, trạm",
+      "emoji": "🚉"
+    },
+    {
+      "id": "d091-v05",
+      "en": "bank",
+      "vi": "ngân hàng",
+      "emoji": "🏦"
+    },
+    {
+      "id": "d091-v06",
+      "en": "pharmacy",
+      "vi": "hiệu thuốc",
+      "emoji": "💊"
+    },
+    {
+      "id": "d091-v07",
+      "en": "hospital",
+      "vi": "bệnh viện",
+      "emoji": "🏥"
+    },
+    {
+      "id": "d091-v08",
+      "en": "map",
+      "vi": "bản đồ",
+      "emoji": "🗺️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d091-p01",
+      "en": "Excuse me, where is the bank?",
+      "vi": "Xin lỗi, ngân hàng ở đâu?",
+      "reply_en": "It's on the next street."
+    },
+    {
+      "id": "d091-p02",
+      "en": "Is it far from here?",
+      "vi": "Chỗ đó có xa không?",
+      "reply_en": "No, it's five minutes on foot."
+    },
+    {
+      "id": "d091-p03",
+      "en": "How can I get to the station?",
+      "vi": "Tôi đến nhà ga bằng cách nào?",
+      "reply_en": "Go straight."
+    },
+    {
+      "id": "d091-p04",
+      "en": "Could you show me on the map?",
+      "vi": "Bạn chỉ giúp tôi trên bản đồ được không?",
+      "reply_en": "Sure."
+    }
+  ],
+  "grammar_tip": {
+    "title": "How can I get to...?",
+    "explain_vi": "Hỏi đường: Where is...? / How can I get to...? / Is there a... near here? Mở đầu bằng Excuse me cho lịch sự.",
+    "examples": [
+      "How can I get to the airport?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d091-v07",
+      "options": [
+        "bank",
+        "far",
+        "hospital"
+      ],
+      "answer": "hospital"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d091-v08",
+      "options": [
+        "map",
+        "pharmacy",
+        "bank"
+      ],
+      "answer": "map"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d091-v05",
+      "options": [
+        "far",
+        "hospital",
+        "bank"
+      ],
+      "answer": "bank"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d091-v03",
+      "options": [
+        "pharmacy",
+        "map",
+        "near"
+      ],
+      "answer": "near"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "map",
+          "bản đồ"
+        ],
+        [
+          "excuse me",
+          "xin lỗi (để hỏi)"
+        ],
+        [
+          "hospital",
+          "bệnh viện"
+        ],
+        [
+          "station",
+          "nhà ga, trạm"
+        ],
+        [
+          "near",
+          "gần"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "xin lỗi (để hỏi)",
+      "options": [
+        "station",
+        "far",
+        "excuse me"
+      ],
+      "answer": "excuse me"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "nhà ga, trạm",
+      "options": [
+        "pharmacy",
+        "bank",
+        "station"
+      ],
+      "answer": "station"
+    },
+    {
+      "type": "arrange",
+      "vi": "Xin lỗi, ngân hàng ở đâu?",
+      "words": [
+        "bank?",
+        "is",
+        "where",
+        "me,",
+        "the",
+        "Excuse"
+      ],
+      "answer": "Excuse me, where is the bank?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chỗ đó có xa không?",
+      "words": [
+        "here?",
+        "from",
+        "it",
+        "far",
+        "Is"
+      ],
+      "answer": "Is it far from here?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi đến nhà ga bằng cách nào?",
+      "words": [
+        "get",
+        "to",
+        "can",
+        "I",
+        "station?",
+        "How",
+        "the"
+      ],
+      "answer": "How can I get to the station?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn chỉ giúp tôi trên bản đồ được không?",
+      "words": [
+        "me",
+        "you",
+        "Could",
+        "show",
+        "map?",
+        "on",
+        "the"
+      ],
+      "answer": "Could you show me on the map?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Excuse me, ____ is the bank?",
+      "options": [
+        "bank",
+        "where",
+        "pharmacy"
+      ],
+      "answer": "where"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Is it far from ____?",
+      "options": [
+        "hospital",
+        "bank",
+        "here"
+      ],
+      "answer": "here"
+    }
+  ],
+  "review_from": [
+    88,
+    89
+  ],
+  "speaking": {
+    "scenario_vi": "Hỏi đường người lạ một cách lịch sự",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 91/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Hỏi đường người lạ một cách lịch sự\nTÌNH HUỐNG: Hỏi đường người lạ một cách lịch sự. Bạn đóng vai người qua đường; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Excuse me, where is the bank?; Is it far from here?; How can I get to the station?; Could you show me on the map?; excuse me; far; near; station\nCỤM CŨ CẦN GÀI LẠI: Excuse me, I have a problem.; I'm afraid this food is cold.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "day": 153,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Mô tả một nơi",
+  "hero": "🏞️",
+  "goal": "Cuối ngày bạn có thể: mô tả một nơi bạn thích bằng nhiều chi tiết.",
+  "vocab": [
+    {
+      "id": "d153-v01",
+      "en": "surrounded by",
+      "vi": "được bao quanh bởi",
+      "emoji": "🏞️"
+    },
+    {
+      "id": "d153-v02",
+      "en": "view",
+      "vi": "cảnh quan",
+      "emoji": "🏞️"
+    },
+    {
+      "id": "d153-v03",
+      "en": "peaceful",
+      "vi": "yên bình",
+      "emoji": "🏞️"
+    },
+    {
+      "id": "d153-v04",
+      "en": "lively",
+      "vi": "sôi động",
+      "emoji": "🏞️"
+    },
+    {
+      "id": "d153-v05",
+      "en": "atmosphere",
+      "vi": "bầu không khí",
+      "emoji": "🏞️"
+    },
+    {
+      "id": "d153-v06",
+      "en": "located",
+      "vi": "nằm ở",
+      "emoji": "🏞️"
+    },
+    {
+      "id": "d153-v07",
+      "en": "cozy",
+      "vi": "ấm cúng",
+      "emoji": "🏞️"
+    },
+    {
+      "id": "d153-v08",
+      "en": "is famous for",
+      "vi": "nổi tiếng về",
+      "emoji": "🏞️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d153-p01",
+      "en": "My hometown is surrounded by mountains.",
+      "vi": "Quê tôi được bao quanh bởi núi.",
+      "reply_en": "It sounds beautiful."
+    },
+    {
+      "id": "d153-p02",
+      "en": "The atmosphere is peaceful and friendly.",
+      "vi": "Bầu không khí yên bình và thân thiện.",
+      "reply_en": "I'd love to visit."
+    },
+    {
+      "id": "d153-p03",
+      "en": "It's located near the river.",
+      "vi": "Nó nằm gần dòng sông.",
+      "reply_en": "Is it far?"
+    },
+    {
+      "id": "d153-p04",
+      "en": "The café is small but very cozy.",
+      "vi": "Quán cà phê nhỏ nhưng rất ấm cúng.",
+      "reply_en": "I like cozy places."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Mô tả có tầng lớp",
+    "explain_vi": "Cấu trúc: vị trí, điểm nổi bật, không khí, cảm nhận cá nhân. Dùng tính từ giàu hình ảnh (peaceful, lively, cozy) thay vì chỉ good/nice.",
+    "examples": [
+      "It's peaceful and green."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d153-v07",
+      "options": [
+        "cozy",
+        "atmosphere",
+        "view"
+      ],
+      "answer": "cozy"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d153-v02",
+      "options": [
+        "cozy",
+        "view",
+        "located"
+      ],
+      "answer": "view"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d153-v03",
+      "options": [
+        "surrounded by",
+        "peaceful",
+        "atmosphere"
+      ],
+      "answer": "peaceful"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d153-v08",
+      "options": [
+        "atmosphere",
+        "view",
+        "is famous for"
+      ],
+      "answer": "is famous for"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "view",
+          "cảnh quan"
+        ],
+        [
+          "is famous for",
+          "nổi tiếng về"
+        ],
+        [
+          "peaceful",
+          "yên bình"
+        ],
+        [
+          "surrounded by",
+          "được bao quanh bởi"
+        ],
+        [
+          "atmosphere",
+          "bầu không khí"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ấm cúng",
+      "options": [
+        "peaceful",
+        "surrounded by",
+        "cozy"
+      ],
+      "answer": "cozy"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "được bao quanh bởi",
+      "options": [
+        "view",
+        "peaceful",
+        "surrounded by"
+      ],
+      "answer": "surrounded by"
+    },
+    {
+      "type": "arrange",
+      "vi": "Quê tôi được bao quanh bởi núi.",
+      "words": [
+        "My",
+        "by",
+        "surrounded",
+        "hometown",
+        "mountains.",
+        "is"
+      ],
+      "answer": "My hometown is surrounded by mountains."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bầu không khí yên bình và thân thiện.",
+      "words": [
+        "The",
+        "friendly.",
+        "is",
+        "and",
+        "peaceful",
+        "atmosphere"
+      ],
+      "answer": "The atmosphere is peaceful and friendly."
+    },
+    {
+      "type": "arrange",
+      "vi": "Nó nằm gần dòng sông.",
+      "words": [
+        "It's",
+        "located",
+        "river.",
+        "near",
+        "the"
+      ],
+      "answer": "It's located near the river."
+    },
+    {
+      "type": "arrange",
+      "vi": "Quán cà phê nhỏ nhưng rất ấm cúng.",
+      "words": [
+        "café",
+        "very",
+        "is",
+        "small",
+        "but",
+        "cozy.",
+        "The"
+      ],
+      "answer": "The café is small but very cozy."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "My hometown is ____ by mountains.",
+      "options": [
+        "lively",
+        "located",
+        "surrounded"
+      ],
+      "answer": "surrounded"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "The ____ is peaceful and friendly.",
+      "options": [
+        "atmosphere",
+        "cozy",
+        "lively"
+      ],
+      "answer": "atmosphere"
+    }
+  ],
+  "review_from": [
+    151,
+    152
+  ],
+  "speaking": {
+    "scenario_vi": "Mô tả một nơi bạn thích bằng nhiều chi tiết",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 153/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Mô tả một nơi bạn thích bằng nhiều chi tiết\nTÌNH HUỐNG: Mô tả một nơi bạn thích bằng nhiều chi tiết. Bạn đóng vai người bạn muốn biết; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): My hometown is surrounded by mountains.; The atmosphere is peaceful and friendly.; It's located near the river.; The café is small but very cozy.; surrounded by; view; peaceful; lively\nCỤM CŨ CẦN GÀI LẠI: It all started when I missed my flight.; While I was waiting, I met an old friend.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

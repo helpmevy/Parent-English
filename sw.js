@@ -1,14 +1,14 @@
-importScripts('./ui/cache.js')
+importScripts('./ui/cache.js?v=180')
 const nameKey='parent-english-v2-'+self.registration.scope
-const files=['./','index.html','style.css?v=calendar1','app.js?v=calendar1','speaking.js','ui/cache.js',...uiFiles,'manifest.json','mascot-192.png','mascot-512.png','data/roadmap.json','data/future.json']
-for(let n=1;n<=30;n++)files.push('data/day-'+String(n).padStart(3,'0')+'.json')
+const files=['./','index.html','style.css?v=course180','app.js?v=course180','speaking.js?v=180','ui/cache.js?v=180',...uiFiles,'manifest.json','mascot-192.png','mascot-512.png','data/roadmap.json?v=180']
+files.push('data/day-001.json')
 self.oninstall=e=>e.waitUntil(caches.open(nameKey).then(c=>c.addAll(files.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting()))
 self.onactivate=e=>e.waitUntil(self.clients.claim())
 async function get(request,audio=false){
  const cache=await caches.open(nameKey)
  const url=typeof request==='string'?request:request.url
  const old=await cache.match(url)
- if(audio&&old)return old
+ if((audio||url.endsWith('.webp'))&&old)return old
  try{
  const res=await fetch(url)
  if(res.ok&&res.status===200)await cache.put(url,res.clone())
@@ -16,7 +16,13 @@ async function get(request,audio=false){
  }catch{return old||Response.error()}
 }
 self.onmessage=e=>e.waitUntil((async()=>{
- for(const id of e.data)if(/^[\w-]+$/.test(id))await get('audio/'+id+'.mp3',true)
+ const {ids=[],pictures=[]}=Array.isArray(e.data)?{ids:e.data}:e.data
+ for(const name of new Set(pictures)){
+   if(/^[0-9a-f-]+$/.test(name))await get('art/'+name+'.webp',true)
+ }
+ for(const id of ids){
+   if(/^[a-zA-Z0-9_-]+$/.test(id))await get('audio/'+id+'.mp3',true)
+ }
 })())
 self.onfetch=e=>{
  const req=e.request

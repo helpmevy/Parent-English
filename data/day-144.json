@@ -1,0 +1,293 @@
+{
+  "day": 144,
+  "month": 5,
+  "type": "review",
+  "level": "B1",
+  "title": "Ôn tập ngày 139-143",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d139-v01",
+      "en": "should",
+      "vi": "nên",
+      "emoji": "💡"
+    },
+    {
+      "id": "d139-v02",
+      "en": "shouldn't",
+      "vi": "không nên",
+      "emoji": "💡"
+    },
+    {
+      "id": "d140-v01",
+      "en": "if",
+      "vi": "nếu",
+      "emoji": "🔀"
+    },
+    {
+      "id": "d140-v02",
+      "en": "unless",
+      "vi": "trừ khi",
+      "emoji": "🔀"
+    },
+    {
+      "id": "d141-v01",
+      "en": "why don't we",
+      "vi": "sao mình không",
+      "emoji": "🗨️"
+    },
+    {
+      "id": "d141-v02",
+      "en": "how about",
+      "vi": "hay là",
+      "emoji": "🗨️"
+    },
+    {
+      "id": "d142-v01",
+      "en": "the problem is",
+      "vi": "vấn đề là",
+      "emoji": "🧠"
+    },
+    {
+      "id": "d142-v02",
+      "en": "the reason",
+      "vi": "lý do",
+      "emoji": "🧠"
+    },
+    {
+      "id": "d143-v01",
+      "en": "calm down",
+      "vi": "bình tĩnh",
+      "emoji": "🕊️"
+    },
+    {
+      "id": "d143-v02",
+      "en": "misunderstanding",
+      "vi": "hiểu lầm",
+      "emoji": "🕊️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d139-p01",
+      "en": "You should talk to him.",
+      "vi": "Bạn nên nói chuyện với anh ấy.",
+      "reply_en": "Maybe you're right."
+    },
+    {
+      "id": "d140-p01",
+      "en": "If it rains, we'll stay home.",
+      "vi": "Nếu trời mưa, chúng ta sẽ ở nhà.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d141-p01",
+      "en": "Why don't we have dinner outside?",
+      "vi": "Sao mình không ăn tối bên ngoài?",
+      "reply_en": "Good idea."
+    },
+    {
+      "id": "d142-p01",
+      "en": "The problem is that we don't have enough time.",
+      "vi": "Vấn đề là chúng ta không đủ thời gian.",
+      "reply_en": "I see."
+    },
+    {
+      "id": "d143-p01",
+      "en": "I understand how you feel.",
+      "vi": "Tôi hiểu cảm giác của bạn.",
+      "reply_en": "Thank you."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d142-v02",
+      "options": [
+        "the reason",
+        "the problem is",
+        "shouldn't"
+      ],
+      "answer": "the reason"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d143-v01",
+      "options": [
+        "shouldn't",
+        "should",
+        "calm down"
+      ],
+      "answer": "calm down"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d140-v02",
+      "options": [
+        "misunderstanding",
+        "the reason",
+        "unless"
+      ],
+      "answer": "unless"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d141-v02",
+      "options": [
+        "if",
+        "why don't we",
+        "how about"
+      ],
+      "answer": "how about"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "the problem is",
+          "vấn đề là"
+        ],
+        [
+          "calm down",
+          "bình tĩnh"
+        ],
+        [
+          "the reason",
+          "lý do"
+        ],
+        [
+          "if",
+          "nếu"
+        ],
+        [
+          "unless",
+          "trừ khi"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "lý do",
+      "options": [
+        "calm down",
+        "if",
+        "the reason"
+      ],
+      "answer": "the reason"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "nếu",
+      "options": [
+        "if",
+        "should",
+        "the reason"
+      ],
+      "answer": "if"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn nên nói chuyện với anh ấy.",
+      "words": [
+        "him.",
+        "talk",
+        "to",
+        "should",
+        "You"
+      ],
+      "answer": "You should talk to him."
+    },
+    {
+      "type": "arrange",
+      "vi": "Nếu trời mưa, chúng ta sẽ ở nhà.",
+      "words": [
+        "we'll",
+        "it",
+        "rains,",
+        "home.",
+        "stay",
+        "If"
+      ],
+      "answer": "If it rains, we'll stay home."
+    },
+    {
+      "type": "arrange",
+      "vi": "Sao mình không ăn tối bên ngoài?",
+      "words": [
+        "we",
+        "have",
+        "Why",
+        "don't",
+        "dinner",
+        "outside?"
+      ],
+      "answer": "Why don't we have dinner outside?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Vấn đề là chúng ta không đủ thời gian.",
+      "words": [
+        "enough",
+        "have",
+        "time.",
+        "don't",
+        "that",
+        "we",
+        "The",
+        "is",
+        "problem"
+      ],
+      "answer": "The problem is that we don't have enough time."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi hiểu cảm giác của bạn.",
+      "words": [
+        "understand",
+        "feel.",
+        "how",
+        "I",
+        "you"
+      ],
+      "answer": "I understand how you feel."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "You should ____ to him.",
+      "options": [
+        "should",
+        "unless",
+        "talk"
+      ],
+      "answer": "talk"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "If it rains, we'll stay ____.",
+      "options": [
+        "if",
+        "home",
+        "shouldn't"
+      ],
+      "answer": "home"
+    }
+  ],
+  "review_from": [
+    139,
+    140,
+    141,
+    142,
+    143
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Đưa lời khuyên (should); If + hiện tại, will; Đề xuất; Giải thích vấn đề, tìm giải pháp; Xử lý bất đồng",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 144/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Đưa lời khuyên (should); If + hiện tại, will; Đề xuất; Giải thích vấn đề, tìm giải pháp; Xử lý bất đồng. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): You should talk to him.; If it rains, we'll stay home.; Why don't we have dinner outside?; The problem is that we don't have enough time.; I understand how you feel.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Đưa lời khuyên (should), If + hiện tại, will, Đề xuất, Giải thích vấn đề, tìm giải pháp, Xử lý bất đồng\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

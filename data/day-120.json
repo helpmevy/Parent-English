@@ -1,0 +1,290 @@
+{
+  "day": 120,
+  "month": 4,
+  "type": "test",
+  "level": "A2+",
+  "title": "Kiểm tra tháng 4",
+  "hero": "🏆",
+  "goal": "Hoàn thành bài kiểm tra nói 10 phút và biết mình đang ở đâu.",
+  "vocab": [
+    {
+      "id": "d115-v01",
+      "en": "battery",
+      "vi": "pin",
+      "emoji": "🔋"
+    },
+    {
+      "id": "d115-v02",
+      "en": "charger",
+      "vi": "dây sạc",
+      "emoji": "🔌"
+    },
+    {
+      "id": "d116-v01",
+      "en": "technical support",
+      "vi": "hỗ trợ kỹ thuật",
+      "emoji": "🛠️"
+    },
+    {
+      "id": "d116-v02",
+      "en": "problem",
+      "vi": "vấn đề",
+      "emoji": "⚠️"
+    },
+    {
+      "id": "d117-v01",
+      "en": "appointment",
+      "vi": "cuộc hẹn",
+      "emoji": "📋"
+    },
+    {
+      "id": "d117-v02",
+      "en": "available",
+      "vi": "có thể (còn trống)",
+      "emoji": "✅"
+    },
+    {
+      "id": "d118-v01",
+      "en": "speak to",
+      "vi": "nói chuyện với",
+      "emoji": "☎️"
+    },
+    {
+      "id": "d118-v02",
+      "en": "hold on",
+      "vi": "chờ máy",
+      "emoji": "⏳"
+    },
+    {
+      "id": "d119-v01",
+      "en": "subject",
+      "vi": "tiêu đề",
+      "emoji": "🏷️"
+    },
+    {
+      "id": "d119-v02",
+      "en": "dear",
+      "vi": "kính gửi",
+      "emoji": "💌"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d093-p01",
+      "en": "One ticket to the city center, please.",
+      "vi": "Cho tôi một vé vào trung tâm.",
+      "reply_en": "One-way or return?"
+    },
+    {
+      "id": "d099-p01",
+      "en": "What is the local specialty?",
+      "vi": "Món đặc sản của vùng này là gì?",
+      "reply_en": "Try the grilled fish."
+    },
+    {
+      "id": "d105-p01",
+      "en": "Would you like to have dinner with me?",
+      "vi": "Bạn muốn ăn tối cùng tôi không?",
+      "reply_en": "I'd love to."
+    },
+    {
+      "id": "d111-p01",
+      "en": "Happy birthday!",
+      "vi": "Chúc mừng sinh nhật!",
+      "reply_en": "Thank you!"
+    },
+    {
+      "id": "d117-p01",
+      "en": "I'd like to make an appointment.",
+      "vi": "Tôi muốn đặt lịch hẹn.",
+      "reply_en": "What day would you like?"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Chuẩn bị kiểm tra",
+    "explain_vi": "Hôm nay làm bài kiểm tra nói. Đừng lo sai, mục đích là biết mình cần ôn gì. Trả lời bằng câu rõ, đầy đủ.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d116-v01",
+      "options": [
+        "available",
+        "speak to",
+        "technical support"
+      ],
+      "answer": "technical support"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d118-v01",
+      "options": [
+        "speak to",
+        "technical support",
+        "subject"
+      ],
+      "answer": "speak to"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d115-v01",
+      "options": [
+        "available",
+        "dear",
+        "battery"
+      ],
+      "answer": "battery"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d117-v01",
+      "options": [
+        "subject",
+        "technical support",
+        "appointment"
+      ],
+      "answer": "appointment"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "dear",
+          "kính gửi"
+        ],
+        [
+          "battery",
+          "pin"
+        ],
+        [
+          "charger",
+          "dây sạc"
+        ],
+        [
+          "available",
+          "có thể (còn trống)"
+        ],
+        [
+          "hold on",
+          "chờ máy"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "pin",
+      "options": [
+        "battery",
+        "dear",
+        "hold on"
+      ],
+      "answer": "battery"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tiêu đề",
+      "options": [
+        "subject",
+        "charger",
+        "appointment"
+      ],
+      "answer": "subject"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cho tôi một vé vào trung tâm.",
+      "words": [
+        "the",
+        "please.",
+        "One",
+        "city",
+        "ticket",
+        "to",
+        "center,"
+      ],
+      "answer": "One ticket to the city center, please."
+    },
+    {
+      "type": "arrange",
+      "vi": "Món đặc sản của vùng này là gì?",
+      "words": [
+        "is",
+        "the",
+        "local",
+        "What",
+        "specialty?"
+      ],
+      "answer": "What is the local specialty?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn muốn ăn tối cùng tôi không?",
+      "words": [
+        "me?",
+        "dinner",
+        "Would",
+        "like",
+        "to",
+        "have",
+        "with",
+        "you"
+      ],
+      "answer": "Would you like to have dinner with me?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúc mừng sinh nhật!",
+      "words": [
+        "birthday!",
+        "Happy"
+      ],
+      "answer": "Happy birthday!"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn đặt lịch hẹn.",
+      "words": [
+        "to",
+        "like",
+        "I'd",
+        "appointment.",
+        "make",
+        "an"
+      ],
+      "answer": "I'd like to make an appointment."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "One ticket to ____ city center, please.",
+      "options": [
+        "available",
+        "subject",
+        "the"
+      ],
+      "answer": "the"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What is the ____ specialty?",
+      "options": [
+        "appointment",
+        "charger",
+        "local"
+      ],
+      "answer": "local"
+    }
+  ],
+  "review_from": [
+    115,
+    116,
+    117,
+    118,
+    119
+  ],
+  "speaking": {
+    "scenario_vi": "Kiểm tra tháng 4",
+    "minutes": 20,
+    "prompt": "Bạn là giám khảo tiếng Anh chuyên nghiệp, thân thiện, quen đánh giá người lớn Việt Nam học theo lộ trình. Hôm nay là NGÀY 120/180: KIỂM TRA THÁNG 4, trình độ A2+, thời lượng khoảng 10 phút.\n\nNHIỆM VỤ: phỏng vấn học viên bằng tiếng Anh, hỏi lần lượt khoảng 10-12 câu về các chủ đề: Chỉ đường; Sân bay, check-in; Ăn uống khi du lịch; Kế hoạch (going to); Nhận lời, từ chối lịch sự; Hỏi thăm, khen ngợi; Xin phép; Đặt lịch hẹn. Câu hỏi tăng dần độ khó.\n\nQUY TẮC:\n1. Nói chậm và rõ. Nếu học viên không hiểu, nhắc lại chậm hơn một lần.\n2. TRONG KHI KIỂM TRA không sửa lỗi, chỉ ghi nhận. Có thể động viên ngắn.\n3. Nếu học viên im lặng quá lâu, gợi ý 1 câu mẫu rồi chuyển câu khác.\n4. Kết thúc, nhận xét bằng tiếng Việt: chấm trên 10 cho 4 tiêu chí (phát âm, từ vựng, ngữ pháp, phản xạ và độ trôi chảy), liệt kê 5 lỗi hay gặp nhất, nêu 3 chủ đề nên ôn lại nếu điểm thấp, và kết luận: ĐẠT (trên 6/10) hoặc CẦN ÔN LẠI TRƯỚC KHI SANG GIAI ĐOẠN SAU.\n5. Bắt đầu ngay bằng lời chào và câu hỏi đầu tiên."
+  }
+}

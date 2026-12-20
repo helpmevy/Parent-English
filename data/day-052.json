@@ -1,0 +1,270 @@
+{
+  "day": 52,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Nhà hàng: đặt bàn, thanh toán",
+  "hero": "🍷",
+  "goal": "Cuối ngày bạn có thể: đặt bàn, gọi món và thanh toán ở nhà hàng.",
+  "vocab": [
+    {
+      "id": "d052-v01",
+      "en": "reservation",
+      "vi": "việc đặt chỗ",
+      "pron_vi": "re-zơ-vê-sần",
+      "emoji": "📞"
+    },
+    {
+      "id": "d052-v02",
+      "en": "table for four",
+      "vi": "bàn cho bốn người",
+      "pron_vi": "têi-bồ pho pho",
+      "emoji": "🪑"
+    },
+    {
+      "id": "d052-v03",
+      "en": "waiter",
+      "vi": "nhân viên phục vụ",
+      "pron_vi": "guê-tơ",
+      "emoji": "🤵"
+    },
+    {
+      "id": "d052-v04",
+      "en": "starter",
+      "vi": "món khai vị",
+      "pron_vi": "xtá-tơ",
+      "emoji": "🥗"
+    },
+    {
+      "id": "d052-v05",
+      "en": "main course",
+      "vi": "món chính",
+      "pron_vi": "mêin co-x",
+      "emoji": "🍛"
+    },
+    {
+      "id": "d052-v06",
+      "en": "dessert",
+      "vi": "món tráng miệng",
+      "pron_vi": "đi-zớt",
+      "emoji": "🍰"
+    },
+    {
+      "id": "d052-v07",
+      "en": "tip",
+      "vi": "tiền boa",
+      "pron_vi": "típ",
+      "emoji": "💵"
+    },
+    {
+      "id": "d052-v08",
+      "en": "card",
+      "vi": "thẻ",
+      "pron_vi": "cát",
+      "emoji": "💳"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d052-p01",
+      "en": "I'd like to book a table for four.",
+      "vi": "Tôi muốn đặt bàn cho bốn người.",
+      "reply_en": "For what time?"
+    },
+    {
+      "id": "d052-p02",
+      "en": "Do you have a table by the window?",
+      "vi": "Có bàn cạnh cửa sổ không?",
+      "reply_en": "Yes, we do."
+    },
+    {
+      "id": "d052-p03",
+      "en": "What do you recommend?",
+      "vi": "Bạn gợi ý món nào?",
+      "reply_en": "The grilled fish is good."
+    },
+    {
+      "id": "d052-p04",
+      "en": "Can we pay by card?",
+      "vi": "Chúng tôi trả bằng thẻ được không?",
+      "reply_en": "Of course."
+    }
+  ],
+  "grammar_tip": {
+    "title": "I'd like to + động từ",
+    "explain_vi": "I'd like to = I would like to, lịch sự hơn I want to. I'd like to book a table. I'd like to order.",
+    "examples": [
+      "I'd like to pay.",
+      "I'd like to ask a question."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d052-v01",
+      "options": [
+        "reservation",
+        "card",
+        "main course"
+      ],
+      "answer": "reservation"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d052-v03",
+      "options": [
+        "tip",
+        "waiter",
+        "reservation"
+      ],
+      "answer": "waiter"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d052-v07",
+      "options": [
+        "main course",
+        "waiter",
+        "tip"
+      ],
+      "answer": "tip"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d052-v08",
+      "options": [
+        "reservation",
+        "card",
+        "tip"
+      ],
+      "answer": "card"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "starter",
+          "món khai vị"
+        ],
+        [
+          "table for four",
+          "bàn cho bốn người"
+        ],
+        [
+          "dessert",
+          "món tráng miệng"
+        ],
+        [
+          "main course",
+          "món chính"
+        ],
+        [
+          "tip",
+          "tiền boa"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "món chính",
+      "options": [
+        "main course",
+        "tip",
+        "waiter"
+      ],
+      "answer": "main course"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "món khai vị",
+      "options": [
+        "reservation",
+        "card",
+        "starter"
+      ],
+      "answer": "starter"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn đặt bàn cho bốn người.",
+      "words": [
+        "like",
+        "book",
+        "I'd",
+        "table",
+        "for",
+        "a",
+        "four.",
+        "to"
+      ],
+      "answer": "I'd like to book a table for four."
+    },
+    {
+      "type": "arrange",
+      "vi": "Có bàn cạnh cửa sổ không?",
+      "words": [
+        "table",
+        "the",
+        "window?",
+        "you",
+        "Do",
+        "a",
+        "have",
+        "by"
+      ],
+      "answer": "Do you have a table by the window?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn gợi ý món nào?",
+      "words": [
+        "you",
+        "recommend?",
+        "What",
+        "do"
+      ],
+      "answer": "What do you recommend?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúng tôi trả bằng thẻ được không?",
+      "words": [
+        "by",
+        "card?",
+        "Can",
+        "we",
+        "pay"
+      ],
+      "answer": "Can we pay by card?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'd like to book a table ____ four.",
+      "options": [
+        "starter",
+        "reservation",
+        "for"
+      ],
+      "answer": "for"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Do you have a table by the ____?",
+      "options": [
+        "tip",
+        "starter",
+        "window"
+      ],
+      "answer": "window"
+    }
+  ],
+  "review_from": [
+    50,
+    51
+  ],
+  "speaking": {
+    "scenario_vi": "Đặt bàn, gọi món và thanh toán ở nhà hàng",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 52/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Đặt bàn, gọi món và thanh toán ở nhà hàng\nTÌNH HUỐNG: Đặt bàn, gọi món và thanh toán ở nhà hàng. Bạn đóng vai nhân viên nhà hàng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like to book a table for four.; Do you have a table by the window?; What do you recommend?; Can we pay by card?; reservation; table for four; waiter; starter\nCỤM CŨ CẦN GÀI LẠI: First, wash the rice.; Then add some water.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

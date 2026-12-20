@@ -1,0 +1,251 @@
+{
+  "day": 111,
+  "month": 4,
+  "type": "learn",
+  "level": "A2+",
+  "title": "Tiệc tùng, chúc mừng",
+  "hero": "🎂",
+  "goal": "Cuối ngày bạn có thể: chúc mừng và nói chuyện ở buổi tiệc.",
+  "vocab": [
+    {
+      "id": "d111-v01",
+      "en": "birthday",
+      "vi": "sinh nhật",
+      "emoji": "🎂"
+    },
+    {
+      "id": "d111-v02",
+      "en": "wedding",
+      "vi": "đám cưới",
+      "emoji": "💒"
+    },
+    {
+      "id": "d111-v03",
+      "en": "congratulations",
+      "vi": "chúc mừng",
+      "emoji": "🎉"
+    },
+    {
+      "id": "d111-v04",
+      "en": "gift",
+      "vi": "quà",
+      "emoji": "🎁"
+    },
+    {
+      "id": "d111-v05",
+      "en": "cheers",
+      "vi": "cạn ly",
+      "emoji": "🥂"
+    },
+    {
+      "id": "d111-v06",
+      "en": "celebrate",
+      "vi": "ăn mừng",
+      "emoji": "🎊"
+    },
+    {
+      "id": "d111-v07",
+      "en": "invite",
+      "vi": "mời",
+      "emoji": "💌"
+    },
+    {
+      "id": "d111-v08",
+      "en": "have fun",
+      "vi": "vui vẻ nhé",
+      "emoji": "😄"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d111-p01",
+      "en": "Happy birthday!",
+      "vi": "Chúc mừng sinh nhật!",
+      "reply_en": "Thank you!"
+    },
+    {
+      "id": "d111-p02",
+      "en": "Congratulations on your new job!",
+      "vi": "Chúc mừng bạn có công việc mới!",
+      "reply_en": "Thanks a lot."
+    },
+    {
+      "id": "d111-p03",
+      "en": "This is a small gift for you.",
+      "vi": "Đây là món quà nhỏ cho bạn.",
+      "reply_en": "You shouldn't have!"
+    },
+    {
+      "id": "d111-p04",
+      "en": "Cheers!",
+      "vi": "Cạn ly!",
+      "reply_en": "Cheers!"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Chúc mừng",
+    "explain_vi": "Happy birthday! Congratulations on + danh từ/V-ing! Best wishes! Merry Christmas! Happy New Year! Nhận quà: Thank you, that's so thoughtful.",
+    "examples": [
+      "Congratulations on your wedding!"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d111-v02",
+      "options": [
+        "wedding",
+        "congratulations",
+        "cheers"
+      ],
+      "answer": "wedding"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d111-v08",
+      "options": [
+        "cheers",
+        "invite",
+        "have fun"
+      ],
+      "answer": "have fun"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d111-v01",
+      "options": [
+        "congratulations",
+        "birthday",
+        "celebrate"
+      ],
+      "answer": "birthday"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d111-v03",
+      "options": [
+        "congratulations",
+        "birthday",
+        "have fun"
+      ],
+      "answer": "congratulations"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "gift",
+          "quà"
+        ],
+        [
+          "celebrate",
+          "ăn mừng"
+        ],
+        [
+          "congratulations",
+          "chúc mừng"
+        ],
+        [
+          "wedding",
+          "đám cưới"
+        ],
+        [
+          "have fun",
+          "vui vẻ nhé"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chúc mừng",
+      "options": [
+        "cheers",
+        "congratulations",
+        "gift"
+      ],
+      "answer": "congratulations"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "sinh nhật",
+      "options": [
+        "wedding",
+        "congratulations",
+        "birthday"
+      ],
+      "answer": "birthday"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúc mừng sinh nhật!",
+      "words": [
+        "birthday!",
+        "Happy"
+      ],
+      "answer": "Happy birthday!"
+    },
+    {
+      "type": "arrange",
+      "vi": "Chúc mừng bạn có công việc mới!",
+      "words": [
+        "on",
+        "Congratulations",
+        "your",
+        "new",
+        "job!"
+      ],
+      "answer": "Congratulations on your new job!"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đây là món quà nhỏ cho bạn.",
+      "words": [
+        "This",
+        "you.",
+        "for",
+        "small",
+        "gift",
+        "a",
+        "is"
+      ],
+      "answer": "This is a small gift for you."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cạn ly!",
+      "words": [
+        "Cheers!"
+      ],
+      "answer": "Cheers!"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Happy ____!",
+      "options": [
+        "cheers",
+        "celebrate",
+        "birthday"
+      ],
+      "answer": "birthday"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Congratulations on ____ new job!",
+      "options": [
+        "your",
+        "congratulations",
+        "birthday"
+      ],
+      "answer": "your"
+    }
+  ],
+  "review_from": [
+    109,
+    110
+  ],
+  "speaking": {
+    "scenario_vi": "Chúc mừng và nói chuyện ở buổi tiệc",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 111/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Chúc mừng và nói chuyện ở buổi tiệc\nTÌNH HUỐNG: Chúc mừng và nói chuyện ở buổi tiệc. Bạn đóng vai người bạn ở buổi tiệc; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Happy birthday!; Congratulations on your new job!; This is a small gift for you.; Cheers!; birthday; wedding; congratulations; gift\nCỤM CŨ CẦN GÀI LẠI: How's it going?; You look great today.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  }
+}

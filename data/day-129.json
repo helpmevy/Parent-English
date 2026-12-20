@@ -1,0 +1,267 @@
+{
+  "day": 129,
+  "month": 5,
+  "type": "learn",
+  "level": "B1",
+  "title": "Chuyện lần đầu tiên",
+  "hero": "🌟",
+  "goal": "Cuối ngày bạn có thể: kể về lần đầu làm một điều gì đó.",
+  "vocab": [
+    {
+      "id": "d129-v01",
+      "en": "the first time",
+      "vi": "lần đầu tiên",
+      "emoji": "🌟"
+    },
+    {
+      "id": "d129-v02",
+      "en": "I was nervous",
+      "vi": "tôi đã lo lắng",
+      "emoji": "🌟"
+    },
+    {
+      "id": "d129-v03",
+      "en": "excited",
+      "vi": "háo hức",
+      "emoji": "🌟"
+    },
+    {
+      "id": "d129-v04",
+      "en": "surprised",
+      "vi": "ngạc nhiên",
+      "emoji": "🌟"
+    },
+    {
+      "id": "d129-v05",
+      "en": "at first",
+      "vi": "lúc đầu",
+      "emoji": "🌟"
+    },
+    {
+      "id": "d129-v06",
+      "en": "later",
+      "vi": "về sau",
+      "emoji": "🌟"
+    },
+    {
+      "id": "d129-v07",
+      "en": "it was a great experience",
+      "vi": "đó là trải nghiệm tuyệt vời",
+      "emoji": "🌟"
+    },
+    {
+      "id": "d129-v08",
+      "en": "I will never forget",
+      "vi": "tôi sẽ không bao giờ quên",
+      "emoji": "🌟"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d129-p01",
+      "en": "It was my first time on a plane.",
+      "vi": "Đó là lần đầu tôi đi máy bay.",
+      "reply_en": "Were you nervous?"
+    },
+    {
+      "id": "d129-p02",
+      "en": "At first, I was scared, but later I enjoyed it.",
+      "vi": "Lúc đầu tôi sợ, nhưng sau đó tôi thích.",
+      "reply_en": "That's great."
+    },
+    {
+      "id": "d129-p03",
+      "en": "I have never seen the sea before.",
+      "vi": "Trước đó tôi chưa từng thấy biển.",
+      "reply_en": "How did you feel?"
+    },
+    {
+      "id": "d129-p04",
+      "en": "I will never forget that day.",
+      "vi": "Tôi sẽ không bao giờ quên ngày đó.",
+      "reply_en": "It sounds special."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Present perfect và past simple",
+    "explain_vi": "Có mốc thời gian cụ thể thì dùng quá khứ đơn: I went there in 2019. Nói kinh nghiệm chung, không có mốc: I have been there.",
+    "examples": [
+      "I have been there. I went in 2019."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d129-v05",
+      "options": [
+        "later",
+        "at first",
+        "the first time"
+      ],
+      "answer": "at first"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d129-v01",
+      "options": [
+        "the first time",
+        "I was nervous",
+        "I will never forget"
+      ],
+      "answer": "the first time"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d129-v08",
+      "options": [
+        "surprised",
+        "I will never forget",
+        "it was a great experience"
+      ],
+      "answer": "I will never forget"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d129-v03",
+      "options": [
+        "at first",
+        "excited",
+        "surprised"
+      ],
+      "answer": "excited"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "it was a great experience",
+          "đó là trải nghiệm tuyệt vời"
+        ],
+        [
+          "excited",
+          "háo hức"
+        ],
+        [
+          "I will never forget",
+          "tôi sẽ không bao giờ quên"
+        ],
+        [
+          "the first time",
+          "lần đầu tiên"
+        ],
+        [
+          "surprised",
+          "ngạc nhiên"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tôi đã lo lắng",
+      "options": [
+        "surprised",
+        "excited",
+        "I was nervous"
+      ],
+      "answer": "I was nervous"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ngạc nhiên",
+      "options": [
+        "surprised",
+        "excited",
+        "it was a great experience"
+      ],
+      "answer": "surprised"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đó là lần đầu tôi đi máy bay.",
+      "words": [
+        "was",
+        "plane.",
+        "first",
+        "on",
+        "It",
+        "a",
+        "time",
+        "my"
+      ],
+      "answer": "It was my first time on a plane."
+    },
+    {
+      "type": "arrange",
+      "vi": "Lúc đầu tôi sợ, nhưng sau đó tôi thích.",
+      "words": [
+        "first,",
+        "I",
+        "enjoyed",
+        "I",
+        "scared,",
+        "it.",
+        "At",
+        "later",
+        "but",
+        "was"
+      ],
+      "answer": "At first, I was scared, but later I enjoyed it."
+    },
+    {
+      "type": "arrange",
+      "vi": "Trước đó tôi chưa từng thấy biển.",
+      "words": [
+        "sea",
+        "never",
+        "before.",
+        "the",
+        "seen",
+        "have",
+        "I"
+      ],
+      "answer": "I have never seen the sea before."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi sẽ không bao giờ quên ngày đó.",
+      "words": [
+        "never",
+        "I",
+        "forget",
+        "day.",
+        "that",
+        "will"
+      ],
+      "answer": "I will never forget that day."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "It was my first ____ on a plane.",
+      "options": [
+        "excited",
+        "surprised",
+        "time"
+      ],
+      "answer": "time"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "At first, I was scared, but ____ I enjoyed it.",
+      "options": [
+        "excited",
+        "later",
+        "surprised"
+      ],
+      "answer": "later"
+    }
+  ],
+  "review_from": [
+    127,
+    128
+  ],
+  "speaking": {
+    "scenario_vi": "Kể về lần đầu làm một điều gì đó",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 129/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Kể về lần đầu làm một điều gì đó\nTÌNH HUỐNG: Kể về lần đầu làm một điều gì đó. Bạn đóng vai một người bạn thích nghe chuyện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): It was my first time on a plane.; At first, I was scared, but later I enjoyed it.; I have never seen the sea before.; I will never forget that day.; the first time; I was nervous; excited; surprised\nCỤM CŨ CẦN GÀI LẠI: How long have you lived here?; I have worked here since 2020.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "day": 60,
+  "month": 2,
+  "type": "test",
+  "level": "A1+",
+  "title": "Kiểm tra tháng 2",
+  "hero": "🏆",
+  "goal": "Hoàn thành bài kiểm tra nói 5-8 phút và biết mình đang ở đâu.",
+  "vocab": [
+    {
+      "id": "d055-v01",
+      "en": "shirt",
+      "vi": "áo sơ mi",
+      "pron_vi": "sớt",
+      "emoji": "👔"
+    },
+    {
+      "id": "d055-v02",
+      "en": "pants",
+      "vi": "quần dài",
+      "pron_vi": "pan-x",
+      "emoji": "👖"
+    },
+    {
+      "id": "d056-v01",
+      "en": "size",
+      "vi": "cỡ",
+      "pron_vi": "xai-z",
+      "emoji": "📏"
+    },
+    {
+      "id": "d056-v02",
+      "en": "try on",
+      "vi": "thử (đồ)",
+      "pron_vi": "trai ôn",
+      "emoji": "👗"
+    },
+    {
+      "id": "d057-v01",
+      "en": "sunny",
+      "vi": "có nắng",
+      "pron_vi": "xăn-ni",
+      "emoji": "☀️"
+    },
+    {
+      "id": "d057-v02",
+      "en": "rainy",
+      "vi": "có mưa",
+      "pron_vi": "rây-ni",
+      "emoji": "🌧️"
+    },
+    {
+      "id": "d058-v01",
+      "en": "spring",
+      "vi": "mùa xuân",
+      "pron_vi": "xờ-pring",
+      "emoji": "🌸"
+    },
+    {
+      "id": "d058-v02",
+      "en": "summer",
+      "vi": "mùa hè",
+      "pron_vi": "xăm-mơ",
+      "emoji": "🏖️"
+    },
+    {
+      "id": "d059-v01",
+      "en": "hiking",
+      "vi": "đi bộ đường dài",
+      "pron_vi": "hai-kinh",
+      "emoji": "🥾"
+    },
+    {
+      "id": "d059-v02",
+      "en": "cooking",
+      "vi": "nấu ăn (sở thích)",
+      "pron_vi": "cúc-kinh",
+      "emoji": "👩‍🍳"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d033-p01",
+      "en": "What time do you have lunch?",
+      "vi": "Mấy giờ bạn ăn trưa?",
+      "reply_en": "At twelve."
+    },
+    {
+      "id": "d039-p01",
+      "en": "I need some vegetables.",
+      "vi": "Tôi cần ít rau.",
+      "reply_en": "OK, over there."
+    },
+    {
+      "id": "d045-p01",
+      "en": "Can you ride a bike?",
+      "vi": "Bạn đi xe đạp được không?",
+      "reply_en": "Yes, I can."
+    },
+    {
+      "id": "d051-p01",
+      "en": "First, wash the rice.",
+      "vi": "Đầu tiên, vo gạo.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d057-p01",
+      "en": "It's sunny today.",
+      "vi": "Hôm nay trời nắng.",
+      "reply_en": "It's beautiful."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Chuẩn bị kiểm tra",
+    "explain_vi": "Hôm nay làm bài kiểm tra nói. Đừng lo sai, mục đích là biết mình cần ôn gì. Trả lời bằng câu rõ, đầy đủ.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d059-v02",
+      "options": [
+        "cooking",
+        "hiking",
+        "shirt"
+      ],
+      "answer": "cooking"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d058-v02",
+      "options": [
+        "summer",
+        "try on",
+        "spring"
+      ],
+      "answer": "summer"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d055-v02",
+      "options": [
+        "cooking",
+        "pants",
+        "rainy"
+      ],
+      "answer": "pants"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d056-v01",
+      "options": [
+        "cooking",
+        "rainy",
+        "size"
+      ],
+      "answer": "size"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "rainy",
+          "có mưa"
+        ],
+        [
+          "spring",
+          "mùa xuân"
+        ],
+        [
+          "pants",
+          "quần dài"
+        ],
+        [
+          "shirt",
+          "áo sơ mi"
+        ],
+        [
+          "summer",
+          "mùa hè"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "mùa hè",
+      "options": [
+        "summer",
+        "spring",
+        "hiking"
+      ],
+      "answer": "summer"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "nấu ăn (sở thích)",
+      "options": [
+        "cooking",
+        "hiking",
+        "pants"
+      ],
+      "answer": "cooking"
+    },
+    {
+      "type": "arrange",
+      "vi": "Mấy giờ bạn ăn trưa?",
+      "words": [
+        "you",
+        "lunch?",
+        "have",
+        "do",
+        "time",
+        "What"
+      ],
+      "answer": "What time do you have lunch?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi cần ít rau.",
+      "words": [
+        "need",
+        "vegetables.",
+        "some",
+        "I"
+      ],
+      "answer": "I need some vegetables."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn đi xe đạp được không?",
+      "words": [
+        "Can",
+        "a",
+        "you",
+        "ride",
+        "bike?"
+      ],
+      "answer": "Can you ride a bike?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đầu tiên, vo gạo.",
+      "words": [
+        "rice.",
+        "the",
+        "First,",
+        "wash"
+      ],
+      "answer": "First, wash the rice."
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm nay trời nắng.",
+      "words": [
+        "today.",
+        "It's",
+        "sunny"
+      ],
+      "answer": "It's sunny today."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What time do you have ____?",
+      "options": [
+        "lunch",
+        "sunny",
+        "shirt"
+      ],
+      "answer": "lunch"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I need ____ vegetables.",
+      "options": [
+        "shirt",
+        "some",
+        "spring"
+      ],
+      "answer": "some"
+    }
+  ],
+  "review_from": [
+    55,
+    56,
+    57,
+    58,
+    59
+  ],
+  "speaking": {
+    "scenario_vi": "Kiểm tra tháng 2",
+    "minutes": 20,
+    "prompt": "Bạn là giám khảo tiếng Anh chuyên nghiệp, thân thiện, quen đánh giá người lớn Việt Nam học theo lộ trình. Hôm nay là NGÀY 60/180: KIỂM TRA THÁNG 2, trình độ A1+, thời lượng khoảng 5-8 phút.\n\nNHIỆM VỤ: phỏng vấn học viên bằng tiếng Anh, hỏi lần lượt khoảng 10-12 câu về các chủ đề: Vệ sinh, tắm rửa, thay đồ; Buổi tối, đi ngủ; Đi chợ, siêu thị; Chăm con; Quy tắc trong nhà; Thịt, cá, gia vị; Khẩu vị, dị ứng, ăn kiêng; Thời tiết. Câu hỏi tăng dần độ khó.\n\nQUY TẮC:\n1. Nói chậm và rõ. Nếu học viên không hiểu, nhắc lại chậm hơn một lần.\n2. TRONG KHI KIỂM TRA không sửa lỗi, chỉ ghi nhận. Có thể động viên ngắn.\n3. Nếu học viên im lặng quá lâu, gợi ý 1 câu mẫu rồi chuyển câu khác.\n4. Kết thúc, nhận xét bằng tiếng Việt: chấm trên 10 cho 4 tiêu chí (phát âm, từ vựng, ngữ pháp, phản xạ và độ trôi chảy), liệt kê 5 lỗi hay gặp nhất, nêu 3 chủ đề nên ôn lại nếu điểm thấp, và kết luận: ĐẠT (trên 6/10) hoặc CẦN ÔN LẠI TRƯỚC KHI SANG GIAI ĐOẠN SAU.\n5. Bắt đầu ngay bằng lời chào và câu hỏi đầu tiên."
+  }
+}

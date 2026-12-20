@@ -1,0 +1,268 @@
+{
+  "day": 89,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Phàn nàn lịch sự",
+  "hero": "🙇",
+  "goal": "Cuối ngày bạn có thể: phàn nàn về vấn đề một cách lịch sự.",
+  "vocab": [
+    {
+      "id": "d089-v01",
+      "en": "complaint",
+      "vi": "lời phàn nàn",
+      "pron_vi": "cầm-plên-t",
+      "emoji": "😠"
+    },
+    {
+      "id": "d089-v02",
+      "en": "problem",
+      "vi": "vấn đề",
+      "pron_vi": "pró-blầm",
+      "emoji": "⚠️"
+    },
+    {
+      "id": "d089-v03",
+      "en": "wrong",
+      "vi": "sai",
+      "pron_vi": "rong",
+      "emoji": "❌"
+    },
+    {
+      "id": "d089-v04",
+      "en": "cold",
+      "vi": "nguội, lạnh",
+      "pron_vi": "cổuld",
+      "emoji": "🥶"
+    },
+    {
+      "id": "d089-v05",
+      "en": "dirty",
+      "vi": "bẩn",
+      "pron_vi": "đớ-ti",
+      "emoji": "🧽"
+    },
+    {
+      "id": "d089-v06",
+      "en": "apologize",
+      "vi": "xin lỗi",
+      "pron_vi": "ờ-pó-lờ-giai-z",
+      "emoji": "🙇"
+    },
+    {
+      "id": "d089-v07",
+      "en": "solve",
+      "vi": "giải quyết",
+      "pron_vi": "xólv",
+      "emoji": "✅"
+    },
+    {
+      "id": "d089-v08",
+      "en": "manager",
+      "vi": "quản lý",
+      "pron_vi": "ma-ni-giơ",
+      "emoji": "👔"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d089-p01",
+      "en": "Excuse me, I have a problem.",
+      "vi": "Xin lỗi, tôi có một vấn đề.",
+      "reply_en": "How can I help?"
+    },
+    {
+      "id": "d089-p02",
+      "en": "I'm afraid this food is cold.",
+      "vi": "Tôi e là món này bị nguội.",
+      "reply_en": "I'm so sorry."
+    },
+    {
+      "id": "d089-p03",
+      "en": "This is not what I ordered.",
+      "vi": "Đây không phải món tôi đã gọi.",
+      "reply_en": "Let me change it."
+    },
+    {
+      "id": "d089-p04",
+      "en": "Could I speak to the manager?",
+      "vi": "Tôi nói chuyện với quản lý được không?",
+      "reply_en": "Of course."
+    }
+  ],
+  "grammar_tip": {
+    "title": "I'm afraid... / Could I...?",
+    "explain_vi": "Phàn nàn lịch sự: Excuse me, I'm afraid... + vấn đề. Yêu cầu: Could you change it, please? Giữ giọng bình tĩnh.",
+    "examples": [
+      "I'm afraid there's a mistake."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d089-v07",
+      "options": [
+        "dirty",
+        "solve",
+        "complaint"
+      ],
+      "answer": "solve"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d089-v04",
+      "options": [
+        "complaint",
+        "solve",
+        "cold"
+      ],
+      "answer": "cold"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d089-v03",
+      "options": [
+        "problem",
+        "complaint",
+        "wrong"
+      ],
+      "answer": "wrong"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d089-v08",
+      "options": [
+        "complaint",
+        "problem",
+        "manager"
+      ],
+      "answer": "manager"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "complaint",
+          "lời phàn nàn"
+        ],
+        [
+          "problem",
+          "vấn đề"
+        ],
+        [
+          "dirty",
+          "bẩn"
+        ],
+        [
+          "wrong",
+          "sai"
+        ],
+        [
+          "solve",
+          "giải quyết"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "nguội, lạnh",
+      "options": [
+        "dirty",
+        "manager",
+        "cold"
+      ],
+      "answer": "cold"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "sai",
+      "options": [
+        "solve",
+        "wrong",
+        "complaint"
+      ],
+      "answer": "wrong"
+    },
+    {
+      "type": "arrange",
+      "vi": "Xin lỗi, tôi có một vấn đề.",
+      "words": [
+        "have",
+        "Excuse",
+        "me,",
+        "a",
+        "I",
+        "problem."
+      ],
+      "answer": "Excuse me, I have a problem."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi e là món này bị nguội.",
+      "words": [
+        "this",
+        "is",
+        "afraid",
+        "cold.",
+        "I'm",
+        "food"
+      ],
+      "answer": "I'm afraid this food is cold."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đây không phải món tôi đã gọi.",
+      "words": [
+        "not",
+        "This",
+        "ordered.",
+        "is",
+        "I",
+        "what"
+      ],
+      "answer": "This is not what I ordered."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi nói chuyện với quản lý được không?",
+      "words": [
+        "speak",
+        "the",
+        "I",
+        "Could",
+        "to",
+        "manager?"
+      ],
+      "answer": "Could I speak to the manager?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Excuse me, I ____ a problem.",
+      "options": [
+        "cold",
+        "have",
+        "solve"
+      ],
+      "answer": "have"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'm ____ this food is cold.",
+      "options": [
+        "cold",
+        "problem",
+        "afraid"
+      ],
+      "answer": "afraid"
+    }
+  ],
+  "review_from": [
+    87,
+    88
+  ],
+  "speaking": {
+    "scenario_vi": "Phàn nàn về vấn đề một cách lịch sự",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 89/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Phàn nàn về vấn đề một cách lịch sự\nTÌNH HUỐNG: Phàn nàn về vấn đề một cách lịch sự. Bạn đóng vai nhân viên dịch vụ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Excuse me, I have a problem.; I'm afraid this food is cold.; This is not what I ordered.; Could I speak to the manager?; complaint; problem; wrong; cold\nCỤM CŨ CẦN GÀI LẠI: I'd like to open an account.; I want to transfer money.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

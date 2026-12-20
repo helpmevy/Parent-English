@@ -1,0 +1,262 @@
+{
+  "day": 86,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Hỏi giá, mặc cả, đổi trả",
+  "hero": "💬",
+  "goal": "Cuối ngày bạn có thể: hỏi giá, mặc cả, hỏi đổi trả.",
+  "vocab": [
+    {
+      "id": "d086-v01",
+      "en": "How much?",
+      "vi": "bao nhiêu tiền?",
+      "pron_vi": "hao măt-ch",
+      "emoji": "💵"
+    },
+    {
+      "id": "d086-v02",
+      "en": "discount",
+      "vi": "giảm giá",
+      "pron_vi": "đít-caot",
+      "emoji": "🏷️"
+    },
+    {
+      "id": "d086-v03",
+      "en": "last price",
+      "vi": "giá cuối",
+      "pron_vi": "lát prai-x",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d086-v04",
+      "en": "too expensive",
+      "vi": "đắt quá",
+      "pron_vi": "tu ích-xpen-xív",
+      "emoji": "💸"
+    },
+    {
+      "id": "d086-v05",
+      "en": "return",
+      "vi": "trả hàng",
+      "pron_vi": "ri-tớn",
+      "emoji": "↩️"
+    },
+    {
+      "id": "d086-v06",
+      "en": "exchange",
+      "vi": "đổi hàng",
+      "pron_vi": "íx-chêinj",
+      "emoji": "🔄"
+    },
+    {
+      "id": "d086-v07",
+      "en": "refund",
+      "vi": "hoàn tiền",
+      "pron_vi": "ri-phănd",
+      "emoji": "💰"
+    },
+    {
+      "id": "d086-v08",
+      "en": "warranty",
+      "vi": "bảo hành",
+      "pron_vi": "guo-rần-ti",
+      "emoji": "📜"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d086-p01",
+      "en": "Is there a discount?",
+      "vi": "Có giảm giá không?",
+      "reply_en": "Ten percent."
+    },
+    {
+      "id": "d086-p02",
+      "en": "Can you lower the price?",
+      "vi": "Bạn bớt giá được không?",
+      "reply_en": "OK, last price."
+    },
+    {
+      "id": "d086-p03",
+      "en": "Can I return this?",
+      "vi": "Tôi trả món này được không?",
+      "reply_en": "Yes, within seven days."
+    },
+    {
+      "id": "d086-p04",
+      "en": "Can I get a refund?",
+      "vi": "Tôi được hoàn tiền không?",
+      "reply_en": "Do you have the receipt?"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Mặc cả lịch sự",
+    "explain_vi": "Can you...? Could you give me a better price? How about...? Nói vui vẻ, mỉm cười, không ép. Cảm ơn dù mua hay không.",
+    "examples": [
+      "How about forty?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d086-v06",
+      "options": [
+        "last price",
+        "warranty",
+        "exchange"
+      ],
+      "answer": "exchange"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d086-v07",
+      "options": [
+        "refund",
+        "exchange",
+        "How much?"
+      ],
+      "answer": "refund"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d086-v04",
+      "options": [
+        "too expensive",
+        "return",
+        "discount"
+      ],
+      "answer": "too expensive"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d086-v05",
+      "options": [
+        "exchange",
+        "How much?",
+        "return"
+      ],
+      "answer": "return"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "warranty",
+          "bảo hành"
+        ],
+        [
+          "too expensive",
+          "đắt quá"
+        ],
+        [
+          "return",
+          "trả hàng"
+        ],
+        [
+          "refund",
+          "hoàn tiền"
+        ],
+        [
+          "exchange",
+          "đổi hàng"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "hoàn tiền",
+      "options": [
+        "refund",
+        "warranty",
+        "exchange"
+      ],
+      "answer": "refund"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "giá cuối",
+      "options": [
+        "warranty",
+        "last price",
+        "discount"
+      ],
+      "answer": "last price"
+    },
+    {
+      "type": "arrange",
+      "vi": "Có giảm giá không?",
+      "words": [
+        "discount?",
+        "a",
+        "there",
+        "Is"
+      ],
+      "answer": "Is there a discount?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn bớt giá được không?",
+      "words": [
+        "lower",
+        "the",
+        "you",
+        "Can",
+        "price?"
+      ],
+      "answer": "Can you lower the price?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi trả món này được không?",
+      "words": [
+        "this?",
+        "Can",
+        "return",
+        "I"
+      ],
+      "answer": "Can I return this?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi được hoàn tiền không?",
+      "words": [
+        "Can",
+        "a",
+        "I",
+        "get",
+        "refund?"
+      ],
+      "answer": "Can I get a refund?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Is there a ____?",
+      "options": [
+        "refund",
+        "warranty",
+        "discount"
+      ],
+      "answer": "discount"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Can you ____ the price?",
+      "options": [
+        "exchange",
+        "lower",
+        "warranty"
+      ],
+      "answer": "lower"
+    }
+  ],
+  "review_from": [
+    83,
+    85
+  ],
+  "speaking": {
+    "scenario_vi": "Hỏi giá, mặc cả, hỏi đổi trả",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 86/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Hỏi giá, mặc cả, hỏi đổi trả\nTÌNH HUỐNG: Hỏi giá, mặc cả, hỏi đổi trả. Bạn đóng vai người bán hàng ở chợ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Is there a discount?; Can you lower the price?; Can I return this?; Can I get a refund?; How much?; discount; last price; too expensive\nCỤM CŨ CẦN GÀI LẠI: I'm looking for a rice cooker.; Where can I find soap?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

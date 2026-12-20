@@ -1,0 +1,265 @@
+{
+  "day": 87,
+  "month": 3,
+  "type": "learn",
+  "level": "A2",
+  "title": "Mua online, giao hàng",
+  "hero": "📦",
+  "goal": "Cuối ngày bạn có thể: hỏi và theo dõi đơn hàng online.",
+  "vocab": [
+    {
+      "id": "d087-v01",
+      "en": "order",
+      "vi": "đơn hàng, đặt hàng",
+      "pron_vi": "o-đơ",
+      "emoji": "🛒"
+    },
+    {
+      "id": "d087-v02",
+      "en": "delivery",
+      "vi": "giao hàng",
+      "pron_vi": "đi-li-vơ-ri",
+      "emoji": "🚚"
+    },
+    {
+      "id": "d087-v03",
+      "en": "track",
+      "vi": "theo dõi",
+      "pron_vi": "trác",
+      "emoji": "📍"
+    },
+    {
+      "id": "d087-v04",
+      "en": "address",
+      "vi": "địa chỉ",
+      "pron_vi": "ờ-đrét-x",
+      "emoji": "🏠"
+    },
+    {
+      "id": "d087-v05",
+      "en": "arrive",
+      "vi": "đến nơi",
+      "pron_vi": "ờ-rai-v",
+      "emoji": "📬"
+    },
+    {
+      "id": "d087-v06",
+      "en": "delay",
+      "vi": "chậm trễ",
+      "pron_vi": "đi-lây",
+      "emoji": "⏳"
+    },
+    {
+      "id": "d087-v07",
+      "en": "package",
+      "vi": "gói hàng",
+      "pron_vi": "pác-kịj",
+      "emoji": "📦"
+    },
+    {
+      "id": "d087-v08",
+      "en": "shipping fee",
+      "vi": "phí giao hàng",
+      "pron_vi": "xíp-pinh phi",
+      "emoji": "💵"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d087-p01",
+      "en": "I'd like to track my order.",
+      "vi": "Tôi muốn theo dõi đơn hàng.",
+      "reply_en": "What's your order number?"
+    },
+    {
+      "id": "d087-p02",
+      "en": "When will my package arrive?",
+      "vi": "Khi nào gói hàng của tôi đến?",
+      "reply_en": "Tomorrow afternoon."
+    },
+    {
+      "id": "d087-p03",
+      "en": "The delivery is late.",
+      "vi": "Giao hàng bị trễ.",
+      "reply_en": "I'm sorry about that."
+    },
+    {
+      "id": "d087-p04",
+      "en": "Please send it to this address.",
+      "vi": "Làm ơn gửi đến địa chỉ này.",
+      "reply_en": "OK."
+    }
+  ],
+  "grammar_tip": {
+    "title": "When will...?",
+    "explain_vi": "When will + chủ ngữ + động từ? hỏi về thời điểm tương lai: When will it arrive? When will you call?",
+    "examples": [
+      "When will it be ready?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d087-v04",
+      "options": [
+        "address",
+        "order",
+        "delivery"
+      ],
+      "answer": "address"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d087-v03",
+      "options": [
+        "track",
+        "shipping fee",
+        "delay"
+      ],
+      "answer": "track"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d087-v08",
+      "options": [
+        "address",
+        "shipping fee",
+        "delay"
+      ],
+      "answer": "shipping fee"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d087-v06",
+      "options": [
+        "delivery",
+        "shipping fee",
+        "delay"
+      ],
+      "answer": "delay"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "order",
+          "đơn hàng, đặt hàng"
+        ],
+        [
+          "delivery",
+          "giao hàng"
+        ],
+        [
+          "track",
+          "theo dõi"
+        ],
+        [
+          "shipping fee",
+          "phí giao hàng"
+        ],
+        [
+          "delay",
+          "chậm trễ"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chậm trễ",
+      "options": [
+        "delay",
+        "delivery",
+        "track"
+      ],
+      "answer": "delay"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "địa chỉ",
+      "options": [
+        "address",
+        "package",
+        "delivery"
+      ],
+      "answer": "address"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi muốn theo dõi đơn hàng.",
+      "words": [
+        "my",
+        "to",
+        "order.",
+        "I'd",
+        "like",
+        "track"
+      ],
+      "answer": "I'd like to track my order."
+    },
+    {
+      "type": "arrange",
+      "vi": "Khi nào gói hàng của tôi đến?",
+      "words": [
+        "arrive?",
+        "my",
+        "When",
+        "will",
+        "package"
+      ],
+      "answer": "When will my package arrive?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Giao hàng bị trễ.",
+      "words": [
+        "delivery",
+        "is",
+        "The",
+        "late."
+      ],
+      "answer": "The delivery is late."
+    },
+    {
+      "type": "arrange",
+      "vi": "Làm ơn gửi đến địa chỉ này.",
+      "words": [
+        "send",
+        "it",
+        "Please",
+        "this",
+        "address.",
+        "to"
+      ],
+      "answer": "Please send it to this address."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'd like to track my ____.",
+      "options": [
+        "order",
+        "delivery",
+        "arrive"
+      ],
+      "answer": "order"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "When will my ____ arrive?",
+      "options": [
+        "package",
+        "delivery",
+        "arrive"
+      ],
+      "answer": "package"
+    }
+  ],
+  "review_from": [
+    85,
+    86
+  ],
+  "speaking": {
+    "scenario_vi": "Hỏi và theo dõi đơn hàng online",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 87/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Hỏi và theo dõi đơn hàng online\nTÌNH HUỐNG: Hỏi và theo dõi đơn hàng online. Bạn đóng vai nhân viên chăm sóc khách hàng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like to track my order.; When will my package arrive?; The delivery is late.; Please send it to this address.; order; delivery; track; address\nCỤM CŨ CẦN GÀI LẠI: Is there a discount?; Can you lower the price?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

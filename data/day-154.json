@@ -1,0 +1,263 @@
+{
+  "day": 154,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Mô tả người đáng nhớ",
+  "hero": "🧑‍🤝‍🧑",
+  "goal": "Cuối ngày bạn có thể: mô tả một người quan trọng với bạn.",
+  "vocab": [
+    {
+      "id": "d154-v01",
+      "en": "describe",
+      "vi": "mô tả",
+      "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+      "id": "d154-v02",
+      "en": "personality",
+      "vi": "tính cách",
+      "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+      "id": "d154-v03",
+      "en": "generous",
+      "vi": "rộng lượng",
+      "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+      "id": "d154-v04",
+      "en": "honest",
+      "vi": "trung thực",
+      "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+      "id": "d154-v05",
+      "en": "reliable",
+      "vi": "đáng tin cậy",
+      "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+      "id": "d154-v06",
+      "en": "influence",
+      "vi": "ảnh hưởng",
+      "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+      "id": "d154-v07",
+      "en": "role model",
+      "vi": "hình mẫu",
+      "emoji": "🧑‍🤝‍🧑"
+    },
+    {
+      "id": "d154-v08",
+      "en": "I admire",
+      "vi": "tôi ngưỡng mộ",
+      "emoji": "🧑‍🤝‍🧑"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d154-p01",
+      "en": "My grandmother is the person I admire most.",
+      "vi": "Bà tôi là người tôi ngưỡng mộ nhất.",
+      "reply_en": "Why?"
+    },
+    {
+      "id": "d154-p02",
+      "en": "She is generous and always helps others.",
+      "vi": "Bà rộng lượng và luôn giúp đỡ người khác.",
+      "reply_en": "That's wonderful."
+    },
+    {
+      "id": "d154-p03",
+      "en": "She had a big influence on me.",
+      "vi": "Bà có ảnh hưởng lớn đến tôi.",
+      "reply_en": "In what way?"
+    },
+    {
+      "id": "d154-p04",
+      "en": "I learned honesty from her.",
+      "vi": "Tôi học được tính trung thực từ bà.",
+      "reply_en": "What a lesson."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Mô tả người",
+    "explain_vi": "Ngoại hình ngắn gọn, tính cách (tính từ), một kỷ niệm minh họa, cảm nhận của bạn. Dùng who để nối: She is a person who always helps.",
+    "examples": [
+      "She is someone who never gives up."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d154-v01",
+      "options": [
+        "describe",
+        "influence",
+        "role model"
+      ],
+      "answer": "describe"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d154-v07",
+      "options": [
+        "influence",
+        "role model",
+        "generous"
+      ],
+      "answer": "role model"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d154-v02",
+      "options": [
+        "personality",
+        "describe",
+        "influence"
+      ],
+      "answer": "personality"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d154-v06",
+      "options": [
+        "influence",
+        "generous",
+        "role model"
+      ],
+      "answer": "influence"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "describe",
+          "mô tả"
+        ],
+        [
+          "personality",
+          "tính cách"
+        ],
+        [
+          "I admire",
+          "tôi ngưỡng mộ"
+        ],
+        [
+          "reliable",
+          "đáng tin cậy"
+        ],
+        [
+          "role model",
+          "hình mẫu"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tính cách",
+      "options": [
+        "reliable",
+        "personality",
+        "I admire"
+      ],
+      "answer": "personality"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "mô tả",
+      "options": [
+        "I admire",
+        "personality",
+        "describe"
+      ],
+      "answer": "describe"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bà tôi là người tôi ngưỡng mộ nhất.",
+      "words": [
+        "I",
+        "My",
+        "most.",
+        "person",
+        "grandmother",
+        "is",
+        "admire",
+        "the"
+      ],
+      "answer": "My grandmother is the person I admire most."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bà rộng lượng và luôn giúp đỡ người khác.",
+      "words": [
+        "others.",
+        "helps",
+        "She",
+        "always",
+        "and",
+        "generous",
+        "is"
+      ],
+      "answer": "She is generous and always helps others."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bà có ảnh hưởng lớn đến tôi.",
+      "words": [
+        "influence",
+        "big",
+        "on",
+        "She",
+        "a",
+        "had",
+        "me."
+      ],
+      "answer": "She had a big influence on me."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi học được tính trung thực từ bà.",
+      "words": [
+        "honesty",
+        "learned",
+        "from",
+        "her.",
+        "I"
+      ],
+      "answer": "I learned honesty from her."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "My grandmother is the person I admire ____.",
+      "options": [
+        "personality",
+        "generous",
+        "most"
+      ],
+      "answer": "most"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "She is ____ and always helps others.",
+      "options": [
+        "personality",
+        "generous",
+        "reliable"
+      ],
+      "answer": "generous"
+    }
+  ],
+  "review_from": [
+    152,
+    153
+  ],
+  "speaking": {
+    "scenario_vi": "Mô tả một người quan trọng với bạn",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 154/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Mô tả một người quan trọng với bạn\nTÌNH HUỐNG: Mô tả một người quan trọng với bạn. Bạn đóng vai người bạn nghe kể; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): My grandmother is the person I admire most.; She is generous and always helps others.; She had a big influence on me.; I learned honesty from her.; describe; personality; generous; honest\nCỤM CŨ CẦN GÀI LẠI: My hometown is surrounded by mountains.; The atmosphere is peaceful and friendly.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "day": 163,
+  "month": 6,
+  "type": "learn",
+  "level": "B1",
+  "title": "Cấp cứu",
+  "hero": "🚑",
+  "goal": "Cuối ngày bạn có thể: gọi cấp cứu và mô tả tình trạng khẩn cấp.",
+  "vocab": [
+    {
+      "id": "d163-v01",
+      "en": "emergency",
+      "vi": "khẩn cấp",
+      "emoji": "🚑"
+    },
+    {
+      "id": "d163-v02",
+      "en": "ambulance",
+      "vi": "xe cứu thương",
+      "emoji": "🚑"
+    },
+    {
+      "id": "d163-v03",
+      "en": "unconscious",
+      "vi": "bất tỉnh",
+      "emoji": "🚑"
+    },
+    {
+      "id": "d163-v04",
+      "en": "bleeding",
+      "vi": "chảy máu",
+      "emoji": "🚑"
+    },
+    {
+      "id": "d163-v05",
+      "en": "breathing",
+      "vi": "thở",
+      "emoji": "🚑"
+    },
+    {
+      "id": "d163-v06",
+      "en": "send someone",
+      "vi": "cử người đến",
+      "emoji": "🚑"
+    },
+    {
+      "id": "d163-v07",
+      "en": "the address is",
+      "vi": "địa chỉ là",
+      "emoji": "🚑"
+    },
+    {
+      "id": "d163-v08",
+      "en": "please hurry",
+      "vi": "xin hãy nhanh lên",
+      "emoji": "🚑"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d163-p01",
+      "en": "I need an ambulance. It's an emergency.",
+      "vi": "Tôi cần xe cứu thương. Đây là khẩn cấp.",
+      "reply_en": "What's the address?"
+    },
+    {
+      "id": "d163-p02",
+      "en": "He is unconscious and not breathing.",
+      "vi": "Anh ấy bất tỉnh và không thở.",
+      "reply_en": "Stay calm. Help is coming."
+    },
+    {
+      "id": "d163-p03",
+      "en": "She is bleeding badly.",
+      "vi": "Cô ấy chảy máu nhiều.",
+      "reply_en": "Press on the wound."
+    },
+    {
+      "id": "d163-p04",
+      "en": "Please hurry!",
+      "vi": "Xin hãy nhanh lên!",
+      "reply_en": "They are on their way."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Nói gọn khi khẩn cấp",
+    "explain_vi": "Thông tin theo thứ tự: chuyện gì (accident, fire, ill), ở đâu (address), mấy người, tình trạng. Nói chậm, rõ, giữ bình tĩnh và làm theo hướng dẫn.",
+    "examples": [
+      "There's been an accident."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d163-v08",
+      "options": [
+        "emergency",
+        "please hurry",
+        "the address is"
+      ],
+      "answer": "please hurry"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d163-v04",
+      "options": [
+        "breathing",
+        "bleeding",
+        "emergency"
+      ],
+      "answer": "bleeding"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d163-v03",
+      "options": [
+        "the address is",
+        "breathing",
+        "unconscious"
+      ],
+      "answer": "unconscious"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d163-v05",
+      "options": [
+        "unconscious",
+        "breathing",
+        "the address is"
+      ],
+      "answer": "breathing"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "please hurry",
+          "xin hãy nhanh lên"
+        ],
+        [
+          "the address is",
+          "địa chỉ là"
+        ],
+        [
+          "breathing",
+          "thở"
+        ],
+        [
+          "send someone",
+          "cử người đến"
+        ],
+        [
+          "bleeding",
+          "chảy máu"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chảy máu",
+      "options": [
+        "breathing",
+        "ambulance",
+        "bleeding"
+      ],
+      "answer": "bleeding"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "địa chỉ là",
+      "options": [
+        "please hurry",
+        "unconscious",
+        "the address is"
+      ],
+      "answer": "the address is"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi cần xe cứu thương. Đây là khẩn cấp.",
+      "words": [
+        "an",
+        "emergency.",
+        "I",
+        "It's",
+        "an",
+        "need",
+        "ambulance."
+      ],
+      "answer": "I need an ambulance. It's an emergency."
+    },
+    {
+      "type": "arrange",
+      "vi": "Anh ấy bất tỉnh và không thở.",
+      "words": [
+        "He",
+        "not",
+        "is",
+        "unconscious",
+        "and",
+        "breathing."
+      ],
+      "answer": "He is unconscious and not breathing."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cô ấy chảy máu nhiều.",
+      "words": [
+        "is",
+        "badly.",
+        "bleeding",
+        "She"
+      ],
+      "answer": "She is bleeding badly."
+    },
+    {
+      "type": "arrange",
+      "vi": "Xin hãy nhanh lên!",
+      "words": [
+        "hurry!",
+        "Please"
+      ],
+      "answer": "Please hurry!"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I ____ an ambulance. It's an emergency.",
+      "options": [
+        "ambulance",
+        "breathing",
+        "need"
+      ],
+      "answer": "need"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "He is unconscious ____ not breathing.",
+      "options": [
+        "and",
+        "breathing",
+        "unconscious"
+      ],
+      "answer": "and"
+    }
+  ],
+  "review_from": [
+    160,
+    161
+  ],
+  "speaking": {
+    "scenario_vi": "Gọi cấp cứu và mô tả tình trạng khẩn cấp",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 163/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Gọi cấp cứu và mô tả tình trạng khẩn cấp\nTÌNH HUỐNG: Gọi cấp cứu và mô tả tình trạng khẩn cấp. Bạn đóng vai tổng đài viên cấp cứu; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I need an ambulance. It's an emergency.; He is unconscious and not breathing.; She is bleeding badly.; Please hurry!; emergency; ambulance; unconscious; bleeding\nCỤM CŨ CẦN GÀI LẠI: Sorry, the line is bad. Could you speak up?; You're breaking up. I'll call you back.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "day": 72,
+  "month": 3,
+  "type": "review",
+  "level": "A2",
+  "title": "Ôn tập ngày 67-71",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d067-v01",
+      "en": "yesterday",
+      "vi": "hôm qua",
+      "pron_vi": "ye-xờ-tờ-đây",
+      "emoji": "⏪"
+    },
+    {
+      "id": "d067-v02",
+      "en": "last night",
+      "vi": "tối qua",
+      "pron_vi": "lát nai-t",
+      "emoji": "🌙"
+    },
+    {
+      "id": "d068-v01",
+      "en": "work, worked",
+      "vi": "làm việc → đã làm",
+      "pron_vi": "guớc, guớc-t",
+      "emoji": "💼"
+    },
+    {
+      "id": "d068-v02",
+      "en": "cook, cooked",
+      "vi": "nấu → đã nấu",
+      "pron_vi": "cúc, cúc-t",
+      "emoji": "🍳"
+    },
+    {
+      "id": "d069-v01",
+      "en": "go, went",
+      "vi": "đi → đã đi",
+      "pron_vi": "gô, guen-t",
+      "emoji": "🚶"
+    },
+    {
+      "id": "d069-v02",
+      "en": "eat, ate",
+      "vi": "ăn → đã ăn",
+      "pron_vi": "ít, ết",
+      "emoji": "🍽️"
+    },
+    {
+      "id": "d070-v01",
+      "en": "take, took",
+      "vi": "lấy, mất → đã lấy",
+      "pron_vi": "têik, túc",
+      "emoji": "✋"
+    },
+    {
+      "id": "d070-v02",
+      "en": "give, gave",
+      "vi": "cho → đã cho",
+      "pron_vi": "gív, gêiv",
+      "emoji": "🎁"
+    },
+    {
+      "id": "d071-v01",
+      "en": "did",
+      "vi": "(trợ động từ quá khứ)",
+      "pron_vi": "đít",
+      "emoji": "❓"
+    },
+    {
+      "id": "d071-v02",
+      "en": "didn't",
+      "vi": "không (quá khứ)",
+      "pron_vi": "đí-đần-t",
+      "emoji": "🚫"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d067-p01",
+      "en": "I was at home yesterday.",
+      "vi": "Hôm qua tôi ở nhà.",
+      "reply_en": "Did you rest?"
+    },
+    {
+      "id": "d068-p01",
+      "en": "I cooked dinner last night.",
+      "vi": "Tối qua tôi đã nấu bữa tối.",
+      "reply_en": "What did you cook?"
+    },
+    {
+      "id": "d069-p01",
+      "en": "I went to the market yesterday.",
+      "vi": "Hôm qua tôi đã đi chợ.",
+      "reply_en": "What did you buy?"
+    },
+    {
+      "id": "d070-p01",
+      "en": "I took a taxi to work.",
+      "vi": "Tôi đã đi taxi đến chỗ làm.",
+      "reply_en": "Was it expensive?"
+    },
+    {
+      "id": "d071-p01",
+      "en": "Did you go to work yesterday?",
+      "vi": "Hôm qua bạn có đi làm không?",
+      "reply_en": "Yes, I did."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d071-v02",
+      "options": [
+        "didn't",
+        "go, went",
+        "give, gave"
+      ],
+      "answer": "didn't"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d071-v01",
+      "options": [
+        "last night",
+        "did",
+        "didn't"
+      ],
+      "answer": "did"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d069-v02",
+      "options": [
+        "did",
+        "work, worked",
+        "eat, ate"
+      ],
+      "answer": "eat, ate"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d068-v01",
+      "options": [
+        "work, worked",
+        "last night",
+        "go, went"
+      ],
+      "answer": "work, worked"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "go, went",
+          "đi → đã đi"
+        ],
+        [
+          "last night",
+          "tối qua"
+        ],
+        [
+          "did",
+          "(trợ động từ quá khứ)"
+        ],
+        [
+          "eat, ate",
+          "ăn → đã ăn"
+        ],
+        [
+          "work, worked",
+          "làm việc → đã làm"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "nấu → đã nấu",
+      "options": [
+        "cook, cooked",
+        "last night",
+        "give, gave"
+      ],
+      "answer": "cook, cooked"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "(trợ động từ quá khứ)",
+      "options": [
+        "did",
+        "yesterday",
+        "give, gave"
+      ],
+      "answer": "did"
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm qua tôi ở nhà.",
+      "words": [
+        "I",
+        "home",
+        "was",
+        "at",
+        "yesterday."
+      ],
+      "answer": "I was at home yesterday."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tối qua tôi đã nấu bữa tối.",
+      "words": [
+        "cooked",
+        "last",
+        "night.",
+        "I",
+        "dinner"
+      ],
+      "answer": "I cooked dinner last night."
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm qua tôi đã đi chợ.",
+      "words": [
+        "the",
+        "went",
+        "I",
+        "yesterday.",
+        "to",
+        "market"
+      ],
+      "answer": "I went to the market yesterday."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi đã đi taxi đến chỗ làm.",
+      "words": [
+        "a",
+        "taxi",
+        "work.",
+        "I",
+        "took",
+        "to"
+      ],
+      "answer": "I took a taxi to work."
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm qua bạn có đi làm không?",
+      "words": [
+        "Did",
+        "you",
+        "yesterday?",
+        "go",
+        "work",
+        "to"
+      ],
+      "answer": "Did you go to work yesterday?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I was at home ____.",
+      "options": [
+        "yesterday",
+        "did",
+        "didn't"
+      ],
+      "answer": "yesterday"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I ____ dinner last night.",
+      "options": [
+        "did",
+        "didn't",
+        "cooked"
+      ],
+      "answer": "cooked"
+    }
+  ],
+  "review_from": [
+    67,
+    68,
+    69,
+    70,
+    71
+  ],
+  "speaking": {
+    "scenario_vi": "Ôn tổng hợp: Hôm qua (was/were); Quá khứ đơn có quy tắc; Quá khứ bất quy tắc 1; Quá khứ bất quy tắc 2; Hỏi và phủ định ở quá khứ",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 72/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Hôm qua (was/were); Quá khứ đơn có quy tắc; Quá khứ bất quy tắc 1; Quá khứ bất quy tắc 2; Hỏi và phủ định ở quá khứ. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I was at home yesterday.; I cooked dinner last night.; I went to the market yesterday.; I took a taxi to work.; Did you go to work yesterday?\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Hôm qua (was/were), Quá khứ đơn có quy tắc, Quá khứ bất quy tắc 1, Quá khứ bất quy tắc 2, Hỏi và phủ định ở quá khứ\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

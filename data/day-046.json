@@ -1,0 +1,263 @@
+{
+  "day": 46,
+  "month": 2,
+  "type": "learn",
+  "level": "A1+",
+  "title": "Quy tắc trong nhà",
+  "hero": "📏",
+  "goal": "Cuối ngày bạn có thể: đặt ra và nhắc các quy tắc trong gia đình.",
+  "vocab": [
+    {
+      "id": "d046-v01",
+      "en": "rule",
+      "vi": "quy tắc",
+      "pron_vi": "ru-ồ",
+      "emoji": "📏"
+    },
+    {
+      "id": "d046-v02",
+      "en": "must",
+      "vi": "phải",
+      "pron_vi": "mắx-t",
+      "emoji": "❗"
+    },
+    {
+      "id": "d046-v03",
+      "en": "mustn't",
+      "vi": "không được",
+      "pron_vi": "mắ-xần-t",
+      "emoji": "🚫"
+    },
+    {
+      "id": "d046-v04",
+      "en": "clean up",
+      "vi": "dọn dẹp",
+      "pron_vi": "clin ắp",
+      "emoji": "🧹"
+    },
+    {
+      "id": "d046-v05",
+      "en": "turn off",
+      "vi": "tắt",
+      "pron_vi": "tơn óp",
+      "emoji": "🔌"
+    },
+    {
+      "id": "d046-v06",
+      "en": "careful",
+      "vi": "cẩn thận",
+      "pron_vi": "ke-ơ-phồ",
+      "emoji": "⚠️"
+    },
+    {
+      "id": "d046-v07",
+      "en": "early",
+      "vi": "sớm",
+      "pron_vi": "ơ-li",
+      "emoji": "🌅"
+    },
+    {
+      "id": "d046-v08",
+      "en": "share",
+      "vi": "chia sẻ",
+      "pron_vi": "se-ơ",
+      "emoji": "🤝"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d046-p01",
+      "en": "You must wash your hands.",
+      "vi": "Con phải rửa tay.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d046-p02",
+      "en": "You mustn't run in the house.",
+      "vi": "Con không được chạy trong nhà.",
+      "reply_en": "Sorry."
+    },
+    {
+      "id": "d046-p03",
+      "en": "Turn off the TV, please.",
+      "vi": "Tắt ti vi đi.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d046-p04",
+      "en": "Be careful!",
+      "vi": "Cẩn thận!",
+      "reply_en": "I will."
+    }
+  ],
+  "grammar_tip": {
+    "title": "must / mustn't",
+    "explain_vi": "must = bắt buộc phải, mustn't = cấm, không được. Theo sau là động từ nguyên mẫu: You mustn't touch it.",
+    "examples": [
+      "You must sleep early.",
+      "You mustn't shout."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d046-v03",
+      "options": [
+        "share",
+        "mustn't",
+        "must"
+      ],
+      "answer": "mustn't"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d046-v02",
+      "options": [
+        "must",
+        "share",
+        "clean up"
+      ],
+      "answer": "must"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d046-v08",
+      "options": [
+        "careful",
+        "share",
+        "must"
+      ],
+      "answer": "share"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d046-v07",
+      "options": [
+        "early",
+        "rule",
+        "must"
+      ],
+      "answer": "early"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "clean up",
+          "dọn dẹp"
+        ],
+        [
+          "turn off",
+          "tắt"
+        ],
+        [
+          "must",
+          "phải"
+        ],
+        [
+          "mustn't",
+          "không được"
+        ],
+        [
+          "careful",
+          "cẩn thận"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chia sẻ",
+      "options": [
+        "share",
+        "turn off",
+        "early"
+      ],
+      "answer": "share"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "quy tắc",
+      "options": [
+        "rule",
+        "mustn't",
+        "share"
+      ],
+      "answer": "rule"
+    },
+    {
+      "type": "arrange",
+      "vi": "Con phải rửa tay.",
+      "words": [
+        "must",
+        "wash",
+        "You",
+        "your",
+        "hands."
+      ],
+      "answer": "You must wash your hands."
+    },
+    {
+      "type": "arrange",
+      "vi": "Con không được chạy trong nhà.",
+      "words": [
+        "the",
+        "You",
+        "mustn't",
+        "house.",
+        "run",
+        "in"
+      ],
+      "answer": "You mustn't run in the house."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tắt ti vi đi.",
+      "words": [
+        "TV,",
+        "please.",
+        "Turn",
+        "the",
+        "off"
+      ],
+      "answer": "Turn off the TV, please."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cẩn thận!",
+      "words": [
+        "careful!",
+        "Be"
+      ],
+      "answer": "Be careful!"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "You ____ wash your hands.",
+      "options": [
+        "early",
+        "must",
+        "careful"
+      ],
+      "answer": "must"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "You mustn't ____ in the house.",
+      "options": [
+        "rule",
+        "run",
+        "must"
+      ],
+      "answer": "run"
+    }
+  ],
+  "review_from": [
+    44,
+    45
+  ],
+  "speaking": {
+    "scenario_vi": "Đặt ra và nhắc các quy tắc trong gia đình",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 46/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Đặt ra và nhắc các quy tắc trong gia đình\nTÌNH HUỐNG: Đặt ra và nhắc các quy tắc trong gia đình. Bạn đóng vai con của học viên; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): You must wash your hands.; You mustn't run in the house.; Turn off the TV, please.; Be careful!; rule; must; mustn't; clean up\nCỤM CŨ CẦN GÀI LẠI: Can you ride a bike?; He can't swim.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}
