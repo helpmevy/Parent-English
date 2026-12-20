@@ -79,13 +79,49 @@ function streak(){
  return [last===today()?run:0,best]
 }
 const dayLabels=['Chưa vào app','Đã điểm danh','Đang học','Hoàn thành']
-function calendarCell(t,dates,week=false){
- const future=t>today(),date=new Date(t*86400000)
- const level=dates.includes(t)?3:state.activity?.[t]||0
- const title=date.getUTCDate()+'/'+(date.getUTCMonth()+1)+' · '+(future?'Sắp tới':dayLabels[level])
- const tag=week?'b':'span'
- const text=week&&level===3?icon(26):week||!future?date.getUTCDate():''
- return `<${tag} title="${title}" aria-label="${title}" class="status${level} ${t===today()?'now':''}">${text}</${tag}>`
+// Date navigation only replaces calendar markup. Lesson progress stays read-only.
+function studyCalendar(selected=today()){
+ const now=today(),date=new Date(selected*86400000)
+ const year=date.getUTCFullYear(),month=date.getUTCMonth()
+ const monthStart=offset=>Date.UTC(year,month+offset,1)/86400000
+ const first=monthStart(0),next=monthStart(1)
+ const padding=(new Date(first*86400000).getUTCDay()+6)%7
+ const completed=new Set(complete())
+ const level=t=>completed.has(t)?3:state.activity?.[t]||0
+ const days=range(next-first).map(i=>first+i)
+ const attended=days.filter(t=>level(t)>0).length
+ const finished=days.filter(t=>completed.has(t)).length
+ const label=t=>t>now?'Sắp tới':dayLabels[level(t)]
+ const fmt=t=>new Date(t*86400000).toLocaleDateString('vi-VN',{weekday:'long',day:'numeric',month:'numeric',year:'numeric',timeZone:'UTC'})
+ const controls=(t,title,content)=>`<button type="button" aria-label="${title}" onclick="browseCalendar(this,${t})">${content}</button>`
+ const cells=days.map(t=>`<button type="button" onclick="browseCalendar(this,${t})"
+   aria-label="${fmt(t)} · ${label(t)}" aria-pressed="${t===selected}"
+   ${t===now?'aria-current="date"':''} class="${t>now?'future':'status'+level(t)}">${t-first+1}</button>`).join('')
+ const parts=[]
+ for(const [number,r] of Object.entries(state.days)){
+   const codes=Object.entries(r.parts).filter(([,t])=>t===selected).map(([i])=>'ABCD'[i])
+   if(codes.length)parts.push('Bài '+number+' · Đã xong phiên '+codes.join(', '))
+ }
+ return `<section class="calendar" aria-label="Lịch học">
+   <div class="monthBar">${controls(monthStart(-1),'Tháng trước',icon(13))}
+   <strong>Tháng ${month+1} năm ${year}</strong>
+   ${controls(next,'Tháng sau',icon(12))}</div>
+   <div class="monthDays">${['T2','T3','T4','T5','T6','T7','CN'].map(s=>'<small>'+s+'</small>').join('')}
+   ${'<span></span>'.repeat(padding)}${cells}</div>
+   <div class="dayInfo" aria-live="polite"><div><strong>${fmt(selected)}</strong>
+   <small>${selected===now?'Hôm nay · ':''}${label(selected)}</small>
+   ${parts.map(s=>'<small>'+s+'</small>').join('')}</div>
+   ${selected===now?'':controls(now,'Về hôm nay','Hôm nay')}</div>
+   <div class="monthTotals"><span><b>${attended}</b> ngày điểm danh</span><span><b>${finished}</b> ngày hoàn thành</span></div>
+   ${calendarLegend()}
+ </section>`
+}
+function browseCalendar(button,selected){
+ const calendar=button.closest('.calendar')
+ const name=button.getAttribute('aria-label')
+ calendar.outerHTML=studyCalendar(selected)
+ const target=['Tháng trước','Tháng sau'].includes(name)?'.monthBar [aria-label="'+name+'"]':'[aria-pressed="true"]'
+ document.querySelector('.calendar '+target)?.focus({preventScroll:true})
 }
 function calendarLegend(){
  return '<div class="calendarLegend">'+dayLabels.map((s,i)=>`<small><i class="status${i}"></i>${s}</small>`).join('')+'</div>'
@@ -142,7 +178,7 @@ function render(){
  main.querySelectorAll('progress').forEach(p=>p.classList.add('progress'))
 }
 function home(){
- const d=lessons[day],k=count(day),dates=complete(),start=today()-(new Date().getDay()+6)%7
+ const d=lessons[day],k=count(day),dates=complete()
  if(!d)return `<div class="box center empty">${art('🚀')}<h2>Ngày ${day} · ${escapeHTML(titles[day-1])}</h2><p>${day>30?'Sắp ra mắt':'Chưa tải được bài học'}. Kiểm tra mạng hoặc thử lại sau.</p>${btn('Tải lại','location.reload()')}${day>1?btn('Xem lại bài trước','go(1)','primary'):''}</div>`
  const next=range(4).find(i=>!rec(day).parts?.[i])
  const phrase=d.patterns[0]||d.vocab[0]
@@ -160,8 +196,7 @@ function home(){
  <section class="side"><div class="box tracking">
  <div class="row"><h2>Tiến độ ${day===current()?'hôm nay':'ngày '+day}</h2>${btn(icon(2),'go(2)','flat report')}</div>
  <div class="radial-progress" role="progressbar" aria-label="Hoàn thành" aria-valuenow="${k*25}" style="--value:${25*k}"><strong>${25*k}%</strong><small>${k} / 4 phiên</small></div>
- <div class="week">${range(7).map(i=>`<span><small>${i===6?'CN':'T'+(i+2)}</small>${calendarCell(start+i,dates,true)}</span>`).join('')}</div>
- ${calendarLegend()}
+ ${studyCalendar()}
  <div class="journey"><div class="row"><strong>Lộ trình 180 ngày</strong><small>${dates.length}/180</small></div><progress value="${dates.length}" max="180"></progress>
  ${done?`<small>${day===180?'Bạn đã về đích!':day===current()?'Hoàn thành! Bài mới mở vào ngày mai.':'Đang xem bài đã học.'}</small>`:''}</div></div>
  <div class="quote box"><label>${icon(19)} CÂU NÓI TRONG NGÀY</label><h2>${phrase.en}</h2><p>${phrase.vi}</p>
@@ -341,10 +376,9 @@ function stats(){
  const dates=complete(),rs=Object.values(state.days),[run,best]=streak()
  const total=rs.reduce((a,r)=>a+Object.keys(r.parts).reduce((s,i)=>s+minutes[i],0),0)
  const cards=[['Ngày hoàn thành',dates.length],['Lộ trình',(rs.reduce((a,r)=>a+Object.keys(r.parts).length,0)/7.2).toFixed(1)+'%'],['Cụm đã học',new Set(rs.flatMap(r=>r.words||[])).size],['Phút theo giáo án',total],['Chuỗi hiện tại',run],['Kỷ lục',best]]
- const monday=today()-(new Date().getDay()+6)%7
+
  return `<h1>Thống kê</h1><div class="grid">${cards.map(([name,value],i)=>`<div class="box"><div class="metric">${art(["📆","🚀","📚","⏳","🔥","🏆"][i])}<h2>${value}</h2></div><small>${name}</small></div>`).join('')}</div>
- <div class="layout"><div class="box"><h2>8 tuần gần nhất</h2><div class="heat">${['T2','T3','T4','T5','T6','T7','CN'].join(' ').split(' ').map(s=>'<small>'+s+'</small>').join('')}
- ${range(56).map(i=>calendarCell(monday-49+i,dates)).join('')}</div>${calendarLegend()}<p class="streakHint">Mở app mỗi ngày để giữ chuỗi. Hoàn thành cả 4 phiên để mở bài tiếp theo vào ngày mai.</p></div>
+ <div class="layout"><div class="box"><h2>Lịch học</h2>${studyCalendar()}<p class="streakHint">Mở app mỗi ngày để giữ chuỗi. Hoàn thành cả 4 phiên để mở bài tiếp theo vào ngày mai.</p></div>
  <div class="box"><h2>Huy hiệu</h2>${[7,30,60,90,120,150,180].map(n=>`<p>${dates.length>=n?art('🏅'):icon(15)} Ngày ${n} ${n%30?'':' · '+(dates.length>=n?art('🏆'):icon(15))+' Kiểm tra tháng '+n/30}</p>`).join('')}</div></div>`
 }
 function settings(){

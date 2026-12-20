@@ -83,18 +83,12 @@ h2{font-size:1.29rem}
 .radial-progress{--size:156px;--thickness:12px;display:grid;margin:20px auto 25px;color:var(--accent);box-shadow:inset 0 0 0 var(--thickness) var(--pale);text-align:center}
 .radial-progress strong{font-size:2rem;letter-spacing:-.06em;color:var(--ink);line-height:1.3}
 .radial-progress[aria-valuenow="0"]:after,.radial-progress[aria-valuenow="0"]:before{display:none}
-.week,.heat{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
-.week span{display:grid;place-items:center;gap:8px}
-.week small{font-size:.76rem}
-.week b,.heat span{background:var(--bg);border-radius:50%;width:33px;height:33px;display:grid;place-items:center;font-size:.83rem}
-
 .calendarLegend{display:grid;grid-template-columns:1fr 1fr;gap:7px 10px;margin-top:18px}
 .calendarLegend small{display:flex;align-items:center;gap:7px;font-size:.76rem}
 .calendarLegend i{width:10px;height:10px;border-radius:50%;flex:none;background:#c9cfdf}
-.week .now,.heat .now{outline:2px solid var(--ink);outline-offset:2px}
-.week .status1,.heat .status1,.calendarLegend .status1{background:#ffd15d;color:#573803}
-.week .status2,.heat .status2,.calendarLegend .status2{background:#4058ed;color:white}
-.week .status3,.heat .status3,.calendarLegend .status3{background:#088362;color:white}
+.monthDays .status1,.calendarLegend .status1{background:#ffd15d;color:#573803}
+.monthDays .status2,.calendarLegend .status2{background:#4058ed;color:white}
+.monthDays .status3,.calendarLegend .status3{background:#088362;color:white}
 .streakHint{margin:17px 0 0;font-size:.85rem}
 
 .journey{border-top:1px solid var(--line);margin-top:21px;padding-top:18px;font-size:.9rem}
@@ -209,7 +203,6 @@ aside:empty{display:none}
  .study .box button{padding:11px 12px}
  .study .box .flat{padding:8px}
  .grid button{padding:12px}
- .week b,.heat span{height:28px;width:28px}
  .sessionTitle{font-size:1.32rem}
  nav button{padding:7px 9px;font-size:min(.75rem,3.2vw)}
 }
@@ -250,8 +243,6 @@ aside:empty{display:none}
 .success img{width:90px;animation:flip .4s}
 .success h2{margin-top:10px}
 .success p{font-size:1.25rem;font-weight:600;color:var(--ink)}
-.heat{justify-items:center;margin-bottom:15px}
-.heat span{border-radius:9px}
 .dark .badge{color:#25377a}
 @media(min-width:541px){
  .heroArt{background-size:100% auto;background-position:center;mask-image:linear-gradient(to right,transparent,#000 28%),linear-gradient(to bottom,transparent,#000 8%,#000 93%,transparent);mask-composite:intersect}
@@ -272,7 +263,6 @@ aside:empty{display:none}
  .metric{gap:6px}
  .metric h2{font-size:1.23rem}
  .metric img{width:29px}
- .heat span,.week b{width:25px;height:25px;font-size:.72rem}
  .card+.row{font-size:.87rem}
  .hero h1{max-width:55%}
 }
@@ -281,3 +271,36 @@ aside:empty{display:none}
 .agenda strong{color:var(--accent);display:block;margin-bottom:8px}
 .agenda .row{padding:5px 0;flex-wrap:nowrap}
 .agenda b{white-space:nowrap;font-weight:600}
+
+/* Month view shared by Today and Statistics */
+.calendar{container-type:inline-size}
+.tracking .calendar{border-top:1px solid var(--line);padding-top:12px}
+.monthBar,.monthTotals,.dayInfo{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.monthBar strong{letter-spacing:-.025em;font-size:1rem}
+.calendar button{padding:0;border:0;box-shadow:none}
+.monthBar button{width:39px;height:39px;background:var(--bg);color:var(--accent);border-radius:13px}
+.monthDays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));justify-items:center;align-items:center;gap:7px 3px;margin:14px 0}
+.monthDays small{font-size:.75rem;font-weight:600;margin-bottom:2px}
+.monthDays button{width:min(100%,44px);height:clamp(34px,11cqw,44px);border-radius:12px;font-size:.88rem;font-variant-numeric:tabular-nums;background:var(--bg)}
+.monthDays .future{background:transparent;color:var(--muted);font-weight:400}
+.monthDays [aria-current]{outline:2px solid var(--ink);outline-offset:1px}
+.monthDays [aria-pressed=true]:not([aria-current]){box-shadow:inset 0 0 0 2px var(--accent)}
+.monthDays .status2[aria-pressed=true],.monthDays .status3[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:1px}
+.dayInfo{border-radius:15px;padding:12px;background:var(--pale);font-size:.85rem}
+.dayInfo strong{display:block;margin-bottom:3px}
+.dayInfo strong:first-letter{text-transform:uppercase}
+.dayInfo small{font-size:.79rem;color:var(--ink)}
+.dayInfo button{padding:8px 10px;color:var(--accent);font-size:.75rem;flex:none;border-radius:10px}
+.monthTotals{font-size:.76rem;color:var(--muted);margin:14px 0}
+.monthTotals b{font-size:1rem;color:var(--ink)}
+.calendarLegend{border-top:1px solid var(--line);padding-top:13px;margin-top:10px}
+@container (max-width:305px){
+ .monthBar strong{font-size:min(.98rem,5.4cqw)}
+ .monthDays button{font-size:.79rem;border-radius:10px}
+ .monthTotals,.calendarLegend small{font-size:min(.78rem,4.2cqw)}
+ .dayInfo{flex-wrap:wrap}
+}
+@media(min-width:801px){
+ .tracking .radial-progress{--size:120px;--thickness:10px;margin:12px auto 17px}
+ .dashboard .tasks{gap:18px}
+}

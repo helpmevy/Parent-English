@@ -1,6 +1,6 @@
 importScripts('./ui/cache.js')
 const nameKey='parent-english-v2-'+self.registration.scope
-const files=['./','index.html','style.css','app.js','speaking.js','ui/cache.js',...uiFiles,'manifest.json','mascot-192.png','mascot-512.png','data/roadmap.json','data/future.json']
+const files=['./','index.html','style.css?v=calendar1','app.js?v=calendar1','speaking.js','ui/cache.js',...uiFiles,'manifest.json','mascot-192.png','mascot-512.png','data/roadmap.json','data/future.json']
 for(let n=1;n<=30;n++)files.push('data/day-'+String(n).padStart(3,'0')+'.json')
 self.oninstall=e=>e.waitUntil(caches.open(nameKey).then(c=>c.addAll(files.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting()))
 self.onactivate=e=>e.waitUntil(self.clients.claim())
