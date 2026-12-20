@@ -1,0 +1,265 @@
+{
+  "day": 11,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Hỏi đáp về gia đình",
+  "hero": "💬",
+  "goal": "Cuối ngày bạn có thể: Hỏi đáp về con cái, hôn nhân, sống với ai.",
+  "vocab": [
+    {
+      "id": "d011-v01",
+      "en": "children",
+      "vi": "các con, trẻ em",
+      "pron_vi": "chiu-đrần",
+      "emoji": "🧒"
+    },
+    {
+      "id": "d011-v02",
+      "en": "married",
+      "vi": "đã kết hôn",
+      "pron_vi": "me-rịt",
+      "emoji": "💍"
+    },
+    {
+      "id": "d011-v03",
+      "en": "single",
+      "vi": "độc thân",
+      "pron_vi": "xin-gồ",
+      "emoji": "🧍"
+    },
+    {
+      "id": "d011-v04",
+      "en": "live with",
+      "vi": "sống cùng",
+      "pron_vi": "liv guít",
+      "emoji": "🏠"
+    },
+    {
+      "id": "d011-v05",
+      "en": "together",
+      "vi": "cùng nhau",
+      "pron_vi": "tu-ghe-đờ",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d011-v06",
+      "en": "only child",
+      "vi": "con một",
+      "pron_vi": "ôn-li chai-lđ",
+      "emoji": "🧒"
+    },
+    {
+      "id": "d011-v07",
+      "en": "grandchildren",
+      "vi": "cháu (của ông bà)",
+      "pron_vi": "grăn-chiu-đrần",
+      "emoji": "👶"
+    },
+    {
+      "id": "d011-v08",
+      "en": "big family",
+      "vi": "gia đình lớn",
+      "pron_vi": "big phăm-mờ-li",
+      "emoji": "👨‍👩‍👧‍👦"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d011-p01",
+      "en": "Do you have any children?",
+      "vi": "Bạn có con chưa?",
+      "reply_en": "Yes, I have two."
+    },
+    {
+      "id": "d011-p02",
+      "en": "Are you married?",
+      "vi": "Bạn đã kết hôn chưa?",
+      "reply_en": "Yes, I am."
+    },
+    {
+      "id": "d011-p03",
+      "en": "Who do you live with?",
+      "vi": "Bạn sống cùng ai?",
+      "reply_en": "I live with my family."
+    },
+    {
+      "id": "d011-p04",
+      "en": "Do you have any brothers or sisters?",
+      "vi": "Bạn có anh chị em không?",
+      "reply_en": "Yes, I have one sister."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Do you have...?",
+    "explain_vi": "Hỏi có hay không: Do you have...? Trả lời ngắn: Yes, I do. / No, I don't. Không lặp lại cả câu.",
+    "examples": [
+      "Do you have a car? - Yes, I do.",
+      "Do you have a dog? - No, I don't."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d011-v04",
+      "options": [
+        "married",
+        "big family",
+        "live with"
+      ],
+      "answer": "live with"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d011-v07",
+      "options": [
+        "live with",
+        "single",
+        "grandchildren"
+      ],
+      "answer": "grandchildren"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d011-v02",
+      "options": [
+        "big family",
+        "married",
+        "together"
+      ],
+      "answer": "married"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d011-v01",
+      "options": [
+        "single",
+        "children",
+        "together"
+      ],
+      "answer": "children"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "married",
+          "đã kết hôn"
+        ],
+        [
+          "big family",
+          "gia đình lớn"
+        ],
+        [
+          "together",
+          "cùng nhau"
+        ],
+        [
+          "single",
+          "độc thân"
+        ],
+        [
+          "only child",
+          "con một"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đã kết hôn",
+      "options": [
+        "grandchildren",
+        "married",
+        "only child"
+      ],
+      "answer": "married"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "con một",
+      "options": [
+        "children",
+        "only child",
+        "big family"
+      ],
+      "answer": "only child"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn có con chưa?",
+      "words": [
+        "any",
+        "you",
+        "have",
+        "children?",
+        "Do"
+      ],
+      "answer": "Do you have any children?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn đã kết hôn chưa?",
+      "words": [
+        "you",
+        "married?",
+        "Are"
+      ],
+      "answer": "Are you married?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn sống cùng ai?",
+      "words": [
+        "with?",
+        "you",
+        "live",
+        "Who",
+        "do"
+      ],
+      "answer": "Who do you live with?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn có anh chị em không?",
+      "words": [
+        "or",
+        "any",
+        "brothers",
+        "Do",
+        "have",
+        "you",
+        "sisters?"
+      ],
+      "answer": "Do you have any brothers or sisters?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Do you ____ any children?",
+      "options": [
+        "children",
+        "together",
+        "have"
+      ],
+      "answer": "have"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Are you ____?",
+      "options": [
+        "married",
+        "grandchildren",
+        "single"
+      ],
+      "answer": "married"
+    }
+  ],
+  "review_from": [
+    9,
+    10
+  ],
+  "speaking": {
+    "scenario_vi": "Làm quen hàng xóm: hỏi đáp về con cái, hôn nhân, sống với ai",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 11/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Hỏi đáp về con cái, hôn nhân, sống với ai.\nTÌNH HUỐNG: Làm quen hàng xóm: hỏi đáp về con cái, hôn nhân, sống với ai. Bạn đóng vai hàng xóm mới chuyển đến; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Do you have any children?; Are you married?; Who do you live with?; Do you have any brothers or sisters?; children; married; single; live with\nCỤM CŨ CẦN GÀI LẠI: My father is tall.; She is very kind.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

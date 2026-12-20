@@ -1,0 +1,263 @@
+{
+  "day": 19,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Giờ giấc",
+  "hero": "⏰",
+  "goal": "Cuối ngày bạn có thể: Hỏi và nói giờ, hẹn giờ gặp.",
+  "vocab": [
+    {
+      "id": "d019-v01",
+      "en": "hour",
+      "vi": "giờ (đồng hồ)",
+      "pron_vi": "ao-ơ",
+      "emoji": "🕐"
+    },
+    {
+      "id": "d019-v02",
+      "en": "minute",
+      "vi": "phút",
+      "pron_vi": "mi-nịt",
+      "emoji": "⏱️"
+    },
+    {
+      "id": "d019-v03",
+      "en": "o'clock",
+      "vi": "giờ đúng",
+      "pron_vi": "ơ-clóc",
+      "emoji": "🕒"
+    },
+    {
+      "id": "d019-v04",
+      "en": "half past",
+      "vi": "rưỡi",
+      "pron_vi": "ha-ph pát",
+      "emoji": "🕧"
+    },
+    {
+      "id": "d019-v05",
+      "en": "quarter past",
+      "vi": "giờ kém mười lăm... (hơn 15)",
+      "pron_vi": "quo-tơ pát",
+      "emoji": "🕓"
+    },
+    {
+      "id": "d019-v06",
+      "en": "in the morning",
+      "vi": "vào buổi sáng",
+      "pron_vi": "in đờ mó-ning",
+      "emoji": "🌅"
+    },
+    {
+      "id": "d019-v07",
+      "en": "in the afternoon",
+      "vi": "vào buổi chiều",
+      "pron_vi": "in đi áp-tơ-nun",
+      "emoji": "☀️"
+    },
+    {
+      "id": "d019-v08",
+      "en": "at night",
+      "vi": "vào ban đêm",
+      "pron_vi": "át nai-t",
+      "emoji": "🌙"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d019-p01",
+      "en": "What time is it?",
+      "vi": "Mấy giờ rồi?",
+      "reply_en": "It's seven o'clock."
+    },
+    {
+      "id": "d019-p02",
+      "en": "It's half past six.",
+      "vi": "Bây giờ là sáu giờ rưỡi.",
+      "reply_en": "Thank you."
+    },
+    {
+      "id": "d019-p03",
+      "en": "It's a quarter past eight.",
+      "vi": "Bây giờ là tám giờ mười lăm.",
+      "reply_en": "OK."
+    },
+    {
+      "id": "d019-p04",
+      "en": "See you at nine o'clock.",
+      "vi": "Hẹn gặp lúc chín giờ.",
+      "reply_en": "See you then!"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Nói giờ",
+    "explain_vi": "Giờ đúng: It's seven o'clock. Giờ rưỡi: half past. Hơn 15 phút: quarter past. Dùng at trước giờ cụ thể: at nine.",
+    "examples": [
+      "It's half past six.",
+      "at eight o'clock"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d019-v06",
+      "options": [
+        "in the morning",
+        "half past",
+        "minute"
+      ],
+      "answer": "in the morning"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d019-v08",
+      "options": [
+        "in the afternoon",
+        "at night",
+        "half past"
+      ],
+      "answer": "at night"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d019-v04",
+      "options": [
+        "at night",
+        "half past",
+        "in the morning"
+      ],
+      "answer": "half past"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d019-v05",
+      "options": [
+        "quarter past",
+        "hour",
+        "minute"
+      ],
+      "answer": "quarter past"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "hour",
+          "giờ (đồng hồ)"
+        ],
+        [
+          "minute",
+          "phút"
+        ],
+        [
+          "quarter past",
+          "giờ kém mười lăm... (hơn 15)"
+        ],
+        [
+          "at night",
+          "vào ban đêm"
+        ],
+        [
+          "in the afternoon",
+          "vào buổi chiều"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "giờ kém mười lăm... (hơn 15)",
+      "options": [
+        "half past",
+        "in the afternoon",
+        "quarter past"
+      ],
+      "answer": "quarter past"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "giờ (đồng hồ)",
+      "options": [
+        "in the morning",
+        "at night",
+        "hour"
+      ],
+      "answer": "hour"
+    },
+    {
+      "type": "arrange",
+      "vi": "Mấy giờ rồi?",
+      "words": [
+        "is",
+        "it?",
+        "time",
+        "What"
+      ],
+      "answer": "What time is it?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bây giờ là sáu giờ rưỡi.",
+      "words": [
+        "half",
+        "six.",
+        "It's",
+        "past"
+      ],
+      "answer": "It's half past six."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bây giờ là tám giờ mười lăm.",
+      "words": [
+        "past",
+        "eight.",
+        "quarter",
+        "It's",
+        "a"
+      ],
+      "answer": "It's a quarter past eight."
+    },
+    {
+      "type": "arrange",
+      "vi": "Hẹn gặp lúc chín giờ.",
+      "words": [
+        "See",
+        "at",
+        "nine",
+        "o'clock.",
+        "you"
+      ],
+      "answer": "See you at nine o'clock."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What ____ is it?",
+      "options": [
+        "time",
+        "o'clock",
+        "minute"
+      ],
+      "answer": "time"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "It's half past ____.",
+      "options": [
+        "minute",
+        "six",
+        "hour"
+      ],
+      "answer": "six"
+    }
+  ],
+  "review_from": [
+    16,
+    17
+  ],
+  "speaking": {
+    "scenario_vi": "Hẹn gặp bạn vào một giờ cụ thể: hỏi và nói giờ",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 19/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Hỏi và nói giờ, hẹn giờ gặp.\nTÌNH HUỐNG: Hẹn gặp bạn vào một giờ cụ thể: hỏi và nói giờ. Bạn đóng vai một người bạn hẹn gặp; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What time is it?; It's half past six.; It's a quarter past eight.; See you at nine o'clock.; hour; minute; o'clock; half past\nCỤM CŨ CẦN GÀI LẠI: I like the blue chair.; The room is big and bright.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

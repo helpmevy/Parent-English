@@ -1,0 +1,217 @@
+{
+  "day": 29,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Tự giới thiệu 1 phút",
+  "hero": "🎤",
+  "goal": "Cuối ngày bạn có thể: Tự giới thiệu bản thân trong khoảng 1 phút.",
+  "vocab": [
+    {
+      "id": "d029-v01",
+      "en": "introduce",
+      "vi": "giới thiệu",
+      "pron_vi": "in-trờ-đius",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d029-v02",
+      "en": "myself",
+      "vi": "bản thân tôi",
+      "pron_vi": "mai-xelf",
+      "emoji": "🙋"
+    },
+    {
+      "id": "d029-v03",
+      "en": "hobby",
+      "vi": "sở thích",
+      "pron_vi": "hó-bi",
+      "emoji": "🎨"
+    },
+    {
+      "id": "d029-v04",
+      "en": "job",
+      "vi": "công việc",
+      "pron_vi": "giob",
+      "emoji": "💼"
+    },
+    {
+      "id": "d029-v05",
+      "en": "city",
+      "vi": "thành phố",
+      "pron_vi": "xi-ti",
+      "emoji": "🏙️"
+    },
+    {
+      "id": "d029-v06",
+      "en": "country",
+      "vi": "đất nước",
+      "pron_vi": "căn-chri",
+      "emoji": "🌏"
+    },
+    {
+      "id": "d029-v07",
+      "en": "a little",
+      "vi": "một chút",
+      "pron_vi": "ờ lít-tồ",
+      "emoji": "🤏"
+    },
+    {
+      "id": "d029-v08",
+      "en": "free time",
+      "vi": "thời gian rảnh",
+      "pron_vi": "phri taim",
+      "emoji": "🕰️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d029-p01",
+      "en": "Let me introduce myself.",
+      "vi": "Để tôi tự giới thiệu.",
+      "reply_en": "Please go ahead."
+    },
+    {
+      "id": "d029-p02",
+      "en": "My name is ... and I'm ... years old.",
+      "vi": "Tên tôi là ... và tôi ... tuổi.",
+      "reply_en": "Nice to meet you."
+    },
+    {
+      "id": "d029-p03",
+      "en": "I live in ... with my family.",
+      "vi": "Tôi sống ở ... cùng gia đình.",
+      "reply_en": "That sounds nice."
+    },
+    {
+      "id": "d029-p04",
+      "en": "In my free time, I like ...",
+      "vi": "Lúc rảnh, tôi thích ...",
+      "reply_en": "That's a great hobby!"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ghép các câu thành bài giới thiệu",
+    "explain_vi": "Bài 1 phút gồm: tên, tuổi, quê, nơi sống, nghề nghiệp, gia đình, sở thích. Mỗi ý 1 câu ngắn là đủ.",
+    "examples": [
+      "Hello, my name is ... I'm from ... I live in ..."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d029-v04",
+      "options": [
+        "hobby",
+        "job",
+        "myself"
+      ],
+      "answer": "job"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d029-v03",
+      "options": [
+        "introduce",
+        "hobby",
+        "city"
+      ],
+      "answer": "hobby"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d029-v02",
+      "options": [
+        "introduce",
+        "country",
+        "myself"
+      ],
+      "answer": "myself"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d029-v06",
+      "options": [
+        "hobby",
+        "country",
+        "city"
+      ],
+      "answer": "country"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "hobby",
+          "sở thích"
+        ],
+        [
+          "free time",
+          "thời gian rảnh"
+        ],
+        [
+          "myself",
+          "bản thân tôi"
+        ],
+        [
+          "country",
+          "đất nước"
+        ],
+        [
+          "city",
+          "thành phố"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "thành phố",
+      "options": [
+        "country",
+        "introduce",
+        "city"
+      ],
+      "answer": "city"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đất nước",
+      "options": [
+        "country",
+        "city",
+        "introduce"
+      ],
+      "answer": "country"
+    },
+    {
+      "type": "arrange",
+      "vi": "Để tôi tự giới thiệu.",
+      "words": [
+        "introduce",
+        "myself.",
+        "me",
+        "Let"
+      ],
+      "answer": "Let me introduce myself."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Let me ____ myself.",
+      "options": [
+        "introduce",
+        "job",
+        "myself"
+      ],
+      "answer": "introduce"
+    }
+  ],
+  "review_from": [
+    27,
+    28
+  ],
+  "speaking": {
+    "scenario_vi": "Giáo viên phỏng vấn nhẹ nhàng: học viên tự giới thiệu 1 phút rồi trả lời vài câu hỏi",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 29/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Tự giới thiệu bản thân trong khoảng 1 phút.\nTÌNH HUỐNG: Giáo viên phỏng vấn nhẹ nhàng: học viên tự giới thiệu 1 phút rồi trả lời vài câu hỏi. Bạn đóng vai giáo viên phỏng vấn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Let me introduce myself.; My name is ... and I'm ... years old.; I live in ... with my family.; In my free time, I like ...; introduce; myself; hobby; job\nCỤM CŨ CẦN GÀI LẠI: I like music.; I don't like spicy food.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

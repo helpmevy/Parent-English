@@ -1,0 +1,263 @@
+{
+  "day": 7,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Thành viên gia đình",
+  "hero": "👨‍👩‍👧‍👦",
+  "goal": "Cuối ngày bạn có thể: Giới thiệu các thành viên trong gia đình.",
+  "vocab": [
+    {
+      "id": "d007-v01",
+      "en": "mother",
+      "vi": "mẹ",
+      "pron_vi": "mắ-đờ",
+      "emoji": "👩"
+    },
+    {
+      "id": "d007-v02",
+      "en": "father",
+      "vi": "bố",
+      "pron_vi": "pha-đờ",
+      "emoji": "👨"
+    },
+    {
+      "id": "d007-v03",
+      "en": "wife",
+      "vi": "vợ",
+      "pron_vi": "goai-ph",
+      "emoji": "👰"
+    },
+    {
+      "id": "d007-v04",
+      "en": "husband",
+      "vi": "chồng",
+      "pron_vi": "hắ-xờ-bần",
+      "emoji": "🤵"
+    },
+    {
+      "id": "d007-v05",
+      "en": "son",
+      "vi": "con trai",
+      "pron_vi": "xăn",
+      "emoji": "👦"
+    },
+    {
+      "id": "d007-v06",
+      "en": "daughter",
+      "vi": "con gái",
+      "pron_vi": "đo-tơ",
+      "emoji": "👧"
+    },
+    {
+      "id": "d007-v07",
+      "en": "brother",
+      "vi": "anh/em trai",
+      "pron_vi": "brắ-đờ",
+      "emoji": "👦"
+    },
+    {
+      "id": "d007-v08",
+      "en": "sister",
+      "vi": "chị/em gái",
+      "pron_vi": "xíc-tơ",
+      "emoji": "👧"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d007-p01",
+      "en": "This is my wife.",
+      "vi": "Đây là vợ tôi.",
+      "reply_en": "Nice to meet you."
+    },
+    {
+      "id": "d007-p02",
+      "en": "These are my children.",
+      "vi": "Đây là các con tôi.",
+      "reply_en": "They're so cute!"
+    },
+    {
+      "id": "d007-p03",
+      "en": "I have one son and one daughter.",
+      "vi": "Tôi có một con trai và một con gái.",
+      "reply_en": "That's nice."
+    },
+    {
+      "id": "d007-p04",
+      "en": "Who is this?",
+      "vi": "Đây là ai?",
+      "reply_en": "This is my mother."
+    }
+  ],
+  "grammar_tip": {
+    "title": "my / your",
+    "explain_vi": "my = của tôi, your = của bạn. Đặt trước danh từ: my mother, your father. Nhớ dùng this is (số ít) và these are (số nhiều).",
+    "examples": [
+      "This is my mother.",
+      "These are your sisters."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d007-v04",
+      "options": [
+        "son",
+        "father",
+        "husband"
+      ],
+      "answer": "husband"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d007-v06",
+      "options": [
+        "sister",
+        "father",
+        "daughter"
+      ],
+      "answer": "daughter"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d007-v08",
+      "options": [
+        "wife",
+        "sister",
+        "mother"
+      ],
+      "answer": "sister"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d007-v02",
+      "options": [
+        "wife",
+        "husband",
+        "father"
+      ],
+      "answer": "father"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "sister",
+          "chị/em gái"
+        ],
+        [
+          "wife",
+          "vợ"
+        ],
+        [
+          "father",
+          "bố"
+        ],
+        [
+          "husband",
+          "chồng"
+        ],
+        [
+          "son",
+          "con trai"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chị/em gái",
+      "options": [
+        "sister",
+        "wife",
+        "daughter"
+      ],
+      "answer": "sister"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "con gái",
+      "options": [
+        "mother",
+        "wife",
+        "daughter"
+      ],
+      "answer": "daughter"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đây là vợ tôi.",
+      "words": [
+        "wife.",
+        "is",
+        "my",
+        "This"
+      ],
+      "answer": "This is my wife."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đây là các con tôi.",
+      "words": [
+        "children.",
+        "These",
+        "are",
+        "my"
+      ],
+      "answer": "These are my children."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi có một con trai và một con gái.",
+      "words": [
+        "daughter.",
+        "one",
+        "I",
+        "and",
+        "son",
+        "have",
+        "one"
+      ],
+      "answer": "I have one son and one daughter."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đây là ai?",
+      "words": [
+        "this?",
+        "Who",
+        "is"
+      ],
+      "answer": "Who is this?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "This is my ____.",
+      "options": [
+        "sister",
+        "wife",
+        "mother"
+      ],
+      "answer": "wife"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "These are my ____.",
+      "options": [
+        "children",
+        "father",
+        "daughter"
+      ],
+      "answer": "children"
+    }
+  ],
+  "review_from": [
+    4,
+    5
+  ],
+  "speaking": {
+    "scenario_vi": "Giới thiệu người thân qua ảnh gia đình",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 7/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Giới thiệu các thành viên trong gia đình.\nTÌNH HUỐNG: Giới thiệu người thân qua ảnh gia đình. Bạn đóng vai một người bạn đang xem ảnh gia đình của học viên; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): This is my wife.; These are my children.; I have one son and one daughter.; Who is this?; mother; father; wife; husband\nCỤM CŨ CẦN GÀI LẠI: How old are you?; I'm ... years old.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

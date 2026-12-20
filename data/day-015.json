@@ -1,0 +1,262 @@
+{
+  "day": 15,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Bếp và nhà tắm",
+  "hero": "🍳",
+  "goal": "Cuối ngày bạn có thể: Hỏi và chỉ chỗ để đồ trong bếp, nhà tắm.",
+  "vocab": [
+    {
+      "id": "d015-v01",
+      "en": "stove",
+      "vi": "bếp nấu",
+      "pron_vi": "xtôv",
+      "emoji": "🔥"
+    },
+    {
+      "id": "d015-v02",
+      "en": "fridge",
+      "vi": "tủ lạnh",
+      "pron_vi": "phrịt-j",
+      "emoji": "🧊"
+    },
+    {
+      "id": "d015-v03",
+      "en": "sink",
+      "vi": "bồn rửa",
+      "pron_vi": "xinh-k",
+      "emoji": "🚰"
+    },
+    {
+      "id": "d015-v04",
+      "en": "pot",
+      "vi": "cái nồi",
+      "pron_vi": "pót",
+      "emoji": "🍲"
+    },
+    {
+      "id": "d015-v05",
+      "en": "towel",
+      "vi": "khăn tắm",
+      "pron_vi": "tao-ồ",
+      "emoji": "🧺"
+    },
+    {
+      "id": "d015-v06",
+      "en": "soap",
+      "vi": "xà phòng",
+      "pron_vi": "xốp",
+      "emoji": "🧼"
+    },
+    {
+      "id": "d015-v07",
+      "en": "shower",
+      "vi": "vòi sen",
+      "pron_vi": "sao-ơ",
+      "emoji": "🚿"
+    },
+    {
+      "id": "d015-v08",
+      "en": "toilet",
+      "vi": "nhà vệ sinh",
+      "pron_vi": "toi-lịt",
+      "emoji": "🚽"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d015-p01",
+      "en": "Where is the fridge?",
+      "vi": "Tủ lạnh ở đâu?",
+      "reply_en": "It's in the kitchen."
+    },
+    {
+      "id": "d015-p02",
+      "en": "Where is the soap?",
+      "vi": "Xà phòng ở đâu?",
+      "reply_en": "It's in the bathroom."
+    },
+    {
+      "id": "d015-p03",
+      "en": "Can I use the bathroom?",
+      "vi": "Tôi dùng nhà vệ sinh được không?",
+      "reply_en": "Sure!"
+    },
+    {
+      "id": "d015-p04",
+      "en": "The sink is dirty.",
+      "vi": "Bồn rửa bị bẩn.",
+      "reply_en": "I'll clean it."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Where is...? / Where are...?",
+    "explain_vi": "Hỏi vị trí: Where is + số ít, Where are + số nhiều. Trả lời bằng It's... / They're...",
+    "examples": [
+      "Where is the towel? - It's here.",
+      "Where are the pots? - They're there."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d015-v05",
+      "options": [
+        "stove",
+        "toilet",
+        "towel"
+      ],
+      "answer": "towel"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d015-v08",
+      "options": [
+        "toilet",
+        "fridge",
+        "soap"
+      ],
+      "answer": "toilet"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d015-v03",
+      "options": [
+        "sink",
+        "stove",
+        "pot"
+      ],
+      "answer": "sink"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d015-v06",
+      "options": [
+        "soap",
+        "stove",
+        "towel"
+      ],
+      "answer": "soap"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "fridge",
+          "tủ lạnh"
+        ],
+        [
+          "shower",
+          "vòi sen"
+        ],
+        [
+          "toilet",
+          "nhà vệ sinh"
+        ],
+        [
+          "pot",
+          "cái nồi"
+        ],
+        [
+          "towel",
+          "khăn tắm"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "khăn tắm",
+      "options": [
+        "fridge",
+        "towel",
+        "stove"
+      ],
+      "answer": "towel"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "vòi sen",
+      "options": [
+        "soap",
+        "shower",
+        "toilet"
+      ],
+      "answer": "shower"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tủ lạnh ở đâu?",
+      "words": [
+        "fridge?",
+        "Where",
+        "the",
+        "is"
+      ],
+      "answer": "Where is the fridge?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Xà phòng ở đâu?",
+      "words": [
+        "soap?",
+        "is",
+        "the",
+        "Where"
+      ],
+      "answer": "Where is the soap?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi dùng nhà vệ sinh được không?",
+      "words": [
+        "I",
+        "use",
+        "bathroom?",
+        "Can",
+        "the"
+      ],
+      "answer": "Can I use the bathroom?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bồn rửa bị bẩn.",
+      "words": [
+        "sink",
+        "The",
+        "dirty.",
+        "is"
+      ],
+      "answer": "The sink is dirty."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Where is ____ fridge?",
+      "options": [
+        "pot",
+        "soap",
+        "the"
+      ],
+      "answer": "the"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Where is the ____?",
+      "options": [
+        "soap",
+        "towel",
+        "sink"
+      ],
+      "answer": "soap"
+    }
+  ],
+  "review_from": [
+    13,
+    14
+  ],
+  "speaking": {
+    "scenario_vi": "Khách ở nhờ hỏi chỗ để đồ trong bếp và nhà tắm",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 15/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Hỏi và chỉ chỗ để đồ trong bếp, nhà tắm.\nTÌNH HUỐNG: Khách ở nhờ hỏi chỗ để đồ trong bếp và nhà tắm. Bạn đóng vai khách ở nhờ nhà học viên; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Where is the fridge?; Where is the soap?; Can I use the bathroom?; The sink is dirty.; stove; fridge; sink; pot\nCỤM CŨ CẦN GÀI LẠI: This is my bed.; That is a big TV.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

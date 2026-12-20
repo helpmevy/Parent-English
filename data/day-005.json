@@ -1,0 +1,252 @@
+{
+  "day": 5,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Số 0-100 và tuổi",
+  "hero": "🎂",
+  "goal": "Cuối ngày bạn có thể: Đếm đến 100, hỏi và nói tuổi.",
+  "vocab": [
+    {
+      "id": "d005-v01",
+      "en": "ten",
+      "vi": "mười",
+      "pron_vi": "ten",
+      "emoji": "🔟"
+    },
+    {
+      "id": "d005-v02",
+      "en": "eleven",
+      "vi": "mười một",
+      "pron_vi": "i-lê-vần",
+      "emoji": "1️⃣"
+    },
+    {
+      "id": "d005-v03",
+      "en": "twelve",
+      "vi": "mười hai",
+      "pron_vi": "tuê-lv",
+      "emoji": "2️⃣"
+    },
+    {
+      "id": "d005-v04",
+      "en": "twenty",
+      "vi": "hai mươi",
+      "pron_vi": "tuen-ti",
+      "emoji": "2️⃣"
+    },
+    {
+      "id": "d005-v05",
+      "en": "thirty",
+      "vi": "ba mươi",
+      "pron_vi": "thơ-ti",
+      "emoji": "3️⃣"
+    },
+    {
+      "id": "d005-v06",
+      "en": "fifty",
+      "vi": "năm mươi",
+      "pron_vi": "phíp-ti",
+      "emoji": "5️⃣"
+    },
+    {
+      "id": "d005-v07",
+      "en": "one hundred",
+      "vi": "một trăm",
+      "pron_vi": "oăn hăn-chợt",
+      "emoji": "💯"
+    },
+    {
+      "id": "d005-v08",
+      "en": "years old",
+      "vi": "tuổi",
+      "pron_vi": "giơ-xờ ôuld",
+      "emoji": "🎂"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d005-p01",
+      "en": "How old are you?",
+      "vi": "Bạn bao nhiêu tuổi?",
+      "reply_en": "I'm thirty-five years old."
+    },
+    {
+      "id": "d005-p02",
+      "en": "I'm ... years old.",
+      "vi": "Tôi ... tuổi.",
+      "reply_en": "Really? You look young!"
+    },
+    {
+      "id": "d005-p03",
+      "en": "How old is your son?",
+      "vi": "Con trai bạn bao nhiêu tuổi?",
+      "reply_en": "He is seven years old."
+    },
+    {
+      "id": "d005-p04",
+      "en": "She is ten years old.",
+      "vi": "Cô bé mười tuổi.",
+      "reply_en": "Oh, nice!"
+    }
+  ],
+  "grammar_tip": {
+    "title": "-teen và -ty",
+    "explain_vi": "13-19 đuôi -teen (thirteen), nhấn đuôi. Số tròn chục đuôi -ty (thirty), nhấn đầu. Nghe kỹ để không nhầm 13 và 30.",
+    "examples": [
+      "thirteen / thirty",
+      "fifteen / fifty"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d005-v02",
+      "options": [
+        "years old",
+        "eleven",
+        "thirty"
+      ],
+      "answer": "eleven"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d005-v07",
+      "options": [
+        "one hundred",
+        "fifty",
+        "thirty"
+      ],
+      "answer": "one hundred"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d005-v04",
+      "options": [
+        "fifty",
+        "twenty",
+        "ten"
+      ],
+      "answer": "twenty"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d005-v01",
+      "options": [
+        "eleven",
+        "ten",
+        "years old"
+      ],
+      "answer": "ten"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "thirty",
+          "ba mươi"
+        ],
+        [
+          "twenty",
+          "hai mươi"
+        ],
+        [
+          "fifty",
+          "năm mươi"
+        ],
+        [
+          "twelve",
+          "mười hai"
+        ],
+        [
+          "one hundred",
+          "một trăm"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "tuổi",
+      "options": [
+        "twenty",
+        "thirty",
+        "years old"
+      ],
+      "answer": "years old"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "hai mươi",
+      "options": [
+        "fifty",
+        "twelve",
+        "twenty"
+      ],
+      "answer": "twenty"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn bao nhiêu tuổi?",
+      "words": [
+        "old",
+        "are",
+        "you?",
+        "How"
+      ],
+      "answer": "How old are you?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Con trai bạn bao nhiêu tuổi?",
+      "words": [
+        "is",
+        "How",
+        "old",
+        "son?",
+        "your"
+      ],
+      "answer": "How old is your son?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cô bé mười tuổi.",
+      "words": [
+        "is",
+        "years",
+        "She",
+        "old.",
+        "ten"
+      ],
+      "answer": "She is ten years old."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How old are ____?",
+      "options": [
+        "you",
+        "eleven",
+        "twelve"
+      ],
+      "answer": "you"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How old is ____ son?",
+      "options": [
+        "your",
+        "twelve",
+        "eleven"
+      ],
+      "answer": "your"
+    }
+  ],
+  "review_from": [
+    3,
+    4
+  ],
+  "speaking": {
+    "scenario_vi": "Hỏi và nói tuổi của mình và người nhà, luyện đọc số",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 5/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Đếm đến 100, hỏi và nói tuổi.\nTÌNH HUỐNG: Hỏi và nói tuổi của mình và người nhà, luyện đọc số. Bạn đóng vai một người bạn mới quen; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How old are you?; I'm ... years old.; How old is your son?; She is ten years old.; ten; eleven; twelve; twenty\nCỤM CŨ CẦN GÀI LẠI: How do you spell your name?; What's your phone number?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

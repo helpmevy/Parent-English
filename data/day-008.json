@@ -1,0 +1,266 @@
+{
+  "day": 8,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Mô tả người thân",
+  "hero": "👵",
+  "goal": "Cuối ngày bạn có thể: Nói người thân là ai, bao nhiêu tuổi, gia đình có mấy người.",
+  "vocab": [
+    {
+      "id": "d008-v01",
+      "en": "grandfather",
+      "vi": "ông",
+      "pron_vi": "grăn-pha-đờ",
+      "emoji": "👴"
+    },
+    {
+      "id": "d008-v02",
+      "en": "grandmother",
+      "vi": "bà",
+      "pron_vi": "grăn-mắ-đờ",
+      "emoji": "👵"
+    },
+    {
+      "id": "d008-v03",
+      "en": "baby",
+      "vi": "em bé",
+      "pron_vi": "bây-bi",
+      "emoji": "👶"
+    },
+    {
+      "id": "d008-v04",
+      "en": "boy",
+      "vi": "bé trai",
+      "pron_vi": "boi",
+      "emoji": "👦"
+    },
+    {
+      "id": "d008-v05",
+      "en": "girl",
+      "vi": "bé gái",
+      "pron_vi": "gớl",
+      "emoji": "👧"
+    },
+    {
+      "id": "d008-v06",
+      "en": "man",
+      "vi": "đàn ông",
+      "pron_vi": "man",
+      "emoji": "👨"
+    },
+    {
+      "id": "d008-v07",
+      "en": "woman",
+      "vi": "phụ nữ",
+      "pron_vi": "gu-mần",
+      "emoji": "👩"
+    },
+    {
+      "id": "d008-v08",
+      "en": "family",
+      "vi": "gia đình",
+      "pron_vi": "phăm-mờ-li",
+      "emoji": "👨‍👩‍👧"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d008-p01",
+      "en": "He is my brother.",
+      "vi": "Anh ấy là anh trai tôi.",
+      "reply_en": "How old is he?"
+    },
+    {
+      "id": "d008-p02",
+      "en": "She is my sister.",
+      "vi": "Cô ấy là chị gái tôi.",
+      "reply_en": "Nice!"
+    },
+    {
+      "id": "d008-p03",
+      "en": "My mother is fifty-five years old.",
+      "vi": "Mẹ tôi 55 tuổi.",
+      "reply_en": "She looks young."
+    },
+    {
+      "id": "d008-p04",
+      "en": "How many people are in your family?",
+      "vi": "Gia đình bạn có mấy người?",
+      "reply_en": "There are four people."
+    }
+  ],
+  "grammar_tip": {
+    "title": "he / she / it + is",
+    "explain_vi": "He (anh ấy), she (cô ấy), it (nó) đi với is. Nói tắt: he's, she's. Hỏi: Is he...? Trả lời: Yes, he is.",
+    "examples": [
+      "He is tall. = He's tall.",
+      "Is she your sister? - Yes, she is."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d008-v02",
+      "options": [
+        "girl",
+        "grandmother",
+        "family"
+      ],
+      "answer": "grandmother"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d008-v06",
+      "options": [
+        "grandfather",
+        "man",
+        "woman"
+      ],
+      "answer": "man"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d008-v08",
+      "options": [
+        "family",
+        "woman",
+        "grandmother"
+      ],
+      "answer": "family"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d008-v07",
+      "options": [
+        "girl",
+        "woman",
+        "man"
+      ],
+      "answer": "woman"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "woman",
+          "phụ nữ"
+        ],
+        [
+          "family",
+          "gia đình"
+        ],
+        [
+          "man",
+          "đàn ông"
+        ],
+        [
+          "grandmother",
+          "bà"
+        ],
+        [
+          "grandfather",
+          "ông"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "phụ nữ",
+      "options": [
+        "woman",
+        "grandmother",
+        "boy"
+      ],
+      "answer": "woman"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "đàn ông",
+      "options": [
+        "woman",
+        "grandmother",
+        "man"
+      ],
+      "answer": "man"
+    },
+    {
+      "type": "arrange",
+      "vi": "Anh ấy là anh trai tôi.",
+      "words": [
+        "He",
+        "brother.",
+        "is",
+        "my"
+      ],
+      "answer": "He is my brother."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cô ấy là chị gái tôi.",
+      "words": [
+        "sister.",
+        "my",
+        "She",
+        "is"
+      ],
+      "answer": "She is my sister."
+    },
+    {
+      "type": "arrange",
+      "vi": "Mẹ tôi 55 tuổi.",
+      "words": [
+        "is",
+        "years",
+        "My",
+        "fifty-five",
+        "old.",
+        "mother"
+      ],
+      "answer": "My mother is fifty-five years old."
+    },
+    {
+      "type": "arrange",
+      "vi": "Gia đình bạn có mấy người?",
+      "words": [
+        "family?",
+        "are",
+        "many",
+        "How",
+        "your",
+        "people",
+        "in"
+      ],
+      "answer": "How many people are in your family?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "He is my ____.",
+      "options": [
+        "brother",
+        "family",
+        "baby"
+      ],
+      "answer": "brother"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "She is my ____.",
+      "options": [
+        "family",
+        "grandfather",
+        "sister"
+      ],
+      "answer": "sister"
+    }
+  ],
+  "review_from": [
+    5,
+    7
+  ],
+  "speaking": {
+    "scenario_vi": "Mô tả người thân: là ai, bao nhiêu tuổi, trong gia đình có mấy người",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 8/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Nói người thân là ai, bao nhiêu tuổi, gia đình có mấy người.\nTÌNH HUỐNG: Mô tả người thân: là ai, bao nhiêu tuổi, trong gia đình có mấy người. Bạn đóng vai đồng nghiệp tò mò về gia đình học viên; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): He is my brother.; She is my sister.; My mother is fifty-five years old.; How many people are in your family?; grandfather; grandmother; baby; boy\nCỤM CŨ CẦN GÀI LẠI: This is my wife.; These are my children.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

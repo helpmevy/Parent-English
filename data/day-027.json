@@ -1,0 +1,266 @@
+{
+  "day": 27,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Gọi món ở nhà hàng",
+  "hero": "🍜",
+  "goal": "Cuối ngày bạn có thể: Gọi món, xin hóa đơn lịch sự.",
+  "vocab": [
+    {
+      "id": "d027-v01",
+      "en": "menu",
+      "vi": "thực đơn",
+      "pron_vi": "men-iu",
+      "emoji": "📖"
+    },
+    {
+      "id": "d027-v02",
+      "en": "order",
+      "vi": "gọi món",
+      "pron_vi": "o-đơ",
+      "emoji": "📝"
+    },
+    {
+      "id": "d027-v03",
+      "en": "bill",
+      "vi": "hóa đơn",
+      "pron_vi": "bil",
+      "emoji": "🧾"
+    },
+    {
+      "id": "d027-v04",
+      "en": "a cup of",
+      "vi": "một tách",
+      "pron_vi": "ờ cắp ốp",
+      "emoji": "☕"
+    },
+    {
+      "id": "d027-v05",
+      "en": "a glass of",
+      "vi": "một ly",
+      "pron_vi": "ờ glát ốp",
+      "emoji": "🥛"
+    },
+    {
+      "id": "d027-v06",
+      "en": "spicy",
+      "vi": "cay",
+      "pron_vi": "xpai-xi",
+      "emoji": "🌶️"
+    },
+    {
+      "id": "d027-v07",
+      "en": "delicious",
+      "vi": "ngon",
+      "pron_vi": "đi-lí-sợ-x",
+      "emoji": "😋"
+    },
+    {
+      "id": "d027-v08",
+      "en": "takeaway",
+      "vi": "mang đi",
+      "pron_vi": "teik-ờ-guây",
+      "emoji": "🥡"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d027-p01",
+      "en": "Can I have the menu, please?",
+      "vi": "Cho tôi xem thực đơn.",
+      "reply_en": "Here you are."
+    },
+    {
+      "id": "d027-p02",
+      "en": "I'd like a cup of coffee, please.",
+      "vi": "Cho tôi một tách cà phê.",
+      "reply_en": "Anything else?"
+    },
+    {
+      "id": "d027-p03",
+      "en": "Can I have the bill, please?",
+      "vi": "Cho tôi xin hóa đơn.",
+      "reply_en": "Sure."
+    },
+    {
+      "id": "d027-p04",
+      "en": "It's delicious!",
+      "vi": "Ngon quá!",
+      "reply_en": "Thank you!"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Can I have...? và I'd like...",
+    "explain_vi": "Hai mẫu này lịch sự hơn I want. Thêm please ở cuối. I'd like = I would like.",
+    "examples": [
+      "Can I have some water, please?",
+      "I'd like a coffee, please."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d027-v07",
+      "options": [
+        "bill",
+        "delicious",
+        "takeaway"
+      ],
+      "answer": "delicious"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d027-v06",
+      "options": [
+        "menu",
+        "spicy",
+        "order"
+      ],
+      "answer": "spicy"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d027-v04",
+      "options": [
+        "a glass of",
+        "spicy",
+        "a cup of"
+      ],
+      "answer": "a cup of"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d027-v05",
+      "options": [
+        "delicious",
+        "a glass of",
+        "menu"
+      ],
+      "answer": "a glass of"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "a glass of",
+          "một ly"
+        ],
+        [
+          "spicy",
+          "cay"
+        ],
+        [
+          "a cup of",
+          "một tách"
+        ],
+        [
+          "order",
+          "gọi món"
+        ],
+        [
+          "menu",
+          "thực đơn"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "cay",
+      "options": [
+        "a glass of",
+        "spicy",
+        "a cup of"
+      ],
+      "answer": "spicy"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "ngon",
+      "options": [
+        "delicious",
+        "order",
+        "spicy"
+      ],
+      "answer": "delicious"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cho tôi xem thực đơn.",
+      "words": [
+        "I",
+        "have",
+        "the",
+        "please?",
+        "Can",
+        "menu,"
+      ],
+      "answer": "Can I have the menu, please?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cho tôi một tách cà phê.",
+      "words": [
+        "a",
+        "like",
+        "please.",
+        "cup",
+        "coffee,",
+        "of",
+        "I'd"
+      ],
+      "answer": "I'd like a cup of coffee, please."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cho tôi xin hóa đơn.",
+      "words": [
+        "bill,",
+        "the",
+        "please?",
+        "Can",
+        "have",
+        "I"
+      ],
+      "answer": "Can I have the bill, please?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Ngon quá!",
+      "words": [
+        "delicious!",
+        "It's"
+      ],
+      "answer": "It's delicious!"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Can I have the menu, ____?",
+      "options": [
+        "delicious",
+        "please",
+        "spicy"
+      ],
+      "answer": "please"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'd like a cup of ____, please.",
+      "options": [
+        "takeaway",
+        "delicious",
+        "coffee"
+      ],
+      "answer": "coffee"
+    }
+  ],
+  "review_from": [
+    25,
+    26
+  ],
+  "speaking": {
+    "scenario_vi": "Gọi món ở quán ăn, xin hóa đơn",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 27/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Gọi món, xin hóa đơn lịch sự.\nTÌNH HUỐNG: Gọi món ở quán ăn, xin hóa đơn. Bạn đóng vai nhân viên phục vụ nhà hàng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Can I have the menu, please?; I'd like a cup of coffee, please.; Can I have the bill, please?; It's delicious!; menu; order; bill; a cup of\nCỤM CŨ CẦN GÀI LẠI: I want some water.; I like rice and fish.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

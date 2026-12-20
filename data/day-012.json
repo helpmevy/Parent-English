@@ -1,0 +1,293 @@
+{
+  "day": 12,
+  "month": 1,
+  "type": "review",
+  "level": "A1",
+  "title": "Ôn tập ngày 7-11",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học, nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d007-v01",
+      "en": "mother",
+      "vi": "mẹ",
+      "pron_vi": "mắ-đờ",
+      "emoji": "👩"
+    },
+    {
+      "id": "d007-v02",
+      "en": "father",
+      "vi": "bố",
+      "pron_vi": "pha-đờ",
+      "emoji": "👨"
+    },
+    {
+      "id": "d008-v01",
+      "en": "grandfather",
+      "vi": "ông",
+      "pron_vi": "grăn-pha-đờ",
+      "emoji": "👴"
+    },
+    {
+      "id": "d008-v02",
+      "en": "grandmother",
+      "vi": "bà",
+      "pron_vi": "grăn-mắ-đờ",
+      "emoji": "👵"
+    },
+    {
+      "id": "d009-v01",
+      "en": "teacher",
+      "vi": "giáo viên",
+      "pron_vi": "ti-chơ",
+      "emoji": "👩‍🏫"
+    },
+    {
+      "id": "d009-v02",
+      "en": "doctor",
+      "vi": "bác sĩ",
+      "pron_vi": "đóc-tơ",
+      "emoji": "👨‍⚕️"
+    },
+    {
+      "id": "d010-v01",
+      "en": "tall",
+      "vi": "cao",
+      "pron_vi": "tồ",
+      "emoji": "📏"
+    },
+    {
+      "id": "d010-v02",
+      "en": "short",
+      "vi": "thấp, ngắn",
+      "pron_vi": "xoóc",
+      "emoji": "🧍"
+    },
+    {
+      "id": "d011-v01",
+      "en": "children",
+      "vi": "các con, trẻ em",
+      "pron_vi": "chiu-đrần",
+      "emoji": "🧒"
+    },
+    {
+      "id": "d011-v02",
+      "en": "married",
+      "vi": "đã kết hôn",
+      "pron_vi": "me-rịt",
+      "emoji": "💍"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d007-p01",
+      "en": "This is my wife.",
+      "vi": "Đây là vợ tôi.",
+      "reply_en": "Nice to meet you."
+    },
+    {
+      "id": "d008-p01",
+      "en": "He is my brother.",
+      "vi": "Anh ấy là anh trai tôi.",
+      "reply_en": "How old is he?"
+    },
+    {
+      "id": "d009-p01",
+      "en": "What do you do?",
+      "vi": "Bạn làm nghề gì?",
+      "reply_en": "I'm a driver."
+    },
+    {
+      "id": "d010-p01",
+      "en": "My father is tall.",
+      "vi": "Bố tôi cao.",
+      "reply_en": "Really?"
+    },
+    {
+      "id": "d011-p01",
+      "en": "Do you have any children?",
+      "vi": "Bạn có con chưa?",
+      "reply_en": "Yes, I have two."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d007-v01",
+      "options": [
+        "tall",
+        "mother",
+        "teacher"
+      ],
+      "answer": "mother"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d009-v02",
+      "options": [
+        "grandfather",
+        "doctor",
+        "children"
+      ],
+      "answer": "doctor"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d010-v01",
+      "options": [
+        "grandfather",
+        "tall",
+        "children"
+      ],
+      "answer": "tall"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d008-v02",
+      "options": [
+        "teacher",
+        "grandmother",
+        "mother"
+      ],
+      "answer": "grandmother"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "father",
+          "bố"
+        ],
+        [
+          "tall",
+          "cao"
+        ],
+        [
+          "teacher",
+          "giáo viên"
+        ],
+        [
+          "grandmother",
+          "bà"
+        ],
+        [
+          "children",
+          "các con, trẻ em"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "bố",
+      "options": [
+        "doctor",
+        "father",
+        "teacher"
+      ],
+      "answer": "father"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "mẹ",
+      "options": [
+        "mother",
+        "teacher",
+        "married"
+      ],
+      "answer": "mother"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đây là vợ tôi.",
+      "words": [
+        "my",
+        "is",
+        "wife.",
+        "This"
+      ],
+      "answer": "This is my wife."
+    },
+    {
+      "type": "arrange",
+      "vi": "Anh ấy là anh trai tôi.",
+      "words": [
+        "brother.",
+        "He",
+        "is",
+        "my"
+      ],
+      "answer": "He is my brother."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn làm nghề gì?",
+      "words": [
+        "you",
+        "do",
+        "do?",
+        "What"
+      ],
+      "answer": "What do you do?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bố tôi cao.",
+      "words": [
+        "tall.",
+        "father",
+        "is",
+        "My"
+      ],
+      "answer": "My father is tall."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn có con chưa?",
+      "words": [
+        "Do",
+        "have",
+        "any",
+        "you",
+        "children?"
+      ],
+      "answer": "Do you have any children?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "This is my ____.",
+      "options": [
+        "tall",
+        "married",
+        "wife"
+      ],
+      "answer": "wife"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "He is my ____.",
+      "options": [
+        "doctor",
+        "grandmother",
+        "brother"
+      ],
+      "answer": "brother"
+    }
+  ],
+  "review_from": [
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "speaking": {
+    "scenario_vi": "Giới thiệu gia đình: các thành viên, nghề nghiệp, tính cách, con cái",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 12/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Giới thiệu gia đình: các thành viên, nghề nghiệp, tính cách, con cái. Bạn đóng vai hàng xóm thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): This is my wife.; He is my brother.; What do you do?; My father is tall.; Do you have any children?\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Ôn tập ngày 7-11\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

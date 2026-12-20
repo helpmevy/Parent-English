@@ -1,0 +1,254 @@
+{
+  "day": 1,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Chào hỏi và cảm ơn",
+  "hero": "👋",
+  "goal": "Cuối ngày bạn có thể: Chào hỏi, hỏi thăm, cảm ơn, xin lỗi, tạm biệt được bằng tiếng Anh.",
+  "vocab": [
+    {
+      "id": "d001-v01",
+      "en": "Hello",
+      "vi": "Xin chào",
+      "pron_vi": "hê-lô",
+      "emoji": "👋"
+    },
+    {
+      "id": "d001-v02",
+      "en": "Hi",
+      "vi": "Chào (thân mật)",
+      "pron_vi": "hai",
+      "emoji": "🙋"
+    },
+    {
+      "id": "d001-v03",
+      "en": "Good morning",
+      "vi": "Chào buổi sáng",
+      "pron_vi": "gút mó-ning",
+      "emoji": "🌅"
+    },
+    {
+      "id": "d001-v04",
+      "en": "Good afternoon",
+      "vi": "Chào buổi chiều",
+      "pron_vi": "gút áp-tơ-nun",
+      "emoji": "☀️"
+    },
+    {
+      "id": "d001-v05",
+      "en": "Good evening",
+      "vi": "Chào buổi tối",
+      "pron_vi": "gút ív-ning",
+      "emoji": "🌆"
+    },
+    {
+      "id": "d001-v06",
+      "en": "Goodbye",
+      "vi": "Tạm biệt",
+      "pron_vi": "gút-bai",
+      "emoji": "👋"
+    },
+    {
+      "id": "d001-v07",
+      "en": "Thank you",
+      "vi": "Cảm ơn",
+      "pron_vi": "thanh-kiu",
+      "emoji": "🙏"
+    },
+    {
+      "id": "d001-v08",
+      "en": "Sorry",
+      "vi": "Xin lỗi",
+      "pron_vi": "xo-ri",
+      "emoji": "😔"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d001-p01",
+      "en": "How are you?",
+      "vi": "Bạn khỏe không?",
+      "reply_en": "I'm fine, thank you. And you?"
+    },
+    {
+      "id": "d001-p02",
+      "en": "Nice to meet you.",
+      "vi": "Rất vui được gặp bạn.",
+      "reply_en": "Nice to meet you, too."
+    },
+    {
+      "id": "d001-p03",
+      "en": "See you tomorrow.",
+      "vi": "Hẹn gặp lại ngày mai.",
+      "reply_en": "See you!"
+    },
+    {
+      "id": "d001-p04",
+      "en": "Thank you.",
+      "vi": "Cảm ơn bạn.",
+      "reply_en": "You're welcome."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Thank you và You're welcome",
+    "explain_vi": "Ai cảm ơn bạn thì bạn đáp lại bằng You're welcome (không có gì). Khi xin lỗi thì nói Sorry.",
+    "examples": [
+      "Thank you. - You're welcome.",
+      "Sorry. - That's OK."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d001-v08",
+      "options": [
+        "Good afternoon",
+        "Sorry",
+        "Good evening"
+      ],
+      "answer": "Sorry"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d001-v07",
+      "options": [
+        "Good evening",
+        "Thank you",
+        "Hi"
+      ],
+      "answer": "Thank you"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d001-v05",
+      "options": [
+        "Good afternoon",
+        "Good evening",
+        "Hello"
+      ],
+      "answer": "Good evening"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d001-v04",
+      "options": [
+        "Hello",
+        "Good afternoon",
+        "Goodbye"
+      ],
+      "answer": "Good afternoon"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "Thank you",
+          "Cảm ơn"
+        ],
+        [
+          "Good afternoon",
+          "Chào buổi chiều"
+        ],
+        [
+          "Goodbye",
+          "Tạm biệt"
+        ],
+        [
+          "Good evening",
+          "Chào buổi tối"
+        ],
+        [
+          "Hi",
+          "Chào (thân mật)"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "Xin chào",
+      "options": [
+        "Goodbye",
+        "Hi",
+        "Hello"
+      ],
+      "answer": "Hello"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "Cảm ơn",
+      "options": [
+        "Hi",
+        "Thank you",
+        "Sorry"
+      ],
+      "answer": "Thank you"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn khỏe không?",
+      "words": [
+        "How",
+        "you?",
+        "are"
+      ],
+      "answer": "How are you?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Rất vui được gặp bạn.",
+      "words": [
+        "to",
+        "Nice",
+        "meet",
+        "you."
+      ],
+      "answer": "Nice to meet you."
+    },
+    {
+      "type": "arrange",
+      "vi": "Hẹn gặp lại ngày mai.",
+      "words": [
+        "you",
+        "See",
+        "tomorrow."
+      ],
+      "answer": "See you tomorrow."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cảm ơn bạn.",
+      "words": [
+        "you.",
+        "Thank"
+      ],
+      "answer": "Thank you."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How ____ you?",
+      "options": [
+        "are",
+        "Goodbye",
+        "Sorry"
+      ],
+      "answer": "are"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Nice to ____ you.",
+      "options": [
+        "Hi",
+        "Goodbye",
+        "meet"
+      ],
+      "answer": "meet"
+    }
+  ],
+  "review_from": [],
+  "speaking": {
+    "scenario_vi": "Gặp nhau lần đầu: chào theo buổi trong ngày, hỏi thăm, cảm ơn, xin lỗi, tạm biệt",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 1/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Chào hỏi, hỏi thăm, cảm ơn, xin lỗi, tạm biệt được bằng tiếng Anh.\nTÌNH HUỐNG: Gặp nhau lần đầu: chào theo buổi trong ngày, hỏi thăm, cảm ơn, xin lỗi, tạm biệt. Bạn đóng vai một người bạn mới quen; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How are you?; Nice to meet you.; See you tomorrow.; Thank you.; Hello; Hi; Good morning; Good afternoon\nCỤM CŨ CẦN GÀI LẠI: không có (ngày đầu tiên)\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

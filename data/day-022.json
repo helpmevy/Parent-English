@@ -1,0 +1,267 @@
+{
+  "day": 22,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Tần suất: luôn, thường, không bao giờ",
+  "hero": "🔁",
+  "goal": "Cuối ngày bạn có thể: Nói mức độ thường xuyên của thói quen.",
+  "vocab": [
+    {
+      "id": "d022-v01",
+      "en": "always",
+      "vi": "luôn luôn",
+      "pron_vi": "ôn-guêyz",
+      "emoji": "💯"
+    },
+    {
+      "id": "d022-v02",
+      "en": "usually",
+      "vi": "thường thường",
+      "pron_vi": "iu-giu-ờ-li",
+      "emoji": "🔂"
+    },
+    {
+      "id": "d022-v03",
+      "en": "often",
+      "vi": "thường",
+      "pron_vi": "óp-phần",
+      "emoji": "🔁"
+    },
+    {
+      "id": "d022-v04",
+      "en": "sometimes",
+      "vi": "thỉnh thoảng",
+      "pron_vi": "xăm-taimz",
+      "emoji": "🔀"
+    },
+    {
+      "id": "d022-v05",
+      "en": "never",
+      "vi": "không bao giờ",
+      "pron_vi": "ne-vơ",
+      "emoji": "🚫"
+    },
+    {
+      "id": "d022-v06",
+      "en": "every day",
+      "vi": "mỗi ngày",
+      "pron_vi": "ép-vri đây",
+      "emoji": "📆"
+    },
+    {
+      "id": "d022-v07",
+      "en": "once a week",
+      "vi": "một lần một tuần",
+      "pron_vi": "oăn-x ờ uýc",
+      "emoji": "1️⃣"
+    },
+    {
+      "id": "d022-v08",
+      "en": "twice a week",
+      "vi": "hai lần một tuần",
+      "pron_vi": "tuai-x ờ uýc",
+      "emoji": "2️⃣"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d022-p01",
+      "en": "I always drink coffee in the morning.",
+      "vi": "Tôi luôn uống cà phê vào buổi sáng.",
+      "reply_en": "Me too!"
+    },
+    {
+      "id": "d022-p02",
+      "en": "She usually cooks dinner.",
+      "vi": "Cô ấy thường nấu bữa tối.",
+      "reply_en": "That's nice."
+    },
+    {
+      "id": "d022-p03",
+      "en": "I never watch TV at night.",
+      "vi": "Tôi không bao giờ xem ti vi buổi tối.",
+      "reply_en": "Really?"
+    },
+    {
+      "id": "d022-p04",
+      "en": "How often do you exercise?",
+      "vi": "Bạn tập thể dục thường xuyên không?",
+      "reply_en": "I exercise twice a week."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Vị trí của trạng từ tần suất",
+    "explain_vi": "Đứng trước động từ thường: I always drink. Đứng sau am/is/are: She is always happy. Với he/she/it thêm s: She usually cooks.",
+    "examples": [
+      "I never eat meat.",
+      "He is always late."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d022-v05",
+      "options": [
+        "once a week",
+        "usually",
+        "never"
+      ],
+      "answer": "never"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d022-v01",
+      "options": [
+        "always",
+        "often",
+        "usually"
+      ],
+      "answer": "always"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d022-v02",
+      "options": [
+        "never",
+        "every day",
+        "usually"
+      ],
+      "answer": "usually"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d022-v04",
+      "options": [
+        "twice a week",
+        "sometimes",
+        "often"
+      ],
+      "answer": "sometimes"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "never",
+          "không bao giờ"
+        ],
+        [
+          "sometimes",
+          "thỉnh thoảng"
+        ],
+        [
+          "every day",
+          "mỗi ngày"
+        ],
+        [
+          "always",
+          "luôn luôn"
+        ],
+        [
+          "often",
+          "thường"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "thường thường",
+      "options": [
+        "usually",
+        "often",
+        "always"
+      ],
+      "answer": "usually"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "mỗi ngày",
+      "options": [
+        "once a week",
+        "every day",
+        "sometimes"
+      ],
+      "answer": "every day"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi luôn uống cà phê vào buổi sáng.",
+      "words": [
+        "in",
+        "always",
+        "drink",
+        "morning.",
+        "I",
+        "coffee",
+        "the"
+      ],
+      "answer": "I always drink coffee in the morning."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cô ấy thường nấu bữa tối.",
+      "words": [
+        "cooks",
+        "She",
+        "dinner.",
+        "usually"
+      ],
+      "answer": "She usually cooks dinner."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi không bao giờ xem ti vi buổi tối.",
+      "words": [
+        "night.",
+        "at",
+        "watch",
+        "never",
+        "I",
+        "TV"
+      ],
+      "answer": "I never watch TV at night."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn tập thể dục thường xuyên không?",
+      "words": [
+        "How",
+        "often",
+        "exercise?",
+        "you",
+        "do"
+      ],
+      "answer": "How often do you exercise?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I always drink ____ in the morning.",
+      "options": [
+        "always",
+        "coffee",
+        "sometimes"
+      ],
+      "answer": "coffee"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "She ____ cooks dinner.",
+      "options": [
+        "sometimes",
+        "never",
+        "usually"
+      ],
+      "answer": "usually"
+    }
+  ],
+  "review_from": [
+    20,
+    21
+  ],
+  "speaking": {
+    "scenario_vi": "Hỏi và nói tần suất làm các việc thường ngày",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 22/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Nói mức độ thường xuyên của thói quen.\nTÌNH HUỐNG: Hỏi và nói tần suất làm các việc thường ngày. Bạn đóng vai một người bạn tò mò; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I always drink coffee in the morning.; She usually cooks dinner.; I never watch TV at night.; How often do you exercise?; always; usually; often; sometimes\nCỤM CŨ CẦN GÀI LẠI: I wake up at six.; I brush my teeth and take a shower.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

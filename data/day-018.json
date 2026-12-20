@@ -1,0 +1,297 @@
+{
+  "day": 18,
+  "month": 1,
+  "type": "review",
+  "level": "A1",
+  "title": "Ôn tập ngày 13-17",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học, nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d013-v01",
+      "en": "house",
+      "vi": "ngôi nhà",
+      "pron_vi": "hao-xờ",
+      "emoji": "🏠"
+    },
+    {
+      "id": "d013-v02",
+      "en": "apartment",
+      "vi": "căn hộ",
+      "pron_vi": "ờ-pát-mần",
+      "emoji": "🏢"
+    },
+    {
+      "id": "d014-v01",
+      "en": "sofa",
+      "vi": "ghế sô-pha",
+      "pron_vi": "xô-phờ",
+      "emoji": "🛋️"
+    },
+    {
+      "id": "d014-v02",
+      "en": "TV",
+      "vi": "ti vi",
+      "pron_vi": "ti-vi",
+      "emoji": "📺"
+    },
+    {
+      "id": "d015-v01",
+      "en": "stove",
+      "vi": "bếp nấu",
+      "pron_vi": "xtôv",
+      "emoji": "🔥"
+    },
+    {
+      "id": "d015-v02",
+      "en": "fridge",
+      "vi": "tủ lạnh",
+      "pron_vi": "phrịt-j",
+      "emoji": "🧊"
+    },
+    {
+      "id": "d016-v01",
+      "en": "in",
+      "vi": "trong",
+      "pron_vi": "in",
+      "emoji": "📥"
+    },
+    {
+      "id": "d016-v02",
+      "en": "on",
+      "vi": "trên (có tiếp xúc)",
+      "pron_vi": "ôn",
+      "emoji": "⬆️"
+    },
+    {
+      "id": "d017-v01",
+      "en": "red",
+      "vi": "màu đỏ",
+      "pron_vi": "red",
+      "emoji": "🔴"
+    },
+    {
+      "id": "d017-v02",
+      "en": "blue",
+      "vi": "màu xanh dương",
+      "pron_vi": "blu",
+      "emoji": "🔵"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d013-p01",
+      "en": "I live in a small house.",
+      "vi": "Tôi sống trong một ngôi nhà nhỏ.",
+      "reply_en": "It sounds nice."
+    },
+    {
+      "id": "d014-p01",
+      "en": "This is my bed.",
+      "vi": "Đây là giường của tôi.",
+      "reply_en": "It's very nice."
+    },
+    {
+      "id": "d015-p01",
+      "en": "Where is the fridge?",
+      "vi": "Tủ lạnh ở đâu?",
+      "reply_en": "It's in the kitchen."
+    },
+    {
+      "id": "d016-p01",
+      "en": "The remote is on the table.",
+      "vi": "Điều khiển ở trên bàn.",
+      "reply_en": "Thank you!"
+    },
+    {
+      "id": "d017-p01",
+      "en": "I like the blue chair.",
+      "vi": "Tôi thích chiếc ghế màu xanh.",
+      "reply_en": "It's nice."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d016-v02",
+      "options": [
+        "on",
+        "stove",
+        "red"
+      ],
+      "answer": "on"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d014-v02",
+      "options": [
+        "sofa",
+        "TV",
+        "red"
+      ],
+      "answer": "TV"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d016-v01",
+      "options": [
+        "on",
+        "in",
+        "blue"
+      ],
+      "answer": "in"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d013-v02",
+      "options": [
+        "apartment",
+        "fridge",
+        "house"
+      ],
+      "answer": "apartment"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "blue",
+          "màu xanh dương"
+        ],
+        [
+          "house",
+          "ngôi nhà"
+        ],
+        [
+          "sofa",
+          "ghế sô-pha"
+        ],
+        [
+          "fridge",
+          "tủ lạnh"
+        ],
+        [
+          "on",
+          "trên (có tiếp xúc)"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "màu đỏ",
+      "options": [
+        "stove",
+        "TV",
+        "red"
+      ],
+      "answer": "red"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "trong",
+      "options": [
+        "in",
+        "house",
+        "sofa"
+      ],
+      "answer": "in"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi sống trong một ngôi nhà nhỏ.",
+      "words": [
+        "in",
+        "small",
+        "a",
+        "I",
+        "house.",
+        "live"
+      ],
+      "answer": "I live in a small house."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đây là giường của tôi.",
+      "words": [
+        "my",
+        "This",
+        "is",
+        "bed."
+      ],
+      "answer": "This is my bed."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tủ lạnh ở đâu?",
+      "words": [
+        "Where",
+        "the",
+        "is",
+        "fridge?"
+      ],
+      "answer": "Where is the fridge?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Điều khiển ở trên bàn.",
+      "words": [
+        "on",
+        "table.",
+        "remote",
+        "is",
+        "The",
+        "the"
+      ],
+      "answer": "The remote is on the table."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thích chiếc ghế màu xanh.",
+      "words": [
+        "like",
+        "the",
+        "chair.",
+        "I",
+        "blue"
+      ],
+      "answer": "I like the blue chair."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I live in a small ____.",
+      "options": [
+        "apartment",
+        "TV",
+        "house"
+      ],
+      "answer": "house"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "This is my ____.",
+      "options": [
+        "in",
+        "bed",
+        "on"
+      ],
+      "answer": "bed"
+    }
+  ],
+  "review_from": [
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "speaking": {
+    "scenario_vi": "Dẫn bạn tham quan nhà: các phòng, đồ vật, vị trí, màu sắc",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 18/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Dẫn bạn tham quan nhà: các phòng, đồ vật, vị trí, màu sắc. Bạn đóng vai người bạn đến chơi nhà; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I live in a small house.; This is my bed.; Where is the fridge?; The remote is on the table.; I like the blue chair.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Ôn tập ngày 13-17\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

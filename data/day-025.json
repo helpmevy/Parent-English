@@ -1,0 +1,263 @@
+{
+  "day": 25,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Tiền và giá cả",
+  "hero": "💵",
+  "goal": "Cuối ngày bạn có thể: Hỏi giá, nói đắt rẻ, trả tiền.",
+  "vocab": [
+    {
+      "id": "d025-v01",
+      "en": "money",
+      "vi": "tiền",
+      "pron_vi": "măn-ni",
+      "emoji": "💰"
+    },
+    {
+      "id": "d025-v02",
+      "en": "price",
+      "vi": "giá",
+      "pron_vi": "prai-x",
+      "emoji": "🏷️"
+    },
+    {
+      "id": "d025-v03",
+      "en": "cheap",
+      "vi": "rẻ",
+      "pron_vi": "chíp",
+      "emoji": "👍"
+    },
+    {
+      "id": "d025-v04",
+      "en": "expensive",
+      "vi": "đắt",
+      "pron_vi": "ích-xpen-xív",
+      "emoji": "💸"
+    },
+    {
+      "id": "d025-v05",
+      "en": "cash",
+      "vi": "tiền mặt",
+      "pron_vi": "cát",
+      "emoji": "💵"
+    },
+    {
+      "id": "d025-v06",
+      "en": "credit card",
+      "vi": "thẻ tín dụng",
+      "pron_vi": "cre-địt cát",
+      "emoji": "💳"
+    },
+    {
+      "id": "d025-v07",
+      "en": "change",
+      "vi": "tiền thối",
+      "pron_vi": "chêinj",
+      "emoji": "🪙"
+    },
+    {
+      "id": "d025-v08",
+      "en": "receipt",
+      "vi": "hóa đơn",
+      "pron_vi": "ri-xít",
+      "emoji": "🧾"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d025-p01",
+      "en": "How much is this?",
+      "vi": "Cái này bao nhiêu tiền?",
+      "reply_en": "It's fifty thousand dong."
+    },
+    {
+      "id": "d025-p02",
+      "en": "That's too expensive.",
+      "vi": "Cái đó đắt quá.",
+      "reply_en": "How about forty?"
+    },
+    {
+      "id": "d025-p03",
+      "en": "Can I pay by card?",
+      "vi": "Tôi trả bằng thẻ được không?",
+      "reply_en": "Yes, you can."
+    },
+    {
+      "id": "d025-p04",
+      "en": "Can I have a receipt, please?",
+      "vi": "Cho tôi xin hóa đơn.",
+      "reply_en": "Of course."
+    }
+  ],
+  "grammar_tip": {
+    "title": "How much và How many",
+    "explain_vi": "How much hỏi giá tiền hoặc lượng không đếm được. How many hỏi số lượng đếm được: How many eggs?",
+    "examples": [
+      "How much is this?",
+      "How many chairs?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d025-v04",
+      "options": [
+        "receipt",
+        "expensive",
+        "money"
+      ],
+      "answer": "expensive"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d025-v05",
+      "options": [
+        "credit card",
+        "cash",
+        "cheap"
+      ],
+      "answer": "cash"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d025-v03",
+      "options": [
+        "expensive",
+        "cheap",
+        "credit card"
+      ],
+      "answer": "cheap"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d025-v06",
+      "options": [
+        "cash",
+        "change",
+        "credit card"
+      ],
+      "answer": "credit card"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "money",
+          "tiền"
+        ],
+        [
+          "credit card",
+          "thẻ tín dụng"
+        ],
+        [
+          "change",
+          "tiền thối"
+        ],
+        [
+          "price",
+          "giá"
+        ],
+        [
+          "receipt",
+          "hóa đơn"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "rẻ",
+      "options": [
+        "cheap",
+        "credit card",
+        "cash"
+      ],
+      "answer": "cheap"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "giá",
+      "options": [
+        "price",
+        "money",
+        "expensive"
+      ],
+      "answer": "price"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cái này bao nhiêu tiền?",
+      "words": [
+        "is",
+        "much",
+        "How",
+        "this?"
+      ],
+      "answer": "How much is this?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cái đó đắt quá.",
+      "words": [
+        "too",
+        "That's",
+        "expensive."
+      ],
+      "answer": "That's too expensive."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi trả bằng thẻ được không?",
+      "words": [
+        "by",
+        "card?",
+        "pay",
+        "Can",
+        "I"
+      ],
+      "answer": "Can I pay by card?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cho tôi xin hóa đơn.",
+      "words": [
+        "a",
+        "receipt,",
+        "Can",
+        "please?",
+        "have",
+        "I"
+      ],
+      "answer": "Can I have a receipt, please?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How much is ____?",
+      "options": [
+        "cheap",
+        "change",
+        "this"
+      ],
+      "answer": "this"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "That's ____ expensive.",
+      "options": [
+        "price",
+        "too",
+        "cash"
+      ],
+      "answer": "too"
+    }
+  ],
+  "review_from": [
+    22,
+    23
+  ],
+  "speaking": {
+    "scenario_vi": "Mua đồ: hỏi giá, nói đắt hay rẻ, trả tiền",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 25/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Hỏi giá, nói đắt rẻ, trả tiền.\nTÌNH HUỐNG: Mua đồ: hỏi giá, nói đắt hay rẻ, trả tiền. Bạn đóng vai người bán hàng ở chợ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How much is this?; That's too expensive.; Can I pay by card?; Can I have a receipt, please?; money; price; cheap; expensive\nCỤM CŨ CẦN GÀI LẠI: When do you start work?; What time do you finish?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

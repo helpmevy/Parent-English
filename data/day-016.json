@@ -1,0 +1,268 @@
+{
+  "day": 16,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Vị trí: in, on, under...",
+  "hero": "📦",
+  "goal": "Cuối ngày bạn có thể: Nói đồ vật đang ở đâu bằng giới từ.",
+  "vocab": [
+    {
+      "id": "d016-v01",
+      "en": "in",
+      "vi": "trong",
+      "pron_vi": "in",
+      "emoji": "📥"
+    },
+    {
+      "id": "d016-v02",
+      "en": "on",
+      "vi": "trên (có tiếp xúc)",
+      "pron_vi": "ôn",
+      "emoji": "⬆️"
+    },
+    {
+      "id": "d016-v03",
+      "en": "under",
+      "vi": "dưới",
+      "pron_vi": "ăn-đơ",
+      "emoji": "⬇️"
+    },
+    {
+      "id": "d016-v04",
+      "en": "next to",
+      "vi": "bên cạnh",
+      "pron_vi": "nếch tu",
+      "emoji": "↔️"
+    },
+    {
+      "id": "d016-v05",
+      "en": "behind",
+      "vi": "phía sau",
+      "pron_vi": "bi-hai-nđ",
+      "emoji": "⏪"
+    },
+    {
+      "id": "d016-v06",
+      "en": "in front of",
+      "vi": "phía trước",
+      "pron_vi": "in phrănt ốp",
+      "emoji": "⏩"
+    },
+    {
+      "id": "d016-v07",
+      "en": "between",
+      "vi": "ở giữa",
+      "pron_vi": "bi-tuyn",
+      "emoji": "🔀"
+    },
+    {
+      "id": "d016-v08",
+      "en": "near",
+      "vi": "gần",
+      "pron_vi": "ni-ơ",
+      "emoji": "📍"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d016-p01",
+      "en": "The remote is on the table.",
+      "vi": "Điều khiển ở trên bàn.",
+      "reply_en": "Thank you!"
+    },
+    {
+      "id": "d016-p02",
+      "en": "The cat is under the bed.",
+      "vi": "Con mèo ở dưới giường.",
+      "reply_en": "Oh, there it is."
+    },
+    {
+      "id": "d016-p03",
+      "en": "The bag is next to the chair.",
+      "vi": "Cái túi ở cạnh cái ghế.",
+      "reply_en": "I see it."
+    },
+    {
+      "id": "d016-p04",
+      "en": "Where is my phone?",
+      "vi": "Điện thoại của tôi đâu?",
+      "reply_en": "It's behind the sofa."
+    }
+  ],
+  "grammar_tip": {
+    "title": "in / on / under",
+    "explain_vi": "in = bên trong, on = bên trên và chạm vào, under = bên dưới. Dùng sau is/are để nói vị trí.",
+    "examples": [
+      "The milk is in the fridge.",
+      "The book is on the table."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d016-v06",
+      "options": [
+        "on",
+        "in front of",
+        "near"
+      ],
+      "answer": "in front of"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d016-v07",
+      "options": [
+        "next to",
+        "on",
+        "between"
+      ],
+      "answer": "between"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d016-v08",
+      "options": [
+        "near",
+        "between",
+        "behind"
+      ],
+      "answer": "near"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d016-v05",
+      "options": [
+        "under",
+        "behind",
+        "near"
+      ],
+      "answer": "behind"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "behind",
+          "phía sau"
+        ],
+        [
+          "between",
+          "ở giữa"
+        ],
+        [
+          "on",
+          "trên (có tiếp xúc)"
+        ],
+        [
+          "in front of",
+          "phía trước"
+        ],
+        [
+          "near",
+          "gần"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "bên cạnh",
+      "options": [
+        "in",
+        "between",
+        "next to"
+      ],
+      "answer": "next to"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "phía trước",
+      "options": [
+        "near",
+        "in front of",
+        "under"
+      ],
+      "answer": "in front of"
+    },
+    {
+      "type": "arrange",
+      "vi": "Điều khiển ở trên bàn.",
+      "words": [
+        "is",
+        "remote",
+        "on",
+        "table.",
+        "The",
+        "the"
+      ],
+      "answer": "The remote is on the table."
+    },
+    {
+      "type": "arrange",
+      "vi": "Con mèo ở dưới giường.",
+      "words": [
+        "under",
+        "the",
+        "is",
+        "cat",
+        "bed.",
+        "The"
+      ],
+      "answer": "The cat is under the bed."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cái túi ở cạnh cái ghế.",
+      "words": [
+        "chair.",
+        "The",
+        "bag",
+        "to",
+        "next",
+        "is",
+        "the"
+      ],
+      "answer": "The bag is next to the chair."
+    },
+    {
+      "type": "arrange",
+      "vi": "Điện thoại của tôi đâu?",
+      "words": [
+        "Where",
+        "phone?",
+        "is",
+        "my"
+      ],
+      "answer": "Where is my phone?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "The remote is on the ____.",
+      "options": [
+        "in",
+        "on",
+        "table"
+      ],
+      "answer": "table"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "The cat is ____ the bed.",
+      "options": [
+        "under",
+        "between",
+        "near"
+      ],
+      "answer": "under"
+    }
+  ],
+  "review_from": [
+    14,
+    15
+  ],
+  "speaking": {
+    "scenario_vi": "Tìm đồ bị thất lạc trong nhà: hỏi và chỉ đồ đang ở đâu",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 16/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Nói đồ vật đang ở đâu bằng giới từ.\nTÌNH HUỐNG: Tìm đồ bị thất lạc trong nhà: hỏi và chỉ đồ đang ở đâu. Bạn đóng vai người nhà giúp tìm đồ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): The remote is on the table.; The cat is under the bed.; The bag is next to the chair.; Where is my phone?; in; on; under; next to\nCỤM CŨ CẦN GÀI LẠI: Where is the fridge?; Where is the soap?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

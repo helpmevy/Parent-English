@@ -1,0 +1,261 @@
+{
+  "day": 14,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Đồ vật trong nhà",
+  "hero": "🛋️",
+  "goal": "Cuối ngày bạn có thể: Chỉ và hỏi tên đồ vật trong nhà.",
+  "vocab": [
+    {
+      "id": "d014-v01",
+      "en": "sofa",
+      "vi": "ghế sô-pha",
+      "pron_vi": "xô-phờ",
+      "emoji": "🛋️"
+    },
+    {
+      "id": "d014-v02",
+      "en": "TV",
+      "vi": "ti vi",
+      "pron_vi": "ti-vi",
+      "emoji": "📺"
+    },
+    {
+      "id": "d014-v03",
+      "en": "table",
+      "vi": "cái bàn",
+      "pron_vi": "tây-bồ",
+      "emoji": "🪑"
+    },
+    {
+      "id": "d014-v04",
+      "en": "chair",
+      "vi": "cái ghế",
+      "pron_vi": "che-ơ",
+      "emoji": "🪑"
+    },
+    {
+      "id": "d014-v05",
+      "en": "bed",
+      "vi": "cái giường",
+      "pron_vi": "bét",
+      "emoji": "🛏️"
+    },
+    {
+      "id": "d014-v06",
+      "en": "pillow",
+      "vi": "cái gối",
+      "pron_vi": "pi-lâu",
+      "emoji": "🛌"
+    },
+    {
+      "id": "d014-v07",
+      "en": "blanket",
+      "vi": "cái chăn",
+      "pron_vi": "blăng-kịt",
+      "emoji": "🧣"
+    },
+    {
+      "id": "d014-v08",
+      "en": "fan",
+      "vi": "cái quạt",
+      "pron_vi": "phan",
+      "emoji": "🌀"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d014-p01",
+      "en": "This is my bed.",
+      "vi": "Đây là giường của tôi.",
+      "reply_en": "It's very nice."
+    },
+    {
+      "id": "d014-p02",
+      "en": "That is a big TV.",
+      "vi": "Kia là một chiếc ti vi lớn.",
+      "reply_en": "Yes, it is."
+    },
+    {
+      "id": "d014-p03",
+      "en": "These are my chairs.",
+      "vi": "Đây là những chiếc ghế của tôi.",
+      "reply_en": "They're new."
+    },
+    {
+      "id": "d014-p04",
+      "en": "What is this?",
+      "vi": "Cái này là gì?",
+      "reply_en": "It's a fan."
+    }
+  ],
+  "grammar_tip": {
+    "title": "this / that / these / those",
+    "explain_vi": "This (cái này, gần), that (cái kia, xa). Số nhiều: these (gần), those (xa). Chỉ bằng tay khi nói cho dễ nhớ.",
+    "examples": [
+      "This is a table.",
+      "Those are chairs."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d014-v07",
+      "options": [
+        "blanket",
+        "sofa",
+        "chair"
+      ],
+      "answer": "blanket"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d014-v05",
+      "options": [
+        "blanket",
+        "bed",
+        "TV"
+      ],
+      "answer": "bed"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d014-v02",
+      "options": [
+        "fan",
+        "TV",
+        "bed"
+      ],
+      "answer": "TV"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d014-v08",
+      "options": [
+        "sofa",
+        "bed",
+        "fan"
+      ],
+      "answer": "fan"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "bed",
+          "cái giường"
+        ],
+        [
+          "chair",
+          "cái ghế"
+        ],
+        [
+          "blanket",
+          "cái chăn"
+        ],
+        [
+          "fan",
+          "cái quạt"
+        ],
+        [
+          "sofa",
+          "ghế sô-pha"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "cái ghế",
+      "options": [
+        "sofa",
+        "bed",
+        "chair"
+      ],
+      "answer": "chair"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "cái gối",
+      "options": [
+        "pillow",
+        "fan",
+        "table"
+      ],
+      "answer": "pillow"
+    },
+    {
+      "type": "arrange",
+      "vi": "Đây là giường của tôi.",
+      "words": [
+        "bed.",
+        "is",
+        "my",
+        "This"
+      ],
+      "answer": "This is my bed."
+    },
+    {
+      "type": "arrange",
+      "vi": "Kia là một chiếc ti vi lớn.",
+      "words": [
+        "a",
+        "big",
+        "is",
+        "TV.",
+        "That"
+      ],
+      "answer": "That is a big TV."
+    },
+    {
+      "type": "arrange",
+      "vi": "Đây là những chiếc ghế của tôi.",
+      "words": [
+        "my",
+        "These",
+        "are",
+        "chairs."
+      ],
+      "answer": "These are my chairs."
+    },
+    {
+      "type": "arrange",
+      "vi": "Cái này là gì?",
+      "words": [
+        "this?",
+        "What",
+        "is"
+      ],
+      "answer": "What is this?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "This is my ____.",
+      "options": [
+        "bed",
+        "fan",
+        "chair"
+      ],
+      "answer": "bed"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "That is a ____ TV.",
+      "options": [
+        "big",
+        "bed",
+        "pillow"
+      ],
+      "answer": "big"
+    }
+  ],
+  "review_from": [
+    11,
+    13
+  ],
+  "speaking": {
+    "scenario_vi": "Chỉ và hỏi đồ vật trong nhà bằng this/that/these/those",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 14/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Chỉ và hỏi tên đồ vật trong nhà.\nTÌNH HUỐNG: Chỉ và hỏi đồ vật trong nhà bằng this/that/these/those. Bạn đóng vai người bạn đến chơi nhà; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): This is my bed.; That is a big TV.; These are my chairs.; What is this?; sofa; TV; table; chair\nCỤM CŨ CẦN GÀI LẠI: I live in a small house.; There is a kitchen in my house.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

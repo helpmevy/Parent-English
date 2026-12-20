@@ -1,0 +1,261 @@
+{
+  "day": 28,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Thích và không thích",
+  "hero": "❤️",
+  "goal": "Cuối ngày bạn có thể: Nói thích và không thích về ăn uống, giải trí.",
+  "vocab": [
+    {
+      "id": "d028-v01",
+      "en": "like",
+      "vi": "thích",
+      "pron_vi": "lai-k",
+      "emoji": "👍"
+    },
+    {
+      "id": "d028-v02",
+      "en": "love",
+      "vi": "yêu thích",
+      "pron_vi": "lắv",
+      "emoji": "😍"
+    },
+    {
+      "id": "d028-v03",
+      "en": "don't like",
+      "vi": "không thích",
+      "pron_vi": "đôn lai-k",
+      "emoji": "👎"
+    },
+    {
+      "id": "d028-v04",
+      "en": "favorite",
+      "vi": "yêu thích nhất",
+      "pron_vi": "phây-vơ-rịt",
+      "emoji": "⭐"
+    },
+    {
+      "id": "d028-v05",
+      "en": "music",
+      "vi": "âm nhạc",
+      "pron_vi": "miu-zịc",
+      "emoji": "🎵"
+    },
+    {
+      "id": "d028-v06",
+      "en": "movie",
+      "vi": "bộ phim",
+      "pron_vi": "mu-vi",
+      "emoji": "🎬"
+    },
+    {
+      "id": "d028-v07",
+      "en": "football",
+      "vi": "bóng đá",
+      "pron_vi": "phút-bol",
+      "emoji": "⚽"
+    },
+    {
+      "id": "d028-v08",
+      "en": "shopping",
+      "vi": "mua sắm",
+      "pron_vi": "sóp-pinh",
+      "emoji": "🛍️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d028-p01",
+      "en": "I like music.",
+      "vi": "Tôi thích âm nhạc.",
+      "reply_en": "What kind of music?"
+    },
+    {
+      "id": "d028-p02",
+      "en": "I don't like spicy food.",
+      "vi": "Tôi không thích đồ cay.",
+      "reply_en": "OK, no spicy."
+    },
+    {
+      "id": "d028-p03",
+      "en": "Do you like football?",
+      "vi": "Bạn có thích bóng đá không?",
+      "reply_en": "Yes, I do. / No, I don't."
+    },
+    {
+      "id": "d028-p04",
+      "en": "What's your favorite food?",
+      "vi": "Món ăn yêu thích của bạn là gì?",
+      "reply_en": "I love pho."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Do you like...?",
+    "explain_vi": "Hỏi: Do you like + danh từ? Trả lời: Yes, I do. / No, I don't. Nói mạnh hơn: I love..., Nói phủ định: I don't like...",
+    "examples": [
+      "Do you like coffee? - Yes, I do.",
+      "I love movies."
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d028-v05",
+      "options": [
+        "shopping",
+        "music",
+        "don't like"
+      ],
+      "answer": "music"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d028-v01",
+      "options": [
+        "shopping",
+        "music",
+        "like"
+      ],
+      "answer": "like"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d028-v04",
+      "options": [
+        "don't like",
+        "football",
+        "favorite"
+      ],
+      "answer": "favorite"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d028-v03",
+      "options": [
+        "shopping",
+        "don't like",
+        "favorite"
+      ],
+      "answer": "don't like"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "don't like",
+          "không thích"
+        ],
+        [
+          "movie",
+          "bộ phim"
+        ],
+        [
+          "football",
+          "bóng đá"
+        ],
+        [
+          "music",
+          "âm nhạc"
+        ],
+        [
+          "love",
+          "yêu thích"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "yêu thích nhất",
+      "options": [
+        "football",
+        "like",
+        "favorite"
+      ],
+      "answer": "favorite"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "yêu thích",
+      "options": [
+        "love",
+        "favorite",
+        "football"
+      ],
+      "answer": "love"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thích âm nhạc.",
+      "words": [
+        "like",
+        "I",
+        "music."
+      ],
+      "answer": "I like music."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi không thích đồ cay.",
+      "words": [
+        "food.",
+        "I",
+        "don't",
+        "spicy",
+        "like"
+      ],
+      "answer": "I don't like spicy food."
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn có thích bóng đá không?",
+      "words": [
+        "like",
+        "football?",
+        "Do",
+        "you"
+      ],
+      "answer": "Do you like football?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Món ăn yêu thích của bạn là gì?",
+      "words": [
+        "your",
+        "food?",
+        "favorite",
+        "What's"
+      ],
+      "answer": "What's your favorite food?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I like ____.",
+      "options": [
+        "music",
+        "love",
+        "shopping"
+      ],
+      "answer": "music"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I don't like ____ food.",
+      "options": [
+        "favorite",
+        "spicy",
+        "football"
+      ],
+      "answer": "spicy"
+    }
+  ],
+  "review_from": [
+    26,
+    27
+  ],
+  "speaking": {
+    "scenario_vi": "Nói thích hay không thích về ăn uống, âm nhạc, thể thao",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 28/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Nói thích và không thích về ăn uống, giải trí.\nTÌNH HUỐNG: Nói thích hay không thích về ăn uống, âm nhạc, thể thao. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I like music.; I don't like spicy food.; Do you like football?; What's your favorite food?; like; love; don't like; favorite\nCỤM CŨ CẦN GÀI LẠI: Can I have the menu, please?; I'd like a cup of coffee, please.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

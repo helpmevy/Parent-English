@@ -1,0 +1,298 @@
+{
+  "day": 30,
+  "month": 1,
+  "type": "test",
+  "level": "A1",
+  "title": "Kiểm tra tháng 1",
+  "hero": "🏆",
+  "goal": "Hoàn thành bài kiểm tra nói 5-8 phút và biết mình đang ở đâu.",
+  "vocab": [
+    {
+      "id": "d025-v01",
+      "en": "money",
+      "vi": "tiền",
+      "pron_vi": "măn-ni",
+      "emoji": "💰"
+    },
+    {
+      "id": "d025-v02",
+      "en": "price",
+      "vi": "giá",
+      "pron_vi": "prai-x",
+      "emoji": "🏷️"
+    },
+    {
+      "id": "d026-v01",
+      "en": "rice",
+      "vi": "cơm, gạo",
+      "pron_vi": "rai-x",
+      "emoji": "🍚"
+    },
+    {
+      "id": "d026-v02",
+      "en": "bread",
+      "vi": "bánh mì",
+      "pron_vi": "bret",
+      "emoji": "🍞"
+    },
+    {
+      "id": "d027-v01",
+      "en": "menu",
+      "vi": "thực đơn",
+      "pron_vi": "men-iu",
+      "emoji": "📖"
+    },
+    {
+      "id": "d027-v02",
+      "en": "order",
+      "vi": "gọi món",
+      "pron_vi": "o-đơ",
+      "emoji": "📝"
+    },
+    {
+      "id": "d028-v01",
+      "en": "like",
+      "vi": "thích",
+      "pron_vi": "lai-k",
+      "emoji": "👍"
+    },
+    {
+      "id": "d028-v02",
+      "en": "love",
+      "vi": "yêu thích",
+      "pron_vi": "lắv",
+      "emoji": "😍"
+    },
+    {
+      "id": "d029-v01",
+      "en": "introduce",
+      "vi": "giới thiệu",
+      "pron_vi": "in-trờ-đius",
+      "emoji": "🤝"
+    },
+    {
+      "id": "d029-v02",
+      "en": "myself",
+      "vi": "bản thân tôi",
+      "pron_vi": "mai-xelf",
+      "emoji": "🙋"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d003-p01",
+      "en": "Could you say that again, please?",
+      "vi": "Bạn nói lại được không?",
+      "reply_en": "Sure. Hello!"
+    },
+    {
+      "id": "d009-p01",
+      "en": "What do you do?",
+      "vi": "Bạn làm nghề gì?",
+      "reply_en": "I'm a driver."
+    },
+    {
+      "id": "d016-p04",
+      "en": "Where is my phone?",
+      "vi": "Điện thoại của tôi đâu?",
+      "reply_en": "It's behind the sofa."
+    },
+    {
+      "id": "d022-p04",
+      "en": "How often do you exercise?",
+      "vi": "Bạn tập thể dục thường xuyên không?",
+      "reply_en": "I exercise twice a week."
+    },
+    {
+      "id": "d027-p02",
+      "en": "I'd like a cup of coffee, please.",
+      "vi": "Cho tôi một tách cà phê.",
+      "reply_en": "Anything else?"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Chuẩn bị kiểm tra",
+    "explain_vi": "Hôm nay làm bài kiểm tra nói. Đừng lo sai, mục đích là biết mình cần ôn gì. Trả lời bằng câu ngắn, rõ.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d025-v02",
+      "options": [
+        "price",
+        "money",
+        "order"
+      ],
+      "answer": "price"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d027-v02",
+      "options": [
+        "order",
+        "menu",
+        "introduce"
+      ],
+      "answer": "order"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d029-v02",
+      "options": [
+        "menu",
+        "price",
+        "myself"
+      ],
+      "answer": "myself"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d026-v02",
+      "options": [
+        "bread",
+        "myself",
+        "like"
+      ],
+      "answer": "bread"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "menu",
+          "thực đơn"
+        ],
+        [
+          "rice",
+          "cơm, gạo"
+        ],
+        [
+          "love",
+          "yêu thích"
+        ],
+        [
+          "bread",
+          "bánh mì"
+        ],
+        [
+          "myself",
+          "bản thân tôi"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "gọi món",
+      "options": [
+        "money",
+        "bread",
+        "order"
+      ],
+      "answer": "order"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "bản thân tôi",
+      "options": [
+        "myself",
+        "introduce",
+        "like"
+      ],
+      "answer": "myself"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn nói lại được không?",
+      "words": [
+        "that",
+        "again,",
+        "you",
+        "please?",
+        "say",
+        "Could"
+      ],
+      "answer": "Could you say that again, please?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn làm nghề gì?",
+      "words": [
+        "you",
+        "What",
+        "do",
+        "do?"
+      ],
+      "answer": "What do you do?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Điện thoại của tôi đâu?",
+      "words": [
+        "Where",
+        "phone?",
+        "my",
+        "is"
+      ],
+      "answer": "Where is my phone?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn tập thể dục thường xuyên không?",
+      "words": [
+        "How",
+        "exercise?",
+        "often",
+        "you",
+        "do"
+      ],
+      "answer": "How often do you exercise?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Cho tôi một tách cà phê.",
+      "words": [
+        "a",
+        "please.",
+        "cup",
+        "coffee,",
+        "of",
+        "like",
+        "I'd"
+      ],
+      "answer": "I'd like a cup of coffee, please."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "Could you say ____ again, please?",
+      "options": [
+        "bread",
+        "that",
+        "myself"
+      ],
+      "answer": "that"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What do ____ do?",
+      "options": [
+        "you",
+        "money",
+        "bread"
+      ],
+      "answer": "you"
+    }
+  ],
+  "review_from": [
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "speaking": {
+    "scenario_vi": "Phỏng vấn kiểm tra tháng 1",
+    "minutes": 20,
+    "prompt": "Bạn là giám khảo tiếng Anh chuyên nghiệp, thân thiện, quen đánh giá người lớn Việt Nam học từ đầu. Hôm nay là NGÀY 30/180: BÀI KIỂM TRA NÓI THÁNG 1, trình độ A1, thời lượng khoảng 5-8 phút.\n\nNHIỆM VỤ: phỏng vấn học viên bằng tiếng Anh đơn giản, hỏi lần lượt khoảng 10 câu về: chào hỏi, tên, quê hương, tuổi, gia đình, nghề nghiệp, ngôi nhà, giờ giấc và thói quen buổi sáng, đồ ăn thức uống, giá tiền.\n\nQUY TẮC:\n1. Nói chậm, câu ngắn. Mỗi lượt hỏi 1 câu. Nếu học viên không hiểu, nhắc lại chậm hơn một lần.\n2. TRONG KHI KIỂM TRA không sửa lỗi, chỉ ghi nhận. Có thể động viên ngắn (Good, OK).\n3. Nếu học viên im lặng quá lâu, gợi ý 1 câu mẫu rồi chuyển câu khác.\n4. Kết thúc, nhận xét bằng tiếng Việt: chấm trên 10 cho 4 tiêu chí (phát âm, từ vựng, ngữ pháp cơ bản, phản xạ), liệt kê 5 lỗi hay gặp nhất, nêu 3 ngày nên ôn lại nếu điểm thấp, và kết luận: ĐẠT (trên 6/10) hoặc CẦN ÔN LẠI TRƯỚC KHI SANG THÁNG 2.\n5. Bắt đầu ngay bằng lời chào và câu hỏi đầu tiên."
+  }
+}

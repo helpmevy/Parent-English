@@ -1,0 +1,263 @@
+{
+  "day": 9,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Nghề nghiệp",
+  "hero": "👩‍⚕️",
+  "goal": "Cuối ngày bạn có thể: Nói và hỏi nghề nghiệp, nơi làm việc.",
+  "vocab": [
+    {
+      "id": "d009-v01",
+      "en": "teacher",
+      "vi": "giáo viên",
+      "pron_vi": "ti-chơ",
+      "emoji": "👩‍🏫"
+    },
+    {
+      "id": "d009-v02",
+      "en": "doctor",
+      "vi": "bác sĩ",
+      "pron_vi": "đóc-tơ",
+      "emoji": "👨‍⚕️"
+    },
+    {
+      "id": "d009-v03",
+      "en": "nurse",
+      "vi": "y tá",
+      "pron_vi": "nớt-xờ",
+      "emoji": "👩‍⚕️"
+    },
+    {
+      "id": "d009-v04",
+      "en": "driver",
+      "vi": "tài xế",
+      "pron_vi": "drai-vơ",
+      "emoji": "🚗"
+    },
+    {
+      "id": "d009-v05",
+      "en": "engineer",
+      "vi": "kỹ sư",
+      "pron_vi": "en-gi-ni-ơ",
+      "emoji": "👷"
+    },
+    {
+      "id": "d009-v06",
+      "en": "shop owner",
+      "vi": "chủ cửa hàng",
+      "pron_vi": "xóp ô-nơ",
+      "emoji": "🏪"
+    },
+    {
+      "id": "d009-v07",
+      "en": "student",
+      "vi": "học sinh, sinh viên",
+      "pron_vi": "xtiu-đần",
+      "emoji": "🎓"
+    },
+    {
+      "id": "d009-v08",
+      "en": "housewife",
+      "vi": "nội trợ",
+      "pron_vi": "hao-xờ-goai-ph",
+      "emoji": "🏡"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d009-p01",
+      "en": "What do you do?",
+      "vi": "Bạn làm nghề gì?",
+      "reply_en": "I'm a driver."
+    },
+    {
+      "id": "d009-p02",
+      "en": "I'm a teacher.",
+      "vi": "Tôi là giáo viên.",
+      "reply_en": "That's great!"
+    },
+    {
+      "id": "d009-p03",
+      "en": "I work at a company.",
+      "vi": "Tôi làm ở một công ty.",
+      "reply_en": "What kind of company?"
+    },
+    {
+      "id": "d009-p04",
+      "en": "My husband works in a hospital.",
+      "vi": "Chồng tôi làm ở bệnh viện.",
+      "reply_en": "Is he a doctor?"
+    }
+  ],
+  "grammar_tip": {
+    "title": "a / an",
+    "explain_vi": "Dùng a trước từ bắt đầu bằng phụ âm (a teacher), dùng an trước từ bắt đầu bằng nguyên âm (an engineer, an hour).",
+    "examples": [
+      "a doctor",
+      "an engineer"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d009-v07",
+      "options": [
+        "engineer",
+        "student",
+        "nurse"
+      ],
+      "answer": "student"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d009-v08",
+      "options": [
+        "housewife",
+        "driver",
+        "doctor"
+      ],
+      "answer": "housewife"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d009-v01",
+      "options": [
+        "engineer",
+        "teacher",
+        "shop owner"
+      ],
+      "answer": "teacher"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d009-v02",
+      "options": [
+        "doctor",
+        "nurse",
+        "housewife"
+      ],
+      "answer": "doctor"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "nurse",
+          "y tá"
+        ],
+        [
+          "engineer",
+          "kỹ sư"
+        ],
+        [
+          "student",
+          "học sinh, sinh viên"
+        ],
+        [
+          "shop owner",
+          "chủ cửa hàng"
+        ],
+        [
+          "housewife",
+          "nội trợ"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "kỹ sư",
+      "options": [
+        "shop owner",
+        "driver",
+        "engineer"
+      ],
+      "answer": "engineer"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "chủ cửa hàng",
+      "options": [
+        "shop owner",
+        "housewife",
+        "doctor"
+      ],
+      "answer": "shop owner"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn làm nghề gì?",
+      "words": [
+        "you",
+        "do",
+        "What",
+        "do?"
+      ],
+      "answer": "What do you do?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi là giáo viên.",
+      "words": [
+        "a",
+        "I'm",
+        "teacher."
+      ],
+      "answer": "I'm a teacher."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi làm ở một công ty.",
+      "words": [
+        "a",
+        "work",
+        "at",
+        "I",
+        "company."
+      ],
+      "answer": "I work at a company."
+    },
+    {
+      "type": "arrange",
+      "vi": "Chồng tôi làm ở bệnh viện.",
+      "words": [
+        "in",
+        "husband",
+        "works",
+        "hospital.",
+        "a",
+        "My"
+      ],
+      "answer": "My husband works in a hospital."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What do ____ do?",
+      "options": [
+        "driver",
+        "you",
+        "teacher"
+      ],
+      "answer": "you"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I'm a ____.",
+      "options": [
+        "teacher",
+        "engineer",
+        "student"
+      ],
+      "answer": "teacher"
+    }
+  ],
+  "review_from": [
+    7,
+    8
+  ],
+  "speaking": {
+    "scenario_vi": "Tiệc làm quen: hỏi đáp nghề nghiệp của mình và người nhà",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 9/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Nói và hỏi nghề nghiệp, nơi làm việc.\nTÌNH HUỐNG: Tiệc làm quen: hỏi đáp nghề nghiệp của mình và người nhà. Bạn đóng vai người bạn mới quen trong buổi tiệc; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What do you do?; I'm a teacher.; I work at a company.; My husband works in a hospital.; teacher; doctor; nurse; driver\nCỤM CŨ CẦN GÀI LẠI: He is my brother.; She is my sister.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

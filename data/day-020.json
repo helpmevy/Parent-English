@@ -1,0 +1,264 @@
+{
+  "day": 20,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Thứ, ngày, tháng",
+  "hero": "📅",
+  "goal": "Cuối ngày bạn có thể: Hỏi thứ, ngày, hẹn lịch rảnh.",
+  "vocab": [
+    {
+      "id": "d020-v01",
+      "en": "Monday",
+      "vi": "thứ Hai",
+      "pron_vi": "măn-đây",
+      "emoji": "📅"
+    },
+    {
+      "id": "d020-v02",
+      "en": "Friday",
+      "vi": "thứ Sáu",
+      "pron_vi": "phrai-đây",
+      "emoji": "📅"
+    },
+    {
+      "id": "d020-v03",
+      "en": "Saturday",
+      "vi": "thứ Bảy",
+      "pron_vi": "xát-tơ-đây",
+      "emoji": "📅"
+    },
+    {
+      "id": "d020-v04",
+      "en": "Sunday",
+      "vi": "Chủ nhật",
+      "pron_vi": "xăn-đây",
+      "emoji": "📅"
+    },
+    {
+      "id": "d020-v05",
+      "en": "today",
+      "vi": "hôm nay",
+      "pron_vi": "tu-đây",
+      "emoji": "📆"
+    },
+    {
+      "id": "d020-v06",
+      "en": "tomorrow",
+      "vi": "ngày mai",
+      "pron_vi": "tu-mó-rô",
+      "emoji": "➡️"
+    },
+    {
+      "id": "d020-v07",
+      "en": "yesterday",
+      "vi": "hôm qua",
+      "pron_vi": "ye-xờ-tờ-đây",
+      "emoji": "⬅️"
+    },
+    {
+      "id": "d020-v08",
+      "en": "weekend",
+      "vi": "cuối tuần",
+      "pron_vi": "uýc-kend",
+      "emoji": "🎉"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d020-p01",
+      "en": "What day is it today?",
+      "vi": "Hôm nay là thứ mấy?",
+      "reply_en": "It's Monday."
+    },
+    {
+      "id": "d020-p02",
+      "en": "My birthday is in May.",
+      "vi": "Sinh nhật tôi vào tháng Năm.",
+      "reply_en": "Happy early birthday!"
+    },
+    {
+      "id": "d020-p03",
+      "en": "I'm free on Sunday.",
+      "vi": "Tôi rảnh vào Chủ nhật.",
+      "reply_en": "Great, let's meet."
+    },
+    {
+      "id": "d020-p04",
+      "en": "See you on Friday.",
+      "vi": "Hẹn gặp thứ Sáu.",
+      "reply_en": "See you!"
+    }
+  ],
+  "grammar_tip": {
+    "title": "on / in / at",
+    "explain_vi": "on + thứ/ngày (on Monday), in + tháng/năm (in May), at + giờ (at nine). Ba giới từ này dùng rất nhiều.",
+    "examples": [
+      "on Friday",
+      "in May",
+      "at 7 o'clock"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d020-v01",
+      "options": [
+        "Friday",
+        "Monday",
+        "weekend"
+      ],
+      "answer": "Monday"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d020-v04",
+      "options": [
+        "today",
+        "Sunday",
+        "tomorrow"
+      ],
+      "answer": "Sunday"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d020-v06",
+      "options": [
+        "today",
+        "tomorrow",
+        "Saturday"
+      ],
+      "answer": "tomorrow"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d020-v03",
+      "options": [
+        "Saturday",
+        "Monday",
+        "weekend"
+      ],
+      "answer": "Saturday"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "Saturday",
+          "thứ Bảy"
+        ],
+        [
+          "Friday",
+          "thứ Sáu"
+        ],
+        [
+          "tomorrow",
+          "ngày mai"
+        ],
+        [
+          "yesterday",
+          "hôm qua"
+        ],
+        [
+          "Sunday",
+          "Chủ nhật"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "thứ Bảy",
+      "options": [
+        "Saturday",
+        "today",
+        "Friday"
+      ],
+      "answer": "Saturday"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "cuối tuần",
+      "options": [
+        "weekend",
+        "Monday",
+        "Saturday"
+      ],
+      "answer": "weekend"
+    },
+    {
+      "type": "arrange",
+      "vi": "Hôm nay là thứ mấy?",
+      "words": [
+        "day",
+        "today?",
+        "it",
+        "is",
+        "What"
+      ],
+      "answer": "What day is it today?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Sinh nhật tôi vào tháng Năm.",
+      "words": [
+        "is",
+        "in",
+        "May.",
+        "My",
+        "birthday"
+      ],
+      "answer": "My birthday is in May."
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi rảnh vào Chủ nhật.",
+      "words": [
+        "on",
+        "free",
+        "I'm",
+        "Sunday."
+      ],
+      "answer": "I'm free on Sunday."
+    },
+    {
+      "type": "arrange",
+      "vi": "Hẹn gặp thứ Sáu.",
+      "words": [
+        "you",
+        "on",
+        "Friday.",
+        "See"
+      ],
+      "answer": "See you on Friday."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What day is it ____?",
+      "options": [
+        "tomorrow",
+        "Friday",
+        "today"
+      ],
+      "answer": "today"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "My ____ is in May.",
+      "options": [
+        "birthday",
+        "Friday",
+        "weekend"
+      ],
+      "answer": "birthday"
+    }
+  ],
+  "review_from": [
+    17,
+    19
+  ],
+  "speaking": {
+    "scenario_vi": "Hẹn lịch: hỏi thứ, ngày, tháng và khi nào rảnh",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 20/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Hỏi thứ, ngày, hẹn lịch rảnh.\nTÌNH HUỐNG: Hẹn lịch: hỏi thứ, ngày, tháng và khi nào rảnh. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What day is it today?; My birthday is in May.; I'm free on Sunday.; See you on Friday.; Monday; Friday; Saturday; Sunday\nCỤM CŨ CẦN GÀI LẠI: What time is it?; It's half past six.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

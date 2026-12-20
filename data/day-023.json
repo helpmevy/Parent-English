@@ -1,0 +1,263 @@
+{
+  "day": 23,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Lịch làm việc",
+  "hero": "🗓️",
+  "goal": "Cuối ngày bạn có thể: Hỏi và nói giờ bắt đầu, kết thúc, khi nào rảnh.",
+  "vocab": [
+    {
+      "id": "d023-v01",
+      "en": "start",
+      "vi": "bắt đầu",
+      "pron_vi": "xtát",
+      "emoji": "▶️"
+    },
+    {
+      "id": "d023-v02",
+      "en": "finish",
+      "vi": "kết thúc",
+      "pron_vi": "phi-nịs",
+      "emoji": "🏁"
+    },
+    {
+      "id": "d023-v03",
+      "en": "lunch",
+      "vi": "bữa trưa",
+      "pron_vi": "lăn-ch",
+      "emoji": "🍱"
+    },
+    {
+      "id": "d023-v04",
+      "en": "dinner",
+      "vi": "bữa tối",
+      "pron_vi": "đin-nơ",
+      "emoji": "🍽️"
+    },
+    {
+      "id": "d023-v05",
+      "en": "free time",
+      "vi": "thời gian rảnh",
+      "pron_vi": "phri taim",
+      "emoji": "🕰️"
+    },
+    {
+      "id": "d023-v06",
+      "en": "meeting",
+      "vi": "cuộc họp",
+      "pron_vi": "mi-tinh",
+      "emoji": "👥"
+    },
+    {
+      "id": "d023-v07",
+      "en": "appointment",
+      "vi": "cuộc hẹn",
+      "pron_vi": "ờ-poin-mần",
+      "emoji": "📋"
+    },
+    {
+      "id": "d023-v08",
+      "en": "schedule",
+      "vi": "lịch trình",
+      "pron_vi": "xkét-diu-ồ",
+      "emoji": "🗓️"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d023-p01",
+      "en": "When do you start work?",
+      "vi": "Khi nào bạn bắt đầu làm việc?",
+      "reply_en": "I start at eight."
+    },
+    {
+      "id": "d023-p02",
+      "en": "What time do you finish?",
+      "vi": "Mấy giờ bạn xong việc?",
+      "reply_en": "I finish at five."
+    },
+    {
+      "id": "d023-p03",
+      "en": "I'm free after five.",
+      "vi": "Tôi rảnh sau năm giờ.",
+      "reply_en": "OK, let's meet."
+    },
+    {
+      "id": "d023-p04",
+      "en": "Are you free tomorrow?",
+      "vi": "Ngày mai bạn rảnh không?",
+      "reply_en": "Yes, I am."
+    }
+  ],
+  "grammar_tip": {
+    "title": "When / What time...?",
+    "explain_vi": "When = khi nào, What time = mấy giờ. Dùng when cho thời điểm nói chung, what time khi hỏi giờ cụ thể.",
+    "examples": [
+      "When do you have lunch?",
+      "What time do you finish?"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d023-v05",
+      "options": [
+        "free time",
+        "schedule",
+        "appointment"
+      ],
+      "answer": "free time"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d023-v03",
+      "options": [
+        "schedule",
+        "free time",
+        "lunch"
+      ],
+      "answer": "lunch"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d023-v08",
+      "options": [
+        "finish",
+        "free time",
+        "schedule"
+      ],
+      "answer": "schedule"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d023-v04",
+      "options": [
+        "appointment",
+        "dinner",
+        "schedule"
+      ],
+      "answer": "dinner"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "lunch",
+          "bữa trưa"
+        ],
+        [
+          "finish",
+          "kết thúc"
+        ],
+        [
+          "dinner",
+          "bữa tối"
+        ],
+        [
+          "start",
+          "bắt đầu"
+        ],
+        [
+          "meeting",
+          "cuộc họp"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "kết thúc",
+      "options": [
+        "lunch",
+        "start",
+        "finish"
+      ],
+      "answer": "finish"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "bắt đầu",
+      "options": [
+        "schedule",
+        "free time",
+        "start"
+      ],
+      "answer": "start"
+    },
+    {
+      "type": "arrange",
+      "vi": "Khi nào bạn bắt đầu làm việc?",
+      "words": [
+        "work?",
+        "When",
+        "you",
+        "do",
+        "start"
+      ],
+      "answer": "When do you start work?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Mấy giờ bạn xong việc?",
+      "words": [
+        "What",
+        "do",
+        "finish?",
+        "you",
+        "time"
+      ],
+      "answer": "What time do you finish?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi rảnh sau năm giờ.",
+      "words": [
+        "free",
+        "I'm",
+        "after",
+        "five."
+      ],
+      "answer": "I'm free after five."
+    },
+    {
+      "type": "arrange",
+      "vi": "Ngày mai bạn rảnh không?",
+      "words": [
+        "tomorrow?",
+        "Are",
+        "free",
+        "you"
+      ],
+      "answer": "Are you free tomorrow?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "When do you ____ work?",
+      "options": [
+        "start",
+        "lunch",
+        "dinner"
+      ],
+      "answer": "start"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What time do you ____?",
+      "options": [
+        "finish",
+        "meeting",
+        "start"
+      ],
+      "answer": "finish"
+    }
+  ],
+  "review_from": [
+    21,
+    22
+  ],
+  "speaking": {
+    "scenario_vi": "Hỏi và nói lịch làm việc, hẹn khi rảnh",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 23/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Hỏi và nói giờ bắt đầu, kết thúc, khi nào rảnh.\nTÌNH HUỐNG: Hỏi và nói lịch làm việc, hẹn khi rảnh. Bạn đóng vai đồng nghiệp; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): When do you start work?; What time do you finish?; I'm free after five.; Are you free tomorrow?; start; finish; lunch; dinner\nCỤM CŨ CẦN GÀI LẠI: I always drink coffee in the morning.; She usually cooks dinner.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

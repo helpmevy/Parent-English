@@ -1,0 +1,294 @@
+{
+  "day": 6,
+  "month": 1,
+  "type": "review",
+  "level": "A1",
+  "title": "Ôn tập ngày 1-5",
+  "hero": "🔄",
+  "goal": "Ôn lại toàn bộ 5 ngày vừa học, nói trôi chảy hơn.",
+  "vocab": [
+    {
+      "id": "d001-v01",
+      "en": "Hello",
+      "vi": "Xin chào",
+      "pron_vi": "hê-lô",
+      "emoji": "👋"
+    },
+    {
+      "id": "d001-v02",
+      "en": "Hi",
+      "vi": "Chào (thân mật)",
+      "pron_vi": "hai",
+      "emoji": "🙋"
+    },
+    {
+      "id": "d002-v01",
+      "en": "name",
+      "vi": "tên",
+      "pron_vi": "nêm",
+      "emoji": "🏷️"
+    },
+    {
+      "id": "d002-v02",
+      "en": "my",
+      "vi": "của tôi",
+      "pron_vi": "mai",
+      "emoji": "🙋"
+    },
+    {
+      "id": "d003-v01",
+      "en": "Sorry?",
+      "vi": "Xin lỗi, bạn nói gì?",
+      "pron_vi": "xo-ri",
+      "emoji": "🙉"
+    },
+    {
+      "id": "d003-v02",
+      "en": "again",
+      "vi": "lại, lần nữa",
+      "pron_vi": "ơ-ghen",
+      "emoji": "🔁"
+    },
+    {
+      "id": "d004-v01",
+      "en": "spell",
+      "vi": "đánh vần",
+      "pron_vi": "xpel",
+      "emoji": "🔡"
+    },
+    {
+      "id": "d004-v02",
+      "en": "letter",
+      "vi": "chữ cái",
+      "pron_vi": "lét-tơ",
+      "emoji": "🅰️"
+    },
+    {
+      "id": "d005-v01",
+      "en": "ten",
+      "vi": "mười",
+      "pron_vi": "ten",
+      "emoji": "🔟"
+    },
+    {
+      "id": "d005-v02",
+      "en": "eleven",
+      "vi": "mười một",
+      "pron_vi": "i-lê-vần",
+      "emoji": "1️⃣"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d001-p01",
+      "en": "How are you?",
+      "vi": "Bạn khỏe không?",
+      "reply_en": "I'm fine, thank you. And you?"
+    },
+    {
+      "id": "d002-p01",
+      "en": "What's your name?",
+      "vi": "Tên bạn là gì?",
+      "reply_en": "My name is Linh."
+    },
+    {
+      "id": "d003-p01",
+      "en": "Could you say that again, please?",
+      "vi": "Bạn nói lại được không?",
+      "reply_en": "Sure. Hello!"
+    },
+    {
+      "id": "d004-p01",
+      "en": "How do you spell your name?",
+      "vi": "Bạn đánh vần tên thế nào?",
+      "reply_en": "L-I-N-H."
+    },
+    {
+      "id": "d005-p01",
+      "en": "How old are you?",
+      "vi": "Bạn bao nhiêu tuổi?",
+      "reply_en": "I'm thirty-five years old."
+    }
+  ],
+  "grammar_tip": {
+    "title": "Ôn tập",
+    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
+    "examples": []
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d001-v01",
+      "options": [
+        "eleven",
+        "Hello",
+        "my"
+      ],
+      "answer": "Hello"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d005-v01",
+      "options": [
+        "spell",
+        "Hi",
+        "ten"
+      ],
+      "answer": "ten"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d003-v01",
+      "options": [
+        "eleven",
+        "Sorry?",
+        "again"
+      ],
+      "answer": "Sorry?"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d004-v02",
+      "options": [
+        "Sorry?",
+        "letter",
+        "ten"
+      ],
+      "answer": "letter"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "eleven",
+          "mười một"
+        ],
+        [
+          "letter",
+          "chữ cái"
+        ],
+        [
+          "Sorry?",
+          "Xin lỗi, bạn nói gì?"
+        ],
+        [
+          "Hello",
+          "Xin chào"
+        ],
+        [
+          "Hi",
+          "Chào (thân mật)"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "mười một",
+      "options": [
+        "name",
+        "eleven",
+        "letter"
+      ],
+      "answer": "eleven"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "Xin chào",
+      "options": [
+        "Hello",
+        "ten",
+        "Hi"
+      ],
+      "answer": "Hello"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn khỏe không?",
+      "words": [
+        "are",
+        "you?",
+        "How"
+      ],
+      "answer": "How are you?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tên bạn là gì?",
+      "words": [
+        "your",
+        "name?",
+        "What's"
+      ],
+      "answer": "What's your name?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn nói lại được không?",
+      "words": [
+        "that",
+        "Could",
+        "say",
+        "you",
+        "please?",
+        "again,"
+      ],
+      "answer": "Could you say that again, please?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn đánh vần tên thế nào?",
+      "words": [
+        "your",
+        "do",
+        "name?",
+        "spell",
+        "you",
+        "How"
+      ],
+      "answer": "How do you spell your name?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Bạn bao nhiêu tuổi?",
+      "words": [
+        "How",
+        "old",
+        "you?",
+        "are"
+      ],
+      "answer": "How old are you?"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "How ____ you?",
+      "options": [
+        "are",
+        "name",
+        "ten"
+      ],
+      "answer": "are"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "What's ____ name?",
+      "options": [
+        "your",
+        "name",
+        "letter"
+      ],
+      "answer": "your"
+    }
+  ],
+  "review_from": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "speaking": {
+    "scenario_vi": "Gộp lại: chào hỏi, tên, quê, xin nhắc lại, số điện thoại, tuổi",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 6/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Gộp lại: chào hỏi, tên, quê, xin nhắc lại, số điện thoại, tuổi. Bạn đóng vai một người bạn mới quen ở lớp học; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How are you?; What's your name?; Could you say that again, please?; How do you spell your name?; How old are you?\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Ôn tập ngày 1-5\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}

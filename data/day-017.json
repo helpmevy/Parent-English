@@ -1,0 +1,264 @@
+{
+  "day": 17,
+  "month": 1,
+  "type": "learn",
+  "level": "A1",
+  "title": "Màu sắc và kích thước",
+  "hero": "🎨",
+  "goal": "Cuối ngày bạn có thể: Mô tả đồ vật bằng màu sắc và kích thước.",
+  "vocab": [
+    {
+      "id": "d017-v01",
+      "en": "red",
+      "vi": "màu đỏ",
+      "pron_vi": "red",
+      "emoji": "🔴"
+    },
+    {
+      "id": "d017-v02",
+      "en": "blue",
+      "vi": "màu xanh dương",
+      "pron_vi": "blu",
+      "emoji": "🔵"
+    },
+    {
+      "id": "d017-v03",
+      "en": "green",
+      "vi": "màu xanh lá",
+      "pron_vi": "grin",
+      "emoji": "🟢"
+    },
+    {
+      "id": "d017-v04",
+      "en": "yellow",
+      "vi": "màu vàng",
+      "pron_vi": "ye-lô",
+      "emoji": "🟡"
+    },
+    {
+      "id": "d017-v05",
+      "en": "white",
+      "vi": "màu trắng",
+      "pron_vi": "goai-t",
+      "emoji": "⚪"
+    },
+    {
+      "id": "d017-v06",
+      "en": "black",
+      "vi": "màu đen",
+      "pron_vi": "blăk",
+      "emoji": "⚫"
+    },
+    {
+      "id": "d017-v07",
+      "en": "big",
+      "vi": "to",
+      "pron_vi": "big",
+      "emoji": "🐘"
+    },
+    {
+      "id": "d017-v08",
+      "en": "small",
+      "vi": "nhỏ",
+      "pron_vi": "xmồ",
+      "emoji": "🐜"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "d017-p01",
+      "en": "I like the blue chair.",
+      "vi": "Tôi thích chiếc ghế màu xanh.",
+      "reply_en": "It's nice."
+    },
+    {
+      "id": "d017-p02",
+      "en": "The room is big and bright.",
+      "vi": "Căn phòng rộng và sáng.",
+      "reply_en": "Yes, it is."
+    },
+    {
+      "id": "d017-p03",
+      "en": "What color is your house?",
+      "vi": "Nhà bạn màu gì?",
+      "reply_en": "It's white."
+    },
+    {
+      "id": "d017-p04",
+      "en": "It's too small.",
+      "vi": "Nó nhỏ quá.",
+      "reply_en": "Do you want a bigger one?"
+    }
+  ],
+  "grammar_tip": {
+    "title": "Tính từ đứng trước danh từ",
+    "explain_vi": "Tiếng Anh để tính từ trước danh từ, ngược với tiếng Việt: a big red table (cái bàn đỏ to). Màu thường đứng gần danh từ nhất.",
+    "examples": [
+      "a small white house",
+      "two blue chairs"
+    ]
+  },
+  "exercises": [
+    {
+      "type": "listen_choose",
+      "audio_id": "d017-v07",
+      "options": [
+        "big",
+        "blue",
+        "black"
+      ],
+      "answer": "big"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d017-v08",
+      "options": [
+        "green",
+        "small",
+        "white"
+      ],
+      "answer": "small"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d017-v02",
+      "options": [
+        "big",
+        "blue",
+        "white"
+      ],
+      "answer": "blue"
+    },
+    {
+      "type": "listen_choose",
+      "audio_id": "d017-v03",
+      "options": [
+        "white",
+        "yellow",
+        "green"
+      ],
+      "answer": "green"
+    },
+    {
+      "type": "match",
+      "pairs": [
+        [
+          "big",
+          "to"
+        ],
+        [
+          "white",
+          "màu trắng"
+        ],
+        [
+          "small",
+          "nhỏ"
+        ],
+        [
+          "yellow",
+          "màu vàng"
+        ],
+        [
+          "black",
+          "màu đen"
+        ]
+      ]
+    },
+    {
+      "type": "translate_choose",
+      "vi": "màu trắng",
+      "options": [
+        "red",
+        "small",
+        "white"
+      ],
+      "answer": "white"
+    },
+    {
+      "type": "translate_choose",
+      "vi": "to",
+      "options": [
+        "blue",
+        "big",
+        "black"
+      ],
+      "answer": "big"
+    },
+    {
+      "type": "arrange",
+      "vi": "Tôi thích chiếc ghế màu xanh.",
+      "words": [
+        "I",
+        "like",
+        "chair.",
+        "blue",
+        "the"
+      ],
+      "answer": "I like the blue chair."
+    },
+    {
+      "type": "arrange",
+      "vi": "Căn phòng rộng và sáng.",
+      "words": [
+        "The",
+        "bright.",
+        "big",
+        "and",
+        "room",
+        "is"
+      ],
+      "answer": "The room is big and bright."
+    },
+    {
+      "type": "arrange",
+      "vi": "Nhà bạn màu gì?",
+      "words": [
+        "your",
+        "house?",
+        "color",
+        "What",
+        "is"
+      ],
+      "answer": "What color is your house?"
+    },
+    {
+      "type": "arrange",
+      "vi": "Nó nhỏ quá.",
+      "words": [
+        "It's",
+        "small.",
+        "too"
+      ],
+      "answer": "It's too small."
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "I like the blue ____.",
+      "options": [
+        "blue",
+        "chair",
+        "black"
+      ],
+      "answer": "chair"
+    },
+    {
+      "type": "fill_blank",
+      "sentence": "The ____ is big and bright.",
+      "options": [
+        "big",
+        "room",
+        "black"
+      ],
+      "answer": "room"
+    }
+  ],
+  "review_from": [
+    15,
+    16
+  ],
+  "speaking": {
+    "scenario_vi": "Mua đồ nội thất: mô tả màu sắc, kích thước",
+    "minutes": 20,
+    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 17/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Mô tả đồ vật bằng màu sắc và kích thước.\nTÌNH HUỐNG: Mua đồ nội thất: mô tả màu sắc, kích thước. Bạn đóng vai nhân viên cửa hàng nội thất; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I like the blue chair.; The room is big and bright.; What color is your house?; It's too small.; red; blue; green; yellow\nCỤM CŨ CẦN GÀI LẠI: The remote is on the table.; The cat is under the bed.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  }
+}
