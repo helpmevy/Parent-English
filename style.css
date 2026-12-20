@@ -24,7 +24,7 @@ button:enabled:active,a:active{transform:scale(.97)}
 :focus-visible{outline:3px solid #748bff;outline-offset:3px}
 .brand{gap:0;font-size:1.28rem;letter-spacing:-1px;font-weight:800;padding:0;border:0}
 .brand span{color:var(--accent);margin-left:.25em}
-.brand img{margin-right:11px}
+.brand img{margin-right:11px;border-radius:28%}
 #fire{color:#b54b09;background:#fff3e6;border:1px solid #ffe8cd;padding:6px 13px 6px 10px;border-radius:24px;gap:5px;font-size:.92rem}
 .art{display:inline-block;width:1.5em;vertical-align:middle}
 #fire img{width:27px}
