@@ -41,7 +41,7 @@ Nhấp đúp **Mo Parent English.cmd** trong thư mục này. Cần có Python 3
   - **E. Nói với AI**: luyện nói trong ChatGPT, Claude hoặc Gemini.
 - App ghi lại số câu đúng ngay lần đầu của phiên B và C. Từ 80% thì đi tiếp; dưới 60% nên ôn lại.
 - Ở phiên E, bấm ChatGPT, Claude hoặc Gemini: bài tự chép prompt rồi mở ứng dụng trên điện thoại. Dán vào ô chat, gửi đi, bật chế độ nói. Xong thì quay lại tự đánh giá, dán đoạn GHI CHÚ của AI rồi bấm Tôi đã nói xong. App không tự gửi thông tin sang AI. Trên iPhone cần cài sẵn ứng dụng; nếu chưa có, dùng dòng “Mở bản web” bên dưới.
-- Đủ 5 phiên sẽ mở bài tiếp theo vào ngày lịch kế tiếp. Tiến độ học được giữ lại nếu bạn bận và bỏ qua một hoặc nhiều ngày. Số phút thống kê là thời lượng theo giáo án của các phiên đã hoàn thành.
+- Đủ 5 phiên sẽ mở bài tiếp theo vào ngày lịch kế tiếp. Muốn học nhanh hơn, bấm **Học thêm bài** ngay sau khi xong: mỗi ngày học được tối đa 3 bài, chuỗi vẫn cộng 1 ngày. Tiến độ học được giữ lại nếu bạn bận và bỏ qua một hoặc nhiều ngày. Số phút thống kê là thời lượng theo giáo án của các phiên đã hoàn thành.
 - Mỗi tuần vào Cài đặt → Xuất JSON và lưu trong Tệp hoặc ổ đĩa riêng. Đừng xóa dữ liệu trang web trước khi sao lưu. Để khôi phục, mở Cài đặt → Nhập JSON, chọn bản đã lưu rồi xác nhận thay thế. Chỉ dùng bản sao của chính bạn.
 
 ## Đóng băng chuỗi điểm danh

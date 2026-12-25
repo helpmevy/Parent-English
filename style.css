@@ -491,6 +491,7 @@ button.primary:disabled{opacity:.45;box-shadow:none}
 .dark .incorrect{background:#4a2030;color:#ffb8c2}
 @media(min-width:541px){
  .choices.pictures button{aspect-ratio:auto;height:178px}
+ .hero h1{max-width:88%}
 }
 @media(min-width:961px){
  .task:last-child:nth-child(odd){grid-column:1/-1}

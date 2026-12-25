@@ -62,9 +62,22 @@ function toggleSound(){
 const btn=(s,action,c='')=>`<button class="${c}" onclick="${action}">${s}</button>`
 const rec=n=>state.days[n]||{}, count=n=>Object.keys(rec(n).parts||{}).length
 const complete=()=>Object.values(state.days).filter(r=>r.date).map(r=>r.date).sort((a,b)=>a-b)
+// The next lesson opens the day after, or at once when the learner asks for more: three a day at most.
+const perDay=3
 function current(){
- const dates=complete()
- return Math.min(total,dates.length+(dates.at(-1)>=today()?0:1))
+ const dates=complete(),opened=Math.min(state.unlocked||0,dates.length+1)
+ return Math.min(total,Math.max(dates.length+(dates.at(-1)>=today()?0:1),opened))
+}
+// The lesson that may be opened early now, or 0.
+function extra(){
+ const n=current()
+ return rec(n).date&&n<total&&complete().filter(d=>d===today()).length<perDay?n+1:0
+}
+async function studyMore(){
+ const n=extra()
+ if(!n)return
+ if(!await load(n))return toast('Cần có mạng để mở bài '+n)
+ state.unlocked=n;save();go(0)
 }
 // Calendar activity is independent of lesson numbers and unlocks.
 function checkIn(studying=false){
@@ -301,7 +314,7 @@ const weekOf=n=>Math.min(5,Math.floor((n-1)%30/6)+1)
 function home(){
  const d=lessons[day],r=rec(day),done=!!r.date,k=done?needed:count(day),dates=complete()
  if(!d)return `<div class="box center empty">${art('🚀')}<h2>Ngày ${day} · ${escapeHTML(titles[day-1])}</h2><p>Chưa tải được bài học. Kiểm tra mạng hoặc thử lại sau.</p>${btn('Tải lại','location.reload()')}${day>1?btn('Xem lại bài trước','go(1)','primary'):''}</div>`
- const next=order.find(i=>!r.parts?.[i])
+ const next=order.find(i=>!r.parts?.[i]),more=day===current()?extra():0
  const phrase=quoteFor(d)
  const words=d.set?'từ có hình: '+d.set.toLowerCase():d.type==='test'?'từ của cả tháng':'từ có hình · phát âm'
  const desc=[d.vocab.length+' '+words,d.patterns.length+' mẫu câu · '+d.exercises.length+' bài tập','Ôn lại từ và câu cũ','Luyện nói theo tình huống','Hội thoại, bài đọc, '+(d.skills.free?'tự viết':d.skills.writing.length+' câu viết')]
@@ -311,7 +324,7 @@ function home(){
  <section class="hero"><div class="heroArt"></div>
  <div class="heroText"><div class="eyebrow"><span class="badge">NGÀY ${String(day).padStart(2,'0')} / ${total}</span><span class="level">${d.level}</span></div>
  <h1>${d.title}</h1><p>${goal.charAt(0).toUpperCase()+goal.slice(1)}</p>
- ${btn((done?'Xem lộ trình':k||rec(day).steps?.[next]?'Học tiếp':'Bắt đầu học')+icon(10),done?'go(1)':'openPart('+next+')','primary')}</div></section>
+ ${btn((more?'Học thêm bài '+more:done?'Xem lộ trình':k||rec(day).steps?.[next]?'Học tiếp':'Bắt đầu học')+icon(10),more?'studyMore()':done?'go(1)':'openPart('+next+')','primary')}</div></section>
  <div class="row heading"><h2>${day===current()?'Phiên học hôm nay':'Các phiên học'}</h2><span>${icon(11)} ${order.reduce((s,i)=>s+minutesFor(day,i),0)} phút</span></div>
  <div class="tasks">${order.map(i=>btn(`<i>${art(taskArt[i])}</i><span class="taskInfo"><small>PHIÊN ${letters[i]}</small><strong>${tasks[i]}</strong><small>${desc[i]}</small></span><span class="duration">${status(i)}</span><span class="open">${icon(12)}</span>`,'openPart('+i+')','task t'+i+(r.parts?.[i]?' done':''))).join('')}</div>
  </section>
@@ -322,7 +335,7 @@ function home(){
  ${studyCalendar()}
  <div class="journey"><div class="row"><strong>Lộ trình 1 năm</strong><small>${dates.length}/${total}</small></div><progress value="${dates.length}" max="${total}"></progress>
  <small>${place(day)}</small>
- ${done?`<small>${day===total?'Bạn đã về đích!':day===current()?'Hoàn thành! Bài mới mở vào ngày mai.':'Đang xem bài đã học.'}</small>`:''}</div></div>
+ ${done?`<small>${day===total?'Bạn đã về đích!':day!==current()?'Đang xem bài đã học.':more?'Hoàn thành! Bài mới mở vào ngày mai. Còn sức thì học thêm luôn.':'Hôm nay đã học đủ '+perDay+' bài. Nghỉ cho nhớ lâu, mai học tiếp nhé.'}</small>`:''}</div></div>
  <div class="quote box"><label>${icon(19)} CÂU NÓI TRONG NGÀY</label><h2>${phrase.en}</h2><p>${phrase.vi}</p>
  <button class="player" onclick="listenQuote()" aria-label="Nghe câu mẫu"><span>${icon(8)}</span><div>${range(42).map(i=>`<i style="height:${Math.round(6+Math.abs(Math.sin(i*9)*Math.cos(i/5))*26)}px;animation-delay:-${i*43}ms"></i>`).join('')}</div></button></div>
  ${today()-state.backup>=7?btn('Đến lúc sao lưu tiến độ','go(3)'):''}</section></div>`
@@ -331,12 +344,12 @@ function home(){
 // ---------- the year at a glance: 4 stages, 12 months, 5 weeks each ----------
 function map(){
  if(!roadmap)return ''
- const now=current(),month=Math.ceil(now/30),done=complete().length
- const kind=n=>rec(n).date?'done':n===now?'active':n>now?'locked':''
- const label=n=>`aria-label="Ngày ${n}: ${escapeHTML(titles[n-1])}${n>now?', chưa mở':''}" title="${escapeHTML(titles[n-1])}"`
+ const now=current(),month=Math.ceil(now/30),done=complete().length,more=extra()
+ const kind=n=>rec(n).date?'done':n===now?'active':n>now&&n!==more?'locked':''
+ const label=n=>`aria-label="Ngày ${n}: ${escapeHTML(titles[n-1])}${n===more?', mở để học thêm':n>now?', chưa mở':''}" title="${escapeHTML(titles[n-1])}"`
  const mark={review:'🔁',test:'🎯',learn:''}
  const chip=n=>`<button class="${kind(n)}" ${label(n)} onclick="visit(${n})"><b>${n}</b><span>${rec(n).date?'✓':art(mark[roadmap.days[n-1].type])}</span></button>`
- const row=n=>`<button class="${kind(n)}" ${label(n)} onclick="visit(${n})">${art(roadmap.days[n-1].hero)}<span><small>Ngày ${n}</small><br>${escapeHTML(titles[n-1])}</span>${rec(n).date?icon(14):n>now?icon(15):icon(12)}</button>`
+ const row=n=>`<button class="${kind(n)}" ${label(n)} onclick="visit(${n})">${art(roadmap.days[n-1].hero)}<span><small>Ngày ${n}</small><br>${escapeHTML(titles[n-1])}</span>${rec(n).date?icon(14):n>now&&n!==more?icon(15):icon(12)}</button>`
  const week=(m,w)=>{
    const first=(m-1)*30+(w-1)*6+1,days=range(6).map(i=>first+i),here=now>=first&&now<first+6
    return `<div class="week"><div class="weekHead"><b>Tuần ${w}</b><span>${escapeHTML(roadmap.weeks[(m-1)*5+w-1])}</span></div>
@@ -348,13 +361,14 @@ function map(){
  }
  return `<h1>Lộ trình 1 năm</h1>
  <div class="box mapTop"><div class="row"><strong>Đã xong ${done}/${total} ngày</strong><small>Tháng ${month}, tuần ${weekOf(now)}</small></div><progress value="${done}" max="${total}"></progress>
- <p>Đích đến: B1+ sau 12 tháng. Học xong đủ ${needed} phiên thì hôm sau mở bài mới.</p>
+ <p>Đích đến: B1+ sau 12 tháng. Học xong đủ ${needed} phiên thì hôm sau mở bài mới. Muốn nhanh hơn, mỗi ngày học được tối đa ${perDay} bài.</p>
  ${btn('Vào bài đang học: ngày '+now+' '+icon(10),'visit('+now+')','primary wide')}</div>`+
  roadmap.stages.map((s,i)=>`<section class="phase"><div class="row"><h2>Chặng ${i+1} · ${s.title}</h2><span class="level">${s.level}</span></div><p>${s.goal}</p>${s.months.map(monthBlock).join('')}</section>`).join('')
 }
 
 async function visit(n){
- if(n>current())return toast('Ngày '+n+': '+titles[n-1]+'. Mở khi bạn học xong ngày '+(n-1)+'.')
+ if(n===extra())return studyMore()
+ if(n>current())return toast(rec(n-1).date?'Hôm nay đã học đủ '+perDay+' bài. Bài '+n+' mở vào ngày mai.':'Ngày '+n+': '+titles[n-1]+'. Mở khi bạn học xong ngày '+(n-1)+'.')
  if(await load(n))go(0,n);else toast('Chưa tải được bài')
 }
 
@@ -766,14 +780,15 @@ function stats(){
  const cards=[['Ngày hoàn thành',dates.length+' / '+total],['Đúng ngay lần đầu',tried[1]?percent(tried)+'%':'–'],['Từ và cụm đã học',learned],['Phút theo giáo án',studied],['Chuỗi hiện tại',run],['Kỷ lục',best]]
 
  return `<h1>Thống kê</h1><div class="grid">${cards.map(([name,value],i)=>`<div class="box"><div class="metric">${art(["📆","🎯","📚","⏳","🔥","🏆"][i])}<h2>${value}</h2></div><small>${name}</small></div>`).join('')}</div>
- <div class="layout"><div class="box"><h2>Lịch học</h2>${studyCalendar()}<p class="streakHint">Ngày đóng băng giữ chuỗi nhưng không cộng số ngày điểm danh. Hoàn thành đủ ${needed} phiên để mở bài tiếp theo vào ngày mai.</p></div>
+ <div class="layout"><div class="box"><h2>Lịch học</h2>${studyCalendar()}<p class="streakHint">Ngày đóng băng giữ chuỗi nhưng không cộng số ngày điểm danh. Hoàn thành đủ ${needed} phiên để mở bài tiếp theo vào ngày mai, hoặc học thêm ngay trong ngày. Học mấy bài thì chuỗi vẫn cộng 1 ngày.</p></div>
  <div class="box"><h2>Huy hiệu</h2>${[7,...range(12).map(i=>(i+1)*30)].map(n=>`<p>${dates.length>=n?art('🏅'):icon(15)} Ngày ${n} ${n%30?'':' · '+(dates.length>=n?art('🏆'):icon(15))+' Kiểm tra tháng '+n/30}</p>`).join('')}</div></div>`
 }
 function settings(){
- return `<section class="study"><h1>Cài đặt</h1>${peAccountRow()}<div class="box">
+ const account=peAccountRow()
+ return `<section class="study"><h1>Cài đặt</h1>${account}<div class="box">
  <div class="row setting">Âm thanh nút bấm<input aria-label="Âm thanh nút bấm" class="toggle" type="checkbox" ${state.muted?"":"checked"} onchange="toggleSound()"></div><div class="row setting">Giao diện ${btn(state.dark?icon(21)+' Tối':icon(22)+' Sáng','state.dark=!state.dark;save();render()')}</div>
  ${[['speed','Giọng đọc',[.75,1]],['size','Cỡ chữ',[16,18,20]]].map(([key,label,values])=>`<div class="row wrap">${label}<select onchange="state.${key}=Number(this.value);save();render()">${values.map(v=>`<option value="${v}" ${state[key]===v?'selected':''}>${v}${key==='speed'?'×':' px'}</option>`).join('')}</select></div>`).join('')}</div>
- <div class="box"><h2>Sao lưu tiến độ</h2><p>Bạn có thể lưu thêm một bản tiến độ vào máy.</p>
+ <div class="box"><h2>Sao lưu tiến độ</h2><p>${account?'Tiến độ tự lưu vào tài khoản gia đình. Đổi máy chỉ cần đăng nhập lại đúng tên.':'Tiến độ chỉ lưu trên máy này. Đổi máy: xuất JSON ở máy cũ, rồi nhập JSON ở máy mới.'}</p>
  <div class="wrap">${btn(icon(24)+' Xuất JSON','backup()','primary')}${btn(icon(25)+' Nhập JSON',"document.getElementById('restore').click()")}</div>
  <input hidden type="file" accept=".json" id="restore" onchange="restoreFile(this.files[0])"></div></section>`
 }
@@ -790,7 +805,7 @@ async function restoreFile(f){
  if(s.freezeFrom!==undefined&&(!Number.isInteger(s.freezeFrom)||s.freezeFrom<1||s.freezeFrom>today()))throw Error()
  if(s.activity!==undefined&&(!s.activity||typeof s.activity!=='object'||Array.isArray(s.activity)||
    Object.entries(s.activity).some(([d,v])=>!/^\d+$/.test(d)||Number(d)<1||Number(d)>today()||![1,2].includes(v))))throw Error()
- if(![16,18,20].includes(s.size)||![1,.75].includes(s.speed)||!Number.isInteger(s.backup)||!s.days||Array.isArray(s.days)||typeof s.days!=='object')throw Error()
+ if(![16,18,20].includes(s.size)||![1,.75].includes(s.speed)||!Number.isInteger(s.backup)||(s.unlocked!==undefined&&(!Number.isInteger(s.unlocked)||s.unlocked<1||s.unlocked>total))||!s.days||Array.isArray(s.days)||typeof s.days!=='object')throw Error()
  let prev=0,n=0
  for(const [id,r] of Object.entries(s.days)){
  if(id!==String(++n)||n>total||prev===null||!r.steps||!r.parts||Array.isArray(r.parts)||Array.isArray(r.steps)||typeof r.steps!=='object'||typeof r.parts!=='object')throw Error()
@@ -801,7 +816,7 @@ async function restoreFile(f){
  if(r.score!==undefined&&(!r.score||Object.values(r.score).some(x=>!Array.isArray(x)||x.length!==2||!x.every(Number.isInteger)||x[0]<0||x[0]>x[1]||x[1]<1)))throw Error()
  // A finished day has a date. Days finished before the one-year plan had four parts.
  if(r.date){
- if(Object.keys(r.parts).length<4||!Number.isInteger(r.date)||r.date<=prev||r.date>today())throw Error()
+ if(Object.keys(r.parts).length<4||!Number.isInteger(r.date)||r.date<prev||r.date>today())throw Error()
  prev=r.date
  }else{if(Object.keys(r.parts).length>=needed)throw Error();prev=null}
  }

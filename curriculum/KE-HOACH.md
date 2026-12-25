@@ -26,6 +26,7 @@ Bài tự viết tăng dần: 2 câu ở tháng 1, 3–4 câu ở tháng 4, 100�
 
 - Ngày 1–5 của khối: bài mới. Ngày 6: ôn tuần, có một câu chuyện đọc hiểu và một chủ đề Từ điển hình (10–12 từ có tranh). Cả năm có 48 chủ đề, 499 từ.
 - Mỗi tháng 5 khối. Ngày 30: kiểm tra tháng.
+- Muốn nhanh hơn: xong bài hôm nay có thể học thêm ngay, tối đa 3 bài một ngày. Lịch ôn tính theo ngày học thật nên vài hôm sau phần ôn sẽ dài hơn.
 - Ngày 180: kiểm tra giữa năm (A2). Ngày 360: kiểm tra cuối năm (B1+).
 
 ## 4 chặng, 12 tháng

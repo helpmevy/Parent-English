@@ -220,7 +220,8 @@
     }
     const activity = {...remote.activity}
     for (const [d, level] of Object.entries(local.activity || {})) activity[d] = Math.max(activity[d] || 0, level)
-    return {...remote, ...local, days, activity}
+    const unlocked = Math.max(remote.unlocked || 0, local.unlocked || 0)
+    return {...remote, ...local, days, activity, ...unlocked && {unlocked}}
   }
 
   function connect(data) {
