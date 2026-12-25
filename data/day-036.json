@@ -1,301 +1,576 @@
 {
-  "day": 36,
-  "month": 2,
-  "type": "review",
-  "level": "A1+",
-  "title": "Ôn tập ngày 31-35",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d031-v01",
-      "en": "cereal",
-      "vi": "ngũ cốc",
-      "pron_vi": "xi-ri-ồ",
-      "emoji": "🥣"
-    },
-    {
-      "id": "d031-v02",
-      "en": "noodles",
-      "vi": "mì, phở, bún",
-      "pron_vi": "nu-đồz",
-      "emoji": "🍜"
-    },
-    {
-      "id": "d032-v01",
-      "en": "wash my face",
-      "vi": "rửa mặt",
-      "pron_vi": "guốs mai phây-x",
-      "emoji": "🧼"
-    },
-    {
-      "id": "d032-v02",
-      "en": "comb my hair",
-      "vi": "chải tóc",
-      "pron_vi": "côm mai he-ơ",
-      "emoji": "💇"
-    },
-    {
-      "id": "d033-v01",
-      "en": "breakfast",
-      "vi": "bữa sáng",
-      "pron_vi": "brếch-phờ-xừ",
-      "emoji": "🍳"
-    },
-    {
-      "id": "d033-v02",
-      "en": "lunch",
-      "vi": "bữa trưa",
-      "pron_vi": "lăn-ch",
-      "emoji": "🍱"
-    },
-    {
-      "id": "d034-v01",
-      "en": "bus",
-      "vi": "xe buýt",
-      "pron_vi": "bắs",
-      "emoji": "🚌"
-    },
-    {
-      "id": "d034-v02",
-      "en": "motorbike",
-      "vi": "xe máy",
-      "pron_vi": "mô-tơ-baik",
-      "emoji": "🛵"
-    },
-    {
-      "id": "d035-v01",
-      "en": "come home",
-      "vi": "về nhà",
-      "pron_vi": "căm hôm",
-      "emoji": "🏡"
-    },
-    {
-      "id": "d035-v02",
-      "en": "relax",
-      "vi": "thư giãn",
-      "pron_vi": "ri-láx",
-      "emoji": "🛋️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d031-p01",
-      "en": "What do you have for breakfast?",
-      "vi": "Bạn ăn gì vào bữa sáng?",
-      "reply_en": "I usually have noodles."
-    },
-    {
-      "id": "d032-p01",
-      "en": "I wash my face every morning.",
-      "vi": "Tôi rửa mặt mỗi sáng.",
-      "reply_en": "Me too."
-    },
-    {
-      "id": "d033-p01",
-      "en": "What time do you have lunch?",
-      "vi": "Mấy giờ bạn ăn trưa?",
-      "reply_en": "At twelve."
-    },
-    {
-      "id": "d034-p01",
-      "en": "How do you go to work?",
-      "vi": "Bạn đi làm bằng gì?",
-      "reply_en": "I go by motorbike."
-    },
-    {
-      "id": "d035-p01",
-      "en": "I come home at six.",
-      "vi": "Tôi về nhà lúc sáu giờ.",
-      "reply_en": "Me too."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 36,
+ "month": 2,
+ "type": "review",
+ "level": "A1",
+ "title": "Ôn tuần 1: Thói quen và thời gian rảnh",
+ "hero": "🙂",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: mặt mũi, tay chân.",
+ "vocab": [
+  {
+   "id": "e036-v01",
+   "en": "face",
+   "vi": "khuôn mặt",
+   "emoji": "🙂",
+   "ipa": "feɪs"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d032-v02",
-      "options": [
-        "bus",
-        "comb my hair",
-        "lunch"
-      ],
-      "answer": "comb my hair"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d035-v02",
-      "options": [
-        "wash my face",
-        "relax",
-        "bus"
-      ],
-      "answer": "relax"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d034-v01",
-      "options": [
-        "relax",
-        "bus",
-        "noodles"
-      ],
-      "answer": "bus"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d035-v01",
-      "options": [
-        "breakfast",
-        "bus",
-        "come home"
-      ],
-      "answer": "come home"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "relax",
-          "thư giãn"
-        ],
-        [
-          "motorbike",
-          "xe máy"
-        ],
-        [
-          "noodles",
-          "mì, phở, bún"
-        ],
-        [
-          "bus",
-          "xe buýt"
-        ],
-        [
-          "lunch",
-          "bữa trưa"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "rửa mặt",
-      "options": [
-        "breakfast",
-        "noodles",
-        "wash my face"
-      ],
-      "answer": "wash my face"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "thư giãn",
-      "options": [
-        "relax",
-        "motorbike",
-        "noodles"
-      ],
-      "answer": "relax"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn ăn gì vào bữa sáng?",
-      "words": [
-        "for",
-        "do",
-        "What",
-        "breakfast?",
-        "have",
-        "you"
-      ],
-      "answer": "What do you have for breakfast?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi rửa mặt mỗi sáng.",
-      "words": [
-        "I",
-        "every",
-        "my",
-        "wash",
-        "face",
-        "morning."
-      ],
-      "answer": "I wash my face every morning."
-    },
-    {
-      "type": "arrange",
-      "vi": "Mấy giờ bạn ăn trưa?",
-      "words": [
-        "have",
-        "time",
-        "lunch?",
-        "do",
-        "you",
-        "What"
-      ],
-      "answer": "What time do you have lunch?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn đi làm bằng gì?",
-      "words": [
-        "you",
-        "How",
-        "to",
-        "work?",
-        "do",
-        "go"
-      ],
-      "answer": "How do you go to work?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi về nhà lúc sáu giờ.",
-      "words": [
-        "home",
-        "I",
-        "at",
-        "come",
-        "six."
-      ],
-      "answer": "I come home at six."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What do ____ have for breakfast?",
-      "options": [
-        "you",
-        "bus",
-        "lunch"
-      ],
-      "answer": "you"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I wash my ____ every morning.",
-      "options": [
-        "face",
-        "noodles",
-        "bus"
-      ],
-      "answer": "face"
-    }
-  ],
-  "review_from": [
-    31,
-    32,
-    33,
-    34,
-    35
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Bữa sáng của tôi; Vệ sinh, tắm rửa, thay đồ; Các bữa ăn trong ngày; Đi làm, đi học, phương tiện; Buổi tối, đi ngủ",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 36/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Bữa sáng của tôi; Vệ sinh, tắm rửa, thay đồ; Các bữa ăn trong ngày; Đi làm, đi học, phương tiện; Buổi tối, đi ngủ. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What do you have for breakfast?; I wash my face every morning.; What time do you have lunch?; How do you go to work?; I come home at six.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Bữa sáng của tôi, Vệ sinh, tắm rửa, thay đồ, Các bữa ăn trong ngày, Đi làm, đi học, phương tiện, Buổi tối, đi ngủ\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e036-v02",
+   "en": "ear",
+   "vi": "cái tai",
+   "emoji": "👂",
+   "ipa": "ɪr"
+  },
+  {
+   "id": "e036-v03",
+   "en": "nose",
+   "vi": "cái mũi",
+   "emoji": "👃",
+   "ipa": "noʊz"
+  },
+  {
+   "id": "e036-v04",
+   "en": "mouth",
+   "vi": "cái miệng",
+   "emoji": "👄",
+   "ipa": "maʊθ"
+  },
+  {
+   "id": "e036-v05",
+   "en": "tongue",
+   "vi": "cái lưỡi",
+   "emoji": "👅",
+   "ipa": "tʌŋ"
+  },
+  {
+   "id": "e036-v06",
+   "en": "hand",
+   "vi": "bàn tay",
+   "emoji": "✋",
+   "ipa": "hænd"
+  },
+  {
+   "id": "e036-v07",
+   "en": "finger",
+   "vi": "ngón tay",
+   "emoji": "☝️",
+   "ipa": "ˈfɪŋɡər"
+  },
+  {
+   "id": "e036-v08",
+   "en": "arm",
+   "vi": "cánh tay",
+   "emoji": "💪",
+   "ipa": "ɑːrm"
+  },
+  {
+   "id": "e036-v09",
+   "en": "leg",
+   "vi": "cẳng chân",
+   "emoji": "🦵",
+   "ipa": "lɛɡ"
+  },
+  {
+   "id": "e036-v10",
+   "en": "foot",
+   "vi": "bàn chân",
+   "emoji": "🦶",
+   "ipa": "fʊt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e033-p03",
+   "en": "She enjoys walking in the evening.",
+   "vi": "Cô ấy thích đi bộ buổi tối.",
+   "reply_en": "That's relaxing."
+  },
+  {
+   "id": "e031-p01",
+   "en": "I always get up early.",
+   "vi": "Tôi luôn dậy sớm.",
+   "reply_en": "That's a good habit."
+  },
+  {
+   "id": "e035-p03",
+   "en": "On Sunday morning, I sleep in.",
+   "vi": "Sáng Chủ nhật tôi ngủ nướng.",
+   "reply_en": "Lucky you!"
+  },
+  {
+   "id": "e032-p04",
+   "en": "We travel once a year.",
+   "vi": "Mỗi năm chúng tôi đi du lịch một lần.",
+   "reply_en": "Where do you go?"
+  },
+  {
+   "id": "e032-p01",
+   "en": "How often do you visit your parents?",
+   "vi": "Bao lâu bạn thăm bố mẹ một lần?",
+   "reply_en": "About twice a month."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Trạng từ tần suất • How often • like, love, enjoy + V-ing • me, him, her, us, them • Kể trình tự",
+  "examples": [
+   "I usually walk.",
+   "once a week",
+   "I like cooking.",
+   "I love him.",
+   "First I clean the house."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e036-v06",
+   "say": "hand",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "✋",
+    "🦶",
+    "🙂",
+    "👂"
+   ],
+   "answer": "✋",
+   "show": "hand: bàn tay"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e036-v10",
+   "say": "foot",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "👃",
+    "🦶",
+    "👅",
+    "☝️"
+   ],
+   "answer": "🦶",
+   "show": "foot: bàn chân"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e036-v02",
+   "say": "ear",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "👂",
+    "🦶",
+    "👅",
+    "✋"
+   ],
+   "answer": "👂",
+   "show": "ear: cái tai"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cái lưỡi",
+   "options": [
+    "nose",
+    "finger",
+    "tongue"
+   ],
+   "answer": "tongue"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "ear",
+     "cái tai"
+    ],
+    [
+     "nose",
+     "cái mũi"
+    ],
+    [
+     "hand",
+     "bàn tay"
+    ],
+    [
+     "leg",
+     "cẳng chân"
+    ],
+    [
+     "arm",
+     "cánh tay"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e031-v05",
+   "say": "never",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "không bao giờ",
+    "khiêu vũ",
+    "luôn luôn"
+   ],
+   "answer": "không bao giờ",
+   "show": "never: không bao giờ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e033-v07",
+   "say": "shopping",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sớm",
+    "đi mua sắm",
+    "khiêu vũ"
+   ],
+   "answer": "đi mua sắm",
+   "show": "shopping: đi mua sắm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e031-v03",
+   "say": "often",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "go out",
+    "before",
+    "often"
+   ],
+   "answer": "often",
+   "show": "often: hay"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "early",
+     "sớm"
+    ],
+    [
+     "shopping",
+     "đi mua sắm"
+    ],
+    [
+     "dancing",
+     "khiêu vũ"
+    ],
+    [
+     "often",
+     "hay"
+    ],
+    [
+     "enjoy",
+     "tận hưởng, thích"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tận hưởng, thích",
+   "options": [
+    "go to the park",
+    "often",
+    "enjoy"
+   ],
+   "answer": "enjoy"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trước khi",
+   "options": [
+    "go to the park",
+    "before",
+    "rest"
+   ],
+   "answer": "before"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He ___ his friends every weekend.",
+   "options": [
+    "meeting",
+    "meets",
+    "meet"
+   ],
+   "answer": "meets",
+   "show": "He meets his friends every weekend."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We are hungry. Can you cook for ___?",
+   "options": [
+    "our",
+    "we",
+    "us"
+   ],
+   "answer": "us",
+   "show": "We are hungry. Can you cook for us?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She enjoys ___ in the sea.",
+   "options": [
+    "swimming",
+    "swim",
+    "swims"
+   ],
+   "answer": "swimming",
+   "show": "She enjoys swimming in the sea."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I brush my teeth ___ a day.",
+   "options": [
+    "twice",
+    "second",
+    "two"
+   ],
+   "answer": "twice",
+   "show": "I brush my teeth twice a day."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I love ___.",
+   "options": [
+    "dancing",
+    "dance",
+    "to dancing"
+   ],
+   "answer": "dancing",
+   "show": "I love dancing."
+  },
+  {
+   "type": "arrange",
+   "vi": "Sáng Chủ nhật tôi ngủ nướng.",
+   "words": [
+    "On",
+    "morning",
+    "I",
+    "sleep",
+    "Sunday",
+    "in"
+   ],
+   "answer": "On Sunday morning I sleep in",
+   "show": "On Sunday morning, I sleep in."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bao lâu bạn thăm bố mẹ một lần?",
+   "words": [
+    "how",
+    "visit",
+    "parents",
+    "your",
+    "do",
+    "you",
+    "often"
+   ],
+   "answer": "how often do you visit your parents",
+   "show": "How often do you visit your parents?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi luôn dậy sớm.",
+   "words": [
+    "early",
+    "get",
+    "always",
+    "I",
+    "up"
+   ],
+   "answer": "I always get up early",
+   "show": "I always get up early."
+  },
+  {
+   "type": "type",
+   "audio_id": "e035-p03",
+   "say": "On Sunday morning, I sleep in.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "On Sunday morning, I sleep in."
+  }
+ ],
+ "review_from": [
+  31,
+  32,
+  33,
+  34,
+  35
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e033-d01",
+     "who": "A",
+     "en": "What do you do in your free time?",
+     "vi": "Lúc rảnh chị làm gì?"
+    },
+    {
+     "id": "e033-d02",
+     "who": "B",
+     "en": "I love gardening. I have many flowers.",
+     "vi": "Tôi mê làm vườn. Tôi trồng nhiều hoa."
+    },
+    {
+     "id": "e033-d03",
+     "who": "A",
+     "en": "That's nice. Do you like swimming?",
+     "vi": "Hay quá. Chị có thích bơi không?"
+    },
+    {
+     "id": "e033-d04",
+     "who": "B",
+     "en": "No, I don't. But I enjoy walking.",
+     "vi": "Không. Nhưng tôi thích đi bộ."
+    },
+    {
+     "id": "e033-d05",
+     "who": "A",
+     "en": "My husband likes fishing on Sundays.",
+     "vi": "Chồng tôi thích đi câu vào Chủ nhật."
+    },
+    {
+     "id": "e033-d06",
+     "who": "B",
+     "en": "Does he catch many fish?",
+     "vi": "Anh ấy có câu được nhiều không?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Người phụ nữ mê gì?",
+     "options": [
+      "làm vườn",
+      "câu cá",
+      "bơi lội"
+     ],
+     "answer": "làm vườn"
+    },
+    {
+     "q": "Ai thích câu cá?",
+     "options": [
+      "hàng xóm",
+      "người phụ nữ",
+      "chồng người hỏi"
+     ],
+     "answer": "chồng người hỏi"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r036",
+   "text": "Mr. Phong is a taxi driver. He usually starts work at six. He drives all day, so he sometimes eats in his car. How often does he see his family? Every evening. He always calls his wife before he goes home: \"Do you need anything from the market?\" On Sundays he never works. He likes fishing with his son. His son doesn't like fishing very much, but he likes being with his father.",
+   "vi": "Anh Phong lái taxi. Anh thường làm từ 6 giờ. Anh lái cả ngày nên đôi khi ăn trong xe. Bao lâu anh gặp gia đình? Tối nào cũng gặp. Trước khi về anh luôn gọi vợ: \"Em cần mua gì ở chợ không?\" Chủ nhật anh không bao giờ làm. Anh thích đi câu với con trai. Cậu bé không thích câu cá lắm, nhưng thích ở bên bố.",
+   "questions": [
+    {
+     "q": "Anh Phong làm nghề gì?",
+     "options": [
+      "đầu bếp",
+      "bán cá",
+      "lái taxi"
+     ],
+     "answer": "lái taxi"
+    },
+    {
+     "q": "Trước khi về nhà anh luôn làm gì?",
+     "options": [
+      "gọi cho vợ",
+      "đi chợ",
+      "ăn tối"
+     ],
+     "answer": "gọi cho vợ"
+    },
+    {
+     "q": "Vì sao con trai đi câu cùng?",
+     "options": [
+      "vì không có bạn",
+      "vì thích ở bên bố",
+      "vì mê câu cá"
+     ],
+     "answer": "vì thích ở bên bố"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cuối tuần bạn làm gì?",
+    "answers": [
+     "What do you do on weekends?",
+     "What do you do on the weekend?"
+    ]
+   },
+   {
+    "vi": "Tôi nhớ họ.",
+    "answers": [
+     "I miss them."
+    ]
+   },
+   {
+    "vi": "Lúc rảnh bạn thích làm gì?",
+    "answers": [
+     "What do you like doing in your free time?",
+     "What do you like to do in your free time?"
+    ]
+   },
+   {
+    "vi": "Tôi tập thể dục hai lần một tuần.",
+    "answers": [
+     "I exercise twice a week.",
+     "I do exercise twice a week."
+    ]
+   },
+   {
+    "audio_id": "e033-d02",
+    "answers": [
+     "I love gardening. I have many flowers."
+    ]
+   },
+   {
+    "audio_id": "e033-d05",
+    "answers": [
+     "My husband likes fishing on Sundays."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Luôn luôn hay thỉnh thoảng?, Bao lâu một lần?, Thích làm gì: like + V-ing, Đại từ tân ngữ: me, him, her, us, them, Cuối tuần của tôi",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Mặt mũi, tay chân",
+ "pron": {
+  "title": "Đuôi -s của động từ",
+  "explain": "He works đọc /s/, she lives đọc /z/, he watches thêm âm /ɪz/. Đừng nuốt đuôi này, người nghe sẽ tưởng sai ngữ pháp.",
+  "words": [
+   {
+    "id": "w06-01",
+    "en": "works",
+    "ipa": "wɜːrks"
+   },
+   {
+    "id": "w06-02",
+    "en": "lives",
+    "ipa": "lɪvz"
+   },
+   {
+    "id": "w06-03",
+    "en": "watches",
+    "ipa": "ˈwɑːtʃɪz"
+   },
+   {
+    "id": "w06-04",
+    "en": "goes",
+    "ipa": "ɡoʊz"
+   },
+   {
+    "id": "w06-05",
+    "en": "likes",
+    "ipa": "laɪks"
+   },
+   {
+    "id": "w06-06",
+    "en": "washes",
+    "ipa": "ˈwɑːʃɪz"
+   }
+  ]
+ }
 }

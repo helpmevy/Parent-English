@@ -1,284 +1,448 @@
 {
-  "day": 3,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Khi không hiểu: xin nhắc lại",
-  "hero": "🙉",
-  "goal": "Cuối ngày bạn có thể: Xin nhắc lại, xin nói chậm, hỏi nghĩa của từ.",
-  "vocab": [
-    {
-      "id": "d003-v01",
-      "en": "Sorry?",
-      "vi": "Xin lỗi, bạn nói gì?",
-      "pron_vi": "xo-ri",
-      "emoji": "🙉"
-    },
-    {
-      "id": "d003-v02",
-      "en": "again",
-      "vi": "lại, lần nữa",
-      "pron_vi": "ơ-ghen",
-      "emoji": "🔁"
-    },
-    {
-      "id": "d003-v03",
-      "en": "slowly",
-      "vi": "chậm",
-      "pron_vi": "xlâu-li",
-      "emoji": "🐢"
-    },
-    {
-      "id": "d003-v04",
-      "en": "please",
-      "vi": "làm ơn",
-      "pron_vi": "pliz",
-      "emoji": "🙏"
-    },
-    {
-      "id": "d003-v05",
-      "en": "understand",
-      "vi": "hiểu",
-      "pron_vi": "ăn-đơ-xtén",
-      "emoji": "💡"
-    },
-    {
-      "id": "d003-v06",
-      "en": "mean",
-      "vi": "có nghĩa là",
-      "pron_vi": "min",
-      "emoji": "❓"
-    },
-    {
-      "id": "d003-v07",
-      "en": "repeat",
-      "vi": "nhắc lại",
-      "pron_vi": "ri-pít",
-      "emoji": "🔂"
-    },
-    {
-      "id": "d003-v08",
-      "en": "word",
-      "vi": "từ",
-      "pron_vi": "guớt",
-      "emoji": "🔤"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d003-p01",
-      "en": "Could you say that again, please?",
-      "vi": "Bạn nói lại được không?",
-      "reply_en": "Sure. Hello!"
-    },
-    {
-      "id": "d003-p02",
-      "en": "Can you speak slowly, please?",
-      "vi": "Bạn nói chậm được không?",
-      "reply_en": "Of course."
-    },
-    {
-      "id": "d003-p03",
-      "en": "I don't understand.",
-      "vi": "Tôi không hiểu.",
-      "reply_en": "No problem. Let me say it again."
-    },
-    {
-      "id": "d003-p04",
-      "en": "What does this word mean?",
-      "vi": "Từ này nghĩa là gì?",
-      "reply_en": "It means hello."
-    },
-    {
-      "id": "d003-p05",
-      "en": "How do you say this in English?",
-      "vi": "Cái này nói tiếng Anh thế nào?",
-      "reply_en": "You say table."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Can you...? / Could you...?",
-    "explain_vi": "Can you + động từ = Bạn có thể... không? Could you lịch sự hơn. Thêm please ở cuối cho nhẹ nhàng.",
-    "examples": [
-      "Can you help me, please?",
-      "Could you repeat that, please?"
-    ]
+ "day": 3,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Khi không hiểu: xin nhắc lại",
+ "hero": "🙉",
+ "goal": "Cuối ngày bạn có thể: Xin nhắc lại, xin nói chậm, hỏi nghĩa của từ.",
+ "vocab": [
+  {
+   "id": "d003-v01",
+   "en": "Sorry?",
+   "vi": "Xin lỗi, bạn nói gì?",
+   "pron_vi": "xo-ri",
+   "emoji": "🙉",
+   "ipa": "ˈsɑːri"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d003-v01",
-      "options": [
-        "word",
-        "Sorry?",
-        "mean"
-      ],
-      "answer": "Sorry?"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d003-v02",
-      "options": [
-        "slowly",
-        "Sorry?",
-        "again"
-      ],
-      "answer": "again"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d003-v07",
-      "options": [
-        "repeat",
-        "slowly",
-        "Sorry?"
-      ],
-      "answer": "repeat"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d003-v04",
-      "options": [
-        "slowly",
-        "please",
-        "word"
-      ],
-      "answer": "please"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "again",
-          "lại, lần nữa"
-        ],
-        [
-          "Sorry?",
-          "Xin lỗi, bạn nói gì?"
-        ],
-        [
-          "word",
-          "từ"
-        ],
-        [
-          "understand",
-          "hiểu"
-        ],
-        [
-          "mean",
-          "có nghĩa là"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "Xin lỗi, bạn nói gì?",
-      "options": [
-        "Sorry?",
-        "please",
-        "word"
-      ],
-      "answer": "Sorry?"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "hiểu",
-      "options": [
-        "mean",
-        "understand",
-        "again"
-      ],
-      "answer": "understand"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn nói lại được không?",
-      "words": [
-        "say",
-        "Could",
-        "please?",
-        "again,",
-        "you",
-        "that"
-      ],
-      "answer": "Could you say that again, please?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn nói chậm được không?",
-      "words": [
-        "slowly,",
-        "Can",
-        "speak",
-        "you",
-        "please?"
-      ],
-      "answer": "Can you speak slowly, please?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi không hiểu.",
-      "words": [
-        "don't",
-        "understand.",
-        "I"
-      ],
-      "answer": "I don't understand."
-    },
-    {
-      "type": "arrange",
-      "vi": "Từ này nghĩa là gì?",
-      "words": [
-        "does",
-        "What",
-        "this",
-        "mean?",
-        "word"
-      ],
-      "answer": "What does this word mean?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cái này nói tiếng Anh thế nào?",
-      "words": [
-        "you",
-        "do",
-        "English?",
-        "this",
-        "in",
-        "How",
-        "say"
-      ],
-      "answer": "How do you say this in English?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Could you ____ that again, please?",
-      "options": [
-        "say",
-        "slowly",
-        "repeat"
-      ],
-      "answer": "say"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Can you speak ____, please?",
-      "options": [
-        "mean",
-        "slowly",
-        "again"
-      ],
-      "answer": "slowly"
-    }
-  ],
-  "review_from": [
-    1,
-    2
-  ],
-  "speaking": {
-    "scenario_vi": "Cô giáo cố tình nói hơi nhanh để học viên luyện xin nhắc lại, xin nói chậm, hỏi nghĩa của từ",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 3/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Xin nhắc lại, xin nói chậm, hỏi nghĩa của từ.\nTÌNH HUỐNG: Cô giáo cố tình nói hơi nhanh để học viên luyện xin nhắc lại, xin nói chậm, hỏi nghĩa của từ. Bạn đóng vai giáo viên; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Could you say that again, please?; Can you speak slowly, please?; I don't understand.; What does this word mean?; How do you say this in English?; Sorry?; again; slowly; please\nCỤM CŨ CẦN GÀI LẠI: What's your name?; My name is ...\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "d003-v02",
+   "en": "again",
+   "vi": "lại, lần nữa",
+   "pron_vi": "ơ-ghen",
+   "emoji": "🔁",
+   "ipa": "əˈɡɛn"
+  },
+  {
+   "id": "d003-v03",
+   "en": "slowly",
+   "vi": "chậm",
+   "pron_vi": "xlâu-li",
+   "emoji": "🐢",
+   "ipa": "ˈsloʊli"
+  },
+  {
+   "id": "d003-v04",
+   "en": "please",
+   "vi": "làm ơn",
+   "pron_vi": "pliz",
+   "emoji": "🙏",
+   "ipa": "pliːz"
+  },
+  {
+   "id": "d003-v05",
+   "en": "understand",
+   "vi": "hiểu",
+   "pron_vi": "ăn-đơ-xtén",
+   "emoji": "💡",
+   "ipa": "ˌʌndərˈstænd"
+  },
+  {
+   "id": "d003-v06",
+   "en": "mean",
+   "vi": "có nghĩa là",
+   "pron_vi": "min",
+   "emoji": "❓",
+   "ipa": "miːn"
+  },
+  {
+   "id": "d003-v07",
+   "en": "repeat",
+   "vi": "nhắc lại",
+   "pron_vi": "ri-pít",
+   "emoji": "🔂",
+   "ipa": "rɪˈpiːt"
+  },
+  {
+   "id": "d003-v08",
+   "en": "word",
+   "vi": "từ",
+   "pron_vi": "guớt",
+   "emoji": "🔤",
+   "ipa": "wɜːrd"
   }
+ ],
+ "patterns": [
+  {
+   "id": "d003-p01",
+   "en": "Could you say that again, please?",
+   "vi": "Bạn nói lại được không?",
+   "reply_en": "Sure. Hello!"
+  },
+  {
+   "id": "d003-p02",
+   "en": "Can you speak slowly, please?",
+   "vi": "Bạn nói chậm được không?",
+   "reply_en": "Of course."
+  },
+  {
+   "id": "d003-p03",
+   "en": "I don't understand.",
+   "vi": "Tôi không hiểu.",
+   "reply_en": "No problem. Let me say it again."
+  },
+  {
+   "id": "d003-p04",
+   "en": "What does this word mean?",
+   "vi": "Từ này nghĩa là gì?",
+   "reply_en": "It means hello."
+  },
+  {
+   "id": "d003-p05",
+   "en": "How do you say this in English?",
+   "vi": "Cái này nói tiếng Anh thế nào?",
+   "reply_en": "You say table."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Can you...? / Could you...?",
+  "explain_vi": "Can you + động từ = Bạn có thể... không? Could you lịch sự hơn. Thêm please ở cuối cho nhẹ nhàng.",
+  "examples": [
+   "Can you help me, please?",
+   "Could you repeat that, please?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "d003-v01",
+   "options": [
+    "word",
+    "Sorry?",
+    "mean"
+   ],
+   "answer": "Sorry?"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "d003-v02",
+   "options": [
+    "slowly",
+    "Sorry?",
+    "again"
+   ],
+   "answer": "again"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "d003-v07",
+   "options": [
+    "repeat",
+    "slowly",
+    "Sorry?"
+   ],
+   "answer": "repeat"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "d003-v04",
+   "options": [
+    "slowly",
+    "please",
+    "word"
+   ],
+   "answer": "please"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "again",
+     "lại, lần nữa"
+    ],
+    [
+     "Sorry?",
+     "Xin lỗi, bạn nói gì?"
+    ],
+    [
+     "word",
+     "từ"
+    ],
+    [
+     "understand",
+     "hiểu"
+    ],
+    [
+     "mean",
+     "có nghĩa là"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "Xin lỗi, bạn nói gì?",
+   "options": [
+    "Sorry?",
+    "please",
+    "word"
+   ],
+   "answer": "Sorry?"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hiểu",
+   "options": [
+    "mean",
+    "understand",
+    "again"
+   ],
+   "answer": "understand"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn nói lại được không?",
+   "words": [
+    "say",
+    "Could",
+    "please?",
+    "again,",
+    "you",
+    "that"
+   ],
+   "answer": "Could you say that again, please?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn nói chậm được không?",
+   "words": [
+    "slowly,",
+    "Can",
+    "speak",
+    "you",
+    "please?"
+   ],
+   "answer": "Can you speak slowly, please?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi không hiểu.",
+   "words": [
+    "don't",
+    "understand.",
+    "I"
+   ],
+   "answer": "I don't understand."
+  },
+  {
+   "type": "arrange",
+   "vi": "Từ này nghĩa là gì?",
+   "words": [
+    "does",
+    "What",
+    "this",
+    "mean?",
+    "word"
+   ],
+   "answer": "What does this word mean?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Cái này nói tiếng Anh thế nào?",
+   "words": [
+    "you",
+    "do",
+    "English?",
+    "this",
+    "in",
+    "How",
+    "say"
+   ],
+   "answer": "How do you say this in English?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could you ____ that again, please?",
+   "options": [
+    "say",
+    "slowly",
+    "repeat"
+   ],
+   "answer": "say"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can you speak ____, please?",
+   "options": [
+    "mean",
+    "slowly",
+    "again"
+   ],
+   "answer": "slowly"
+  }
+ ],
+ "review_from": [
+  1,
+  2
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e003-d01",
+     "who": "A",
+     "en": "Please open your book.",
+     "vi": "Mời em mở sách ra."
+    },
+    {
+     "id": "e003-d02",
+     "who": "B",
+     "en": "Sorry? Could you say that again, please?",
+     "vi": "Dạ? Cô nói lại được không ạ?"
+    },
+    {
+     "id": "e003-d03",
+     "who": "A",
+     "en": "Sure. Open your book, please.",
+     "vi": "Được chứ. Em mở sách ra nhé."
+    },
+    {
+     "id": "e003-d04",
+     "who": "B",
+     "en": "Can you speak slowly, please?",
+     "vi": "Cô nói chậm được không ạ?"
+    },
+    {
+     "id": "e003-d05",
+     "who": "A",
+     "en": "Of course. What word don't you understand?",
+     "vi": "Được. Em không hiểu từ nào?"
+    },
+    {
+     "id": "e003-d06",
+     "who": "B",
+     "en": "What does \"book\" mean?",
+     "vi": "\"Book\" nghĩa là gì ạ?"
+    },
+    {
+     "id": "e003-d07",
+     "who": "A",
+     "en": "It means \"sách\".",
+     "vi": "Nghĩa là \"sách\"."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người học nhờ làm gì đầu tiên?",
+     "options": [
+      "nói lại",
+      "dịch cả câu",
+      "viết ra"
+     ],
+     "answer": "nói lại"
+    },
+    {
+     "q": "Người học không hiểu từ nào?",
+     "options": [
+      "please",
+      "open",
+      "book"
+     ],
+     "answer": "book"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r003",
+   "text": "Anna is a new student. She does not understand the teacher. She says, \"Sorry? Can you speak slowly, please?\" The teacher says, \"Of course.\" Now Anna understands. She says, \"Thank you!\"",
+   "vi": "Anna là học viên mới. Cô ấy không hiểu giáo viên. Cô nói: \"Xin lỗi? Thầy nói chậm được không ạ?\" Giáo viên nói: \"Được chứ.\" Giờ Anna đã hiểu. Cô nói: \"Cảm ơn thầy!\"",
+   "questions": [
+    {
+     "q": "Anna không hiểu ai?",
+     "options": [
+      "giáo viên",
+      "mẹ",
+      "bạn học"
+     ],
+     "answer": "giáo viên"
+    },
+    {
+     "q": "Cuối cùng Anna thế nào?",
+     "options": [
+      "đi về",
+      "hiểu được",
+      "vẫn không hiểu"
+     ],
+     "answer": "hiểu được"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi không hiểu.",
+    "answers": [
+     "I do not understand."
+    ]
+   },
+   {
+    "vi": "Bạn nói chậm lại được không?",
+    "answers": [
+     "Can you speak slowly, please?",
+     "Could you speak slowly, please?"
+    ]
+   },
+   {
+    "audio_id": "e003-d06",
+    "answers": [
+     "What does \"book\" mean?"
+    ]
+   },
+   {
+    "audio_id": "e003-d03",
+    "answers": [
+     "Sure. Open your book, please."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Trong lớp học, cô giáo nói hơi nhanh, tôi xin nhắc lại và hỏi nghĩa",
+  "role": "một cô giáo tiếng Anh"
+ },
+ "pron": {
+  "title": "Đừng nuốt âm cuối",
+  "explain": "Người Việt hay bỏ âm cuối. Đọc đủ /t/, /d/, /k/, /s/ ở cuối từ: nhẹ nhưng phải có.",
+  "words": [
+   {
+    "id": "w01-01",
+    "en": "nice",
+    "ipa": "naɪs"
+   },
+   {
+    "id": "w01-02",
+    "en": "meet",
+    "ipa": "miːt"
+   },
+   {
+    "id": "w01-03",
+    "en": "good",
+    "ipa": "ɡʊd"
+   },
+   {
+    "id": "w01-04",
+    "en": "eight",
+    "ipa": "eɪt"
+   },
+   {
+    "id": "w01-05",
+    "en": "what",
+    "ipa": "wʌt"
+   },
+   {
+    "id": "w01-06",
+    "en": "thank",
+    "ipa": "θæŋk"
+   }
+  ]
+ }
 }

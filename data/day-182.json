@@ -1,0 +1,473 @@
+{
+ "day": 182,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Làm suốt từ nãy: have been doing",
+ "hero": "🔄",
+ "goal": "Nói việc kéo dài liên tục đến hiện tại và dấu vết của nó.",
+ "vocab": [
+  {
+   "id": "e182-v01",
+   "en": "all morning",
+   "vi": "suốt buổi sáng",
+   "emoji": "🌅",
+   "ipa": "ɔːl ˈmɔːrnɪŋ"
+  },
+  {
+   "id": "e182-v02",
+   "en": "paint",
+   "vi": "quét sơn",
+   "emoji": "🎨",
+   "ipa": "peɪnt"
+  },
+  {
+   "id": "e182-v03",
+   "en": "dig",
+   "vi": "đào đất",
+   "emoji": "⛏️",
+   "ipa": "dɪɡ"
+  },
+  {
+   "id": "e182-v04",
+   "en": "repair",
+   "vi": "sửa chữa",
+   "emoji": "🔧",
+   "ipa": "rɪˈpɛr"
+  },
+  {
+   "id": "e182-v05",
+   "en": "sweat",
+   "vi": "đổ mồ hôi",
+   "emoji": "😓",
+   "ipa": "swɛt"
+  },
+  {
+   "id": "e182-v06",
+   "en": "covered in",
+   "vi": "bị dính đầy",
+   "emoji": "🫧",
+   "ipa": "ˈkʌvərd ɪn"
+  },
+  {
+   "id": "e182-v07",
+   "en": "non-stop",
+   "vi": "liền một mạch",
+   "emoji": "♾️",
+   "ipa": "nɑːn stɑːp"
+  },
+  {
+   "id": "e182-v08",
+   "en": "train for",
+   "vi": "tập luyện cho",
+   "emoji": "🏃",
+   "ipa": "treɪn fɔːr"
+  },
+  {
+   "id": "e182-v09",
+   "en": "marathon",
+   "vi": "giải chạy đường dài",
+   "emoji": "🏅",
+   "ipa": "ˈmærəˌθɑːn"
+  },
+  {
+   "id": "e182-v10",
+   "en": "out of breath",
+   "vi": "thở không ra hơi",
+   "emoji": "😮‍💨",
+   "ipa": "aʊt ʌv brɛθ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e182-p01",
+   "en": "I've been painting all morning.",
+   "vi": "Tôi quét sơn suốt buổi sáng.",
+   "reply_en": "You've got paint on your nose!"
+  },
+  {
+   "id": "e182-p02",
+   "en": "She's been working non-stop.",
+   "vi": "Cô ấy làm liền một mạch.",
+   "reply_en": "She needs a break."
+  },
+  {
+   "id": "e182-p03",
+   "en": "Have you been crying?",
+   "vi": "Bạn vừa khóc đấy à?",
+   "reply_en": "No, I've been cutting onions."
+  },
+  {
+   "id": "e182-p04",
+   "en": "It's been raining since lunchtime.",
+   "vi": "Trời mưa từ trưa đến giờ.",
+   "reply_en": "The streets will flood."
+  }
+ ],
+ "grammar_tip": {
+  "title": "have been + V-ing",
+  "explain_vi": "Nhấn vào hoạt động kéo dài đến bây giờ, thường còn thấy dấu vết. Muốn nói kết quả hay số lượng thì dùng have + phân từ: I've painted two walls.",
+  "examples": [
+   "I've been waiting for ages.",
+   "He's been running."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e182-v04",
+   "say": "repair",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đào đất",
+    "thở không ra hơi",
+    "sửa chữa"
+   ],
+   "answer": "sửa chữa",
+   "show": "repair: sửa chữa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e182-v01",
+   "say": "all morning",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "suốt buổi sáng",
+    "đào đất",
+    "thở không ra hơi"
+   ],
+   "answer": "suốt buổi sáng",
+   "show": "all morning: suốt buổi sáng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e182-v02",
+   "say": "paint",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sweat",
+    "all morning",
+    "paint"
+   ],
+   "answer": "paint",
+   "show": "paint: quét sơn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e182-v03",
+   "say": "dig",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "paint",
+    "dig",
+    "all morning"
+   ],
+   "answer": "dig",
+   "show": "dig: đào đất"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "paint",
+     "quét sơn"
+    ],
+    [
+     "sweat",
+     "đổ mồ hôi"
+    ],
+    [
+     "dig",
+     "đào đất"
+    ],
+    [
+     "repair",
+     "sửa chữa"
+    ],
+    [
+     "out of breath",
+     "thở không ra hơi"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đổ mồ hôi",
+   "options": [
+    "sweat",
+    "paint",
+    "out of breath"
+   ],
+   "answer": "sweat"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bị dính đầy",
+   "options": [
+    "train for",
+    "paint",
+    "covered in"
+   ],
+   "answer": "covered in"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've ___ three letters, so they're ready to mail.",
+   "options": [
+    "written",
+    "writing",
+    "been writing"
+   ],
+   "answer": "written",
+   "show": "I've written three letters, so they're ready to mail."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've been ___ this fence since eight.",
+   "options": [
+    "repairing",
+    "repair",
+    "repaired"
+   ],
+   "answer": "repairing",
+   "show": "I've been repairing this fence since eight."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ been studying all night.",
+   "options": [
+    "have",
+    "has",
+    "is"
+   ],
+   "answer": "has",
+   "show": "She has been studying all night."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You're out of breath. Have you been ___?",
+   "options": [
+    "ran",
+    "run",
+    "running"
+   ],
+   "answer": "running",
+   "show": "You're out of breath. Have you been running?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Trời mưa từ trưa đến giờ.",
+   "words": [
+    "been",
+    "it's",
+    "since",
+    "raining",
+    "lunchtime"
+   ],
+   "answer": "it's been raining since lunchtime",
+   "show": "It's been raining since lunchtime."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn vừa khóc đấy à?",
+   "words": [
+    "been",
+    "crying",
+    "you",
+    "Have"
+   ],
+   "answer": "Have you been crying",
+   "show": "Have you been crying?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e182-p02",
+   "say": "She's been working non-stop.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She's been working non-stop."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e182-d01",
+     "who": "A",
+     "en": "You look exhausted. What have you been doing?",
+     "vi": ""
+    },
+    {
+     "id": "e182-d02",
+     "who": "B",
+     "en": "I've been helping my brother move.",
+     "vi": ""
+    },
+    {
+     "id": "e182-d03",
+     "who": "A",
+     "en": "All day?",
+     "vi": ""
+    },
+    {
+     "id": "e182-d04",
+     "who": "B",
+     "en": "Since six this morning. We've been carrying boxes up four floors.",
+     "vi": ""
+    },
+    {
+     "id": "e182-d05",
+     "who": "A",
+     "en": "Four floors! Isn't there an elevator?",
+     "vi": ""
+    },
+    {
+     "id": "e182-d06",
+     "who": "B",
+     "en": "It's been broken since last week.",
+     "vi": ""
+    },
+    {
+     "id": "e182-d07",
+     "who": "A",
+     "en": "Have you had anything to eat?",
+     "vi": ""
+    },
+    {
+     "id": "e182-d08",
+     "who": "B",
+     "en": "Just a banana. I've been dreaming about noodles for an hour.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What has the speaker been doing?",
+     "options": [
+      "Painting a house",
+      "Helping a brother move",
+      "Running a race"
+     ],
+     "answer": "Helping a brother move"
+    },
+    {
+     "q": "Why did they use the stairs?",
+     "options": [
+      "For exercise",
+      "The stairs were quicker",
+      "The elevator was broken"
+     ],
+     "answer": "The elevator was broken"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r182",
+   "text": "My neighbor Mr. Hoang has been building a boat in his yard for three years. He lives forty kilometers from the sea. Every evening we hear him sawing and hammering. His wife has been asking him where he plans to sail it. He has been ignoring the question. Yesterday he finally explained: he isn't planning to sail it anywhere. He has always wanted to build one, that's all. Now she brings him tea while he works. The boat is blue and white, and it has a tiny kitchen inside. Last Sunday he invited all the neighbors to a party on it. We climbed up a ladder, sat in the sun, and ate grilled fish. There was no water anywhere. But when the wind moved the trees, I closed my eyes, and for a moment I could almost hear the sea.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How long has Mr. Hoang been building the boat?",
+     "options": [
+      "Three years",
+      "Forty days",
+      "Three months"
+     ],
+     "answer": "Three years"
+    },
+    {
+     "q": "Why is he building it?",
+     "options": [
+      "He wants to sell it",
+      "He has always wanted to",
+      "He plans to sail abroad"
+     ],
+     "answer": "He has always wanted to"
+    },
+    {
+     "q": "Where was the party last Sunday?",
+     "options": [
+      "On a beach",
+      "In the neighbor's kitchen",
+      "On the boat in the yard"
+     ],
+     "answer": "On the boat in the yard"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi học tiếng Anh cả buổi tối nay.",
+    "answers": [
+     "I have been studying English all evening.",
+     "I have been learning English all evening."
+    ]
+   },
+   {
+    "vi": "Trời mưa từ sáng đến giờ.",
+    "answers": [
+     "It has been raining since this morning.",
+     "It has been raining since the morning."
+    ]
+   },
+   {
+    "audio_id": "e182-d02",
+    "answers": [
+     "I've been helping my brother move."
+    ]
+   },
+   {
+    "audio_id": "e182-d05",
+    "answers": [
+     "Four floors! Isn't there an elevator?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Dạo này bạn bận việc gì? Kể việc bạn làm suốt mấy tuần nay. Dùng \"have been doing\".",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Giải thích vì sao mình trông mệt và lấm lem",
+  "role": "một người bạn thấy tôi trông lạ"
+ },
+ "pron": {
+  "title": "Trọng âm đổi theo từ",
+  "explain": "PHOtograph, phoTOgrapher. REcord là danh từ, reCORD là động từ. Sai trọng âm khiến người nghe khó hiểu hơn sai một âm.",
+  "words": [
+   {
+    "id": "w31-01",
+    "en": "photograph",
+    "ipa": "ˈfoʊtəˌɡræf"
+   },
+   {
+    "id": "w31-02",
+    "en": "photographer",
+    "ipa": "fəˈtɑːɡrəfər"
+   },
+   {
+    "id": "w31-03",
+    "en": "a record",
+    "ipa": "ə ˈrɛkərd"
+   },
+   {
+    "id": "w31-04",
+    "en": "to record",
+    "ipa": "tuː ˈrɛkərd"
+   },
+   {
+    "id": "w31-05",
+    "en": "a present",
+    "ipa": "ə ˈprɛzənt"
+   },
+   {
+    "id": "w31-06",
+    "en": "to present",
+    "ipa": "tuː ˈprɛzənt"
+   }
+  ]
+ }
+}

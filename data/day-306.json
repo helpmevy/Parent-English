@@ -1,0 +1,611 @@
+{
+ "day": 306,
+ "month": 11,
+ "type": "review",
+ "level": "B1+",
+ "title": "Ôn tuần 1: Trước đám đông",
+ "hero": "📁",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: văn phòng phẩm.",
+ "vocab": [
+  {
+   "id": "e306-v01",
+   "en": "folder",
+   "vi": "bìa đựng hồ sơ",
+   "emoji": "📁",
+   "ipa": "ˈfoʊldər"
+  },
+  {
+   "id": "e306-v02",
+   "en": "paper clip",
+   "vi": "ghim cài giấy",
+   "emoji": "📎",
+   "ipa": "ˈpeɪpər klɪp"
+  },
+  {
+   "id": "e306-v03",
+   "en": "stapler",
+   "vi": "cái dập ghim",
+   "emoji": "~stapler",
+   "ipa": "ˈsteɪplər"
+  },
+  {
+   "id": "e306-v04",
+   "en": "thumbtack",
+   "vi": "đinh bấm",
+   "emoji": "📌",
+   "ipa": "ˈθʌmbtæk"
+  },
+  {
+   "id": "e306-v05",
+   "en": "clipboard",
+   "vi": "bảng kẹp giấy",
+   "emoji": "📋",
+   "ipa": "ˈklɪpbɔːrd"
+  },
+  {
+   "id": "e306-v06",
+   "en": "calculator",
+   "vi": "máy tính bỏ túi",
+   "emoji": "🧮",
+   "ipa": "ˈkælkjʊˌleɪtər"
+  },
+  {
+   "id": "e306-v07",
+   "en": "sticky note",
+   "vi": "giấy nhớ",
+   "emoji": "🗒️",
+   "ipa": "ˈstɪki noʊt"
+  },
+  {
+   "id": "e306-v08",
+   "en": "highlighter",
+   "vi": "bút dạ quang",
+   "emoji": "🖍️",
+   "ipa": "ˈhaɪlaɪtər"
+  },
+  {
+   "id": "e306-v09",
+   "en": "business card",
+   "vi": "danh thiếp",
+   "emoji": "📇",
+   "ipa": "ˈbɪznəs kɑːrd"
+  },
+  {
+   "id": "e306-v10",
+   "en": "file cabinet",
+   "vi": "tủ hồ sơ",
+   "emoji": "🗄️",
+   "ipa": "faɪl ˈkæbɪnət"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e303-p03",
+   "en": "What I want you to notice is the gap.",
+   "vi": "Điều tôi muốn quý vị để ý là khoảng cách này.",
+   "reply_en": "Why is it there?"
+  },
+  {
+   "id": "e302-p02",
+   "en": "As I mentioned earlier, demand is growing.",
+   "vi": "Như tôi đã nói lúc nãy, nhu cầu đang tăng.",
+   "reply_en": "By how much?"
+  },
+  {
+   "id": "e305-p04",
+   "en": "If I understand you, you're asking about safety.",
+   "vi": "Nếu tôi hiểu đúng, bạn đang hỏi về an toàn.",
+   "reply_en": "Exactly."
+  },
+  {
+   "id": "e302-p03",
+   "en": "That brings me to my next point.",
+   "vi": "Điều đó dẫn tôi tới ý tiếp theo.",
+   "reply_en": "Which is?"
+  },
+  {
+   "id": "e301-p04",
+   "en": "Feel free to ask questions at any time.",
+   "vi": "Quý vị cứ hỏi bất cứ lúc nào.",
+   "reply_en": "Thank you."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Khung mở đầu • Lời dẫn đường • Dẫn mắt người nghe • Kết bài ba bước • Đỡ câu hỏi khó",
+  "examples": [
+   "My talk is divided into three parts.",
+   "Now I'd like to turn to staffing.",
+   "Take a look at this column.",
+   "If you remember one thing, remember this.",
+   "I'm glad you raised that."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e306-v05",
+   "say": "clipboard",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "📎",
+    "🖍️",
+    "📇",
+    "📋"
+   ],
+   "answer": "📋",
+   "show": "clipboard: bảng kẹp giấy"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e306-v10",
+   "say": "file cabinet",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🗒️",
+    "📌",
+    "🗄️",
+    "📎"
+   ],
+   "answer": "🗄️",
+   "show": "file cabinet: tủ hồ sơ"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e306-v08",
+   "say": "highlighter",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "📎",
+    "🖍️",
+    "🗒️",
+    "📁"
+   ],
+   "answer": "🖍️",
+   "show": "highlighter: bút dạ quang"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đinh bấm",
+   "options": [
+    "folder",
+    "thumbtack",
+    "file cabinet"
+   ],
+   "answer": "thumbtack"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "file cabinet",
+     "tủ hồ sơ"
+    ],
+    [
+     "stapler",
+     "cái dập ghim"
+    ],
+    [
+     "highlighter",
+     "bút dạ quang"
+    ],
+    [
+     "clipboard",
+     "bảng kẹp giấy"
+    ],
+    [
+     "business card",
+     "danh thiếp"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e303-v01",
+   "say": "slide",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trang chiếu",
+    "diễn đạt lại cách khác",
+    "sự điềm tĩnh"
+   ],
+   "answer": "trang chiếu",
+   "show": "slide: trang chiếu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e304-v05",
+   "say": "open the floor",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mở phần góp ý",
+    "micrô",
+    "sự điềm tĩnh"
+   ],
+   "answer": "mở phần góp ý",
+   "show": "open the floor: mở phần góp ý"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e305-v10",
+   "say": "outside my field",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "outside my field",
+    "closing",
+    "column"
+   ],
+   "answer": "outside my field",
+   "show": "outside my field: ngoài chuyên môn của tôi"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "slide",
+     "trang chiếu"
+    ],
+    [
+     "outside my field",
+     "ngoài chuyên môn của tôi"
+    ],
+    [
+     "illustrate",
+     "minh họa"
+    ],
+    [
+     "column",
+     "cột số liệu"
+    ],
+    [
+     "microphone",
+     "micrô"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phần kết bài",
+   "options": [
+    "open the floor",
+    "microphone",
+    "closing"
+   ],
+   "answer": "closing"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cột số liệu",
+   "options": [
+    "rephrase",
+    "microphone",
+    "column"
+   ],
+   "answer": "column"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Turning ___ the next slide, you can see the figures.",
+   "options": [
+    "for",
+    "to",
+    "at"
+   ],
+   "answer": "to",
+   "show": "Turning to the next slide, you can see the figures."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The blue column ___ for online orders.",
+   "options": [
+    "shows",
+    "means",
+    "stands"
+   ],
+   "answer": "stands",
+   "show": "The blue column stands for online orders."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Are there ___ questions?",
+   "options": [
+    "much",
+    "a",
+    "any"
+   ],
+   "answer": "any",
+   "show": "Are there any questions?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let me find ___ and let you know.",
+   "options": [
+    "off",
+    "up",
+    "out"
+   ],
+   "answer": "out",
+   "show": "Let me find out and let you know."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Thank you ___ listening.",
+   "options": [
+    "of",
+    "for",
+    "to"
+   ],
+   "answer": "for",
+   "show": "Thank you for listening."
+  },
+  {
+   "type": "arrange",
+   "vi": "Như tôi đã nói lúc nãy, nhu cầu đang tăng.",
+   "words": [
+    "earlier",
+    "growing",
+    "is",
+    "I",
+    "as",
+    "demand",
+    "mentioned"
+   ],
+   "answer": "as I mentioned earlier demand is growing",
+   "show": "As I mentioned earlier, demand is growing."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nếu tôi hiểu đúng, bạn đang hỏi về an toàn.",
+   "words": [
+    "understand",
+    "you",
+    "asking",
+    "If",
+    "I",
+    "about",
+    "you're",
+    "safety"
+   ],
+   "answer": "If I understand you you're asking about safety",
+   "show": "If I understand you, you're asking about safety."
+  },
+  {
+   "type": "arrange",
+   "vi": "Quý vị cứ hỏi bất cứ lúc nào.",
+   "words": [
+    "to",
+    "any",
+    "time",
+    "at",
+    "feel",
+    "free",
+    "questions",
+    "ask"
+   ],
+   "answer": "feel free to ask questions at any time",
+   "show": "Feel free to ask questions at any time."
+  },
+  {
+   "type": "type",
+   "audio_id": "e302-p02",
+   "say": "As I mentioned earlier, demand is growing.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "As I mentioned earlier, demand is growing."
+  }
+ ],
+ "review_from": [
+  301,
+  302,
+  303,
+  304,
+  305
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e303-d01",
+     "who": "A",
+     "en": "Here's my slide. What do you think?",
+     "vi": ""
+    },
+    {
+     "id": "e303-d02",
+     "who": "B",
+     "en": "I think I need glasses. What are all these numbers?",
+     "vi": ""
+    },
+    {
+     "id": "e303-d03",
+     "who": "A",
+     "en": "Sales for every day of the year.",
+     "vi": ""
+    },
+    {
+     "id": "e303-d04",
+     "who": "B",
+     "en": "What do you want me to notice?",
+     "vi": ""
+    },
+    {
+     "id": "e303-d05",
+     "who": "A",
+     "en": "That we sell most in August.",
+     "vi": ""
+    },
+    {
+     "id": "e303-d06",
+     "who": "B",
+     "en": "Then show me twelve columns, and color August red.",
+     "vi": ""
+    },
+    {
+     "id": "e303-d07",
+     "who": "A",
+     "en": "Only twelve?",
+     "vi": ""
+    },
+    {
+     "id": "e303-d08",
+     "who": "B",
+     "en": "If I see three hundred and sixty-five, I'll notice nothing at all.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was wrong with the slide?",
+     "options": [
+      "No numbers at all",
+      "The wrong month",
+      "Too many numbers"
+     ],
+     "answer": "Too many numbers"
+    },
+    {
+     "q": "What should be colored red?",
+     "options": [
+      "January",
+      "August",
+      "Every column"
+     ],
+     "answer": "August"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r306",
+   "text": "Duc is the best mechanic in our town and the worst speaker. When the district invited him to present his rice dryer, which runs on husks and costs a third as much as the machines in the stores, he agreed only because his wife answered the phone. He prepared forty slides of measurements. Three nights before the event, his daughter, aged eight, listened to the first six and went to sleep. \"Why did you make it?\" she asked the next morning. Duc said that it was a long story. It was not. Five years ago, rain had rotted his mother's whole harvest on the road outside her house, and he had watched her turn the black rice over with her hands, looking for some that could be saved. On the day, the screen did not work. He stood in front of sixty farmers with nothing at all, and told them about his mother. Then he sold eleven dryers.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What had Duc made?",
+     "options": [
+      "A water pump",
+      "A new tractor",
+      "A rice dryer"
+     ],
+     "answer": "A rice dryer"
+    },
+    {
+     "q": "Why did he build it?",
+     "options": [
+      "The district paid him",
+      "Rain had ruined his mother's harvest",
+      "His wife asked for it"
+     ],
+     "answer": "Rain had ruined his mother's harvest"
+    },
+    {
+     "q": "What happened to the screen on the day?",
+     "options": [
+      "It fell over",
+      "It showed forty slides",
+      "It didn't work"
+     ],
+     "answer": "It didn't work"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Quý vị có câu hỏi nào không?",
+    "answers": [
+     "Do you have any questions?",
+     "Are there any questions?",
+     "Does anyone have any questions?"
+    ]
+   },
+   {
+    "vi": "Như tôi đã nói lúc trước, chúng tôi cần thêm người.",
+    "answers": [
+     "As I mentioned earlier, we need more people.",
+     "As I said earlier, we need more people.",
+     "As I mentioned before, we need more staff.",
+     "As I mentioned earlier, we need more staff."
+    ]
+   },
+   {
+    "vi": "Bây giờ chúng ta chuyển sang phần tiếp theo.",
+    "answers": [
+     "Now let us move on to the next part.",
+     "Let us now move on to the next section.",
+     "Now let us move to the next part.",
+     "Now let us turn to the next section.",
+     "Let us move on to the next part now."
+    ]
+   },
+   {
+    "vi": "Hôm nay tôi xin nói về công ty của chúng tôi.",
+    "answers": [
+     "Today I would like to talk about our company.",
+     "Today I would like to talk to you about our company.",
+     "Today I want to talk about our company."
+    ]
+   },
+   {
+    "audio_id": "e303-d01",
+    "answers": [
+     "Here's my slide. What do you think?"
+    ]
+   },
+   {
+    "audio_id": "e303-d06",
+    "answers": [
+     "Then show me twelve columns, and color August red."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Mở đầu bài nói, Dẫn ý trong bài nói, Chỉ vào hình mà nói, Kết bài và mời hỏi, Đỡ câu hỏi khó",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Văn phòng phẩm",
+ "pron": {
+  "title": "Ôn lại /θ/ và /ð/",
+  "explain": "Đầu lưỡi chạm nhẹ giữa hai hàm răng. /θ/ chỉ có hơi như trong think, /ð/ rung dây thanh như trong this. Đừng thay bằng t, s, d hay z.",
+  "words": [
+   {
+    "id": "w51-01",
+    "en": "think",
+    "ipa": "θɪŋk"
+   },
+   {
+    "id": "w51-02",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w51-03",
+    "en": "three",
+    "ipa": "θriː"
+   },
+   {
+    "id": "w51-04",
+    "en": "there",
+    "ipa": "ðɛr"
+   },
+   {
+    "id": "w51-05",
+    "en": "thank",
+    "ipa": "θæŋk"
+   },
+   {
+    "id": "w51-06",
+    "en": "mother",
+    "ipa": "ˈmʌðər"
+   },
+   {
+    "id": "w51-07",
+    "en": "months",
+    "ipa": "mʌnθs"
+   },
+   {
+    "id": "w51-08",
+    "en": "clothes",
+    "ipa": "kloʊðz"
+   }
+  ]
+ }
+}

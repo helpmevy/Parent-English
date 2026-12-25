@@ -1,267 +1,463 @@
 {
-  "day": 85,
-  "month": 3,
-  "type": "learn",
-  "level": "A2",
-  "title": "Cửa hàng, tìm hàng",
-  "hero": "🏪",
-  "goal": "Cuối ngày bạn có thể: hỏi tìm món hàng trong cửa hàng.",
-  "vocab": [
-    {
-      "id": "d085-v01",
-      "en": "shelf",
-      "vi": "kệ hàng",
-      "pron_vi": "xelf",
-      "emoji": "🗄️"
-    },
-    {
-      "id": "d085-v02",
-      "en": "aisle",
-      "vi": "lối đi giữa các kệ",
-      "pron_vi": "ai-ồ",
-      "emoji": "🛒"
-    },
-    {
-      "id": "d085-v03",
-      "en": "section",
-      "vi": "khu vực",
-      "pron_vi": "xếc-sần",
-      "emoji": "📍"
-    },
-    {
-      "id": "d085-v04",
-      "en": "brand",
-      "vi": "nhãn hiệu",
-      "pron_vi": "brănd",
-      "emoji": "🏷️"
-    },
-    {
-      "id": "d085-v05",
-      "en": "cheaper",
-      "vi": "rẻ hơn",
-      "pron_vi": "chí-pơ",
-      "emoji": "💸"
-    },
-    {
-      "id": "d085-v06",
-      "en": "in stock",
-      "vi": "còn hàng",
-      "pron_vi": "in xtóc",
-      "emoji": "📦"
-    },
-    {
-      "id": "d085-v07",
-      "en": "out of stock",
-      "vi": "hết hàng",
-      "pron_vi": "aot ốp xtóc",
-      "emoji": "❌"
-    },
-    {
-      "id": "d085-v08",
-      "en": "looking for",
-      "vi": "đang tìm",
-      "pron_vi": "lúc-kinh pho",
-      "emoji": "🔍"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d085-p01",
-      "en": "I'm looking for a rice cooker.",
-      "vi": "Tôi đang tìm nồi cơm điện.",
-      "reply_en": "It's in aisle five."
-    },
-    {
-      "id": "d085-p02",
-      "en": "Where can I find soap?",
-      "vi": "Tôi tìm xà phòng ở đâu?",
-      "reply_en": "Over there, on the left."
-    },
-    {
-      "id": "d085-p03",
-      "en": "Do you have this in stock?",
-      "vi": "Món này còn hàng không?",
-      "reply_en": "Let me check."
-    },
-    {
-      "id": "d085-p04",
-      "en": "Do you have a cheaper one?",
-      "vi": "Có cái nào rẻ hơn không?",
-      "reply_en": "Yes, this one."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Where can I find...?",
-    "explain_vi": "Hỏi chỗ tìm hàng: Where can I find...? Is there a... here? Trả lời: It's in aisle three. / It's over there.",
-    "examples": [
-      "Where can I find milk?"
-    ]
+ "day": 85,
+ "month": 3,
+ "type": "learn",
+ "level": "A1+",
+ "title": "Làm thế nào: trạng từ",
+ "hero": "🐢",
+ "goal": "Nói cách làm việc: nhanh, chậm, giỏi, cẩn thận.",
+ "vocab": [
+  {
+   "id": "e085-v01",
+   "en": "quickly",
+   "vi": "một cách nhanh",
+   "emoji": "🐇",
+   "ipa": "ˈkwɪkli"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d085-v02",
-      "options": [
-        "aisle",
-        "in stock",
-        "brand"
-      ],
-      "answer": "aisle"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d085-v05",
-      "options": [
-        "aisle",
-        "cheaper",
-        "looking for"
-      ],
-      "answer": "cheaper"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d085-v04",
-      "options": [
-        "brand",
-        "aisle",
-        "out of stock"
-      ],
-      "answer": "brand"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d085-v03",
-      "options": [
-        "section",
-        "cheaper",
-        "looking for"
-      ],
-      "answer": "section"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "looking for",
-          "đang tìm"
-        ],
-        [
-          "aisle",
-          "lối đi giữa các kệ"
-        ],
-        [
-          "shelf",
-          "kệ hàng"
-        ],
-        [
-          "brand",
-          "nhãn hiệu"
-        ],
-        [
-          "in stock",
-          "còn hàng"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "rẻ hơn",
-      "options": [
-        "in stock",
-        "out of stock",
-        "cheaper"
-      ],
-      "answer": "cheaper"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nhãn hiệu",
-      "options": [
-        "looking for",
-        "shelf",
-        "brand"
-      ],
-      "answer": "brand"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đang tìm nồi cơm điện.",
-      "words": [
-        "I'm",
-        "a",
-        "looking",
-        "rice",
-        "for",
-        "cooker."
-      ],
-      "answer": "I'm looking for a rice cooker."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi tìm xà phòng ở đâu?",
-      "words": [
-        "I",
-        "can",
-        "find",
-        "soap?",
-        "Where"
-      ],
-      "answer": "Where can I find soap?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Món này còn hàng không?",
-      "words": [
-        "you",
-        "this",
-        "stock?",
-        "Do",
-        "have",
-        "in"
-      ],
-      "answer": "Do you have this in stock?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Có cái nào rẻ hơn không?",
-      "words": [
-        "you",
-        "one?",
-        "a",
-        "cheaper",
-        "Do",
-        "have"
-      ],
-      "answer": "Do you have a cheaper one?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'm looking for a rice ____.",
-      "options": [
-        "section",
-        "aisle",
-        "cooker"
-      ],
-      "answer": "cooker"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Where can I ____ soap?",
-      "options": [
-        "shelf",
-        "aisle",
-        "find"
-      ],
-      "answer": "find"
-    }
-  ],
-  "review_from": [
-    82,
-    83
-  ],
-  "speaking": {
-    "scenario_vi": "Hỏi tìm món hàng trong cửa hàng",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 85/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Hỏi tìm món hàng trong cửa hàng\nTÌNH HUỐNG: Hỏi tìm món hàng trong cửa hàng. Bạn đóng vai nhân viên cửa hàng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'm looking for a rice cooker.; Where can I find soap?; Do you have this in stock?; Do you have a cheaper one?; shelf; aisle; section; brand\nCỤM CŨ CẦN GÀI LẠI: How often do you exercise?; I try to eat healthy food.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e085-v02",
+   "en": "politely",
+   "vi": "một cách lễ phép",
+   "emoji": "🙇",
+   "ipa": "pəˈlaɪtli"
+  },
+  {
+   "id": "e085-v03",
+   "en": "carefully",
+   "vi": "cẩn thận",
+   "emoji": "🧐",
+   "ipa": "ˈkɛrfəli"
+  },
+  {
+   "id": "e085-v04",
+   "en": "well",
+   "vi": "giỏi, tốt",
+   "emoji": "🌟",
+   "ipa": "wɛl"
+  },
+  {
+   "id": "e085-v05",
+   "en": "badly",
+   "vi": "dở, tệ",
+   "emoji": "😖",
+   "ipa": "ˈbædli"
+  },
+  {
+   "id": "e085-v06",
+   "en": "loudly",
+   "vi": "to tiếng",
+   "emoji": "📢",
+   "ipa": "ˈlaʊdli"
+  },
+  {
+   "id": "e085-v07",
+   "en": "quietly",
+   "vi": "khẽ khàng",
+   "emoji": "🤫",
+   "ipa": "ˈkwaɪətli"
+  },
+  {
+   "id": "e085-v08",
+   "en": "easily",
+   "vi": "dễ dàng",
+   "emoji": "🧩",
+   "ipa": "ˈiːzili"
+  },
+  {
+   "id": "e085-v09",
+   "en": "hard",
+   "vi": "chăm chỉ, vất vả",
+   "emoji": "💪",
+   "ipa": "hɑːrd"
+  },
+  {
+   "id": "e085-v10",
+   "en": "safely",
+   "vi": "an toàn",
+   "emoji": "🦺",
+   "ipa": "ˈseɪfli"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e085-p01",
+   "en": "Please speak slowly and clearly.",
+   "vi": "Xin nói chậm và rõ.",
+   "reply_en": "Sorry, is this better?"
+  },
+  {
+   "id": "e085-p02",
+   "en": "He drives very carefully.",
+   "vi": "Anh ấy lái xe rất cẩn thận.",
+   "reply_en": "That's good to know."
+  },
+  {
+   "id": "e085-p03",
+   "en": "She cooks really well.",
+   "vi": "Cô ấy nấu ăn rất ngon.",
+   "reply_en": "You're lucky!"
+  },
+  {
+   "id": "e085-p04",
+   "en": "Don't talk so loudly. The baby is asleep.",
+   "vi": "Đừng nói to thế. Em bé đang ngủ.",
+   "reply_en": "Oh, sorry."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Tính từ và trạng từ",
+  "explain_vi": "Trạng từ tả cách làm, thường thêm -ly: slow → slowly, careful → carefully. Ngoại lệ: good → well, fast → fast, hard → hard.",
+  "examples": [
+   "a careful driver",
+   "drives carefully",
+   "speaks English well"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e085-v10",
+   "say": "safely",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "an toàn",
+    "chăm chỉ, vất vả",
+    "một cách nhanh"
+   ],
+   "answer": "an toàn",
+   "show": "safely: an toàn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e085-v09",
+   "say": "hard",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khẽ khàng",
+    "chăm chỉ, vất vả",
+    "dễ dàng"
+   ],
+   "answer": "chăm chỉ, vất vả",
+   "show": "hard: chăm chỉ, vất vả"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e085-v05",
+   "say": "badly",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "easily",
+    "badly",
+    "loudly"
+   ],
+   "answer": "badly",
+   "show": "badly: dở, tệ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e085-v08",
+   "say": "easily",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "safely",
+    "easily",
+    "badly"
+   ],
+   "answer": "easily",
+   "show": "easily: dễ dàng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "easily",
+     "dễ dàng"
+    ],
+    [
+     "badly",
+     "dở, tệ"
+    ],
+    [
+     "carefully",
+     "cẩn thận"
+    ],
+    [
+     "quickly",
+     "một cách nhanh"
+    ],
+    [
+     "quietly",
+     "khẽ khàng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "một cách nhanh",
+   "options": [
+    "easily",
+    "quickly",
+    "badly"
+   ],
+   "answer": "quickly"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "to tiếng",
+   "options": [
+    "politely",
+    "loudly",
+    "easily"
+   ],
+   "answer": "loudly"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He speaks English very ___.",
+   "options": [
+    "nice",
+    "well",
+    "good"
+   ],
+   "answer": "well",
+   "show": "He speaks English very well."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We won the game ___.",
+   "options": [
+    "easily",
+    "easy",
+    "ease"
+   ],
+   "answer": "easily",
+   "show": "We won the game easily."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She is a ___ runner.",
+   "options": [
+    "fast",
+    "fastest",
+    "quickly"
+   ],
+   "answer": "fast",
+   "show": "She is a fast runner."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please drive ___.",
+   "options": [
+    "carefully",
+    "careful",
+    "care"
+   ],
+   "answer": "carefully",
+   "show": "Please drive carefully."
+  },
+  {
+   "type": "arrange",
+   "vi": "Xin nói chậm và rõ.",
+   "words": [
+    "clearly",
+    "Please",
+    "slowly",
+    "speak",
+    "and"
+   ],
+   "answer": "Please speak slowly and clearly",
+   "show": "Please speak slowly and clearly.",
+   "also": [
+    "speak slowly and clearly please"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Đừng nói to thế. Em bé đang ngủ.",
+   "words": [
+    "The",
+    "Don't",
+    "talk",
+    "asleep",
+    "baby",
+    "is",
+    "so",
+    "loudly."
+   ],
+   "answer": "Don't talk so loudly. The baby is asleep",
+   "show": "Don't talk so loudly. The baby is asleep."
+  },
+  {
+   "type": "type",
+   "audio_id": "e085-p03",
+   "say": "She cooks really well.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She cooks really well."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e085-d01",
+     "who": "A",
+     "en": "How is your new worker doing?",
+     "vi": "Người làm mới của anh thế nào?"
+    },
+    {
+     "id": "e085-d02",
+     "who": "B",
+     "en": "Very well. He learns quickly.",
+     "vi": "Tốt lắm. Cậu ấy học nhanh."
+    },
+    {
+     "id": "e085-d03",
+     "who": "A",
+     "en": "Does he work carefully?",
+     "vi": "Có làm cẩn thận không?"
+    },
+    {
+     "id": "e085-d04",
+     "who": "B",
+     "en": "Yes, but he talks very loudly!",
+     "vi": "Có, nhưng nói to lắm!"
+    },
+    {
+     "id": "e085-d05",
+     "who": "A",
+     "en": "Nobody is perfect.",
+     "vi": "Chẳng ai hoàn hảo."
+    },
+    {
+     "id": "e085-d06",
+     "who": "B",
+     "en": "True. I cook badly, but I eat well.",
+     "vi": "Đúng. Tôi nấu dở nhưng ăn giỏi."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người làm mới học thế nào?",
+     "options": [
+      "nhanh",
+      "bình thường",
+      "chậm"
+     ],
+     "answer": "nhanh"
+    },
+    {
+     "q": "Người thứ hai nấu ăn thế nào?",
+     "options": [
+      "ngon",
+      "dở",
+      "bình thường"
+     ],
+     "answer": "dở"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r085",
+   "text": "My grandfather is eighty, but he works hard in his garden. He walks slowly and speaks quietly. He cuts the flowers carefully. When my children run quickly past him, he smiles and says, \"Go slowly. Life is not a race.\"",
+   "vi": "Ông tôi 80 tuổi mà vẫn chăm làm vườn. Ông đi chậm, nói khẽ, cắt hoa cẩn thận. Khi bọn trẻ chạy vụt qua, ông cười: \"Chậm thôi cháu. Đời không phải cuộc đua.\"",
+   "questions": [
+    {
+     "q": "Ông nói chuyện thế nào?",
+     "options": [
+      "to tiếng",
+      "khẽ khàng",
+      "rất nhanh"
+     ],
+     "answer": "khẽ khàng"
+    },
+    {
+     "q": "Ông khuyên các cháu điều gì?",
+     "options": [
+      "đi chậm lại",
+      "chạy nhanh lên",
+      "học chăm hơn"
+     ],
+     "answer": "đi chậm lại"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cô ấy hát rất hay.",
+    "answers": [
+     "She sings very well.",
+     "She sings really well."
+    ]
+   },
+   {
+    "vi": "Làm ơn lái xe cẩn thận.",
+    "answers": [
+     "Please drive carefully."
+    ]
+   },
+   {
+    "audio_id": "e085-d05",
+    "answers": [
+     "Nobody is perfect."
+    ]
+   },
+   {
+    "audio_id": "e085-d02",
+    "answers": [
+     "Very well. He learns quickly."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "Please speak slowly and clearly.",
+    "He drives very carefully."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nhận xét cách mọi người làm việc nhà",
+  "role": "một người bạn đang nhờ hướng dẫn"
+ },
+ "pron": {
+  "title": "Cụm phụ âm đầu st, sp, sk",
+  "explain": "stop, sport, school: đọc /s/ rồi vào ngay phụ âm sau, không chèn nguyên âm thành sờ-top.",
+  "words": [
+   {
+    "id": "w15-01",
+    "en": "stop",
+    "ipa": "stɑːp"
+   },
+   {
+    "id": "w15-02",
+    "en": "start",
+    "ipa": "stɑːrt"
+   },
+   {
+    "id": "w15-03",
+    "en": "sport",
+    "ipa": "spɔːrt"
+   },
+   {
+    "id": "w15-04",
+    "en": "speak",
+    "ipa": "spiːk"
+   },
+   {
+    "id": "w15-05",
+    "en": "school",
+    "ipa": "skuːl"
+   },
+   {
+    "id": "w15-06",
+    "en": "street",
+    "ipa": "striːt"
+   }
+  ]
+ }
 }

@@ -1,0 +1,476 @@
+{
+ "day": 231,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Ít và gần như không: few, little",
+ "hero": "🥄",
+ "goal": "Phân biệt a few, few, a little, little.",
+ "vocab": [
+  {
+   "id": "e231-v01",
+   "en": "donation",
+   "vi": "khoản quyên góp",
+   "emoji": "💝",
+   "ipa": "doʊˈneɪʃən"
+  },
+  {
+   "id": "e231-v02",
+   "en": "funds",
+   "vi": "tiền quỹ",
+   "emoji": "💰",
+   "ipa": "fʌndz"
+  },
+  {
+   "id": "e231-v03",
+   "en": "shortage",
+   "vi": "sự thiếu hụt",
+   "emoji": "📉",
+   "ipa": "ˈʃɔːrtɪdʒ"
+  },
+  {
+   "id": "e231-v04",
+   "en": "plenty of",
+   "vi": "thừa thãi",
+   "emoji": "🍚",
+   "ipa": "ˈplɛnti ʌv"
+  },
+  {
+   "id": "e231-v05",
+   "en": "hardly any",
+   "vi": "hầu như chẳng còn",
+   "emoji": "🕳️",
+   "ipa": "ˈhɑːrdli ˈɛni"
+  },
+  {
+   "id": "e231-v06",
+   "en": "gloves",
+   "vi": "găng tay",
+   "emoji": "🧤",
+   "ipa": "ɡlʌvz"
+  },
+  {
+   "id": "e231-v07",
+   "en": "bucket",
+   "vi": "cái xô",
+   "emoji": "🪣",
+   "ipa": "ˈbʌkɪt"
+  },
+  {
+   "id": "e231-v08",
+   "en": "save water",
+   "vi": "tiết kiệm nước",
+   "emoji": "💧",
+   "ipa": "seɪv ˈwɔːtər"
+  },
+  {
+   "id": "e231-v09",
+   "en": "on purpose",
+   "vi": "cố ý",
+   "emoji": "😏",
+   "ipa": "ɔːn ˈpɜːrpəs"
+  },
+  {
+   "id": "e231-v10",
+   "en": "run low",
+   "vi": "sắp cạn",
+   "emoji": "🪫",
+   "ipa": "rʌn loʊ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e231-p01",
+   "en": "We have a few volunteers, but we need more.",
+   "vi": "Ta có vài tình nguyện viên nhưng cần thêm.",
+   "reply_en": "How many more?"
+  },
+  {
+   "id": "e231-p02",
+   "en": "There's little water left in the tank.",
+   "vi": "Trong bể còn rất ít nước.",
+   "reply_en": "We'd better save it."
+  },
+  {
+   "id": "e231-p03",
+   "en": "I have a little money. Can I help?",
+   "vi": "Tôi có chút tiền, tôi góp nhé?",
+   "reply_en": "Every bit helps."
+  },
+  {
+   "id": "e231-p04",
+   "en": "Few people came to the meeting.",
+   "vi": "Rất ít người đến họp.",
+   "reply_en": "That's disappointing."
+  }
+ ],
+ "grammar_tip": {
+  "title": "a few, few, a little, little",
+  "explain_vi": "Danh từ đếm được dùng few, không đếm được dùng little. Có a: có một ít, đủ dùng. Không có a: ít quá, gần như không.",
+  "examples": [
+   "I have a few friends.",
+   "Few people know him."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e231-v07",
+   "say": "bucket",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "găng tay",
+    "hầu như chẳng còn",
+    "cái xô"
+   ],
+   "answer": "cái xô",
+   "show": "bucket: cái xô"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e231-v05",
+   "say": "hardly any",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hầu như chẳng còn",
+    "sự thiếu hụt",
+    "cái xô"
+   ],
+   "answer": "hầu như chẳng còn",
+   "show": "hardly any: hầu như chẳng còn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e231-v01",
+   "say": "donation",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "on purpose",
+    "shortage",
+    "donation"
+   ],
+   "answer": "donation",
+   "show": "donation: khoản quyên góp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e231-v04",
+   "say": "plenty of",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "plenty of",
+    "hardly any",
+    "gloves"
+   ],
+   "answer": "plenty of",
+   "show": "plenty of: thừa thãi"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "on purpose",
+     "cố ý"
+    ],
+    [
+     "shortage",
+     "sự thiếu hụt"
+    ],
+    [
+     "plenty of",
+     "thừa thãi"
+    ],
+    [
+     "funds",
+     "tiền quỹ"
+    ],
+    [
+     "bucket",
+     "cái xô"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "găng tay",
+   "options": [
+    "funds",
+    "donation",
+    "gloves"
+   ],
+   "answer": "gloves"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sắp cạn",
+   "options": [
+    "plenty of",
+    "run low",
+    "donation"
+   ],
+   "answer": "run low"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I need ___ eggs for the cake.",
+   "options": [
+    "a little",
+    "a few",
+    "little"
+   ],
+   "answer": "a few",
+   "show": "I need a few eggs for the cake."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Very ___ people know this place, so it's always quiet.",
+   "options": [
+    "a few",
+    "little",
+    "few"
+   ],
+   "answer": "few",
+   "show": "Very few people know this place, so it's always quiet."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We have ___ time. Let's have another coffee.",
+   "options": [
+    "few",
+    "little",
+    "a little"
+   ],
+   "answer": "a little",
+   "show": "We have a little time. Let's have another coffee."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Hurry! There's very ___ time left.",
+   "options": [
+    "little",
+    "few",
+    "a few"
+   ],
+   "answer": "little",
+   "show": "Hurry! There's very little time left."
+  },
+  {
+   "type": "arrange",
+   "vi": "Trong bể còn rất ít nước.",
+   "words": [
+    "tank",
+    "the",
+    "little",
+    "water",
+    "left",
+    "There's",
+    "in"
+   ],
+   "answer": "There's little water left in the tank",
+   "show": "There's little water left in the tank."
+  },
+  {
+   "type": "arrange",
+   "vi": "Rất ít người đến họp.",
+   "words": [
+    "to",
+    "meeting",
+    "came",
+    "few",
+    "people",
+    "the"
+   ],
+   "answer": "few people came to the meeting",
+   "show": "Few people came to the meeting."
+  },
+  {
+   "type": "type",
+   "audio_id": "e231-p04",
+   "say": "Few people came to the meeting.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Few people came to the meeting."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e231-d01",
+     "who": "A",
+     "en": "How are we doing for the clean-up day?",
+     "vi": ""
+    },
+    {
+     "id": "e231-d02",
+     "who": "B",
+     "en": "We have a few volunteers and plenty of gloves.",
+     "vi": ""
+    },
+    {
+     "id": "e231-d03",
+     "who": "A",
+     "en": "And money?",
+     "vi": ""
+    },
+    {
+     "id": "e231-d04",
+     "who": "B",
+     "en": "Very little. Enough for trash bags, not for lunch.",
+     "vi": ""
+    },
+    {
+     "id": "e231-d05",
+     "who": "A",
+     "en": "Could the shops give us something?",
+     "vi": ""
+    },
+    {
+     "id": "e231-d06",
+     "who": "B",
+     "en": "A few have already promised rice.",
+     "vi": ""
+    },
+    {
+     "id": "e231-d07",
+     "who": "A",
+     "en": "Is there anyone who can cook for thirty?",
+     "vi": ""
+    },
+    {
+     "id": "e231-d08",
+     "who": "B",
+     "en": "Few people can. Fortunately, one of them is your mother.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What do they have plenty of?",
+     "options": [
+      "Gloves",
+      "Lunch",
+      "Money"
+     ],
+     "answer": "Gloves"
+    },
+    {
+     "q": "Who can cook for thirty?",
+     "options": [
+      "A shop owner",
+      "No one at all",
+      "The first speaker's mother"
+     ],
+     "answer": "The first speaker's mother"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r231",
+   "text": "During the drought, we learned to count water. There was little rain from January to May. We showered with a bucket, washed vegetables once and gave the dirty water to the trees. A few neighbors still washed their motorbikes every morning, and few people spoke to them politely. When the rain finally came, the whole lane stood outside and got wet on purpose. The children put out every bowl and cup they could find, and for an hour nobody talked, because the rain was so loud on the roofs. The next morning there was plenty of water again, but something had changed. We still turn off the faucet while we brush our teeth. My mother still keeps one full bucket behind the door. \"It's only water,\" a visitor said last week. Everyone in the kitchen looked at him.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did they do with dirty water?",
+     "options": [
+      "Threw it away",
+      "Washed motorbikes with it",
+      "Gave it to the trees"
+     ],
+     "answer": "Gave it to the trees"
+    },
+    {
+     "q": "How did people treat the motorbike washers?",
+     "options": [
+      "Not very politely",
+      "They joined them",
+      "With admiration"
+     ],
+     "answer": "Not very politely"
+    },
+    {
+     "q": "What does the mother still do?",
+     "options": [
+      "Washes her motorbike every day",
+      "Showers in the rain",
+      "Keeps a full bucket of water"
+     ],
+     "answer": "Keeps a full bucket of water"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Còn rất ít thời gian.",
+    "answers": [
+     "There is very little time left.",
+     "There is very little time."
+    ]
+   },
+   {
+    "vi": "Tôi có vài người bạn tốt.",
+    "answers": [
+     "I have a few good friends."
+    ]
+   },
+   {
+    "audio_id": "e231-d01",
+    "answers": [
+     "How are we doing for the clean-up day?"
+    ]
+   },
+   {
+    "audio_id": "e231-d02",
+    "answers": [
+     "We have a few volunteers and plenty of gloves."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Khu bạn ở có nhiều gì, ít gì, gần như không có gì? Dùng \"few\", \"little\".",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kiểm lại nguồn lực cho ngày tổng vệ sinh",
+  "role": "trưởng nhóm tình nguyện"
+ },
+ "pron": {
+  "title": "Trọng âm từ ghép",
+  "explain": "Danh từ ghép thường nhấn vào từ đầu: BUS stop, TOOTHbrush, PARKing lot. Còn tính từ đi với danh từ thì nhấn từ sau.",
+  "words": [
+   {
+    "id": "w39-01",
+    "en": "bus stop",
+    "ipa": "bʌs stɑːp"
+   },
+   {
+    "id": "w39-02",
+    "en": "toothbrush",
+    "ipa": "ˈtuːθbrʌʃ"
+   },
+   {
+    "id": "w39-03",
+    "en": "greenhouse",
+    "ipa": "ˈɡriːnhaʊs"
+   },
+   {
+    "id": "w39-04",
+    "en": "trash can",
+    "ipa": "træʃ kæn"
+   },
+   {
+    "id": "w39-05",
+    "en": "parking lot",
+    "ipa": "ˈpɑːrkɪŋ lɑːt"
+   },
+   {
+    "id": "w39-06",
+    "en": "traffic light",
+    "ipa": "ˈtræfɪk laɪt"
+   }
+  ]
+ }
+}

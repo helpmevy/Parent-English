@@ -1,265 +1,459 @@
 {
-  "day": 39,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Đi chợ, siêu thị",
-  "hero": "🛒",
-  "goal": "Cuối ngày bạn có thể: đi chợ, hỏi mua đồ và số lượng.",
-  "vocab": [
-    {
-      "id": "d039-v01",
-      "en": "supermarket",
-      "vi": "siêu thị",
-      "pron_vi": "xu-pơ-ma-kịt",
-      "emoji": "🏬"
-    },
-    {
-      "id": "d039-v02",
-      "en": "market",
-      "vi": "chợ",
-      "pron_vi": "ma-kịt",
-      "emoji": "🧺"
-    },
-    {
-      "id": "d039-v03",
-      "en": "basket",
-      "vi": "giỏ",
-      "pron_vi": "ba-xkịt",
-      "emoji": "🧺"
-    },
-    {
-      "id": "d039-v04",
-      "en": "shopping list",
-      "vi": "danh sách mua sắm",
-      "pron_vi": "sóp-pinh líxt",
-      "emoji": "📝"
-    },
-    {
-      "id": "d039-v05",
-      "en": "fresh",
-      "vi": "tươi",
-      "pron_vi": "phrés",
-      "emoji": "🥬"
-    },
-    {
-      "id": "d039-v06",
-      "en": "vegetables",
-      "vi": "rau củ",
-      "pron_vi": "vé-gi-tờ-bồz",
-      "emoji": "🥕"
-    },
-    {
-      "id": "d039-v07",
-      "en": "kilo",
-      "vi": "ký (kg)",
-      "pron_vi": "ki-lô",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d039-v08",
-      "en": "bag",
-      "vi": "túi",
-      "pron_vi": "bắg",
-      "emoji": "🛍️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d039-p01",
-      "en": "I need some vegetables.",
-      "vi": "Tôi cần ít rau.",
-      "reply_en": "OK, over there."
-    },
-    {
-      "id": "d039-p02",
-      "en": "How many eggs do you want?",
-      "vi": "Bạn muốn bao nhiêu quả trứng?",
-      "reply_en": "Ten, please."
-    },
-    {
-      "id": "d039-p03",
-      "en": "Do we have any rice?",
-      "vi": "Nhà mình còn gạo không?",
-      "reply_en": "No, we don't."
-    },
-    {
-      "id": "d039-p04",
-      "en": "Two kilos of tomatoes, please.",
-      "vi": "Cho tôi hai ký cà chua.",
-      "reply_en": "Sure."
-    }
-  ],
-  "grammar_tip": {
-    "title": "some và any",
-    "explain_vi": "some dùng trong câu khẳng định (I need some rice). any dùng trong câu hỏi và phủ định (Do you have any? I don't have any).",
-    "examples": [
-      "I have some eggs.",
-      "I don't have any milk."
-    ]
+ "day": 39,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Địa điểm trong phố",
+ "hero": "🏙️",
+ "goal": "Nói một nơi nằm ở đâu.",
+ "vocab": [
+  {
+   "id": "e039-v01",
+   "en": "post office",
+   "vi": "bưu điện",
+   "emoji": "🏤",
+   "ipa": "poʊst ˈɑːfɪs"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d039-v05",
-      "options": [
-        "market",
-        "supermarket",
-        "fresh"
-      ],
-      "answer": "fresh"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d039-v06",
-      "options": [
-        "bag",
-        "supermarket",
-        "vegetables"
-      ],
-      "answer": "vegetables"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d039-v07",
-      "options": [
-        "market",
-        "kilo",
-        "fresh"
-      ],
-      "answer": "kilo"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d039-v08",
-      "options": [
-        "fresh",
-        "bag",
-        "shopping list"
-      ],
-      "answer": "bag"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "basket",
-          "giỏ"
-        ],
-        [
-          "fresh",
-          "tươi"
-        ],
-        [
-          "vegetables",
-          "rau củ"
-        ],
-        [
-          "kilo",
-          "ký (kg)"
-        ],
-        [
-          "market",
-          "chợ"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chợ",
-      "options": [
-        "kilo",
-        "vegetables",
-        "market"
-      ],
-      "answer": "market"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "giỏ",
-      "options": [
-        "basket",
-        "vegetables",
-        "supermarket"
-      ],
-      "answer": "basket"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi cần ít rau.",
-      "words": [
-        "some",
-        "need",
-        "vegetables.",
-        "I"
-      ],
-      "answer": "I need some vegetables."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn muốn bao nhiêu quả trứng?",
-      "words": [
-        "want?",
-        "do",
-        "you",
-        "many",
-        "How",
-        "eggs"
-      ],
-      "answer": "How many eggs do you want?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Nhà mình còn gạo không?",
-      "words": [
-        "we",
-        "have",
-        "Do",
-        "rice?",
-        "any"
-      ],
-      "answer": "Do we have any rice?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cho tôi hai ký cà chua.",
-      "words": [
-        "of",
-        "Two",
-        "tomatoes,",
-        "kilos",
-        "please."
-      ],
-      "answer": "Two kilos of tomatoes, please."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I need some ____.",
-      "options": [
-        "kilo",
-        "supermarket",
-        "vegetables"
-      ],
-      "answer": "vegetables"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How ____ eggs do you want?",
-      "options": [
-        "vegetables",
-        "many",
-        "basket"
-      ],
-      "answer": "many"
-    }
-  ],
-  "review_from": [
-    37,
-    38
-  ],
-  "speaking": {
-    "scenario_vi": "Đi chợ, hỏi mua đồ và số lượng",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 39/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Đi chợ, hỏi mua đồ và số lượng\nTÌNH HUỐNG: Đi chợ, hỏi mua đồ và số lượng. Bạn đóng vai người bán hàng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I need some vegetables.; How many eggs do you want?; Do we have any rice?; Two kilos of tomatoes, please.; supermarket; market; basket; shopping list\nCỤM CŨ CẦN GÀI LẠI: First, boil the water.; Can you pass me the salt?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e039-v02",
+   "en": "pharmacy",
+   "vi": "hiệu thuốc",
+   "emoji": "💊",
+   "ipa": "ˈfɑːrməsi"
+  },
+  {
+   "id": "e039-v03",
+   "en": "restaurant",
+   "vi": "nhà hàng",
+   "emoji": "🍽️",
+   "ipa": "ˈrɛstrɑːnt"
+  },
+  {
+   "id": "e039-v04",
+   "en": "hotel",
+   "vi": "khách sạn",
+   "emoji": "🏨",
+   "ipa": "hoʊˈtɛl"
+  },
+  {
+   "id": "e039-v05",
+   "en": "movie theater",
+   "vi": "rạp chiếu phim",
+   "emoji": "🎦",
+   "ipa": "ˈmuːvi ˈθiətər"
+  },
+  {
+   "id": "e039-v06",
+   "en": "bus stop",
+   "vi": "trạm xe buýt",
+   "emoji": "🚏",
+   "ipa": "bʌs stɑːp"
+  },
+  {
+   "id": "e039-v07",
+   "en": "gas station",
+   "vi": "trạm xăng",
+   "emoji": "⛽",
+   "ipa": "ɡæs ˈsteɪʃən"
+  },
+  {
+   "id": "e039-v08",
+   "en": "across from",
+   "vi": "đối diện",
+   "emoji": "~prep:across",
+   "ipa": "əˈkrɑːs frʌm"
+  },
+  {
+   "id": "e039-v09",
+   "en": "between",
+   "vi": "ở giữa hai nơi",
+   "emoji": "~prep:between",
+   "ipa": "bɪˈtwiːn"
+  },
+  {
+   "id": "e039-v10",
+   "en": "corner",
+   "vi": "góc đường",
+   "emoji": "📐",
+   "ipa": "ˈkɔːrnər"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e039-p01",
+   "en": "Excuse me, where is the post office?",
+   "vi": "Xin hỏi bưu điện ở đâu?",
+   "reply_en": "It's across from the bank."
+  },
+  {
+   "id": "e039-p02",
+   "en": "The pharmacy is between the bank and the hotel.",
+   "vi": "Hiệu thuốc nằm giữa ngân hàng và khách sạn.",
+   "reply_en": "Thank you very much."
+  },
+  {
+   "id": "e039-p03",
+   "en": "Is there a gas station near here?",
+   "vi": "Gần đây có trạm xăng không?",
+   "reply_en": "Yes, there's one on the corner."
+  },
+  {
+   "id": "e039-p04",
+   "en": "It's next to the bus stop.",
+   "vi": "Nó cạnh trạm xe buýt.",
+   "reply_en": "Great, thanks."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Giới từ chỉ vị trí trong phố",
+  "explain_vi": "next to: cạnh. across from: đối diện. between A and B: giữa A và B. on the corner: ở góc đường.",
+  "examples": [
+   "across from the park",
+   "between the school and the market"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e039-v03",
+   "say": "restaurant",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bưu điện",
+    "khách sạn",
+    "nhà hàng"
+   ],
+   "answer": "nhà hàng",
+   "show": "restaurant: nhà hàng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e039-v04",
+   "say": "hotel",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khách sạn",
+    "bưu điện",
+    "trạm xe buýt"
+   ],
+   "answer": "khách sạn",
+   "show": "hotel: khách sạn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e039-v02",
+   "say": "pharmacy",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "post office",
+    "pharmacy",
+    "restaurant"
+   ],
+   "answer": "pharmacy",
+   "show": "pharmacy: hiệu thuốc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e039-v01",
+   "say": "post office",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "across from",
+    "post office",
+    "bus stop"
+   ],
+   "answer": "post office",
+   "show": "post office: bưu điện"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "hotel",
+     "khách sạn"
+    ],
+    [
+     "movie theater",
+     "rạp chiếu phim"
+    ],
+    [
+     "post office",
+     "bưu điện"
+    ],
+    [
+     "gas station",
+     "trạm xăng"
+    ],
+    [
+     "restaurant",
+     "nhà hàng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đối diện",
+   "options": [
+    "corner",
+    "pharmacy",
+    "across from"
+   ],
+   "answer": "across from"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ở giữa hai nơi",
+   "options": [
+    "movie theater",
+    "post office",
+    "between"
+   ],
+   "answer": "between"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The shop is ___ the corner.",
+   "options": [
+    "in",
+    "under",
+    "on"
+   ],
+   "answer": "on",
+   "show": "The shop is on the corner."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The bank is between the hotel ___ the café.",
+   "options": [
+    "with",
+    "and",
+    "to"
+   ],
+   "answer": "and",
+   "show": "The bank is between the hotel and the café."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The movie theater is ___ the park.",
+   "options": [
+    "across from",
+    "next",
+    "between"
+   ],
+   "answer": "across from",
+   "show": "The movie theater is across from the park."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Is there a pharmacy ___ here?",
+   "options": [
+    "near",
+    "between",
+    "next"
+   ],
+   "answer": "near",
+   "show": "Is there a pharmacy near here?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Nó cạnh trạm xe buýt.",
+   "words": [
+    "it's",
+    "stop",
+    "to",
+    "bus",
+    "next",
+    "the"
+   ],
+   "answer": "it's next to the bus stop",
+   "show": "It's next to the bus stop."
+  },
+  {
+   "type": "arrange",
+   "vi": "Xin hỏi bưu điện ở đâu?",
+   "words": [
+    "office",
+    "excuse",
+    "me",
+    "is",
+    "post",
+    "where",
+    "the"
+   ],
+   "answer": "excuse me where is the post office",
+   "show": "Excuse me, where is the post office?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e039-p03",
+   "say": "Is there a gas station near here?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Is there a gas station near here?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e039-d01",
+     "who": "A",
+     "en": "Excuse me. Is there a pharmacy near here?",
+     "vi": "Xin lỗi, gần đây có hiệu thuốc không?"
+    },
+    {
+     "id": "e039-d02",
+     "who": "B",
+     "en": "Yes. It's on Green Street, next to the bank.",
+     "vi": "Có. Ở phố Green, cạnh ngân hàng."
+    },
+    {
+     "id": "e039-d03",
+     "who": "A",
+     "en": "Is it far?",
+     "vi": "Có xa không?"
+    },
+    {
+     "id": "e039-d04",
+     "who": "B",
+     "en": "No. It's across from the bus stop.",
+     "vi": "Không. Đối diện trạm xe buýt."
+    },
+    {
+     "id": "e039-d05",
+     "who": "A",
+     "en": "And where can I eat?",
+     "vi": "Còn chỗ ăn thì ở đâu?"
+    },
+    {
+     "id": "e039-d06",
+     "who": "B",
+     "en": "There's a good restaurant between the movie theater and the hotel.",
+     "vi": "Có nhà hàng ngon nằm giữa rạp phim và khách sạn."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Hiệu thuốc ở cạnh đâu?",
+     "options": [
+      "khách sạn",
+      "ngân hàng",
+      "rạp phim"
+     ],
+     "answer": "ngân hàng"
+    },
+    {
+     "q": "Nhà hàng ở đâu?",
+     "options": [
+      "giữa rạp phim và khách sạn",
+      "đối diện trạm xe",
+      "ở góc phố Green"
+     ],
+     "answer": "giữa rạp phim và khách sạn"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r039",
+   "text": "Our town center is small. The post office is on the corner. Across from the post office, there is a big market. The pharmacy is next to the market. Between the pharmacy and the school, there is a little park where old people sit and talk.",
+   "vi": "Trung tâm thị trấn nhỏ. Bưu điện ở góc đường. Đối diện bưu điện là chợ lớn. Hiệu thuốc cạnh chợ. Giữa hiệu thuốc và trường học có công viên nhỏ, các cụ hay ngồi trò chuyện.",
+   "questions": [
+    {
+     "q": "Đối diện bưu điện là gì?",
+     "options": [
+      "công viên",
+      "cái chợ",
+      "trường học"
+     ],
+     "answer": "cái chợ"
+    },
+    {
+     "q": "Ai hay ngồi ở công viên?",
+     "options": [
+      "người già",
+      "khách du lịch",
+      "trẻ em"
+     ],
+     "answer": "người già"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bưu điện ở đâu?",
+    "answers": [
+     "Where is the post office?"
+    ]
+   },
+   {
+    "vi": "Nó đối diện ngân hàng.",
+    "answers": [
+     "It is across from the bank.",
+     "It is opposite the bank."
+    ]
+   },
+   {
+    "audio_id": "e039-d05",
+    "answers": [
+     "And where can I eat?"
+    ]
+   },
+   {
+    "audio_id": "e039-d01",
+    "answers": [
+     "Excuse me. Is there a pharmacy near here?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "The pharmacy is between the bank and the hotel.",
+    "It's next to the bus stop."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Một người mới đến hỏi các địa điểm quanh khu bạn ở",
+  "role": "một người khách mới đến khu phố"
+ },
+ "pron": {
+  "title": "can và can't",
+  "explain": "Can trong câu khẳng định đọc nhẹ /kən/, nhấn vào động từ. Can't đọc rõ và dài /kænt/. Nghe nhầm hai từ này là nghĩa ngược hẳn.",
+  "words": [
+   {
+    "id": "w07-01",
+    "en": "can",
+    "ipa": "kæn"
+   },
+   {
+    "id": "w07-02",
+    "en": "can't",
+    "ipa": "kænt"
+   },
+   {
+    "id": "w07-03",
+    "en": "swim",
+    "ipa": "swɪm"
+   },
+   {
+    "id": "w07-04",
+    "en": "drive",
+    "ipa": "draɪv"
+   },
+   {
+    "id": "w07-05",
+    "en": "left",
+    "ipa": "lɛft"
+   },
+   {
+    "id": "w07-06",
+    "en": "right",
+    "ipa": "raɪt"
+   }
+  ]
+ }
 }

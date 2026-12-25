@@ -1,0 +1,480 @@
+{
+ "day": 236,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Cho phép và bắt buộc: let, make",
+ "hero": "🔓",
+ "goal": "Nói bố mẹ cho con hay bắt con làm gì.",
+ "vocab": [
+  {
+   "id": "e236-v01",
+   "en": "let",
+   "vi": "để cho",
+   "emoji": "🔓",
+   "ipa": "lɛt"
+  },
+  {
+   "id": "e236-v02",
+   "en": "force",
+   "vi": "ép buộc",
+   "emoji": "👉",
+   "ipa": "fɔːrs"
+  },
+  {
+   "id": "e236-v03",
+   "en": "screen time",
+   "vi": "thời gian dùng màn hình",
+   "emoji": "📱",
+   "ipa": "skriːn taɪm"
+  },
+  {
+   "id": "e236-v04",
+   "en": "sleepover",
+   "vi": "ngủ qua đêm nhà bạn",
+   "emoji": "🛌",
+   "ipa": "ˈsliːpoʊvər"
+  },
+  {
+   "id": "e236-v05",
+   "en": "discipline",
+   "vi": "kỷ luật",
+   "emoji": "📏",
+   "ipa": "ˈdɪsɪˌplɪn"
+  },
+  {
+   "id": "e236-v06",
+   "en": "freedom",
+   "vi": "quyền tự do",
+   "emoji": "🕊️",
+   "ipa": "ˈfriːdəm"
+  },
+  {
+   "id": "e236-v07",
+   "en": "spoil",
+   "vi": "nuông chiều",
+   "emoji": "🍭",
+   "ipa": "spɔɪl"
+  },
+  {
+   "id": "e236-v08",
+   "en": "earn",
+   "vi": "tự làm để được",
+   "emoji": "🏅",
+   "ipa": "ɜːrn"
+  },
+  {
+   "id": "e236-v09",
+   "en": "condition",
+   "vi": "điều kiện",
+   "emoji": "📌",
+   "ipa": "kənˈdɪʃən"
+  },
+  {
+   "id": "e236-v10",
+   "en": "benefit",
+   "vi": "lợi ích",
+   "emoji": "➕",
+   "ipa": "ˈbɛnɪˌfɪt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e236-p01",
+   "en": "We don't let them use phones at dinner.",
+   "vi": "Chúng tôi không cho con dùng điện thoại lúc ăn.",
+   "reply_en": "Neither do we."
+  },
+  {
+   "id": "e236-p02",
+   "en": "My parents made me practice every day.",
+   "vi": "Bố mẹ bắt tôi tập hằng ngày.",
+   "reply_en": "Are you glad now?"
+  },
+  {
+   "id": "e236-p03",
+   "en": "She's allowed to stay up late on Fridays.",
+   "vi": "Cháu được thức khuya tối thứ Sáu.",
+   "reply_en": "How late?"
+  },
+  {
+   "id": "e236-p04",
+   "en": "He has to earn his screen time.",
+   "vi": "Nó phải làm việc nhà mới được dùng máy.",
+   "reply_en": "What does he do?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "let, make, be allowed to",
+  "explain_vi": "let + người + nguyên mẫu. make + người + nguyên mẫu (bắt buộc). allow + người + to. Bị động dùng be allowed to.",
+  "examples": [
+   "Let him try.",
+   "They made us wait.",
+   "We weren't allowed to go."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e236-v09",
+   "say": "condition",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thời gian dùng màn hình",
+    "để cho",
+    "điều kiện"
+   ],
+   "answer": "điều kiện",
+   "show": "condition: điều kiện"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e236-v08",
+   "say": "earn",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tự làm để được",
+    "thời gian dùng màn hình",
+    "lợi ích"
+   ],
+   "answer": "tự làm để được",
+   "show": "earn: tự làm để được"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e236-v10",
+   "say": "benefit",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "let",
+    "condition",
+    "benefit"
+   ],
+   "answer": "benefit",
+   "show": "benefit: lợi ích"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e236-v03",
+   "say": "screen time",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "screen time",
+    "benefit",
+    "freedom"
+   ],
+   "answer": "screen time",
+   "show": "screen time: thời gian dùng màn hình"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "benefit",
+     "lợi ích"
+    ],
+    [
+     "sleepover",
+     "ngủ qua đêm nhà bạn"
+    ],
+    [
+     "let",
+     "để cho"
+    ],
+    [
+     "discipline",
+     "kỷ luật"
+    ],
+    [
+     "screen time",
+     "thời gian dùng màn hình"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "kỷ luật",
+   "options": [
+    "screen time",
+    "discipline",
+    "force"
+   ],
+   "answer": "discipline"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nuông chiều",
+   "options": [
+    "freedom",
+    "spoil",
+    "earn"
+   ],
+   "answer": "spoil"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We don't allow the children ___ TV before homework.",
+   "options": [
+    "watch",
+    "to watch",
+    "watching"
+   ],
+   "answer": "to watch",
+   "show": "We don't allow the children to watch TV before homework."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The teacher made the class ___ the poem again.",
+   "options": [
+    "read",
+    "to read",
+    "reading"
+   ],
+   "answer": "read",
+   "show": "The teacher made the class read the poem again."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My mom doesn't ___ me stay out late.",
+   "options": [
+    "permit",
+    "allow",
+    "let"
+   ],
+   "answer": "let",
+   "show": "My mom doesn't let me stay out late."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He isn't ___ to drive yet.",
+   "options": [
+    "let",
+    "allowed",
+    "made"
+   ],
+   "answer": "allowed",
+   "show": "He isn't allowed to drive yet."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nó phải làm việc nhà mới được dùng máy.",
+   "words": [
+    "time",
+    "screen",
+    "to",
+    "has",
+    "his",
+    "earn",
+    "he"
+   ],
+   "answer": "he has to earn his screen time",
+   "show": "He has to earn his screen time."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cháu được thức khuya tối thứ Sáu.",
+   "words": [
+    "up",
+    "stay",
+    "she's",
+    "on",
+    "to",
+    "Fridays",
+    "late",
+    "allowed"
+   ],
+   "answer": "she's allowed to stay up late on Fridays",
+   "show": "She's allowed to stay up late on Fridays.",
+   "also": [
+    "on fridays she's allowed to stay up late"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e236-p02",
+   "say": "My parents made me practice every day.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "My parents made me practice every day."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e236-d01",
+     "who": "A",
+     "en": "Do you let your daughter have a phone?",
+     "vi": ""
+    },
+    {
+     "id": "e236-d02",
+     "who": "B",
+     "en": "Not yet. She's only ten.",
+     "vi": ""
+    },
+    {
+     "id": "e236-d03",
+     "who": "A",
+     "en": "Everyone in her class has one.",
+     "vi": ""
+    },
+    {
+     "id": "e236-d04",
+     "who": "B",
+     "en": "So she tells me. Daily.",
+     "vi": ""
+    },
+    {
+     "id": "e236-d05",
+     "who": "A",
+     "en": "We gave ours one, but we don't allow it in the bedroom.",
+     "vi": ""
+    },
+    {
+     "id": "e236-d06",
+     "who": "B",
+     "en": "Does that work?",
+     "vi": ""
+    },
+    {
+     "id": "e236-d07",
+     "who": "A",
+     "en": "Mostly. We had to make the same rule for ourselves.",
+     "vi": ""
+    },
+    {
+     "id": "e236-d08",
+     "who": "B",
+     "en": "Ah. That's the part I'm not ready for.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How old is the daughter?",
+     "options": [
+      "Fourteen",
+      "Ten",
+      "Seven"
+     ],
+     "answer": "Ten"
+    },
+    {
+     "q": "What rule does the first speaker have?",
+     "options": [
+      "No phone in the bedroom",
+      "Phones only at school",
+      "No phone at all"
+     ],
+     "answer": "No phone in the bedroom"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r236",
+   "text": "My father never forced me to study. He let me do whatever I liked after dinner, on one condition: I had to explain to him one thing I had learned that day. He had left school at eleven, and he listened with great attention. I thought it was for my benefit. Years later my mother told me that he was using my lessons to read the newspaper better. After he died, we found a box of small notebooks under his bed. Every evening he had written down what I had taught him, in big, careful letters, with the date. Some of the facts were wrong, because I hadn't always listened in class. He had corrected those in red. On the last page there was only one line: \"Today I learned about the moon.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was the father's condition?",
+     "options": [
+      "Going to bed early",
+      "Explaining one thing learned that day",
+      "Doing homework first"
+     ],
+     "answer": "Explaining one thing learned that day"
+    },
+    {
+     "q": "Why did he listen so carefully?",
+     "options": [
+      "To test the teacher",
+      "To improve his own reading",
+      "He was bored"
+     ],
+     "answer": "To improve his own reading"
+    },
+    {
+     "q": "What did the family find in the box?",
+     "options": [
+      "Letters from the teacher",
+      "Notebooks about the child's lessons",
+      "Old newspapers"
+     ],
+     "answer": "Notebooks about the child's lessons"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bố mẹ không cho tôi đi chơi khuya.",
+    "answers": [
+     "My parents did not let me stay out late.",
+     "My parents did not allow me to stay out late.",
+     "My parents do not let me go out late."
+    ]
+   },
+   {
+    "vi": "Cô giáo bắt chúng tôi viết lại.",
+    "answers": [
+     "The teacher made us write it again.",
+     "The teacher made us rewrite it.",
+     "Our teacher made us write it again."
+    ]
+   },
+   {
+    "audio_id": "e236-d02",
+    "answers": [
+     "Not yet. She's only ten."
+    ]
+   },
+   {
+    "audio_id": "e236-d03",
+    "answers": [
+     "Everyone in her class has one."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Ngày bé bố mẹ cho bạn làm gì, bắt bạn làm gì? Giờ bạn nghĩ sao?",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "So cách nuôi dạy con với một phụ huynh có quan điểm khác",
+  "role": "một phụ huynh khá nghiêm"
+ },
+ "pron": {
+  "title": "Nhịp điệu câu tiếng Anh",
+  "explain": "Âm nhấn cách nhau khá đều, âm không nhấn bị dồn nhanh vào giữa. Đừng đọc mọi âm tiết dài bằng nhau.",
+  "words": [
+   {
+    "id": "w40-01",
+    "en": "cats chase mice",
+    "ipa": "kæts tʃeɪs maɪs"
+   },
+   {
+    "id": "w40-02",
+    "en": "the cats are chasing the mice",
+    "ipa": "ðə kæts ɑːr ˈtʃeɪsɪŋ ðə maɪs"
+   },
+   {
+    "id": "w40-03",
+    "en": "I want to go",
+    "ipa": "aɪ wɑːnt tuː ɡoʊ"
+   },
+   {
+    "id": "w40-04",
+    "en": "tell me what you think",
+    "ipa": "tɛl miː wʌt juː θɪŋk"
+   },
+   {
+    "id": "w40-05",
+    "en": "what do you do",
+    "ipa": "wʌt duː juː duː"
+   }
+  ]
+ }
+}

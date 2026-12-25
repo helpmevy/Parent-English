@@ -1,243 +1,463 @@
 {
-  "day": 123,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "So sánh hơn",
-  "hero": "📊",
-  "goal": "Cuối ngày bạn có thể: so sánh hai sự vật, hai người.",
-  "vocab": [
-    {
-      "id": "d123-v01",
-      "en": "bigger than",
-      "vi": "lớn hơn",
-      "emoji": "📊"
-    },
-    {
-      "id": "d123-v02",
-      "en": "cheaper than",
-      "vi": "rẻ hơn",
-      "emoji": "📊"
-    },
-    {
-      "id": "d123-v03",
-      "en": "more expensive than",
-      "vi": "đắt hơn",
-      "emoji": "📊"
-    },
-    {
-      "id": "d123-v04",
-      "en": "better than",
-      "vi": "tốt hơn",
-      "emoji": "📊"
-    },
-    {
-      "id": "d123-v05",
-      "en": "worse than",
-      "vi": "tệ hơn",
-      "emoji": "📊"
-    },
-    {
-      "id": "d123-v06",
-      "en": "easier than",
-      "vi": "dễ hơn",
-      "emoji": "📊"
-    },
-    {
-      "id": "d123-v07",
-      "en": "more comfortable",
-      "vi": "thoải mái hơn",
-      "emoji": "📊"
-    },
-    {
-      "id": "d123-v08",
-      "en": "as ... as",
-      "vi": "bằng, như",
-      "emoji": "📊"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d123-p01",
-      "en": "This phone is cheaper than that one.",
-      "vi": "Chiếc điện thoại này rẻ hơn chiếc kia.",
-      "reply_en": "But is it better?"
-    },
-    {
-      "id": "d123-p02",
-      "en": "My house is bigger than his.",
-      "vi": "Nhà tôi lớn hơn nhà anh ấy.",
-      "reply_en": "Really?"
-    },
-    {
-      "id": "d123-p03",
-      "en": "Is English harder than Vietnamese?",
-      "vi": "Tiếng Anh khó hơn tiếng Việt à?",
-      "reply_en": "It depends."
-    },
-    {
-      "id": "d123-p04",
-      "en": "This chair is as comfortable as the sofa.",
-      "vi": "Cái ghế này thoải mái như sô-pha.",
-      "reply_en": "I agree."
-    }
-  ],
-  "grammar_tip": {
-    "title": "So sánh hơn",
-    "explain_vi": "Tính từ ngắn + er + than (bigger than). Tính từ dài: more + tính từ + than (more expensive than). Bất quy tắc: good thành better, bad thành worse.",
-    "examples": [
-      "taller than",
-      "more interesting than"
-    ]
+ "day": 123,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Đã từng đến hay đang đi: been và gone",
+ "hero": "🧭",
+ "goal": "Phân biệt đã đi rồi về và đi chưa về.",
+ "vocab": [
+  {
+   "id": "e123-v01",
+   "en": "gone",
+   "vi": "đã đi chưa về",
+   "emoji": "🚶",
+   "ipa": "ɡɔːn"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d123-v05",
-      "options": [
-        "worse than",
-        "cheaper than",
-        "better than"
-      ],
-      "answer": "worse than"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d123-v03",
-      "options": [
-        "as ... as",
-        "bigger than",
-        "more expensive than"
-      ],
-      "answer": "more expensive than"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d123-v02",
-      "options": [
-        "more expensive than",
-        "worse than",
-        "cheaper than"
-      ],
-      "answer": "cheaper than"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d123-v07",
-      "options": [
-        "more expensive than",
-        "more comfortable",
-        "better than"
-      ],
-      "answer": "more comfortable"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "more comfortable",
-          "thoải mái hơn"
-        ],
-        [
-          "as ... as",
-          "bằng, như"
-        ],
-        [
-          "easier than",
-          "dễ hơn"
-        ],
-        [
-          "cheaper than",
-          "rẻ hơn"
-        ],
-        [
-          "worse than",
-          "tệ hơn"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "rẻ hơn",
-      "options": [
-        "worse than",
-        "more expensive than",
-        "cheaper than"
-      ],
-      "answer": "cheaper than"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "thoải mái hơn",
-      "options": [
-        "more comfortable",
-        "better than",
-        "easier than"
-      ],
-      "answer": "more comfortable"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chiếc điện thoại này rẻ hơn chiếc kia.",
-      "words": [
-        "is",
-        "than",
-        "cheaper",
-        "that",
-        "one.",
-        "This",
-        "phone"
-      ],
-      "answer": "This phone is cheaper than that one."
-    },
-    {
-      "type": "arrange",
-      "vi": "Nhà tôi lớn hơn nhà anh ấy.",
-      "words": [
-        "is",
-        "bigger",
-        "house",
-        "My",
-        "his.",
-        "than"
-      ],
-      "answer": "My house is bigger than his."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tiếng Anh khó hơn tiếng Việt à?",
-      "words": [
-        "than",
-        "Is",
-        "English",
-        "harder",
-        "Vietnamese?"
-      ],
-      "answer": "Is English harder than Vietnamese?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cái ghế này thoải mái như sô-pha.",
-      "words": [
-        "is",
-        "as",
-        "This",
-        "chair",
-        "the",
-        "as",
-        "sofa.",
-        "comfortable"
-      ],
-      "answer": "This chair is as comfortable as the sofa."
-    }
-  ],
-  "review_from": [
-    121,
-    122
-  ],
-  "speaking": {
-    "scenario_vi": "So sánh hai sự vật, hai người",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 123/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: So sánh hai sự vật, hai người\nTÌNH HUỐNG: So sánh hai sự vật, hai người. Bạn đóng vai người bạn khi mua sắm; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): This phone is cheaper than that one.; My house is bigger than his.; Is English harder than Vietnamese?; This chair is as comfortable as the sofa.; bigger than; cheaper than; more expensive than; better than\nCỤM CŨ CẦN GÀI LẠI: I totally agree with you.; I see your point, but I think differently.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e123-v02",
+   "en": "hot spring",
+   "vi": "suối nước nóng",
+   "emoji": "♨️",
+   "ipa": "hɑːt sprɪŋ"
+  },
+  {
+   "id": "e123-v03",
+   "en": "several times",
+   "vi": "nhiều lần",
+   "emoji": "🔁",
+   "ipa": "ˈsɛvrəl taɪmz"
+  },
+  {
+   "id": "e123-v04",
+   "en": "pagoda",
+   "vi": "ngôi chùa",
+   "emoji": "🛕",
+   "ipa": "pəˈɡoʊdə"
+  },
+  {
+   "id": "e123-v05",
+   "en": "cave",
+   "vi": "hang động",
+   "emoji": "🕳️",
+   "ipa": "keɪv"
+  },
+  {
+   "id": "e123-v06",
+   "en": "waterfall",
+   "vi": "thác nước",
+   "emoji": "💦",
+   "ipa": "ˈwɔːtərˌfɔːl"
+  },
+  {
+   "id": "e123-v07",
+   "en": "island",
+   "vi": "hòn đảo",
+   "emoji": "🏝️",
+   "ipa": "ˈaɪlənd"
+  },
+  {
+   "id": "e123-v08",
+   "en": "lately",
+   "vi": "dạo này",
+   "emoji": "🗓️",
+   "ipa": "ˈleɪtli"
+  },
+  {
+   "id": "e123-v09",
+   "en": "around here",
+   "vi": "quanh đây",
+   "emoji": "📌",
+   "ipa": "əˈraʊnd hɪr"
+  },
+  {
+   "id": "e123-v10",
+   "en": "come back",
+   "vi": "trở lại",
+   "emoji": "🔙",
+   "ipa": "kʌm bæk"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e123-p01",
+   "en": "He's gone to lunch.",
+   "vi": "Anh ấy đi ăn trưa rồi.",
+   "reply_en": "When will he be back?"
+  },
+  {
+   "id": "e123-p02",
+   "en": "I've been to that cave twice.",
+   "vi": "Tôi đến hang đó hai lần rồi.",
+   "reply_en": "Is it worth seeing?"
+  },
+  {
+   "id": "e123-p03",
+   "en": "Have you been anywhere nice lately?",
+   "vi": "Dạo này bạn có đi đâu hay không?",
+   "reply_en": "Just to my hometown."
+  },
+  {
+   "id": "e123-p04",
+   "en": "She's never been to the south.",
+   "vi": "Cô ấy chưa từng vào miền Nam.",
+   "reply_en": "We should take her."
+  }
+ ],
+ "grammar_tip": {
+  "title": "been to và gone to",
+  "explain_vi": "have been to: đã đến đó và đã về. have gone to: đi rồi, hiện chưa về. never đứng giữa have và phân từ.",
+  "examples": [
+   "I've been to Hue.",
+   "He's gone to Hue.",
+   "I've never been there."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e123-v05",
+   "say": "cave",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhiều lần",
+    "quanh đây",
+    "hang động"
+   ],
+   "answer": "hang động",
+   "show": "cave: hang động"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e123-v10",
+   "say": "come back",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trở lại",
+    "ngôi chùa",
+    "thác nước"
+   ],
+   "answer": "trở lại",
+   "show": "come back: trở lại"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e123-v01",
+   "say": "gone",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "gone",
+    "cave",
+    "come back"
+   ],
+   "answer": "gone",
+   "show": "gone: đã đi chưa về"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e123-v07",
+   "say": "island",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "around here",
+    "island",
+    "hot spring"
+   ],
+   "answer": "island",
+   "show": "island: hòn đảo"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "island",
+     "hòn đảo"
+    ],
+    [
+     "hot spring",
+     "suối nước nóng"
+    ],
+    [
+     "cave",
+     "hang động"
+    ],
+    [
+     "come back",
+     "trở lại"
+    ],
+    [
+     "lately",
+     "dạo này"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "quanh đây",
+   "options": [
+    "lately",
+    "cave",
+    "around here"
+   ],
+   "answer": "around here"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dạo này",
+   "options": [
+    "cave",
+    "hot spring",
+    "lately"
+   ],
+   "answer": "lately"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I have ___ to Nha Trang three times. I love it.",
+   "options": [
+    "been",
+    "go",
+    "gone"
+   ],
+   "answer": "been",
+   "show": "I have been to Nha Trang three times. I love it."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Lan isn't here. She has ___ to the market.",
+   "options": [
+    "go",
+    "gone",
+    "been"
+   ],
+   "answer": "gone",
+   "show": "Lan isn't here. She has gone to the market."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "They have ___ seen an island before.",
+   "options": [
+    "ever",
+    "no",
+    "never"
+   ],
+   "answer": "never",
+   "show": "They have never seen an island before."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Have you ___ been to a waterfall?",
+   "options": [
+    "ago",
+    "ever",
+    "yet"
+   ],
+   "answer": "ever",
+   "show": "Have you ever been to a waterfall?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Anh ấy đi ăn trưa rồi.",
+   "words": [
+    "to",
+    "lunch",
+    "he's",
+    "gone"
+   ],
+   "answer": "he's gone to lunch",
+   "show": "He's gone to lunch."
+  },
+  {
+   "type": "arrange",
+   "vi": "Dạo này bạn có đi đâu hay không?",
+   "words": [
+    "lately",
+    "been",
+    "nice",
+    "anywhere",
+    "Have",
+    "you"
+   ],
+   "answer": "Have you been anywhere nice lately",
+   "show": "Have you been anywhere nice lately?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e123-p04",
+   "say": "She's never been to the south.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She's never been to the south."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e123-d01",
+     "who": "A",
+     "en": "Excuse me, is Mr. Khoa in?",
+     "vi": "Xin hỏi, anh Khoa có ở đây không?"
+    },
+    {
+     "id": "e123-d02",
+     "who": "B",
+     "en": "No, sorry. He's gone to the bank.",
+     "vi": "Không ạ. Anh ấy đi ngân hàng rồi."
+    },
+    {
+     "id": "e123-d03",
+     "who": "A",
+     "en": "Oh. Has he been to our office this week?",
+     "vi": "Ồ. Tuần này anh ấy ghé văn phòng chúng tôi chưa?"
+    },
+    {
+     "id": "e123-d04",
+     "who": "B",
+     "en": "I don't think so. He's been very busy lately.",
+     "vi": "Chắc chưa. Dạo này anh ấy bận lắm."
+    },
+    {
+     "id": "e123-d05",
+     "who": "A",
+     "en": "I've been here twice to see him!",
+     "vi": "Tôi đã đến đây hai lần để gặp anh ấy rồi!"
+    },
+    {
+     "id": "e123-d06",
+     "who": "B",
+     "en": "I'm sorry. I'll tell him you came.",
+     "vi": "Xin lỗi. Tôi sẽ báo là anh đã đến."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Where is Mr. Khoa?",
+     "options": [
+      "He is at home",
+      "He has gone to the bank",
+      "He is in a meeting"
+     ],
+     "answer": "He has gone to the bank"
+    },
+    {
+     "q": "How many times has the visitor come?",
+     "options": [
+      "Twice",
+      "Once",
+      "Three times"
+     ],
+     "answer": "Twice"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r123",
+   "text": "Phong Nha is famous for its caves. Many visitors have been there once and then come back again. My brother has been three times. Last week he went again with his friends, and he hasn't come back yet. My mother keeps asking, \"Has he decided to live in the cave?\" Yesterday he finally sent a photo. He was standing next to an underground river, and he looked very happy. \"I've been busy,\" he wrote. \"I've helped a group of scientists carry their bags.\" He also said that he has seen a cave with a forest inside it! My mother read the message twice. Then she started to pack her own bag.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What is Phong Nha famous for?",
+     "options": [
+      "Its beaches",
+      "Its markets",
+      "Its caves"
+     ],
+     "answer": "Its caves"
+    },
+    {
+     "q": "Has the brother come back?",
+     "options": [
+      "Yes, last week",
+      "Yes, yesterday",
+      "No, not yet"
+     ],
+     "answer": "No, not yet"
+    },
+    {
+     "q": "How has the brother been busy?",
+     "options": [
+      "He has worked in a hotel",
+      "He has helped some scientists",
+      "He has sold souvenirs"
+     ],
+     "answer": "He has helped some scientists"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Anh ấy đi chợ rồi.",
+    "answers": [
+     "He has gone to the market.",
+     "He went to the market."
+    ]
+   },
+   {
+    "vi": "Bạn đến Đà Lạt mấy lần rồi?",
+    "answers": [
+     "How many times have you been to Da Lat?",
+     "How many times have you visited Da Lat?"
+    ]
+   },
+   {
+    "audio_id": "e123-d06",
+    "answers": [
+     "I'm sorry. I'll tell him you came."
+    ]
+   },
+   {
+    "audio_id": "e123-d05",
+    "answers": [
+     "I've been here twice to see him!"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể hai nơi bạn từng đến và một nơi bạn chưa đến.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi tìm người vắng mặt và kể nơi đã từng đến",
+  "role": "một người khách đang tìm đồng nghiệp của tôi"
+ },
+ "pron": {
+  "title": "Rút gọn 've và 's",
+  "explain": "I've, we've: thêm âm /v/ thật nhẹ sau đại từ. he's, she's: thêm âm /z/. Bỏ mất âm này là người nghe tưởng bạn nói thì khác.",
+  "words": [
+   {
+    "id": "w21-01",
+    "en": "I've",
+    "ipa": "aɪv"
+   },
+   {
+    "id": "w21-02",
+    "en": "you've",
+    "ipa": "juːv"
+   },
+   {
+    "id": "w21-03",
+    "en": "we've",
+    "ipa": "wiːv"
+   },
+   {
+    "id": "w21-04",
+    "en": "he's",
+    "ipa": "hiːz"
+   },
+   {
+    "id": "w21-05",
+    "en": "she's",
+    "ipa": "ʃiːz"
+   },
+   {
+    "id": "w21-06",
+    "en": "they've",
+    "ipa": "ðeɪv"
+   }
+  ]
+ }
 }

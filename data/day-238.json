@@ -1,0 +1,473 @@
+{
+ "day": 238,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Họp phụ huynh",
+ "hero": "👨‍👩‍👧",
+ "goal": "Xin phát biểu, hỏi và góp ý trước đông người.",
+ "vocab": [
+  {
+   "id": "e238-v01",
+   "en": "parents' meeting",
+   "vi": "cuộc họp phụ huynh",
+   "emoji": "👨‍👩‍👧",
+   "ipa": "ˈpɛrənts ˈmiːtɪŋ"
+  },
+  {
+   "id": "e238-v02",
+   "en": "committee",
+   "vi": "ban đại diện",
+   "emoji": "👥",
+   "ipa": "kəˈmɪti"
+  },
+  {
+   "id": "e238-v03",
+   "en": "contribute",
+   "vi": "góp phần",
+   "emoji": "🤲",
+   "ipa": "kənˈtrɪbjuːt"
+  },
+  {
+   "id": "e238-v04",
+   "en": "field trip",
+   "vi": "chuyến tham quan của trường",
+   "emoji": "🚌",
+   "ipa": "fiːld trɪp"
+  },
+  {
+   "id": "e238-v05",
+   "en": "permission slip",
+   "vi": "giấy đồng ý của phụ huynh",
+   "emoji": "📝",
+   "ipa": "pərˈmɪʃən slɪp"
+  },
+  {
+   "id": "e238-v06",
+   "en": "raise money",
+   "vi": "gây quỹ",
+   "emoji": "💰",
+   "ipa": "reɪz ˈmʌni"
+  },
+  {
+   "id": "e238-v07",
+   "en": "objection",
+   "vi": "ý kiến phản đối",
+   "emoji": "✋",
+   "ipa": "ɑːbˈdʒɛkʃən"
+  },
+  {
+   "id": "e238-v08",
+   "en": "majority",
+   "vi": "phần đông",
+   "emoji": "📊",
+   "ipa": "məˈdʒɔːrɪti"
+  },
+  {
+   "id": "e238-v09",
+   "en": "treasurer",
+   "vi": "thủ quỹ",
+   "emoji": "🧮",
+   "ipa": "ˈtrɛʒərər"
+  },
+  {
+   "id": "e238-v10",
+   "en": "botanical garden",
+   "vi": "vườn thực vật",
+   "emoji": "🌿",
+   "ipa": "bəˈtænɪkəl ˈɡɑːrdən"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e238-p01",
+   "en": "May I ask a question about the field trip?",
+   "vi": "Tôi xin hỏi về chuyến tham quan được không?",
+   "reply_en": "Go ahead."
+  },
+  {
+   "id": "e238-p02",
+   "en": "Some parents are worried about safety.",
+   "vi": "Một số phụ huynh lo chuyện an toàn.",
+   "reply_en": "We'll have six adults."
+  },
+  {
+   "id": "e238-p03",
+   "en": "I'd like to raise an objection.",
+   "vi": "Tôi xin có ý kiến phản đối.",
+   "reply_en": "Please explain."
+  },
+  {
+   "id": "e238-p04",
+   "en": "I'm happy to help organize it.",
+   "vi": "Tôi sẵn lòng phụ tổ chức.",
+   "reply_en": "That's very kind."
+  }
+ ],
+ "grammar_tip": {
+  "title": "both, either, neither",
+  "explain_vi": "Nói về hai lựa chọn. both + danh từ số nhiều: cả hai. either + danh từ số ít: một trong hai, cái nào cũng được. neither + danh từ số ít: cả hai đều không.",
+  "examples": [
+   "Both trips are nice.",
+   "Either day is fine.",
+   "Neither bus was late."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e238-v01",
+   "say": "parents' meeting",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giấy đồng ý của phụ huynh",
+    "cuộc họp phụ huynh",
+    "gây quỹ"
+   ],
+   "answer": "cuộc họp phụ huynh",
+   "show": "parents' meeting: cuộc họp phụ huynh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e238-v08",
+   "say": "majority",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "vườn thực vật",
+    "chuyến tham quan của trường",
+    "phần đông"
+   ],
+   "answer": "phần đông",
+   "show": "majority: phần đông"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e238-v04",
+   "say": "field trip",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "field trip",
+    "majority",
+    "contribute"
+   ],
+   "answer": "field trip",
+   "show": "field trip: chuyến tham quan của trường"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e238-v03",
+   "say": "contribute",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "majority",
+    "treasurer",
+    "contribute"
+   ],
+   "answer": "contribute",
+   "show": "contribute: góp phần"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "permission slip",
+     "giấy đồng ý của phụ huynh"
+    ],
+    [
+     "raise money",
+     "gây quỹ"
+    ],
+    [
+     "field trip",
+     "chuyến tham quan của trường"
+    ],
+    [
+     "majority",
+     "phần đông"
+    ],
+    [
+     "objection",
+     "ý kiến phản đối"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "gây quỹ",
+   "options": [
+    "raise money",
+    "botanical garden",
+    "objection"
+   ],
+   "answer": "raise money"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ý kiến phản đối",
+   "options": [
+    "objection",
+    "permission slip",
+    "committee"
+   ],
+   "answer": "objection"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Saturday or Sunday? ___ day is fine, so you choose.",
+   "options": [
+    "Either",
+    "Neither",
+    "Both"
+   ],
+   "answer": "Either",
+   "show": "Saturday or Sunday? Either day is fine, so you choose."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "May I ___ a suggestion?",
+   "options": [
+    "do",
+    "make",
+    "say"
+   ],
+   "answer": "make",
+   "show": "May I make a suggestion?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ trips are interesting, so it's hard to choose.",
+   "options": [
+    "Neither",
+    "Either",
+    "Both"
+   ],
+   "answer": "Both",
+   "show": "Both trips are interesting, so it's hard to choose."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Most parents are ___ favor of the change.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "in",
+   "show": "Most parents are in favor of the change."
+  },
+  {
+   "type": "arrange",
+   "vi": "Một số phụ huynh lo chuyện an toàn.",
+   "words": [
+    "parents",
+    "safety",
+    "are",
+    "worried",
+    "about",
+    "some"
+   ],
+   "answer": "some parents are worried about safety",
+   "show": "Some parents are worried about safety."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi xin có ý kiến phản đối.",
+   "words": [
+    "raise",
+    "an",
+    "to",
+    "I'd",
+    "objection",
+    "like"
+   ],
+   "answer": "I'd like to raise an objection",
+   "show": "I'd like to raise an objection."
+  },
+  {
+   "type": "type",
+   "audio_id": "e238-p03",
+   "say": "I'd like to raise an objection.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'd like to raise an objection."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e238-d01",
+     "who": "A",
+     "en": "The next item is the trip to the mountains. Any questions?",
+     "vi": ""
+    },
+    {
+     "id": "e238-d02",
+     "who": "B",
+     "en": "May I ask how long the bus ride is?",
+     "vi": ""
+    },
+    {
+     "id": "e238-d03",
+     "who": "A",
+     "en": "About four hours each way.",
+     "vi": ""
+    },
+    {
+     "id": "e238-d04",
+     "who": "B",
+     "en": "That's a long day for six-year-olds. Have you thought of somewhere closer?",
+     "vi": ""
+    },
+    {
+     "id": "e238-d05",
+     "who": "A",
+     "en": "The committee also looked at the botanical garden.",
+     "vi": ""
+    },
+    {
+     "id": "e238-d06",
+     "who": "B",
+     "en": "I'd be in favor of that. It's only thirty minutes away.",
+     "vi": ""
+    },
+    {
+     "id": "e238-d07",
+     "who": "A",
+     "en": "Would anyone object? No? Could you help us organize it?",
+     "vi": ""
+    },
+    {
+     "id": "e238-d08",
+     "who": "B",
+     "en": "Next time I'm sitting at the back.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why is the parent against the mountain trip?",
+     "options": [
+      "The bus is very old",
+      "It is too expensive",
+      "It is too far for small children"
+     ],
+     "answer": "It is too far for small children"
+    },
+    {
+     "q": "Where might they go instead?",
+     "options": [
+      "The botanical garden",
+      "The beach",
+      "A museum"
+     ],
+     "answer": "The botanical garden"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r238",
+   "text": "Our parents' meetings follow strict traditions. We all arrive late. We sit on chairs made for children of seven. One father asks about fees, one mother asks about air conditioning, and someone's grandfather explains how schools used to be better. At the end, the teacher asks for volunteers, and the whole room becomes very interested in its shoes. This year I looked up too soon. I am now the treasurer. The job is not as easy as it looks. Last month I counted the money for the field trip three times and got three different numbers. Finally I asked my daughter, who is nine, to help me. She found the mistake in two minutes: I had added the date. Next year I will do what everyone else does. I have already chosen a very interesting pair of shoes.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What happens when volunteers are needed?",
+     "options": [
+      "The meeting stops at once",
+      "Everyone raises a hand",
+      "Everyone looks down"
+     ],
+     "answer": "Everyone looks down"
+    },
+    {
+     "q": "What happened to the writer?",
+     "options": [
+      "The writer became a teacher",
+      "The writer went home",
+      "The writer became treasurer"
+     ],
+     "answer": "The writer became treasurer"
+    },
+    {
+     "q": "What mistake did the writer make?",
+     "options": [
+      "Forgot the meeting",
+      "Added the date to the money",
+      "Lost some of the money"
+     ],
+     "answer": "Added the date to the money"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi xin góp một ý.",
+    "answers": [
+     "May I make a suggestion?",
+     "I would like to make a suggestion."
+    ]
+   },
+   {
+    "vi": "Phần đông phụ huynh tán thành.",
+    "answers": [
+     "Most parents agree.",
+     "The majority of parents agree.",
+     "Most parents are in favor."
+    ]
+   },
+   {
+    "audio_id": "e238-d08",
+    "answers": [
+     "Next time I'm sitting at the back."
+    ]
+   },
+   {
+    "audio_id": "e238-d02",
+    "answers": [
+     "May I ask how long the bus ride is?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết ý kiến ngắn về chuyến dã ngoại của lớp: ủng hộ gì, lo gì.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phát biểu về chuyến dã ngoại ở buổi họp",
+  "role": "trưởng ban phụ huynh chủ tọa"
+ },
+ "pron": {
+  "title": "Nhịp điệu câu tiếng Anh",
+  "explain": "Âm nhấn cách nhau khá đều, âm không nhấn bị dồn nhanh vào giữa. Đừng đọc mọi âm tiết dài bằng nhau.",
+  "words": [
+   {
+    "id": "w40-01",
+    "en": "cats chase mice",
+    "ipa": "kæts tʃeɪs maɪs"
+   },
+   {
+    "id": "w40-02",
+    "en": "the cats are chasing the mice",
+    "ipa": "ðə kæts ɑːr ˈtʃeɪsɪŋ ðə maɪs"
+   },
+   {
+    "id": "w40-03",
+    "en": "I want to go",
+    "ipa": "aɪ wɑːnt tuː ɡoʊ"
+   },
+   {
+    "id": "w40-04",
+    "en": "tell me what you think",
+    "ipa": "tɛl miː wʌt juː θɪŋk"
+   },
+   {
+    "id": "w40-05",
+    "en": "what do you do",
+    "ipa": "wʌt duː juː duː"
+   }
+  ]
+ }
+}

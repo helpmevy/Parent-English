@@ -1,262 +1,471 @@
 {
-  "day": 148,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Giới thiệu văn hóa Việt Nam",
-  "hero": "🇻🇳",
-  "goal": "Cuối ngày bạn có thể: giới thiệu văn hóa và món ăn Việt Nam cho người nước ngoài.",
-  "vocab": [
-    {
-      "id": "d148-v01",
-      "en": "tradition",
-      "vi": "truyền thống",
-      "emoji": "🇻🇳"
-    },
-    {
-      "id": "d148-v02",
-      "en": "festival",
-      "vi": "lễ hội",
-      "emoji": "🇻🇳"
-    },
-    {
-      "id": "d148-v03",
-      "en": "Tet",
-      "vi": "Tết",
-      "emoji": "🇻🇳"
-    },
-    {
-      "id": "d148-v04",
-      "en": "pho",
-      "vi": "phở",
-      "emoji": "🇻🇳"
-    },
-    {
-      "id": "d148-v05",
-      "en": "ao dai",
-      "vi": "áo dài",
-      "emoji": "🇻🇳"
-    },
-    {
-      "id": "d148-v06",
-      "en": "visit",
-      "vi": "thăm",
-      "emoji": "🇻🇳"
-    },
-    {
-      "id": "d148-v07",
-      "en": "famous for",
-      "vi": "nổi tiếng về",
-      "emoji": "🇻🇳"
-    },
-    {
-      "id": "d148-v08",
-      "en": "you should try",
-      "vi": "bạn nên thử",
-      "emoji": "🇻🇳"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d148-p01",
-      "en": "Tet is the most important holiday in Vietnam.",
-      "vi": "Tết là dịp lễ quan trọng nhất ở Việt Nam.",
-      "reply_en": "What do people do?"
-    },
-    {
-      "id": "d148-p02",
-      "en": "Vietnam is famous for its food.",
-      "vi": "Việt Nam nổi tiếng về ẩm thực.",
-      "reply_en": "I love Vietnamese food."
-    },
-    {
-      "id": "d148-p03",
-      "en": "You should try pho and banh mi.",
-      "vi": "Bạn nên thử phở và bánh mì.",
-      "reply_en": "I will."
-    },
-    {
-      "id": "d148-p04",
-      "en": "Many families gather during Tet.",
-      "vi": "Nhiều gia đình sum họp trong dịp Tết.",
-      "reply_en": "That sounds lovely."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Giới thiệu văn hóa",
-    "explain_vi": "Dùng: is famous for, is the most + tính từ, you should try. Giải thích ngắn gọn, thân thiện, kèm ví dụ cụ thể.",
-    "examples": [
-      "It's famous for its coffee."
-    ]
+ "day": 148,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Căng thẳng và nghỉ ngơi",
+ "hero": "💆",
+ "goal": "Nói mình mệt mỏi thế nào và gợi ý cách thư giãn.",
+ "vocab": [
+  {
+   "id": "e148-v01",
+   "en": "stress",
+   "vi": "sự căng thẳng",
+   "emoji": "😫",
+   "ipa": "strɛs"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d148-v06",
-      "options": [
-        "visit",
-        "pho",
-        "you should try"
-      ],
-      "answer": "visit"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d148-v03",
-      "options": [
-        "Tet",
-        "famous for",
-        "ao dai"
-      ],
-      "answer": "Tet"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d148-v05",
-      "options": [
-        "you should try",
-        "visit",
-        "ao dai"
-      ],
-      "answer": "ao dai"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d148-v04",
-      "options": [
-        "you should try",
-        "pho",
-        "famous for"
-      ],
-      "answer": "pho"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "visit",
-          "thăm"
-        ],
-        [
-          "you should try",
-          "bạn nên thử"
-        ],
-        [
-          "Tet",
-          "Tết"
-        ],
-        [
-          "tradition",
-          "truyền thống"
-        ],
-        [
-          "ao dai",
-          "áo dài"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "lễ hội",
-      "options": [
-        "Tet",
-        "tradition",
-        "festival"
-      ],
-      "answer": "festival"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "áo dài",
-      "options": [
-        "tradition",
-        "you should try",
-        "ao dai"
-      ],
-      "answer": "ao dai"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tết là dịp lễ quan trọng nhất ở Việt Nam.",
-      "words": [
-        "holiday",
-        "in",
-        "Vietnam.",
-        "is",
-        "important",
-        "most",
-        "the",
-        "Tet"
-      ],
-      "answer": "Tet is the most important holiday in Vietnam."
-    },
-    {
-      "type": "arrange",
-      "vi": "Việt Nam nổi tiếng về ẩm thực.",
-      "words": [
-        "is",
-        "Vietnam",
-        "its",
-        "for",
-        "famous",
-        "food."
-      ],
-      "answer": "Vietnam is famous for its food."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn nên thử phở và bánh mì.",
-      "words": [
-        "You",
-        "mi.",
-        "try",
-        "banh",
-        "should",
-        "pho",
-        "and"
-      ],
-      "answer": "You should try pho and banh mi."
-    },
-    {
-      "type": "arrange",
-      "vi": "Nhiều gia đình sum họp trong dịp Tết.",
-      "words": [
-        "gather",
-        "Tet.",
-        "families",
-        "Many",
-        "during"
-      ],
-      "answer": "Many families gather during Tet."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Tet is ____ most important holiday in Vietnam.",
-      "options": [
-        "festival",
-        "tradition",
-        "the"
-      ],
-      "answer": "the"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Vietnam is famous for ____ food.",
-      "options": [
-        "visit",
-        "pho",
-        "its"
-      ],
-      "answer": "its"
-    }
-  ],
-  "review_from": [
-    146,
-    147
-  ],
-  "speaking": {
-    "scenario_vi": "Giới thiệu văn hóa và món ăn Việt Nam cho người nước ngoài",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 148/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Giới thiệu văn hóa và món ăn Việt Nam cho người nước ngoài\nTÌNH HUỐNG: Giới thiệu văn hóa và món ăn Việt Nam cho người nước ngoài. Bạn đóng vai du khách nước ngoài; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Tet is the most important holiday in Vietnam.; Vietnam is famous for its food.; You should try pho and banh mi.; Many families gather during Tet.; tradition; festival; Tet; pho\nCỤM CŨ CẦN GÀI LẠI: I try to save money every month.; I can't afford a new car.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e148-v02",
+   "en": "exhausted",
+   "vi": "kiệt sức",
+   "emoji": "🪫",
+   "ipa": "ɪɡˈzɔːstɪd"
+  },
+  {
+   "id": "e148-v03",
+   "en": "relax",
+   "vi": "thư giãn",
+   "emoji": "🛀",
+   "ipa": "rɪˈlæks"
+  },
+  {
+   "id": "e148-v04",
+   "en": "take a break",
+   "vi": "nghỉ một lát",
+   "emoji": "☕",
+   "ipa": "teɪk ə breɪk"
+  },
+  {
+   "id": "e148-v05",
+   "en": "deadline",
+   "vi": "hạn chót",
+   "emoji": "⏰",
+   "ipa": "ˈdɛdlaɪn"
+  },
+  {
+   "id": "e148-v06",
+   "en": "worry",
+   "vi": "lo lắng",
+   "emoji": "😟",
+   "ipa": "ˈwʌri"
+  },
+  {
+   "id": "e148-v07",
+   "en": "fall asleep",
+   "vi": "thiếp ngủ",
+   "emoji": "😴",
+   "ipa": "fɔːl əˈsliːp"
+  },
+  {
+   "id": "e148-v08",
+   "en": "deep breath",
+   "vi": "hơi thở sâu",
+   "emoji": "🌬️",
+   "ipa": "diːp brɛθ"
+  },
+  {
+   "id": "e148-v09",
+   "en": "massage",
+   "vi": "xoa bóp",
+   "emoji": "💆",
+   "ipa": "məˈsɑːʒ"
+  },
+  {
+   "id": "e148-v10",
+   "en": "cheer up",
+   "vi": "phấn chấn lên",
+   "emoji": "😊",
+   "ipa": "tʃɪr ʌp"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e148-p01",
+   "en": "I've been very stressed lately.",
+   "vi": "Dạo này tôi căng thẳng lắm.",
+   "reply_en": "Do you want to talk about it?"
+  },
+  {
+   "id": "e148-p02",
+   "en": "I can't fall asleep at night.",
+   "vi": "Đêm tôi không ngủ được.",
+   "reply_en": "What's on your mind?"
+  },
+  {
+   "id": "e148-p03",
+   "en": "Why don't you take a few days off?",
+   "vi": "Sao bạn không nghỉ vài hôm?",
+   "reply_en": "I wish I could."
+  },
+  {
+   "id": "e148-p04",
+   "en": "Cheer up! It'll be all right.",
+   "vi": "Vui lên! Rồi sẽ ổn thôi.",
+   "reply_en": "Thanks. I needed that."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Gợi ý nhẹ nhàng",
+  "explain_vi": "Have you tried + V-ing? Why don't you...? It might help to... Nghe trước rồi mới khuyên.",
+  "examples": [
+   "Have you tried walking?",
+   "It might help to talk."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e148-v08",
+   "say": "deep breath",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thư giãn",
+    "phấn chấn lên",
+    "hơi thở sâu"
+   ],
+   "answer": "hơi thở sâu",
+   "show": "deep breath: hơi thở sâu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e148-v06",
+   "say": "worry",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phấn chấn lên",
+    "sự căng thẳng",
+    "lo lắng"
+   ],
+   "answer": "lo lắng",
+   "show": "worry: lo lắng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e148-v03",
+   "say": "relax",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "relax",
+    "deep breath",
+    "deadline"
+   ],
+   "answer": "relax",
+   "show": "relax: thư giãn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e148-v04",
+   "say": "take a break",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "take a break",
+    "fall asleep",
+    "stress"
+   ],
+   "answer": "take a break",
+   "show": "take a break: nghỉ một lát"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "deep breath",
+     "hơi thở sâu"
+    ],
+    [
+     "deadline",
+     "hạn chót"
+    ],
+    [
+     "cheer up",
+     "phấn chấn lên"
+    ],
+    [
+     "worry",
+     "lo lắng"
+    ],
+    [
+     "exhausted",
+     "kiệt sức"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hạn chót",
+   "options": [
+    "deep breath",
+    "deadline",
+    "worry"
+   ],
+   "answer": "deadline"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "xoa bóp",
+   "options": [
+    "deep breath",
+    "massage",
+    "cheer up"
+   ],
+   "answer": "massage"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm worried ___ my exam.",
+   "options": [
+    "at",
+    "about",
+    "to"
+   ],
+   "answer": "about",
+   "show": "I'm worried about my exam."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It might help ___ to someone.",
+   "options": [
+    "talked",
+    "to talk",
+    "talk"
+   ],
+   "answer": "to talk",
+   "show": "It might help to talk to someone."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Have you tried ___ a bath before bed?",
+   "options": [
+    "took",
+    "take",
+    "taking"
+   ],
+   "answer": "taking",
+   "show": "Have you tried taking a bath before bed?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You look tired. Let's take a ___.",
+   "options": [
+    "break",
+    "broke",
+    "brake"
+   ],
+   "answer": "break",
+   "show": "You look tired. Let's take a break."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đêm tôi không ngủ được.",
+   "words": [
+    "I",
+    "at",
+    "asleep",
+    "can't",
+    "night",
+    "fall"
+   ],
+   "answer": "I can't fall asleep at night",
+   "show": "I can't fall asleep at night.",
+   "also": [
+    "at night i can't fall asleep"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Sao bạn không nghỉ vài hôm?",
+   "words": [
+    "you",
+    "days",
+    "take",
+    "few",
+    "why",
+    "don't",
+    "off",
+    "a"
+   ],
+   "answer": "why don't you take a few days off",
+   "show": "Why don't you take a few days off?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e148-p02",
+   "say": "I can't fall asleep at night.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I can't fall asleep at night."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e148-d01",
+     "who": "A",
+     "en": "You don't look well. Is everything okay?",
+     "vi": "Trông bạn không khỏe. Ổn chứ?"
+    },
+    {
+     "id": "e148-d02",
+     "who": "B",
+     "en": "I'm exhausted. We have a deadline on Friday.",
+     "vi": "Mình kiệt sức. Thứ Sáu đến hạn rồi."
+    },
+    {
+     "id": "e148-d03",
+     "who": "A",
+     "en": "Have you slept?",
+     "vi": "Có ngủ được không?"
+    },
+    {
+     "id": "e148-d04",
+     "who": "B",
+     "en": "Not much. I lie there and worry.",
+     "vi": "Ít lắm. Nằm mà lo."
+    },
+    {
+     "id": "e148-d05",
+     "who": "A",
+     "en": "Have you tried writing your worries on paper?",
+     "vi": "Đã thử ghi nỗi lo ra giấy chưa?"
+    },
+    {
+     "id": "e148-d06",
+     "who": "B",
+     "en": "No. Does that work?",
+     "vi": "Chưa. Có hiệu quả không?"
+    },
+    {
+     "id": "e148-d07",
+     "who": "A",
+     "en": "It works for me. Then take a deep breath and close the book.",
+     "vi": "Với mình thì có. Rồi hít sâu và gấp sổ lại."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why is the second speaker exhausted?",
+     "options": [
+      "A deadline is coming",
+      "The speaker is ill",
+      "A baby cries at night"
+     ],
+     "answer": "A deadline is coming"
+    },
+    {
+     "q": "What does the friend suggest?",
+     "options": [
+      "Working all night",
+      "Writing worries on paper",
+      "Drinking coffee"
+     ],
+     "answer": "Writing worries on paper"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r148",
+   "text": "When I feel stressed, I don't reach for my phone anymore. I make a cup of ginger tea and sit on the step outside my door. I watch people go home. I take ten slow breaths. The problems are still there afterwards, but they look smaller, and I feel stronger. My teenage son thinks this is strange. \"Why don't you just watch something?\" he asks. One evening, after a bad day at school, he came out and sat down next to me. He didn't say anything, and I didn't ask. I gave him my tea. We counted the red motorbikes that went by. After a while he said, \"Okay, this works.\" Now I make two cups.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What does the writer make?",
+     "options": [
+      "Ginger tea",
+      "Black coffee",
+      "Soup"
+     ],
+     "answer": "Ginger tea"
+    },
+    {
+     "q": "How do the problems look afterwards?",
+     "options": [
+      "Bigger",
+      "The same",
+      "Smaller"
+     ],
+     "answer": "Smaller"
+    },
+    {
+     "q": "What did the writer and the son do together?",
+     "options": [
+      "Counted red motorbikes",
+      "Did homework",
+      "Watched a movie"
+     ],
+     "answer": "Counted red motorbikes"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn nên nghỉ một lát.",
+    "answers": [
+     "You should take a break.",
+     "You should take a rest.",
+     "You should rest for a while.",
+     "You should get some rest."
+    ]
+   },
+   {
+    "vi": "Đừng lo lắng quá.",
+    "answers": [
+     "Don't worry too much."
+    ]
+   },
+   {
+    "audio_id": "e148-d03",
+    "answers": [
+     "Have you slept?"
+    ]
+   },
+   {
+    "audio_id": "e148-d02",
+    "answers": [
+     "I'm exhausted. We have a deadline on Friday."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Điều gì làm bạn căng thẳng? Bạn làm gì để nghỉ ngơi?",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tâm sự khi bị áp lực công việc",
+  "role": "một người bạn biết lắng nghe"
+ },
+ "pron": {
+  "title": "Nhấn từ quan trọng trong câu",
+  "explain": "Danh từ, động từ, tính từ đọc to và dài hơn; a, the, to, of, and lướt nhanh và nhỏ.",
+  "words": [
+   {
+    "id": "w25-01",
+    "en": "call a doctor",
+    "ipa": "kɔːl ə ˈdɑːktər"
+   },
+   {
+    "id": "w25-02",
+    "en": "take a break",
+    "ipa": "teɪk ə breɪk"
+   },
+   {
+    "id": "w25-03",
+    "en": "a cup of tea",
+    "ipa": "ə kʌp ʌv tiː"
+   },
+   {
+    "id": "w25-04",
+    "en": "I need to rest",
+    "ipa": "aɪ niːd tuː rɛst"
+   },
+   {
+    "id": "w25-05",
+    "en": "go to the hospital",
+    "ipa": "ɡoʊ tuː ðə ˈhɑːspɪtəl"
+   }
+  ]
+ }
 }

@@ -1,0 +1,476 @@
+{
+ "day": 183,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Bạn làm việc đó bao lâu rồi?",
+ "hero": "🏺",
+ "goal": "Hỏi và trả lời thời gian của việc còn đang tiếp diễn.",
+ "vocab": [
+  {
+   "id": "e183-v01",
+   "en": "since when",
+   "vi": "từ bao giờ",
+   "emoji": "📌",
+   "ipa": "sɪns wɛn"
+  },
+  {
+   "id": "e183-v02",
+   "en": "take up",
+   "vi": "bắt đầu theo đuổi",
+   "emoji": "🌱",
+   "ipa": "teɪk ʌp"
+  },
+  {
+   "id": "e183-v03",
+   "en": "teach myself",
+   "vi": "tự mày mò học",
+   "emoji": "📖",
+   "ipa": "tiːtʃ maɪˈsɛlf"
+  },
+  {
+   "id": "e183-v04",
+   "en": "pottery",
+   "vi": "nghề làm gốm",
+   "emoji": "🏺",
+   "ipa": "ˈpɑːtəri"
+  },
+  {
+   "id": "e183-v05",
+   "en": "embroidery",
+   "vi": "nghề thêu",
+   "emoji": "🧵",
+   "ipa": "ɪmˈbrɔɪdəri"
+  },
+  {
+   "id": "e183-v06",
+   "en": "beekeeping",
+   "vi": "nghề nuôi ong",
+   "emoji": "🐝",
+   "ipa": "ˈbiːkiːpɪŋ"
+  },
+  {
+   "id": "e183-v07",
+   "en": "tailoring",
+   "vi": "nghề may đo",
+   "emoji": "🪡",
+   "ipa": "ˈteɪlərɪŋ"
+  },
+  {
+   "id": "e183-v08",
+   "en": "apprentice",
+   "vi": "người học việc",
+   "emoji": "🧑‍🔧",
+   "ipa": "əˈprɛntɪs"
+  },
+  {
+   "id": "e183-v09",
+   "en": "skill",
+   "vi": "tay nghề",
+   "emoji": "🏆",
+   "ipa": "skɪl"
+  },
+  {
+   "id": "e183-v10",
+   "en": "honey",
+   "vi": "mật ong",
+   "emoji": "🍯",
+   "ipa": "ˈhʌni"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e183-p01",
+   "en": "How long have you been doing pottery?",
+   "vi": "Bạn làm gốm bao lâu rồi?",
+   "reply_en": "For over a year now."
+  },
+  {
+   "id": "e183-p02",
+   "en": "I've been teaching myself from videos.",
+   "vi": "Tôi tự học qua video.",
+   "reply_en": "That takes discipline."
+  },
+  {
+   "id": "e183-p03",
+   "en": "She's been keeping bees since 2019.",
+   "vi": "Cô ấy nuôi ong từ năm 2019.",
+   "reply_en": "Does she sell the honey?"
+  },
+  {
+   "id": "e183-p04",
+   "en": "I took it up after I retired.",
+   "vi": "Tôi theo nghề này sau khi nghỉ hưu.",
+   "reply_en": "Good timing!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "How long have you been + V-ing",
+  "explain_vi": "Hỏi độ dài của hoạt động còn tiếp diễn. Với know, like, have, be (chỉ trạng thái) không dùng tiếp diễn: I've known her for years.",
+  "examples": [
+   "How long have you been waiting?",
+   "How long have you known him?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e183-v06",
+   "say": "beekeeping",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tự mày mò học",
+    "nghề nuôi ong",
+    "nghề thêu"
+   ],
+   "answer": "nghề nuôi ong",
+   "show": "beekeeping: nghề nuôi ong"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e183-v01",
+   "say": "since when",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tay nghề",
+    "người học việc",
+    "từ bao giờ"
+   ],
+   "answer": "từ bao giờ",
+   "show": "since when: từ bao giờ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e183-v08",
+   "say": "apprentice",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "take up",
+    "apprentice",
+    "since when"
+   ],
+   "answer": "apprentice",
+   "show": "apprentice: người học việc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e183-v03",
+   "say": "teach myself",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "pottery",
+    "teach myself",
+    "take up"
+   ],
+   "answer": "teach myself",
+   "show": "teach myself: tự mày mò học"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "pottery",
+     "nghề làm gốm"
+    ],
+    [
+     "honey",
+     "mật ong"
+    ],
+    [
+     "embroidery",
+     "nghề thêu"
+    ],
+    [
+     "teach myself",
+     "tự mày mò học"
+    ],
+    [
+     "skill",
+     "tay nghề"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mật ong",
+   "options": [
+    "skill",
+    "apprentice",
+    "honey"
+   ],
+   "answer": "honey"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nghề thêu",
+   "options": [
+    "beekeeping",
+    "apprentice",
+    "embroidery"
+   ],
+   "answer": "embroidery"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He's been teaching ___ to play the flute.",
+   "options": [
+    "himself",
+    "him",
+    "his"
+   ],
+   "answer": "himself",
+   "show": "He's been teaching himself to play the flute."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How long have you been ___ here?",
+   "options": [
+    "worked",
+    "working",
+    "work"
+   ],
+   "answer": "working",
+   "show": "How long have you been working here?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've ___ him since we were in school.",
+   "options": [
+    "known",
+    "been knowing",
+    "knowing"
+   ],
+   "answer": "known",
+   "show": "I've known him since we were in school."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She took ___ yoga last spring.",
+   "options": [
+    "up",
+    "in",
+    "out"
+   ],
+   "answer": "up",
+   "show": "She took up yoga last spring."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi tự học qua video.",
+   "words": [
+    "I've",
+    "been",
+    "videos",
+    "from",
+    "myself",
+    "teaching"
+   ],
+   "answer": "I've been teaching myself from videos",
+   "show": "I've been teaching myself from videos."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn làm gốm bao lâu rồi?",
+   "words": [
+    "pottery",
+    "have",
+    "you",
+    "been",
+    "long",
+    "doing",
+    "how"
+   ],
+   "answer": "how long have you been doing pottery",
+   "show": "How long have you been doing pottery?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e183-p03",
+   "say": "She's been keeping bees since 2019.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She's been keeping bees since 2019."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e183-d01",
+     "who": "A",
+     "en": "These bowls are beautiful. Did you make them?",
+     "vi": ""
+    },
+    {
+     "id": "e183-d02",
+     "who": "B",
+     "en": "I did. I've been doing pottery for about three years.",
+     "vi": ""
+    },
+    {
+     "id": "e183-d03",
+     "who": "A",
+     "en": "Did you take a course?",
+     "vi": ""
+    },
+    {
+     "id": "e183-d04",
+     "who": "B",
+     "en": "At first. Since then I've been teaching myself.",
+     "vi": ""
+    },
+    {
+     "id": "e183-d05",
+     "who": "A",
+     "en": "How long does one bowl take?",
+     "vi": ""
+    },
+    {
+     "id": "e183-d06",
+     "who": "B",
+     "en": "The making takes an hour. The learning took much longer!",
+     "vi": ""
+    },
+    {
+     "id": "e183-d07",
+     "who": "A",
+     "en": "Have you ever sold any?",
+     "vi": ""
+    },
+    {
+     "id": "e183-d08",
+     "who": "B",
+     "en": "I've been selling a few at the Sunday market since June.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How did the second speaker learn pottery?",
+     "options": [
+      "A course first, then alone",
+      "In college",
+      "Only from a parent"
+     ],
+     "answer": "A course first, then alone"
+    },
+    {
+     "q": "Where are the bowls sold?",
+     "options": [
+      "In a museum",
+      "Only online",
+      "At the Sunday market"
+     ],
+     "answer": "At the Sunday market"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r183",
+   "text": "At seventy, Mrs. Hien is the oldest apprentice on our street. She has been learning to repair clocks from a man half her age. \"I've been looking at the same clock on my wall for forty years,\" she says, \"and I never knew what was inside.\" Her hands are not very fast, but she is patient. She has already fixed nine clocks. One of them now runs backward, and she says that is the one she likes best. Her teacher used to think that old people couldn't learn new things. He has changed his mind. \"She asks better questions than my young students,\" he says. At home, there is now an empty space on her wall. The old clock is on her table, in forty pieces, and she has been putting it back together since Monday.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What is Mrs. Hien learning to do?",
+     "options": [
+      "Repair clocks",
+      "Make furniture",
+      "Paint pictures"
+     ],
+     "answer": "Repair clocks"
+    },
+    {
+     "q": "What is special about her favorite clock?",
+     "options": [
+      "It runs backward",
+      "It is very expensive",
+      "It is very old"
+     ],
+     "answer": "It runs backward"
+    },
+    {
+     "q": "Where is the old clock from her wall now?",
+     "options": [
+      "At the market",
+      "In a museum",
+      "In pieces on her table"
+     ],
+     "answer": "In pieces on her table"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn đợi bao lâu rồi?",
+    "answers": [
+     "How long have you been waiting?"
+    ]
+   },
+   {
+    "vi": "Tôi làm thợ may được mười năm rồi.",
+    "answers": [
+     "I have been a tailor for ten years.",
+     "I have been working as a tailor for ten years."
+    ]
+   },
+   {
+    "audio_id": "e183-d05",
+    "answers": [
+     "How long does one bowl take?"
+    ]
+   },
+   {
+    "audio_id": "e183-d01",
+    "answers": [
+     "These bowls are beautiful. Did you make them?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Trả lời phỏng vấn về một sở thích: làm bao lâu rồi, vì sao bắt đầu, được gì.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trả lời phỏng vấn cho bài viết về sở thích",
+  "role": "phóng viên báo địa phương"
+ },
+ "pron": {
+  "title": "Trọng âm đổi theo từ",
+  "explain": "PHOtograph, phoTOgrapher. REcord là danh từ, reCORD là động từ. Sai trọng âm khiến người nghe khó hiểu hơn sai một âm.",
+  "words": [
+   {
+    "id": "w31-01",
+    "en": "photograph",
+    "ipa": "ˈfoʊtəˌɡræf"
+   },
+   {
+    "id": "w31-02",
+    "en": "photographer",
+    "ipa": "fəˈtɑːɡrəfər"
+   },
+   {
+    "id": "w31-03",
+    "en": "a record",
+    "ipa": "ə ˈrɛkərd"
+   },
+   {
+    "id": "w31-04",
+    "en": "to record",
+    "ipa": "tuː ˈrɛkərd"
+   },
+   {
+    "id": "w31-05",
+    "en": "a present",
+    "ipa": "ə ˈprɛzənt"
+   },
+   {
+    "id": "w31-06",
+    "en": "to present",
+    "ipa": "tuː ˈprɛzənt"
+   }
+  ]
+ }
+}

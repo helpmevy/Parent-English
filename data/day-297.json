@@ -1,0 +1,480 @@
+{
+ "day": 297,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Thành ngữ thông dụng (1)",
+ "hero": "🍰",
+ "goal": "Hiểu và dùng vài thành ngữ đời thường.",
+ "vocab": [
+  {
+   "id": "e297-v01",
+   "en": "a piece of cake",
+   "vi": "dễ như trở bàn tay",
+   "emoji": "🍰",
+   "ipa": "ə piːs ʌv keɪk"
+  },
+  {
+   "id": "e297-v02",
+   "en": "cost an arm and a leg",
+   "vi": "đắt cắt cổ",
+   "emoji": "💸",
+   "ipa": "kɔːst æn ɑːrm ænd ə lɛɡ"
+  },
+  {
+   "id": "e297-v03",
+   "en": "under the weather",
+   "vi": "khó ở trong người",
+   "emoji": "🤒",
+   "ipa": "ˈʌndər ðə ˈwɛðər"
+  },
+  {
+   "id": "e297-v04",
+   "en": "once in a blue moon",
+   "vi": "năm thì mười họa",
+   "emoji": "🌕",
+   "ipa": "wʌns ɪn ə bluː muːn"
+  },
+  {
+   "id": "e297-v05",
+   "en": "break the ice",
+   "vi": "phá tan ngượng ngập",
+   "emoji": "🧊",
+   "ipa": "breɪk ðə aɪs"
+  },
+  {
+   "id": "e297-v06",
+   "en": "hit the sack",
+   "vi": "lăn ra ngủ",
+   "emoji": "🛏️",
+   "ipa": "hɪt ðə sæk"
+  },
+  {
+   "id": "e297-v07",
+   "en": "in the same boat",
+   "vi": "cùng cảnh ngộ",
+   "emoji": "🛶",
+   "ipa": "ɪn ðə seɪm boʊt"
+  },
+  {
+   "id": "e297-v08",
+   "en": "spill the beans",
+   "vi": "để lộ bí mật",
+   "emoji": "🫘",
+   "ipa": "spɪl ðə biːnz"
+  },
+  {
+   "id": "e297-v09",
+   "en": "on cloud nine",
+   "vi": "sướng như lên tiên",
+   "emoji": "☁️",
+   "ipa": "ɔːn klaʊd naɪn"
+  },
+  {
+   "id": "e297-v10",
+   "en": "the last straw",
+   "vi": "giọt nước tràn ly",
+   "emoji": "🌾",
+   "ipa": "ðə læst strɔː"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e297-p01",
+   "en": "The test was a piece of cake.",
+   "vi": "Bài kiểm tra dễ ợt.",
+   "reply_en": "Lucky you!"
+  },
+  {
+   "id": "e297-p02",
+   "en": "I'm feeling a bit under the weather.",
+   "vi": "Tôi thấy hơi khó ở.",
+   "reply_en": "Get some rest."
+  },
+  {
+   "id": "e297-p03",
+   "en": "That bag must have cost an arm and a leg.",
+   "vi": "Cái túi đó hẳn là đắt cắt cổ.",
+   "reply_en": "It was a gift."
+  },
+  {
+   "id": "e297-p04",
+   "en": "Don't worry, we're all in the same boat.",
+   "vi": "Đừng lo, tụi mình cùng cảnh cả.",
+   "reply_en": "That helps."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Thành ngữ",
+  "explain_vi": "Nghĩa cả cụm khác hẳn nghĩa từng từ. Học kèm tình huống và đừng tự đổi từ bên trong. Dùng ít mà đúng chỗ thì nghe rất tự nhiên.",
+  "examples": [
+   "She spilled the beans.",
+   "We only meet once in a blue moon."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e297-v08",
+   "say": "spill the beans",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giọt nước tràn ly",
+    "sướng như lên tiên",
+    "để lộ bí mật"
+   ],
+   "answer": "để lộ bí mật",
+   "show": "spill the beans: để lộ bí mật"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e297-v05",
+   "say": "break the ice",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phá tan ngượng ngập",
+    "dễ như trở bàn tay",
+    "để lộ bí mật"
+   ],
+   "answer": "phá tan ngượng ngập",
+   "show": "break the ice: phá tan ngượng ngập"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e297-v07",
+   "say": "in the same boat",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "under the weather",
+    "in the same boat",
+    "break the ice"
+   ],
+   "answer": "in the same boat",
+   "show": "in the same boat: cùng cảnh ngộ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e297-v02",
+   "say": "cost an arm and a leg",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "on cloud nine",
+    "cost an arm and a leg",
+    "once in a blue moon"
+   ],
+   "answer": "cost an arm and a leg",
+   "show": "cost an arm and a leg: đắt cắt cổ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "under the weather",
+     "khó ở trong người"
+    ],
+    [
+     "cost an arm and a leg",
+     "đắt cắt cổ"
+    ],
+    [
+     "spill the beans",
+     "để lộ bí mật"
+    ],
+    [
+     "in the same boat",
+     "cùng cảnh ngộ"
+    ],
+    [
+     "once in a blue moon",
+     "năm thì mười họa"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lăn ra ngủ",
+   "options": [
+    "the last straw",
+    "hit the sack",
+    "spill the beans"
+   ],
+   "answer": "hit the sack"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "năm thì mười họa",
+   "options": [
+    "cost an arm and a leg",
+    "in the same boat",
+    "once in a blue moon"
+   ],
+   "answer": "once in a blue moon"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He told everyone. He spilled the ___.",
+   "options": [
+    "peas",
+    "rice",
+    "beans"
+   ],
+   "answer": "beans",
+   "show": "He told everyone. He spilled the beans."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "A joke is a good way to break the ___.",
+   "options": [
+    "glass",
+    "wall",
+    "ice"
+   ],
+   "answer": "ice",
+   "show": "A joke is a good way to break the ice."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm exhausted. I'm going to hit the ___.",
+   "options": [
+    "sack",
+    "bag",
+    "box"
+   ],
+   "answer": "sack",
+   "show": "I'm exhausted. I'm going to hit the sack."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I see my cousin once in a blue ___.",
+   "options": [
+    "sky",
+    "moon",
+    "sea"
+   ],
+   "answer": "moon",
+   "show": "I see my cousin once in a blue moon."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bài kiểm tra dễ ợt.",
+   "words": [
+    "of",
+    "was",
+    "cake",
+    "piece",
+    "the",
+    "test",
+    "a"
+   ],
+   "answer": "the test was a piece of cake",
+   "show": "The test was a piece of cake."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi thấy hơi khó ở.",
+   "words": [
+    "I'm",
+    "a",
+    "bit",
+    "feeling",
+    "under",
+    "the",
+    "weather"
+   ],
+   "answer": "I'm feeling a bit under the weather",
+   "show": "I'm feeling a bit under the weather."
+  },
+  {
+   "type": "type",
+   "audio_id": "e297-p01",
+   "say": "The test was a piece of cake.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The test was a piece of cake."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e297-d01",
+     "who": "A",
+     "en": "You sound cheerful. What's happened?",
+     "vi": ""
+    },
+    {
+     "id": "e297-d02",
+     "who": "B",
+     "en": "I passed my driving test. I'm on cloud nine.",
+     "vi": ""
+    },
+    {
+     "id": "e297-d03",
+     "who": "A",
+     "en": "Congratulations! Was it hard?",
+     "vi": ""
+    },
+    {
+     "id": "e297-d04",
+     "who": "B",
+     "en": "The road part was a piece of cake. The parking was not.",
+     "vi": ""
+    },
+    {
+     "id": "e297-d05",
+     "who": "A",
+     "en": "Did the lessons cost much?",
+     "vi": ""
+    },
+    {
+     "id": "e297-d06",
+     "who": "B",
+     "en": "An arm and a leg. How's your week?",
+     "vi": ""
+    },
+    {
+     "id": "e297-d07",
+     "who": "A",
+     "en": "I've been under the weather, actually.",
+     "vi": ""
+    },
+    {
+     "id": "e297-d08",
+     "who": "B",
+     "en": "Then hit the sack early, and I'll tell you the rest tomorrow.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why is the second speaker so happy?",
+     "options": [
+      "Passing the driving test",
+      "Buying a car",
+      "Getting a new job"
+     ],
+     "answer": "Passing the driving test"
+    },
+    {
+     "q": "How has the first speaker been feeling?",
+     "options": [
+      "Excited",
+      "Unwell",
+      "Angry"
+     ],
+     "answer": "Unwell"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r297",
+   "text": "My first week in an English-speaking office was full of animals, food and weather. My manager told me not to spill the beans, so I looked carefully at the floor. A colleague said that the report was a piece of cake, and I waited all afternoon for cake. Someone else was under the weather, although we were indoors. I nodded at everything and understood perhaps half. On Friday I finally confessed. Instead of laughing, they were delighted. Each of them brought me an idiom the following Monday, with a drawing. In return they asked for some of ours. I explained that in Vietnamese we speak of a frog at the bottom of a well, who thinks that the sky is as small as a lid. The manager was quiet for a moment and then said that he knew several of those frogs, and that two of them were on the board.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the writer wait for all afternoon?",
+     "options": [
+      "A frog",
+      "The weather to change",
+      "Cake"
+     ],
+     "answer": "Cake"
+    },
+    {
+     "q": "How did the colleagues react to the confession?",
+     "options": [
+      "They ignored it",
+      "They were delighted to help",
+      "They laughed unkindly"
+     ],
+     "answer": "They were delighted to help"
+    },
+    {
+     "q": "What does the frog in the well believe?",
+     "options": [
+      "The sky is as small as a lid",
+      "The well is too deep",
+      "The water is too cold"
+     ],
+     "answer": "The sky is as small as a lid"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bài này dễ ợt.",
+    "answers": [
+     "This is a piece of cake.",
+     "It is a piece of cake.",
+     "This one is a piece of cake."
+    ]
+   },
+   {
+    "vi": "Năm thì mười họa tôi mới đi xem phim.",
+    "answers": [
+     "I go to the movies once in a blue moon.",
+     "I only go to the movies once in a blue moon.",
+     "I go to the cinema once in a blue moon."
+    ]
+   },
+   {
+    "audio_id": "e297-d01",
+    "answers": [
+     "You sound cheerful. What's happened?"
+    ]
+   },
+   {
+    "audio_id": "e297-d05",
+    "answers": [
+     "Did the lessons cost much?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể chuyện tuần này cho bạn thân. Dùng ít nhất hai thành ngữ hôm nay.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tán gẫu chuyện tuần này bằng giọng thân mật",
+  "role": "một người bạn bản ngữ hay dùng thành ngữ"
+ },
+ "pron": {
+  "title": "Những từ hay bị đọc sai",
+  "explain": "Nhiều từ quen bị lược âm: comfortable chỉ còn ba âm tiết, vegetable đọc /ˈvedʒtəbəl/, clothes chỉ có một âm tiết, nghe gần như close. Hãy nghe rồi bắt chước, đừng đọc theo mặt chữ.",
+  "words": [
+   {
+    "id": "w50-01",
+    "en": "comfortable",
+    "ipa": "ˈkʌmftəbəl"
+   },
+   {
+    "id": "w50-02",
+    "en": "vegetable",
+    "ipa": "ˈvɛdʒɪtəbəl"
+   },
+   {
+    "id": "w50-03",
+    "en": "clothes",
+    "ipa": "kloʊðz"
+   },
+   {
+    "id": "w50-04",
+    "en": "chocolate",
+    "ipa": "ˈtʃɑːklət"
+   },
+   {
+    "id": "w50-05",
+    "en": "interesting",
+    "ipa": "ˈɪntrɛstɪŋ"
+   },
+   {
+    "id": "w50-06",
+    "en": "every",
+    "ipa": "ˈɛvri"
+   }
+  ]
+ }
+}

@@ -1,258 +1,483 @@
 {
-  "day": 141,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Đề xuất",
-  "hero": "🗨️",
-  "goal": "Cuối ngày bạn có thể: đề xuất ý tưởng và rủ mọi người làm gì.",
-  "vocab": [
-    {
-      "id": "d141-v01",
-      "en": "why don't we",
-      "vi": "sao mình không",
-      "emoji": "🗨️"
-    },
-    {
-      "id": "d141-v02",
-      "en": "how about",
-      "vi": "hay là",
-      "emoji": "🗨️"
-    },
-    {
-      "id": "d141-v03",
-      "en": "what about",
-      "vi": "còn... thì sao",
-      "emoji": "🗨️"
-    },
-    {
-      "id": "d141-v04",
-      "en": "let's",
-      "vi": "mình hãy",
-      "emoji": "🗨️"
-    },
-    {
-      "id": "d141-v05",
-      "en": "we could",
-      "vi": "chúng ta có thể",
-      "emoji": "🗨️"
-    },
-    {
-      "id": "d141-v06",
-      "en": "I'd rather",
-      "vi": "tôi thích... hơn",
-      "emoji": "🗨️"
-    },
-    {
-      "id": "d141-v07",
-      "en": "instead",
-      "vi": "thay vào đó",
-      "emoji": "🗨️"
-    },
-    {
-      "id": "d141-v08",
-      "en": "it's up to you",
-      "vi": "tùy bạn",
-      "emoji": "🗨️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d141-p01",
-      "en": "Why don't we have dinner outside?",
-      "vi": "Sao mình không ăn tối bên ngoài?",
-      "reply_en": "Good idea."
-    },
-    {
-      "id": "d141-p02",
-      "en": "How about going to the cinema?",
-      "vi": "Hay là mình đi xem phim?",
-      "reply_en": "I'd love to."
-    },
-    {
-      "id": "d141-p03",
-      "en": "We could take the train instead.",
-      "vi": "Chúng ta có thể đi tàu thay vào đó.",
-      "reply_en": "That's cheaper."
-    },
-    {
-      "id": "d141-p04",
-      "en": "It's up to you.",
-      "vi": "Tùy bạn.",
-      "reply_en": "OK, let's go."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Mẫu đề xuất",
-    "explain_vi": "Why don't we + V? How about + V-ing? Let's + V. We could + V. Mỗi mẫu có độ trang trọng khác nhau; trò chuyện bạn bè dùng Why don't we và How about.",
-    "examples": [
-      "How about eating out?"
-    ]
+ "day": 141,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Nêu ý kiến",
+ "hero": "💬",
+ "goal": "Nói mình nghĩ gì và vì sao.",
+ "vocab": [
+  {
+   "id": "e141-v01",
+   "en": "opinion",
+   "vi": "quan điểm",
+   "emoji": "💬",
+   "ipa": "əˈpɪniən"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d141-v05",
-      "options": [
-        "we could",
-        "let's",
-        "it's up to you"
-      ],
-      "answer": "we could"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d141-v02",
-      "options": [
-        "let's",
-        "how about",
-        "instead"
-      ],
-      "answer": "how about"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d141-v08",
-      "options": [
-        "what about",
-        "instead",
-        "it's up to you"
-      ],
-      "answer": "it's up to you"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d141-v06",
-      "options": [
-        "let's",
-        "how about",
-        "I'd rather"
-      ],
-      "answer": "I'd rather"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "instead",
-          "thay vào đó"
-        ],
-        [
-          "how about",
-          "hay là"
-        ],
-        [
-          "why don't we",
-          "sao mình không"
-        ],
-        [
-          "let's",
-          "mình hãy"
-        ],
-        [
-          "it's up to you",
-          "tùy bạn"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "hay là",
-      "options": [
-        "why don't we",
-        "how about",
-        "we could"
-      ],
-      "answer": "how about"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chúng ta có thể",
-      "options": [
-        "we could",
-        "it's up to you",
-        "what about"
-      ],
-      "answer": "we could"
-    },
-    {
-      "type": "arrange",
-      "vi": "Sao mình không ăn tối bên ngoài?",
-      "words": [
-        "dinner",
-        "we",
-        "outside?",
-        "don't",
-        "Why",
-        "have"
-      ],
-      "answer": "Why don't we have dinner outside?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Hay là mình đi xem phim?",
-      "words": [
-        "How",
-        "the",
-        "about",
-        "to",
-        "going",
-        "cinema?"
-      ],
-      "answer": "How about going to the cinema?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúng ta có thể đi tàu thay vào đó.",
-      "words": [
-        "instead.",
-        "take",
-        "train",
-        "the",
-        "could",
-        "We"
-      ],
-      "answer": "We could take the train instead."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tùy bạn.",
-      "words": [
-        "to",
-        "It's",
-        "up",
-        "you."
-      ],
-      "answer": "It's up to you."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Why ____ we have dinner outside?",
-      "options": [
-        "let's",
-        "instead",
-        "don't"
-      ],
-      "answer": "don't"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How about ____ to the cinema?",
-      "options": [
-        "going",
-        "instead",
-        "let's"
-      ],
-      "answer": "going"
-    }
-  ],
-  "review_from": [
-    139,
-    140
-  ],
-  "speaking": {
-    "scenario_vi": "Đề xuất ý tưởng và rủ mọi người làm gì",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 141/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Đề xuất ý tưởng và rủ mọi người làm gì\nTÌNH HUỐNG: Đề xuất ý tưởng và rủ mọi người làm gì. Bạn đóng vai bạn bè; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Why don't we have dinner outside?; How about going to the cinema?; We could take the train instead.; It's up to you.; why don't we; how about; what about; let's\nCỤM CŨ CẦN GÀI LẠI: If it rains, we'll stay home.; If you study every day, you will improve.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e141-v02",
+   "en": "in my opinion",
+   "vi": "theo ý tôi",
+   "emoji": "🙋",
+   "ipa": "ɪn maɪ əˈpɪniən"
+  },
+  {
+   "id": "e141-v03",
+   "en": "personally",
+   "vi": "về phần tôi",
+   "emoji": "👤",
+   "ipa": "ˈpɜːrsənəli"
+  },
+  {
+   "id": "e141-v04",
+   "en": "useful",
+   "vi": "hữu ích",
+   "emoji": "🧰",
+   "ipa": "ˈjuːsfəl"
+  },
+  {
+   "id": "e141-v05",
+   "en": "waste of time",
+   "vi": "phí thời gian",
+   "emoji": "🗑️",
+   "ipa": "weɪst ʌv taɪm"
+  },
+  {
+   "id": "e141-v06",
+   "en": "important",
+   "vi": "quan trọng",
+   "emoji": "❗",
+   "ipa": "ɪmˈpɔːrtənt"
+  },
+  {
+   "id": "e141-v07",
+   "en": "advantage",
+   "vi": "mặt lợi",
+   "emoji": "👍",
+   "ipa": "ədˈvæntɪdʒ"
+  },
+  {
+   "id": "e141-v08",
+   "en": "disadvantage",
+   "vi": "mặt hại",
+   "emoji": "👎",
+   "ipa": "ˌdɪsədˈvæntɪdʒ"
+  },
+  {
+   "id": "e141-v09",
+   "en": "topic",
+   "vi": "chủ đề",
+   "emoji": "📚",
+   "ipa": "ˈtɑːpɪk"
+  },
+  {
+   "id": "e141-v10",
+   "en": "rude",
+   "vi": "bất lịch sự",
+   "emoji": "😒",
+   "ipa": "ruːd"
+  },
+  {
+   "id": "e141-v11",
+   "en": "actually",
+   "vi": "thật ra",
+   "emoji": "🤓",
+   "ipa": "ˈæktʃuːəli"
+  },
+  {
+   "id": "e141-v12",
+   "en": "especially",
+   "vi": "đặc biệt là",
+   "emoji": "⭐",
+   "ipa": "ɪˈspɛʃəli"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e141-p01",
+   "en": "What do you think about online shopping?",
+   "vi": "Bạn nghĩ gì về mua hàng qua mạng?",
+   "reply_en": "I think it's very useful."
+  },
+  {
+   "id": "e141-p02",
+   "en": "In my opinion, children need more sleep.",
+   "vi": "Theo tôi, trẻ con cần ngủ nhiều hơn.",
+   "reply_en": "I couldn't agree more."
+  },
+  {
+   "id": "e141-p03",
+   "en": "Personally, I don't like crowded places.",
+   "vi": "Riêng tôi không thích chỗ đông.",
+   "reply_en": "Me neither."
+  },
+  {
+   "id": "e141-p04",
+   "en": "It's important because it saves time.",
+   "vi": "Nó quan trọng vì tiết kiệm thời gian.",
+   "reply_en": "That's a good point."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Cách mở ý kiến",
+  "explain_vi": "I think..., In my opinion..., Personally... Sau ý kiến nên thêm because và một ví dụ: For example...",
+  "examples": [
+   "I think it's useful because it's fast.",
+   "For example, I can shop at night."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e141-v07",
+   "say": "advantage",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mặt lợi",
+    "phí thời gian",
+    "bất lịch sự"
+   ],
+   "answer": "mặt lợi",
+   "show": "advantage: mặt lợi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e141-v03",
+   "say": "personally",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "về phần tôi",
+    "bất lịch sự",
+    "chủ đề"
+   ],
+   "answer": "về phần tôi",
+   "show": "personally: về phần tôi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e141-v02",
+   "say": "in my opinion",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "in my opinion",
+    "opinion",
+    "waste of time"
+   ],
+   "answer": "in my opinion",
+   "show": "in my opinion: theo ý tôi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e141-v08",
+   "say": "disadvantage",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "disadvantage",
+    "advantage",
+    "useful"
+   ],
+   "answer": "disadvantage",
+   "show": "disadvantage: mặt hại"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "topic",
+     "chủ đề"
+    ],
+    [
+     "useful",
+     "hữu ích"
+    ],
+    [
+     "waste of time",
+     "phí thời gian"
+    ],
+    [
+     "in my opinion",
+     "theo ý tôi"
+    ],
+    [
+     "important",
+     "quan trọng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bất lịch sự",
+   "options": [
+    "rude",
+    "important",
+    "opinion"
+   ],
+   "answer": "rude"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hữu ích",
+   "options": [
+    "especially",
+    "waste of time",
+    "useful"
+   ],
+   "answer": "useful"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ my opinion, it's too expensive.",
+   "options": [
+    "On",
+    "In",
+    "At"
+   ],
+   "answer": "In",
+   "show": "In my opinion, it's too expensive."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What do you think ___ this idea?",
+   "options": [
+    "at",
+    "of",
+    "for"
+   ],
+   "answer": "of",
+   "show": "What do you think of this idea?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I think ___ is good for children to help at home.",
+   "options": [
+    "he",
+    "there",
+    "it"
+   ],
+   "answer": "it",
+   "show": "I think it is good for children to help at home."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Personally, I ___ it's a waste of time.",
+   "options": [
+    "thinking",
+    "think",
+    "thinks"
+   ],
+   "answer": "think",
+   "show": "Personally, I think it's a waste of time."
+  },
+  {
+   "type": "arrange",
+   "vi": "Theo tôi, trẻ con cần ngủ nhiều hơn.",
+   "words": [
+    "children",
+    "opinion",
+    "more",
+    "sleep",
+    "my",
+    "In",
+    "need"
+   ],
+   "answer": "In my opinion children need more sleep",
+   "show": "In my opinion, children need more sleep."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn nghĩ gì về mua hàng qua mạng?",
+   "words": [
+    "think",
+    "you",
+    "shopping",
+    "online",
+    "about",
+    "what",
+    "do"
+   ],
+   "answer": "what do you think about online shopping",
+   "show": "What do you think about online shopping?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e141-p04",
+   "say": "It's important because it saves time.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It's important because it saves time."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e141-d01",
+     "who": "A",
+     "en": "What do you think about phones at the dinner table?",
+     "vi": "Bạn nghĩ sao về chuyện dùng điện thoại lúc ăn cơm?"
+    },
+    {
+     "id": "e141-d02",
+     "who": "B",
+     "en": "I think it's rude.",
+     "vi": "Theo mình là bất lịch sự."
+    },
+    {
+     "id": "e141-d03",
+     "who": "A",
+     "en": "Even for a quick message?",
+     "vi": "Kể cả nhắn nhanh một tin?"
+    },
+    {
+     "id": "e141-d04",
+     "who": "B",
+     "en": "Personally, I leave mine in another room.",
+     "vi": "Riêng mình thì để điện thoại ở phòng khác."
+    },
+    {
+     "id": "e141-d05",
+     "who": "A",
+     "en": "In my opinion, one look is fine.",
+     "vi": "Theo mình liếc một cái thì được."
+    },
+    {
+     "id": "e141-d06",
+     "who": "B",
+     "en": "One look becomes one hour!",
+     "vi": "Liếc một cái thành cả tiếng!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the second speaker think about phones at dinner?",
+     "options": [
+      "It is useful",
+      "It is rude",
+      "It is fine"
+     ],
+     "answer": "It is rude"
+    },
+    {
+     "q": "Where does the second speaker keep the phone?",
+     "options": [
+      "On the table",
+      "In another room",
+      "In a pocket"
+     ],
+     "answer": "In another room"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r141",
+   "text": "Should schools start later? In my opinion, they should. My children are half asleep at seven, and they learn little in the first hour. Some parents disagree because they have to go to work early. I understand, but I think health is more important than the clock. My neighbor, who is a teacher, has a different idea. She says the real problem is not the morning but the night. \"Children play with their phones until midnight,\" she told me. \"If they go to bed at nine, they will be fine at seven.\" I went home and looked for my son. It was eleven o'clock, and he was watching cat videos in bed. Maybe she is right, too.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What does the writer think?",
+     "options": [
+      "Schools should start earlier",
+      "School time is fine",
+      "Schools should start later"
+     ],
+     "answer": "Schools should start later"
+    },
+    {
+     "q": "Why do some parents disagree?",
+     "options": [
+      "They go to work early",
+      "Children like mornings",
+      "Schools are too far"
+     ],
+     "answer": "They go to work early"
+    },
+    {
+     "q": "What does the neighbor think is the real problem?",
+     "options": [
+      "Schools give too much homework",
+      "Children go to bed too late",
+      "Parents work too much"
+     ],
+     "answer": "Children go to bed too late"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Theo tôi, bộ phim này rất hay.",
+    "answers": [
+     "In my opinion, this movie is very good.",
+     "I think this movie is very good.",
+     "In my opinion, this movie is great.",
+     "I think this movie is great.",
+     "In my opinion, this film is very good."
+    ]
+   },
+   {
+    "vi": "Bạn nghĩ gì về ý tưởng này?",
+    "answers": [
+     "What do you think about this idea?",
+     "What do you think of this idea?"
+    ]
+   },
+   {
+    "audio_id": "e141-d02",
+    "answers": [
+     "I think it's rude."
+    ]
+   },
+   {
+    "audio_id": "e141-d04",
+    "answers": [
+     "Personally, I leave mine in another room."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Có nên dậy sớm mỗi ngày không? Viết ý kiến của bạn và hai lý do.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bàn về một chuyện đời thường đang được nhắc nhiều",
+  "role": "một người quen thích bàn luận"
+ },
+ "pron": {
+  "title": "Âm nhẹ /ə/",
+  "explain": "Âm không nhấn trong tiếng Anh thường thành /ə/, như a trong about, er trong teacher. Đừng đọc rõ mọi âm như tiếng Việt.",
+  "words": [
+   {
+    "id": "w24-01",
+    "en": "about",
+    "ipa": "əˈbaʊt"
+   },
+   {
+    "id": "w24-02",
+    "en": "teacher",
+    "ipa": "ˈtiːtʃər"
+   },
+   {
+    "id": "w24-03",
+    "en": "today",
+    "ipa": "təˈdeɪ"
+   },
+   {
+    "id": "w24-04",
+    "en": "banana",
+    "ipa": "bəˈnænə"
+   },
+   {
+    "id": "w24-05",
+    "en": "problem",
+    "ipa": "ˈprɑːbləm"
+   },
+   {
+    "id": "w24-06",
+    "en": "support",
+    "ipa": "səˈpɔːrt"
+   }
+  ]
+ }
 }

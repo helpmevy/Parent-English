@@ -1,0 +1,472 @@
+{
+ "day": 345,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Nghe chương trình phát thanh mạng",
+ "hero": "🎧",
+ "goal": "Nghe đoạn dài, nắm ý chính và luyện nhại theo.",
+ "vocab": [
+  {
+   "id": "e345-v01",
+   "en": "episode",
+   "vi": "một tập chương trình",
+   "emoji": "🎧",
+   "ipa": "ˈɛpɪˌsoʊd"
+  },
+  {
+   "id": "e345-v02",
+   "en": "subscribe",
+   "vi": "đăng ký theo dõi",
+   "emoji": "🔔",
+   "ipa": "səbˈskraɪb"
+  },
+  {
+   "id": "e345-v03",
+   "en": "playback speed",
+   "vi": "tốc độ phát",
+   "emoji": "⏩",
+   "ipa": "ˈpleɪbæk spiːd"
+  },
+  {
+   "id": "e345-v04",
+   "en": "rewind",
+   "vi": "tua lại",
+   "emoji": "⏪",
+   "ipa": "rɪˈwaɪnd"
+  },
+  {
+   "id": "e345-v05",
+   "en": "get the gist",
+   "vi": "nắm được đại ý",
+   "emoji": "🧺",
+   "ipa": "ɡɛt ðə dʒɪst"
+  },
+  {
+   "id": "e345-v06",
+   "en": "narrator",
+   "vi": "người dẫn chuyện",
+   "emoji": "🎙️",
+   "ipa": "ˈnæreɪtər"
+  },
+  {
+   "id": "e345-v07",
+   "en": "shadowing",
+   "vi": "nói nhại theo sát",
+   "emoji": "🦜",
+   "ipa": "ˈʃædoʊɪŋ"
+  },
+  {
+   "id": "e345-v08",
+   "en": "exposure",
+   "vi": "sự tiếp xúc thường xuyên",
+   "emoji": "🌤️",
+   "ipa": "ɪkˈspoʊʒər"
+  },
+  {
+   "id": "e345-v09",
+   "en": "tune in",
+   "vi": "bật lên nghe",
+   "emoji": "📻",
+   "ipa": "tuːn ɪn"
+  },
+  {
+   "id": "e345-v10",
+   "en": "background noise",
+   "vi": "tiếng ồn nền",
+   "emoji": "🔊",
+   "ipa": "ˈbækɡraʊnd nɔɪz"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e345-p01",
+   "en": "I listen to a short episode on the bus.",
+   "vi": "Trên xe buýt tôi nghe một tập ngắn.",
+   "reply_en": "In English?"
+  },
+  {
+   "id": "e345-p02",
+   "en": "I usually get the gist, but not every word.",
+   "vi": "Tôi thường nắm được đại ý chứ không hết từng chữ.",
+   "reply_en": "That's fine."
+  },
+  {
+   "id": "e345-p03",
+   "en": "Try slowing down the playback speed.",
+   "vi": "Thử giảm tốc độ phát xem.",
+   "reply_en": "Does that help?"
+  },
+  {
+   "id": "e345-p04",
+   "en": "Her accent took some getting used to.",
+   "vi": "Giọng cô ấy phải nghe quen mới theo được.",
+   "reply_en": "Where's she from?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Chiến lược nghe",
+  "explain_vi": "Lần một nghe ý chính, lần hai bắt chi tiết, lần ba nhại theo. Gặp từ lạ thì cứ đi tiếp.",
+  "examples": [
+   "Listen for the main idea first.",
+   "Don't stop at every new word."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e345-v02",
+   "say": "subscribe",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đăng ký theo dõi",
+    "tua lại",
+    "nói nhại theo sát"
+   ],
+   "answer": "đăng ký theo dõi",
+   "show": "subscribe: đăng ký theo dõi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e345-v08",
+   "say": "exposure",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đăng ký theo dõi",
+    "sự tiếp xúc thường xuyên",
+    "người dẫn chuyện"
+   ],
+   "answer": "sự tiếp xúc thường xuyên",
+   "show": "exposure: sự tiếp xúc thường xuyên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e345-v04",
+   "say": "rewind",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "shadowing",
+    "rewind",
+    "tune in"
+   ],
+   "answer": "rewind",
+   "show": "rewind: tua lại"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e345-v06",
+   "say": "narrator",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "playback speed",
+    "background noise",
+    "narrator"
+   ],
+   "answer": "narrator",
+   "show": "narrator: người dẫn chuyện"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "subscribe",
+     "đăng ký theo dõi"
+    ],
+    [
+     "exposure",
+     "sự tiếp xúc thường xuyên"
+    ],
+    [
+     "background noise",
+     "tiếng ồn nền"
+    ],
+    [
+     "rewind",
+     "tua lại"
+    ],
+    [
+     "playback speed",
+     "tốc độ phát"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tốc độ phát",
+   "options": [
+    "narrator",
+    "background noise",
+    "playback speed"
+   ],
+   "answer": "playback speed"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "một tập chương trình",
+   "options": [
+    "episode",
+    "tune in",
+    "shadowing"
+   ],
+   "answer": "episode"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It takes time to get used to ___ fast speech.",
+   "options": [
+    "heard",
+    "hear",
+    "hearing"
+   ],
+   "answer": "hearing",
+   "show": "It takes time to get used to hearing fast speech."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I didn't catch every word, but I got the ___.",
+   "options": [
+    "list",
+    "gift",
+    "gist"
+   ],
+   "answer": "gist",
+   "show": "I didn't catch every word, but I got the gist."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can you ___ it and play that part again?",
+   "options": [
+    "rewrite",
+    "rewind",
+    "remind"
+   ],
+   "answer": "rewind",
+   "show": "Can you rewind it and play that part again?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've subscribed ___ three programs.",
+   "options": [
+    "for",
+    "to",
+    "on"
+   ],
+   "answer": "to",
+   "show": "I've subscribed to three programs."
+  },
+  {
+   "type": "arrange",
+   "vi": "Thử giảm tốc độ phát xem.",
+   "words": [
+    "try",
+    "slowing",
+    "the",
+    "playback",
+    "speed",
+    "down"
+   ],
+   "answer": "try slowing down the playback speed",
+   "show": "Try slowing down the playback speed."
+  },
+  {
+   "type": "arrange",
+   "vi": "Giọng cô ấy phải nghe quen mới theo được.",
+   "words": [
+    "used",
+    "getting",
+    "Her",
+    "took",
+    "some",
+    "accent",
+    "to"
+   ],
+   "answer": "Her accent took some getting used to",
+   "show": "Her accent took some getting used to."
+  },
+  {
+   "type": "type",
+   "audio_id": "e345-p04",
+   "say": "Her accent took some getting used to.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Her accent took some getting used to."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e345-d01",
+     "who": "A",
+     "en": "I tried a podcast in English. I understood nothing.",
+     "vi": ""
+    },
+    {
+     "id": "e345-d02",
+     "who": "B",
+     "en": "What was it about?",
+     "vi": ""
+    },
+    {
+     "id": "e345-d03",
+     "who": "A",
+     "en": "I'm not even sure. Money, or possibly monkeys.",
+     "vi": ""
+    },
+    {
+     "id": "e345-d04",
+     "who": "B",
+     "en": "How long was it?",
+     "vi": ""
+    },
+    {
+     "id": "e345-d05",
+     "who": "A",
+     "en": "An hour and a half.",
+     "vi": ""
+    },
+    {
+     "id": "e345-d06",
+     "who": "B",
+     "en": "Start with five minutes on something you already know.",
+     "vi": ""
+    },
+    {
+     "id": "e345-d07",
+     "who": "A",
+     "en": "Such as?",
+     "vi": ""
+    },
+    {
+     "id": "e345-d08",
+     "who": "B",
+     "en": "Cooking. You know what happens to an onion.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why did the listener struggle?",
+     "options": [
+      "It was long and unfamiliar",
+      "It was in French",
+      "The sound was broken"
+     ],
+     "answer": "It was long and unfamiliar"
+    },
+    {
+     "q": "What topic is suggested?",
+     "options": [
+      "Animals",
+      "Cooking",
+      "Money"
+     ],
+     "answer": "Cooking"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r345",
+   "text": "For a year I listened to English every day while I cooked, and I felt very pleased with myself. Voices discussed science and history over the sound of frying. Then my cousin asked what I had heard that morning, and I could not tell her one thing. I had only been keeping the radio company. Now I do something smaller and much more tiring. I choose three minutes. The first time I just listen and try to say what it is about. The second time I stop after each sentence and say it myself, copying the music of it as well as the words. Only then do I read the written version, and I usually discover that a mysterious long word was three short ones that I already knew. Three minutes take me nearly twenty. In a month of this I have learned more than in the whole year of onions.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was wrong with the first method?",
+     "options": [
+      "The topics were boring",
+      "The writer was not really listening",
+      "The sound was too quiet"
+     ],
+     "answer": "The writer was not really listening"
+    },
+    {
+     "q": "What does the writer often find in the text?",
+     "options": [
+      "A long word was several known words",
+      "The recording was too fast",
+      "The speaker made mistakes"
+     ],
+     "answer": "A long word was several known words"
+    },
+    {
+     "q": "How long does the writer spend on three minutes of audio?",
+     "options": [
+      "Three minutes",
+      "Nearly twenty minutes",
+      "A whole month"
+     ],
+     "answer": "Nearly twenty minutes"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi hiểu đại ý nhưng không hiểu hết.",
+    "answers": [
+     "I got the gist but not everything.",
+     "I understand the main idea but not everything.",
+     "I got the general idea but not every word.",
+     "I got the gist but not every word."
+    ]
+   },
+   {
+    "vi": "Bạn nói chậm lại được không?",
+    "answers": [
+     "Could you slow down, please?",
+     "Could you speak more slowly?",
+     "Can you speak more slowly?",
+     "Can you slow down?",
+     "Could you slow down?"
+    ]
+   },
+   {
+    "audio_id": "e345-d04",
+    "answers": [
+     "How long was it?"
+    ]
+   },
+   {
+    "audio_id": "e345-d05",
+    "answers": [
+     "An hour and a half."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết cách luyện nghe của bạn cho một người mới đang nản.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chia sẻ cách luyện nghe với người mới nản",
+  "role": "một người mới thử nghe và không hiểu gì"
+ },
+ "pron": {
+  "title": "Ngữ điệu khi trình bày",
+  "explain": "Xuống giọng dứt khoát khi hết ý, giữ giọng hơi cao khi còn nói tiếp. Đều đều một giọng khiến người nghe lơ đãng dù câu cú đúng hết.",
+  "words": [
+   {
+    "id": "w58-01",
+    "en": "first, the price",
+    "ipa": "fɜːrst ðə praɪs"
+   },
+   {
+    "id": "w58-02",
+    "en": "second, the time",
+    "ipa": "ˈsɛkənd ðə taɪm"
+   },
+   {
+    "id": "w58-03",
+    "en": "thank you for listening",
+    "ipa": "θæŋk juː fɔːr ˈlɪsənɪŋ"
+   },
+   {
+    "id": "w58-04",
+    "en": "are there any questions",
+    "ipa": "ɑːr ðɛr ˈɛni ˈkwɛstʃənz"
+   }
+  ]
+ }
+}

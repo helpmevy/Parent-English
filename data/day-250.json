@@ -1,0 +1,485 @@
+{
+ "day": 250,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Chuyện một ngôi nhà",
+ "hero": "🏚️",
+ "goal": "Kể lịch sử một công trình qua các mốc thời gian.",
+ "vocab": [
+  {
+   "id": "e250-v01",
+   "en": "well-preserved",
+   "vi": "còn giữ khá nguyên",
+   "emoji": "🏺",
+   "ipa": "wɛl prɪˈzɜːrvd"
+  },
+  {
+   "id": "e250-v02",
+   "en": "run-down",
+   "vi": "xuống cấp, xập xệ",
+   "emoji": "🏚️",
+   "ipa": "rʌn daʊn"
+  },
+  {
+   "id": "e250-v03",
+   "en": "convert",
+   "vi": "cải tạo công năng",
+   "emoji": "🔄",
+   "ipa": "kənˈvɜːrt"
+  },
+  {
+   "id": "e250-v04",
+   "en": "abandon",
+   "vi": "bỏ hoang",
+   "emoji": "🕸️",
+   "ipa": "əˈbændən"
+  },
+  {
+   "id": "e250-v05",
+   "en": "inherit",
+   "vi": "thừa hưởng",
+   "emoji": "📜",
+   "ipa": "ɪnˈhɛrɪt"
+  },
+  {
+   "id": "e250-v06",
+   "en": "attic",
+   "vi": "gác xép",
+   "emoji": "🪜",
+   "ipa": "ˈætɪk"
+  },
+  {
+   "id": "e250-v07",
+   "en": "wooden beam",
+   "vi": "xà gỗ",
+   "emoji": "🪵",
+   "ipa": "ˈwʊdən biːm"
+  },
+  {
+   "id": "e250-v08",
+   "en": "roof tile",
+   "vi": "viên ngói",
+   "emoji": "🛖",
+   "ipa": "ruːf taɪl"
+  },
+  {
+   "id": "e250-v09",
+   "en": "courtyard",
+   "vi": "sân trong",
+   "emoji": "⛲",
+   "ipa": "ˈkɔːrtjɑːrd"
+  },
+  {
+   "id": "e250-v10",
+   "en": "heritage",
+   "vi": "di sản",
+   "emoji": "🏛️",
+   "ipa": "ˈhɛrɪtɪdʒ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e250-p01",
+   "en": "It was originally a rice warehouse.",
+   "vi": "Ban đầu nó vốn là kho lúa.",
+   "reply_en": "And now?"
+  },
+  {
+   "id": "e250-p02",
+   "en": "It was later converted into a school.",
+   "vi": "Sau đó nó được cải thành trường học.",
+   "reply_en": "When was that?"
+  },
+  {
+   "id": "e250-p03",
+   "en": "It has been in our family for five generations.",
+   "vi": "Ngôi nhà đã qua năm đời trong họ tôi.",
+   "reply_en": "That's amazing."
+  },
+  {
+   "id": "e250-p04",
+   "en": "The beams have never been replaced.",
+   "vi": "Xà nhà chưa từng phải thay.",
+   "reply_en": "They must be strong."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Kể theo mốc thời gian",
+  "explain_vi": "originally, later, after that, since then, today. Quá khứ đơn cho mốc đã qua; hiện tại hoàn thành cho \"từ đó đến nay\".",
+  "examples": [
+   "It was sold in 1975.",
+   "Since then it has been empty."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e250-v03",
+   "say": "convert",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "di sản",
+    "bỏ hoang",
+    "cải tạo công năng"
+   ],
+   "answer": "cải tạo công năng",
+   "show": "convert: cải tạo công năng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e250-v07",
+   "say": "wooden beam",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "xà gỗ",
+    "sân trong",
+    "viên ngói"
+   ],
+   "answer": "xà gỗ",
+   "show": "wooden beam: xà gỗ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e250-v10",
+   "say": "heritage",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "inherit",
+    "courtyard",
+    "heritage"
+   ],
+   "answer": "heritage",
+   "show": "heritage: di sản"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e250-v08",
+   "say": "roof tile",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "convert",
+    "roof tile",
+    "heritage"
+   ],
+   "answer": "roof tile",
+   "show": "roof tile: viên ngói"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "attic",
+     "gác xép"
+    ],
+    [
+     "heritage",
+     "di sản"
+    ],
+    [
+     "well-preserved",
+     "còn giữ khá nguyên"
+    ],
+    [
+     "abandon",
+     "bỏ hoang"
+    ],
+    [
+     "courtyard",
+     "sân trong"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sân trong",
+   "options": [
+    "courtyard",
+    "run-down",
+    "abandon"
+   ],
+   "answer": "courtyard"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "gác xép",
+   "options": [
+    "convert",
+    "abandon",
+    "attic"
+   ],
+   "answer": "attic"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The house was converted ___ a café.",
+   "options": [
+    "by",
+    "into",
+    "of"
+   ],
+   "answer": "into",
+   "show": "The house was converted into a café."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It ___ originally built as a church.",
+   "options": [
+    "was",
+    "has",
+    "were"
+   ],
+   "answer": "was",
+   "show": "It was originally built as a church."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Nobody lived there, so it was ___.",
+   "options": [
+    "abandoning",
+    "abandoned",
+    "abandon"
+   ],
+   "answer": "abandoned",
+   "show": "Nobody lived there, so it was abandoned."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Since 1990 it ___ used as a library.",
+   "options": [
+    "is being",
+    "was",
+    "has been"
+   ],
+   "answer": "has been",
+   "show": "Since 1990 it has been used as a library."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ban đầu nó vốn là kho lúa.",
+   "words": [
+    "warehouse",
+    "a",
+    "originally",
+    "it",
+    "was",
+    "rice"
+   ],
+   "answer": "it was originally a rice warehouse",
+   "show": "It was originally a rice warehouse."
+  },
+  {
+   "type": "arrange",
+   "vi": "Xà nhà chưa từng phải thay.",
+   "words": [
+    "been",
+    "beams",
+    "replaced",
+    "the",
+    "never",
+    "have"
+   ],
+   "answer": "the beams have never been replaced",
+   "show": "The beams have never been replaced."
+  },
+  {
+   "type": "type",
+   "audio_id": "e250-p01",
+   "say": "It was originally a rice warehouse.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It was originally a rice warehouse."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e250-d01",
+     "who": "A",
+     "en": "How old is this house?",
+     "vi": ""
+    },
+    {
+     "id": "e250-d02",
+     "who": "B",
+     "en": "The main part was built around 1880 by my great-great-grandfather.",
+     "vi": ""
+    },
+    {
+     "id": "e250-d03",
+     "who": "A",
+     "en": "Has it always been a family home?",
+     "vi": ""
+    },
+    {
+     "id": "e250-d04",
+     "who": "B",
+     "en": "No. It was used as a school for a while, and later as a rice warehouse.",
+     "vi": ""
+    },
+    {
+     "id": "e250-d05",
+     "who": "A",
+     "en": "When did the family get it back?",
+     "vi": ""
+    },
+    {
+     "id": "e250-d06",
+     "who": "B",
+     "en": "In my father's time. It had been left empty for years.",
+     "vi": ""
+    },
+    {
+     "id": "e250-d07",
+     "who": "A",
+     "en": "The wood is beautiful. Is it original?",
+     "vi": ""
+    },
+    {
+     "id": "e250-d08",
+     "who": "B",
+     "en": "Most of it is. The floor was replaced after the flood.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "When was the main part built?",
+     "options": [
+      "Around 1880",
+      "In 2000",
+      "In 1975"
+     ],
+     "answer": "Around 1880"
+    },
+    {
+     "q": "What was replaced after the flood?",
+     "options": [
+      "The roof beams",
+      "The front door",
+      "The floor"
+     ],
+     "answer": "The floor"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r250",
+   "text": "The yellow house on the corner was built in the 1920s for a doctor and his seven children. When the family moved away, it was divided among four households, and a kitchen was put on every balcony. Later it was abandoned, and a large tree grew through one window. Five years ago it was bought by a young couple, who have spent everything they own on it. The tree has been kept. The couple say that it was there first and that it is probably holding up the wall.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Who was the house first built for?",
+     "options": [
+      "A doctor's family",
+      "A young couple",
+      "A school"
+     ],
+     "answer": "A doctor's family"
+    },
+    {
+     "q": "Why did the couple keep the tree?",
+     "options": [
+      "It gives good fruit",
+      "It was there first and may hold up the wall",
+      "The law demands it"
+     ],
+     "answer": "It was there first and may hold up the wall"
+    },
+    {
+     "q": "What happened after the doctor's family moved away?",
+     "options": [
+      "It was painted yellow",
+      "It became a hospital",
+      "Four households shared the house"
+     ],
+     "answer": "Four households shared the house"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Ngôi nhà này ban đầu là một trường học.",
+    "answers": [
+     "This house was originally a school.",
+     "This building was originally a school."
+    ]
+   },
+   {
+    "vi": "Nó được dùng làm thư viện từ năm 2000.",
+    "answers": [
+     "It has been used as a library since 2000."
+    ]
+   },
+   {
+    "audio_id": "e250-d01",
+    "answers": [
+     "How old is this house?"
+    ]
+   },
+   {
+    "audio_id": "e250-d07",
+    "answers": [
+     "The wood is beautiful. Is it original?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể chuyện ngôi nhà bạn từng ở qua các mốc thời gian.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Dẫn khách tham quan ngôi nhà cổ của dòng họ",
+  "role": "một vị khách mê kiến trúc"
+ },
+ "pron": {
+  "title": "Âm /s/ và /ʃ/",
+  "explain": "/s/ là tiếng xì sắc, đầu lưỡi sát răng. /ʃ/ hơi chu môi, như khi bảo ai giữ im lặng. Đọc lẫn hai âm sẽ đổi nghĩa.",
+  "words": [
+   {
+    "id": "w42-01",
+    "en": "see",
+    "ipa": "siː"
+   },
+   {
+    "id": "w42-02",
+    "en": "she",
+    "ipa": "ʃiː"
+   },
+   {
+    "id": "w42-03",
+    "en": "sip",
+    "ipa": "sɪp"
+   },
+   {
+    "id": "w42-04",
+    "en": "ship",
+    "ipa": "ʃɪp"
+   },
+   {
+    "id": "w42-05",
+    "en": "sell",
+    "ipa": "sɛl"
+   },
+   {
+    "id": "w42-06",
+    "en": "shell",
+    "ipa": "ʃɛl"
+   },
+   {
+    "id": "w42-07",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w42-08",
+    "en": "shave",
+    "ipa": "ʃeɪv"
+   }
+  ]
+ }
+}

@@ -1,0 +1,483 @@
+{
+ "day": 212,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Nếu tôi là bạn",
+ "hero": "🧭",
+ "goal": "Đưa lời khuyên bằng If I were you.",
+ "vocab": [
+  {
+   "id": "e212-v01",
+   "en": "dilemma",
+   "vi": "tình thế khó xử",
+   "emoji": "⚖️",
+   "ipa": "dɪˈlɛmə"
+  },
+  {
+   "id": "e212-v02",
+   "en": "in your shoes",
+   "vi": "ở vào địa vị bạn",
+   "emoji": "👞",
+   "ipa": "ɪn jʊr ʃuːz"
+  },
+  {
+   "id": "e212-v03",
+   "en": "talk it over",
+   "vi": "bàn bạc cho kỹ",
+   "emoji": "💬",
+   "ipa": "tɔːk ɪt ˈoʊvər"
+  },
+  {
+   "id": "e212-v04",
+   "en": "wait and see",
+   "vi": "cứ chờ xem",
+   "emoji": "⏳",
+   "ipa": "weɪt ænd siː"
+  },
+  {
+   "id": "e212-v05",
+   "en": "take a chance",
+   "vi": "liều một phen",
+   "emoji": "🎲",
+   "ipa": "teɪk ə tʃæns"
+  },
+  {
+   "id": "e212-v06",
+   "en": "hesitate",
+   "vi": "chần chừ",
+   "emoji": "🤔",
+   "ipa": "ˈhɛzɪˌteɪt"
+  },
+  {
+   "id": "e212-v07",
+   "en": "accept an offer",
+   "vi": "nhận lời mời",
+   "emoji": "✅",
+   "ipa": "əkˈsɛpt æn ˈɔːfər"
+  },
+  {
+   "id": "e212-v08",
+   "en": "reject",
+   "vi": "khước từ",
+   "emoji": "❌",
+   "ipa": "rɪˈdʒɛkt"
+  },
+  {
+   "id": "e212-v09",
+   "en": "sleep on it",
+   "vi": "để qua đêm hãy quyết",
+   "emoji": "😴",
+   "ipa": "sliːp ɔːn ɪt"
+  },
+  {
+   "id": "e212-v10",
+   "en": "trial",
+   "vi": "thời gian thử việc",
+   "emoji": "🧪",
+   "ipa": "traɪəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e212-p01",
+   "en": "If I were you, I'd talk to him.",
+   "vi": "Nếu tôi là bạn, tôi sẽ nói chuyện với anh ấy.",
+   "reply_en": "I'm afraid he'll be upset."
+  },
+  {
+   "id": "e212-p02",
+   "en": "I wouldn't accept it if I were you.",
+   "vi": "Tôi mà là bạn thì tôi không nhận.",
+   "reply_en": "Why not?"
+  },
+  {
+   "id": "e212-p03",
+   "en": "In your shoes, I'd sleep on it.",
+   "vi": "Ở vào địa vị bạn, tôi để qua đêm rồi quyết.",
+   "reply_en": "Good idea."
+  },
+  {
+   "id": "e212-p04",
+   "en": "What would you do in my place?",
+   "vi": "Ở vị trí của tôi, bạn sẽ làm gì?",
+   "reply_en": "I'd take the chance."
+  }
+ ],
+ "grammar_tip": {
+  "title": "If I were you",
+  "explain_vi": "Dùng were cho mọi ngôi trong câu này. Khuyên mềm hơn should: If I were you, I'd... Cũng có thể bỏ vế if: I'd wait.",
+  "examples": [
+   "If I were him, I'd say sorry.",
+   "I wouldn't do that if I were you."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e212-v05",
+   "say": "take a chance",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "liều một phen",
+    "thời gian thử việc",
+    "tình thế khó xử"
+   ],
+   "answer": "liều một phen",
+   "show": "take a chance: liều một phen"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e212-v10",
+   "say": "trial",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thời gian thử việc",
+    "nhận lời mời",
+    "ở vào địa vị bạn"
+   ],
+   "answer": "thời gian thử việc",
+   "show": "trial: thời gian thử việc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e212-v07",
+   "say": "accept an offer",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "talk it over",
+    "accept an offer",
+    "wait and see"
+   ],
+   "answer": "accept an offer",
+   "show": "accept an offer: nhận lời mời"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e212-v02",
+   "say": "in your shoes",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "accept an offer",
+    "in your shoes",
+    "wait and see"
+   ],
+   "answer": "in your shoes",
+   "show": "in your shoes: ở vào địa vị bạn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "dilemma",
+     "tình thế khó xử"
+    ],
+    [
+     "in your shoes",
+     "ở vào địa vị bạn"
+    ],
+    [
+     "reject",
+     "khước từ"
+    ],
+    [
+     "take a chance",
+     "liều một phen"
+    ],
+    [
+     "wait and see",
+     "cứ chờ xem"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chần chừ",
+   "options": [
+    "reject",
+    "hesitate",
+    "trial"
+   ],
+   "answer": "hesitate"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "để qua đêm hãy quyết",
+   "options": [
+    "take a chance",
+    "talk it over",
+    "sleep on it"
+   ],
+   "answer": "sleep on it"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "In your ___, I'd wait a week.",
+   "options": [
+    "shoes",
+    "socks",
+    "feet"
+   ],
+   "answer": "shoes",
+   "show": "In your shoes, I'd wait a week."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If I ___ you, I'd see a doctor.",
+   "options": [
+    "am",
+    "would be",
+    "were"
+   ],
+   "answer": "were",
+   "show": "If I were you, I'd see a doctor."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ buy that car if I were you.",
+   "options": [
+    "don't",
+    "won't",
+    "wouldn't"
+   ],
+   "answer": "wouldn't",
+   "show": "I wouldn't buy that car if I were you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If she ___ here, she'd know what to do.",
+   "options": [
+    "will be",
+    "were",
+    "is"
+   ],
+   "answer": "were",
+   "show": "If she were here, she'd know what to do."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ở vào địa vị bạn, tôi để qua đêm rồi quyết.",
+   "words": [
+    "sleep",
+    "it",
+    "I'd",
+    "your",
+    "In",
+    "shoes",
+    "on"
+   ],
+   "answer": "In your shoes I'd sleep on it",
+   "show": "In your shoes, I'd sleep on it."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nếu tôi là bạn, tôi sẽ nói chuyện với anh ấy.",
+   "words": [
+    "I",
+    "were",
+    "talk",
+    "him",
+    "I'd",
+    "you",
+    "to",
+    "If"
+   ],
+   "answer": "If I were you I'd talk to him",
+   "show": "If I were you, I'd talk to him."
+  },
+  {
+   "type": "type",
+   "audio_id": "e212-p03",
+   "say": "In your shoes, I'd sleep on it.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "In your shoes, I'd sleep on it."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e212-d01",
+     "who": "A",
+     "en": "I've been offered a job in Da Nang.",
+     "vi": ""
+    },
+    {
+     "id": "e212-d02",
+     "who": "B",
+     "en": "Congratulations! So why do you look worried?",
+     "vi": ""
+    },
+    {
+     "id": "e212-d03",
+     "who": "A",
+     "en": "It pays more, but my mother can't come with me.",
+     "vi": ""
+    },
+    {
+     "id": "e212-d04",
+     "who": "B",
+     "en": "Hmm. If I were you, I'd talk it over with her first.",
+     "vi": ""
+    },
+    {
+     "id": "e212-d05",
+     "who": "A",
+     "en": "She'll just say \"go\". She always puts me first.",
+     "vi": ""
+    },
+    {
+     "id": "e212-d06",
+     "who": "B",
+     "en": "Then ask your brother whether he could help.",
+     "vi": ""
+    },
+    {
+     "id": "e212-d07",
+     "who": "A",
+     "en": "And if he can't?",
+     "vi": ""
+    },
+    {
+     "id": "e212-d08",
+     "who": "B",
+     "en": "In your shoes, I'd ask the company for a three-month trial.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the problem with the new job?",
+     "options": [
+      "The work is too hard",
+      "The mother can't move there",
+      "The pay is lower"
+     ],
+     "answer": "The mother can't move there"
+    },
+    {
+     "q": "What does the friend suggest at the end?",
+     "options": [
+      "Asking for a three-month trial",
+      "Taking the mother anyway",
+      "Saying no at once"
+     ],
+     "answer": "Asking for a three-month trial"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r212",
+   "text": "Dear Auntie Advice, my best friend wants to borrow a large amount of money to open a café. I love her, but she has opened three businesses and closed all of them. What should I do? Dear Worried, if I were you, I wouldn't lend anything that I couldn't afford to lose. I would offer to help in another way: paint the walls, wash cups, be the first customer. Your friendship is worth more than her coffee machine. Dear Auntie Advice, thank you. I did what you said. I painted the walls yellow and washed cups for two weekends. Then I noticed something: my friend makes wonderful coffee, but she never looks at the numbers. So every Sunday evening I check the money for her, and she pays me in cake. Eight months later, the café is still open. P.S. I have gained three kilos.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What does the friend want?",
+     "options": [
+      "To borrow money for a café",
+      "To sell her house",
+      "A job in the writer's office"
+     ],
+     "answer": "To borrow money for a café"
+    },
+    {
+     "q": "What does the adviser recommend?",
+     "options": [
+      "Helping without a big loan",
+      "Ending the friendship",
+      "Lending all the money"
+     ],
+     "answer": "Helping without a big loan"
+    },
+    {
+     "q": "How does the writer help the café now?",
+     "options": [
+      "Bakes the cakes",
+      "Lends more money",
+      "Checks the money every Sunday"
+     ],
+     "answer": "Checks the money every Sunday"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Nếu tôi là bạn, tôi sẽ chờ thêm.",
+    "answers": [
+     "If I were you, I would wait.",
+     "If I were you, I would wait a bit longer.",
+     "If I were you, I would wait a little longer.",
+     "If I were you, I would wait longer.",
+     "I would wait if I were you."
+    ]
+   },
+   {
+    "vi": "Ở vị trí của tôi thì bạn làm gì?",
+    "answers": [
+     "What would you do in my place?",
+     "What would you do if you were me?",
+     "What would you do in my shoes?"
+    ]
+   },
+   {
+    "audio_id": "e212-d06",
+    "answers": [
+     "Then ask your brother whether he could help."
+    ]
+   },
+   {
+    "audio_id": "e212-d07",
+    "answers": [
+     "And if he can't?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Một người bạn muốn nghỉ việc. Viết lời khuyên. Dùng \"If I were you\".",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Xin lời khuyên cho một chuyện khó xử",
+  "role": "một người bạn chín chắn"
+ },
+ "pron": {
+  "title": "Rút gọn 'd",
+  "explain": "would rút thành 'd, chỉ còn một âm /d/ rất nhẹ sau đại từ. Nghe kỹ để không nhầm I like với I'd like.",
+  "words": [
+   {
+    "id": "w36-01",
+    "en": "I'd",
+    "ipa": "aɪd"
+   },
+   {
+    "id": "w36-02",
+    "en": "you'd",
+    "ipa": "juːd"
+   },
+   {
+    "id": "w36-03",
+    "en": "she'd",
+    "ipa": "ʃiːd"
+   },
+   {
+    "id": "w36-04",
+    "en": "we'd",
+    "ipa": "wiːd"
+   },
+   {
+    "id": "w36-05",
+    "en": "they'd",
+    "ipa": "ðeɪd"
+   },
+   {
+    "id": "w36-06",
+    "en": "I'd like",
+    "ipa": "aɪd laɪk"
+   }
+  ]
+ }
+}

@@ -1,0 +1,592 @@
+{
+ "day": 246,
+ "month": 9,
+ "type": "review",
+ "level": "B1",
+ "title": "Ôn tuần 1: Người quanh tôi",
+ "hero": "🥩",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 11 từ có hình: món ăn bốn phương.",
+ "vocab": [
+  {
+   "id": "e246-v01",
+   "en": "steak",
+   "vi": "bít tết",
+   "emoji": "🥩",
+   "ipa": "steɪk"
+  },
+  {
+   "id": "e246-v02",
+   "en": "bacon",
+   "vi": "thịt xông khói",
+   "emoji": "🥓",
+   "ipa": "ˈbeɪkən"
+  },
+  {
+   "id": "e246-v03",
+   "en": "sausage",
+   "vi": "xúc xích",
+   "emoji": "🌭",
+   "ipa": "ˈsɔːsɪdʒ"
+  },
+  {
+   "id": "e246-v04",
+   "en": "dumpling",
+   "vi": "há cảo, bánh xếp",
+   "emoji": "🥟",
+   "ipa": "ˈdʌmplɪŋ"
+  },
+  {
+   "id": "e246-v05",
+   "en": "curry",
+   "vi": "món cà ri",
+   "emoji": "🍛",
+   "ipa": "ˈkɜːri"
+  },
+  {
+   "id": "e246-v06",
+   "en": "pancake",
+   "vi": "bánh kếp",
+   "emoji": "🥞",
+   "ipa": "ˈpæŋkeɪk"
+  },
+  {
+   "id": "e246-v07",
+   "en": "pie",
+   "vi": "bánh nướng có nhân",
+   "emoji": "🥧",
+   "ipa": "paɪ"
+  },
+  {
+   "id": "e246-v08",
+   "en": "popcorn",
+   "vi": "bỏng ngô",
+   "emoji": "🍿",
+   "ipa": "ˈpɑːpkɔːrn"
+  },
+  {
+   "id": "e246-v09",
+   "en": "nut",
+   "vi": "hạt có vỏ cứng",
+   "emoji": "🌰",
+   "ipa": "nʌt"
+  },
+  {
+   "id": "e246-v10",
+   "en": "avocado",
+   "vi": "quả bơ",
+   "emoji": "🥑",
+   "ipa": "ˌævəˈkɑːdoʊ"
+  },
+  {
+   "id": "e246-v11",
+   "en": "wine",
+   "vi": "rượu vang",
+   "emoji": "🍷",
+   "ipa": "waɪn"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e243-p04",
+   "en": "She taught me never to give up.",
+   "vi": "Cô ấy dạy tôi đừng bao giờ bỏ cuộc.",
+   "reply_en": "That's good advice."
+  },
+  {
+   "id": "e244-p01",
+   "en": "I've had it for five years and it still works.",
+   "vi": "Tôi dùng năm năm rồi mà nó vẫn chạy tốt.",
+   "reply_en": "That's impressive."
+  },
+  {
+   "id": "e243-p01",
+   "en": "The person I admire most is my mother.",
+   "vi": "Người tôi ngưỡng mộ nhất là mẹ.",
+   "reply_en": "What is she like?"
+  },
+  {
+   "id": "e242-p02",
+   "en": "That's the man whose phone we found.",
+   "vi": "Đó là người mà mình nhặt được điện thoại.",
+   "reply_en": "Let's tell him."
+  },
+  {
+   "id": "e243-p02",
+   "en": "What I admire about her is her patience.",
+   "vi": "Điều tôi phục ở cô ấy là sự kiên nhẫn.",
+   "reply_en": "That's rare."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Mệnh đề quan hệ có dấu phẩy • whose chỉ sở hữu • Nhấn ý bằng What... • so... that, too... to, enough to • where và when trong mệnh đề quan hệ",
+  "examples": [
+   "My father, who is seventy, still cycles.",
+   "I know a girl whose mother is a pilot.",
+   "What I like about her is her honesty.",
+   "It's so light that I forget it.",
+   "the market where my mom worked"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e246-v04",
+   "say": "dumpling",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🥩",
+    "🌭",
+    "🥟",
+    "🍷"
+   ],
+   "answer": "🥟",
+   "show": "dumpling: há cảo, bánh xếp"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e246-v08",
+   "say": "popcorn",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🥧",
+    "🥑",
+    "🥞",
+    "🍿"
+   ],
+   "answer": "🍿",
+   "show": "popcorn: bỏng ngô"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e246-v06",
+   "say": "pancake",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🌭",
+    "🥟",
+    "🥞",
+    "🥑"
+   ],
+   "answer": "🥞",
+   "show": "pancake: bánh kếp"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bánh nướng có nhân",
+   "options": [
+    "popcorn",
+    "pie",
+    "dumpling"
+   ],
+   "answer": "pie"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "bacon",
+     "thịt xông khói"
+    ],
+    [
+     "steak",
+     "bít tết"
+    ],
+    [
+     "curry",
+     "món cà ri"
+    ],
+    [
+     "pie",
+     "bánh nướng có nhân"
+    ],
+    [
+     "wine",
+     "rượu vang"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e244-v04",
+   "say": "reliable",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cựu chiến binh",
+    "đáng tin cậy",
+    "làn gió nhẹ"
+   ],
+   "answer": "đáng tin cậy",
+   "show": "reliable: đáng tin cậy"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e241-v03",
+   "say": "veteran",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chống thấm nước",
+    "đáng tin cậy",
+    "cựu chiến binh"
+   ],
+   "answer": "cựu chiến binh",
+   "show": "veteran: cựu chiến binh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e242-v01",
+   "say": "owner",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "owner",
+    "feature",
+    "veteran"
+   ],
+   "answer": "owner",
+   "show": "owner: chủ nhân của món đồ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "hearing aid",
+     "máy trợ thính"
+    ],
+    [
+     "waterproof",
+     "chống thấm nước"
+    ],
+    [
+     "feature",
+     "tính năng"
+    ],
+    [
+     "reliable",
+     "đáng tin cậy"
+    ],
+    [
+     "remarkable",
+     "đáng nể"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "máy trợ thính",
+   "options": [
+    "midwife",
+    "hearing aid",
+    "hardship"
+   ],
+   "answer": "hearing aid"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "làn gió nhẹ",
+   "options": [
+    "breeze",
+    "engraved",
+    "owner"
+   ],
+   "answer": "breeze"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The soup smelled ___ ginger.",
+   "options": [
+    "of",
+    "to",
+    "at"
+   ],
+   "answer": "of",
+   "show": "The soup smelled of ginger."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The box is ___ heavy to lift.",
+   "options": [
+    "such",
+    "enough",
+    "too"
+   ],
+   "answer": "too",
+   "show": "The box is too heavy to lift."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Is it cheap ___ for a student?",
+   "options": [
+    "enough",
+    "too",
+    "so"
+   ],
+   "answer": "enough",
+   "show": "Is it cheap enough for a student?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ I admire about him is his honesty.",
+   "options": [
+    "Which",
+    "That",
+    "What"
+   ],
+   "answer": "What",
+   "show": "What I admire about him is his honesty."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ coming to dinner tonight?",
+   "options": [
+    "Who's",
+    "Whose",
+    "Whom"
+   ],
+   "answer": "Who's",
+   "show": "Who's coming to dinner tonight?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Điều tôi phục ở cô ấy là sự kiên nhẫn.",
+   "words": [
+    "admire",
+    "what",
+    "is",
+    "about",
+    "patience",
+    "her",
+    "her",
+    "I"
+   ],
+   "answer": "what I admire about her is her patience",
+   "show": "What I admire about her is her patience."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy dạy tôi đừng bao giờ bỏ cuộc.",
+   "words": [
+    "to",
+    "she",
+    "me",
+    "up",
+    "give",
+    "never",
+    "taught"
+   ],
+   "answer": "she taught me never to give up",
+   "show": "She taught me never to give up."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đó là người mà mình nhặt được điện thoại.",
+   "words": [
+    "whose",
+    "phone",
+    "found",
+    "we",
+    "man",
+    "the",
+    "That's"
+   ],
+   "answer": "That's the man whose phone we found",
+   "show": "That's the man whose phone we found."
+  },
+  {
+   "type": "type",
+   "audio_id": "e243-p04",
+   "say": "She taught me never to give up.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She taught me never to give up."
+  }
+ ],
+ "review_from": [
+  241,
+  242,
+  243,
+  244,
+  245
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e241-d01",
+     "who": "A",
+     "en": "Who are all these people in the photo?",
+     "vi": ""
+    },
+    {
+     "id": "e241-d02",
+     "who": "B",
+     "en": "That's my grandmother, who was a midwife for forty years.",
+     "vi": ""
+    },
+    {
+     "id": "e241-d03",
+     "who": "A",
+     "en": "And the man with the medals?",
+     "vi": ""
+    },
+    {
+     "id": "e241-d04",
+     "who": "B",
+     "en": "My great-uncle, who never talks about them.",
+     "vi": ""
+    },
+    {
+     "id": "e241-d05",
+     "who": "A",
+     "en": "The two boys look exactly the same.",
+     "vi": ""
+    },
+    {
+     "id": "e241-d06",
+     "who": "B",
+     "en": "They're my nephews, who are twins. Even their father mixes them up.",
+     "vi": ""
+    },
+    {
+     "id": "e241-d07",
+     "who": "A",
+     "en": "Where was this taken?",
+     "vi": ""
+    },
+    {
+     "id": "e241-d08",
+     "who": "B",
+     "en": "In front of the old house, which is a coffee shop now.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was the grandmother's job?",
+     "options": [
+      "Midwife",
+      "Soldier",
+      "Teacher"
+     ],
+     "answer": "Midwife"
+    },
+    {
+     "q": "What is the old house now?",
+     "options": [
+      "A coffee shop",
+      "A museum",
+      "A school"
+     ],
+     "answer": "A coffee shop"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r246",
+   "text": "The year I was ten, my mother lost an envelope that held a whole month's pay. She searched the house twice and then sat on the floor without speaking, which frightened me more than crying. At nine that night there was a knock. It was the man who collects old paper and bottles in our lane, whose name we had never asked. He had found the envelope among the newspapers that she had sold him that morning. Nothing was missing. My mother offered him some of the money, which he refused, and then a bowl of rice, which he accepted. His name was Mr. Thanh. He came to eat with us on the first Sunday of every month for the next nine years.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What had the mother lost?",
+     "options": [
+      "An identity card",
+      "A month's pay",
+      "A ring"
+     ],
+     "answer": "A month's pay"
+    },
+    {
+     "q": "Where had Mr. Thanh found it?",
+     "options": [
+      "On the street",
+      "At the market",
+      "Among the old newspapers"
+     ],
+     "answer": "Among the old newspapers"
+    },
+    {
+     "q": "What did he accept?",
+     "options": [
+      "A bowl of rice",
+      "Half of the money",
+      "A new bicycle"
+     ],
+     "answer": "A bowl of rice"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Điều tôi thích ở anh ấy là sự trung thực.",
+    "answers": [
+     "What I like about him is his honesty."
+    ]
+   },
+   {
+    "vi": "Cái quạt này rất đáng tiền.",
+    "answers": [
+     "This fan is a good value.",
+     "This fan is a great value.",
+     "This fan is good value for money.",
+     "This fan is worth the money.",
+     "This fan is worth it."
+    ]
+   },
+   {
+    "vi": "Anh tôi, người sống ở Huế, là bác sĩ.",
+    "answers": [
+     "My brother, who lives in Hue, is a doctor.",
+     "My older brother, who lives in Hue, is a doctor."
+    ]
+   },
+   {
+    "vi": "Tôi vẫn còn nhớ ngày chúng ta gặp nhau.",
+    "answers": [
+     "I still remember the day we met.",
+     "I still remember the day when we met."
+    ]
+   },
+   {
+    "audio_id": "e241-d03",
+    "answers": [
+     "And the man with the medals?"
+    ]
+   },
+   {
+    "audio_id": "e241-d05",
+    "answers": [
+     "The two boys look exactly the same."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Chen thêm thông tin: who, which, Của ai: whose, Người tôi ngưỡng mộ, Món đồ đáng đồng tiền, Nơi đáng nhớ",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Món ăn bốn phương",
+ "pron": {
+  "title": "Ngắt nghỉ ở dấu phẩy",
+  "explain": "Khi liệt kê, lên giọng nhẹ ở mỗi món và xuống giọng ở món cuối để người nghe biết bạn đã nói xong. Phần thêm vào giữa hai dấu phẩy thì nghỉ ngắn trước và sau, đọc thấp giọng hơn.",
+  "words": [
+   {
+    "id": "w41-01",
+    "en": "rice, fish, and soup",
+    "ipa": "raɪs fɪʃ ænd suːp"
+   },
+   {
+    "id": "w41-02",
+    "en": "Monday, Tuesday, and Friday",
+    "ipa": "ˈmʌndeɪ ˈtuːzdeɪ ænd ˈfraɪdeɪ"
+   },
+   {
+    "id": "w41-03",
+    "en": "read, write, and speak",
+    "ipa": "riːd raɪt ænd spiːk"
+   },
+   {
+    "id": "w41-04",
+    "en": "my uncle, who is eighty, still drives",
+    "ipa": "maɪ ˈʌŋkəl huː ɪz ˈeɪti stɪl draɪvz"
+   }
+  ]
+ }
+}

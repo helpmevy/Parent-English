@@ -1,0 +1,467 @@
+{
+ "day": 272,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Tỏ ra chăm chú lắng nghe",
+ "hero": "👂",
+ "goal": "Phản hồi đúng cảm xúc để người kia kể tiếp.",
+ "vocab": [
+  {
+   "id": "e272-v01",
+   "en": "no way",
+   "vi": "không thể nào",
+   "emoji": "🙅",
+   "ipa": "noʊ weɪ"
+  },
+  {
+   "id": "e272-v02",
+   "en": "how come",
+   "vi": "sao lại thế",
+   "emoji": "❔",
+   "ipa": "haʊ kʌm"
+  },
+  {
+   "id": "e272-v03",
+   "en": "go on",
+   "vi": "kể tiếp đi",
+   "emoji": "▶️",
+   "ipa": "ɡoʊ ɔːn"
+  },
+  {
+   "id": "e272-v04",
+   "en": "what a shame",
+   "vi": "tiếc ghê",
+   "emoji": "😞",
+   "ipa": "wʌt ə ʃeɪm"
+  },
+  {
+   "id": "e272-v05",
+   "en": "lucky you",
+   "vi": "bạn sướng thế",
+   "emoji": "🍀",
+   "ipa": "ˈlʌki juː"
+  },
+  {
+   "id": "e272-v06",
+   "en": "you poor thing",
+   "vi": "khổ thân bạn",
+   "emoji": "🥺",
+   "ipa": "juː pʊr θɪŋ"
+  },
+  {
+   "id": "e272-v07",
+   "en": "I bet",
+   "vi": "chắc chắn là vậy",
+   "emoji": "💯",
+   "ipa": "aɪ bɛt"
+  },
+  {
+   "id": "e272-v08",
+   "en": "good for you",
+   "vi": "giỏi quá, mừng cho bạn",
+   "emoji": "👏",
+   "ipa": "ɡʊd fɔːr juː"
+  },
+  {
+   "id": "e272-v09",
+   "en": "tell me more",
+   "vi": "kể thêm đi",
+   "emoji": "🗣️",
+   "ipa": "tɛl miː mɔːr"
+  },
+  {
+   "id": "e272-v10",
+   "en": "sounds like fun",
+   "vi": "nghe vui đấy",
+   "emoji": "🎈",
+   "ipa": "saʊndz laɪk fʌn"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e272-p01",
+   "en": "No way! What happened next?",
+   "vi": "Không thể nào! Rồi sao nữa?",
+   "reply_en": "You won't believe it."
+  },
+  {
+   "id": "e272-p02",
+   "en": "That sounds exciting. Tell me more.",
+   "vi": "Nghe hấp dẫn đấy, kể thêm đi.",
+   "reply_en": "Well, it started like this."
+  },
+  {
+   "id": "e272-p03",
+   "en": "How come you never told me?",
+   "vi": "Sao bạn chưa từng kể cho tôi?",
+   "reply_en": "You never asked."
+  },
+  {
+   "id": "e272-p04",
+   "en": "Oh, you poor thing. That must have hurt.",
+   "vi": "Khổ thân, chắc đau lắm.",
+   "reply_en": "Not as much as my pride."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Phản hồi để người kia nói tiếp",
+  "explain_vi": "Ngắn gọn, đúng cảm xúc: Really?, No way!, That's great! Hỏi vọng lại bằng trợ động từ: \"I can dive.\" \"Can you?\"",
+  "examples": [
+   "\"She's a chef.\" \"Is she?\"",
+   "\"I moved.\" \"Did you?\""
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e272-v04",
+   "say": "what a shame",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "không thể nào",
+    "kể thêm đi",
+    "tiếc ghê"
+   ],
+   "answer": "tiếc ghê",
+   "show": "what a shame: tiếc ghê"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e272-v09",
+   "say": "tell me more",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bạn sướng thế",
+    "chắc chắn là vậy",
+    "kể thêm đi"
+   ],
+   "answer": "kể thêm đi",
+   "show": "tell me more: kể thêm đi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e272-v01",
+   "say": "no way",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "what a shame",
+    "go on",
+    "no way"
+   ],
+   "answer": "no way",
+   "show": "no way: không thể nào"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e272-v02",
+   "say": "how come",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "good for you",
+    "how come",
+    "go on"
+   ],
+   "answer": "how come",
+   "show": "how come: sao lại thế"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "tell me more",
+     "kể thêm đi"
+    ],
+    [
+     "I bet",
+     "chắc chắn là vậy"
+    ],
+    [
+     "how come",
+     "sao lại thế"
+    ],
+    [
+     "you poor thing",
+     "khổ thân bạn"
+    ],
+    [
+     "lucky you",
+     "bạn sướng thế"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bạn sướng thế",
+   "options": [
+    "good for you",
+    "how come",
+    "lucky you"
+   ],
+   "answer": "lucky you"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nghe vui đấy",
+   "options": [
+    "tell me more",
+    "sounds like fun",
+    "I bet"
+   ],
+   "answer": "sounds like fun"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "\"My sister lives in Rome.\" \"___ she? How lovely!\"",
+   "options": [
+    "Has",
+    "Is",
+    "Does"
+   ],
+   "answer": "Does",
+   "show": "\"My sister lives in Rome.\" \"Does she? How lovely!\""
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Oh, what ___ shame!",
+   "options": [
+    "the",
+    "some",
+    "a"
+   ],
+   "answer": "a",
+   "show": "Oh, what a shame!"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That sounds ___ fun.",
+   "options": [
+    "as",
+    "like",
+    "similar"
+   ],
+   "answer": "like",
+   "show": "That sounds like fun."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How ___ you're still here?",
+   "options": [
+    "come",
+    "so",
+    "about"
+   ],
+   "answer": "come",
+   "show": "How come you're still here?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Nghe hấp dẫn đấy, kể thêm đi.",
+   "words": [
+    "exciting.",
+    "more",
+    "me",
+    "That",
+    "Tell",
+    "sounds"
+   ],
+   "answer": "That sounds exciting. Tell me more",
+   "show": "That sounds exciting. Tell me more."
+  },
+  {
+   "type": "arrange",
+   "vi": "Không thể nào! Rồi sao nữa?",
+   "words": [
+    "happened",
+    "No",
+    "next",
+    "What",
+    "way!"
+   ],
+   "answer": "No way! What happened next",
+   "show": "No way! What happened next?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e272-p03",
+   "say": "How come you never told me?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "How come you never told me?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e272-d01",
+     "who": "A",
+     "en": "You'll never guess who I saw at the airport.",
+     "vi": ""
+    },
+    {
+     "id": "e272-d02",
+     "who": "B",
+     "en": "Who? Tell me.",
+     "vi": ""
+    },
+    {
+     "id": "e272-d03",
+     "who": "A",
+     "en": "Our old math teacher, wearing a cowboy hat.",
+     "vi": ""
+    },
+    {
+     "id": "e272-d04",
+     "who": "B",
+     "en": "No way! Mr. Thai? The one who never smiled?",
+     "vi": ""
+    },
+    {
+     "id": "e272-d05",
+     "who": "A",
+     "en": "He was laughing. He's been living in Texas with his daughter.",
+     "vi": ""
+    },
+    {
+     "id": "e272-d06",
+     "who": "B",
+     "en": "Has he? How come we didn't know?",
+     "vi": ""
+    },
+    {
+     "id": "e272-d07",
+     "who": "A",
+     "en": "I've no idea. He asked about you, actually.",
+     "vi": ""
+    },
+    {
+     "id": "e272-d08",
+     "who": "B",
+     "en": "Did he? Oh no. I still owe him some homework.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Where was the teacher seen?",
+     "options": [
+      "At a market",
+      "At a school",
+      "At the airport"
+     ],
+     "answer": "At the airport"
+    },
+    {
+     "q": "Why is the second speaker worried?",
+     "options": [
+      "There is homework still owed",
+      "A hat is missing",
+      "The teacher is sick"
+     ],
+     "answer": "There is homework still owed"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r272",
+   "text": "My aunt is the best listener in our family, and she has almost no advice to give. When you tell her something, she puts down whatever she is holding. Her eyebrows go up. \"No!\" she says. \"And then?\" She is shocked by small things and delighted by smaller ones. People leave her kitchen feeling that their day was a remarkable story. I once watched a very shy man, a tax officer, talk to her for two hours about staplers. He had clearly never told anyone these things before. Afterwards I asked her whether she was really interested in staplers. She thought about it. \"Not in the staplers,\" she said. \"In him, for as long as he was talking about them.\" Then she asked about my day, and her eyebrows went up.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What does the aunt do when someone talks to her?",
+     "options": [
+      "Puts down what she is holding",
+      "Keeps cooking without looking",
+      "Gives long advice"
+     ],
+     "answer": "Puts down what she is holding"
+    },
+    {
+     "q": "What really interested her during the long talk?",
+     "options": [
+      "Staplers",
+      "Taxes",
+      "The man himself"
+     ],
+     "answer": "The man himself"
+    },
+    {
+     "q": "Who was the shy man?",
+     "options": [
+      "A teacher",
+      "A shop owner",
+      "A tax officer"
+     ],
+     "answer": "A tax officer"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Không thể nào! Rồi sao nữa?",
+    "answers": [
+     "No way! What happened next?",
+     "No way! And then what?",
+     "No way! What happened then?"
+    ]
+   },
+   {
+    "vi": "Tiếc thật đấy.",
+    "answers": [
+     "What a shame.",
+     "That is a shame.",
+     "What a pity."
+    ]
+   },
+   {
+    "audio_id": "e272-d06",
+    "answers": [
+     "Has he? How come we didn't know?"
+    ]
+   },
+   {
+    "audio_id": "e272-d04",
+    "answers": [
+     "No way! Mr. Thai? The one who never smiled?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một chuyện mà ai nghe cũng phải hỏi \"Rồi sao nữa?\".",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nghe bạn kể chuyện lạ và hưởng ứng",
+  "role": "một người bạn có nhiều chuyện để kể"
+ },
+ "pron": {
+  "title": "Nói theo cụm ý",
+  "explain": "Chia câu dài thành từng cụm ngắn và ngắt rất nhẹ giữa các cụm. Người nghe dễ theo hơn, còn bạn kịp thở và kịp nghĩ.",
+  "words": [
+   {
+    "id": "w46-01",
+    "en": "to be honest, I'm not sure",
+    "ipa": "tuː biː ˈɑːnɪst aɪm nɑːt ʃʊr"
+   },
+   {
+    "id": "w46-02",
+    "en": "if you ask me, it's fine",
+    "ipa": "ɪf juː æsk miː ɪts faɪn"
+   },
+   {
+    "id": "w46-03",
+    "en": "after lunch, we went home",
+    "ipa": "ˈæftər lʌntʃ wiː wɛnt hoʊm"
+   },
+   {
+    "id": "w46-04",
+    "en": "the man in the hat is my uncle",
+    "ipa": "ðə mæn ɪn ðə hæt ɪz maɪ ˈʌŋkəl"
+   }
+  ]
+ }
+}

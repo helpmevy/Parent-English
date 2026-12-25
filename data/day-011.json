@@ -1,265 +1,450 @@
 {
-  "day": 11,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Hỏi đáp về gia đình",
-  "hero": "💬",
-  "goal": "Cuối ngày bạn có thể: Hỏi đáp về con cái, hôn nhân, sống với ai.",
-  "vocab": [
-    {
-      "id": "d011-v01",
-      "en": "children",
-      "vi": "các con, trẻ em",
-      "pron_vi": "chiu-đrần",
-      "emoji": "🧒"
-    },
-    {
-      "id": "d011-v02",
-      "en": "married",
-      "vi": "đã kết hôn",
-      "pron_vi": "me-rịt",
-      "emoji": "💍"
-    },
-    {
-      "id": "d011-v03",
-      "en": "single",
-      "vi": "độc thân",
-      "pron_vi": "xin-gồ",
-      "emoji": "🧍"
-    },
-    {
-      "id": "d011-v04",
-      "en": "live with",
-      "vi": "sống cùng",
-      "pron_vi": "liv guít",
-      "emoji": "🏠"
-    },
-    {
-      "id": "d011-v05",
-      "en": "together",
-      "vi": "cùng nhau",
-      "pron_vi": "tu-ghe-đờ",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d011-v06",
-      "en": "only child",
-      "vi": "con một",
-      "pron_vi": "ôn-li chai-lđ",
-      "emoji": "🧒"
-    },
-    {
-      "id": "d011-v07",
-      "en": "grandchildren",
-      "vi": "cháu (của ông bà)",
-      "pron_vi": "grăn-chiu-đrần",
-      "emoji": "👶"
-    },
-    {
-      "id": "d011-v08",
-      "en": "big family",
-      "vi": "gia đình lớn",
-      "pron_vi": "big phăm-mờ-li",
-      "emoji": "👨‍👩‍👧‍👦"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d011-p01",
-      "en": "Do you have any children?",
-      "vi": "Bạn có con chưa?",
-      "reply_en": "Yes, I have two."
-    },
-    {
-      "id": "d011-p02",
-      "en": "Are you married?",
-      "vi": "Bạn đã kết hôn chưa?",
-      "reply_en": "Yes, I am."
-    },
-    {
-      "id": "d011-p03",
-      "en": "Who do you live with?",
-      "vi": "Bạn sống cùng ai?",
-      "reply_en": "I live with my family."
-    },
-    {
-      "id": "d011-p04",
-      "en": "Do you have any brothers or sisters?",
-      "vi": "Bạn có anh chị em không?",
-      "reply_en": "Yes, I have one sister."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Do you have...?",
-    "explain_vi": "Hỏi có hay không: Do you have...? Trả lời ngắn: Yes, I do. / No, I don't. Không lặp lại cả câu.",
-    "examples": [
-      "Do you have a car? - Yes, I do.",
-      "Do you have a dog? - No, I don't."
-    ]
+ "day": 11,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Tả người thân và sở hữu 's",
+ "hero": "👵",
+ "goal": "Nói cái gì của ai bằng 's và tả ngoại hình đơn giản.",
+ "vocab": [
+  {
+   "id": "e011-v01",
+   "en": "grandfather",
+   "vi": "ông",
+   "emoji": "👴",
+   "ipa": "ˈɡrændfɑːðər"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d011-v04",
-      "options": [
-        "married",
-        "big family",
-        "live with"
-      ],
-      "answer": "live with"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d011-v07",
-      "options": [
-        "live with",
-        "single",
-        "grandchildren"
-      ],
-      "answer": "grandchildren"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d011-v02",
-      "options": [
-        "big family",
-        "married",
-        "together"
-      ],
-      "answer": "married"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d011-v01",
-      "options": [
-        "single",
-        "children",
-        "together"
-      ],
-      "answer": "children"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "married",
-          "đã kết hôn"
-        ],
-        [
-          "big family",
-          "gia đình lớn"
-        ],
-        [
-          "together",
-          "cùng nhau"
-        ],
-        [
-          "single",
-          "độc thân"
-        ],
-        [
-          "only child",
-          "con một"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đã kết hôn",
-      "options": [
-        "grandchildren",
-        "married",
-        "only child"
-      ],
-      "answer": "married"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "con một",
-      "options": [
-        "children",
-        "only child",
-        "big family"
-      ],
-      "answer": "only child"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn có con chưa?",
-      "words": [
-        "any",
-        "you",
-        "have",
-        "children?",
-        "Do"
-      ],
-      "answer": "Do you have any children?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn đã kết hôn chưa?",
-      "words": [
-        "you",
-        "married?",
-        "Are"
-      ],
-      "answer": "Are you married?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn sống cùng ai?",
-      "words": [
-        "with?",
-        "you",
-        "live",
-        "Who",
-        "do"
-      ],
-      "answer": "Who do you live with?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn có anh chị em không?",
-      "words": [
-        "or",
-        "any",
-        "brothers",
-        "Do",
-        "have",
-        "you",
-        "sisters?"
-      ],
-      "answer": "Do you have any brothers or sisters?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Do you ____ any children?",
-      "options": [
-        "children",
-        "together",
-        "have"
-      ],
-      "answer": "have"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Are you ____?",
-      "options": [
-        "married",
-        "grandchildren",
-        "single"
-      ],
-      "answer": "married"
-    }
-  ],
-  "review_from": [
-    9,
-    10
-  ],
-  "speaking": {
-    "scenario_vi": "Làm quen hàng xóm: hỏi đáp về con cái, hôn nhân, sống với ai",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 11/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Hỏi đáp về con cái, hôn nhân, sống với ai.\nTÌNH HUỐNG: Làm quen hàng xóm: hỏi đáp về con cái, hôn nhân, sống với ai. Bạn đóng vai hàng xóm mới chuyển đến; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Do you have any children?; Are you married?; Who do you live with?; Do you have any brothers or sisters?; children; married; single; live with\nCỤM CŨ CẦN GÀI LẠI: My father is tall.; She is very kind.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e011-v02",
+   "en": "grandmother",
+   "vi": "bà",
+   "emoji": "👵",
+   "ipa": "ˈɡrændmʌðər"
+  },
+  {
+   "id": "e011-v03",
+   "en": "baby",
+   "vi": "em bé",
+   "emoji": "👶",
+   "ipa": "ˈbeɪbi"
+  },
+  {
+   "id": "e011-v04",
+   "en": "hair",
+   "vi": "tóc",
+   "emoji": "💇",
+   "ipa": "hɛr"
+  },
+  {
+   "id": "e011-v05",
+   "en": "eyes",
+   "vi": "đôi mắt",
+   "emoji": "👀",
+   "ipa": "aɪz"
+  },
+  {
+   "id": "e011-v06",
+   "en": "glasses",
+   "vi": "kính mắt",
+   "emoji": "👓",
+   "ipa": "ˈɡlæsɪz"
+  },
+  {
+   "id": "e011-v07",
+   "en": "long",
+   "vi": "dài",
+   "emoji": "🐍",
+   "ipa": "lɔːŋ"
+  },
+  {
+   "id": "e011-v08",
+   "en": "black",
+   "vi": "màu đen",
+   "emoji": "⚫",
+   "ipa": "blæk"
+  },
+  {
+   "id": "e011-v09",
+   "en": "brown",
+   "vi": "màu nâu",
+   "emoji": "🟤",
+   "ipa": "braʊn"
+  },
+  {
+   "id": "e011-v10",
+   "en": "smile",
+   "vi": "nụ cười",
+   "emoji": "😄",
+   "ipa": "smaɪl"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e011-p01",
+   "en": "This is my mother's house.",
+   "vi": "Đây là nhà của mẹ tôi.",
+   "reply_en": "It's lovely."
+  },
+  {
+   "id": "e011-p02",
+   "en": "Lan's hair is long.",
+   "vi": "Tóc của Lan dài.",
+   "reply_en": "Yes, and it's black."
+  },
+  {
+   "id": "e011-p03",
+   "en": "His eyes are brown.",
+   "vi": "Mắt anh ấy màu nâu.",
+   "reply_en": "Like his father's eyes."
+  },
+  {
+   "id": "e011-p04",
+   "en": "What is your grandmother like?",
+   "vi": "Bà bạn là người thế nào?",
+   "reply_en": "She's kind and funny."
+  }
+ ],
+ "grammar_tip": {
+  "title": "'s chỉ sở hữu",
+  "explain_vi": "Thêm 's sau tên hoặc người: Lan's book là sách của Lan. Đừng nhầm với 's viết tắt của is: Lan's tall nghĩa là Lan cao.",
+  "examples": [
+   "my father's car",
+   "Hoa's children",
+   "my sister's eyes"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e011-v06",
+   "say": "glasses",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "kính mắt",
+    "bà",
+    "em bé"
+   ],
+   "answer": "kính mắt",
+   "show": "glasses: kính mắt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e011-v05",
+   "say": "eyes",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bà",
+    "đôi mắt",
+    "màu đen"
+   ],
+   "answer": "đôi mắt",
+   "show": "eyes: đôi mắt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e011-v01",
+   "say": "grandfather",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "grandfather",
+    "grandmother",
+    "glasses"
+   ],
+   "answer": "grandfather",
+   "show": "grandfather: ông"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e011-v04",
+   "say": "hair",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "grandfather",
+    "hair",
+    "black"
+   ],
+   "answer": "hair",
+   "show": "hair: tóc"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "brown",
+     "màu nâu"
+    ],
+    [
+     "grandfather",
+     "ông"
+    ],
+    [
+     "eyes",
+     "đôi mắt"
+    ],
+    [
+     "black",
+     "màu đen"
+    ],
+    [
+     "long",
+     "dài"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bà",
+   "options": [
+    "brown",
+    "glasses",
+    "grandmother"
+   ],
+   "answer": "grandmother"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dài",
+   "options": [
+    "baby",
+    "long",
+    "grandmother"
+   ],
+   "answer": "long"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Her eyes ___ brown.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "are",
+   "show": "Her eyes are brown."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ hair is black.",
+   "options": [
+    "Name",
+    "Nam's",
+    "Nam"
+   ],
+   "answer": "Nam's",
+   "show": "Nam's hair is black."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This is my ___ bike.",
+   "options": [
+    "sister",
+    "sisters",
+    "sister's"
+   ],
+   "answer": "sister's",
+   "show": "This is my sister's bike."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My grandfather's glasses ___ new.",
+   "options": [
+    "be",
+    "are",
+    "is"
+   ],
+   "answer": "are",
+   "show": "My grandfather's glasses are new."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tóc của Lan dài.",
+   "words": [
+    "hair",
+    "long",
+    "Lan's",
+    "is"
+   ],
+   "answer": "Lan's hair is long",
+   "show": "Lan's hair is long."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đây là nhà của mẹ tôi.",
+   "words": [
+    "This",
+    "house",
+    "mother's",
+    "my",
+    "is"
+   ],
+   "answer": "This is my mother's house",
+   "show": "This is my mother's house."
+  },
+  {
+   "type": "type",
+   "audio_id": "e011-p04",
+   "say": "What is your grandmother like?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "What is your grandmother like?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e011-d01",
+     "who": "A",
+     "en": "Who is the old woman in the photo?",
+     "vi": "Bà cụ trong ảnh là ai?"
+    },
+    {
+     "id": "e011-d02",
+     "who": "B",
+     "en": "That's my grandmother.",
+     "vi": "Đó là bà mình."
+    },
+    {
+     "id": "e011-d03",
+     "who": "A",
+     "en": "Her hair is very long!",
+     "vi": "Tóc bà dài quá!"
+    },
+    {
+     "id": "e011-d04",
+     "who": "B",
+     "en": "Yes. And the baby is my brother's son.",
+     "vi": "Ừ. Còn em bé là con trai của anh mình."
+    },
+    {
+     "id": "e011-d05",
+     "who": "A",
+     "en": "He has your grandmother's smile.",
+     "vi": "Cháu có nụ cười giống bà."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Bà cụ trong ảnh là ai?",
+     "options": [
+      "mẹ",
+      "cô giáo",
+      "bà của người nói"
+     ],
+     "answer": "bà của người nói"
+    },
+    {
+     "q": "Em bé là con của ai?",
+     "options": [
+      "bà",
+      "người nói",
+      "anh trai người nói"
+     ],
+     "answer": "anh trai người nói"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r011",
+   "text": "My grandfather is seventy. His hair is short and white. His eyes are brown. He has glasses. My grandfather's garden is small, but it is beautiful.",
+   "vi": "Ông tôi 70 tuổi. Tóc ông ngắn và trắng. Mắt ông màu nâu. Ông đeo kính. Vườn của ông nhỏ nhưng đẹp.",
+   "questions": [
+    {
+     "q": "Tóc ông thế nào?",
+     "options": [
+      "dài và đen",
+      "ngắn và đen",
+      "ngắn và trắng"
+     ],
+     "answer": "ngắn và trắng"
+    },
+    {
+     "q": "Cái gì nhỏ mà đẹp?",
+     "options": [
+      "chiếc xe",
+      "ngôi nhà",
+      "khu vườn"
+     ],
+     "answer": "khu vườn"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đây là nhà của bố tôi.",
+    "answers": [
+     "This is my father's house.",
+     "This is my dad's house."
+    ]
+   },
+   {
+    "vi": "Mắt cô ấy màu nâu.",
+    "answers": [
+     "Her eyes are brown."
+    ]
+   },
+   {
+    "audio_id": "e011-d04",
+    "answers": [
+     "Yes. And the baby is my brother's son."
+    ]
+   },
+   {
+    "audio_id": "e011-d03",
+    "answers": [
+     "Her hair is very long!"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "This is my mother's house.",
+    "Lan's hair is long."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tả một người trong nhà để bạn đoán đó là ai",
+  "role": "một người bạn đang chơi trò đoán người"
+ },
+ "pron": {
+  "title": "Âm /s/ và /z/ cuối từ",
+  "explain": "Is, his đọc /z/ (rung cổ); nice, yes đọc /s/ (chỉ có hơi). Đừng bỏ âm này.",
+  "words": [
+   {
+    "id": "w02-01",
+    "en": "is",
+    "ipa": "ɪz"
+   },
+   {
+    "id": "w02-02",
+    "en": "his",
+    "ipa": "hɪz"
+   },
+   {
+    "id": "w02-03",
+    "en": "yes",
+    "ipa": "jɛs"
+   },
+   {
+    "id": "w02-04",
+    "en": "nice",
+    "ipa": "naɪs"
+   },
+   {
+    "id": "w02-05",
+    "en": "nurse",
+    "ipa": "nɜːrs"
+   },
+   {
+    "id": "w02-06",
+    "en": "glasses",
+    "ipa": "ˈɡlæsɪz"
+   }
+  ]
+ }
 }

@@ -1,262 +1,463 @@
 {
-  "day": 152,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Kể chuyện có mốc thời gian",
-  "hero": "📖",
-  "goal": "Cuối ngày bạn có thể: kể một câu chuyện có mở đầu, diễn biến, kết thúc.",
-  "vocab": [
-    {
-      "id": "d152-v01",
-      "en": "it all started when",
-      "vi": "mọi chuyện bắt đầu khi",
-      "emoji": "📖"
-    },
-    {
-      "id": "d152-v02",
-      "en": "suddenly",
-      "vi": "đột nhiên",
-      "emoji": "📖"
-    },
-    {
-      "id": "d152-v03",
-      "en": "while I was",
-      "vi": "trong khi tôi đang",
-      "emoji": "📖"
-    },
-    {
-      "id": "d152-v04",
-      "en": "at that moment",
-      "vi": "vào lúc đó",
-      "emoji": "📖"
-    },
-    {
-      "id": "d152-v05",
-      "en": "fortunately",
-      "vi": "may mắn là",
-      "emoji": "📖"
-    },
-    {
-      "id": "d152-v06",
-      "en": "as a result",
-      "vi": "kết quả là",
-      "emoji": "📖"
-    },
-    {
-      "id": "d152-v07",
-      "en": "eventually",
-      "vi": "cuối cùng thì",
-      "emoji": "📖"
-    },
-    {
-      "id": "d152-v08",
-      "en": "looking back",
-      "vi": "nhìn lại",
-      "emoji": "📖"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d152-p01",
-      "en": "It all started when I missed my flight.",
-      "vi": "Mọi chuyện bắt đầu khi tôi lỡ chuyến bay.",
-      "reply_en": "What happened next?"
-    },
-    {
-      "id": "d152-p02",
-      "en": "While I was waiting, I met an old friend.",
-      "vi": "Trong lúc đợi, tôi gặp một người bạn cũ.",
-      "reply_en": "What a coincidence!"
-    },
-    {
-      "id": "d152-p03",
-      "en": "Suddenly, they called my name.",
-      "vi": "Đột nhiên họ gọi tên tôi.",
-      "reply_en": "What did they say?"
-    },
-    {
-      "id": "d152-p04",
-      "en": "Eventually, everything worked out.",
-      "vi": "Cuối cùng mọi chuyện đều ổn.",
-      "reply_en": "I'm glad."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Quá khứ tiếp diễn và đơn",
-    "explain_vi": "While I was waiting (việc đang diễn ra), suddenly he called (việc xen vào). Was/were + V-ing cho nền, quá khứ đơn cho sự kiện chính.",
-    "examples": [
-      "While I was cooking, the phone rang."
-    ]
+ "day": 152,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Trình báo mất đồ",
+ "hero": "👮",
+ "goal": "Tả đồ vật, thời gian và nơi bị mất.",
+ "vocab": [
+  {
+   "id": "e152-v01",
+   "en": "police station",
+   "vi": "đồn công an",
+   "emoji": "🚓",
+   "ipa": "pəˈliːs ˈsteɪʃən"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d152-v05",
-      "options": [
-        "at that moment",
-        "fortunately",
-        "as a result"
-      ],
-      "answer": "fortunately"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d152-v04",
-      "options": [
-        "while I was",
-        "looking back",
-        "at that moment"
-      ],
-      "answer": "at that moment"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d152-v06",
-      "options": [
-        "suddenly",
-        "looking back",
-        "as a result"
-      ],
-      "answer": "as a result"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d152-v01",
-      "options": [
-        "as a result",
-        "it all started when",
-        "at that moment"
-      ],
-      "answer": "it all started when"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "as a result",
-          "kết quả là"
-        ],
-        [
-          "eventually",
-          "cuối cùng thì"
-        ],
-        [
-          "while I was",
-          "trong khi tôi đang"
-        ],
-        [
-          "at that moment",
-          "vào lúc đó"
-        ],
-        [
-          "suddenly",
-          "đột nhiên"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "trong khi tôi đang",
-      "options": [
-        "suddenly",
-        "at that moment",
-        "while I was"
-      ],
-      "answer": "while I was"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "may mắn là",
-      "options": [
-        "fortunately",
-        "suddenly",
-        "while I was"
-      ],
-      "answer": "fortunately"
-    },
-    {
-      "type": "arrange",
-      "vi": "Mọi chuyện bắt đầu khi tôi lỡ chuyến bay.",
-      "words": [
-        "flight.",
-        "It",
-        "missed",
-        "my",
-        "I",
-        "when",
-        "started",
-        "all"
-      ],
-      "answer": "It all started when I missed my flight."
-    },
-    {
-      "type": "arrange",
-      "vi": "Trong lúc đợi, tôi gặp một người bạn cũ.",
-      "words": [
-        "an",
-        "met",
-        "was",
-        "friend.",
-        "I",
-        "waiting,",
-        "I",
-        "old",
-        "While"
-      ],
-      "answer": "While I was waiting, I met an old friend."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đột nhiên họ gọi tên tôi.",
-      "words": [
-        "they",
-        "name.",
-        "Suddenly,",
-        "called",
-        "my"
-      ],
-      "answer": "Suddenly, they called my name."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cuối cùng mọi chuyện đều ổn.",
-      "words": [
-        "out.",
-        "everything",
-        "worked",
-        "Eventually,"
-      ],
-      "answer": "Eventually, everything worked out."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "It all started ____ I missed my flight.",
-      "options": [
-        "fortunately",
-        "when",
-        "eventually"
-      ],
-      "answer": "when"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "While I was ____, I met an old friend.",
-      "options": [
-        "eventually",
-        "waiting",
-        "suddenly"
-      ],
-      "answer": "waiting"
-    }
-  ],
-  "review_from": [
-    149,
-    151
-  ],
-  "speaking": {
-    "scenario_vi": "Kể một câu chuyện có mở đầu, diễn biến, kết thúc",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 152/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Kể một câu chuyện có mở đầu, diễn biến, kết thúc\nTÌNH HUỐNG: Kể một câu chuyện có mở đầu, diễn biến, kết thúc. Bạn đóng vai người bạn nghe chuyện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): It all started when I missed my flight.; While I was waiting, I met an old friend.; Suddenly, they called my name.; Eventually, everything worked out.; it all started when; suddenly; while I was; at that moment\nCỤM CŨ CẦN GÀI LẠI: To start with, I get up at six and have breakfast.; By lunchtime, I usually finish most of my work.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e152-v02",
+   "en": "theft",
+   "vi": "vụ trộm",
+   "emoji": "🥷",
+   "ipa": "θɛft"
+  },
+  {
+   "id": "e152-v03",
+   "en": "backpack",
+   "vi": "cái ba lô",
+   "emoji": "🎒",
+   "ipa": "ˈbækpæk"
+  },
+  {
+   "id": "e152-v04",
+   "en": "contain",
+   "vi": "đựng bên trong",
+   "emoji": "📦",
+   "ipa": "kənˈteɪn"
+  },
+  {
+   "id": "e152-v05",
+   "en": "valuable",
+   "vi": "đáng giá",
+   "emoji": "💎",
+   "ipa": "ˈvæljuːəbəl"
+  },
+  {
+   "id": "e152-v06",
+   "en": "serial number",
+   "vi": "số sê-ri",
+   "emoji": "🔢",
+   "ipa": "ˈsɪriəl ˈnʌmbər"
+  },
+  {
+   "id": "e152-v07",
+   "en": "driver's license",
+   "vi": "bằng lái xe",
+   "emoji": "🪪",
+   "ipa": "ˈdraɪvərz ˈlaɪsəns"
+  },
+  {
+   "id": "e152-v08",
+   "en": "notice",
+   "vi": "nhận thấy",
+   "emoji": "👀",
+   "ipa": "ˈnoʊtɪs"
+  },
+  {
+   "id": "e152-v09",
+   "en": "statement",
+   "vi": "bản tường trình",
+   "emoji": "🧾",
+   "ipa": "ˈsteɪtmənt"
+  },
+  {
+   "id": "e152-v10",
+   "en": "lost and found",
+   "vi": "quầy đồ thất lạc",
+   "emoji": "🧺",
+   "ipa": "lɔːst ænd faʊnd"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e152-p01",
+   "en": "I'd like to report a stolen wallet.",
+   "vi": "Tôi muốn trình báo bị mất ví.",
+   "reply_en": "Please take a seat."
+  },
+  {
+   "id": "e152-p02",
+   "en": "When did you last have it?",
+   "vi": "Lần cuối bạn còn thấy nó là khi nào?",
+   "reply_en": "At about ten, at the market."
+  },
+  {
+   "id": "e152-p03",
+   "en": "It's a brown leather wallet with a zipper.",
+   "vi": "Đó là cái ví da nâu có khóa kéo.",
+   "reply_en": "What was inside?"
+  },
+  {
+   "id": "e152-p04",
+   "en": "I noticed it was missing when I got home.",
+   "vi": "Về đến nhà tôi mới nhận ra nó mất.",
+   "reply_en": "We'll contact you."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Tả đồ bị mất",
+  "explain_vi": "It's a + tính từ + danh từ + with...: It's a small black bag with a red ribbon. Kể lúc mất bằng quá khứ, tả đồ bằng hiện tại.",
+  "examples": [
+   "It has my name on it.",
+   "There was some cash in it."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e152-v10",
+   "say": "lost and found",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "quầy đồ thất lạc",
+    "bản tường trình",
+    "nhận thấy"
+   ],
+   "answer": "quầy đồ thất lạc",
+   "show": "lost and found: quầy đồ thất lạc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e152-v02",
+   "say": "theft",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "vụ trộm",
+    "cái ba lô",
+    "bản tường trình"
+   ],
+   "answer": "vụ trộm",
+   "show": "theft: vụ trộm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e152-v06",
+   "say": "serial number",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "lost and found",
+    "valuable",
+    "serial number"
+   ],
+   "answer": "serial number",
+   "show": "serial number: số sê-ri"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e152-v04",
+   "say": "contain",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "backpack",
+    "contain",
+    "lost and found"
+   ],
+   "answer": "contain",
+   "show": "contain: đựng bên trong"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "contain",
+     "đựng bên trong"
+    ],
+    [
+     "lost and found",
+     "quầy đồ thất lạc"
+    ],
+    [
+     "statement",
+     "bản tường trình"
+    ],
+    [
+     "serial number",
+     "số sê-ri"
+    ],
+    [
+     "driver's license",
+     "bằng lái xe"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đồn công an",
+   "options": [
+    "police station",
+    "statement",
+    "serial number"
+   ],
+   "answer": "police station"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đáng giá",
+   "options": [
+    "backpack",
+    "valuable",
+    "driver's license"
+   ],
+   "answer": "valuable"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I didn't ___ until I got home.",
+   "options": [
+    "noticing",
+    "noticed",
+    "notice"
+   ],
+   "answer": "notice",
+   "show": "I didn't notice until I got home."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd like to report a ___ bag.",
+   "options": [
+    "stole",
+    "stolen",
+    "steal"
+   ],
+   "answer": "stolen",
+   "show": "I'd like to report a stolen bag."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Someone ___ my phone on the bus.",
+   "options": [
+    "stole",
+    "steal",
+    "stolen"
+   ],
+   "answer": "stole",
+   "show": "Someone stole my phone on the bus."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's a blue backpack ___ a yellow star on it.",
+   "options": [
+    "of",
+    "by",
+    "with"
+   ],
+   "answer": "with",
+   "show": "It's a blue backpack with a yellow star on it."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi muốn trình báo bị mất ví.",
+   "words": [
+    "stolen",
+    "like",
+    "to",
+    "a",
+    "report",
+    "I'd",
+    "wallet"
+   ],
+   "answer": "I'd like to report a stolen wallet",
+   "show": "I'd like to report a stolen wallet."
+  },
+  {
+   "type": "arrange",
+   "vi": "Lần cuối bạn còn thấy nó là khi nào?",
+   "words": [
+    "did",
+    "it",
+    "last",
+    "have",
+    "you",
+    "When"
+   ],
+   "answer": "When did you last have it",
+   "show": "When did you last have it?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e152-p02",
+   "say": "When did you last have it?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "When did you last have it?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e152-d01",
+     "who": "A",
+     "en": "Good afternoon. How can I help you?",
+     "vi": "Chào chị. Tôi giúp gì được ạ?"
+    },
+    {
+     "id": "e152-d02",
+     "who": "B",
+     "en": "Someone stole my bag at the bus station.",
+     "vi": "Có người lấy mất túi của tôi ở bến xe."
+    },
+    {
+     "id": "e152-d03",
+     "who": "A",
+     "en": "I'm sorry. When did it happen?",
+     "vi": "Rất tiếc. Chuyện xảy ra lúc nào?"
+    },
+    {
+     "id": "e152-d04",
+     "who": "B",
+     "en": "About an hour ago. I was buying a ticket.",
+     "vi": "Khoảng một tiếng trước. Lúc tôi đang mua vé."
+    },
+    {
+     "id": "e152-d05",
+     "who": "A",
+     "en": "What did it contain?",
+     "vi": "Trong túi có gì?"
+    },
+    {
+     "id": "e152-d06",
+     "who": "B",
+     "en": "My phone, some cash and my driver's license.",
+     "vi": "Điện thoại, ít tiền mặt và bằng lái."
+    },
+    {
+     "id": "e152-d07",
+     "who": "A",
+     "en": "Please write a statement here. We'll contact you.",
+     "vi": "Chị viết tường trình ở đây. Chúng tôi sẽ liên lạc."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Where was the bag stolen?",
+     "options": [
+      "In a taxi",
+      "At home",
+      "At the bus station"
+     ],
+     "answer": "At the bus station"
+    },
+    {
+     "q": "What was in the bag?",
+     "options": [
+      "A passport and a book",
+      "A phone, cash and a license",
+      "Only keys"
+     ],
+     "answer": "A phone, cash and a license"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r152",
+   "text": "LOST: a small green notebook with drawings of birds inside. I left it on a bench in Le Loi Park on Sunday morning. It has no money in it, but it has twelve years of my work. If you find it, please call 090 555 012. There is a reward: a dinner cooked by me. Three days later, a woman called. \"Is this the man with the birds?\" she asked. Her son found the notebook under the bench, and he has looked at it every night before bed. When I went to their house, the boy didn't want to give it back. So I promised to teach him to draw. He ate two bowls of my chicken soup, too.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was lost?",
+     "options": [
+      "A wallet",
+      "A camera",
+      "A notebook with drawings"
+     ],
+     "answer": "A notebook with drawings"
+    },
+    {
+     "q": "What is the reward?",
+     "options": [
+      "A home-cooked dinner",
+      "A lot of money",
+      "A drawing lesson"
+     ],
+     "answer": "A home-cooked dinner"
+    },
+    {
+     "q": "Who found the notebook?",
+     "options": [
+      "A woman's son",
+      "A park worker",
+      "The writer's wife"
+     ],
+     "answer": "A woman's son"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Có người lấy trộm ví của tôi.",
+    "answers": [
+     "Someone stole my wallet.",
+     "Somebody stole my wallet.",
+     "My wallet was stolen."
+    ]
+   },
+   {
+    "vi": "Trong đó có một ít tiền mặt.",
+    "answers": [
+     "There was some cash in it.",
+     "It had some cash in it.",
+     "There was some money in it."
+    ]
+   },
+   {
+    "audio_id": "e152-d04",
+    "answers": [
+     "About an hour ago. I was buying a ticket."
+    ]
+   },
+   {
+    "audio_id": "e152-d06",
+    "answers": [
+     "My phone, some cash and my driver's license."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Bạn mất túi. Viết bản khai: mất ở đâu, khi nào, túi trông thế nào, có gì bên trong.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Đến đồn công an trình báo mất túi",
+  "role": "cán bộ trực ở đồn công an"
+ },
+ "pron": {
+  "title": "going to nói nhanh: gonna",
+  "explain": "Khi nói nhanh, going to + động từ thường thành gonna. Cần nghe ra; khi viết vẫn viết going to.",
+  "words": [
+   {
+    "id": "w26-01",
+    "en": "I'm going to",
+    "ipa": "aɪm ɡoʊɪŋ tuː"
+   },
+   {
+    "id": "w26-02",
+    "en": "it's going to",
+    "ipa": "ɪts ɡoʊɪŋ tuː"
+   },
+   {
+    "id": "w26-03",
+    "en": "are you going to",
+    "ipa": "ɑːr juː ɡoʊɪŋ tuː"
+   },
+   {
+    "id": "w26-04",
+    "en": "we're going to",
+    "ipa": "wɪr ɡoʊɪŋ tuː"
+   }
+  ]
+ }
 }

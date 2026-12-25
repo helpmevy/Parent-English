@@ -1,259 +1,468 @@
 {
-  "day": 80,
-  "month": 3,
-  "type": "learn",
-  "level": "A2",
-  "title": "Triệu chứng, đau ở đâu",
-  "hero": "🤕",
-  "goal": "Cuối ngày bạn có thể: nói đau ở đâu và triệu chứng.",
-  "vocab": [
-    {
-      "id": "d080-v01",
-      "en": "hurt",
-      "vi": "đau",
-      "pron_vi": "hớt",
-      "emoji": "🤕"
-    },
-    {
-      "id": "d080-v02",
-      "en": "pain",
-      "vi": "cơn đau",
-      "pron_vi": "pêin",
-      "emoji": "😣"
-    },
-    {
-      "id": "d080-v03",
-      "en": "sore throat",
-      "vi": "đau họng",
-      "pron_vi": "xo-r thrốut",
-      "emoji": "🗣️"
-    },
-    {
-      "id": "d080-v04",
-      "en": "dizzy",
-      "vi": "chóng mặt",
-      "pron_vi": "đi-zi",
-      "emoji": "😵"
-    },
-    {
-      "id": "d080-v05",
-      "en": "fever",
-      "vi": "sốt",
-      "pron_vi": "phi-vơ",
-      "emoji": "🤒"
-    },
-    {
-      "id": "d080-v06",
-      "en": "cough",
-      "vi": "ho",
-      "pron_vi": "cóf",
-      "emoji": "😷"
-    },
-    {
-      "id": "d080-v07",
-      "en": "runny nose",
-      "vi": "chảy mũi",
-      "pron_vi": "răn-ni nâuz",
-      "emoji": "🤧"
-    },
-    {
-      "id": "d080-v08",
-      "en": "tired",
-      "vi": "mệt",
-      "pron_vi": "tai-ợt",
-      "emoji": "😩"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d080-p01",
-      "en": "My head hurts.",
-      "vi": "Tôi bị đau đầu.",
-      "reply_en": "How long?"
-    },
-    {
-      "id": "d080-p02",
-      "en": "I have a sore throat.",
-      "vi": "Tôi bị đau họng.",
-      "reply_en": "Open your mouth, please."
-    },
-    {
-      "id": "d080-p03",
-      "en": "I feel dizzy.",
-      "vi": "Tôi thấy chóng mặt.",
-      "reply_en": "Sit down, please."
-    },
-    {
-      "id": "d080-p04",
-      "en": "It hurts here.",
-      "vi": "Đau ở chỗ này.",
-      "reply_en": "Show me where."
-    }
-  ],
-  "grammar_tip": {
-    "title": "hurt / have + bệnh / feel",
-    "explain_vi": "Nói đau: My head hurts. Có bệnh: I have a cough. Cảm giác: I feel dizzy/tired. Dùng feel + tính từ.",
-    "examples": [
-      "My leg hurts.",
-      "I feel sick."
-    ]
+ "day": 80,
+ "month": 3,
+ "type": "learn",
+ "level": "A1+",
+ "title": "Mua quần áo",
+ "hero": "👗",
+ "goal": "Hỏi cỡ, thử đồ và nói vừa hay không.",
+ "vocab": [
+  {
+   "id": "e080-v01",
+   "en": "sweater",
+   "vi": "áo len",
+   "emoji": "🧶",
+   "ipa": "ˈswɛtər"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d080-v07",
-      "options": [
-        "sore throat",
-        "runny nose",
-        "pain"
-      ],
-      "answer": "runny nose"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d080-v01",
-      "options": [
-        "runny nose",
-        "pain",
-        "hurt"
-      ],
-      "answer": "hurt"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d080-v06",
-      "options": [
-        "hurt",
-        "cough",
-        "dizzy"
-      ],
-      "answer": "cough"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d080-v05",
-      "options": [
-        "fever",
-        "hurt",
-        "runny nose"
-      ],
-      "answer": "fever"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "pain",
-          "cơn đau"
-        ],
-        [
-          "fever",
-          "sốt"
-        ],
-        [
-          "runny nose",
-          "chảy mũi"
-        ],
-        [
-          "hurt",
-          "đau"
-        ],
-        [
-          "dizzy",
-          "chóng mặt"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đau họng",
-      "options": [
-        "tired",
-        "sore throat",
-        "cough"
-      ],
-      "answer": "sore throat"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chảy mũi",
-      "options": [
-        "tired",
-        "dizzy",
-        "runny nose"
-      ],
-      "answer": "runny nose"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi bị đau đầu.",
-      "words": [
-        "head",
-        "My",
-        "hurts."
-      ],
-      "answer": "My head hurts."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi bị đau họng.",
-      "words": [
-        "sore",
-        "a",
-        "I",
-        "have",
-        "throat."
-      ],
-      "answer": "I have a sore throat."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thấy chóng mặt.",
-      "words": [
-        "feel",
-        "dizzy.",
-        "I"
-      ],
-      "answer": "I feel dizzy."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đau ở chỗ này.",
-      "words": [
-        "hurts",
-        "It",
-        "here."
-      ],
-      "answer": "It hurts here."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "My ____ hurts.",
-      "options": [
-        "head",
-        "dizzy",
-        "hurt"
-      ],
-      "answer": "head"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I have a sore ____.",
-      "options": [
-        "fever",
-        "tired",
-        "throat"
-      ],
-      "answer": "throat"
-    }
-  ],
-  "review_from": [
-    77,
-    79
-  ],
-  "speaking": {
-    "scenario_vi": "Nói đau ở đâu và triệu chứng",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 80/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Nói đau ở đâu và triệu chứng\nTÌNH HUỐNG: Nói đau ở đâu và triệu chứng. Bạn đóng vai bác sĩ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): My head hurts.; I have a sore throat.; I feel dizzy.; It hurts here.; hurt; pain; sore throat; dizzy\nCỤM CŨ CẦN GÀI LẠI: This is my head.; My eyes are tired.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e080-v02",
+   "en": "skirt",
+   "vi": "chân váy",
+   "emoji": "👗",
+   "ipa": "skɜːrt"
+  },
+  {
+   "id": "e080-v03",
+   "en": "jeans",
+   "vi": "quần bò",
+   "emoji": "👖",
+   "ipa": "dʒiːnz"
+  },
+  {
+   "id": "e080-v04",
+   "en": "coat",
+   "vi": "áo măng tô",
+   "emoji": "🧥",
+   "ipa": "koʊt"
+  },
+  {
+   "id": "e080-v05",
+   "en": "fitting room",
+   "vi": "phòng thử đồ",
+   "emoji": "🚪",
+   "ipa": "ˈfɪtɪŋ ruːm"
+  },
+  {
+   "id": "e080-v06",
+   "en": "fit",
+   "vi": "vừa người",
+   "emoji": "✅",
+   "ipa": "fɪt"
+  },
+  {
+   "id": "e080-v07",
+   "en": "tight",
+   "vi": "chật",
+   "emoji": "🤏",
+   "ipa": "taɪt"
+  },
+  {
+   "id": "e080-v08",
+   "en": "loose",
+   "vi": "rộng",
+   "emoji": "🎈",
+   "ipa": "luːs"
+  },
+  {
+   "id": "e080-v09",
+   "en": "suit",
+   "vi": "hợp với",
+   "emoji": "✨",
+   "ipa": "suːt"
+  },
+  {
+   "id": "e080-v10",
+   "en": "sale",
+   "vi": "đợt giảm giá",
+   "emoji": "🏷️",
+   "ipa": "seɪl"
+  },
+  {
+   "id": "e080-v11",
+   "en": "a pair of",
+   "vi": "một đôi, một cặp",
+   "emoji": "👟",
+   "ipa": "ə pɛr ʌv"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e080-p01",
+   "en": "I'm looking for a warm sweater.",
+   "vi": "Tôi đang tìm áo len ấm.",
+   "reply_en": "What size are you?"
+  },
+  {
+   "id": "e080-p02",
+   "en": "It doesn't fit. It's too tight.",
+   "vi": "Không vừa. Chật quá.",
+   "reply_en": "Let me get a bigger one."
+  },
+  {
+   "id": "e080-p03",
+   "en": "It really suits you.",
+   "vi": "Nó rất hợp với bạn.",
+   "reply_en": "Thank you!"
+  },
+  {
+   "id": "e080-p04",
+   "en": "Is this on sale?",
+   "vi": "Cái này có giảm giá không?",
+   "reply_en": "Yes, it's half price."
+  }
+ ],
+ "grammar_tip": {
+  "title": "fit và suit",
+  "explain_vi": "fit: vừa kích cỡ. suit: hợp dáng, hợp màu. Xin cỡ khác: Do you have this in a smaller size?",
+  "examples": [
+   "These jeans fit me.",
+   "Blue suits you."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e080-v08",
+   "say": "loose",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "quần bò",
+    "chân váy",
+    "rộng"
+   ],
+   "answer": "rộng",
+   "show": "loose: rộng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e080-v09",
+   "say": "suit",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hợp với",
+    "phòng thử đồ",
+    "đợt giảm giá"
+   ],
+   "answer": "hợp với",
+   "show": "suit: hợp với"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e080-v05",
+   "say": "fitting room",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "suit",
+    "fitting room",
+    "tight"
+   ],
+   "answer": "fitting room",
+   "show": "fitting room: phòng thử đồ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e080-v02",
+   "say": "skirt",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "suit",
+    "skirt",
+    "fit"
+   ],
+   "answer": "skirt",
+   "show": "skirt: chân váy"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "sale",
+     "đợt giảm giá"
+    ],
+    [
+     "a pair of",
+     "một đôi, một cặp"
+    ],
+    [
+     "suit",
+     "hợp với"
+    ],
+    [
+     "skirt",
+     "chân váy"
+    ],
+    [
+     "loose",
+     "rộng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "một đôi, một cặp",
+   "options": [
+    "a pair of",
+    "tight",
+    "loose"
+   ],
+   "answer": "a pair of"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "áo măng tô",
+   "options": [
+    "coat",
+    "a pair of",
+    "loose"
+   ],
+   "answer": "coat"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "These shoes don't ___ me. They're too small.",
+   "options": [
+    "fits",
+    "fitting",
+    "fit"
+   ],
+   "answer": "fit",
+   "show": "These shoes don't fit me. They're too small."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The skirt is too ___. It falls down.",
+   "options": [
+    "small",
+    "loose",
+    "tight"
+   ],
+   "answer": "loose",
+   "show": "The skirt is too loose. It falls down."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm looking ___ a coat for my mother.",
+   "options": [
+    "for",
+    "of",
+    "to"
+   ],
+   "answer": "for",
+   "show": "I'm looking for a coat for my mother."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Do you have this ___ a larger size?",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": "in",
+   "show": "Do you have this in a larger size?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi đang tìm áo len ấm.",
+   "words": [
+    "looking",
+    "I'm",
+    "sweater",
+    "for",
+    "warm",
+    "a"
+   ],
+   "answer": "I'm looking for a warm sweater",
+   "show": "I'm looking for a warm sweater."
+  },
+  {
+   "type": "arrange",
+   "vi": "Không vừa. Chật quá.",
+   "words": [
+    "it",
+    "doesn't",
+    "It's",
+    "tight",
+    "fit.",
+    "too"
+   ],
+   "answer": "it doesn't fit. It's too tight",
+   "show": "It doesn't fit. It's too tight."
+  },
+  {
+   "type": "type",
+   "audio_id": "e080-p03",
+   "say": "It really suits you.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It really suits you."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e080-d01",
+     "who": "A",
+     "en": "Hi. I'm looking for a coat for my mother.",
+     "vi": "Chào em. Chị tìm áo măng tô cho mẹ."
+    },
+    {
+     "id": "e080-d02",
+     "who": "B",
+     "en": "What size does she wear?",
+     "vi": "Bác mặc cỡ nào ạ?"
+    },
+    {
+     "id": "e080-d03",
+     "who": "A",
+     "en": "Medium, I think. Is this one on sale?",
+     "vi": "Chắc cỡ vừa. Cái này giảm giá không?"
+    },
+    {
+     "id": "e080-d04",
+     "who": "B",
+     "en": "Yes, thirty percent off.",
+     "vi": "Có ạ, giảm ba mươi phần trăm."
+    },
+    {
+     "id": "e080-d05",
+     "who": "A",
+     "en": "It looks a bit long for her.",
+     "vi": "Trông hơi dài so với bà."
+    },
+    {
+     "id": "e080-d06",
+     "who": "B",
+     "en": "We have a shorter one in brown.",
+     "vi": "Bên em có cái ngắn hơn màu nâu."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Khách mua áo cho ai?",
+     "options": [
+      "mẹ",
+      "chồng",
+      "con gái"
+     ],
+     "answer": "mẹ"
+    },
+    {
+     "q": "Áo giảm giá bao nhiêu?",
+     "options": [
+      "50%",
+      "13%",
+      "30%"
+     ],
+     "answer": "30%"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r080",
+   "text": "I don't like shopping for jeans. They are always too long, too tight or too expensive. Yesterday I tried on five pairs. The fifth one fit perfectly, and it was on sale. I bought two!",
+   "vi": "Tôi ngại mua quần bò. Lúc nào cũng quá dài, quá chật hoặc quá đắt. Hôm qua thử năm cái. Cái thứ năm vừa khít, lại đang giảm giá. Tôi mua luôn hai cái!",
+   "questions": [
+    {
+     "q": "Người viết thử mấy cái?",
+     "options": [
+      "5",
+      "2",
+      "3"
+     ],
+     "answer": "5"
+    },
+    {
+     "q": "Cuối cùng mua mấy cái?",
+     "options": [
+      "1",
+      "2",
+      "5"
+     ],
+     "answer": "2"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi mặc thử được không?",
+    "answers": [
+     "Can I try it on?",
+     "Can I try this on?",
+     "May I try it on?",
+     "Could I try it on?"
+    ]
+   },
+   {
+    "vi": "Nó hơi chật.",
+    "answers": [
+     "It is a bit tight.",
+     "It is a little tight."
+    ]
+   },
+   {
+    "audio_id": "e080-d01",
+    "answers": [
+     "Hi. I'm looking for a coat for my mother."
+    ]
+   },
+   {
+    "audio_id": "e080-d04",
+    "answers": [
+     "Yes, thirty percent off."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I'm looking for a warm sweater.",
+    "It doesn't fit. It's too tight."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Mua quần áo cho mình ở cửa hàng",
+  "role": "nhân viên bán quần áo"
+ },
+ "pron": {
+  "title": "Âm /ɜːr/",
+  "explain": "work, bird, first đọc như nhau: lưỡi cong nhẹ lên, giữ dài. Đừng đọc thành o hay ơ ngắn.",
+  "words": [
+   {
+    "id": "w14-01",
+    "en": "work",
+    "ipa": "wɜːrk"
+   },
+   {
+    "id": "w14-02",
+    "en": "word",
+    "ipa": "wɜːrd"
+   },
+   {
+    "id": "w14-03",
+    "en": "first",
+    "ipa": "fɜːrst"
+   },
+   {
+    "id": "w14-04",
+    "en": "shirt",
+    "ipa": "ʃɜːrt"
+   },
+   {
+    "id": "w14-05",
+    "en": "bird",
+    "ipa": "bɜːrd"
+   },
+   {
+    "id": "w14-06",
+    "en": "nurse",
+    "ipa": "nɜːrs"
+   }
+  ]
+ }
 }

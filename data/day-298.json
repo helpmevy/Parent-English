@@ -1,0 +1,476 @@
+{
+ "day": 298,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Thành ngữ thông dụng (2)",
+ "hero": "🎣",
+ "goal": "Dùng thêm thành ngữ khi bàn việc và đùa vui.",
+ "vocab": [
+  {
+   "id": "e298-v01",
+   "en": "call it a day",
+   "vi": "nghỉ tay cho hôm nay",
+   "emoji": "🌇",
+   "ipa": "kɔːl ɪt ə deɪ"
+  },
+  {
+   "id": "e298-v02",
+   "en": "get cold feet",
+   "vi": "chùn chân phút chót",
+   "emoji": "🥶",
+   "ipa": "ɡɛt koʊld fiːt"
+  },
+  {
+   "id": "e298-v03",
+   "en": "see eye to eye",
+   "vi": "hợp ý nhau",
+   "emoji": "👀",
+   "ipa": "siː aɪ tuː aɪ"
+  },
+  {
+   "id": "e298-v04",
+   "en": "pull someone's leg",
+   "vi": "trêu chọc ai",
+   "emoji": "🦵",
+   "ipa": "pʊl ˈsʌmwʌnz lɛɡ"
+  },
+  {
+   "id": "e298-v05",
+   "en": "better late than never",
+   "vi": "muộn còn hơn không",
+   "emoji": "🐢",
+   "ipa": "ˈbɛtər leɪt ðən ˈnɛvər"
+  },
+  {
+   "id": "e298-v06",
+   "en": "easier said than done",
+   "vi": "nói dễ hơn làm",
+   "emoji": "🗣️",
+   "ipa": "ˈiːziər sɛd ðən dʌn"
+  },
+  {
+   "id": "e298-v07",
+   "en": "learn the ropes",
+   "vi": "tập việc cho quen",
+   "emoji": "🪢",
+   "ipa": "lɜːrn ðə roʊps"
+  },
+  {
+   "id": "e298-v08",
+   "en": "burn the midnight oil",
+   "vi": "thức khuya cày việc",
+   "emoji": "🪔",
+   "ipa": "bɜːrn ðə ˈmɪdnaɪt ɔɪl"
+  },
+  {
+   "id": "e298-v09",
+   "en": "kill two birds with one stone",
+   "vi": "một công đôi việc",
+   "emoji": "🐦",
+   "ipa": "kɪl tuː bɜːrdz wɪð wʌn stoʊn"
+  },
+  {
+   "id": "e298-v10",
+   "en": "bite off more than you can chew",
+   "vi": "ôm đồm quá sức",
+   "emoji": "🥖",
+   "ipa": "baɪt ɔːf mɔːr ðən juː kæn tʃuː"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e298-p01",
+   "en": "Let's call it a day.",
+   "vi": "Thôi hôm nay nghỉ ở đây.",
+   "reply_en": "Good idea."
+  },
+  {
+   "id": "e298-p02",
+   "en": "Are you pulling my leg?",
+   "vi": "Bạn đang trêu tôi đấy à?",
+   "reply_en": "Not at all!"
+  },
+  {
+   "id": "e298-p03",
+   "en": "We don't always see eye to eye.",
+   "vi": "Chúng tôi không phải lúc nào cũng hợp ý.",
+   "reply_en": "Who does?"
+  },
+  {
+   "id": "e298-p04",
+   "en": "It's easier said than done.",
+   "vi": "Nói thì dễ, làm mới khó.",
+   "reply_en": "True enough."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Thành ngữ đi theo tình huống",
+  "explain_vi": "get cold feet: sợ vào phút chót. learn the ropes: còn đang tập việc. Nghe nhiều rồi hãy dùng, sai một từ là mất nghĩa.",
+  "examples": [
+   "He got cold feet.",
+   "I'm still learning the ropes."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e298-v04",
+   "say": "pull someone's leg",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trêu chọc ai",
+    "thức khuya cày việc",
+    "tập việc cho quen"
+   ],
+   "answer": "trêu chọc ai",
+   "show": "pull someone's leg: trêu chọc ai"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e298-v05",
+   "say": "better late than never",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trêu chọc ai",
+    "nói dễ hơn làm",
+    "muộn còn hơn không"
+   ],
+   "answer": "muộn còn hơn không",
+   "show": "better late than never: muộn còn hơn không"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e298-v07",
+   "say": "learn the ropes",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "burn the midnight oil",
+    "learn the ropes",
+    "kill two birds with one stone"
+   ],
+   "answer": "learn the ropes",
+   "show": "learn the ropes: tập việc cho quen"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e298-v08",
+   "say": "burn the midnight oil",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "burn the midnight oil",
+    "learn the ropes",
+    "get cold feet"
+   ],
+   "answer": "burn the midnight oil",
+   "show": "burn the midnight oil: thức khuya cày việc"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "get cold feet",
+     "chùn chân phút chót"
+    ],
+    [
+     "pull someone's leg",
+     "trêu chọc ai"
+    ],
+    [
+     "better late than never",
+     "muộn còn hơn không"
+    ],
+    [
+     "kill two birds with one stone",
+     "một công đôi việc"
+    ],
+    [
+     "easier said than done",
+     "nói dễ hơn làm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chùn chân phút chót",
+   "options": [
+    "get cold feet",
+    "bite off more than you can chew",
+    "kill two birds with one stone"
+   ],
+   "answer": "get cold feet"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "một công đôi việc",
+   "options": [
+    "pull someone's leg",
+    "easier said than done",
+    "kill two birds with one stone"
+   ],
+   "answer": "kill two birds with one stone"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's nine o'clock. Let's call it a ___.",
+   "options": [
+    "day",
+    "work",
+    "time"
+   ],
+   "answer": "day",
+   "show": "It's nine o'clock. Let's call it a day."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm new here, so I'm still learning the ___.",
+   "options": [
+    "ropes",
+    "lines",
+    "strings"
+   ],
+   "answer": "ropes",
+   "show": "I'm new here, so I'm still learning the ropes."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We don't see eye to ___ on money.",
+   "options": [
+    "face",
+    "eye",
+    "head"
+   ],
+   "answer": "eye",
+   "show": "We don't see eye to eye on money."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He wanted to sing, but he got cold ___.",
+   "options": [
+    "feet",
+    "legs",
+    "hands"
+   ],
+   "answer": "feet",
+   "show": "He wanted to sing, but he got cold feet."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn đang trêu tôi đấy à?",
+   "words": [
+    "pulling",
+    "leg",
+    "you",
+    "my",
+    "Are"
+   ],
+   "answer": "Are you pulling my leg",
+   "show": "Are you pulling my leg?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Chúng tôi không phải lúc nào cũng hợp ý.",
+   "words": [
+    "we",
+    "eye",
+    "to",
+    "don't",
+    "eye",
+    "always",
+    "see"
+   ],
+   "answer": "we don't always see eye to eye",
+   "show": "We don't always see eye to eye."
+  },
+  {
+   "type": "type",
+   "audio_id": "e298-p01",
+   "say": "Let's call it a day.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Let's call it a day."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e298-d01",
+     "who": "A",
+     "en": "I've agreed to make two hundred cakes for the school fair.",
+     "vi": ""
+    },
+    {
+     "id": "e298-d02",
+     "who": "B",
+     "en": "Two hundred? Haven't you bitten off more than you can chew?",
+     "vi": ""
+    },
+    {
+     "id": "e298-d03",
+     "who": "A",
+     "en": "Probably. I'm getting cold feet.",
+     "vi": ""
+    },
+    {
+     "id": "e298-d04",
+     "who": "B",
+     "en": "Ask the other parents. You'd get help and make friends, two birds with one stone.",
+     "vi": ""
+    },
+    {
+     "id": "e298-d05",
+     "who": "A",
+     "en": "That's easier said than done.",
+     "vi": ""
+    },
+    {
+     "id": "e298-d06",
+     "who": "B",
+     "en": "I'll bake forty.",
+     "vi": ""
+    },
+    {
+     "id": "e298-d07",
+     "who": "A",
+     "en": "Are you pulling my leg?",
+     "vi": ""
+    },
+    {
+     "id": "e298-d08",
+     "who": "B",
+     "en": "No, but I'm not burning the midnight oil for a single one more.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What has the first speaker agreed to do?",
+     "options": [
+      "Run the school fair alone",
+      "Make two hundred cakes",
+      "Teach a baking class"
+     ],
+     "answer": "Make two hundred cakes"
+    },
+    {
+     "q": "How many will the friend bake?",
+     "options": [
+      "None",
+      "Forty",
+      "Two hundred"
+     ],
+     "answer": "Forty"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r298",
+   "text": "My neighbor Mrs. Tuyet and I have not seen eye to eye for eleven years, chiefly about a jackfruit tree. It grows on her side and drops its fruit on mine. She says the fruit belongs to her. I say it belongs to my roof, which it has broken twice. Last week, at the end of a long day, I heard a crack and then a small voice. Mrs. Tuyet had climbed up to pick the fruit before it could fall, and had gotten cold feet halfway down. She is sixty-nine. I brought a ladder. Neither of us mentioned the tree while I held it. On the ground she said that it was about time we called it a day, and I agreed, thinking that she meant the quarrel. She meant that it was getting dark. Still, she left half the jackfruit at my door. Better late than never.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What is the quarrel about?",
+     "options": [
+      "A jackfruit tree",
+      "A noisy dog",
+      "A broken ladder"
+     ],
+     "answer": "A jackfruit tree"
+    },
+    {
+     "q": "Why did the neighbor need help?",
+     "options": [
+      "She had lost her key",
+      "She was afraid to climb down",
+      "Her roof was broken"
+     ],
+     "answer": "She was afraid to climb down"
+    },
+    {
+     "q": "What did Mrs. Tuyet leave at the door?",
+     "options": [
+      "Half the jackfruit",
+      "A ladder",
+      "A letter"
+     ],
+     "answer": "Half the jackfruit"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Muộn còn hơn không.",
+    "answers": [
+     "Better late than never."
+    ]
+   },
+   {
+    "vi": "Bạn đang đùa tôi à?",
+    "answers": [
+     "Are you pulling my leg?",
+     "Are you kidding me?",
+     "Are you joking?"
+    ]
+   },
+   {
+    "audio_id": "e298-d07",
+    "answers": [
+     "Are you pulling my leg?"
+    ]
+   },
+   {
+    "audio_id": "e298-d03",
+    "answers": [
+     "Probably. I'm getting cold feet."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết về một việc khó bạn đang gặp. Dùng ít nhất hai thành ngữ hôm nay.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bàn một việc khó bằng giọng thân mật",
+  "role": "một đồng nghiệp lâu năm"
+ },
+ "pron": {
+  "title": "Những từ hay bị đọc sai",
+  "explain": "Nhiều từ quen bị lược âm: comfortable chỉ còn ba âm tiết, vegetable đọc /ˈvedʒtəbəl/, clothes chỉ có một âm tiết, nghe gần như close. Hãy nghe rồi bắt chước, đừng đọc theo mặt chữ.",
+  "words": [
+   {
+    "id": "w50-01",
+    "en": "comfortable",
+    "ipa": "ˈkʌmftəbəl"
+   },
+   {
+    "id": "w50-02",
+    "en": "vegetable",
+    "ipa": "ˈvɛdʒɪtəbəl"
+   },
+   {
+    "id": "w50-03",
+    "en": "clothes",
+    "ipa": "kloʊðz"
+   },
+   {
+    "id": "w50-04",
+    "en": "chocolate",
+    "ipa": "ˈtʃɑːklət"
+   },
+   {
+    "id": "w50-05",
+    "en": "interesting",
+    "ipa": "ˈɪntrɛstɪŋ"
+   },
+   {
+    "id": "w50-06",
+    "en": "every",
+    "ipa": "ˈɛvri"
+   }
+  ]
+ }
+}

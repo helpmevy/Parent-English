@@ -1,270 +1,459 @@
 {
-  "day": 151,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Kể một ngày làm việc 3 phút",
-  "hero": "🗣️",
-  "goal": "Cuối ngày bạn có thể: kể liền mạch một ngày làm việc trong khoảng 3 phút.",
-  "vocab": [
-    {
-      "id": "d151-v01",
-      "en": "to start with",
-      "vi": "đầu tiên",
-      "emoji": "🗣️"
-    },
-    {
-      "id": "d151-v02",
-      "en": "after that",
-      "vi": "sau đó",
-      "emoji": "🗣️"
-    },
-    {
-      "id": "d151-v03",
-      "en": "in the meantime",
-      "vi": "trong lúc đó",
-      "emoji": "🗣️"
-    },
-    {
-      "id": "d151-v04",
-      "en": "by lunchtime",
-      "vi": "đến giờ ăn trưa",
-      "emoji": "🗣️"
-    },
-    {
-      "id": "d151-v05",
-      "en": "in the afternoon",
-      "vi": "vào buổi chiều",
-      "emoji": "🗣️"
-    },
-    {
-      "id": "d151-v06",
-      "en": "at the end of the day",
-      "vi": "cuối ngày",
-      "emoji": "🗣️"
-    },
-    {
-      "id": "d151-v07",
-      "en": "overall",
-      "vi": "nhìn chung",
-      "emoji": "🗣️"
-    },
-    {
-      "id": "d151-v08",
-      "en": "all in all",
-      "vi": "tóm lại",
-      "emoji": "🗣️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d151-p01",
-      "en": "To start with, I get up at six and have breakfast.",
-      "vi": "Đầu tiên tôi dậy lúc sáu giờ và ăn sáng.",
-      "reply_en": "Go on."
-    },
-    {
-      "id": "d151-p02",
-      "en": "By lunchtime, I usually finish most of my work.",
-      "vi": "Đến giờ ăn trưa tôi thường xong phần lớn công việc.",
-      "reply_en": "Impressive."
-    },
-    {
-      "id": "d151-p03",
-      "en": "In the afternoon, I attend meetings.",
-      "vi": "Buổi chiều tôi tham dự các cuộc họp.",
-      "reply_en": "Are they long?"
-    },
-    {
-      "id": "d151-p04",
-      "en": "All in all, it was a busy but good day.",
-      "vi": "Tóm lại là một ngày bận nhưng tốt.",
-      "reply_en": "Sounds like it."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Kể liền mạch",
-    "explain_vi": "Dùng các từ nối thời gian (to start with, after that, by lunchtime, at the end of the day). Mỗi ý 1-2 câu, không dừng lâu, nếu bí thì dùng I mean... hoặc Let me think...",
-    "examples": [
-      "After that, I went to work."
-    ]
+ "day": 151,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Chuyện bất ngờ",
+ "hero": "😲",
+ "goal": "Kể chuyện lạ và phản ứng ngạc nhiên cho tự nhiên.",
+ "vocab": [
+  {
+   "id": "e151-v01",
+   "en": "unbelievable",
+   "vi": "khó tin",
+   "emoji": "😲",
+   "ipa": "ʌnbɪˈliːvəbəl"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d151-v04",
-      "options": [
-        "after that",
-        "by lunchtime",
-        "overall"
-      ],
-      "answer": "by lunchtime"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d151-v06",
-      "options": [
-        "in the afternoon",
-        "in the meantime",
-        "at the end of the day"
-      ],
-      "answer": "at the end of the day"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d151-v03",
-      "options": [
-        "in the meantime",
-        "overall",
-        "at the end of the day"
-      ],
-      "answer": "in the meantime"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d151-v02",
-      "options": [
-        "in the meantime",
-        "after that",
-        "overall"
-      ],
-      "answer": "after that"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "to start with",
-          "đầu tiên"
-        ],
-        [
-          "by lunchtime",
-          "đến giờ ăn trưa"
-        ],
-        [
-          "in the meantime",
-          "trong lúc đó"
-        ],
-        [
-          "after that",
-          "sau đó"
-        ],
-        [
-          "in the afternoon",
-          "vào buổi chiều"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "sau đó",
-      "options": [
-        "to start with",
-        "after that",
-        "by lunchtime"
-      ],
-      "answer": "after that"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nhìn chung",
-      "options": [
-        "to start with",
-        "overall",
-        "at the end of the day"
-      ],
-      "answer": "overall"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đầu tiên tôi dậy lúc sáu giờ và ăn sáng.",
-      "words": [
-        "with,",
-        "start",
-        "get",
-        "at",
-        "To",
-        "and",
-        "up",
-        "breakfast.",
-        "I",
-        "six",
-        "have"
-      ],
-      "answer": "To start with, I get up at six and have breakfast."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đến giờ ăn trưa tôi thường xong phần lớn công việc.",
-      "words": [
-        "By",
-        "usually",
-        "finish",
-        "most",
-        "I",
-        "my",
-        "work.",
-        "of",
-        "lunchtime,"
-      ],
-      "answer": "By lunchtime, I usually finish most of my work."
-    },
-    {
-      "type": "arrange",
-      "vi": "Buổi chiều tôi tham dự các cuộc họp.",
-      "words": [
-        "meetings.",
-        "attend",
-        "afternoon,",
-        "the",
-        "I",
-        "In"
-      ],
-      "answer": "In the afternoon, I attend meetings."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tóm lại là một ngày bận nhưng tốt.",
-      "words": [
-        "day.",
-        "good",
-        "all,",
-        "a",
-        "busy",
-        "in",
-        "it",
-        "All",
-        "but",
-        "was"
-      ],
-      "answer": "All in all, it was a busy but good day."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "To start with, I get up at six ____ have breakfast.",
-      "options": [
-        "overall",
-        "and"
-      ],
-      "answer": "and"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "By lunchtime, I usually ____ most of my work.",
-      "options": [
-        "overall",
-        "finish"
-      ],
-      "answer": "finish"
-    }
-  ],
-  "review_from": [
-    148,
-    149
-  ],
-  "speaking": {
-    "scenario_vi": "Kể liền mạch một ngày làm việc trong khoảng 3 phút",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 151/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Kể liền mạch một ngày làm việc trong khoảng 3 phút\nTÌNH HUỐNG: Kể liền mạch một ngày làm việc trong khoảng 3 phút. Bạn đóng vai người nghe kiên nhẫn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): To start with, I get up at six and have breakfast.; By lunchtime, I usually finish most of my work.; In the afternoon, I attend meetings.; All in all, it was a busy but good day.; to start with; after that; in the meantime; by lunchtime\nCỤM CŨ CẦN GÀI LẠI: What kind of music do you like?; I'm a big fan of comedy movies.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e151-v02",
+   "en": "coincidence",
+   "vi": "sự trùng hợp",
+   "emoji": "🎲",
+   "ipa": "koʊˈɪnsɪdəns"
+  },
+  {
+   "id": "e151-v03",
+   "en": "bump into",
+   "vi": "tình cờ đụng mặt",
+   "emoji": "💥",
+   "ipa": "bʌmp ˈɪntuː"
+  },
+  {
+   "id": "e151-v04",
+   "en": "turn out",
+   "vi": "hóa ra là",
+   "emoji": "🔄",
+   "ipa": "tɜːrn aʊt"
+  },
+  {
+   "id": "e151-v05",
+   "en": "by chance",
+   "vi": "một cách ngẫu nhiên",
+   "emoji": "🍀",
+   "ipa": "baɪ tʃæns"
+  },
+  {
+   "id": "e151-v06",
+   "en": "shocked",
+   "vi": "bị sốc",
+   "emoji": "😳",
+   "ipa": "ʃɑːkt"
+  },
+  {
+   "id": "e151-v07",
+   "en": "burst out laughing",
+   "vi": "cười phá lên",
+   "emoji": "😂",
+   "ipa": "bɜːrst aʊt ˈlæfɪŋ"
+  },
+  {
+   "id": "e151-v08",
+   "en": "rumor",
+   "vi": "tin đồn",
+   "emoji": "👂",
+   "ipa": "ˈruːmər"
+  },
+  {
+   "id": "e151-v09",
+   "en": "seriously",
+   "vi": "thật sự đấy à",
+   "emoji": "🤨",
+   "ipa": "ˈsɪriəsli"
+  },
+  {
+   "id": "e151-v10",
+   "en": "you're kidding",
+   "vi": "bạn đùa à",
+   "emoji": "😆",
+   "ipa": "jʊr ˈkɪdɪŋ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e151-p01",
+   "en": "You'll never believe what happened.",
+   "vi": "Bạn không tin nổi chuyện vừa xảy ra đâu.",
+   "reply_en": "Try me!"
+  },
+  {
+   "id": "e151-p02",
+   "en": "I bumped into my old teacher at the airport.",
+   "vi": "Tôi tình cờ gặp thầy cũ ở sân bay.",
+   "reply_en": "What a coincidence!"
+  },
+  {
+   "id": "e151-p03",
+   "en": "It turned out we live on the same street.",
+   "vi": "Hóa ra chúng tôi ở cùng một phố.",
+   "reply_en": "No way!"
+  },
+  {
+   "id": "e151-p04",
+   "en": "Are you serious?",
+   "vi": "Bạn nói thật à?",
+   "reply_en": "Absolutely."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Trả lời câu hỏi phủ định",
+  "explain_vi": "\"Bạn không biết à?\" Tiếng Việt đáp \"Ừ, không biết\", còn tiếng Anh trả lời theo sự thật: không biết thì No, I didn't; có biết thì Yes, I did. Nghe chuyện lạ thì phản ứng: No way! You're kidding! And then what?",
+  "examples": [
+   "Didn't you know? No, I didn't.",
+   "Don't you like it? Yes, I do. I love it."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e151-v03",
+   "say": "bump into",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tình cờ đụng mặt",
+    "bạn đùa à",
+    "tin đồn"
+   ],
+   "answer": "tình cờ đụng mặt",
+   "show": "bump into: tình cờ đụng mặt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e151-v04",
+   "say": "turn out",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khó tin",
+    "bị sốc",
+    "hóa ra là"
+   ],
+   "answer": "hóa ra là",
+   "show": "turn out: hóa ra là"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e151-v05",
+   "say": "by chance",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "by chance",
+    "burst out laughing",
+    "coincidence"
+   ],
+   "answer": "by chance",
+   "show": "by chance: một cách ngẫu nhiên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e151-v09",
+   "say": "seriously",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "seriously",
+    "rumor",
+    "turn out"
+   ],
+   "answer": "seriously",
+   "show": "seriously: thật sự đấy à"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "rumor",
+     "tin đồn"
+    ],
+    [
+     "by chance",
+     "một cách ngẫu nhiên"
+    ],
+    [
+     "you're kidding",
+     "bạn đùa à"
+    ],
+    [
+     "burst out laughing",
+     "cười phá lên"
+    ],
+    [
+     "bump into",
+     "tình cờ đụng mặt"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tin đồn",
+   "options": [
+    "rumor",
+    "unbelievable",
+    "bump into"
+   ],
+   "answer": "rumor"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sự trùng hợp",
+   "options": [
+    "rumor",
+    "unbelievable",
+    "coincidence"
+   ],
+   "answer": "coincidence"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "\"Don't you like coffee?\" \"___. I drink it every day.\"",
+   "options": [
+    "Yes, I do",
+    "No, I don't",
+    "No, I do"
+   ],
+   "answer": "Yes, I do",
+   "show": "\"Don't you like coffee?\" \"Yes, I do. I drink it every day.\""
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You'll never ___ what happened!",
+   "options": [
+    "believe",
+    "believed",
+    "belief"
+   ],
+   "answer": "believe",
+   "show": "You'll never believe what happened!"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It turned ___ that he was her brother.",
+   "options": [
+    "off",
+    "on",
+    "out"
+   ],
+   "answer": "out",
+   "show": "It turned out that he was her brother."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ a coincidence!",
+   "options": [
+    "What",
+    "So",
+    "How"
+   ],
+   "answer": "What",
+   "show": "What a coincidence!"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn nói thật à?",
+   "words": [
+    "Are",
+    "serious",
+    "you"
+   ],
+   "answer": "Are you serious",
+   "show": "Are you serious?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn không tin nổi chuyện vừa xảy ra đâu.",
+   "words": [
+    "what",
+    "happened",
+    "never",
+    "you'll",
+    "believe"
+   ],
+   "answer": "you'll never believe what happened",
+   "show": "You'll never believe what happened."
+  },
+  {
+   "type": "type",
+   "audio_id": "e151-p01",
+   "say": "You'll never believe what happened.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "You'll never believe what happened."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e151-d01",
+     "who": "A",
+     "en": "You'll never guess who I saw this morning.",
+     "vi": "Đố bạn sáng nay mình gặp ai."
+    },
+    {
+     "id": "e151-d02",
+     "who": "B",
+     "en": "Who?",
+     "vi": "Ai?"
+    },
+    {
+     "id": "e151-d03",
+     "who": "A",
+     "en": "Our old math teacher, Mr. Hieu! He was selling flowers.",
+     "vi": "Thầy Hiếu dạy toán ngày xưa! Thầy đang bán hoa."
+    },
+    {
+     "id": "e151-d04",
+     "who": "B",
+     "en": "You're kidding! Selling flowers?",
+     "vi": "Đùa à! Bán hoa?"
+    },
+    {
+     "id": "e151-d05",
+     "who": "A",
+     "en": "Yes. It turned out he retired and opened a flower shop.",
+     "vi": "Thật. Hóa ra thầy nghỉ hưu rồi mở tiệm hoa."
+    },
+    {
+     "id": "e151-d06",
+     "who": "B",
+     "en": "That's amazing. Did he remember you?",
+     "vi": "Hay quá. Thầy có nhớ bạn không?"
+    },
+    {
+     "id": "e151-d07",
+     "who": "A",
+     "en": "He said, \"You're the girl who never did her homework.\"",
+     "vi": "Thầy bảo: \"Em là cô bé không bao giờ làm bài tập.\""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Who did the first speaker see?",
+     "options": [
+      "An old teacher",
+      "A cousin",
+      "A movie star"
+     ],
+     "answer": "An old teacher"
+    },
+    {
+     "q": "What is the teacher doing now?",
+     "options": [
+      "Selling flowers",
+      "Teaching English",
+      "Driving a taxi"
+     ],
+     "answer": "Selling flowers"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r151",
+   "text": "Something strange happened on my flight to Hanoi. The woman next to me had the same phone, the same book and the same first name as me. At first we laughed. Then it turned out we were born in the same hospital, two days apart. We are having lunch together next week. Of course, our mothers are the most excited of all. Mine looked for old photos all evening, and she found one with two young women in hospital beds, drinking tea. The other woman is the mother of my new friend! They knew each other for two days and never met again. Now they want to come to lunch, too. We need a bigger table.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was the same?",
+     "options": [
+      "Their jobs",
+      "Their names, phones and books",
+      "Their children"
+     ],
+     "answer": "Their names, phones and books"
+    },
+    {
+     "q": "What will they do next week?",
+     "options": [
+      "Have lunch together",
+      "Fly again",
+      "Visit the hospital"
+     ],
+     "answer": "Have lunch together"
+    },
+    {
+     "q": "What did the writer's mother find?",
+     "options": [
+      "Her old phone",
+      "A book about hospitals",
+      "An old photo of the two mothers"
+     ],
+     "answer": "An old photo of the two mothers"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Thật không thể tin được!",
+    "answers": [
+     "That is unbelievable!",
+     "I can't believe it!",
+     "Unbelievable!",
+     "It is unbelievable!"
+    ]
+   },
+   {
+    "vi": "Hóa ra chúng tôi là họ hàng.",
+    "answers": [
+     "It turned out we are relatives.",
+     "It turned out that we were relatives.",
+     "It turned out we were relatives."
+    ]
+   },
+   {
+    "audio_id": "e151-d04",
+    "answers": [
+     "You're kidding! Selling flowers?"
+    ]
+   },
+   {
+    "audio_id": "e151-d01",
+    "answers": [
+     "You'll never guess who I saw this morning."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một chuyện bất ngờ gần đây: chuyện gì xảy ra, bạn phản ứng ra sao.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể chuyện lạ vừa gặp và phản ứng với chuyện của nhau",
+  "role": "một người bạn ngồi cà phê"
+ },
+ "pron": {
+  "title": "going to nói nhanh: gonna",
+  "explain": "Khi nói nhanh, going to + động từ thường thành gonna. Cần nghe ra; khi viết vẫn viết going to.",
+  "words": [
+   {
+    "id": "w26-01",
+    "en": "I'm going to",
+    "ipa": "aɪm ɡoʊɪŋ tuː"
+   },
+   {
+    "id": "w26-02",
+    "en": "it's going to",
+    "ipa": "ɪts ɡoʊɪŋ tuː"
+   },
+   {
+    "id": "w26-03",
+    "en": "are you going to",
+    "ipa": "ɑːr juː ɡoʊɪŋ tuː"
+   },
+   {
+    "id": "w26-04",
+    "en": "we're going to",
+    "ipa": "wɪr ɡoʊɪŋ tuː"
+   }
+  ]
+ }
 }

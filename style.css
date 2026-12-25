@@ -30,6 +30,7 @@ button:enabled:active,a:active{transform:scale(.97)}
 #fire img{width:27px}
 #sound,.report{width:42px;height:42px;padding:0;border-radius:50%;color:var(--muted)}
 svg{width:21px;height:21px;flex:none;vertical-align:middle}
+svg.art{width:1.5em;height:auto;aspect-ratio:1}
 nav{gap:6px}
 nav button,.flat{color:var(--muted);background:none;border:0;font-size:.9rem;padding:12px 17px}
 .active,.flat:hover{color:var(--accent);background:var(--pale);border-color:transparent}
@@ -69,6 +70,7 @@ h2{font-size:1.29rem}
 .t1{--color:#8741cd;--tint:#f0e7ff}
 .t2{--color:#04826d;--tint:#dcf8ef}
 .t3{--color:#ce5714;--tint:#ffeedf}
+.t4{--color:#c02f6b;--tint:#ffe6ef}
 .taskInfo{grid-column:2/4}
 .taskInfo strong{display:block;font-size:1.06rem;letter-spacing:-.035em;margin:3px 0 2px}
 .taskInfo small:first-child{color:var(--color);font-size:.7rem;letter-spacing:.09em;font-weight:800}
@@ -113,8 +115,6 @@ h2{font-size:1.29rem}
 .sessionTitle{font-size:1.6rem;margin:10px 0 20px}
 .study .progress{margin-bottom:20px}
 .card{text-align:center;padding:28px 16px;background:linear-gradient(180deg,var(--pale),var(--paper) 60%)}
-.emoji{font-size:5rem;margin:0 auto 8px;animation:flip .35s}
-.emoji img{width:142px;filter:drop-shadow(0 10px 10px #3843ae22)}
 @keyframes flip{from{transform:rotateY(80deg)}}
 .card button{margin:auto}
 .card h1{font-size:2.45rem;margin-bottom:4px}
@@ -124,9 +124,6 @@ h2{font-size:1.29rem}
 .card>button:last-child{background:#4058ed;color:white;width:min(100%,355px)}
 .card+.row{flex-wrap:nowrap}
 .grid{grid-template-columns:repeat(3,1fr);margin:18px 0}
-.grid button{display:block;text-align:left;padding:15px}
-.grid button:disabled{background:var(--bg);color:var(--muted)}
-.grid svg{width:17px;margin-right:4px}
 .grid small{margin-top:6px}
 .grid .box{margin:0}
 .grid h2{margin:6px 0 0}
@@ -202,7 +199,6 @@ aside:empty{display:none}
  .study .box .row h2{font-size:1.15rem}
  .study .box button{padding:11px 12px}
  .study .box .flat{padding:8px}
- .grid button{padding:12px}
  .sessionTitle{font-size:1.32rem}
  nav button{padding:7px 9px;font-size:min(.75rem,3.2vw)}
 }
@@ -240,7 +236,7 @@ aside:empty{display:none}
 .stars svg,.stars img{width:31px;height:31px}
 .incorrect{border-color:#e15f62;color:#bd273e;background:#fff0f0}
 .success{text-align:center;padding:17px}
-.success img{width:90px;animation:flip .4s}
+.success .art{width:96px;animation:flip .4s}
 .success h2{margin-top:10px}
 .success p{font-size:1.25rem;font-weight:600;color:var(--ink)}
 .dark .badge{color:#25377a}
@@ -385,4 +381,138 @@ body:has(#pe-profile[open]),body:has(#pe-auth){overflow:hidden}
  #fire img{width:16px}
  .brand{font-size:13px}
  #pe-profile{padding:16px}
+}
+
+/* Pictures: one soft tile for each word */
+.sky{--a:#e6f2ff;--b:#bfdcff;--c:#3b82f6}
+.mint{--a:#e4fbf2;--b:#b7eed9;--c:#10b981}
+.peach{--a:#fff1e6;--b:#ffd5b5;--c:#f97316}
+.lilac{--a:#f4edff;--b:#dbcbff;--c:#8b5cf6}
+.butter{--a:#fff9de;--b:#ffe99f;--c:#d99e06}
+.rose{--a:#ffeef3;--b:#ffccda;--c:#f43f5e}
+.picture{display:grid;place-items:center;width:min(100%,310px);aspect-ratio:1.28;margin:0 auto 20px;border-radius:30px;background:radial-gradient(circle at 50% 42%,#ffffffd9 0,#ffffff80 38%,transparent 68%),linear-gradient(165deg,var(--a),var(--b));box-shadow:inset 0 0 0 1px #ffffffa6,0 16px 26px -18px var(--c);animation:flip .35s}
+.pictureArt{position:relative;display:grid;place-items:center;font-size:5.4rem;line-height:1.25}
+.picture .art{width:158px;filter:drop-shadow(0 12px 9px #1e293b26)}
+.extra{position:absolute;right:-30px;bottom:-10px;font-size:2.6rem;line-height:1.2}
+.picture .extra .art{width:78px}
+.success .pictureArt{justify-self:center;width:max-content;margin:auto;font-size:3.6rem}
+.success .extra .art{width:46px}
+.dark .picture,.dark .pictures button{filter:brightness(.9)}
+.choices.pictures{grid-template-columns:1fr 1fr;gap:12px}
+.choices.pictures button{aspect-ratio:1.32;justify-content:center;padding:8px;border:3px solid transparent;border-radius:22px;background:linear-gradient(165deg,var(--a),var(--b))}
+.pictures .pictureArt{font-size:3.6rem}
+.pictures .art{width:min(104px,25vw)}
+.pictures .extra{right:-20px;bottom:-6px;font-size:1.8rem}
+.pictures .extra .art{width:46px}
+.choices.pictures .incorrect{border-color:#e15f62;opacity:.5}
+
+/* Words and sentences */
+.ipa{font:500 1.08rem/1.4 system-ui,'Segoe UI','Helvetica Neue',Arial,sans-serif;margin-bottom:10px}
+.sentence{padding-top:34px}
+.sentence h2{font-size:1.5rem;color:var(--ink);margin:12px 0 22px}
+.sentence h1{font-size:1.7rem;color:var(--accent)}
+.card.sentence>button:last-child{width:auto}
+.talk .wide{margin-bottom:12px}
+.line{display:flex;align-items:center;gap:12px;padding:10px 8px;border-radius:14px}
+.line+.line{border-top:1px solid var(--line)}
+.line>div{flex:1;min-width:0;overflow-wrap:anywhere}
+.line>b{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--pale);color:var(--accent);font-size:.8rem}
+.line button{flex:none;width:44px;height:44px;padding:0!important;border-radius:50%}
+.line.speaking{background:var(--pale)}
+.pron small{font-family:system-ui,'Segoe UI',Arial,sans-serif;font-size:.92rem}
+.pron>p:last-child{margin:14px 0 0}
+
+/* Listening, reading, writing */
+.quiz{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}
+.quiz p{color:var(--ink);margin:0}
+.quiz .choices{gap:8px;margin:12px 0 0}
+.quiz .choices button{min-height:48px;padding:10px 15px;font-weight:500}
+.choices button.right,.chips .done,.dayRows .done,.todayWords .done{background:#e2f8ef;border-color:#a9e6cd;color:#067a5b}
+.script{background:var(--bg);box-shadow:none;margin:20px 0 0;padding:12px 16px}
+.script p{margin:10px 0 0}
+.reading{background:var(--bg);border-radius:18px;padding:18px 20px;margin:14px 0;font-size:1.08rem;line-height:1.75}
+.reading p{color:var(--ink);margin:0 0 .75em}
+.reading p:last-child{margin:0}
+.write h2{margin:10px 0 8px}
+#typed,#own{font-size:1.1rem;line-height:1.6}
+#typed.incorrect{color:#bd273e}
+#typing button{flex:1 1 auto}
+.hint{background:#fff7dd;color:#6a4b00;border-radius:14px;padding:12px 15px;margin:14px 0}
+.hint b{display:block;color:inherit}
+.hint b+b{margin-top:4px}
+#ownNote p{margin:0 0 6px;font-size:.92rem}
+#ownNote .wrap{margin:8px 0 0;gap:7px}
+.todayWords span{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:5px 11px;font-size:.86rem;font-weight:500}
+.write+button,.box+.wide{margin-bottom:8px}
+button.primary:disabled{opacity:.45;box-shadow:none}
+.score{background:var(--pale);border-radius:14px;padding:10px 14px;font-size:.86rem;margin:0 0 16px}
+.score b{color:var(--ink)}
+
+/* Buttons that open the AI apps */
+.apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:14px 0}
+.talk .apps a{display:flex;align-items:center;justify-content:center;gap:6px;min-height:54px;padding:8px;border:0;border-radius:17px;color:white;font-size:.95rem;font-weight:700}
+.talk .apps svg{width:15px;height:15px}
+.apps .ChatGPT{background:linear-gradient(135deg,#12a583,#0b7a61)}
+.apps .Claude{background:linear-gradient(135deg,#d9775a,#b8553a)}
+.apps .Gemini{background:linear-gradient(135deg,#3f7df0,#8a5fd0)}
+.talk .fallback a{display:inline;border:0;padding:6px 3px;background:none;color:var(--accent);font-size:inherit;text-decoration:underline}
+
+/* The year: stage, month, week, day */
+.mapTop{padding:20px 24px}
+.mapTop p{font-size:.92rem;margin-bottom:12px}
+.phase{margin:30px 0 0}
+.phase>.row{justify-content:flex-start;margin-bottom:4px}
+.phase h2{margin:0}
+.phase>p{font-size:.94rem}
+.month{padding:0;overflow:hidden;margin-bottom:10px;border-radius:20px}
+.month summary{display:flex;align-items:center;gap:12px;padding:15px 20px;list-style:none}
+.month summary::-webkit-details-marker{display:none}
+.month summary strong{flex:1;line-height:1.35}
+.month summary small{white-space:nowrap}
+.month summary:after{content:"";width:9px;height:9px;flex:none;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px);transition:transform .18s}
+.month[open] summary:after{transform:rotate(-135deg) translate(-3px,-3px)}
+.week{border-top:1px solid var(--line);padding:13px 20px 15px}
+.weekHead{display:flex;align-items:baseline;gap:10px;font-size:.88rem;margin-bottom:9px}
+.weekHead b{flex:none;color:var(--accent)}
+.weekHead span{color:var(--muted)}
+.chips{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px}
+.chips button{flex-direction:column;gap:1px;min-height:52px;padding:6px 0;border-radius:14px;font-size:.95rem}
+.chips span{min-height:1.25em;font-size:.76rem;line-height:1.25;color:inherit}
+.chips .art{width:16px}
+.locked{background:var(--bg);color:var(--muted);font-weight:500}
+.dayRows{display:grid;gap:7px}
+.dayRows button{display:grid;grid-template-columns:38px minmax(0,1fr) 20px;gap:12px;align-items:center;text-align:left;padding:10px 14px;line-height:1.35}
+.dayRows .art{width:36px}
+.dayRows small{display:inline;font-size:.75rem;color:inherit;opacity:.8}
+.dayRows .active{border-color:var(--accent)}
+.dayRows .locked .art,.chips .locked .art{opacity:.55}
+.dark .choices button.right,.dark .chips .done,.dark .dayRows .done,.dark .todayWords .done{background:#12463a;border-color:#1f6b57;color:#a6f0d5}
+.dark .hint{background:#453a17;color:#ffe9ad}
+.dark .incorrect{background:#4a2030;color:#ffb8c2}
+@media(min-width:541px){
+ .choices.pictures button{aspect-ratio:auto;height:178px}
+}
+@media(min-width:961px){
+ .task:last-child:nth-child(odd){grid-column:1/-1}
+}
+@media(max-width:540px){
+ .picture{width:100%;max-width:300px;aspect-ratio:1.6;margin-bottom:12px}
+ .picture .art{width:128px}
+ .card{padding:16px 14px}
+ .card h1{margin-top:4px}
+ .card .ipa{margin-bottom:4px}
+ .card .wrap{margin:14px auto 10px}
+ .study .progress{margin-bottom:14px}
+ .sessionTitle{margin:4px 0 12px}
+ .picture .extra .art{width:68px}
+ .month summary{padding:14px 15px}
+ .week{padding:12px 14px 14px}
+ .chips{gap:5px}
+ .mapTop{padding:17px}
+ .talk .apps a{font-size:.86rem;gap:4px}
+ .talk .apps svg{width:12px}
+ .reading{padding:15px 16px;font-size:1.04rem}
+ .card.sentence{padding-top:30px;padding-bottom:26px}
+ .sentence h2{font-size:1.3rem}
+ .sentence h1{font-size:1.45rem}
 }

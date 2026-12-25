@@ -1,290 +1,824 @@
 {
-  "day": 120,
-  "month": 4,
-  "type": "test",
-  "level": "A2+",
-  "title": "Kiểm tra tháng 4",
-  "hero": "🏆",
-  "goal": "Hoàn thành bài kiểm tra nói 10 phút và biết mình đang ở đâu.",
-  "vocab": [
-    {
-      "id": "d115-v01",
-      "en": "battery",
-      "vi": "pin",
-      "emoji": "🔋"
-    },
-    {
-      "id": "d115-v02",
-      "en": "charger",
-      "vi": "dây sạc",
-      "emoji": "🔌"
-    },
-    {
-      "id": "d116-v01",
-      "en": "technical support",
-      "vi": "hỗ trợ kỹ thuật",
-      "emoji": "🛠️"
-    },
-    {
-      "id": "d116-v02",
-      "en": "problem",
-      "vi": "vấn đề",
-      "emoji": "⚠️"
-    },
-    {
-      "id": "d117-v01",
-      "en": "appointment",
-      "vi": "cuộc hẹn",
-      "emoji": "📋"
-    },
-    {
-      "id": "d117-v02",
-      "en": "available",
-      "vi": "có thể (còn trống)",
-      "emoji": "✅"
-    },
-    {
-      "id": "d118-v01",
-      "en": "speak to",
-      "vi": "nói chuyện với",
-      "emoji": "☎️"
-    },
-    {
-      "id": "d118-v02",
-      "en": "hold on",
-      "vi": "chờ máy",
-      "emoji": "⏳"
-    },
-    {
-      "id": "d119-v01",
-      "en": "subject",
-      "vi": "tiêu đề",
-      "emoji": "🏷️"
-    },
-    {
-      "id": "d119-v02",
-      "en": "dear",
-      "vi": "kính gửi",
-      "emoji": "💌"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d093-p01",
-      "en": "One ticket to the city center, please.",
-      "vi": "Cho tôi một vé vào trung tâm.",
-      "reply_en": "One-way or return?"
-    },
-    {
-      "id": "d099-p01",
-      "en": "What is the local specialty?",
-      "vi": "Món đặc sản của vùng này là gì?",
-      "reply_en": "Try the grilled fish."
-    },
-    {
-      "id": "d105-p01",
-      "en": "Would you like to have dinner with me?",
-      "vi": "Bạn muốn ăn tối cùng tôi không?",
-      "reply_en": "I'd love to."
-    },
-    {
-      "id": "d111-p01",
-      "en": "Happy birthday!",
-      "vi": "Chúc mừng sinh nhật!",
-      "reply_en": "Thank you!"
-    },
-    {
-      "id": "d117-p01",
-      "en": "I'd like to make an appointment.",
-      "vi": "Tôi muốn đặt lịch hẹn.",
-      "reply_en": "What day would you like?"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Chuẩn bị kiểm tra",
-    "explain_vi": "Hôm nay làm bài kiểm tra nói. Đừng lo sai, mục đích là biết mình cần ôn gì. Trả lời bằng câu rõ, đầy đủ.",
-    "examples": []
+ "day": 120,
+ "month": 4,
+ "type": "test",
+ "level": "A2",
+ "title": "Kiểm tra tháng 4",
+ "hero": "🎯",
+ "goal": "Kiểm tra từ, ngữ pháp, nghe, đọc, viết và nói của cả tháng.",
+ "vocab": [
+  {
+   "id": "e113-v09",
+   "en": "charge",
+   "vi": "sạc",
+   "emoji": "🔌",
+   "ipa": "tʃɑːrdʒ"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d116-v01",
-      "options": [
-        "available",
-        "speak to",
-        "technical support"
-      ],
-      "answer": "technical support"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d118-v01",
-      "options": [
-        "speak to",
-        "technical support",
-        "subject"
-      ],
-      "answer": "speak to"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d115-v01",
-      "options": [
-        "available",
-        "dear",
-        "battery"
-      ],
-      "answer": "battery"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d117-v01",
-      "options": [
-        "subject",
-        "technical support",
-        "appointment"
-      ],
-      "answer": "appointment"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "dear",
-          "kính gửi"
-        ],
-        [
-          "battery",
-          "pin"
-        ],
-        [
-          "charger",
-          "dây sạc"
-        ],
-        [
-          "available",
-          "có thể (còn trống)"
-        ],
-        [
-          "hold on",
-          "chờ máy"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "pin",
-      "options": [
-        "battery",
-        "dear",
-        "hold on"
-      ],
-      "answer": "battery"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tiêu đề",
-      "options": [
-        "subject",
-        "charger",
-        "appointment"
-      ],
-      "answer": "subject"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cho tôi một vé vào trung tâm.",
-      "words": [
-        "the",
-        "please.",
-        "One",
-        "city",
-        "ticket",
-        "to",
-        "center,"
-      ],
-      "answer": "One ticket to the city center, please."
-    },
-    {
-      "type": "arrange",
-      "vi": "Món đặc sản của vùng này là gì?",
-      "words": [
-        "is",
-        "the",
-        "local",
-        "What",
-        "specialty?"
-      ],
-      "answer": "What is the local specialty?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn muốn ăn tối cùng tôi không?",
-      "words": [
-        "me?",
-        "dinner",
-        "Would",
-        "like",
-        "to",
-        "have",
-        "with",
-        "you"
-      ],
-      "answer": "Would you like to have dinner with me?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúc mừng sinh nhật!",
-      "words": [
-        "birthday!",
-        "Happy"
-      ],
-      "answer": "Happy birthday!"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn đặt lịch hẹn.",
-      "words": [
-        "to",
-        "like",
-        "I'd",
-        "appointment.",
-        "make",
-        "an"
-      ],
-      "answer": "I'd like to make an appointment."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "One ticket to ____ city center, please.",
-      "options": [
-        "available",
-        "subject",
-        "the"
-      ],
-      "answer": "the"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What is the ____ specialty?",
-      "options": [
-        "appointment",
-        "charger",
-        "local"
-      ],
-      "answer": "local"
-    }
-  ],
-  "review_from": [
-    115,
-    116,
-    117,
-    118,
-    119
-  ],
-  "speaking": {
-    "scenario_vi": "Kiểm tra tháng 4",
-    "minutes": 20,
-    "prompt": "Bạn là giám khảo tiếng Anh chuyên nghiệp, thân thiện, quen đánh giá người lớn Việt Nam học theo lộ trình. Hôm nay là NGÀY 120/180: KIỂM TRA THÁNG 4, trình độ A2+, thời lượng khoảng 10 phút.\n\nNHIỆM VỤ: phỏng vấn học viên bằng tiếng Anh, hỏi lần lượt khoảng 10-12 câu về các chủ đề: Chỉ đường; Sân bay, check-in; Ăn uống khi du lịch; Kế hoạch (going to); Nhận lời, từ chối lịch sự; Hỏi thăm, khen ngợi; Xin phép; Đặt lịch hẹn. Câu hỏi tăng dần độ khó.\n\nQUY TẮC:\n1. Nói chậm và rõ. Nếu học viên không hiểu, nhắc lại chậm hơn một lần.\n2. TRONG KHI KIỂM TRA không sửa lỗi, chỉ ghi nhận. Có thể động viên ngắn.\n3. Nếu học viên im lặng quá lâu, gợi ý 1 câu mẫu rồi chuyển câu khác.\n4. Kết thúc, nhận xét bằng tiếng Việt: chấm trên 10 cho 4 tiêu chí (phát âm, từ vựng, ngữ pháp, phản xạ và độ trôi chảy), liệt kê 5 lỗi hay gặp nhất, nêu 3 chủ đề nên ôn lại nếu điểm thấp, và kết luận: ĐẠT (trên 6/10) hoặc CẦN ÔN LẠI TRƯỚC KHI SANG GIAI ĐOẠN SAU.\n5. Bắt đầu ngay bằng lời chào và câu hỏi đầu tiên."
+  {
+   "id": "e114-v07",
+   "en": "add",
+   "vi": "thêm vào",
+   "emoji": "➕",
+   "ipa": "æd"
+  },
+  {
+   "id": "e109-v10",
+   "en": "by the window",
+   "vi": "cạnh cửa sổ",
+   "emoji": "🪟",
+   "ipa": "baɪ ðə ˈwɪndoʊ"
+  },
+  {
+   "id": "e095-v09",
+   "en": "hurry",
+   "vi": "vội",
+   "emoji": "💨",
+   "ipa": "ˈhɜːri"
+  },
+  {
+   "id": "e096-v01",
+   "en": "furniture",
+   "vi": "đồ đạc trong nhà",
+   "emoji": "🛋️",
+   "ipa": "ˈfɜːrnɪtʃər"
+  },
+  {
+   "id": "e102-v02",
+   "en": "van",
+   "vi": "xe van, xe thùng nhỏ",
+   "emoji": "🚐",
+   "ipa": "væn"
+  },
+  {
+   "id": "e096-v02",
+   "en": "bed",
+   "vi": "cái giường",
+   "emoji": "🛏️",
+   "ipa": "bɛd"
+  },
+  {
+   "id": "e105-v05",
+   "en": "business",
+   "vi": "công việc, công tác",
+   "emoji": "💼",
+   "ipa": "ˈbɪznəs"
+  },
+  {
+   "id": "e096-v08",
+   "en": "lamp",
+   "vi": "cây đèn bàn",
+   "emoji": "~lamp",
+   "ipa": "læmp"
+  },
+  {
+   "id": "e095-v01",
+   "en": "traffic jam",
+   "vi": "kẹt xe",
+   "emoji": "🚦",
+   "ipa": "ˈtræfɪk dʒæm"
+  },
+  {
+   "id": "e110-v02",
+   "en": "sweet",
+   "vi": "ngọt",
+   "emoji": "🍭",
+   "ipa": "swiːt"
+  },
+  {
+   "id": "e108-v09",
+   "en": "almost",
+   "vi": "gần như, suýt",
+   "emoji": "~num:99%",
+   "ipa": "ˈɔːlmoʊst"
+  },
+  {
+   "id": "e095-v05",
+   "en": "postpone",
+   "vi": "hoãn",
+   "emoji": "⏸️",
+   "ipa": "poʊstˈpoʊn"
+  },
+  {
+   "id": "e105-v07",
+   "en": "customs",
+   "vi": "hải quan",
+   "emoji": "🛃",
+   "ipa": "ˈkʌstəmz"
+  },
+  {
+   "id": "e109-v01",
+   "en": "reserve a table",
+   "vi": "đặt bàn",
+   "emoji": "📖",
+   "ipa": "rɪˈzɜːrv ə ˈteɪbəl"
+  },
+  {
+   "id": "e118-v09",
+   "en": "gather",
+   "vi": "sum họp",
+   "emoji": "👨‍👩‍👧‍👦",
+   "ipa": "ˈɡæðər"
+  },
+  {
+   "id": "e104-v02",
+   "en": "mustn't",
+   "vi": "không được",
+   "emoji": "🙅",
+   "ipa": "ˈmʌsənt"
+  },
+  {
+   "id": "e104-v06",
+   "en": "no entry",
+   "vi": "cấm vào",
+   "emoji": "⛔",
+   "ipa": "noʊ ˈɛntri"
+  },
+  {
+   "id": "e099-v07",
+   "en": "dirty",
+   "vi": "bẩn",
+   "emoji": "🧽",
+   "ipa": "ˈdɜːrti"
+  },
+  {
+   "id": "e097-v02",
+   "en": "boarding pass",
+   "vi": "thẻ lên máy bay",
+   "emoji": "🎫",
+   "ipa": "ˈbɔːrdɪŋ pæs"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e113-p03",
+   "en": "Could you take one more, please?",
+   "vi": "Chụp thêm một tấm nữa được không?",
+   "reply_en": "Sure. Move a bit to the left."
+  },
+  {
+   "id": "e109-p04",
+   "en": "Could we have a high chair?",
+   "vi": "Cho chúng tôi một ghế em bé.",
+   "reply_en": "No problem at all."
+  },
+  {
+   "id": "e105-p03",
+   "en": "Where will you be staying?",
+   "vi": "Bạn sẽ ở đâu?",
+   "reply_en": "At my relative's house."
+  },
+  {
+   "id": "e106-p03",
+   "en": "Why don't you try the street food?",
+   "vi": "Sao không thử đồ ăn đường phố?",
+   "reply_en": "Is it safe?"
+  },
+  {
+   "id": "e099-p01",
+   "en": "The air conditioner doesn't work.",
+   "vi": "Máy lạnh không chạy.",
+   "reply_en": "I'll send someone up right away."
+  },
+  {
+   "id": "e119-p03",
+   "en": "The best time to visit is from October to April.",
+   "vi": "Thời điểm đẹp nhất là từ tháng 10 đến tháng 4.",
+   "reply_en": "Thanks, I'll remember that."
+  },
+  {
+   "id": "e115-p03",
+   "en": "We'll be late unless we hurry.",
+   "vi": "Nếu không nhanh lên ta sẽ trễ.",
+   "reply_en": "I'm coming!"
+  },
+  {
+   "id": "e113-p02",
+   "en": "Just press this button.",
+   "vi": "Chỉ cần bấm nút này.",
+   "reply_en": "Say cheese!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Những điểm đã học tháng này",
+  "explain_vi": "for + số người, at + giờ • Nói bớt gay gắt • worth + V-ing, recommend + V-ing • Nghe hiểu lời thuyết minh • Would you mind + V-ing • If + hiện tại, will + nguyên mẫu • Không dùng will sau when • hope, plan, would like + to • Giải thích phong tục • famous for, proud of",
+  "examples": [
+   "If I have time, I'll call.",
+   "When I get home, I'll eat.",
+   "I plan to study abroad.",
+   "Red means good luck.",
+   "Hue is famous for its food."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e096-v01",
+   "say": "furniture",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~lamp",
+    "🛏️",
+    "🛋️",
+    "🚐"
+   ],
+   "answer": "🛋️",
+   "show": "furniture: đồ đạc trong nhà"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e096-v08",
+   "say": "lamp",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~num:99%",
+    "🛋️",
+    "~lamp",
+    "➕"
+   ],
+   "answer": "~lamp",
+   "show": "lamp: cây đèn bàn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e095-v09",
+   "say": "hurry",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hải quan",
+    "công việc, công tác",
+    "vội"
+   ],
+   "answer": "vội",
+   "show": "hurry: vội"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e102-v02",
+   "say": "van",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thêm vào",
+    "xe van, xe thùng nhỏ",
+    "cấm vào"
+   ],
+   "answer": "xe van, xe thùng nhỏ",
+   "show": "van: xe van, xe thùng nhỏ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e096-v01",
+   "say": "furniture",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cây đèn bàn",
+    "đồ đạc trong nhà",
+    "xe van, xe thùng nhỏ"
+   ],
+   "answer": "đồ đạc trong nhà",
+   "show": "furniture: đồ đạc trong nhà"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e118-v09",
+   "say": "gather",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "hurry",
+    "gather",
+    "by the window"
+   ],
+   "answer": "gather",
+   "show": "gather: sum họp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e097-v02",
+   "say": "boarding pass",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "boarding pass",
+    "business",
+    "charge"
+   ],
+   "answer": "boarding pass",
+   "show": "boarding pass: thẻ lên máy bay"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "business",
+     "công việc, công tác"
+    ],
+    [
+     "sweet",
+     "ngọt"
+    ],
+    [
+     "add",
+     "thêm vào"
+    ],
+    [
+     "almost",
+     "gần như, suýt"
+    ],
+    [
+     "traffic jam",
+     "kẹt xe"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "business",
+     "công việc, công tác"
+    ],
+    [
+     "van",
+     "xe van, xe thùng nhỏ"
+    ],
+    [
+     "add",
+     "thêm vào"
+    ],
+    [
+     "hurry",
+     "vội"
+    ],
+    [
+     "postpone",
+     "hoãn"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "gần như, suýt",
+   "options": [
+    "customs",
+    "bed",
+    "almost"
+   ],
+   "answer": "almost"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cái giường",
+   "options": [
+    "lamp",
+    "dirty",
+    "bed"
+   ],
+   "answer": "bed"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cây đèn bàn",
+   "options": [
+    "postpone",
+    "add",
+    "lamp"
+   ],
+   "answer": "lamp"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He ___ to get up at five every day.",
+   "options": [
+    "has",
+    "have",
+    "must"
+   ],
+   "answer": "has",
+   "show": "He has to get up at five every day."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Don't start ___ I come back.",
+   "options": [
+    "until",
+    "since",
+    "during"
+   ],
+   "answer": "until",
+   "show": "Don't start until I come back."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My goal is ___ more healthy food.",
+   "options": [
+    "to eat",
+    "eats",
+    "eat"
+   ],
+   "answer": "to eat",
+   "show": "My goal is to eat more healthy food."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The game was ___ because of the rain.",
+   "options": [
+    "postpone",
+    "postponing",
+    "postponed"
+   ],
+   "answer": "postponed",
+   "show": "The game was postponed because of the rain."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I need to ___ my appointment. I can't come.",
+   "options": [
+    "confirm",
+    "cancel",
+    "book"
+   ],
+   "answer": "cancel",
+   "show": "I need to cancel my appointment. I can't come."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could I ___ an aisle seat?",
+   "options": [
+    "go",
+    "give",
+    "have"
+   ],
+   "answer": "have",
+   "show": "Could I have an aisle seat?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm hungry, but there's ___ in the fridge.",
+   "options": [
+    "anything",
+    "nobody",
+    "nothing"
+   ],
+   "answer": "nothing",
+   "show": "I'm hungry, but there's nothing in the fridge."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm afraid we are fully ___.",
+   "options": [
+    "booking",
+    "booked",
+    "book"
+   ],
+   "answer": "booked",
+   "show": "I'm afraid we are fully booked."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Don't give ___. You can do it!",
+   "options": [
+    "away",
+    "up",
+    "out"
+   ],
+   "answer": "up",
+   "show": "Don't give up. You can do it!"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let's take a taxi instead ___ the bus.",
+   "options": [
+    "for",
+    "than",
+    "of"
+   ],
+   "answer": "of",
+   "show": "Let's take a taxi instead of the bus."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chụp thêm một tấm nữa được không?",
+   "words": [
+    "more",
+    "take",
+    "one",
+    "you",
+    "Could",
+    "please"
+   ],
+   "answer": "Could you take one more please",
+   "show": "Could you take one more, please?",
+   "also": [
+    "please could you take one more"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Cho chúng tôi một ghế em bé.",
+   "words": [
+    "we",
+    "a",
+    "Could",
+    "chair",
+    "have",
+    "high"
+   ],
+   "answer": "Could we have a high chair",
+   "show": "Could we have a high chair?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Chỉ cần bấm nút này.",
+   "words": [
+    "press",
+    "Just",
+    "button",
+    "this"
+   ],
+   "answer": "Just press this button",
+   "show": "Just press this button."
+  },
+  {
+   "type": "type",
+   "audio_id": "e099-p01",
+   "say": "The air conditioner doesn't work.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The air conditioner doesn't work."
+  }
+ ],
+ "review_from": [
+  115,
+  116,
+  117,
+  118,
+  119
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e104-d01",
+     "who": "A",
+     "en": "Welcome to our building. There are a few rules.",
+     "vi": "Chào mừng bạn đến chung cư. Có vài quy định."
+    },
+    {
+     "id": "e104-d02",
+     "who": "B",
+     "en": "Sure. Can I park my motorbike here?",
+     "vi": "Vâng. Tôi để xe máy đây được không?"
+    },
+    {
+     "id": "e104-d03",
+     "who": "A",
+     "en": "No, you mustn't. Park it in the basement.",
+     "vi": "Không được. Phải để dưới hầm."
+    },
+    {
+     "id": "e104-d04",
+     "who": "B",
+     "en": "Is there a fee?",
+     "vi": "Có mất phí không?"
+    },
+    {
+     "id": "e104-d05",
+     "who": "A",
+     "en": "You don't have to pay. It's free.",
+     "vi": "Không phải trả. Miễn phí."
+    },
+    {
+     "id": "e104-d06",
+     "who": "B",
+     "en": "And can I keep a dog?",
+     "vi": "Tôi nuôi chó được không?"
+    },
+    {
+     "id": "e104-d07",
+     "who": "A",
+     "en": "Yes, but you must clean up after it.",
+     "vi": "Được, nhưng phải dọn sạch sau nó."
+    },
+    {
+     "id": "e109-d01",
+     "who": "A",
+     "en": "Golden Rice Restaurant. Good afternoon.",
+     "vi": "Nhà hàng Golden Rice xin chào."
+    },
+    {
+     "id": "e109-d02",
+     "who": "B",
+     "en": "Hello. I'd like to reserve a table for Saturday.",
+     "vi": "Chào anh. Tôi muốn đặt bàn thứ Bảy."
+    },
+    {
+     "id": "e109-d03",
+     "who": "A",
+     "en": "How many people are in your party?",
+     "vi": "Mình đi mấy người ạ?"
+    },
+    {
+     "id": "e109-d04",
+     "who": "B",
+     "en": "Eight adults and two children.",
+     "vi": "Tám người lớn, hai trẻ em."
+    },
+    {
+     "id": "e109-d05",
+     "who": "A",
+     "en": "Would you like indoor or outdoor seating?",
+     "vi": "Anh chị ngồi trong nhà hay ngoài trời?"
+    },
+    {
+     "id": "e109-d06",
+     "who": "B",
+     "en": "Indoor, please. Is there a private room?",
+     "vi": "Trong nhà. Có phòng riêng không?"
+    },
+    {
+     "id": "e109-d07",
+     "who": "A",
+     "en": "Yes. One more thing: any allergies?",
+     "vi": "Có ạ. Thêm một điều: có ai dị ứng gì không?"
+    },
+    {
+     "id": "e109-d08",
+     "who": "B",
+     "en": "My mother is allergic to shrimp.",
+     "vi": "Mẹ tôi dị ứng tôm."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where must the motorbike go?",
+     "options": [
+      "In front of the door",
+      "On the street",
+      "In the basement"
+     ],
+     "answer": "In the basement"
+    },
+    {
+     "q": "Is there a parking fee?",
+     "options": [
+      "Yes, daily",
+      "Yes, monthly",
+      "No, it's free"
+     ],
+     "answer": "No, it's free"
+    },
+    {
+     "q": "How many people are coming?",
+     "options": [
+      "Two",
+      "Eight",
+      "Ten"
+     ],
+     "answer": "Ten"
+    },
+    {
+     "q": "Who is allergic to shrimp?",
+     "options": [
+      "A child",
+      "The caller",
+      "The caller's mother"
+     ],
+     "answer": "The caller's mother"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r120",
+   "text": "Dear Anna, I'm so happy that you are going to visit us in January. If your flight is on time, I'll meet you at the airport in Hanoi. You don't have to book a hotel: you can sleep in my daughter's room. She is studying in Hue now. You should bring a warm jacket, because it might be cold. You mustn't bring a present. Well, maybe a small one! We are going to celebrate Tet together. I'll show you how to make sticky rice cakes, and my mother will give you lucky money, even though you are forty. As soon as you buy your ticket, send me the flight number. Love, Huong.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Where will Anna sleep?",
+     "options": [
+      "In Huong's daughter's room",
+      "In a hotel",
+      "At the airport"
+     ],
+     "answer": "In Huong's daughter's room"
+    },
+    {
+     "q": "Why should Anna bring a jacket?",
+     "options": [
+      "It always rains",
+      "The plane is cold",
+      "It might be cold"
+     ],
+     "answer": "It might be cold"
+    },
+    {
+     "q": "What should Anna send?",
+     "options": [
+      "Some money",
+      "Her flight number",
+      "A photo of her room"
+     ],
+     "answer": "Her flight number"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Nếu bạn gọi, tôi sẽ đến.",
+    "answers": [
+     "If you call, I will come.",
+     "If you call me, I will come.",
+     "I will come if you call.",
+     "I will come if you call me."
+    ]
+   },
+   {
+    "vi": "Giá có bao gồm bữa sáng không?",
+    "answers": [
+     "Is breakfast included?"
+    ]
+   },
+   {
+    "vi": "Cho tôi xuống ở đây.",
+    "answers": [
+     "Please drop me off here.",
+     "Drop me off here, please."
+    ]
+   },
+   {
+    "vi": "Chúng ta đổi giờ được không?",
+    "answers": [
+     "Can we change the time?",
+     "Could we change the time?"
+    ]
+   },
+   {
+    "vi": "Bạn phải đội mũ bảo hiểm.",
+    "answers": [
+     "You must wear a helmet."
+    ]
+   },
+   {
+    "vi": "Xin lỗi, tôi bị trễ.",
+    "answers": [
+     "Sorry, I am late.",
+     "I am sorry, I am late.",
+     "Sorry, I am running late."
+    ]
+   },
+   {
+    "audio_id": "e109-d05",
+    "answers": [
+     "Would you like indoor or outdoor seating?"
+    ]
+   },
+   {
+    "audio_id": "e104-d04",
+    "answers": [
+     "Is there a fee?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết kế hoạch một chuyến đi: đi đâu, đi bằng gì, ở đâu, làm gì, cần chuẩn bị gì.",
+   "size": "5–6 câu",
+   "words": 40
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phỏng vấn kiểm tra tháng 4: Xin gợi ý, Đi tham quan, Nhờ người lạ giúp, Nếu... thì: điều kiện loại 1, Khi nào xong thì: when, before, after, Mục tiêu và ước muốn, Tết và phong tục, Giới thiệu Việt Nam",
+  "role": "giám khảo thân thiện"
+ },
+ "pron": {
+  "title": "Âm 'll rút gọn",
+  "explain": "I'll, we'll, it'll: thêm một âm /l/ rất ngắn sau đại từ. Nghe kỹ để không nhầm I go với I'll go.",
+  "words": [
+   {
+    "id": "w20-01",
+    "en": "I'll",
+    "ipa": "aɪl"
+   },
+   {
+    "id": "w20-02",
+    "en": "we'll",
+    "ipa": "wiːl"
+   },
+   {
+    "id": "w20-03",
+    "en": "it'll",
+    "ipa": "ˈɪtəl"
+   },
+   {
+    "id": "w20-04",
+    "en": "you'll",
+    "ipa": "juːl"
+   },
+   {
+    "id": "w20-05",
+    "en": "they'll",
+    "ipa": "ðeɪl"
+   },
+   {
+    "id": "w20-06",
+    "en": "he'll",
+    "ipa": "hiːl"
+   }
+  ]
+ }
 }

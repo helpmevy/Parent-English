@@ -1,18 +1,28 @@
 const $=s=>document.querySelector(s), main=$('main'), audio=$('audio')
 const range=n=>Array.from({length:n},(_,i)=>i)
-const escapeHTML=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const escapeHTML=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 function today(){
  const t=new Date()
  return Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())/86400000
 }
 const emptyState=()=>({days:{},backup:today(),speed:1,size:16})
 let state=peRead()||emptyState()
-let lessons={},titles=[],day=1,tab=0,session=-1,index=0,chosen=[],left=-1,paired=[],reviews=[],timer,stamp=today()
-const tasks=['Từ và cụm từ','Mẫu câu và bài tập','Ôn tập','Nói với AI'], minutes=[15,15,10,speakingMinutes]
+let lessons={},titles=[],roadmap=null,total=360,day=1,tab=0,session=-1,index=0,chosen=[],left=-1,paired=[],reviews=[],shown=false,playRun=0,timer,stamp=today()
+// Part numbers are stored in progress, so they never change. `order` is only how they are shown:
+// A vocabulary (0), B grammar (1), C listen-read-write (4), D review (2), E speaking (3).
+const order=[0,1,4,2,3], letters='ABDEC', needed=order.length
+const tasks=['Từ vựng và phát âm','Ngữ pháp và mẫu câu','Ôn tập','Nói với AI','Nghe, đọc, viết']
+const taskArt=['📚','📝','🎯','🎙','🎧']
+// Days finished before the one-year plan keep the minutes they were studied with.
+// Listening, reading and writing take longer as the texts grow.
+function minutesFor(n,i){
+ const r=state.days[n]
+ if(r?.date&&!r.v)return [15,15,10,20,15][i]
+ return [12,13,8,speakingMinutesFor(n),n<=90?15:n<=180?18:n<=270?20:25][i]
+}
 
 const icon=i=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">${shapes[i]}</svg>`
-const art=ch=>illustrations[ch]?`<img class="art" src="art/${illustrations[ch]}.webp" alt="">`:escapeHTML(ch)
-const taskArt=['📚','📝','🎯','🎙']
+const art=ch=>ch?.[0]==='~'?drawing(ch):illustrations[ch]?`<img class="art" src="art/${illustrations[ch]}.webp" alt="">`:escapeHTML(ch)
 let ctx
 function tone(type='tap'){
  if(state.muted)return
@@ -54,7 +64,7 @@ const rec=n=>state.days[n]||{}, count=n=>Object.keys(rec(n).parts||{}).length
 const complete=()=>Object.values(state.days).filter(r=>r.date).map(r=>r.date).sort((a,b)=>a-b)
 function current(){
  const dates=complete()
- return Math.min(180,dates.length+(dates.at(-1)>=today()?0:1))
+ return Math.min(total,dates.length+(dates.at(-1)>=today()?0:1))
 }
 // Calendar activity is independent of lesson numbers and unlocks.
 function checkIn(studying=false){
@@ -129,7 +139,7 @@ function studyCalendar(selected=today()){
    ${t===now?'aria-current="date"':''} class="${t>now?'future':'status'+level(t)}">${t-first+1}${frozen.has(t)?'<span aria-hidden="true">❄</span>':''}</button>`).join('')
  const parts=[]
  for(const [number,r] of Object.entries(state.days)){
-   const codes=Object.entries(r.parts).filter(([,t])=>t===selected).map(([i])=>'ABCD'[i])
+   const codes=Object.entries(r.parts).filter(([,t])=>t===selected).map(([i])=>letters[i]).sort()
    if(codes.length)parts.push('Bài '+number+' · Đã xong phiên '+codes.join(', '))
  }
  return `<section class="calendar" aria-label="Lịch học">
@@ -159,7 +169,15 @@ function calendarLegend(){
  return '<div class="calendarLegend">'+dayLabels.map((s,i)=>`<small><i class="status${i}">${i===4?"❄":""}</i>${s}</small>`).join('')+'</div>'
 }
 function save(){
+ slim()
  try{peCloudSave(state)}catch{alert('Không lưu được. Hãy xuất bản sao ngay.')}
+}
+// The family server takes at most 262,144 characters, so old writing and long old notes go first.
+function slim(){
+ if(JSON.stringify(state).length<200000)return
+ const all=Object.values(state.days)
+ for(const r of all.slice(0,-30))delete r.text
+ for(const r of all.slice(0,-60))if(r.note?.length>120)r.note=r.note.slice(0,120)
 }
 window.peApplyState=next=>{
  state=next||emptyState()
@@ -168,19 +186,20 @@ window.peApplyState=next=>{
  if(titles.length){if(tab===0&&day!==current())start();else render()}
 }
 function toast(s){clearTimeout(timer);$('aside').textContent=s;timer=setTimeout(()=>$('aside').textContent='',3500)}
-const file=n=>'data/day-'+String(n).padStart(3,'0')+'.json'
+const file=n=>'data/day-'+String(n).padStart(3,'0')+'.json?v=360'
 async function load(n){
  if(lessons[n])return lessons[n]
  try{
  const res=await fetch(file(n))
  if(!res.ok)return
  const d=await res.json()
- if(d.day===n&&d.vocab?.length&&d.speaking){titles[n-1]=d.title;return lessons[n]=d}
+ if(d.day===n&&d.vocab?.length&&d.skills){titles[n-1]=d.title;return lessons[n]=d}
  }catch{}
 }
 async function start(){
  try{
- const roadmap=await fetch('data/roadmap.json?v=180').then(r=>r.json())
+ roadmap=await fetch('data/roadmap.json?v=360').then(r=>r.json())
+ total=roadmap.total
  titles=roadmap.days.map(x=>x.title)
  await load(current())
  go(0)
@@ -203,7 +222,7 @@ async function warm(first=day){
  const reg=await navigator.serviceWorker.ready
  const target=lessons[first]
  if(!target)return
- const queue=range(Math.min(3,181-first)).map(i=>first+i)
+ const queue=range(Math.min(3,total+1-first)).map(i=>first+i)
  // A restored backup can reference review cards that this device has never seen.
  for(let n=1;n<first;n++)if(needsReview(n,target,today()))queue.push(n)
  for(const n of queue){
@@ -212,14 +231,18 @@ async function warm(first=day){
  const d=await load(n)
  if(!d)continue
  if(known&&!await caches.match(new URL(file(n),location.href)))await fetch(file(n)).catch(()=>{})
- const items=n<first?d.vocab:[...d.vocab,...d.patterns]
- const ids=items.flatMap(x=>x.reply_en?[x.id,x.id+'-reply']:[x.id])
- const pictures=[d.hero,...d.vocab.map(v=>v.emoji)].map(ch=>illustrations[ch]).filter(Boolean)
- reg.active?.postMessage({ids,pictures})
+ const items=[...d.vocab,...d.patterns],pictures=[d.hero,...d.vocab.flatMap(v=>[v.emoji,...v.scene||[]])],extra=[]
+ if(n>=first){
+   items.push(...d.skills.listening.lines,...d.pron?.words||[])
+   extra.push(d.skills.reading.audio_id,...[...d.exercises,...d.skills.writing].map(x=>x.audio_id))
+   for(const q of d.exercises)if(q.type==='picture_choose')pictures.push(...q.options.flatMap(o=>o.split(' ')))
+ }
+ const ids=[...new Set([...items.flatMap(x=>x.reply_en?[x.id,x.id+'-reply']:[x.id]),...extra.filter(Boolean)])]
+ reg.active?.postMessage({ids,pictures:pictures.map(ch=>illustrations[ch]).filter(Boolean)})
  }
 }
 function render(){
- audio.pause();window.speechSynthesis?.cancel()
+ audio.pause();window.speechSynthesis?.cancel();playRun++
  document.documentElement.classList.toggle('dark',!!state.dark)
  document.documentElement.style.fontSize=state.size+'px'
  $('nav').innerHTML=['Hôm nay','Lộ trình','Thống kê','Cài đặt'].map((s,i)=>btn(icon(i)+s,'go('+i+')',tab===i?'active':'')).join('')
@@ -250,64 +273,133 @@ function listenQuote(){
  quoteButton=button
  play(quoteFor(lessons[day]).id,state.speed,()=>advanceQuote(button))
 }
+
+// ---------- scores: how much was right on the first try ----------
+const percent=([right,all])=>Math.round(100*right/all)
+function scoreOf(n){
+ const parts=Object.values(rec(n).score||{})
+ return parts.length?parts.reduce((a,p)=>[a[0]+p[0],a[1]+p[1]],[0,0]):null
+}
+function scoreNote(d){
+ const score=scoreOf(d.day)
+ if(!score)return ''
+ const value=percent(score)
+ let advice=value>=80?'Đi tiếp yên tâm.':value>=60?'Ổn. Xem lại những câu đã sai.':'Nên ôn lại trước khi đi tiếp.'
+ if(value<60&&d.type==='test'){
+   const weak=range(29).map(i=>d.day-29+i).filter(n=>scoreOf(n)).sort((a,b)=>percent(scoreOf(a))-percent(scoreOf(b))).slice(0,3)
+   if(weak.length)advice='Nên ôn lại ngày '+weak.join(', ')+'.'
+ }
+ return `<p class="score">Đúng ngay lần đầu: <b>${value}%</b> (${score[0]}/${score[1]}). ${advice}</p>`
+}
+function place(n){
+ if(!roadmap)return ''
+ const month=Math.ceil(n/30),stage=Math.floor((month-1)/3)
+ return `Chặng ${stage+1} · ${roadmap.stages[stage].title} · Tháng ${month}, tuần ${weekOf(n)}`
+}
+const weekOf=n=>Math.min(5,Math.floor((n-1)%30/6)+1)
+
 function home(){
- const d=lessons[day],k=count(day),dates=complete()
+ const d=lessons[day],r=rec(day),done=!!r.date,k=done?needed:count(day),dates=complete()
  if(!d)return `<div class="box center empty">${art('🚀')}<h2>Ngày ${day} · ${escapeHTML(titles[day-1])}</h2><p>Chưa tải được bài học. Kiểm tra mạng hoặc thử lại sau.</p>${btn('Tải lại','location.reload()')}${day>1?btn('Xem lại bài trước','go(1)','primary'):''}</div>`
- const next=range(4).find(i=>!rec(day).parts?.[i])
+ const next=order.find(i=>!r.parts?.[i])
  const phrase=quoteFor(d)
- const desc=[d.vocab.length+' thẻ từ vựng',d.patterns.length+' mẫu câu · '+d.exercises.length+' bài tập','Ôn lại các cụm từ','Thực hành hội thoại']
- const goal=d.type==='test'?'Luyện nói và kiểm tra tổng hợp trong 20 phút để đánh giá tiến bộ.':d.goal.replace(/^Cuối ngày bạn có thể: */i,'')
- const done=k===4
+ const words=d.set?'từ có hình: '+d.set.toLowerCase():d.type==='test'?'từ của cả tháng':'từ có hình · phát âm'
+ const desc=[d.vocab.length+' '+words,d.patterns.length+' mẫu câu · '+d.exercises.length+' bài tập','Ôn lại từ và câu cũ','Luyện nói theo tình huống','Hội thoại, bài đọc, '+(d.skills.free?'tự viết':d.skills.writing.length+' câu viết')]
+ const goal=d.type==='test'?'Kiểm tra từ, ngữ pháp, nghe, đọc, viết và nói của cả tháng.':d.goal.replace(/^Cuối ngày bạn có thể: */i,'')
+ const status=i=>r.parts?.[i]?icon(14)+' Xong':minutesFor(day,i)+' phút'
  return `<div class="dashboard"><section>
  <section class="hero"><div class="heroArt"></div>
- <div class="heroText"><div class="eyebrow"><span class="badge">NGÀY ${String(day).padStart(2,'0')} / 180</span><span class="level">${d.level}</span></div>
+ <div class="heroText"><div class="eyebrow"><span class="badge">NGÀY ${String(day).padStart(2,'0')} / ${total}</span><span class="level">${d.level}</span></div>
  <h1>${d.title}</h1><p>${goal.charAt(0).toUpperCase()+goal.slice(1)}</p>
  ${btn((done?'Xem lộ trình':k||rec(day).steps?.[next]?'Học tiếp':'Bắt đầu học')+icon(10),done?'go(1)':'openPart('+next+')','primary')}</div></section>
- <div class="row heading"><h2>${day===current()?'Phiên học hôm nay':'Các phiên học'}</h2><span>${icon(11)} 60 phút</span></div>
- <div class="tasks">${tasks.map((t,i)=>btn(`<i>${art(taskArt[i])}</i><span class="taskInfo"><small>PHIÊN ${'ABCD'[i]}</small><strong>${t}</strong><small>${desc[i]}</small></span><span class="duration">${rec(day).parts?.[i]?icon(14)+' Xong':minutes[i]+' phút'}</span><span class="open">${icon(12)}</span>`,'openPart('+i+')','task t'+i+(rec(day).parts?.[i]?' done':''))).join('')}</div>
+ <div class="row heading"><h2>${day===current()?'Phiên học hôm nay':'Các phiên học'}</h2><span>${icon(11)} ${order.reduce((s,i)=>s+minutesFor(day,i),0)} phút</span></div>
+ <div class="tasks">${order.map(i=>btn(`<i>${art(taskArt[i])}</i><span class="taskInfo"><small>PHIÊN ${letters[i]}</small><strong>${tasks[i]}</strong><small>${desc[i]}</small></span><span class="duration">${status(i)}</span><span class="open">${icon(12)}</span>`,'openPart('+i+')','task t'+i+(r.parts?.[i]?' done':''))).join('')}</div>
  </section>
  <section class="side"><div class="box tracking">
  <div class="row"><h2>Tiến độ ${day===current()?'hôm nay':'ngày '+day}</h2>${btn(icon(2),'go(2)','flat report')}</div>
- <div class="radial-progress" role="progressbar" aria-label="Hoàn thành" aria-valuenow="${k*25}" style="--value:${25*k}"><strong>${25*k}%</strong><small>${k} / 4 phiên</small></div>
+ <div class="radial-progress" role="progressbar" aria-label="Hoàn thành" aria-valuenow="${k*20}" style="--value:${20*k}"><strong>${20*k}%</strong><small>${done?'Hoàn thành':k+' / '+needed+' phiên'}</small></div>
+ ${scoreNote(d)}
  ${studyCalendar()}
- <div class="journey"><div class="row"><strong>Lộ trình 180 ngày</strong><small>${dates.length}/180</small></div><progress value="${dates.length}" max="180"></progress>
- ${done?`<small>${day===180?'Bạn đã về đích!':day===current()?'Hoàn thành! Bài mới mở vào ngày mai.':'Đang xem bài đã học.'}</small>`:''}</div></div>
+ <div class="journey"><div class="row"><strong>Lộ trình 1 năm</strong><small>${dates.length}/${total}</small></div><progress value="${dates.length}" max="${total}"></progress>
+ <small>${place(day)}</small>
+ ${done?`<small>${day===total?'Bạn đã về đích!':day===current()?'Hoàn thành! Bài mới mở vào ngày mai.':'Đang xem bài đã học.'}</small>`:''}</div></div>
  <div class="quote box"><label>${icon(19)} CÂU NÓI TRONG NGÀY</label><h2>${phrase.en}</h2><p>${phrase.vi}</p>
  <button class="player" onclick="listenQuote()" aria-label="Nghe câu mẫu"><span>${icon(8)}</span><div>${range(42).map(i=>`<i style="height:${Math.round(6+Math.abs(Math.sin(i*9)*Math.cos(i/5))*26)}px;animation-delay:-${i*43}ms"></i>`).join('')}</div></button></div>
  ${today()-state.backup>=7?btn('Đến lúc sao lưu tiến độ','go(3)'):''}</section></div>`
 }
 
+// ---------- the year at a glance: 4 stages, 12 months, 5 weeks each ----------
 function map(){
- return '<h1>Lộ trình 180 ngày</h1><p>Hoàn thành 4 phiên để mở bài tiếp theo vào ngày mai.</p>'+['Nền tảng giao tiếp','Sinh hoạt hằng ngày','Kể chuyện','Ra ngoài xã hội và kế hoạch','Diễn đạt ý kiến và trải nghiệm','Phản xạ và tình huống thật'].map((t,i)=>`<details ${Math.ceil(current()/30)===i+1?'open':''}><summary>Tháng ${i+1} · ${t}</summary><div class="grid">${range(30).map(j=>tile(i*30+j+1)).join('')}</div></details>`).join('')
-}
-function tile(n){
- const locked=n>current()
- return `<button id="n${n}" class="${n===current()?'active':count(n)===4?'done':''}" ${locked?'disabled':''} onclick="visit(${n})">${count(n)===4?icon(14):locked?icon(15):art(lessons[n]?.hero||'📖')} Ngày ${n}<small>${escapeHTML(titles[n-1])}</small></button>`
+ if(!roadmap)return ''
+ const now=current(),month=Math.ceil(now/30),done=complete().length
+ const kind=n=>rec(n).date?'done':n===now?'active':n>now?'locked':''
+ const label=n=>`aria-label="Ngày ${n}: ${escapeHTML(titles[n-1])}${n>now?', chưa mở':''}" title="${escapeHTML(titles[n-1])}"`
+ const mark={review:'🔁',test:'🎯',learn:''}
+ const chip=n=>`<button class="${kind(n)}" ${label(n)} onclick="visit(${n})"><b>${n}</b><span>${rec(n).date?'✓':art(mark[roadmap.days[n-1].type])}</span></button>`
+ const row=n=>`<button class="${kind(n)}" ${label(n)} onclick="visit(${n})">${art(roadmap.days[n-1].hero)}<span><small>Ngày ${n}</small><br>${escapeHTML(titles[n-1])}</span>${rec(n).date?icon(14):n>now?icon(15):icon(12)}</button>`
+ const week=(m,w)=>{
+   const first=(m-1)*30+(w-1)*6+1,days=range(6).map(i=>first+i),here=now>=first&&now<first+6
+   return `<div class="week"><div class="weekHead"><b>Tuần ${w}</b><span>${escapeHTML(roadmap.weeks[(m-1)*5+w-1])}</span></div>
+   ${here?`<div class="dayRows">${days.map(row).join('')}</div>`:`<div class="chips">${days.map(chip).join('')}</div>`}</div>`
+ }
+ const monthBlock=m=>{
+   const info=roadmap.months[m-1],finished=range(30).filter(i=>rec((m-1)*30+i+1).date).length
+   return `<details class="month" ${m===month?'open':''}><summary><strong>Tháng ${m} · ${info.title}</strong><small>${finished}/30 · ${info.level}</small></summary>${range(5).map(i=>week(m,i+1)).join('')}</details>`
+ }
+ return `<h1>Lộ trình 1 năm</h1>
+ <div class="box mapTop"><div class="row"><strong>Đã xong ${done}/${total} ngày</strong><small>Tháng ${month}, tuần ${weekOf(now)}</small></div><progress value="${done}" max="${total}"></progress>
+ <p>Đích đến: B1+ sau 12 tháng. Học xong đủ ${needed} phiên thì hôm sau mở bài mới.</p>
+ ${btn('Vào bài đang học: ngày '+now+' '+icon(10),'visit('+now+')','primary wide')}</div>`+
+ roadmap.stages.map((s,i)=>`<section class="phase"><div class="row"><h2>Chặng ${i+1} · ${s.title}</h2><span class="level">${s.level}</span></div><p>${s.goal}</p>${s.months.map(monthBlock).join('')}</section>`).join('')
 }
 
-async function visit(n){if(n<=current()&&await load(n))go(0,n);else toast('Chưa tải được bài')}
+async function visit(n){
+ if(n>current())return toast('Ngày '+n+': '+titles[n-1]+'. Mở khi bạn học xong ngày '+(n-1)+'.')
+ if(await load(n))go(0,n);else toast('Chưa tải được bài')
+}
 
 function edit(){return state.days[day]??={parts:{},steps:{}}}
+// Every later review of a day starts further down its list, so all its words come back.
+const turn=(list,k)=>[...list.slice(k%list.length),...list.slice(0,k%list.length)]
+// Take a few words from each day in turn so a long review stays short.
+function spread(groups,limit){
+ const picked=new Map()
+ for(let k=0;picked.size<limit&&groups.some(g=>k<g.length);k++)
+   for(const g of groups)if(k<g.length&&picked.size<limit)picked.set(g[k].id,g[k])
+ return [...picked.values()]
+}
+function lastStep(i){
+ const d=lessons[day]
+ return [d.vocab.length-1+(d.pron?1:0),d.exercises.length,reviews.length-1,0,d.skills.writing.length+(d.skills.free?2:1)][i]
+}
 async function openPart(i){
  const d=lessons[day]
  if(i===2){
- const all=new Map(),sources=[]
+ const groups=[],sources=[],sentences=[]
  for(let n=1;n<day;n++){
  if(!needsReview(n,d,today()))continue
  sources.push(n)
  const prior=await load(n)
  if(!prior)return toast('Cần tải lại bài ngày '+n+' để ôn tập')
- for(const v of prior.vocab)all.set(v.id,v)
+ const age=today()-(rec(n).parts?.[0]||today()),round=[3,7,14,30].filter(gap=>gap<=age).length
+ groups.push(turn(prior.vocab,round*5))
+ }
+ // Sentences from yesterday and a week ago are recalled from Vietnamese.
+ for(const n of [day-1,day-7]){
+ if(n<1||!count(n))continue
+ const prior=await load(n)
+ if(prior)for(const p of prior.patterns.slice(0,4))sentences.push({...p,sentence:true})
  }
  edit().queue=sources;save()
- reviews=all.size?[...all.values()]:d.vocab
+ const words=spread(groups,30)
+ reviews=[...(words.length?words:d.vocab),...sentences]
  }
  checkIn(true)
  session=i;index=rec(day).steps?.[i]||0
- if((i===2&&index>=reviews.length)||(i===0&&index>=d.vocab.length)||(i===1&&index>d.exercises.length))index=0
+ if(index>lastStep(i))index=0
  resetQuestion();render();scrollTo(0,0)
 }
-function resetQuestion(){chosen=[];paired=[];left=-1}
+function resetQuestion(){chosen=[];paired=[];left=-1;shown=false}
 let swipe
 main.addEventListener('touchstart',e=>{
  swipe=e.target.closest('.card')&&!e.target.closest('button')?e.touches[0]:null
@@ -317,8 +409,7 @@ main.addEventListener('touchend',e=>{
  const dx=e.changedTouches[0].clientX-swipe.clientX,dy=e.changedTouches[0].clientY-swipe.clientY
  swipe=null
  if(Math.abs(dx)<60||Math.abs(dy)>Math.abs(dx)/2)return
- const list=session===0?lessons[day].vocab:reviews
- if(dx<0?index+1<list.length:index>0){tone();step(dx<0?1:-1)}
+ if(dx<0?index<lastStep(session):index>0){tone();step(dx<0?1:-1)}
 },{passive:true})
 function step(delta){
  index=Math.max(0,index+delta)
@@ -327,10 +418,11 @@ function step(delta){
 function finish(){
  checkIn(true)
  const r=edit(),fresh=!r.parts[session]
- if(session===2){for(const n of r.queue)if(Number.isInteger(n)&&n>0&&n<day)rec(n).reviewed=today();delete r.queue}
- if(session===0)r.words=lessons[day].vocab.map(v=>v.id)
- r.parts[session]??=today();r.steps[session]=0
- const win=fresh&&count(day)===4
+ if(session===2){for(const n of r.queue||[])if(Number.isInteger(n)&&n>0&&n<day)rec(n).reviewed=today();delete r.queue}
+ if(session===1||session===4)scorePart(r)
+ r.parts[session]??=today();delete r.steps[session]
+ if(!r.date)r.v=2
+ const win=fresh&&!r.date&&count(day)>=needed
  if(win)r.date=today()
  save();go(0,day)
  tone(win?'finish':'right');if(win){
@@ -342,109 +434,340 @@ function finish(){
  }
  }
 }
+// Remember the first try at each question; it becomes the day's score when the part is finished.
+function mark(key,ok){
+ const r=edit(),tries=((r.tries??={})[session]??={})
+ if(tries[key]===undefined){tries[key]=ok?1:0;save()}
+}
+function scorePart(r){
+ const values=Object.values(r.tries?.[session]||{})
+ if(!values.length)return
+ ;(r.score??={})[session===1?'b':'c']??=[values.filter(Boolean).length,values.length]
+ delete r.tries[session]
+ if(!Object.keys(r.tries).length)delete r.tries
+}
+
 audio.onplaying=()=>document.body.classList.add('playing')
 audio.onpause=audio.onended=audio.onerror=()=>document.body.classList.remove('playing')
 function play(id,rate=state.speed,done=null){
  audio.onended=()=>{document.body.classList.remove('playing');done?.()}
- const d=lessons[day],v=[...d.vocab,...d.patterns,...reviews].find(x=>x.id===id.replace(/-reply$/,''))
- const phrase=id.endsWith('-reply')?v?.reply_en:v?.en||d.exercises.find(x=>x.audio_id===id)?.answer
  window.speechSynthesis?.cancel()
  audio.src='audio/'+id+'.mp3';audio.playbackRate=rate
  audio.play().catch(err=>{
  if(err.name==='AbortError')return
- if(!window.speechSynthesis||!phrase)return toast('Không có giọng đọc. Hãy kết nối mạng và thử lại.')
+ const text=spoken(id)
+ if(!window.speechSynthesis||!text)return toast('Không có giọng đọc. Hãy kết nối mạng và thử lại.')
  toast('Đang dùng giọng của trình duyệt')
- const u=new SpeechSynthesisUtterance(phrase);u.lang='en-US';u.rate=rate;u.onend=done; speechSynthesis.speak(u)
+ speak(text,rate,done)
+ })
+}
+// What an audio file says, for the phone's own voice when the file cannot be loaded.
+function spoken(id){
+ const d=lessons[day],s=d.skills
+ if(id===s.reading.audio_id)return s.reading.text
+ const v=[...d.vocab,...d.patterns,...reviews,...s.listening.lines,...d.pron?.words||[]].find(x=>x.id===id.replace(/-reply$/,''))
+ if(v)return id.endsWith('-reply')?v.reply_en:v.en
+ const q=[...d.exercises,...s.writing].find(x=>x.audio_id===id)
+ return q?.say||q?.answers?.[0]
+}
+// One utterance per sentence: some phones stop long ones halfway.
+function speak(text,rate,done){
+ const parts=text.match(/(?:Mr\.|Mrs\.|Ms\.|Dr\.|[^.!?\n])+[.!?]*["”]?\s*/g)||[text]
+ parts.forEach((part,i)=>{
+ const u=new SpeechSynthesisUtterance(part.trim());u.lang='en-US';u.rate=rate
+ if(i===parts.length-1)u.onend=done
+ speechSynthesis.speak(u)
  })
 }
 const listen=(id,title='Nghe',rate='state.speed')=>btn(icon(8)+title,`play('${id}',${rate})`, 'active listen').replace('<button ', '<button aria-label="'+(title||'Nghe câu mẫu')+'" ')
-function study(){
- const d=lessons[day]
- let body=''
- if(session===0||session===2){
- const list=session===0?d.vocab:reviews,v=list[index]
- body=`<progress value="${index+1}" max="${list.length}"></progress><div class="box card"><div class="emoji">${art(v.emoji)}</div>
- <h1>${v.en}</h1>${v.pron_vi?'<p>/ '+escapeHTML(v.pron_vi)+' /</p>':''}
- <h2 id="meaning" ${session===2?'hidden':''}>${v.vi}</h2>
- ${session===2?btn('Xem nghĩa',"document.getElementById('meaning').hidden=false;this.remove()"):''}
- <div class="center wrap">${listen(v.id,'Chậm',.75)}${listen(v.id,'Thường',1)}</div>
- ${listen(v.id,'Nghe và đọc theo')}</div>
- <div class="row">${index?btn(icon(13),'step(-1)').replace('<button','<button aria-label="Thẻ trước"'):'<span></span>'}${index+1} / ${list.length}${index+1===list.length?btn('Hoàn thành ✓','finish()','primary'):btn('Thẻ tiếp →','step(1)','primary')}</div>`
- }else if(session===1){
- const g=d.grammar_tip
 
- body=index?question(d.exercises[index-1]):d.patterns.map((v,i)=>`<div class="box dialogue">
+// ---------- A and D: cards ----------
+const tints=['sky','mint','peach','lilac','butter','rose']
+// A picture is one emoji or drawing, sometimes with a small second one that completes the scene.
+function scene(name){
+ const [first,...rest]=name.split(' ')
+ return art(first)+rest.map(x=>'<span class="extra">'+art(x)+'</span>').join('')
+}
+function picture(v){
+ const tint=tints[[...v.en].reduce((a,c)=>a+c.charCodeAt(0),0)%tints.length]
+ return `<div class="picture ${tint}"><div class="pictureArt">${scene([v.emoji,...v.scene||[]].join(' '))}</div></div>`
+}
+function wordCard(v,hidden=false){
+ return `<div class="box card">${picture(v)}<h1>${v.en}</h1>${v.ipa?'<p class="ipa">/'+escapeHTML(v.ipa)+'/</p>':''}
+ <h2 id="secret" ${hidden?'hidden':''}>${v.vi}</h2>
+ ${hidden?btn('Xem nghĩa','reveal(this)'):''}
+ <div class="center wrap">${listen(v.id,'Chậm',.75)}${listen(v.id,'Thường',1)}</div>
+ ${listen(v.id,'Nghe và đọc theo')}</div>`
+}
+function sentenceCard(v){
+ return `<div class="box card sentence"><label>NÓI CÂU NÀY BẰNG TIẾNG ANH</label><h2>${v.vi}</h2>
+ <div id="secret" hidden><h1>${v.en}</h1><div class="center wrap">${listen(v.id,'Chậm',.75)}${listen(v.id,'Thường',1)}</div></div>
+ ${btn('Tôi đã nói, xem đáp án','reveal(this)','primary')}</div>`
+}
+function reveal(button){$('#secret').hidden=false;button.remove()}
+function pronCard(p){
+ return `<div class="box pron"><label>PHÁT ÂM TUẦN NÀY</label><h2>${p.title}</h2><p>${p.explain}</p>
+ ${p.words.map(w=>`<div class="line"><div><strong>${w.en}</strong>${w.ipa?'<small>/'+escapeHTML(w.ipa)+'/</small>':''}</div>${listen(w.id,'')}</div>`).join('')}
+ <p><small>Nghe từng mục rồi đọc to theo. Nhớ đọc rõ âm cuối.</small></p></div>`
+}
+function pager(length){
+ return `<div class="row">${index?btn(icon(13),'step(-1)').replace('<button','<button aria-label="Thẻ trước"'):'<span></span>'}${index+1} / ${length}${index+1===length?btn('Hoàn thành ✓','finish()','primary'):btn('Thẻ tiếp →','step(1)','primary')}</div>`
+}
+function vocabulary(d){
+ const length=lastStep(0)+1
+ return `<progress value="${index+1}" max="${length}"></progress>${index<d.vocab.length?wordCard(d.vocab[index]):pronCard(d.pron)}${pager(length)}`
+}
+function review(){
+ const v=reviews[index]
+ return `<progress value="${index+1}" max="${reviews.length}"></progress>${v.sentence?sentenceCard(v):wordCard(v,true)}${pager(reviews.length)}`
+}
+
+// ---------- B: patterns, grammar, exercises ----------
+function grammar(d){
+ const g=d.grammar_tip
+ return index?question(d.exercises[index-1]):d.patterns.map((v,i)=>`<div class="box dialogue">
  <label>MẪU CÂU ${i+1}</label>
  <div class="speech"><div><h2>${v.en}</h2><p>${v.vi}</p></div>${listen(v.id,'')}</div>
  ${v.reply_en?`<div class="speech reply"><div><small>Gợi ý trả lời</small>${v.reply_en}</div>${listen(v.id+'-reply','')}</div>`:''}
  </div>`).join('')+`<div class="box grammar"><label>${art('💡')} GHI NHỚ</label><h2>${g.title}</h2><p>${g.explain_vi}</p>${g.examples.join('<br>')}</div>${btn('Làm bài tập '+icon(10),'step(1)','primary wide')}`
+}
 
- }else{
-
- const talk=speakingSession(d)
- body=`<div class="box talk"><label>${art('💬')} TÌNH HUỐNG</label><h2>${escapeHTML(talk.scenario)}</h2>
- <section class="agenda"><strong>6 phần · ${speakingMinutes} phút</strong>
- ${speakingPlan.map(([title,t])=>`<div class="row"><span>${title}</span><b>${t} phút</b></div>`).join("")}</section>
- <h3>1. Sao chép hướng dẫn</h3>
- <details><summary>Xem prompt ngày ${day}</summary><textarea id="prompt" rows="7" readonly>${escapeHTML(talk.prompt)}</textarea></details>
- ${btn(icon(23)+' Sao chép prompt','copyPrompt()','primary wide')}
- <h3>2. Chọn AI để luyện nói</h3>
- <p>Dán prompt vào cuộc trò chuyện, bật chế độ giọng nói và luyện tập trong ${speakingMinutes} phút. Nếu AI hỏi khi bạn chưa tập đủ, hãy nói “Tiếp tục và đổi vai nhé”.</p>
- <div class="wrap">${['ChatGPT','Claude','Gemini'].map((x,i)=>`<a target="_blank" rel="noopener" href="https://${['chatgpt.com','claude.ai','gemini.google.com'][i]}">${x} ${icon(35)}</a>`).join('')}</div></div>
- <div class="box"><h3>3. Tự đánh giá</h3><small>Chọn số sao hoặc ghi chú nếu bạn muốn.</small>
+// ---------- E: speaking with an AI app ----------
+const platform=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)?'ios':/Android/i.test(navigator.userAgent)?'android':'web'
+// [name, iPhone app scheme, web address, Android package]
+const assistants=[['ChatGPT','chatgpt://','chatgpt.com/','com.openai.chatgpt'],['Claude','claude://','claude.ai/new','com.anthropic.claude'],['Gemini','googlegemini://','gemini.google.com/app','com.google.android.apps.bard']]
+function appLink([,scheme,path,pack]){
+ if(platform==='ios')return scheme
+ // Android opens the installed app, or the web page when it is missing.
+ if(platform==='android')return 'intent://'+path+'#Intent;scheme=https;package='+pack+';S.browser_fallback_url='+encodeURIComponent('https://'+path)+';end'
+ return 'https://'+path
+}
+function recentNotes(){
+ const notes=[]
+ for(let n=day;n>0&&notes.length<3;n--){const note=rec(n).note?.trim();if(note)notes.push('Ngày '+n+': '+note.slice(0,300))}
+ return notes
+}
+function speaking(d){
+ const past=(d.review_from?.length?d.review_from:[day-1,day-7]).filter(n=>n>0&&n<day).map(n=>titles[n-1])
+ const talk=speakingSession(d,recentNotes(),past,rec(day).text?.trim())
+ return `<div class="box talk"><label>${art('💬')} TÌNH HUỐNG</label><h2>${escapeHTML(talk.scenario)}</h2>
+ <section class="agenda"><strong>${talk.plan.length} phần · ${talk.minutes} phút</strong>
+ ${talk.plan.map(([title,t])=>`<div class="row"><span>${title}</span><b>${t} phút</b></div>`).join('')}</section>
+ <h3>1. Mở ứng dụng AI để luyện nói</h3>
+ <p>Bấm một nút: bài tự chép prompt rồi mở ứng dụng. Trong ô chat, giữ ngón tay, chọn <b>Dán</b>, gửi đi rồi bật chế độ nói.</p>
+ <div class="apps">${assistants.map(a=>`<a class="${a[0]}" href="${appLink(a)}" ${platform==='web'?'target="_blank" rel="noopener"':''} onclick="copyPrompt()">${a[0]} ${icon(35)}</a>`).join('')}</div>
+ ${platform==='web'?'':`<p class="fallback"><small>Chưa cài ứng dụng? Mở bản web: ${assistants.map(a=>`<a href="https://${a[2]}" target="_blank" rel="noopener" onclick="copyPrompt()">${a[0]}</a>`).join(' · ')}</small></p>`}
+ <details><summary>Xem prompt ngày ${day}</summary><textarea id="prompt" rows="9" readonly>${escapeHTML(talk.prompt)}</textarea></details>
+ ${btn(icon(23)+' Chỉ sao chép prompt','copyPrompt()','wide')}
+ <p><small>Nếu AI dừng khi bạn chưa tập đủ, hãy nói “Tiếp tục và đổi vai nhé”.</small></p></div>
+ <div class="box"><h3>2. Tự đánh giá</h3><small>Chọn số sao. Dán đoạn GHI CHÚ của AI vào ô dưới để buổi sau được luyện lại đúng lỗi đó.</small>
  <div class="wrap stars">${range(5).map(i=>`<button class="flat" aria-label="${i+1} sao" onclick="rateTalk(${i+1})">${i<(rec(day).stars||0)?art('⭐'):icon(32)}</button>`).join('')}</div>
- <textarea placeholder="Điều mình hay sai hôm nay" oninput="edit().note=this.value;save()">${escapeHTML(rec(day).note)}</textarea>
+ <textarea maxlength="500" placeholder="Điều mình hay sai hôm nay" oninput="edit().note=this.value;save()">${escapeHTML(rec(day).note)}</textarea>
  ${btn(icon(26)+' Tôi đã nói xong','finish()','primary wide')}</div>`
+}
 
+// ---------- C: listen, read, write ----------
+let solved=''
+const locked=kind=>solved.includes(' '+day+kind)?'':'disabled'
+function quiz(questions,kind){
+ return questions.map((q,i)=>`<div class="quiz"><p><b>${i+1}. ${escapeHTML(q.q)}</b></p><div class="choices">${q.options.map((o,j)=>btn(escapeHTML(o),`choose(this,'${kind}',${i},${j})`)).join('')}</div></div>`).join('')
+}
+function choose(button,kind,i,j){
+ const q=lessons[day].skills[kind].questions[i],ok=q.options[j]===q.answer
+ mark(kind[0]+i,ok)
+ if(!ok){tone('wrong');button.classList.add('incorrect');return toast('Chưa đúng. Thử lại nhé!')}
+ tone('right');toast('')
+ const group=button.parentElement
+ button.classList.add('right');group.dataset.solved='1'
+ group.querySelectorAll('button').forEach(b=>b.disabled=true)
+ if(!document.querySelector('.quiz .choices:not([data-solved])')){solved+=' '+day+kind;$('#next').disabled=false}
+}
+function listening(s){
+ return `<div class="box"><label>BƯỚC 1 · NGHE</label><h2>Nghe trước, chưa xem chữ</h2><p>Nghe cả đoạn hai lần rồi trả lời.</p>
+ <div class="wrap">${btn(icon(16)+' Nghe cả đoạn','playLines(state.speed)','primary')}${btn('Nghe chậm','playLines(.75)')}</div>
+ ${quiz(s.questions,'listening')}
+ <details class="script"><summary>Xem lời thoại</summary>${s.lines.map(l=>`<div class="line" id="${l.id}"><b>${l.who}</b><div>${escapeHTML(l.en)}${l.vi?'<small>'+escapeHTML(l.vi)+'</small>':''}</div>${listen(l.id,'')}</div>`).join('')}</details></div>
+ <button id="next" class="primary wide" onclick="step(1)" ${locked('listening')}>Tiếp: Đọc →</button>`
+}
+function playLines(rate){
+ const lines=lessons[day].skills.listening.lines,run=++playRun
+ let i=0
+ const next=()=>{
+ if(run!==playRun)return
+ document.querySelectorAll('.line.speaking').forEach(x=>x.classList.remove('speaking'))
+ const line=lines[i++]
+ if(!line)return
+ document.getElementById(line.id)?.classList.add('speaking')
+ play(line.id,rate,()=>setTimeout(next,400))
  }
- return `<section class="study"><div class="row studyTop">${btn(icon(13)+'Ngày '+day,'go(0,day)','flat')}<small>${minutes[session]} phút</small></div><h1 class="sessionTitle">${art(taskArt[session])}${tasks[session]}</h1>${body}</section>`
+ next()
+}
+function reading(s){
+ return `<div class="box"><label>BƯỚC 2 · ĐỌC</label><p>${day>180?'Thử nghe cả bài một lần trước, rồi mới đọc chữ.':'Nghe và dò theo chữ, rồi tự đọc to lại.'}</p>
+ <div class="wrap">${listen(s.audio_id,'Nghe cả bài')}${listen(s.audio_id,'Nghe chậm',.75)}</div><div class="reading">${s.text.split(/\n+/).map(p=>'<p>'+escapeHTML(p)+'</p>').join('')}</div>
+ ${s.vi?`<details class="script"><summary>Xem bản dịch</summary><p>${escapeHTML(s.vi)}</p></details>`:''}
+ ${quiz(s.questions,'reading')}</div>
+ <button id="next" class="primary wide" onclick="step(1)" ${locked('reading')}>Tiếp: Viết →</button>
+ ${btn(icon(13)+'Về phần nghe','step(-1)','flat')}`
+}
+function writing(item){
+ const all=lessons[day].skills.writing.length
+ return `<div class="box write"><label>BƯỚC 3 · VIẾT ${index-1} / ${all}</label>
+ ${item.vi?`<h2>${escapeHTML(item.vi)}</h2><p>Viết câu này bằng tiếng Anh.</p>`:`<h2>Nghe rồi viết lại</h2><div class="wrap">${listen(item.audio_id,'Nghe',1)}${listen(item.audio_id,'Chậm',.75)}</div>`}
+ ${typingBox()}<div id="result"></div></div>
+ ${btn(icon(13)+'Câu trước','step(-1)','flat')}`
+}
+function skills(d){
+ const s=d.skills
+ return `<progress value="${index+1}" max="${lastStep(4)+1}"></progress>${index===0?listening(s.listening):index===1?reading(s.reading):index<s.writing.length+2?writing(s.writing[index-2]):ownWriting(d)}`
+}
+// The learner's own sentences. Nobody marks them here: the AI teacher corrects them in the speaking part.
+function ownWriting(d){
+ const free=d.skills.free,text=rec(day).text||''
+ return `<div class="box write"><label>BƯỚC 4 · TỰ VIẾT</label><h2>${escapeHTML(free.vi)}</h2><p>Viết khoảng ${free.size}. Sai cũng không sao, AI sẽ sửa bài này cho bạn ở phần Nói.</p>
+ ${free.models?`<div class="hint">Mẫu: ${free.models.map(s=>'<b>'+escapeHTML(s)+'</b>').join(' ')}</div>`:''}
+ <textarea id="own" rows="${Math.min(12,3+Math.round(free.words/9))}" maxlength="900" lang="en" placeholder="Viết bằng tiếng Anh" autocapitalize="sentences" autocorrect="off" spellcheck="true" oninput="edit().text=this.value;save();ownCheck()">${escapeHTML(text)}</textarea>
+ <div id="ownNote">${ownNote(d,text)}</div></div>
+ <button id="next" class="primary wide" onclick="finish()" ${enough(d,text)?'':'disabled'}>Hoàn thành ✓</button>
+ ${btn(icon(13)+'Câu trước','step(-1)','flat')}`
+}
+const wordCount=text=>(text.match(/[a-z0-9]+(?:['’.:-][a-z0-9]+)*/gi)||[]).length
+const enough=(d,text)=>wordCount(text)>=d.skills.free.words/2
+function ownNote(d,text){
+ const plain=s=>' '+s.toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9']+/g,' ').trim(),mine=plain(text)
+ const chips=d.type==='test'?'':`<p>Thử dùng từ hôm nay:</p><div class="wrap todayWords">${d.vocab.map(v=>{const used=mine.includes(plain(v.en));return `<span class="${used?'done':''}">${used?'✓ ':''}${escapeHTML(v.en)}</span>`}).join('')}</div>`
+ return `<p><b>${wordCount(text)}</b> / ${d.skills.free.words} từ</p>${chips}`
+}
+function ownCheck(){
+ const d=lessons[day],text=$('#own').value
+ $('#ownNote').innerHTML=ownNote(d,text);$('#next').disabled=!enough(d,text)
+}
+
+// ---------- typed answers ----------
+function typingBox(){
+ return `<textarea id="typed" rows="2" placeholder="Gõ câu tiếng Anh" autocapitalize="sentences" autocorrect="off" autocomplete="off" spellcheck="false" onkeydown="if(event.key==='Enter'){event.preventDefault();checkTyped()}"></textarea>
+ <div class="wrap" id="typing">${btn('Kiểm tra','checkTyped()','primary')}${btn('Gợi ý','hint()')}${btn('Xem đáp án','showAnswer()')}</div>`
+}
+const expected=()=>session===4?lessons[day].skills.writing[index-2].answers:[lessons[day].exercises[index-1].answer]
+const questionKey=()=>session===4?'w'+(index-2):String(index)
+const spelling={neighbour:'neighbor',neighbours:'neighbors',neighbourhood:'neighborhood',colour:'color',colours:'colors',favourite:'favorite',favour:'favor',centre:'center',theatre:'theater',metre:'meter',metres:'meters',programme:'program',programmes:'programs',practise:'practice',travelling:'traveling',cancelled:'canceled',organise:'organize',apologise:'apologize',realise:'realize',ok:'okay',mum:'mom',mummy:'mommy',grey:'gray',litre:'liter',litres:'liters',kilometre:'kilometer',kilometres:'kilometers',traveller:'traveler',travellers:'travelers',travelled:'traveled',cancelling:'canceling',levelled:'leveled',labelled:'labeled',jewellery:'jewelry',cheque:'check',behaviour:'behavior',flavour:'flavor',harbour:'harbor',honour:'honor',humour:'humor',labour:'labor',rumour:'rumor',favours:'favors',favourites:'favorites',neighbourhoods:'neighborhoods',colourful:'colorful',organised:'organized',organising:'organizing',apologised:'apologized',realised:'realized',recognise:'recognize',recognised:'recognized',analyse:'analyze',licence:'license',defence:'defense',pyjamas:'pajamas',yoghurt:'yogurt',maths:'math',learnt:'learned',burnt:'burned',dreamt:'dreamed',spelt:'spelled',tyre:'tire',tyres:'tires',zero:'0',one:'1',two:'2',three:'3',four:'4',five:'5',six:'6',seven:'7',eight:'8',nine:'9',ten:'10',eleven:'11',twelve:'12',thirteen:'13',fourteen:'14',fifteen:'15',sixteen:'16',seventeen:'17',eighteen:'18',nineteen:'19',twenty:'20',thirty:'30',forty:'40',fifty:'50',sixty:'60',seventy:'70',eighty:'80',ninety:'90'}
+// Every accepted reading of a sentence: capitals, punctuation and short forms do not matter.
+function variants(text){
+ let list=[String(text).toLowerCase().replace(/[’‘´`]/g,"'").replace(/\b([ap])\.m\.?/g,'$1m')
+   .replace(/\b(can't|cannot)\b/g,'can not').replace(/\bwon't\b/g,'will not').replace(/\bshan't\b/g,'shall not').replace(/n't\b/g,' not')
+   .replace(/\blet's\b/g,'let us').replace(/'m\b/g,' am').replace(/'re\b/g,' are').replace(/'ve\b/g,' have').replace(/'ll\b/g,' will')]
+ // 's may be is, has or a possessive; 'd may be would or had.
+ for(const [short,readings] of [["'s",[' is',' has',"'s"]],["'d",[' would',' had']]]){
+   list=list.flatMap(sentence=>sentence.split(short).reduce((heads,piece,i)=>i?heads.flatMap(head=>readings.map(r=>head+r+piece)).slice(0,27):[piece],[]))
+ }
+ return list.map(s=>s.replace(/[^a-z0-9' ]+/g,' ').replace(/(^|\s)'+|'+(?=\s|$)/g,'$1').split(/\s+/).filter(Boolean).map(w=>spelling[w]||w).join(' '))
+}
+// Spaces and hyphens do not count (part-time, 7 pm). In a translation "please" may be left out.
+function matches(value,answers,translation=false){
+ const forms=text=>variants(text).map(s=>(translation?s.replace(/\bplease\b/g,''):s).replace(/ /g,''))
+ const mine=forms(value)
+ return answers.some(a=>forms(a).some(v=>mine.includes(v)))
+}
+// How far the sentence is right, next to the accepted answer it comes closest to.
+function closeness(value,answers){
+ const mine=variants(value)[0].split(' ')
+ const right=Math.max(...answers.flatMap(variants).map(a=>{const b=a.split(' ');let k=0;while(k<mine.length&&mine[k]===b[k])k++;return k}))
+ return right===mine.length?'Câu còn thiếu.':right?'Đúng '+right+' từ đầu, xem lại từ “'+mine[right]+'”.':'Xem lại từ đầu tiên.'
+}
+function nextButton(){
+ return index===lastStep(session)?btn('Hoàn thành ✓','finish()','primary'):btn('Câu tiếp →','step(1)','primary')
+}
+function checkTyped(){
+ const input=$('#typed'),value=input.value.trim()
+ if(input.readOnly)return
+ if(!value)return toast('Bạn gõ câu trả lời đã nhé')
+ const ok=matches(value,expected(),session===4&&!lessons[day].skills.writing[index-2].audio_id)
+ mark(questionKey(),ok&&!shown)
+ if(!ok){tone('wrong');input.classList.add('incorrect');return toast('Chưa đúng. '+closeness(value,expected()))}
+ tone('right');toast('')
+ input.classList.remove('incorrect');input.readOnly=true;$('#typing').innerHTML=''
+ $('#result').innerHTML='<div class="success">'+art('🎉')+'<h2 class="done">Chính xác!</h2><p>'+escapeHTML(expected()[0])+'</p></div>'+nextButton()
+}
+function hint(){
+ const words=expected()[0].split(/\s+/)
+ $('#result').innerHTML='<p class="hint">Gợi ý ('+words.length+' từ): '+escapeHTML(words.map(w=>w[0]+'…').join(' '))+'</p>'
+}
+function showAnswer(){
+ mark(questionKey(),false);shown=true
+ $('#result').innerHTML='<p class="hint">Đáp án: <b>'+escapeHTML(expected()[0])+'</b><br>Gõ lại một lần cho nhớ rồi bấm Kiểm tra.</p>'+nextButton()
+}
+
+function study(){
+ const d=lessons[day]
+ const body=[vocabulary,grammar,review,speaking,skills][session](d)
+ return `<section class="study"><div class="row studyTop">${btn(icon(13)+'Ngày '+day,'go(0,day)','flat')}<small>${minutesFor(day,session)} phút</small></div><h1 class="sessionTitle">${art(taskArt[session])}${tasks[session]}</h1>${body}</section>`
 }
 function rateTalk(value){
  edit().stars=value;save();tone('star')
  document.querySelectorAll('.stars button').forEach((b,i)=>b.innerHTML=i<value?art('⭐'):icon(32))
 }
-async function copyPrompt(){
- try{await navigator.clipboard.writeText($('#prompt').value);toast('Đã sao chép')}
- catch{$('#prompt').closest('details').open=true;$('#prompt').select();toast('Chọn Sao chép từ vùng văn bản đã chọn')}
+function copyPrompt(){
+ const box=$('#prompt'),done=()=>toast('Đã chép prompt. Dán vào ô chat.')
+ const fallback=()=>{
+ box.closest('details').open=true;box.select()
+ if(document.execCommand('copy'))done();else toast('Chọn Sao chép từ vùng văn bản đã chọn')
+ }
+ // Started inside the tap, before the other app takes over.
+ if(navigator.clipboard?.writeText)navigator.clipboard.writeText(box.value).then(done,fallback)
+ else fallback()
 }
 function question(q){
  let body=''
  if(q.pairs){
+ // The same jumbled order every time this question is drawn.
+ const order=range(q.pairs.length).map(k=>[Math.abs(Math.sin(day*17+index*5+k*29))*1e4%1,k]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])
  body='<h2>Nối từ với nghĩa</h2>'+q.pairs.map((pair,i)=>{
- let j=(i+2)%q.pairs.length
+ const j=order[i]
  return `<div class="pair">${paired.includes(i)?'<span>✓ '+pair[0]+'</span>':btn(pair[0],'left='+i+';render()',left===i?'active':'')}${paired.includes(j)?'<span>✓ '+q.pairs[j][1]+'</span>':btn(q.pairs[j][1],'matchPair('+j+')')}</div>`
  }).join('')
  }else if(q.words){
  body=`<h2>Sắp xếp câu</h2><p>${q.vi}</p><div class="wrap">${chosen.map((id,i)=>btn(q.words[id],'chosen.splice('+i+',1);render()','active')).join('')||'Chọn từng từ bên dưới'}</div><hr><div class="wrap">${q.words.map((w,i)=>chosen.includes(i)?'':btn(w,'chosen.push('+i+');render()')).join('')}</div>${btn('Kiểm tra','checkAnswer()','primary')}`
+ }else if(q.type==='type'){
+ body=`<h2>Nghe rồi gõ lại câu</h2><div class="wrap">${listen(q.audio_id,'Nghe',1)}${listen(q.audio_id,'Chậm',.75)}</div>${typingBox()}`
  }else{
- body=`<h2>${q.sentence||q.vi||'Nghe và chọn đáp án'}</h2>${q.audio_id?listen(q.audio_id):''}<div class="wrap choices">${q.options.map((o,i)=>btn(o,'checkAnswer('+i+')')).join('')}</div>`
+ const ask={fill_blank:'Chọn từ đúng cho chỗ trống',translate_choose:'Tiếng Anh nói thế nào?'}[q.type],pictures=q.type==='picture_choose'
+ body=`${ask?'<p>'+ask+'</p>':''}<h2>${q.sentence||q.vi||'Nghe và chọn đáp án'}</h2>${q.audio_id?'<div class="wrap">'+listen(q.audio_id,'Nghe',1)+listen(q.audio_id,'Chậm',.75)+'</div>':''}
+ <div class="wrap choices${pictures?' pictures':''}">${q.options.map((o,i)=>pictures?`<button class="${tints[i]}" aria-label="Hình ${i+1}" onclick="checkAnswer(${i})"><span class="pictureArt">${scene(o)}</span></button>`:btn(o,'checkAnswer('+i+')')).join('')}</div>`
  }
  return `<progress value="${index}" max="${lessons[day].exercises.length}"></progress><div class="box"><label>CÂU ${index} / ${lessons[day].exercises.length}</label><div id="exercise">${body}</div><div id="result"></div></div>${btn('Xem mẫu câu','step(-index)','flat')}`
 }
 function matchPair(j){
- if(left!==j)tone('wrong');if(left!==j)return toast(left<0?'Chọn từ tiếng Anh trước':'Chưa khớp, thử lại nhé')
+ if(left!==j){
+ tone('wrong')
+ if(left>=0)mark(String(index),false)
+ return toast(left<0?'Chọn từ tiếng Anh trước':'Chưa khớp, thử lại nhé')
+ }
  tone('right');paired.push(j);left=-1;render()
- if(paired.length===lessons[day].exercises[index-1].pairs.length)correct('Đã nối đủ các cặp')
+ if(paired.length===lessons[day].exercises[index-1].pairs.length){mark(String(index),true);correct('Đã nối đủ các cặp')}
 }
 function checkAnswer(i){
  const q=lessons[day].exercises[index-1]
  const value=q.words?chosen.map(k=>q.words[k]).join(' '):q.options[i]
- if(value===q.answer)correct(value)
+ const ok=q.words?[q.answer,...q.also||[]].some(a=>a.toLowerCase()===value.toLowerCase()):value===q.answer
+ mark(String(index),ok)
+ if(ok)correct(q.show||value,q.type==='picture_choose'?q.answer:'🎉')
  else{tone('wrong');document.querySelectorAll('.choices button')[i]?.classList.add('incorrect');toast('Chưa đúng. Thử lại nhé!')}
 }
-function correct(s){
+function correct(s,image='🎉'){
  tone('right')
- toast('');$('#exercise').innerHTML='<div class="success">'+art('🎉')+'<h2 class="done">Chính xác!</h2><p>'+s+'</p></div>'
- $('#result').innerHTML=index===lessons[day].exercises.length?btn('Hoàn thành ✓','finish()','primary'):btn('Câu tiếp →','step(1)','primary')
+ toast('');$('#exercise').innerHTML='<div class="success"><div class="pictureArt">'+scene(image)+'</div><h2 class="done">Chính xác!</h2><p>'+escapeHTML(s)+'</p></div>'
+ $('#result').innerHTML=nextButton()
 }
 function stats(){
- const dates=complete(),rs=Object.values(state.days),[run,best]=streak()
- const total=rs.reduce((a,r)=>a+Object.keys(r.parts).reduce((s,i)=>s+minutes[i],0),0)
- const cards=[['Ngày hoàn thành',dates.length],['Lộ trình',(rs.reduce((a,r)=>a+Object.keys(r.parts).length,0)/7.2).toFixed(1)+'%'],['Cụm đã học',new Set(rs.flatMap(r=>r.words||[])).size],['Phút theo giáo án',total],['Chuỗi hiện tại',run],['Kỷ lục',best]]
+ const dates=complete(),entries=Object.entries(state.days),[run,best]=streak()
+ const learned=entries.reduce((a,[n,r])=>a+(r.parts[0]&&roadmap?roadmap.days[n-1].words:0),0)
+ const studied=entries.reduce((a,[n,r])=>a+Object.keys(r.parts).reduce((s,i)=>s+minutesFor(Number(n),Number(i)),0),0)
+ const tried=entries.map(([n])=>scoreOf(n)).filter(Boolean).reduce((a,p)=>[a[0]+p[0],a[1]+p[1]],[0,0])
+ const cards=[['Ngày hoàn thành',dates.length+' / '+total],['Đúng ngay lần đầu',tried[1]?percent(tried)+'%':'–'],['Từ và cụm đã học',learned],['Phút theo giáo án',studied],['Chuỗi hiện tại',run],['Kỷ lục',best]]
 
- return `<h1>Thống kê</h1><div class="grid">${cards.map(([name,value],i)=>`<div class="box"><div class="metric">${art(["📆","🚀","📚","⏳","🔥","🏆"][i])}<h2>${value}</h2></div><small>${name}</small></div>`).join('')}</div>
- <div class="layout"><div class="box"><h2>Lịch học</h2>${studyCalendar()}<p class="streakHint">Ngày đóng băng giữ chuỗi nhưng không cộng số ngày điểm danh. Hoàn thành cả 4 phiên để mở bài tiếp theo vào ngày mai.</p></div>
- <div class="box"><h2>Huy hiệu</h2>${[7,30,60,90,120,150,180].map(n=>`<p>${dates.length>=n?art('🏅'):icon(15)} Ngày ${n} ${n%30?'':' · '+(dates.length>=n?art('🏆'):icon(15))+' Kiểm tra tháng '+n/30}</p>`).join('')}</div></div>`
+ return `<h1>Thống kê</h1><div class="grid">${cards.map(([name,value],i)=>`<div class="box"><div class="metric">${art(["📆","🎯","📚","⏳","🔥","🏆"][i])}<h2>${value}</h2></div><small>${name}</small></div>`).join('')}</div>
+ <div class="layout"><div class="box"><h2>Lịch học</h2>${studyCalendar()}<p class="streakHint">Ngày đóng băng giữ chuỗi nhưng không cộng số ngày điểm danh. Hoàn thành đủ ${needed} phiên để mở bài tiếp theo vào ngày mai.</p></div>
+ <div class="box"><h2>Huy hiệu</h2>${[7,...range(12).map(i=>(i+1)*30)].map(n=>`<p>${dates.length>=n?art('🏅'):icon(15)} Ngày ${n} ${n%30?'':' · '+(dates.length>=n?art('🏆'):icon(15))+' Kiểm tra tháng '+n/30}</p>`).join('')}</div></div>`
 }
 function settings(){
  return `<section class="study"><h1>Cài đặt</h1>${peAccountRow()}<div class="box">
@@ -470,14 +793,17 @@ async function restoreFile(f){
  if(![16,18,20].includes(s.size)||![1,.75].includes(s.speed)||!Number.isInteger(s.backup)||!s.days||Array.isArray(s.days)||typeof s.days!=='object')throw Error()
  let prev=0,n=0
  for(const [id,r] of Object.entries(s.days)){
- if(id!==String(++n)||n>180||prev===null||!r.steps||!r.parts||Array.isArray(r.parts)||Array.isArray(r.steps)||typeof r.steps!=='object'||typeof r.parts!=='object')throw Error()
- for(const [i,t] of Object.entries(r.parts))if(!/^[0-3]$/.test(i)||!Number.isInteger(t)||t<1||t>today())throw Error()
- for(const [i,j] of Object.entries(r.steps))if(!/^[0-3]$/.test(i)||!Number.isInteger(j)||j<0)throw Error()
+ if(id!==String(++n)||n>total||prev===null||!r.steps||!r.parts||Array.isArray(r.parts)||Array.isArray(r.steps)||typeof r.steps!=='object'||typeof r.parts!=='object')throw Error()
+ for(const [i,t] of Object.entries(r.parts))if(!/^[0-4]$/.test(i)||!Number.isInteger(t)||t<1||t>today())throw Error()
+ for(const [i,j] of Object.entries(r.steps))if(!/^[0-4]$/.test(i)||!Number.isInteger(j)||j<0)throw Error()
  if((r.words&&!Array.isArray(r.words))||(r.queue&&!Array.isArray(r.queue)))throw Error()
- if(Object.keys(r.parts).length===4){
- if(!Number.isInteger(r.date)||r.date<=prev||r.date>today())throw Error()
+ if([r.note,r.text].some(x=>x!==undefined&&typeof x!=='string'))throw Error()
+ if(r.score!==undefined&&(!r.score||Object.values(r.score).some(x=>!Array.isArray(x)||x.length!==2||!x.every(Number.isInteger)||x[0]<0||x[0]>x[1]||x[1]<1)))throw Error()
+ // A finished day has a date. Days finished before the one-year plan had four parts.
+ if(r.date){
+ if(Object.keys(r.parts).length<4||!Number.isInteger(r.date)||r.date<=prev||r.date>today())throw Error()
  prev=r.date
- }else{if(r.date)throw Error();prev=null}
+ }else{if(Object.keys(r.parts).length>=needed)throw Error();prev=null}
  }
  if(confirm('Thay thế tiến độ trên thiết bị này bằng bản sao đã chọn?')){state=s;save();location.reload()}
  }catch{toast('Không thể nhập. Kiểm tra lại file sao lưu.')}
@@ -503,7 +829,9 @@ window.addEventListener('pageshow',onVisible)
 setInterval(onVisible,30000)
 
 onVisible()
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>toast('Chưa bật được chế độ ngoại tuyến'))
+if('serviceWorker' in navigator){
+ navigator.serviceWorker.register('sw.js').catch(()=>toast('Chưa bật được chế độ ngoại tuyến'))
+ // An update starts with an empty offline store, so fill it again for the days ahead.
+ navigator.serviceWorker.addEventListener('controllerchange',()=>warm().catch(()=>{}))
+}
 start()
-
-

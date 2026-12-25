@@ -1,297 +1,566 @@
 {
-  "day": 168,
-  "month": 6,
-  "type": "review",
-  "level": "B1",
-  "title": "Ôn tập ngày 163-167",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d163-v01",
-      "en": "emergency",
-      "vi": "khẩn cấp",
-      "emoji": "🚑"
-    },
-    {
-      "id": "d163-v02",
-      "en": "ambulance",
-      "vi": "xe cứu thương",
-      "emoji": "🚑"
-    },
-    {
-      "id": "d164-v01",
-      "en": "stolen",
-      "vi": "bị lấy cắp",
-      "emoji": "🚔"
-    },
-    {
-      "id": "d164-v02",
-      "en": "lost",
-      "vi": "bị mất",
-      "emoji": "🚔"
-    },
-    {
-      "id": "d165-v01",
-      "en": "power cut",
-      "vi": "cúp điện",
-      "emoji": "🔌"
-    },
-    {
-      "id": "d165-v02",
-      "en": "blocked",
-      "vi": "bị nghẹt",
-      "emoji": "🔌"
-    },
-    {
-      "id": "d166-v01",
-      "en": "delayed",
-      "vi": "bị trễ",
-      "emoji": "🛫"
-    },
-    {
-      "id": "d166-v02",
-      "en": "cancelled",
-      "vi": "bị hủy",
-      "emoji": "🛫"
-    },
-    {
-      "id": "d167-v01",
-      "en": "disappointed",
-      "vi": "thất vọng",
-      "emoji": "📢"
-    },
-    {
-      "id": "d167-v02",
-      "en": "unacceptable",
-      "vi": "không chấp nhận được",
-      "emoji": "📢"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d163-p01",
-      "en": "I need an ambulance. It's an emergency.",
-      "vi": "Tôi cần xe cứu thương. Đây là khẩn cấp.",
-      "reply_en": "What's the address?"
-    },
-    {
-      "id": "d164-p01",
-      "en": "I'd like to report a stolen phone.",
-      "vi": "Tôi muốn trình báo mất điện thoại.",
-      "reply_en": "When did it happen?"
-    },
-    {
-      "id": "d165-p01",
-      "en": "There's a power cut in my house.",
-      "vi": "Nhà tôi bị cúp điện.",
-      "reply_en": "Is it the whole building?"
-    },
-    {
-      "id": "d166-p01",
-      "en": "My flight has been delayed. What should I do?",
-      "vi": "Chuyến bay của tôi bị trễ. Tôi nên làm gì?",
-      "reply_en": "Let me check for you."
-    },
-    {
-      "id": "d167-p01",
-      "en": "I'm disappointed with the service.",
-      "vi": "Tôi thất vọng với dịch vụ.",
-      "reply_en": "I'm very sorry to hear that."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 168,
+ "month": 6,
+ "type": "review",
+ "level": "A2+",
+ "title": "Ôn tuần 3: Ngày xưa và bây giờ",
+ "hero": "🍲",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: nấu nướng.",
+ "vocab": [
+  {
+   "id": "e168-v01",
+   "en": "oven",
+   "vi": "lò nướng",
+   "emoji": "~oven",
+   "ipa": "ˈʌvən"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d165-v01",
-      "options": [
-        "power cut",
-        "delayed",
-        "cancelled"
-      ],
-      "answer": "power cut"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d163-v01",
-      "options": [
-        "disappointed",
-        "emergency",
-        "cancelled"
-      ],
-      "answer": "emergency"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d163-v02",
-      "options": [
-        "power cut",
-        "ambulance",
-        "lost"
-      ],
-      "answer": "ambulance"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d166-v02",
-      "options": [
-        "delayed",
-        "cancelled",
-        "emergency"
-      ],
-      "answer": "cancelled"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "stolen",
-          "bị lấy cắp"
-        ],
-        [
-          "disappointed",
-          "thất vọng"
-        ],
-        [
-          "delayed",
-          "bị trễ"
-        ],
-        [
-          "blocked",
-          "bị nghẹt"
-        ],
-        [
-          "emergency",
-          "khẩn cấp"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "bị lấy cắp",
-      "options": [
-        "emergency",
-        "lost",
-        "stolen"
-      ],
-      "answer": "stolen"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "không chấp nhận được",
-      "options": [
-        "unacceptable",
-        "delayed",
-        "cancelled"
-      ],
-      "answer": "unacceptable"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi cần xe cứu thương. Đây là khẩn cấp.",
-      "words": [
-        "ambulance.",
-        "an",
-        "an",
-        "I",
-        "need",
-        "emergency.",
-        "It's"
-      ],
-      "answer": "I need an ambulance. It's an emergency."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn trình báo mất điện thoại.",
-      "words": [
-        "report",
-        "stolen",
-        "phone.",
-        "a",
-        "I'd",
-        "like",
-        "to"
-      ],
-      "answer": "I'd like to report a stolen phone."
-    },
-    {
-      "type": "arrange",
-      "vi": "Nhà tôi bị cúp điện.",
-      "words": [
-        "my",
-        "in",
-        "cut",
-        "There's",
-        "a",
-        "house.",
-        "power"
-      ],
-      "answer": "There's a power cut in my house."
-    },
-    {
-      "type": "arrange",
-      "vi": "Chuyến bay của tôi bị trễ. Tôi nên làm gì?",
-      "words": [
-        "My",
-        "I",
-        "has",
-        "What",
-        "been",
-        "do?",
-        "delayed.",
-        "flight",
-        "should"
-      ],
-      "answer": "My flight has been delayed. What should I do?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thất vọng với dịch vụ.",
-      "words": [
-        "with",
-        "I'm",
-        "disappointed",
-        "service.",
-        "the"
-      ],
-      "answer": "I'm disappointed with the service."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I need an ambulance. It's an ____.",
-      "options": [
-        "emergency",
-        "stolen",
-        "lost"
-      ],
-      "answer": "emergency"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'd like to report a ____ phone.",
-      "options": [
-        "blocked",
-        "unacceptable",
-        "stolen"
-      ],
-      "answer": "stolen"
-    }
-  ],
-  "review_from": [
-    163,
-    164,
-    165,
-    166,
-    167
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Cấp cứu; Mất đồ, báo công an; Sự cố nhà cửa; Chuyến bay trễ; Phàn nàn dịch vụ",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 168/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Cấp cứu; Mất đồ, báo công an; Sự cố nhà cửa; Chuyến bay trễ; Phàn nàn dịch vụ. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I need an ambulance. It's an emergency.; I'd like to report a stolen phone.; There's a power cut in my house.; My flight has been delayed. What should I do?; I'm disappointed with the service.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Cấp cứu, Mất đồ, báo công an, Sự cố nhà cửa, Chuyến bay trễ, Phàn nàn dịch vụ\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e168-v02",
+   "en": "microwave",
+   "vi": "lò vi sóng",
+   "emoji": "~microwave",
+   "ipa": "ˈmaɪkroʊˌweɪv"
+  },
+  {
+   "id": "e168-v03",
+   "en": "kettle",
+   "vi": "ấm đun nước",
+   "emoji": "~kettle",
+   "ipa": "ˈkɛtəl"
+  },
+  {
+   "id": "e168-v04",
+   "en": "rice cooker",
+   "vi": "nồi cơm điện",
+   "emoji": "~ricecooker",
+   "ipa": "raɪs ˈkʊkər"
+  },
+  {
+   "id": "e168-v05",
+   "en": "pot",
+   "vi": "cái nồi",
+   "emoji": "🍲",
+   "ipa": "pɑːt"
+  },
+  {
+   "id": "e168-v06",
+   "en": "boil",
+   "vi": "luộc, đun sôi",
+   "emoji": "♨️",
+   "ipa": "bɔɪl"
+  },
+  {
+   "id": "e168-v07",
+   "en": "fry",
+   "vi": "rán, chiên",
+   "emoji": "🍳",
+   "ipa": "fraɪ"
+  },
+  {
+   "id": "e168-v08",
+   "en": "bake",
+   "vi": "nướng bánh",
+   "emoji": "🧁",
+   "ipa": "beɪk"
+  },
+  {
+   "id": "e168-v09",
+   "en": "chop",
+   "vi": "thái, băm",
+   "emoji": "🔪",
+   "ipa": "tʃɑːp"
+  },
+  {
+   "id": "e168-v10",
+   "en": "mix",
+   "vi": "trộn",
+   "emoji": "🥣",
+   "ipa": "mɪks"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e166-p03",
+   "en": "I miss my mother's cooking.",
+   "vi": "Tôi nhớ cơm mẹ nấu.",
+   "reply_en": "Of course you do."
+  },
+  {
+   "id": "e167-p04",
+   "en": "I remember crying on the last day.",
+   "vi": "Tôi nhớ đã khóc vào ngày cuối.",
+   "reply_en": "Me too."
+  },
+  {
+   "id": "e165-p03",
+   "en": "It took me a while to get used to it.",
+   "vi": "Tôi mất một thời gian mới quen.",
+   "reply_en": "That's natural."
+  },
+  {
+   "id": "e166-p01",
+   "en": "I moved here for work.",
+   "vi": "Tôi chuyển đến đây để làm việc.",
+   "reply_en": "How do you like it?"
+  },
+  {
+   "id": "e163-p02",
+   "en": "We used to write letters.",
+   "vi": "Ngày xưa chúng tôi hay viết thư.",
+   "reply_en": "Do you still keep them?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "used to + nguyên mẫu • didn't use to và Did you use to • get used to + danh từ hoặc V-ing • more, less, not as... as • remember + V-ing, was allowed to",
+  "examples": [
+   "She used to live in Hue.",
+   "He didn't use to cook.",
+   "I got used to the noise.",
+   "less expensive",
+   "I remember meeting him."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e168-v01",
+   "say": "oven",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~kettle",
+    "🍲",
+    "~oven",
+    "🧁"
+   ],
+   "answer": "~oven",
+   "show": "oven: lò nướng"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e168-v05",
+   "say": "pot",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~oven",
+    "🍲",
+    "~microwave",
+    "🔪"
+   ],
+   "answer": "🍲",
+   "show": "pot: cái nồi"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e168-v09",
+   "say": "chop",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~microwave",
+    "~oven",
+    "♨️",
+    "🔪"
+   ],
+   "answer": "🔪",
+   "show": "chop: thái, băm"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nướng bánh",
+   "options": [
+    "bake",
+    "rice cooker",
+    "fry"
+   ],
+   "answer": "bake"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "pot",
+     "cái nồi"
+    ],
+    [
+     "kettle",
+     "ấm đun nước"
+    ],
+    [
+     "microwave",
+     "lò vi sóng"
+    ],
+    [
+     "fry",
+     "rán, chiên"
+    ],
+    [
+     "mix",
+     "trộn"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e166-v08",
+   "say": "convenient",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "môn toán",
+    "môn khoa học",
+    "tiện lợi"
+   ],
+   "answer": "tiện lợi",
+   "show": "convenient: tiện lợi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e167-v06",
+   "say": "recess",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tiện lợi",
+    "môn toán",
+    "giờ ra chơi"
+   ],
+   "answer": "giờ ra chơi",
+   "show": "recess: giờ ra chơi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e164-v06",
+   "say": "entertainment",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "science",
+    "entertainment",
+    "accent"
+   ],
+   "answer": "entertainment",
+   "show": "entertainment: trò giải trí"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "punish",
+     "phạt"
+    ],
+    [
+     "accent",
+     "giọng vùng miền"
+    ],
+    [
+     "opportunity",
+     "cơ hội"
+    ],
+    [
+     "principal",
+     "hiệu trưởng"
+    ],
+    [
+     "entertainment",
+     "trò giải trí"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cộng đồng",
+   "options": [
+    "community",
+    "science",
+    "convenient"
+   ],
+   "answer": "community"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "môn khoa học",
+   "options": [
+    "science",
+    "accent",
+    "recess"
+   ],
+   "answer": "science"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ to walk to school when I was young.",
+   "options": [
+    "used",
+    "use",
+    "am used"
+   ],
+   "answer": "used",
+   "show": "I used to walk to school when I was young."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's ___ convenient here. Everything is near.",
+   "options": [
+    "more",
+    "most",
+    "much"
+   ],
+   "answer": "more",
+   "show": "It's more convenient here. Everything is near."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We weren't allowed ___ phones.",
+   "options": [
+    "bringing",
+    "to bring",
+    "bring"
+   ],
+   "answer": "to bring",
+   "show": "We weren't allowed to bring phones."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Compared ___ last year, I'm healthier.",
+   "options": [
+    "with",
+    "than",
+    "of"
+   ],
+   "answer": "with",
+   "show": "Compared with last year, I'm healthier."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He's ___ a very good cook.",
+   "options": [
+    "become",
+    "became",
+    "becoming"
+   ],
+   "answer": "become",
+   "show": "He's become a very good cook."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi nhớ cơm mẹ nấu.",
+   "words": [
+    "miss",
+    "mother's",
+    "I",
+    "my",
+    "cooking"
+   ],
+   "answer": "I miss my mother's cooking",
+   "show": "I miss my mother's cooking."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ngày xưa chúng tôi hay viết thư.",
+   "words": [
+    "used",
+    "write",
+    "letters",
+    "to",
+    "we"
+   ],
+   "answer": "we used to write letters",
+   "show": "We used to write letters."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi nhớ đã khóc vào ngày cuối.",
+   "words": [
+    "the",
+    "last",
+    "day",
+    "on",
+    "crying",
+    "remember",
+    "I"
+   ],
+   "answer": "I remember crying on the last day",
+   "show": "I remember crying on the last day.",
+   "also": [
+    "last day i remember crying on the"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e166-p03",
+   "say": "I miss my mother's cooking.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I miss my mother's cooking."
+  }
+ ],
+ "review_from": [
+  163,
+  164,
+  165,
+  166,
+  167
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e167-d01",
+     "who": "A",
+     "en": "What was your elementary school like?",
+     "vi": "Trường tiểu học của bạn thế nào?"
+    },
+    {
+     "id": "e167-d02",
+     "who": "B",
+     "en": "Small, with a big tree in the yard.",
+     "vi": "Nhỏ, sân có cái cây to."
+    },
+    {
+     "id": "e167-d03",
+     "who": "A",
+     "en": "Did you use to wear a uniform?",
+     "vi": "Có mặc đồng phục không?"
+    },
+    {
+     "id": "e167-d04",
+     "who": "B",
+     "en": "A white shirt and a red scarf.",
+     "vi": "Áo trắng, khăn quàng đỏ."
+    },
+    {
+     "id": "e167-d05",
+     "who": "A",
+     "en": "Were your teachers strict?",
+     "vi": "Thầy cô có nghiêm không?"
+    },
+    {
+     "id": "e167-d06",
+     "who": "B",
+     "en": "Very. Once I had to stand outside for laughing.",
+     "vi": "Nghiêm lắm. Có lần mình phải đứng ngoài lớp vì cười."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was in the school yard?",
+     "options": [
+      "A slide",
+      "A pond",
+      "A big tree"
+     ],
+     "answer": "A big tree"
+    },
+    {
+     "q": "Why did the speaker stand outside?",
+     "options": [
+      "For cheating",
+      "For laughing",
+      "For being late"
+     ],
+     "answer": "For laughing"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r168",
+   "text": "My grandfather's village has changed so much that I hardly knew it. There used to be a dirt road and a wooden bridge. Now there's a wide road and a concrete bridge with lights. My grandfather didn't use to have a phone. These days he sends me twelve videos a day. \"Are you getting used to all this?\" I asked him. He thought about it. \"I got used to electricity quickly,\" he said, \"and to the fridge very quickly. The phone is easy. But I can't get used to one thing. People used to walk into my house and shout my name. Now they send a message to ask if they can come.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the village use to have?",
+     "options": [
+      "A bank",
+      "A concrete bridge",
+      "A dirt road and a wooden bridge"
+     ],
+     "answer": "A dirt road and a wooden bridge"
+    },
+    {
+     "q": "What does the grandfather send?",
+     "options": [
+      "Letters",
+      "Money",
+      "Videos"
+     ],
+     "answer": "Videos"
+    },
+    {
+     "q": "What can't he get used to?",
+     "options": [
+      "People sending a message before visiting",
+      "The fridge",
+      "Electricity"
+     ],
+     "answer": "People sending a message before visiting"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi từng sống ở quê.",
+    "answers": [
+     "I used to live in the countryside."
+    ]
+   },
+   {
+    "vi": "Ở đây từng có một cái chợ.",
+    "answers": [
+     "There used to be a market here."
+    ]
+   },
+   {
+    "vi": "Tôi đang dần quen với công việc mới.",
+    "answers": [
+     "I am getting used to my new job."
+    ]
+   },
+   {
+    "vi": "Hồi đó cô giáo tôi rất nghiêm.",
+    "answers": [
+     "My teacher was very strict.",
+     "My teacher used to be very strict."
+    ]
+   },
+   {
+    "audio_id": "e167-d03",
+    "answers": [
+     "Did you use to wear a uniform?"
+    ]
+   },
+   {
+    "audio_id": "e167-d01",
+    "answers": [
+     "What was your elementary school like?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Ngày xưa hay làm: used to, Ngày xưa làm gì có: didn't use to, Những thay đổi trong đời, Chuyển đến thành phố khác, Kỷ niệm thời đi học",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Nấu nướng",
+ "pron": {
+  "title": "Âm t vỗ kiểu Mỹ",
+  "explain": "t đứng giữa hai nguyên âm và không nhấn đọc lướt gần như âm đ: water, city, better. Người Mỹ nói vậy rất thường xuyên.",
+  "words": [
+   {
+    "id": "w28-01",
+    "en": "water",
+    "ipa": "ˈwɔːtər"
+   },
+   {
+    "id": "w28-02",
+    "en": "city",
+    "ipa": "ˈsɪti"
+   },
+   {
+    "id": "w28-03",
+    "en": "better",
+    "ipa": "ˈbɛtər"
+   },
+   {
+    "id": "w28-04",
+    "en": "a lot of",
+    "ipa": "ə lɑːt ʌv"
+   }
+  ]
+ }
 }

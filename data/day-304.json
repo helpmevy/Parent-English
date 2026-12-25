@@ -1,0 +1,488 @@
+{
+ "day": 304,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Kết bài và mời hỏi",
+ "hero": "🏁",
+ "goal": "Gom ý, chốt thông điệp và mở phần hỏi đáp.",
+ "vocab": [
+  {
+   "id": "e304-v01",
+   "en": "closing",
+   "vi": "phần kết bài",
+   "emoji": "🔚",
+   "ipa": "ˈkloʊzɪŋ"
+  },
+  {
+   "id": "e304-v02",
+   "en": "key message",
+   "vi": "thông điệp chính",
+   "emoji": "🗝️",
+   "ipa": "kiː ˈmɛsɪdʒ"
+  },
+  {
+   "id": "e304-v03",
+   "en": "summary",
+   "vi": "bản tóm lược",
+   "emoji": "🧾",
+   "ipa": "ˈsʌməri"
+  },
+  {
+   "id": "e304-v04",
+   "en": "conclusion",
+   "vi": "câu kết luận",
+   "emoji": "🧠",
+   "ipa": "kəŋˈkluːʒən"
+  },
+  {
+   "id": "e304-v05",
+   "en": "open the floor",
+   "vi": "mở phần góp ý",
+   "emoji": "🚪",
+   "ipa": "ˈoʊpən ðə flɔːr"
+  },
+  {
+   "id": "e304-v06",
+   "en": "follow-up question",
+   "vi": "câu hỏi nối tiếp",
+   "emoji": "❓",
+   "ipa": "ˈfɑːloʊ ʌp ˈkwɛstʃən"
+  },
+  {
+   "id": "e304-v07",
+   "en": "handout",
+   "vi": "tài liệu phát tay",
+   "emoji": "📄",
+   "ipa": "ˈhændaʊt"
+  },
+  {
+   "id": "e304-v08",
+   "en": "contact details",
+   "vi": "thông tin liên lạc",
+   "emoji": "📇",
+   "ipa": "ˈkɑːntækt diːˈteɪlz"
+  },
+  {
+   "id": "e304-v09",
+   "en": "wrap up",
+   "vi": "gói lại",
+   "emoji": "🎁",
+   "ipa": "ræp ʌp"
+  },
+  {
+   "id": "e304-v10",
+   "en": "leave time for",
+   "vi": "chừa thời gian cho",
+   "emoji": "⏳",
+   "ipa": "liːv taɪm fɔːr"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e304-p01",
+   "en": "To wrap up, let me repeat the main point.",
+   "vi": "Để khép lại, cho tôi nhắc ý chính.",
+   "reply_en": "Please do."
+  },
+  {
+   "id": "e304-p02",
+   "en": "Thank you all for listening.",
+   "vi": "Cảm ơn quý vị đã lắng nghe.",
+   "reply_en": "Thank you."
+  },
+  {
+   "id": "e304-p03",
+   "en": "I'd be happy to answer any questions.",
+   "vi": "Tôi sẵn lòng trả lời mọi câu hỏi.",
+   "reply_en": "I have one."
+  },
+  {
+   "id": "e304-p04",
+   "en": "Does that answer your question?",
+   "vi": "Tôi trả lời vậy đã đúng ý chưa?",
+   "reply_en": "Yes, thank you."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Kết bài ba bước",
+  "explain_vi": "Tóm (So, to sum up...), chốt một điều đáng nhớ, rồi mời hỏi (Are there any questions?). Đừng cụt lủn bằng \"That's all\".",
+  "examples": [
+   "If you remember one thing, remember this.",
+   "I'll leave it there."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e304-v07",
+   "say": "handout",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "câu hỏi nối tiếp",
+    "tài liệu phát tay",
+    "mở phần góp ý"
+   ],
+   "answer": "tài liệu phát tay",
+   "show": "handout: tài liệu phát tay"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e304-v05",
+   "say": "open the floor",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "câu kết luận",
+    "mở phần góp ý",
+    "phần kết bài"
+   ],
+   "answer": "mở phần góp ý",
+   "show": "open the floor: mở phần góp ý"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e304-v01",
+   "say": "closing",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "key message",
+    "follow-up question",
+    "closing"
+   ],
+   "answer": "closing",
+   "show": "closing: phần kết bài"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e304-v04",
+   "say": "conclusion",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "conclusion",
+    "open the floor",
+    "follow-up question"
+   ],
+   "answer": "conclusion",
+   "show": "conclusion: câu kết luận"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "closing",
+     "phần kết bài"
+    ],
+    [
+     "follow-up question",
+     "câu hỏi nối tiếp"
+    ],
+    [
+     "conclusion",
+     "câu kết luận"
+    ],
+    [
+     "contact details",
+     "thông tin liên lạc"
+    ],
+    [
+     "leave time for",
+     "chừa thời gian cho"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "câu hỏi nối tiếp",
+   "options": [
+    "follow-up question",
+    "wrap up",
+    "open the floor"
+   ],
+   "answer": "follow-up question"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bản tóm lược",
+   "options": [
+    "closing",
+    "summary",
+    "contact details"
+   ],
+   "answer": "summary"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Are there ___ questions?",
+   "options": [
+    "a",
+    "any",
+    "much"
+   ],
+   "answer": "any",
+   "show": "Are there any questions?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "To sum ___, we need your support.",
+   "options": [
+    "up",
+    "on",
+    "in"
+   ],
+   "answer": "up",
+   "show": "To sum up, we need your support."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Does that ___ your question?",
+   "options": [
+    "reply",
+    "answer",
+    "respond"
+   ],
+   "answer": "answer",
+   "show": "Does that answer your question?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Thank you ___ listening.",
+   "options": [
+    "for",
+    "of",
+    "to"
+   ],
+   "answer": "for",
+   "show": "Thank you for listening."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi trả lời vậy đã đúng ý chưa?",
+   "words": [
+    "answer",
+    "that",
+    "question",
+    "your",
+    "does"
+   ],
+   "answer": "does that answer your question",
+   "show": "Does that answer your question?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi sẵn lòng trả lời mọi câu hỏi.",
+   "words": [
+    "be",
+    "to",
+    "I'd",
+    "any",
+    "answer",
+    "happy",
+    "questions"
+   ],
+   "answer": "I'd be happy to answer any questions",
+   "show": "I'd be happy to answer any questions."
+  },
+  {
+   "type": "type",
+   "audio_id": "e304-p04",
+   "say": "Does that answer your question?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Does that answer your question?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e304-d01",
+     "who": "A",
+     "en": "So that's everything. That's all. Yes. Finished.",
+     "vi": ""
+    },
+    {
+     "id": "e304-d02",
+     "who": "B",
+     "en": "The audience won't know whether to clap.",
+     "vi": ""
+    },
+    {
+     "id": "e304-d03",
+     "who": "A",
+     "en": "What should I say instead?",
+     "vi": ""
+    },
+    {
+     "id": "e304-d04",
+     "who": "B",
+     "en": "Remind us of the one thing you want us to remember.",
+     "vi": ""
+    },
+    {
+     "id": "e304-d05",
+     "who": "A",
+     "en": "If you remember one thing, remember that we deliver on time.",
+     "vi": ""
+    },
+    {
+     "id": "e304-d06",
+     "who": "B",
+     "en": "Then thank us and invite questions.",
+     "vi": ""
+    },
+    {
+     "id": "e304-d07",
+     "who": "A",
+     "en": "What if there aren't any?",
+     "vi": ""
+    },
+    {
+     "id": "e304-d08",
+     "who": "B",
+     "en": "Say that people often ask about price, and answer that.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What should come first in the ending?",
+     "options": [
+      "The one thing to remember",
+      "The price",
+      "A long list of figures"
+     ],
+     "answer": "The one thing to remember"
+    },
+    {
+     "q": "What can be done if nobody asks a question?",
+     "options": [
+      "Leave the room at once",
+      "Mention a common question and answer it",
+      "Start the talk again"
+     ],
+     "answer": "Mention a common question and answer it"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r304",
+   "text": "I once watched an excellent speaker fail in the last thirty seconds. She had talked for a quarter of an hour about saving the mangrove forest, with photos, stories and figures that she had counted herself. The room was with her. Then she reached her final slide, looked at her watch and said, \"So, yeah. I think that's it. Sorry if it was boring.\" You could watch the faces change. People who had been ready to ask how to help began to look for their keys. An ending is the part that people carry out of the door with them. It does not need to be clever. It needs to say what you want, clearly, and then it needs to stop. \"The forest protects your houses. On Saturday we are planting six hundred young trees. Please come.\" I wrote these three sentences for her on a piece of paper. She used them the next month, and forty people came.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What spoiled the first talk?",
+     "options": [
+      "A weak, apologetic ending",
+      "Wrong figures",
+      "Too many photos"
+     ],
+     "answer": "A weak, apologetic ending"
+    },
+    {
+     "q": "How many people came after the new ending?",
+     "options": [
+      "Six hundred",
+      "Fifteen",
+      "Forty"
+     ],
+     "answer": "Forty"
+    },
+    {
+     "q": "What does the writer say a good ending does?",
+     "options": [
+      "Says what you want, then stops",
+      "Makes people laugh",
+      "Repeats every figure"
+     ],
+     "answer": "Says what you want, then stops"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cảm ơn quý vị đã lắng nghe.",
+    "answers": [
+     "Thank you for listening.",
+     "Thank you all for listening.",
+     "Thank you very much for listening."
+    ]
+   },
+   {
+    "vi": "Quý vị có câu hỏi nào không?",
+    "answers": [
+     "Do you have any questions?",
+     "Are there any questions?",
+     "Does anyone have any questions?"
+    ]
+   },
+   {
+    "audio_id": "e304-d03",
+    "answers": [
+     "What should I say instead?"
+    ]
+   },
+   {
+    "audio_id": "e304-d01",
+    "answers": [
+     "So that's everything. That's all. Yes. Finished."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết phần kết cho một bài nói: tóm lại, lời nhắn, mời hỏi.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kết thúc bài trình bày và nhận câu hỏi",
+  "role": "một người nghe có vài câu hỏi"
+ },
+ "pron": {
+  "title": "Ôn lại /θ/ và /ð/",
+  "explain": "Đầu lưỡi chạm nhẹ giữa hai hàm răng. /θ/ chỉ có hơi như trong think, /ð/ rung dây thanh như trong this. Đừng thay bằng t, s, d hay z.",
+  "words": [
+   {
+    "id": "w51-01",
+    "en": "think",
+    "ipa": "θɪŋk"
+   },
+   {
+    "id": "w51-02",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w51-03",
+    "en": "three",
+    "ipa": "θriː"
+   },
+   {
+    "id": "w51-04",
+    "en": "there",
+    "ipa": "ðɛr"
+   },
+   {
+    "id": "w51-05",
+    "en": "thank",
+    "ipa": "θæŋk"
+   },
+   {
+    "id": "w51-06",
+    "en": "mother",
+    "ipa": "ˈmʌðər"
+   },
+   {
+    "id": "w51-07",
+    "en": "months",
+    "ipa": "mʌnθs"
+   },
+   {
+    "id": "w51-08",
+    "en": "clothes",
+    "ipa": "kloʊðz"
+   }
+  ]
+ }
+}

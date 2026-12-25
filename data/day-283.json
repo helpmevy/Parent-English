@@ -1,0 +1,469 @@
+{
+ "day": 283,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Số lớn và phần trăm",
+ "hero": "🔢",
+ "goal": "Đọc và nói số lớn, phân số, phần trăm.",
+ "vocab": [
+  {
+   "id": "e283-v01",
+   "en": "billion",
+   "vi": "một tỷ",
+   "emoji": "💰",
+   "ipa": "ˈbɪliən"
+  },
+  {
+   "id": "e283-v02",
+   "en": "fraction",
+   "vi": "phân số",
+   "emoji": "🍕",
+   "ipa": "ˈfrækʃən"
+  },
+  {
+   "id": "e283-v03",
+   "en": "two thirds",
+   "vi": "hai phần ba",
+   "emoji": "🥧",
+   "ipa": "tuː θɜːrdz"
+  },
+  {
+   "id": "e283-v04",
+   "en": "double",
+   "vi": "gấp đôi",
+   "emoji": "✌️",
+   "ipa": "ˈdʌbəl"
+  },
+  {
+   "id": "e283-v05",
+   "en": "triple",
+   "vi": "gấp ba",
+   "emoji": "🔱",
+   "ipa": "ˈtrɪpəl"
+  },
+  {
+   "id": "e283-v06",
+   "en": "decimal point",
+   "vi": "dấu thập phân",
+   "emoji": "🔵",
+   "ipa": "ˈdɛsɪməl pɔɪnt"
+  },
+  {
+   "id": "e283-v07",
+   "en": "roughly",
+   "vi": "xấp xỉ",
+   "emoji": "📏",
+   "ipa": "ˈrʌfli"
+  },
+  {
+   "id": "e283-v08",
+   "en": "total",
+   "vi": "tổng cộng",
+   "emoji": "🧮",
+   "ipa": "ˈtoʊtəl"
+  },
+  {
+   "id": "e283-v09",
+   "en": "per person",
+   "vi": "tính theo đầu người",
+   "emoji": "🧍",
+   "ipa": "pɜːr ˈpɜːrsən"
+  },
+  {
+   "id": "e283-v10",
+   "en": "percentage",
+   "vi": "tỷ lệ phần trăm",
+   "emoji": "📶",
+   "ipa": "pərˈsɛntɪdʒ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e283-p01",
+   "en": "About forty percent of people here farm.",
+   "vi": "Khoảng bốn mươi phần trăm người ở đây làm nông.",
+   "reply_en": "And the rest?"
+  },
+  {
+   "id": "e283-p02",
+   "en": "The population has doubled since 1990.",
+   "vi": "Dân số đã tăng gấp đôi từ năm 1990.",
+   "reply_en": "That's a big change."
+  },
+  {
+   "id": "e283-p03",
+   "en": "It costs roughly two and a half billion dong.",
+   "vi": "Nó tốn xấp xỉ hai tỷ rưỡi đồng.",
+   "reply_en": "Is that all?"
+  },
+  {
+   "id": "e283-p04",
+   "en": "Nearly two thirds are under thirty.",
+   "vi": "Gần hai phần ba dưới ba mươi tuổi.",
+   "reply_en": "A young town."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Đọc số lớn",
+  "explain_vi": "thousand, million, billion không thêm s khi có số đứng trước: five million. Số thập phân đọc point: 2.5 là two point five. Người Mỹ thường bỏ and: 306 đọc là three hundred six.",
+  "examples": [
+   "three million people",
+   "zero point five"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e283-v06",
+   "say": "decimal point",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "một tỷ",
+    "dấu thập phân",
+    "gấp ba"
+   ],
+   "answer": "dấu thập phân",
+   "show": "decimal point: dấu thập phân"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e283-v01",
+   "say": "billion",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tính theo đầu người",
+    "một tỷ",
+    "dấu thập phân"
+   ],
+   "answer": "một tỷ",
+   "show": "billion: một tỷ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e283-v07",
+   "say": "roughly",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "total",
+    "fraction",
+    "roughly"
+   ],
+   "answer": "roughly",
+   "show": "roughly: xấp xỉ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e283-v10",
+   "say": "percentage",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "percentage",
+    "per person",
+    "decimal point"
+   ],
+   "answer": "percentage",
+   "show": "percentage: tỷ lệ phần trăm"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "decimal point",
+     "dấu thập phân"
+    ],
+    [
+     "roughly",
+     "xấp xỉ"
+    ],
+    [
+     "two thirds",
+     "hai phần ba"
+    ],
+    [
+     "triple",
+     "gấp ba"
+    ],
+    [
+     "double",
+     "gấp đôi"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phân số",
+   "options": [
+    "fraction",
+    "triple",
+    "total"
+   ],
+   "answer": "fraction"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "gấp đôi",
+   "options": [
+    "per person",
+    "double",
+    "total"
+   ],
+   "answer": "double"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The city has about eight ___ people.",
+   "options": [
+    "millions of",
+    "millions",
+    "million"
+   ],
+   "answer": "million",
+   "show": "The city has about eight million people."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "One ___ four children walk to school.",
+   "options": [
+    "from",
+    "in",
+    "at"
+   ],
+   "answer": "in",
+   "show": "One in four children walk to school."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Prices are three times ___ than before.",
+   "options": [
+    "higher",
+    "high",
+    "highest"
+   ],
+   "answer": "higher",
+   "show": "Prices are three times higher than before."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Thousands ___ visitors come every year.",
+   "options": [
+    "off",
+    "for",
+    "of"
+   ],
+   "answer": "of",
+   "show": "Thousands of visitors come every year."
+  },
+  {
+   "type": "arrange",
+   "vi": "Dân số đã tăng gấp đôi từ năm 1990.",
+   "words": [
+    "since",
+    "1990",
+    "population",
+    "the",
+    "doubled",
+    "has"
+   ],
+   "answer": "the population has doubled since 1990",
+   "show": "The population has doubled since 1990."
+  },
+  {
+   "type": "arrange",
+   "vi": "Khoảng bốn mươi phần trăm người ở đây làm nông.",
+   "words": [
+    "farm",
+    "here",
+    "about",
+    "of",
+    "percent",
+    "forty",
+    "people"
+   ],
+   "answer": "about forty percent of people here farm",
+   "show": "About forty percent of people here farm."
+  },
+  {
+   "type": "type",
+   "audio_id": "e283-p04",
+   "say": "Nearly two thirds are under thirty.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Nearly two thirds are under thirty."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e283-d01",
+     "who": "A",
+     "en": "How many people live in your district now?",
+     "vi": ""
+    },
+    {
+     "id": "e283-d02",
+     "who": "B",
+     "en": "Just over three hundred thousand.",
+     "vi": ""
+    },
+    {
+     "id": "e283-d03",
+     "who": "A",
+     "en": "And how many work in farming?",
+     "vi": ""
+    },
+    {
+     "id": "e283-d04",
+     "who": "B",
+     "en": "It used to be about two thirds. Now it's roughly a quarter.",
+     "vi": ""
+    },
+    {
+     "id": "e283-d05",
+     "who": "A",
+     "en": "That's a big drop. Where did the others go?",
+     "vi": ""
+    },
+    {
+     "id": "e283-d06",
+     "who": "B",
+     "en": "Factories, mostly. Around forty percent work in them.",
+     "vi": ""
+    },
+    {
+     "id": "e283-d07",
+     "who": "A",
+     "en": "Has the population grown?",
+     "vi": ""
+    },
+    {
+     "id": "e283-d08",
+     "who": "B",
+     "en": "It's almost doubled. The price of land has done far more than double.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How many people live in the district?",
+     "options": [
+      "Over three hundred thousand",
+      "About thirty thousand",
+      "Three million"
+     ],
+     "answer": "Over three hundred thousand"
+    },
+    {
+     "q": "Where do many people work now?",
+     "options": [
+      "In factories",
+      "In offices abroad",
+      "On farms"
+     ],
+     "answer": "In factories"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r283",
+   "text": "Numbers are easy to say and hard to feel. We are told that billions of cups of coffee are drunk every day, or that a city throws away nine thousand tons of trash, and we nod and feel nothing at all. My daughter's math teacher has a good trick. She asks the children to turn large numbers into small, local ones. If our village had only a hundred people, she says, how many would be children? Twenty-eight. How many would be over seventy? Six. How many would own a motorbike? Ninety-one, and at this point a boy objected that his grandmother had three. The children argued for the whole lesson. They checked one another's answers, which had never happened before. One of them went home and informed her father that he was part of the thirty-five percent who snore.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What is the teacher's trick?",
+     "options": [
+      "Imagining a village of one hundred people",
+      "Using very large numbers",
+      "Counting the trash"
+     ],
+     "answer": "Imagining a village of one hundred people"
+    },
+    {
+     "q": "What was new about the lesson?",
+     "options": [
+      "Students checked each other's answers",
+      "Nobody spoke",
+      "The teacher left early"
+     ],
+     "answer": "Students checked each other's answers"
+    },
+    {
+     "q": "How many of the hundred people would own a motorbike?",
+     "options": [
+      "Twenty-eight",
+      "Six",
+      "Ninety-one"
+     ],
+     "answer": "Ninety-one"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Khoảng một phần tư dân số là trẻ em.",
+    "answers": [
+     "About a quarter of the population are children.",
+     "About a quarter of the population is children.",
+     "About one quarter of the population are children.",
+     "Roughly a quarter of the population are children."
+    ]
+   },
+   {
+    "vi": "Giá đã tăng gấp đôi.",
+    "answers": [
+     "The price has doubled.",
+     "Prices have doubled."
+    ]
+   },
+   {
+    "audio_id": "e283-d03",
+    "answers": [
+     "And how many work in farming?"
+    ]
+   },
+   {
+    "audio_id": "e283-d06",
+    "answers": [
+     "Factories, mostly. Around forty percent work in them."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Giới thiệu quê bạn bằng ít nhất bốn con số.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Đọc vài số liệu về quê mình cho khách",
+  "role": "một vị khách đang làm khảo cứu"
+ },
+ "pron": {
+  "title": "Nhấn để đính chính",
+  "explain": "Muốn sửa thông tin sai, hãy nhấn đúng từ cần sửa: I said fifTEEN, not FIFty. Từ được nhấn đọc to hơn, cao hơn và dài hơn.",
+  "words": [
+   {
+    "id": "w48-01",
+    "en": "thirteen, thirty",
+    "ipa": "θɜːrˈtiːn ˈθɜːrti"
+   },
+   {
+    "id": "w48-02",
+    "en": "fifteen, fifty",
+    "ipa": "fɪfˈtiːn ˈfɪfti"
+   },
+   {
+    "id": "w48-03",
+    "en": "I said Tuesday, not Thursday",
+    "ipa": "aɪ sɛd ˈtuːzdeɪ nɑːt ˈθɜːrzdeɪ"
+   },
+   {
+    "id": "w48-04",
+    "en": "the red one, not the green one",
+    "ipa": "ðə rɛd wʌn nɑːt ðə ɡriːn wʌn"
+   }
+  ]
+ }
+}

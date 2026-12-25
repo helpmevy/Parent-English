@@ -1,0 +1,483 @@
+{
+ "day": 338,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Cân bằng việc và đời",
+ "hero": "⚖️",
+ "goal": "Nói áp lực công việc, cách nghỉ ngơi và giữ giới hạn.",
+ "vocab": [
+  {
+   "id": "e338-v01",
+   "en": "work-life balance",
+   "vi": "cân bằng việc và đời sống",
+   "emoji": "⚖️",
+   "ipa": "wɜːrk laɪf ˈbæləns"
+  },
+  {
+   "id": "e338-v02",
+   "en": "overwork",
+   "vi": "làm việc quá sức",
+   "emoji": "🏋️",
+   "ipa": "ˌoʊvərˈwɜːrk"
+  },
+  {
+   "id": "e338-v03",
+   "en": "workaholic",
+   "vi": "người nghiện việc",
+   "emoji": "🐝",
+   "ipa": "ˌwɜːrkəˈhɑːlɪk"
+  },
+  {
+   "id": "e338-v04",
+   "en": "unplug",
+   "vi": "dứt đầu óc khỏi việc",
+   "emoji": "🔌",
+   "ipa": "ʌnˈplʌɡ"
+  },
+  {
+   "id": "e338-v05",
+   "en": "quality time",
+   "vi": "thì giờ trọn vẹn bên nhau",
+   "emoji": "👨‍👩‍👧",
+   "ipa": "ˈkwɑːləti taɪm"
+  },
+  {
+   "id": "e338-v06",
+   "en": "recharge",
+   "vi": "nạp lại sức",
+   "emoji": "🔋",
+   "ipa": "rɪˈtʃɑːrdʒ"
+  },
+  {
+   "id": "e338-v07",
+   "en": "exhaustion",
+   "vi": "sự kiệt quệ",
+   "emoji": "🫠",
+   "ipa": "ɪɡˈzɔːstʃən"
+  },
+  {
+   "id": "e338-v08",
+   "en": "slow down",
+   "vi": "chậm lại một chút",
+   "emoji": "🐢",
+   "ipa": "sloʊ daʊn"
+  },
+  {
+   "id": "e338-v09",
+   "en": "put first",
+   "vi": "đặt lên hàng đầu",
+   "emoji": "🥇",
+   "ipa": "pʊt fɜːrst"
+  },
+  {
+   "id": "e338-v10",
+   "en": "take a day off",
+   "vi": "xin nghỉ một ngày",
+   "emoji": "🏖️",
+   "ipa": "teɪk ə deɪ ɔːf"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e338-p01",
+   "en": "I find it hard to unplug after work.",
+   "vi": "Tan làm rồi mà tôi vẫn khó dứt đầu óc ra.",
+   "reply_en": "Same here."
+  },
+  {
+   "id": "e338-p02",
+   "en": "We try to have one evening without screens.",
+   "vi": "Nhà tôi cố giữ một tối không đụng màn hình.",
+   "reply_en": "Does it work?"
+  },
+  {
+   "id": "e338-p03",
+   "en": "You can't pour from an empty cup.",
+   "vi": "Cốc rỗng thì lấy gì mà rót.",
+   "reply_en": "That's a good saying."
+  },
+  {
+   "id": "e338-p04",
+   "en": "I need a weekend to recharge.",
+   "vi": "Tôi cần một cuối tuần để nạp lại sức.",
+   "reply_en": "Take one."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ý kiến có điều kiện",
+  "explain_vi": "It depends on..., It depends whether..., That's fine as long as... Nêu cả ngoại lệ thì ý kiến chắc hơn.",
+  "examples": [
+   "It depends on the job.",
+   "It's fine as long as it doesn't last."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e338-v06",
+   "say": "recharge",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "dứt đầu óc khỏi việc",
+    "cân bằng việc và đời sống",
+    "nạp lại sức"
+   ],
+   "answer": "nạp lại sức",
+   "show": "recharge: nạp lại sức"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e338-v05",
+   "say": "quality time",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "làm việc quá sức",
+    "thì giờ trọn vẹn bên nhau",
+    "dứt đầu óc khỏi việc"
+   ],
+   "answer": "thì giờ trọn vẹn bên nhau",
+   "show": "quality time: thì giờ trọn vẹn bên nhau"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e338-v08",
+   "say": "slow down",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "slow down",
+    "take a day off",
+    "work-life balance"
+   ],
+   "answer": "slow down",
+   "show": "slow down: chậm lại một chút"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e338-v04",
+   "say": "unplug",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "unplug",
+    "quality time",
+    "slow down"
+   ],
+   "answer": "unplug",
+   "show": "unplug: dứt đầu óc khỏi việc"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "workaholic",
+     "người nghiện việc"
+    ],
+    [
+     "unplug",
+     "dứt đầu óc khỏi việc"
+    ],
+    [
+     "recharge",
+     "nạp lại sức"
+    ],
+    [
+     "overwork",
+     "làm việc quá sức"
+    ],
+    [
+     "work-life balance",
+     "cân bằng việc và đời sống"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đặt lên hàng đầu",
+   "options": [
+    "quality time",
+    "workaholic",
+    "put first"
+   ],
+   "answer": "put first"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "xin nghỉ một ngày",
+   "options": [
+    "take a day off",
+    "workaholic",
+    "overwork"
+   ],
+   "answer": "take a day off"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He's ___ a workaholic that he never takes a vacation.",
+   "options": [
+    "so",
+    "too",
+    "such"
+   ],
+   "answer": "such",
+   "show": "He's such a workaholic that he never takes a vacation."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I can't turn my brain ___ at night.",
+   "options": [
+    "off",
+    "over",
+    "up"
+   ],
+   "answer": "off",
+   "show": "I can't turn my brain off at night."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It all depends ___ your situation.",
+   "options": [
+    "on",
+    "of",
+    "from"
+   ],
+   "answer": "on",
+   "show": "It all depends on your situation."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Money matters, but I put my family ___.",
+   "options": [
+    "firstly",
+    "first",
+    "at first"
+   ],
+   "answer": "first",
+   "show": "Money matters, but I put my family first."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nhà tôi cố giữ một tối không đụng màn hình.",
+   "words": [
+    "without",
+    "screens",
+    "try",
+    "to",
+    "evening",
+    "one",
+    "we",
+    "have"
+   ],
+   "answer": "we try to have one evening without screens",
+   "show": "We try to have one evening without screens."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cốc rỗng thì lấy gì mà rót.",
+   "words": [
+    "can't",
+    "you",
+    "from",
+    "an",
+    "pour",
+    "cup",
+    "empty"
+   ],
+   "answer": "you can't pour from an empty cup",
+   "show": "You can't pour from an empty cup."
+  },
+  {
+   "type": "type",
+   "audio_id": "e338-p04",
+   "say": "I need a weekend to recharge.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I need a weekend to recharge."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e338-d01",
+     "who": "A",
+     "en": "You answered my message at midnight.",
+     "vi": ""
+    },
+    {
+     "id": "e338-d02",
+     "who": "B",
+     "en": "I couldn't sleep, so I thought I'd clear a few things.",
+     "vi": ""
+    },
+    {
+     "id": "e338-d03",
+     "who": "A",
+     "en": "That's exactly how I ended up in the hospital two years ago.",
+     "vi": ""
+    },
+    {
+     "id": "e338-d04",
+     "who": "B",
+     "en": "Seriously?",
+     "vi": ""
+    },
+    {
+     "id": "e338-d05",
+     "who": "A",
+     "en": "Exhaustion. I'd convinced myself that nobody else could do my job.",
+     "vi": ""
+    },
+    {
+     "id": "e338-d06",
+     "who": "B",
+     "en": "Could they?",
+     "vi": ""
+    },
+    {
+     "id": "e338-d07",
+     "who": "A",
+     "en": "Immediately. Slightly better, in fact.",
+     "vi": ""
+    },
+    {
+     "id": "e338-d08",
+     "who": "B",
+     "en": "All right. I'll turn it off at eight. Starting tomorrow.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What happened to the first speaker two years ago?",
+     "options": [
+      "Moving abroad",
+      "Losing the job",
+      "A stay in the hospital from exhaustion"
+     ],
+     "answer": "A stay in the hospital from exhaustion"
+    },
+    {
+     "q": "What did the first speaker discover?",
+     "options": [
+      "Others could do the job well",
+      "Nobody else could do it",
+      "The job was very easy"
+     ],
+     "answer": "Others could do the job well"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r338",
+   "text": "A company not far from here decided to improve the balance between work and life. First it bought a ping-pong table, which was used once, by a visitor. Next it held a Saturday seminar on the importance of weekends. Then it hired a manager of wellbeing, who sent her advice at eleven at night. The staff remained tired. At last an accountant, who was retiring and had nothing to fear, made a suggestion. \"Let people go home,\" she said, \"at the time written in their contracts.\" This was discussed for two months. It was tried in one department as an experiment. Production did not fall. Sick days did. The management was very pleased with its discovery and has since presented it at two conferences, both held on Saturdays.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the accountant suggest?",
+     "options": [
+      "Let people leave on time",
+      "Hire one more manager",
+      "Buy another game table"
+     ],
+     "answer": "Let people leave on time"
+    },
+    {
+     "q": "What is funny about the conferences?",
+     "options": [
+      "They were about ping-pong",
+      "They were held on the weekend",
+      "Nobody attended them"
+     ],
+     "answer": "They were held on the weekend"
+    },
+    {
+     "q": "What happened in the department that tried it?",
+     "options": [
+      "Sick days fell",
+      "Production fell",
+      "Everyone retired"
+     ],
+     "answer": "Sick days fell"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cái đó còn tùy hoàn cảnh.",
+    "answers": [
+     "That depends on the situation.",
+     "It depends on the situation.",
+     "That depends on the circumstances.",
+     "It depends on the circumstances."
+    ]
+   },
+   {
+    "vi": "Tôi cần nghỉ ngơi để lấy lại sức.",
+    "answers": [
+     "I need a rest to recharge.",
+     "I need to rest to recharge.",
+     "I need some rest to recharge my batteries.",
+     "I need to rest and recharge."
+    ]
+   },
+   {
+    "audio_id": "e338-d07",
+    "answers": [
+     "Immediately. Slightly better, in fact."
+    ]
+   },
+   {
+    "audio_id": "e338-d01",
+    "answers": [
+     "You answered my message at midnight."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Bạn cân bằng công việc và đời sống ra sao? Điều gì cần đổi?",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Khuyên người bạn đang làm việc quên ăn quên ngủ",
+  "role": "một người bạn nghiện việc"
+ },
+ "pron": {
+  "title": "Giữ âm cuối khi nói nhanh",
+  "explain": "Nói nhanh vẫn phải giữ âm cuối vì đó là thứ phân biệt nghĩa. Người bản ngữ có thể lướt /t/ kẹp giữa hai phụ âm như last night, nhưng -s, -ed và âm cuối đứng trước nguyên âm thì luôn giữ.",
+  "words": [
+   {
+    "id": "w57-01",
+    "en": "last night",
+    "ipa": "læst naɪt"
+   },
+   {
+    "id": "w57-02",
+    "en": "next week",
+    "ipa": "nɛkst wiːk"
+   },
+   {
+    "id": "w57-03",
+    "en": "cold drink",
+    "ipa": "koʊld drɪŋk"
+   },
+   {
+    "id": "w57-04",
+    "en": "asked for",
+    "ipa": "æskt fɔːr"
+   },
+   {
+    "id": "w57-05",
+    "en": "hold the door",
+    "ipa": "hoʊld ðə dɔːr"
+   },
+   {
+    "id": "w57-06",
+    "en": "helped me",
+    "ipa": "hɛlpt miː"
+   }
+  ]
+ }
+}

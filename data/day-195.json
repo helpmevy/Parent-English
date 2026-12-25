@@ -1,0 +1,464 @@
+{
+ "day": 195,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Bị động hiện tại: is made",
+ "hero": "🏭",
+ "goal": "Nói quy trình khi người làm không quan trọng.",
+ "vocab": [
+  {
+   "id": "e195-v01",
+   "en": "produce",
+   "vi": "sản xuất ra",
+   "emoji": "🏭",
+   "ipa": "prəˈduːs"
+  },
+  {
+   "id": "e195-v02",
+   "en": "harvest",
+   "vi": "thu hoạch",
+   "emoji": "🌾",
+   "ipa": "ˈhɑːrvɪst"
+  },
+  {
+   "id": "e195-v03",
+   "en": "dried",
+   "vi": "được phơi khô",
+   "emoji": "☀️",
+   "ipa": "draɪd"
+  },
+  {
+   "id": "e195-v04",
+   "en": "roasted",
+   "vi": "được rang",
+   "emoji": "🔥",
+   "ipa": "ˈroʊstɪd"
+  },
+  {
+   "id": "e195-v05",
+   "en": "ground",
+   "vi": "được xay",
+   "emoji": "⚙️",
+   "ipa": "ɡraʊnd"
+  },
+  {
+   "id": "e195-v06",
+   "en": "packed",
+   "vi": "được đóng gói",
+   "emoji": "📦",
+   "ipa": "pækt"
+  },
+  {
+   "id": "e195-v07",
+   "en": "export",
+   "vi": "xuất khẩu",
+   "emoji": "🚢",
+   "ipa": "ɪkˈspɔːrt"
+  },
+  {
+   "id": "e195-v08",
+   "en": "workshop",
+   "vi": "xưởng thủ công",
+   "emoji": "🛠️",
+   "ipa": "ˈwɜːrkʃɑːp"
+  },
+  {
+   "id": "e195-v09",
+   "en": "by hand",
+   "vi": "bằng tay",
+   "emoji": "✋",
+   "ipa": "baɪ hænd"
+  },
+  {
+   "id": "e195-v10",
+   "en": "barrel",
+   "vi": "thùng gỗ lớn",
+   "emoji": "🛢️",
+   "ipa": "ˈbærəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e195-p01",
+   "en": "Coffee is grown in the highlands.",
+   "vi": "Cà phê được trồng ở cao nguyên.",
+   "reply_en": "Is it picked by machine?"
+  },
+  {
+   "id": "e195-p02",
+   "en": "The beans are picked by hand.",
+   "vi": "Hạt được hái bằng tay.",
+   "reply_en": "That must take a long time."
+  },
+  {
+   "id": "e195-p03",
+   "en": "They're dried in the sun for two weeks.",
+   "vi": "Chúng được phơi nắng hai tuần.",
+   "reply_en": "And then roasted?"
+  },
+  {
+   "id": "e195-p04",
+   "en": "Most of it is exported.",
+   "vi": "Phần lớn được xuất khẩu.",
+   "reply_en": "Where to?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "am, is, are + phân từ",
+  "explain_vi": "Câu bị động nhấn vào việc và vật, không nhấn người làm. Muốn nêu người làm thì thêm by.",
+  "examples": [
+   "English is spoken here.",
+   "The rice is cut by hand."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e195-v05",
+   "say": "ground",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "được phơi khô",
+    "được xay",
+    "thùng gỗ lớn"
+   ],
+   "answer": "được xay",
+   "show": "ground: được xay"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e195-v08",
+   "say": "workshop",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "được phơi khô",
+    "thùng gỗ lớn",
+    "xưởng thủ công"
+   ],
+   "answer": "xưởng thủ công",
+   "show": "workshop: xưởng thủ công"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e195-v10",
+   "say": "barrel",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "produce",
+    "barrel",
+    "packed"
+   ],
+   "answer": "barrel",
+   "show": "barrel: thùng gỗ lớn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e195-v02",
+   "say": "harvest",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "packed",
+    "dried",
+    "harvest"
+   ],
+   "answer": "harvest",
+   "show": "harvest: thu hoạch"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "workshop",
+     "xưởng thủ công"
+    ],
+    [
+     "export",
+     "xuất khẩu"
+    ],
+    [
+     "harvest",
+     "thu hoạch"
+    ],
+    [
+     "ground",
+     "được xay"
+    ],
+    [
+     "dried",
+     "được phơi khô"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bằng tay",
+   "options": [
+    "harvest",
+    "ground",
+    "by hand"
+   ],
+   "answer": "by hand"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sản xuất ra",
+   "options": [
+    "by hand",
+    "produce",
+    "harvest"
+   ],
+   "answer": "produce"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Rice ___ grown all over Vietnam.",
+   "options": [
+    "is",
+    "are",
+    "does"
+   ],
+   "answer": "is",
+   "show": "Rice is grown all over Vietnam."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The coffee is ___ before it is sold.",
+   "options": [
+    "roasting",
+    "roast",
+    "roasted"
+   ],
+   "answer": "roasted",
+   "show": "The coffee is roasted before it is sold."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The shoes ___ made in this workshop.",
+   "options": [
+    "is",
+    "are",
+    "be"
+   ],
+   "answer": "are",
+   "show": "The shoes are made in this workshop."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "These hats are made ___ village women.",
+   "options": [
+    "at",
+    "by",
+    "from"
+   ],
+   "answer": "by",
+   "show": "These hats are made by village women."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cà phê được trồng ở cao nguyên.",
+   "words": [
+    "coffee",
+    "grown",
+    "is",
+    "highlands",
+    "the",
+    "in"
+   ],
+   "answer": "coffee is grown in the highlands",
+   "show": "Coffee is grown in the highlands."
+  },
+  {
+   "type": "arrange",
+   "vi": "Phần lớn được xuất khẩu.",
+   "words": [
+    "exported",
+    "it",
+    "most",
+    "of",
+    "is"
+   ],
+   "answer": "most of it is exported",
+   "show": "Most of it is exported."
+  },
+  {
+   "type": "type",
+   "audio_id": "e195-p02",
+   "say": "The beans are picked by hand.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The beans are picked by hand."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e195-d01",
+     "who": "A",
+     "en": "So this is where the fish sauce is made?",
+     "vi": ""
+    },
+    {
+     "id": "e195-d02",
+     "who": "B",
+     "en": "That's right. The fish are mixed with salt in these wooden barrels.",
+     "vi": ""
+    },
+    {
+     "id": "e195-d03",
+     "who": "A",
+     "en": "How long are they kept here?",
+     "vi": ""
+    },
+    {
+     "id": "e195-d04",
+     "who": "B",
+     "en": "At least twelve months.",
+     "vi": ""
+    },
+    {
+     "id": "e195-d05",
+     "who": "A",
+     "en": "A whole year! Is anything else added?",
+     "vi": ""
+    },
+    {
+     "id": "e195-d06",
+     "who": "B",
+     "en": "Nothing at all. Just fish, salt and time.",
+     "vi": ""
+    },
+    {
+     "id": "e195-d07",
+     "who": "A",
+     "en": "And where is it sold?",
+     "vi": ""
+    },
+    {
+     "id": "e195-d08",
+     "who": "B",
+     "en": "Some is sold here, and some is sent abroad.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is made here?",
+     "options": [
+      "Soy milk",
+      "Fish sauce",
+      "Rice wine"
+     ],
+     "answer": "Fish sauce"
+    },
+    {
+     "q": "How long is it kept in the barrels?",
+     "options": [
+      "One month",
+      "Two weeks",
+      "At least twelve months"
+     ],
+     "answer": "At least twelve months"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r195",
+   "text": "In our village, conical hats are made by hand. Leaves are brought down from the mountains and dried in the sun. They are pressed flat with a hot iron. Then they are sewn onto bamboo rings with very thin thread. One hat is finished in about half a day. Many are bought by tourists, but the best ones are still kept for people who work in the fields. My grandmother has made hats since she was eight. Today she is seventy-nine, and her eyes are not very good, so the thread is put through the needle by my little cousin. They sit together at the door every afternoon. \"How many hats have you made?\" a tourist asked her once. She looked at the road for a while. \"Enough,\" she said, \"to cover every head in this province.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Where do the leaves come from?",
+     "options": [
+      "The mountains",
+      "A factory",
+      "The sea"
+     ],
+     "answer": "The mountains"
+    },
+    {
+     "q": "Who gets the best hats?",
+     "options": [
+      "People who work in the fields",
+      "Tourists",
+      "Shop owners"
+     ],
+     "answer": "People who work in the fields"
+    },
+    {
+     "q": "How does the little cousin help?",
+     "options": [
+      "He brings down the leaves",
+      "He sells hats to tourists",
+      "He puts the thread through the needle"
+     ],
+     "answer": "He puts the thread through the needle"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cà phê được trồng ở Tây Nguyên.",
+    "answers": [
+     "Coffee is grown in the Central Highlands.",
+     "Coffee is grown in the highlands."
+    ]
+   },
+   {
+    "vi": "Những cái nón này được làm bằng tay.",
+    "answers": [
+     "These hats are made by hand."
+    ]
+   },
+   {
+    "audio_id": "e195-d07",
+    "answers": [
+     "And where is it sold?"
+    ]
+   },
+   {
+    "audio_id": "e195-d03",
+    "answers": [
+     "How long are they kept here?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Một món đồ hoặc món ăn ở quê bạn được làm ra thế nào? Dùng \"is made\", \"are sold\".",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Dẫn khách tham quan xưởng và giải thích quy trình",
+  "role": "khách tham quan hỏi nhiều"
+ },
+ "pron": {
+  "title": "Âm yếu của of, to, for, and",
+  "explain": "of /əv/, to /tə/, for /fər/, and /ən/ đọc rất nhẹ và dính vào từ bên cạnh. Nghe quen thì mới theo kịp người bản ngữ.",
+  "words": [
+   {
+    "id": "w33-01",
+    "en": "a cup of tea",
+    "ipa": "ə kʌp ʌv tiː"
+   },
+   {
+    "id": "w33-02",
+    "en": "go to bed",
+    "ipa": "ɡoʊ tuː bɛd"
+   },
+   {
+    "id": "w33-03",
+    "en": "for a while",
+    "ipa": "fɔːr ə waɪl"
+   },
+   {
+    "id": "w33-04",
+    "en": "bread and butter",
+    "ipa": "brɛd ænd ˈbʌtər"
+   }
+  ]
+ }
+}

@@ -1,0 +1,477 @@
+{
+ "day": 213,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Ước gì: I wish",
+ "hero": "🌠",
+ "goal": "Nói điều mình mong khác đi so với bây giờ.",
+ "vocab": [
+  {
+   "id": "e213-v01",
+   "en": "wish",
+   "vi": "ước sao",
+   "emoji": "🌠",
+   "ipa": "wɪʃ"
+  },
+  {
+   "id": "e213-v02",
+   "en": "if only",
+   "vi": "giá như",
+   "emoji": "🙏",
+   "ipa": "ɪf ˈoʊnli"
+  },
+  {
+   "id": "e213-v03",
+   "en": "sing in tune",
+   "vi": "hát đúng nhịp",
+   "emoji": "🎤",
+   "ipa": "sɪŋ ɪn tuːn"
+  },
+  {
+   "id": "e213-v04",
+   "en": "whistle",
+   "vi": "huýt sáo",
+   "emoji": "😗",
+   "ipa": "ˈwɪsəl"
+  },
+  {
+   "id": "e213-v05",
+   "en": "noisy neighbors",
+   "vi": "hàng xóm ồn ào",
+   "emoji": "📢",
+   "ipa": "ˈnɔɪzi ˈneɪbərz"
+  },
+  {
+   "id": "e213-v06",
+   "en": "live closer",
+   "vi": "sống gần hơn",
+   "emoji": "📍",
+   "ipa": "lɪv ˈkloʊsər"
+  },
+  {
+   "id": "e213-v07",
+   "en": "play an instrument",
+   "vi": "chơi nhạc cụ",
+   "emoji": "🎻",
+   "ipa": "pleɪ æn ˈɪnstrəmənt"
+  },
+  {
+   "id": "e213-v08",
+   "en": "interrupt",
+   "vi": "chen ngang lời",
+   "emoji": "✋",
+   "ipa": "ˌɪntəˈrʌpt"
+  },
+  {
+   "id": "e213-v09",
+   "en": "fluently",
+   "vi": "một cách lưu loát",
+   "emoji": "💬",
+   "ipa": "ˈfluːəntli"
+  },
+  {
+   "id": "e213-v10",
+   "en": "rent nearby",
+   "vi": "thuê nhà gần đó",
+   "emoji": "🔑",
+   "ipa": "rɛnt nɪrˈbaɪ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e213-p01",
+   "en": "I wish I had more free time.",
+   "vi": "Ước gì tôi có thêm thời gian rỗi.",
+   "reply_en": "Don't we all!"
+  },
+  {
+   "id": "e213-p02",
+   "en": "I wish I could play an instrument.",
+   "vi": "Ước gì tôi biết chơi nhạc cụ.",
+   "reply_en": "It's not too late."
+  },
+  {
+   "id": "e213-p03",
+   "en": "I wish you lived closer.",
+   "vi": "Ước gì bạn ở gần hơn.",
+   "reply_en": "Me too."
+  },
+  {
+   "id": "e213-p04",
+   "en": "If only it would stop raining!",
+   "vi": "Giá như trời chịu tạnh mưa!",
+   "reply_en": "The farmers like it."
+  }
+ ],
+ "grammar_tip": {
+  "title": "wish + quá khứ",
+  "explain_vi": "Mong hiện tại khác đi: I wish I had, I wish I were, I wish I could. Bực mình muốn ai đổi thói quen: I wish you would stop.",
+  "examples": [
+   "I wish I knew.",
+   "I wish he would call."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e213-v09",
+   "say": "fluently",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "một cách lưu loát",
+    "hàng xóm ồn ào",
+    "giá như"
+   ],
+   "answer": "một cách lưu loát",
+   "show": "fluently: một cách lưu loát"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e213-v08",
+   "say": "interrupt",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "huýt sáo",
+    "sống gần hơn",
+    "chen ngang lời"
+   ],
+   "answer": "chen ngang lời",
+   "show": "interrupt: chen ngang lời"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e213-v03",
+   "say": "sing in tune",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sing in tune",
+    "whistle",
+    "interrupt"
+   ],
+   "answer": "sing in tune",
+   "show": "sing in tune: hát đúng nhịp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e213-v10",
+   "say": "rent nearby",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "noisy neighbors",
+    "rent nearby",
+    "sing in tune"
+   ],
+   "answer": "rent nearby",
+   "show": "rent nearby: thuê nhà gần đó"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "play an instrument",
+     "chơi nhạc cụ"
+    ],
+    [
+     "interrupt",
+     "chen ngang lời"
+    ],
+    [
+     "noisy neighbors",
+     "hàng xóm ồn ào"
+    ],
+    [
+     "fluently",
+     "một cách lưu loát"
+    ],
+    [
+     "whistle",
+     "huýt sáo"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hàng xóm ồn ào",
+   "options": [
+    "fluently",
+    "noisy neighbors",
+    "wish"
+   ],
+   "answer": "noisy neighbors"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sống gần hơn",
+   "options": [
+    "rent nearby",
+    "sing in tune",
+    "live closer"
+   ],
+   "answer": "live closer"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I wish I ___ speak French.",
+   "options": [
+    "could",
+    "can",
+    "will"
+   ],
+   "answer": "could",
+   "show": "I wish I could speak French."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I wish my house ___ bigger.",
+   "options": [
+    "will be",
+    "were",
+    "is"
+   ],
+   "answer": "were",
+   "show": "I wish my house were bigger."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I wish you ___ stop interrupting me.",
+   "options": [
+    "do",
+    "will",
+    "would"
+   ],
+   "answer": "would",
+   "show": "I wish you would stop interrupting me."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She wishes she ___ so far from work.",
+   "options": [
+    "didn't live",
+    "doesn't live",
+    "won't live"
+   ],
+   "answer": "didn't live",
+   "show": "She wishes she didn't live so far from work."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ước gì tôi biết chơi nhạc cụ.",
+   "words": [
+    "I",
+    "play",
+    "an",
+    "wish",
+    "I",
+    "could",
+    "instrument"
+   ],
+   "answer": "I wish I could play an instrument",
+   "show": "I wish I could play an instrument."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ước gì bạn ở gần hơn.",
+   "words": [
+    "I",
+    "you",
+    "lived",
+    "wish",
+    "closer"
+   ],
+   "answer": "I wish you lived closer",
+   "show": "I wish you lived closer."
+  },
+  {
+   "type": "type",
+   "audio_id": "e213-p02",
+   "say": "I wish I could play an instrument.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I wish I could play an instrument."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e213-d01",
+     "who": "A",
+     "en": "I wish it were Saturday.",
+     "vi": ""
+    },
+    {
+     "id": "e213-d02",
+     "who": "B",
+     "en": "It's only Monday!",
+     "vi": ""
+    },
+    {
+     "id": "e213-d03",
+     "who": "A",
+     "en": "I know. I wish I didn't have to sit in traffic for two hours.",
+     "vi": ""
+    },
+    {
+     "id": "e213-d04",
+     "who": "B",
+     "en": "Why don't you move closer to your office?",
+     "vi": ""
+    },
+    {
+     "id": "e213-d05",
+     "who": "A",
+     "en": "I wish I could. The rents there are terrible.",
+     "vi": ""
+    },
+    {
+     "id": "e213-d06",
+     "who": "B",
+     "en": "You could listen to English on the way.",
+     "vi": ""
+    },
+    {
+     "id": "e213-d07",
+     "who": "A",
+     "en": "I do. I just wish the man next to me on the bus would stop singing.",
+     "vi": ""
+    },
+    {
+     "id": "e213-d08",
+     "who": "B",
+     "en": "If only he sang well!",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the first speaker hate?",
+     "options": [
+      "Learning English",
+      "The weekend",
+      "Two hours in traffic"
+     ],
+     "answer": "Two hours in traffic"
+    },
+    {
+     "q": "Why don't they move closer to work?",
+     "options": [
+      "They love their neighbors",
+      "The rent is too high",
+      "The office is moving"
+     ],
+     "answer": "The rent is too high"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r213",
+   "text": "My grandmother has a list of wishes, and none of them are large. She wishes her knees didn't hurt. She wishes the bread man would come before seven. She wishes my uncle would call more often. Last Tet I asked if she wished she were young again. She thought about it while she peeled an orange. \"And do all that washing by hand?\" she said. \"Certainly not.\" This year we tried to make a few of them come true. My uncle calls every Sunday now, and the bread man starts from her end of the street. We also bought her a soft chair for the yard. \"What do you wish for now?\" I asked yesterday. She looked at the empty chair next to hers. \"Company,\" she said, so I sat down.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What does she wish about the bread man?",
+     "options": [
+      "That he stopped coming",
+      "That he came earlier",
+      "That he sold cake"
+     ],
+     "answer": "That he came earlier"
+    },
+    {
+     "q": "Would she like to be young again?",
+     "options": [
+      "No, she wouldn't",
+      "Yes, very much",
+      "She can't decide"
+     ],
+     "answer": "No, she wouldn't"
+    },
+    {
+     "q": "What did the grandmother want yesterday?",
+     "options": [
+      "Someone to sit with her",
+      "A call from the bread man",
+      "A new chair"
+     ],
+     "answer": "Someone to sit with her"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Ước gì tôi nói được tiếng Anh lưu loát.",
+    "answers": [
+     "I wish I could speak English fluently.",
+     "I wish I spoke English fluently."
+    ]
+   },
+   {
+    "vi": "Ước gì hôm nay là thứ Bảy.",
+    "answers": [
+     "I wish it were Saturday today.",
+     "I wish today were Saturday.",
+     "I wish it was Saturday today."
+    ]
+   },
+   {
+    "audio_id": "e213-d05",
+    "answers": [
+     "I wish I could. The rents there are terrible."
+    ]
+   },
+   {
+    "audio_id": "e213-d02",
+    "answers": [
+     "It's only Monday!"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết ba điều ước về cuộc sống hiện tại và lý do. Dùng \"I wish\".",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Cùng nhau than thở vui và nói điều ước",
+  "role": "một người bạn cũng đang chán việc"
+ },
+ "pron": {
+  "title": "Rút gọn 'd",
+  "explain": "would rút thành 'd, chỉ còn một âm /d/ rất nhẹ sau đại từ. Nghe kỹ để không nhầm I like với I'd like.",
+  "words": [
+   {
+    "id": "w36-01",
+    "en": "I'd",
+    "ipa": "aɪd"
+   },
+   {
+    "id": "w36-02",
+    "en": "you'd",
+    "ipa": "juːd"
+   },
+   {
+    "id": "w36-03",
+    "en": "she'd",
+    "ipa": "ʃiːd"
+   },
+   {
+    "id": "w36-04",
+    "en": "we'd",
+    "ipa": "wiːd"
+   },
+   {
+    "id": "w36-05",
+    "en": "they'd",
+    "ipa": "ðeɪd"
+   },
+   {
+    "id": "w36-06",
+    "en": "I'd like",
+    "ipa": "aɪd laɪk"
+   }
+  ]
+ }
+}

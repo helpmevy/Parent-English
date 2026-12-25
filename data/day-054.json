@@ -1,296 +1,581 @@
 {
-  "day": 54,
-  "month": 2,
-  "type": "review",
-  "level": "A1+",
-  "title": "Ôn tập ngày 49-53",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d049-v01",
-      "en": "tomato",
-      "vi": "cà chua",
-      "pron_vi": "tơ-mây-tô",
-      "emoji": "🍅"
-    },
-    {
-      "id": "d049-v02",
-      "en": "potato",
-      "vi": "khoai tây",
-      "pron_vi": "pờ-têi-tô",
-      "emoji": "🥔"
-    },
-    {
-      "id": "d050-v01",
-      "en": "pork",
-      "vi": "thịt heo",
-      "pron_vi": "pok",
-      "emoji": "🥩"
-    },
-    {
-      "id": "d050-v02",
-      "en": "beef",
-      "vi": "thịt bò",
-      "pron_vi": "bíf",
-      "emoji": "🥩"
-    },
-    {
-      "id": "d051-v01",
-      "en": "first",
-      "vi": "đầu tiên",
-      "pron_vi": "phớt",
-      "emoji": "1️⃣"
-    },
-    {
-      "id": "d051-v02",
-      "en": "then",
-      "vi": "sau đó",
-      "pron_vi": "đen",
-      "emoji": "2️⃣"
-    },
-    {
-      "id": "d052-v01",
-      "en": "reservation",
-      "vi": "việc đặt chỗ",
-      "pron_vi": "re-zơ-vê-sần",
-      "emoji": "📞"
-    },
-    {
-      "id": "d052-v02",
-      "en": "table for four",
-      "vi": "bàn cho bốn người",
-      "pron_vi": "têi-bồ pho pho",
-      "emoji": "🪑"
-    },
-    {
-      "id": "d053-v01",
-      "en": "allergic",
-      "vi": "dị ứng",
-      "pron_vi": "ờ-lơ-jịc",
-      "emoji": "⚠️"
-    },
-    {
-      "id": "d053-v02",
-      "en": "vegetarian",
-      "vi": "người ăn chay",
-      "pron_vi": "vé-jì-te-ri-ần",
-      "emoji": "🥬"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d049-p01",
-      "en": "I like fresh fruit.",
-      "vi": "Tôi thích trái cây tươi.",
-      "reply_en": "Me too."
-    },
-    {
-      "id": "d050-p01",
-      "en": "I'd like some beef.",
-      "vi": "Tôi muốn mua ít thịt bò.",
-      "reply_en": "How much?"
-    },
-    {
-      "id": "d051-p01",
-      "en": "First, wash the rice.",
-      "vi": "Đầu tiên, vo gạo.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d052-p01",
-      "en": "I'd like to book a table for four.",
-      "vi": "Tôi muốn đặt bàn cho bốn người.",
-      "reply_en": "For what time?"
-    },
-    {
-      "id": "d053-p01",
-      "en": "I'm allergic to seafood.",
-      "vi": "Tôi bị dị ứng hải sản.",
-      "reply_en": "OK, no seafood."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 54,
+ "month": 2,
+ "type": "review",
+ "level": "A1",
+ "title": "Ôn tuần 4: Đi chợ và ăn uống",
+ "hero": "🍿",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 11 từ có hình: đồ ăn vặt.",
+ "vocab": [
+  {
+   "id": "e054-v01",
+   "en": "snack",
+   "vi": "đồ ăn vặt",
+   "emoji": "🍿",
+   "ipa": "snæk"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d049-v02",
-      "options": [
-        "vegetarian",
-        "potato",
-        "beef"
-      ],
-      "answer": "potato"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d053-v02",
-      "options": [
-        "then",
-        "vegetarian",
-        "pork"
-      ],
-      "answer": "vegetarian"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d050-v01",
-      "options": [
-        "reservation",
-        "pork",
-        "vegetarian"
-      ],
-      "answer": "pork"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d052-v01",
-      "options": [
-        "potato",
-        "reservation",
-        "tomato"
-      ],
-      "answer": "reservation"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "potato",
-          "khoai tây"
-        ],
-        [
-          "first",
-          "đầu tiên"
-        ],
-        [
-          "vegetarian",
-          "người ăn chay"
-        ],
-        [
-          "then",
-          "sau đó"
-        ],
-        [
-          "reservation",
-          "việc đặt chỗ"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "việc đặt chỗ",
-      "options": [
-        "table for four",
-        "tomato",
-        "reservation"
-      ],
-      "answer": "reservation"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "người ăn chay",
-      "options": [
-        "pork",
-        "reservation",
-        "vegetarian"
-      ],
-      "answer": "vegetarian"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thích trái cây tươi.",
-      "words": [
-        "fruit.",
-        "fresh",
-        "I",
-        "like"
-      ],
-      "answer": "I like fresh fruit."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn mua ít thịt bò.",
-      "words": [
-        "I'd",
-        "some",
-        "like",
-        "beef."
-      ],
-      "answer": "I'd like some beef."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đầu tiên, vo gạo.",
-      "words": [
-        "wash",
-        "rice.",
-        "First,",
-        "the"
-      ],
-      "answer": "First, wash the rice."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn đặt bàn cho bốn người.",
-      "words": [
-        "four.",
-        "like",
-        "book",
-        "I'd",
-        "to",
-        "table",
-        "a",
-        "for"
-      ],
-      "answer": "I'd like to book a table for four."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi bị dị ứng hải sản.",
-      "words": [
-        "allergic",
-        "I'm",
-        "seafood.",
-        "to"
-      ],
-      "answer": "I'm allergic to seafood."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I like ____ fruit.",
-      "options": [
-        "fresh",
-        "tomato",
-        "vegetarian"
-      ],
-      "answer": "fresh"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'd like some ____.",
-      "options": [
-        "tomato",
-        "beef",
-        "potato"
-      ],
-      "answer": "beef"
-    }
-  ],
-  "review_from": [
-    49,
-    50,
-    51,
-    52,
-    53
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Rau củ, trái cây; Thịt, cá, gia vị; Công thức đơn giản; Nhà hàng: đặt bàn, thanh toán; Khẩu vị, dị ứng, ăn kiêng",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 54/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Rau củ, trái cây; Thịt, cá, gia vị; Công thức đơn giản; Nhà hàng: đặt bàn, thanh toán; Khẩu vị, dị ứng, ăn kiêng. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I like fresh fruit.; I'd like some beef.; First, wash the rice.; I'd like to book a table for four.; I'm allergic to seafood.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Rau củ, trái cây, Thịt, cá, gia vị, Công thức đơn giản, Nhà hàng: đặt bàn, thanh toán, Khẩu vị, dị ứng, ăn kiêng\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e054-v02",
+   "en": "sandwich",
+   "vi": "bánh mì kẹp",
+   "emoji": "🥪",
+   "ipa": "ˈsændwɪtʃ"
+  },
+  {
+   "id": "e054-v03",
+   "en": "hamburger",
+   "vi": "bánh hăm-bơ-gơ",
+   "emoji": "🍔",
+   "ipa": "ˈhæmbɜːrɡər"
+  },
+  {
+   "id": "e054-v04",
+   "en": "pizza",
+   "vi": "bánh pi-da",
+   "emoji": "🍕",
+   "ipa": "ˈpiːtsə"
+  },
+  {
+   "id": "e054-v05",
+   "en": "cake",
+   "vi": "bánh ngọt, bánh ga-tô",
+   "emoji": "🍰",
+   "ipa": "keɪk"
+  },
+  {
+   "id": "e054-v06",
+   "en": "cookie",
+   "vi": "bánh quy",
+   "emoji": "🍪",
+   "ipa": "ˈkʊki"
+  },
+  {
+   "id": "e054-v07",
+   "en": "candy",
+   "vi": "kẹo",
+   "emoji": "🍬",
+   "ipa": "ˈkændi"
+  },
+  {
+   "id": "e054-v08",
+   "en": "chocolate",
+   "vi": "sô-cô-la",
+   "emoji": "🍫",
+   "ipa": "ˈtʃɑːklət"
+  },
+  {
+   "id": "e054-v09",
+   "en": "ice cream",
+   "vi": "kem",
+   "emoji": "🍦",
+   "ipa": "aɪs kriːm"
+  },
+  {
+   "id": "e054-v10",
+   "en": "ice",
+   "vi": "đá lạnh",
+   "emoji": "🧊",
+   "ipa": "aɪs"
+  },
+  {
+   "id": "e054-v11",
+   "en": "beer",
+   "vi": "bia",
+   "emoji": "🍺",
+   "ipa": "bɪr"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e050-p02",
+   "en": "We have some rice.",
+   "vi": "Nhà còn ít gạo.",
+   "reply_en": "Good. That's enough."
+  },
+  {
+   "id": "e053-p02",
+   "en": "Are you ready to order?",
+   "vi": "Quý khách gọi món chưa ạ?",
+   "reply_en": "Yes, I'd like the beef noodle soup."
+  },
+  {
+   "id": "e050-p03",
+   "en": "There isn't any sugar.",
+   "vi": "Hết đường rồi.",
+   "reply_en": "I'll get some."
+  },
+  {
+   "id": "e053-p01",
+   "en": "A table for four, please.",
+   "vi": "Cho một bàn bốn người.",
+   "reply_en": "This way, please."
+  },
+  {
+   "id": "e051-p04",
+   "en": "We drink a lot of water.",
+   "vi": "Chúng tôi uống nhiều nước.",
+   "reply_en": "That's healthy."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "a, an, the • some và any • How much và How many • Hỏi chỗ và trả tiền • I'd like và I'll have",
+  "examples": [
+   "I have a dog. The dog is small.",
+   "I have some bread.",
+   "How many eggs?",
+   "Where can I find the rice?",
+   "I'd like a salad."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e054-v10",
+   "say": "ice",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🧊",
+    "🍰",
+    "🍿",
+    "🍕"
+   ],
+   "answer": "🧊",
+   "show": "ice: đá lạnh"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e054-v01",
+   "say": "snack",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🍿",
+    "🍰",
+    "🍫",
+    "🍺"
+   ],
+   "answer": "🍿",
+   "show": "snack: đồ ăn vặt"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e054-v04",
+   "say": "pizza",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🍬",
+    "🍰",
+    "🍕",
+    "🍪"
+   ],
+   "answer": "🍕",
+   "show": "pizza: bánh pi-da"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "kem",
+   "options": [
+    "hamburger",
+    "cake",
+    "ice cream"
+   ],
+   "answer": "ice cream"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "ice cream",
+     "kem"
+    ],
+    [
+     "cookie",
+     "bánh quy"
+    ],
+    [
+     "ice",
+     "đá lạnh"
+    ],
+    [
+     "candy",
+     "kẹo"
+    ],
+    [
+     "snack",
+     "đồ ăn vặt"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e051-v09",
+   "say": "a little",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giảm giá",
+    "một chút",
+    "tỏi"
+   ],
+   "answer": "một chút",
+   "show": "a little: một chút"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e050-v06",
+   "say": "onion",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "xe đẩy hàng",
+    "món rau trộn",
+    "hành tây"
+   ],
+   "answer": "hành tây",
+   "show": "onion: hành tây"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e052-v06",
+   "say": "cash",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "cash",
+    "salt",
+    "cart"
+   ],
+   "answer": "cash",
+   "show": "cash: tiền mặt"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "how many",
+     "bao nhiêu (đếm được)"
+    ],
+    [
+     "cart",
+     "xe đẩy hàng"
+    ],
+    [
+     "salad",
+     "món rau trộn"
+    ],
+    [
+     "onion",
+     "hành tây"
+    ],
+    [
+     "a little",
+     "một chút"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bếp nấu",
+   "options": [
+    "cash",
+    "knife",
+    "stove"
+   ],
+   "answer": "stove"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "con dao",
+   "options": [
+    "salad",
+    "cart",
+    "knife"
+   ],
+   "answer": "knife"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Are you ready ___ order?",
+   "options": [
+    "to",
+    "of",
+    "for"
+   ],
+   "answer": "to",
+   "show": "Are you ready to order?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We don't have ___ salt.",
+   "options": [
+    "any",
+    "some",
+    "a"
+   ],
+   "answer": "any",
+   "show": "We don't have any salt."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could we have some ___ rice?",
+   "options": [
+    "more",
+    "much",
+    "many"
+   ],
+   "answer": "more",
+   "show": "Could we have some more rice?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Where can I ___ the sugar?",
+   "options": [
+    "found",
+    "to find",
+    "find"
+   ],
+   "answer": "find",
+   "show": "Where can I find the sugar?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'll pay ___ cash.",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": "in",
+   "show": "I'll pay in cash."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nhà còn ít gạo.",
+   "words": [
+    "have",
+    "rice",
+    "we",
+    "some"
+   ],
+   "answer": "we have some rice",
+   "show": "We have some rice."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chúng tôi uống nhiều nước.",
+   "words": [
+    "water",
+    "we",
+    "of",
+    "lot",
+    "a",
+    "drink"
+   ],
+   "answer": "we drink a lot of water",
+   "show": "We drink a lot of water."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cho một bàn bốn người.",
+   "words": [
+    "for",
+    "four",
+    "A",
+    "please",
+    "table"
+   ],
+   "answer": "A table for four please",
+   "show": "A table for four, please.",
+   "also": [
+    "please a table for four"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e051-p04",
+   "say": "We drink a lot of water.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We drink a lot of water."
+  }
+ ],
+ "review_from": [
+  49,
+  50,
+  51,
+  52,
+  53
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e053-d01",
+     "who": "A",
+     "en": "Good evening. A table for three?",
+     "vi": "Chào buổi tối. Bàn ba người ạ?"
+    },
+    {
+     "id": "e053-d02",
+     "who": "B",
+     "en": "Yes, please. Can we sit by the window?",
+     "vi": "Vâng. Chúng tôi ngồi cạnh cửa sổ được không?"
+    },
+    {
+     "id": "e053-d03",
+     "who": "A",
+     "en": "Sure. Are you ready to order?",
+     "vi": "Được ạ. Anh chị gọi món chưa?"
+    },
+    {
+     "id": "e053-d04",
+     "who": "B",
+     "en": "I'll have the fish soup. My son would like beef and rice.",
+     "vi": "Tôi lấy canh cá. Con trai tôi lấy cơm bò."
+    },
+    {
+     "id": "e053-d05",
+     "who": "A",
+     "en": "Anything to drink?",
+     "vi": "Anh chị uống gì ạ?"
+    },
+    {
+     "id": "e053-d06",
+     "who": "B",
+     "en": "Two orange juices and a tea, please.",
+     "vi": "Hai nước cam và một trà."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Gia đình ngồi ở đâu?",
+     "options": [
+      "cạnh cửa sổ",
+      "ngoài sân",
+      "gần cửa ra vào"
+     ],
+     "answer": "cạnh cửa sổ"
+    },
+    {
+     "q": "Con trai ăn gì?",
+     "options": [
+      "rau trộn",
+      "cơm bò",
+      "canh cá"
+     ],
+     "answer": "cơm bò"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r054",
+   "text": "Tonight is special: it is my parents' wedding anniversary. We are eating at a small restaurant. There are six of us. The waiter asks, \"Are you ready to order?\" My father wants some beef, but my mother says, \"No, you eat too much meat!\" So he orders a salad. We have some soup, two kilos of fish and a lot of vegetables. How much is it? I don't know, because my brother is paying by card. At the end, my father orders a big dessert. My mother smiles. Today he can have anything.",
+   "vi": "Tối nay đặc biệt: kỷ niệm ngày cưới của bố mẹ. Cả nhà ăn ở một nhà hàng nhỏ, sáu người. Phục vụ hỏi: \"Gọi món được chưa ạ?\" Bố muốn thịt bò, nhưng mẹ bảo: \"Không, ông ăn thịt nhiều quá!\" Thế là bố gọi rau trộn. Chúng tôi có canh, hai cân cá và nhiều rau. Hết bao nhiêu? Tôi không biết vì anh tôi trả bằng thẻ. Cuối bữa bố gọi món tráng miệng to. Mẹ cười. Hôm nay bố được ăn gì cũng được.",
+   "questions": [
+    {
+     "q": "Vì sao tối nay đặc biệt?",
+     "options": [
+      "ngày Tết",
+      "sinh nhật mẹ",
+      "kỷ niệm ngày cưới bố mẹ"
+     ],
+     "answer": "kỷ niệm ngày cưới bố mẹ"
+    },
+    {
+     "q": "Ai trả tiền?",
+     "options": [
+      "người viết",
+      "bố",
+      "anh trai"
+     ],
+     "answer": "anh trai"
+    },
+    {
+     "q": "Vì sao mẹ không cho bố gọi bò?",
+     "options": [
+      "vì bò cay",
+      "vì bố ăn thịt nhiều quá",
+      "vì bò đắt"
+     ],
+     "answer": "vì bố ăn thịt nhiều quá"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi trả bằng thẻ được không?",
+    "answers": [
+     "Can I pay by card?"
+    ]
+   },
+   {
+    "vi": "Cho một bàn hai người.",
+    "answers": [
+     "A table for two, please."
+    ]
+   },
+   {
+    "vi": "Chúng tôi không có đường.",
+    "answers": [
+     "We do not have any sugar.",
+     "There is not any sugar."
+    ]
+   },
+   {
+    "vi": "Bạn cần bao nhiêu trứng?",
+    "answers": [
+     "How many eggs do you need?"
+    ]
+   },
+   {
+    "audio_id": "e053-d03",
+    "answers": [
+     "Sure. Are you ready to order?"
+    ]
+   },
+   {
+    "audio_id": "e053-d02",
+    "answers": [
+     "Yes, please. Can we sit by the window?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: a, an và the, some và any, Bao nhiêu? How much, How many, Đi siêu thị, Ở nhà hàng",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Đồ ăn vặt",
+ "pron": {
+  "title": "Âm /ʃ/, /tʃ/, /dʒ/",
+  "explain": "she đọc /ʃ/ (chu môi, hơi kéo dài), cheap đọc /tʃ/ (bật hơi), juice đọc /dʒ/ (bật, có rung). Đừng đọc cả ba thành một âm.",
+  "words": [
+   {
+    "id": "w09-01",
+    "en": "she",
+    "ipa": "ʃiː"
+   },
+   {
+    "id": "w09-02",
+    "en": "shop",
+    "ipa": "ʃɑːp"
+   },
+   {
+    "id": "w09-03",
+    "en": "cheap",
+    "ipa": "tʃiːp"
+   },
+   {
+    "id": "w09-04",
+    "en": "chicken",
+    "ipa": "ˈtʃɪkɪn"
+   },
+   {
+    "id": "w09-05",
+    "en": "juice",
+    "ipa": "dʒuːs"
+   },
+   {
+    "id": "w09-06",
+    "en": "orange",
+    "ipa": "ˈɔːrɪndʒ"
+   }
+  ]
+ }
 }

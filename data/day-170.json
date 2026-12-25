@@ -1,267 +1,466 @@
 {
-  "day": 170,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Mô phỏng: tiệc ở nhà bạn",
-  "hero": "🎉",
-  "goal": "Cuối ngày bạn có thể: mô phỏng dự tiệc ở nhà bạn.",
-  "vocab": [
-    {
-      "id": "d170-v01",
-      "en": "thanks for inviting me",
-      "vi": "cảm ơn đã mời tôi",
-      "emoji": "🎉"
-    },
-    {
-      "id": "d170-v02",
-      "en": "make yourself at home",
-      "vi": "cứ tự nhiên",
-      "emoji": "🎉"
-    },
-    {
-      "id": "d170-v03",
-      "en": "help yourself",
-      "vi": "cứ tự nhiên dùng",
-      "emoji": "🎉"
-    },
-    {
-      "id": "d170-v04",
-      "en": "bring",
-      "vi": "mang theo",
-      "emoji": "🎉"
-    },
-    {
-      "id": "d170-v05",
-      "en": "introduce",
-      "vi": "giới thiệu",
-      "emoji": "🎉"
-    },
-    {
-      "id": "d170-v06",
-      "en": "I'd love some",
-      "vi": "tôi muốn một ít",
-      "emoji": "🎉"
-    },
-    {
-      "id": "d170-v07",
-      "en": "could I have",
-      "vi": "cho tôi xin",
-      "emoji": "🎉"
-    },
-    {
-      "id": "d170-v08",
-      "en": "it was a lovely evening",
-      "vi": "buổi tối thật tuyệt",
-      "emoji": "🎉"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d170-p01",
-      "en": "Thanks for inviting me. I brought some fruit.",
-      "vi": "Cảm ơn đã mời tôi. Tôi mang ít trái cây.",
-      "reply_en": "You shouldn't have!"
-    },
-    {
-      "id": "d170-p02",
-      "en": "This food is delicious. Could I have some more?",
-      "vi": "Đồ ăn ngon quá. Cho tôi thêm một ít được không?",
-      "reply_en": "Help yourself."
-    },
-    {
-      "id": "d170-p03",
-      "en": "Let me introduce you to my friend.",
-      "vi": "Để tôi giới thiệu bạn với bạn tôi.",
-      "reply_en": "Nice to meet you."
-    },
-    {
-      "id": "d170-p04",
-      "en": "It was a lovely evening. Thank you.",
-      "vi": "Buổi tối thật tuyệt. Cảm ơn bạn.",
-      "reply_en": "Come again soon."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Giao tiếp ở tiệc",
-    "explain_vi": "Chào chủ nhà, khen đồ ăn, giới thiệu bản thân, cảm ơn khi ra về. Cụm hữu ích: make yourself at home, help yourself, it was lovely.",
-    "examples": [
-      "It was lovely to meet you."
-    ]
+ "day": 170,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Muốn, định, quyết: + to",
+ "hero": "🎯",
+ "goal": "Nói mong muốn, quyết định và việc xoay xở được.",
+ "vocab": [
+  {
+   "id": "e170-v01",
+   "en": "manage to",
+   "vi": "xoay xở làm được",
+   "emoji": "💪",
+   "ipa": "ˈmænɪdʒ tuː"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d170-v08",
-      "options": [
-        "thanks for inviting me",
-        "it was a lovely evening",
-        "help yourself"
-      ],
-      "answer": "it was a lovely evening"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d170-v06",
-      "options": [
-        "bring",
-        "I'd love some",
-        "make yourself at home"
-      ],
-      "answer": "I'd love some"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d170-v04",
-      "options": [
-        "bring",
-        "help yourself",
-        "make yourself at home"
-      ],
-      "answer": "bring"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d170-v01",
-      "options": [
-        "introduce",
-        "thanks for inviting me",
-        "bring"
-      ],
-      "answer": "thanks for inviting me"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "I'd love some",
-          "tôi muốn một ít"
-        ],
-        [
-          "introduce",
-          "giới thiệu"
-        ],
-        [
-          "bring",
-          "mang theo"
-        ],
-        [
-          "thanks for inviting me",
-          "cảm ơn đã mời tôi"
-        ],
-        [
-          "could I have",
-          "cho tôi xin"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "cho tôi xin",
-      "options": [
-        "introduce",
-        "could I have",
-        "bring"
-      ],
-      "answer": "could I have"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "giới thiệu",
-      "options": [
-        "could I have",
-        "bring",
-        "introduce"
-      ],
-      "answer": "introduce"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cảm ơn đã mời tôi. Tôi mang ít trái cây.",
-      "words": [
-        "brought",
-        "Thanks",
-        "for",
-        "me.",
-        "I",
-        "some",
-        "fruit.",
-        "inviting"
-      ],
-      "answer": "Thanks for inviting me. I brought some fruit."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đồ ăn ngon quá. Cho tôi thêm một ít được không?",
-      "words": [
-        "This",
-        "is",
-        "I",
-        "have",
-        "more?",
-        "food",
-        "some",
-        "delicious.",
-        "Could"
-      ],
-      "answer": "This food is delicious. Could I have some more?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Để tôi giới thiệu bạn với bạn tôi.",
-      "words": [
-        "to",
-        "Let",
-        "you",
-        "my",
-        "me",
-        "friend.",
-        "introduce"
-      ],
-      "answer": "Let me introduce you to my friend."
-    },
-    {
-      "type": "arrange",
-      "vi": "Buổi tối thật tuyệt. Cảm ơn bạn.",
-      "words": [
-        "a",
-        "you.",
-        "evening.",
-        "It",
-        "lovely",
-        "was",
-        "Thank"
-      ],
-      "answer": "It was a lovely evening. Thank you."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Thanks for inviting me. I brought some ____.",
-      "options": [
-        "introduce",
-        "bring",
-        "fruit"
-      ],
-      "answer": "fruit"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "This food is delicious. Could I ____ some more?",
-      "options": [
-        "have",
-        "introduce",
-        "bring"
-      ],
-      "answer": "have"
-    }
-  ],
-  "review_from": [
-    167,
-    169
-  ],
-  "speaking": {
-    "scenario_vi": "Mô phỏng dự tiệc ở nhà bạn",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 170/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Mô phỏng dự tiệc ở nhà bạn\nTÌNH HUỐNG: Mô phỏng dự tiệc ở nhà bạn. Bạn đóng vai chủ nhà; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Thanks for inviting me. I brought some fruit.; This food is delicious. Could I have some more?; Let me introduce you to my friend.; It was a lovely evening. Thank you.; thanks for inviting me; make yourself at home; help yourself; bring\nCỤM CŨ CẦN GÀI LẠI: I just arrived. Where can I buy a SIM card?; How does public transport work here?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e170-v02",
+   "en": "refuse",
+   "vi": "từ chối",
+   "emoji": "🙅",
+   "ipa": "rɪˈfjuːz"
+  },
+  {
+   "id": "e170-v03",
+   "en": "agree to",
+   "vi": "ưng thuận làm",
+   "emoji": "🤝",
+   "ipa": "əˈɡriː tuː"
+  },
+  {
+   "id": "e170-v04",
+   "en": "expect to",
+   "vi": "dự kiến sẽ",
+   "emoji": "⌛",
+   "ipa": "ɪkˈspɛkt tuː"
+  },
+  {
+   "id": "e170-v05",
+   "en": "forget to",
+   "vi": "quên làm",
+   "emoji": "🤷",
+   "ipa": "fərˈɡɛt tuː"
+  },
+  {
+   "id": "e170-v06",
+   "en": "learn to",
+   "vi": "học cách",
+   "emoji": "📘",
+   "ipa": "lɜːrn tuː"
+  },
+  {
+   "id": "e170-v07",
+   "en": "offer to",
+   "vi": "ngỏ ý làm giúp",
+   "emoji": "🤲",
+   "ipa": "ˈɔːfər tuː"
+  },
+  {
+   "id": "e170-v08",
+   "en": "afford",
+   "vi": "có đủ tiền để",
+   "emoji": "💰",
+   "ipa": "əˈfɔːrd"
+  },
+  {
+   "id": "e170-v09",
+   "en": "seem to",
+   "vi": "có vẻ như",
+   "emoji": "🌫️",
+   "ipa": "siːm tuː"
+  },
+  {
+   "id": "e170-v10",
+   "en": "persuade",
+   "vi": "thuyết phục",
+   "emoji": "🗣️",
+   "ipa": "pərˈsweɪd"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e170-p01",
+   "en": "I've decided to learn to drive.",
+   "vi": "Tôi đã quyết định học lái xe.",
+   "reply_en": "Good for you!"
+  },
+  {
+   "id": "e170-p02",
+   "en": "We can't afford to buy a car yet.",
+   "vi": "Chúng tôi chưa đủ tiền mua ô tô.",
+   "reply_en": "Maybe next year."
+  },
+  {
+   "id": "e170-p03",
+   "en": "He managed to finish on time.",
+   "vi": "Anh ấy xoay xở xong đúng hạn.",
+   "reply_en": "I'm impressed."
+  },
+  {
+   "id": "e170-p04",
+   "en": "Don't forget to lock the door.",
+   "vi": "Đừng quên khóa cửa.",
+   "reply_en": "I won't."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Động từ + to",
+  "explain_vi": "want, decide, hope, plan, manage, agree, refuse, offer, learn, afford, expect, forget đi với to + nguyên mẫu. Phủ định: decide not to.",
+  "examples": [
+   "She decided not to go.",
+   "I'm learning to swim."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e170-v01",
+   "say": "manage to",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "xoay xở làm được",
+    "ngỏ ý làm giúp",
+    "quên làm"
+   ],
+   "answer": "xoay xở làm được",
+   "show": "manage to: xoay xở làm được"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e170-v03",
+   "say": "agree to",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ưng thuận làm",
+    "có đủ tiền để",
+    "thuyết phục"
+   ],
+   "answer": "ưng thuận làm",
+   "show": "agree to: ưng thuận làm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e170-v09",
+   "say": "seem to",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "offer to",
+    "learn to",
+    "seem to"
+   ],
+   "answer": "seem to",
+   "show": "seem to: có vẻ như"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e170-v02",
+   "say": "refuse",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "agree to",
+    "persuade",
+    "refuse"
+   ],
+   "answer": "refuse",
+   "show": "refuse: từ chối"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "expect to",
+     "dự kiến sẽ"
+    ],
+    [
+     "offer to",
+     "ngỏ ý làm giúp"
+    ],
+    [
+     "afford",
+     "có đủ tiền để"
+    ],
+    [
+     "manage to",
+     "xoay xở làm được"
+    ],
+    [
+     "seem to",
+     "có vẻ như"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dự kiến sẽ",
+   "options": [
+    "expect to",
+    "agree to",
+    "seem to"
+   ],
+   "answer": "expect to"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thuyết phục",
+   "options": [
+    "persuade",
+    "refuse",
+    "learn to"
+   ],
+   "answer": "persuade"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I can't afford ___ a new car.",
+   "options": [
+    "to buy",
+    "buying",
+    "buy"
+   ],
+   "answer": "to buy",
+   "show": "I can't afford to buy a new car."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We decided ___ at home.",
+   "options": [
+    "stay",
+    "staying",
+    "to stay"
+   ],
+   "answer": "to stay",
+   "show": "We decided to stay at home."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He refused ___ for the broken chair.",
+   "options": [
+    "to pay",
+    "pay",
+    "paying"
+   ],
+   "answer": "to pay",
+   "show": "He refused to pay for the broken chair."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She managed ___ the last train.",
+   "options": [
+    "catching",
+    "to catch",
+    "catch"
+   ],
+   "answer": "to catch",
+   "show": "She managed to catch the last train."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đừng quên khóa cửa.",
+   "words": [
+    "door",
+    "Don't",
+    "the",
+    "to",
+    "forget",
+    "lock"
+   ],
+   "answer": "Don't forget to lock the door",
+   "show": "Don't forget to lock the door."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chúng tôi chưa đủ tiền mua ô tô.",
+   "words": [
+    "buy",
+    "a",
+    "afford",
+    "yet",
+    "car",
+    "can't",
+    "to",
+    "we"
+   ],
+   "answer": "we can't afford to buy a car yet",
+   "show": "We can't afford to buy a car yet."
+  },
+  {
+   "type": "type",
+   "audio_id": "e170-p01",
+   "say": "I've decided to learn to drive.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I've decided to learn to drive."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e170-d01",
+     "who": "A",
+     "en": "I hear you've made a big decision.",
+     "vi": "Nghe nói bạn vừa quyết định chuyện lớn."
+    },
+    {
+     "id": "e170-d02",
+     "who": "B",
+     "en": "Yes. I've decided to go back to school.",
+     "vi": "Ừ. Mình quyết định đi học lại."
+    },
+    {
+     "id": "e170-d03",
+     "who": "A",
+     "en": "At your age? Sorry, I mean, wonderful!",
+     "vi": "Tuổi này á? Xin lỗi, ý mình là tuyệt quá!"
+    },
+    {
+     "id": "e170-d04",
+     "who": "B",
+     "en": "My boss agreed to give me Tuesday evenings off.",
+     "vi": "Sếp đồng ý cho mình nghỉ tối thứ Ba."
+    },
+    {
+     "id": "e170-d05",
+     "who": "A",
+     "en": "How did you manage to persuade him?",
+     "vi": "Làm sao bạn thuyết phục được hay vậy?"
+    },
+    {
+     "id": "e170-d06",
+     "who": "B",
+     "en": "I offered to train the new staff on Saturdays.",
+     "vi": "Mình ngỏ ý thứ Bảy kèm nhân viên mới."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What has the second speaker decided?",
+     "options": [
+      "To change jobs",
+      "To go back to school",
+      "To move to another city"
+     ],
+     "answer": "To go back to school"
+    },
+    {
+     "q": "What did the speaker offer to do?",
+     "options": [
+      "Work on Sundays",
+      "Train new staff",
+      "Take less money"
+     ],
+     "answer": "Train new staff"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r170",
+   "text": "For years I hoped to visit my cousin in Canada, but I couldn't afford to. Then I decided to save a little every week. I learned to say no to new clothes. Last month I managed to buy the ticket. Now I have only one problem: I forgot to check when my passport ends. The woman at the passport office was very kind, but she refused to promise anything. \"It usually takes two weeks,\" she said, \"and you leave in fifteen days.\" I went home and tried not to think about it. My husband offered to call her every morning, but I asked him not to. On day fourteen, the phone rang. I put on my shoes before I answered it.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the writer decide to do?",
+     "options": [
+      "Borrow money",
+      "Save every week",
+      "Sell clothes"
+     ],
+     "answer": "Save every week"
+    },
+    {
+     "q": "What did the writer forget to check?",
+     "options": [
+      "The ticket price",
+      "The cousin's address",
+      "The passport date"
+     ],
+     "answer": "The passport date"
+    },
+    {
+     "q": "How long does a new passport usually take?",
+     "options": [
+      "Two weeks",
+      "Two days",
+      "Fifteen weeks"
+     ],
+     "answer": "Two weeks"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi muốn học bơi.",
+    "answers": [
+     "I want to learn to swim.",
+     "I want to learn how to swim."
+    ]
+   },
+   {
+    "vi": "Chúng tôi quyết định không đi.",
+    "answers": [
+     "We decided not to go.",
+     "We have decided not to go."
+    ]
+   },
+   {
+    "audio_id": "e170-d06",
+    "answers": [
+     "I offered to train the new staff on Saturdays."
+    ]
+   },
+   {
+    "audio_id": "e170-d05",
+    "answers": [
+     "How did you manage to persuade him?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một điều bạn mới quyết định làm và một điều bạn định học.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nói về quyết định gần đây và dự tính tiếp theo",
+  "role": "một người hỏi han về kế hoạch của tôi"
+ },
+ "pron": {
+  "title": "Chữ câm",
+  "explain": "hour, honest không đọc h. know, write, walk, listen có chữ câm k, w, l, t. Đừng đọc theo mặt chữ.",
+  "words": [
+   {
+    "id": "w29-01",
+    "en": "hour",
+    "ipa": "aʊər"
+   },
+   {
+    "id": "w29-02",
+    "en": "honest",
+    "ipa": "ˈɑːnɪst"
+   },
+   {
+    "id": "w29-03",
+    "en": "know",
+    "ipa": "noʊ"
+   },
+   {
+    "id": "w29-04",
+    "en": "write",
+    "ipa": "raɪt"
+   },
+   {
+    "id": "w29-05",
+    "en": "walk",
+    "ipa": "wɔːk"
+   },
+   {
+    "id": "w29-06",
+    "en": "listen",
+    "ipa": "ˈlɪsən"
+   }
+  ]
+ }
 }

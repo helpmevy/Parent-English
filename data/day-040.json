@@ -1,266 +1,461 @@
 {
-  "day": 40,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Điện nước, đồ hỏng, nhờ thợ sửa",
-  "hero": "🔧",
-  "goal": "Cuối ngày bạn có thể: báo đồ hỏng trong nhà và nhờ thợ sửa.",
-  "vocab": [
-    {
-      "id": "d040-v01",
-      "en": "electricity",
-      "vi": "điện",
-      "pron_vi": "i-léc-tri-xi-ti",
-      "emoji": "⚡"
-    },
-    {
-      "id": "d040-v02",
-      "en": "water",
-      "vi": "nước",
-      "pron_vi": "guo-tơ",
-      "emoji": "🚰"
-    },
-    {
-      "id": "d040-v03",
-      "en": "light",
-      "vi": "đèn",
-      "pron_vi": "lai-t",
-      "emoji": "💡"
-    },
-    {
-      "id": "d040-v04",
-      "en": "broken",
-      "vi": "bị hỏng",
-      "pron_vi": "brâu-cần",
-      "emoji": "💔"
-    },
-    {
-      "id": "d040-v05",
-      "en": "leak",
-      "vi": "chỗ rò rỉ",
-      "pron_vi": "lík",
-      "emoji": "💧"
-    },
-    {
-      "id": "d040-v06",
-      "en": "repair",
-      "vi": "sửa chữa",
-      "pron_vi": "ri-pe-ơ",
-      "emoji": "🛠️"
-    },
-    {
-      "id": "d040-v07",
-      "en": "plumber",
-      "vi": "thợ nước",
-      "pron_vi": "plăm-mơ",
-      "emoji": "👷"
-    },
-    {
-      "id": "d040-v08",
-      "en": "electrician",
-      "vi": "thợ điện",
-      "pron_vi": "i-léc-tri-sần",
-      "emoji": "👷"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d040-p01",
-      "en": "The light doesn't work.",
-      "vi": "Cái đèn không hoạt động.",
-      "reply_en": "I'll check it."
-    },
-    {
-      "id": "d040-p02",
-      "en": "There is a leak in the kitchen.",
-      "vi": "Có chỗ rò nước trong bếp.",
-      "reply_en": "Since when?"
-    },
-    {
-      "id": "d040-p03",
-      "en": "Can you fix it today?",
-      "vi": "Hôm nay bạn sửa được không?",
-      "reply_en": "Yes, I can."
-    },
-    {
-      "id": "d040-p04",
-      "en": "How much will it cost?",
-      "vi": "Sẽ tốn bao nhiêu tiền?",
-      "reply_en": "About two hundred thousand."
-    }
-  ],
-  "grammar_tip": {
-    "title": "doesn't work / is broken",
-    "explain_vi": "Nói đồ hỏng: It doesn't work. / It's broken. Nhờ sửa: Can you fix it? Hỏi giá: How much is it?",
-    "examples": [
-      "The fan doesn't work.",
-      "The door is broken."
-    ]
+ "day": 40,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Hỏi và chỉ đường",
+ "hero": "🧭",
+ "goal": "Hỏi đường và chỉ đường đơn giản.",
+ "vocab": [
+  {
+   "id": "e040-v01",
+   "en": "turn left",
+   "vi": "rẽ trái",
+   "emoji": "⬅️",
+   "ipa": "tɜːrn lɛft"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d040-v01",
-      "options": [
-        "broken",
-        "electricity",
-        "electrician"
-      ],
-      "answer": "electricity"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d040-v04",
-      "options": [
-        "broken",
-        "leak",
-        "plumber"
-      ],
-      "answer": "broken"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d040-v08",
-      "options": [
-        "electrician",
-        "electricity",
-        "light"
-      ],
-      "answer": "electrician"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d040-v02",
-      "options": [
-        "water",
-        "electricity",
-        "electrician"
-      ],
-      "answer": "water"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "plumber",
-          "thợ nước"
-        ],
-        [
-          "repair",
-          "sửa chữa"
-        ],
-        [
-          "electrician",
-          "thợ điện"
-        ],
-        [
-          "electricity",
-          "điện"
-        ],
-        [
-          "water",
-          "nước"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nước",
-      "options": [
-        "electricity",
-        "water",
-        "broken"
-      ],
-      "answer": "water"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "điện",
-      "options": [
-        "electricity",
-        "water",
-        "plumber"
-      ],
-      "answer": "electricity"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cái đèn không hoạt động.",
-      "words": [
-        "light",
-        "The",
-        "doesn't",
-        "work."
-      ],
-      "answer": "The light doesn't work."
-    },
-    {
-      "type": "arrange",
-      "vi": "Có chỗ rò nước trong bếp.",
-      "words": [
-        "There",
-        "in",
-        "kitchen.",
-        "the",
-        "is",
-        "a",
-        "leak"
-      ],
-      "answer": "There is a leak in the kitchen."
-    },
-    {
-      "type": "arrange",
-      "vi": "Hôm nay bạn sửa được không?",
-      "words": [
-        "Can",
-        "it",
-        "today?",
-        "fix",
-        "you"
-      ],
-      "answer": "Can you fix it today?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Sẽ tốn bao nhiêu tiền?",
-      "words": [
-        "it",
-        "will",
-        "cost?",
-        "How",
-        "much"
-      ],
-      "answer": "How much will it cost?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "The light doesn't ____.",
-      "options": [
-        "work",
-        "broken",
-        "water"
-      ],
-      "answer": "work"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "There is a leak in the ____.",
-      "options": [
-        "plumber",
-        "kitchen",
-        "electricity"
-      ],
-      "answer": "kitchen"
-    }
-  ],
-  "review_from": [
-    38,
-    39
-  ],
-  "speaking": {
-    "scenario_vi": "Báo đồ hỏng trong nhà và nhờ thợ sửa",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 40/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Báo đồ hỏng trong nhà và nhờ thợ sửa\nTÌNH HUỐNG: Báo đồ hỏng trong nhà và nhờ thợ sửa. Bạn đóng vai thợ sửa chữa; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): The light doesn't work.; There is a leak in the kitchen.; Can you fix it today?; How much will it cost?; electricity; water; light; broken\nCỤM CŨ CẦN GÀI LẠI: I need some vegetables.; How many eggs do you want?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e040-v02",
+   "en": "turn right",
+   "vi": "rẽ phải",
+   "emoji": "➡️",
+   "ipa": "tɜːrn raɪt"
+  },
+  {
+   "id": "e040-v03",
+   "en": "go straight",
+   "vi": "đi thẳng",
+   "emoji": "⬆️",
+   "ipa": "ɡoʊ streɪt"
+  },
+  {
+   "id": "e040-v04",
+   "en": "cross",
+   "vi": "băng qua",
+   "emoji": "🚸",
+   "ipa": "krɔːs"
+  },
+  {
+   "id": "e040-v05",
+   "en": "traffic light",
+   "vi": "đèn giao thông",
+   "emoji": "🚦",
+   "ipa": "ˈtræfɪk laɪt"
+  },
+  {
+   "id": "e040-v06",
+   "en": "bridge",
+   "vi": "cây cầu",
+   "emoji": "🌉",
+   "ipa": "brɪdʒ"
+  },
+  {
+   "id": "e040-v07",
+   "en": "block",
+   "vi": "dãy nhà",
+   "emoji": "🧱",
+   "ipa": "blɑːk"
+  },
+  {
+   "id": "e040-v08",
+   "en": "far",
+   "vi": "xa",
+   "emoji": "🔭",
+   "ipa": "fɑːr"
+  },
+  {
+   "id": "e040-v09",
+   "en": "lost",
+   "vi": "bị lạc",
+   "emoji": "😵",
+   "ipa": "lɔːst"
+  },
+  {
+   "id": "e040-v10",
+   "en": "map",
+   "vi": "bản đồ",
+   "emoji": "🗺️",
+   "ipa": "mæp"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e040-p01",
+   "en": "How do I get to the station?",
+   "vi": "Đi đến nhà ga thế nào?",
+   "reply_en": "Go straight for two blocks."
+  },
+  {
+   "id": "e040-p02",
+   "en": "Turn left at the traffic light.",
+   "vi": "Rẽ trái ở đèn giao thông.",
+   "reply_en": "Left at the light. Got it."
+  },
+  {
+   "id": "e040-p03",
+   "en": "Cross the bridge and turn right.",
+   "vi": "Qua cầu rồi rẽ phải.",
+   "reply_en": "Is it far from here?"
+  },
+  {
+   "id": "e040-p04",
+   "en": "I'm lost. Can you help me?",
+   "vi": "Tôi bị lạc. Bạn giúp được không?",
+   "reply_en": "Sure. Where do you want to go?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Câu chỉ dẫn",
+  "explain_vi": "Chỉ đường dùng động từ nguyên mẫu ở đầu câu, không cần You. Phủ định thêm Don't.",
+  "examples": [
+   "Turn left.",
+   "Go straight.",
+   "Don't cross here."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e040-v05",
+   "say": "traffic light",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đi thẳng",
+    "đèn giao thông",
+    "xa"
+   ],
+   "answer": "đèn giao thông",
+   "show": "traffic light: đèn giao thông"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e040-v03",
+   "say": "go straight",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "dãy nhà",
+    "đèn giao thông",
+    "đi thẳng"
+   ],
+   "answer": "đi thẳng",
+   "show": "go straight: đi thẳng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e040-v04",
+   "say": "cross",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "bridge",
+    "block",
+    "cross"
+   ],
+   "answer": "cross",
+   "show": "cross: băng qua"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e040-v06",
+   "say": "bridge",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "bridge",
+    "traffic light",
+    "go straight"
+   ],
+   "answer": "bridge",
+   "show": "bridge: cây cầu"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "block",
+     "dãy nhà"
+    ],
+    [
+     "turn left",
+     "rẽ trái"
+    ],
+    [
+     "traffic light",
+     "đèn giao thông"
+    ],
+    [
+     "bridge",
+     "cây cầu"
+    ],
+    [
+     "far",
+     "xa"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bị lạc",
+   "options": [
+    "lost",
+    "turn left",
+    "cross"
+   ],
+   "answer": "lost"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dãy nhà",
+   "options": [
+    "block",
+    "far",
+    "map"
+   ],
+   "answer": "block"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How do I get ___ the market?",
+   "options": [
+    "at",
+    "to",
+    "for"
+   ],
+   "answer": "to",
+   "show": "How do I get to the market?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ turn left here. It's one way.",
+   "options": [
+    "Not",
+    "Don't",
+    "No"
+   ],
+   "answer": "Don't",
+   "show": "Don't turn left here. It's one way."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Turn right ___ the traffic light.",
+   "options": [
+    "at",
+    "in",
+    "to"
+   ],
+   "answer": "at",
+   "show": "Turn right at the traffic light."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ straight for two blocks.",
+   "options": [
+    "Going",
+    "Go",
+    "Goes"
+   ],
+   "answer": "Go",
+   "show": "Go straight for two blocks."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi bị lạc. Bạn giúp được không?",
+   "words": [
+    "Can",
+    "me",
+    "I'm",
+    "lost.",
+    "help",
+    "you"
+   ],
+   "answer": "I'm lost. Can you help me",
+   "show": "I'm lost. Can you help me?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Đi đến nhà ga thế nào?",
+   "words": [
+    "station",
+    "to",
+    "I",
+    "get",
+    "do",
+    "the",
+    "how"
+   ],
+   "answer": "how do I get to the station",
+   "show": "How do I get to the station?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e040-p03",
+   "say": "Cross the bridge and turn right.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Cross the bridge and turn right."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e040-d01",
+     "who": "A",
+     "en": "Excuse me, I'm lost. How do I get to the museum?",
+     "vi": "Xin lỗi, tôi bị lạc. Đến bảo tàng đi thế nào?"
+    },
+    {
+     "id": "e040-d02",
+     "who": "B",
+     "en": "Go straight and turn left at the traffic light.",
+     "vi": "Đi thẳng rồi rẽ trái ở đèn giao thông."
+    },
+    {
+     "id": "e040-d03",
+     "who": "A",
+     "en": "Left at the light. And then?",
+     "vi": "Rẽ trái ở đèn. Rồi sao nữa?"
+    },
+    {
+     "id": "e040-d04",
+     "who": "B",
+     "en": "Cross the bridge. The museum is on your right.",
+     "vi": "Qua cầu. Bảo tàng ở bên tay phải."
+    },
+    {
+     "id": "e040-d05",
+     "who": "A",
+     "en": "Is it far?",
+     "vi": "Có xa không?"
+    },
+    {
+     "id": "e040-d06",
+     "who": "B",
+     "en": "No, about ten minutes on foot.",
+     "vi": "Không, đi bộ khoảng mười phút."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người lạc muốn đến đâu?",
+     "options": [
+      "khách sạn",
+      "nhà ga",
+      "bảo tàng"
+     ],
+     "answer": "bảo tàng"
+    },
+    {
+     "q": "Đi mất bao lâu?",
+     "options": [
+      "khoảng 10 phút đi bộ",
+      "30 phút",
+      "2 phút đi xe"
+     ],
+     "answer": "khoảng 10 phút đi bộ"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r040",
+   "text": "To get to my house from the station, go straight for three blocks. Turn right at the big church. Then cross a small bridge. My house is the second one on the left. It has a red door and many flowers.",
+   "vi": "Từ ga đến nhà tôi: đi thẳng ba dãy nhà. Rẽ phải ở nhà thờ lớn. Rồi qua cây cầu nhỏ. Nhà tôi là căn thứ hai bên trái, cửa đỏ, nhiều hoa.",
+   "questions": [
+    {
+     "q": "Rẽ phải ở đâu?",
+     "options": [
+      "nhà thờ lớn",
+      "cây cầu",
+      "đèn giao thông"
+     ],
+     "answer": "nhà thờ lớn"
+    },
+    {
+     "q": "Cửa nhà màu gì?",
+     "options": [
+      "đỏ",
+      "xanh",
+      "trắng"
+     ],
+     "answer": "đỏ"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Rẽ trái ở đèn giao thông.",
+    "answers": [
+     "Turn left at the traffic light.",
+     "Turn left at the traffic lights."
+    ]
+   },
+   {
+    "vi": "Đi đến chợ thế nào?",
+    "answers": [
+     "How do I get to the market?",
+     "How can I get to the market?"
+    ]
+   },
+   {
+    "audio_id": "e040-d04",
+    "answers": [
+     "Cross the bridge. The museum is on your right."
+    ]
+   },
+   {
+    "audio_id": "e040-d06",
+    "answers": [
+     "No, about ten minutes on foot."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "Turn left at the traffic light.",
+    "Cross the bridge and turn right."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chỉ đường cho một người nước ngoài bị lạc",
+  "role": "một du khách bị lạc"
+ },
+ "pron": {
+  "title": "can và can't",
+  "explain": "Can trong câu khẳng định đọc nhẹ /kən/, nhấn vào động từ. Can't đọc rõ và dài /kænt/. Nghe nhầm hai từ này là nghĩa ngược hẳn.",
+  "words": [
+   {
+    "id": "w07-01",
+    "en": "can",
+    "ipa": "kæn"
+   },
+   {
+    "id": "w07-02",
+    "en": "can't",
+    "ipa": "kænt"
+   },
+   {
+    "id": "w07-03",
+    "en": "swim",
+    "ipa": "swɪm"
+   },
+   {
+    "id": "w07-04",
+    "en": "drive",
+    "ipa": "draɪv"
+   },
+   {
+    "id": "w07-05",
+    "en": "left",
+    "ipa": "lɛft"
+   },
+   {
+    "id": "w07-06",
+    "en": "right",
+    "ipa": "raɪt"
+   }
+  ]
+ }
 }

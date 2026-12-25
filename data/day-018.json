@@ -1,297 +1,582 @@
 {
-  "day": 18,
-  "month": 1,
-  "type": "review",
-  "level": "A1",
-  "title": "Ôn tập ngày 13-17",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học, nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d013-v01",
-      "en": "house",
-      "vi": "ngôi nhà",
-      "pron_vi": "hao-xờ",
-      "emoji": "🏠"
-    },
-    {
-      "id": "d013-v02",
-      "en": "apartment",
-      "vi": "căn hộ",
-      "pron_vi": "ờ-pát-mần",
-      "emoji": "🏢"
-    },
-    {
-      "id": "d014-v01",
-      "en": "sofa",
-      "vi": "ghế sô-pha",
-      "pron_vi": "xô-phờ",
-      "emoji": "🛋️"
-    },
-    {
-      "id": "d014-v02",
-      "en": "TV",
-      "vi": "ti vi",
-      "pron_vi": "ti-vi",
-      "emoji": "📺"
-    },
-    {
-      "id": "d015-v01",
-      "en": "stove",
-      "vi": "bếp nấu",
-      "pron_vi": "xtôv",
-      "emoji": "🔥"
-    },
-    {
-      "id": "d015-v02",
-      "en": "fridge",
-      "vi": "tủ lạnh",
-      "pron_vi": "phrịt-j",
-      "emoji": "🧊"
-    },
-    {
-      "id": "d016-v01",
-      "en": "in",
-      "vi": "trong",
-      "pron_vi": "in",
-      "emoji": "📥"
-    },
-    {
-      "id": "d016-v02",
-      "en": "on",
-      "vi": "trên (có tiếp xúc)",
-      "pron_vi": "ôn",
-      "emoji": "⬆️"
-    },
-    {
-      "id": "d017-v01",
-      "en": "red",
-      "vi": "màu đỏ",
-      "pron_vi": "red",
-      "emoji": "🔴"
-    },
-    {
-      "id": "d017-v02",
-      "en": "blue",
-      "vi": "màu xanh dương",
-      "pron_vi": "blu",
-      "emoji": "🔵"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d013-p01",
-      "en": "I live in a small house.",
-      "vi": "Tôi sống trong một ngôi nhà nhỏ.",
-      "reply_en": "It sounds nice."
-    },
-    {
-      "id": "d014-p01",
-      "en": "This is my bed.",
-      "vi": "Đây là giường của tôi.",
-      "reply_en": "It's very nice."
-    },
-    {
-      "id": "d015-p01",
-      "en": "Where is the fridge?",
-      "vi": "Tủ lạnh ở đâu?",
-      "reply_en": "It's in the kitchen."
-    },
-    {
-      "id": "d016-p01",
-      "en": "The remote is on the table.",
-      "vi": "Điều khiển ở trên bàn.",
-      "reply_en": "Thank you!"
-    },
-    {
-      "id": "d017-p01",
-      "en": "I like the blue chair.",
-      "vi": "Tôi thích chiếc ghế màu xanh.",
-      "reply_en": "It's nice."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 18,
+ "month": 1,
+ "type": "review",
+ "level": "A1",
+ "title": "Ôn tuần 3: Nhà cửa và đồ vật",
+ "hero": "🧑‍🎓",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 11 từ có hình: đồ dùng học tập.",
+ "vocab": [
+  {
+   "id": "e018-v01",
+   "en": "student",
+   "vi": "học sinh, sinh viên",
+   "emoji": "🧑‍🎓",
+   "ipa": "ˈstuːdənt"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d016-v02",
-      "options": [
-        "on",
-        "stove",
-        "red"
-      ],
-      "answer": "on"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d014-v02",
-      "options": [
-        "sofa",
-        "TV",
-        "red"
-      ],
-      "answer": "TV"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d016-v01",
-      "options": [
-        "on",
-        "in",
-        "blue"
-      ],
-      "answer": "in"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d013-v02",
-      "options": [
-        "apartment",
-        "fridge",
-        "house"
-      ],
-      "answer": "apartment"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "blue",
-          "màu xanh dương"
-        ],
-        [
-          "house",
-          "ngôi nhà"
-        ],
-        [
-          "sofa",
-          "ghế sô-pha"
-        ],
-        [
-          "fridge",
-          "tủ lạnh"
-        ],
-        [
-          "on",
-          "trên (có tiếp xúc)"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "màu đỏ",
-      "options": [
-        "stove",
-        "TV",
-        "red"
-      ],
-      "answer": "red"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "trong",
-      "options": [
-        "in",
-        "house",
-        "sofa"
-      ],
-      "answer": "in"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi sống trong một ngôi nhà nhỏ.",
-      "words": [
-        "in",
-        "small",
-        "a",
-        "I",
-        "house.",
-        "live"
-      ],
-      "answer": "I live in a small house."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đây là giường của tôi.",
-      "words": [
-        "my",
-        "This",
-        "is",
-        "bed."
-      ],
-      "answer": "This is my bed."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tủ lạnh ở đâu?",
-      "words": [
-        "Where",
-        "the",
-        "is",
-        "fridge?"
-      ],
-      "answer": "Where is the fridge?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Điều khiển ở trên bàn.",
-      "words": [
-        "on",
-        "table.",
-        "remote",
-        "is",
-        "The",
-        "the"
-      ],
-      "answer": "The remote is on the table."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thích chiếc ghế màu xanh.",
-      "words": [
-        "like",
-        "the",
-        "chair.",
-        "I",
-        "blue"
-      ],
-      "answer": "I like the blue chair."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I live in a small ____.",
-      "options": [
-        "apartment",
-        "TV",
-        "house"
-      ],
-      "answer": "house"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "This is my ____.",
-      "options": [
-        "in",
-        "bed",
-        "on"
-      ],
-      "answer": "bed"
-    }
-  ],
-  "review_from": [
-    13,
-    14,
-    15,
-    16,
-    17
-  ],
-  "speaking": {
-    "scenario_vi": "Dẫn bạn tham quan nhà: các phòng, đồ vật, vị trí, màu sắc",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 18/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Dẫn bạn tham quan nhà: các phòng, đồ vật, vị trí, màu sắc. Bạn đóng vai người bạn đến chơi nhà; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I live in a small house.; This is my bed.; Where is the fridge?; The remote is on the table.; I like the blue chair.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Ôn tập ngày 13-17\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e018-v02",
+   "en": "pen",
+   "vi": "cái bút bi",
+   "emoji": "🖊️",
+   "ipa": "pɛn"
+  },
+  {
+   "id": "e018-v03",
+   "en": "pencil",
+   "vi": "cái bút chì",
+   "emoji": "✏️",
+   "ipa": "ˈpɛnsəl"
+  },
+  {
+   "id": "e018-v04",
+   "en": "eraser",
+   "vi": "cục tẩy",
+   "emoji": "~eraser",
+   "ipa": "ɪˈreɪsər"
+  },
+  {
+   "id": "e018-v05",
+   "en": "notebook",
+   "vi": "quyển vở",
+   "emoji": "📓",
+   "ipa": "ˈnoʊtbʊk"
+  },
+  {
+   "id": "e018-v06",
+   "en": "paper",
+   "vi": "tờ giấy",
+   "emoji": "📄",
+   "ipa": "ˈpeɪpər"
+  },
+  {
+   "id": "e018-v07",
+   "en": "scissors",
+   "vi": "cái kéo",
+   "emoji": "✂️",
+   "ipa": "ˈsɪsərz"
+  },
+  {
+   "id": "e018-v08",
+   "en": "dictionary",
+   "vi": "quyển từ điển",
+   "emoji": "📘",
+   "ipa": "ˈdɪkʃəˌnɛri"
+  },
+  {
+   "id": "e018-v09",
+   "en": "newspaper",
+   "vi": "tờ báo",
+   "emoji": "📰",
+   "ipa": "ˈnuːzpeɪpər"
+  },
+  {
+   "id": "e018-v10",
+   "en": "picture",
+   "vi": "bức tranh",
+   "emoji": "🖼️",
+   "ipa": "ˈpɪktʃər"
+  },
+  {
+   "id": "e018-v11",
+   "en": "clock",
+   "vi": "đồng hồ treo tường",
+   "emoji": "🕰️",
+   "ipa": "klɑːk"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e015-p02",
+   "en": "Where are my glasses?",
+   "vi": "Kính của tôi đâu?",
+   "reply_en": "They're next to your book."
+  },
+  {
+   "id": "e014-p04",
+   "en": "These are my keys.",
+   "vi": "Đây là chìa khóa của tôi.",
+   "reply_en": "Oh, good! Here you are."
+  },
+  {
+   "id": "e014-p02",
+   "en": "What are those?",
+   "vi": "Kia là những cái gì?",
+   "reply_en": "They're my books."
+  },
+  {
+   "id": "e016-p04",
+   "en": "There isn't a supermarket here.",
+   "vi": "Ở đây không có siêu thị.",
+   "reply_en": "But there's a market."
+  },
+  {
+   "id": "e014-p03",
+   "en": "Is this your bag?",
+   "vi": "Đây có phải túi của bạn không?",
+   "reply_en": "Yes, it is. Thank you."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Số nhiều • this, that, these, those • Từ để hỏi và giới từ chỉ chỗ • There is, There are • Tính từ đứng trước danh từ",
+  "examples": [
+   "two chairs",
+   "this cup",
+   "Where's the cat? It's under the chair.",
+   "There's a market.",
+   "a big red bag"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e018-v09",
+   "say": "newspaper",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "📘",
+    "📰",
+    "✏️",
+    "🖊️"
+   ],
+   "answer": "📰",
+   "show": "newspaper: tờ báo"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e018-v07",
+   "say": "scissors",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "✂️",
+    "🕰️",
+    "📄",
+    "📰"
+   ],
+   "answer": "✂️",
+   "show": "scissors: cái kéo"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e018-v04",
+   "say": "eraser",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "📰",
+    "🕰️",
+    "~eraser",
+    "🖼️"
+   ],
+   "answer": "~eraser",
+   "show": "eraser: cục tẩy"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cái bút bi",
+   "options": [
+    "eraser",
+    "pencil",
+    "pen"
+   ],
+   "answer": "pen"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "clock",
+     "đồng hồ treo tường"
+    ],
+    [
+     "eraser",
+     "cục tẩy"
+    ],
+    [
+     "student",
+     "học sinh, sinh viên"
+    ],
+    [
+     "pen",
+     "cái bút bi"
+    ],
+    [
+     "notebook",
+     "quyển vở"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e015-v06",
+   "say": "behind",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chìa khóa",
+    "màu vàng",
+    "phía sau"
+   ],
+   "answer": "phía sau",
+   "show": "behind: phía sau"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e017-v05",
+   "say": "white",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cái bàn",
+    "màu xanh dương",
+    "màu trắng"
+   ],
+   "answer": "màu trắng",
+   "show": "white: màu trắng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e014-v05",
+   "say": "key",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "key",
+    "blue",
+    "pink"
+   ],
+   "answer": "key",
+   "show": "key: chìa khóa"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "that",
+     "cái kia"
+    ],
+    [
+     "white",
+     "màu trắng"
+    ],
+    [
+     "blue",
+     "màu xanh dương"
+    ],
+    [
+     "where",
+     "ở đâu"
+    ],
+    [
+     "supermarket",
+     "siêu thị"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "màu xanh dương",
+   "options": [
+    "white",
+    "table",
+    "blue"
+   ],
+   "answer": "blue"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cái kia",
+   "options": [
+    "that",
+    "yellow",
+    "pink"
+   ],
+   "answer": "that"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The windows ___ big.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "are",
+   "show": "The windows are big."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ is my bag? It's on the chair.",
+   "options": [
+    "Where",
+    "Who",
+    "How"
+   ],
+   "answer": "Where",
+   "show": "Where is my bag? It's on the chair."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Is this your phone? Yes, ___ is.",
+   "options": [
+    "they",
+    "these",
+    "it"
+   ],
+   "answer": "it",
+   "show": "Is this your phone? Yes, it is."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There ___ any parks here.",
+   "options": [
+    "aren't",
+    "isn't",
+    "don't"
+   ],
+   "answer": "aren't",
+   "show": "There aren't any parks here."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The phone is next ___ the TV.",
+   "options": [
+    "of",
+    "at",
+    "to"
+   ],
+   "answer": "to",
+   "show": "The phone is next to the TV."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đây có phải túi của bạn không?",
+   "words": [
+    "bag",
+    "is",
+    "your",
+    "this"
+   ],
+   "answer": "is this your bag",
+   "show": "Is this your bag?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Ở đây không có siêu thị.",
+   "words": [
+    "a",
+    "here",
+    "isn't",
+    "There",
+    "supermarket"
+   ],
+   "answer": "There isn't a supermarket here",
+   "show": "There isn't a supermarket here."
+  },
+  {
+   "type": "arrange",
+   "vi": "Kính của tôi đâu?",
+   "words": [
+    "my",
+    "Where",
+    "glasses",
+    "are"
+   ],
+   "answer": "Where are my glasses",
+   "show": "Where are my glasses?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e014-p03",
+   "say": "Is this your bag?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Is this your bag?"
+  }
+ ],
+ "review_from": [
+  13,
+  14,
+  15,
+  16,
+  17
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e013-d01",
+     "who": "A",
+     "en": "Come in, please!",
+     "vi": "Mời vào!"
+    },
+    {
+     "id": "e013-d02",
+     "who": "B",
+     "en": "Thank you. What a nice house!",
+     "vi": "Cảm ơn. Nhà đẹp quá!"
+    },
+    {
+     "id": "e013-d03",
+     "who": "A",
+     "en": "This is the living room.",
+     "vi": "Đây là phòng khách."
+    },
+    {
+     "id": "e013-d04",
+     "who": "B",
+     "en": "The windows are very big.",
+     "vi": "Cửa sổ to thật."
+    },
+    {
+     "id": "e013-d05",
+     "who": "A",
+     "en": "The kitchen is here. The bedrooms are upstairs.",
+     "vi": "Bếp ở đây. Phòng ngủ ở trên lầu."
+    },
+    {
+     "id": "e013-d06",
+     "who": "B",
+     "en": "How many bedrooms? Two?",
+     "vi": "Mấy phòng ngủ? Hai à?"
+    },
+    {
+     "id": "e013-d07",
+     "who": "A",
+     "en": "No, three!",
+     "vi": "Không, ba!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Người khách khen gì?",
+     "options": [
+      "khu vườn rộng",
+      "bữa ăn ngon",
+      "ngôi nhà đẹp"
+     ],
+     "answer": "ngôi nhà đẹp"
+    },
+    {
+     "q": "Có mấy phòng ngủ?",
+     "options": [
+      "5",
+      "3",
+      "2"
+     ],
+     "answer": "3"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r018",
+   "text": "Welcome to our new apartment! It is on Green Street. There are three rooms: a living room, a bedroom and a small kitchen. The walls are white. There is a blue sofa next to the window, and a big TV on the wall. Where are the cats? One is under the table, and one is in a box. There is a market near our building, but there isn't a park.",
+   "vi": "Chào mừng đến căn hộ mới! Nó ở phố Green. Có ba phòng: phòng khách, phòng ngủ và bếp nhỏ. Tường màu trắng. Có ghế sô-pha xanh cạnh cửa sổ và ti vi lớn trên tường. Mèo đâu? Một con dưới bàn, một con trong hộp. Gần tòa nhà có chợ nhưng không có công viên.",
+   "questions": [
+    {
+     "q": "Căn hộ có mấy phòng?",
+     "options": [
+      "3",
+      "5",
+      "2"
+     ],
+     "answer": "3"
+    },
+    {
+     "q": "Ghế sô-pha màu gì, ở đâu?",
+     "options": [
+      "xanh, dưới bàn",
+      "trắng, cạnh ti vi",
+      "xanh, cạnh cửa sổ"
+     ],
+     "answer": "xanh, cạnh cửa sổ"
+    },
+    {
+     "q": "Gần tòa nhà có gì?",
+     "options": [
+      "một cái chợ",
+      "một trường học",
+      "một công viên"
+     ],
+     "answer": "một cái chợ"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi muốn cái màu đỏ.",
+    "answers": [
+     "I want the red one."
+    ]
+   },
+   {
+    "vi": "Kia là chìa khóa của tôi.",
+    "answers": [
+     "Those are my keys.",
+     "That is my key."
+    ]
+   },
+   {
+    "vi": "Gần đây có ngân hàng không?",
+    "answers": [
+     "Is there a bank near here?"
+    ]
+   },
+   {
+    "vi": "Đây là cái gì?",
+    "answers": [
+     "What is this?"
+    ]
+   },
+   {
+    "audio_id": "e013-d04",
+    "answers": [
+     "The windows are very big."
+    ]
+   },
+   {
+    "audio_id": "e013-d02",
+    "answers": [
+     "Thank you. What a nice house!"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Trong nhà và số nhiều, Đây và kia: this, that, these, those, Ở đâu? in, on, under, next to, There is và There are, Màu sắc và kích cỡ",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Đồ dùng học tập",
+ "pron": {
+  "title": "Đuôi số nhiều /s/, /z/, /ɪz/",
+  "explain": "Sau p, t, k đọc /s/: cups. Sau nguyên âm và âm rung đọc /z/: chairs. Sau s, ch, sh thêm hẳn một âm /ɪz/: glasses.",
+  "words": [
+   {
+    "id": "w03-01",
+    "en": "books",
+    "ipa": "bʊks"
+   },
+   {
+    "id": "w03-02",
+    "en": "cups",
+    "ipa": "kʌps"
+   },
+   {
+    "id": "w03-03",
+    "en": "chairs",
+    "ipa": "tʃɛrz"
+   },
+   {
+    "id": "w03-04",
+    "en": "keys",
+    "ipa": "kiːz"
+   },
+   {
+    "id": "w03-05",
+    "en": "boxes",
+    "ipa": "ˈbɑːksɪz"
+   },
+   {
+    "id": "w03-06",
+    "en": "houses",
+    "ipa": "ˈhaʊzɪz"
+   }
+  ]
+ }
 }

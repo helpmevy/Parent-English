@@ -1,0 +1,478 @@
+{
+ "day": 209,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Kể một chuyện dài cho mạch lạc",
+ "hero": "🧵",
+ "goal": "Phối hợp các thì quá khứ và giữ người nghe theo kịp.",
+ "vocab": [
+  {
+   "id": "e209-v01",
+   "en": "all of a sudden",
+   "vi": "đùng một cái",
+   "emoji": "⚡",
+   "ipa": "ɔːl ʌv ə ˈsʌdən"
+  },
+  {
+   "id": "e209-v02",
+   "en": "before long",
+   "vi": "chẳng mấy chốc",
+   "emoji": "⏳",
+   "ipa": "bɪˈfɔːr lɔːŋ"
+  },
+  {
+   "id": "e209-v03",
+   "en": "as it happened",
+   "vi": "tình cờ đúng lúc ấy",
+   "emoji": "🎲",
+   "ipa": "æz ɪt ˈhæpənd"
+  },
+  {
+   "id": "e209-v04",
+   "en": "long story short",
+   "vi": "nói ngắn lại là",
+   "emoji": "✂️",
+   "ipa": "lɔːŋ ˈstɔːri ʃɔːrt"
+  },
+  {
+   "id": "e209-v05",
+   "en": "where was I",
+   "vi": "tôi kể tới đâu rồi nhỉ",
+   "emoji": "🤔",
+   "ipa": "wɛr wʌz aɪ"
+  },
+  {
+   "id": "e209-v06",
+   "en": "set off",
+   "vi": "lên đường",
+   "emoji": "🚀",
+   "ipa": "sɛt ɔːf"
+  },
+  {
+   "id": "e209-v07",
+   "en": "break down",
+   "vi": "hỏng giữa đường",
+   "emoji": "🚐",
+   "ipa": "breɪk daʊn"
+  },
+  {
+   "id": "e209-v08",
+   "en": "give a ride",
+   "vi": "cho đi nhờ xe",
+   "emoji": "🚗",
+   "ipa": "ɡɪv ə raɪd"
+  },
+  {
+   "id": "e209-v09",
+   "en": "safe and sound",
+   "vi": "bình an vô sự",
+   "emoji": "🏡",
+   "ipa": "seɪf ænd saʊnd"
+  },
+  {
+   "id": "e209-v10",
+   "en": "buffalo",
+   "vi": "con trâu",
+   "emoji": "🐃",
+   "ipa": "ˈbʌfəˌloʊ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e209-p01",
+   "en": "We had just set off when the van broke down.",
+   "vi": "Vừa lên đường thì xe hỏng.",
+   "reply_en": "Oh no! Where were you?"
+  },
+  {
+   "id": "e209-p02",
+   "en": "Anyway, where was I?",
+   "vi": "Mà tôi kể tới đâu rồi nhỉ?",
+   "reply_en": "The van broke down."
+  },
+  {
+   "id": "e209-p03",
+   "en": "As it happened, a wedding party was passing.",
+   "vi": "Đúng lúc đó có đám rước dâu đi qua.",
+   "reply_en": "You're joking!"
+  },
+  {
+   "id": "e209-p04",
+   "en": "To make a long story short, we got home safe and sound.",
+   "vi": "Nói tóm lại, cả nhà về bình an.",
+   "reply_en": "Thank goodness."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Phối hợp các thì",
+  "explain_vi": "was doing: cảnh nền. Quá khứ đơn: chuỗi sự việc. had done: việc đã xảy ra trước đó. Thêm từ nối để người nghe theo kịp.",
+  "examples": [
+   "We were driving when it started to snow. I had forgotten the map."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e209-v09",
+   "say": "safe and sound",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hỏng giữa đường",
+    "lên đường",
+    "bình an vô sự"
+   ],
+   "answer": "bình an vô sự",
+   "show": "safe and sound: bình an vô sự"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e209-v01",
+   "say": "all of a sudden",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nói ngắn lại là",
+    "cho đi nhờ xe",
+    "đùng một cái"
+   ],
+   "answer": "đùng một cái",
+   "show": "all of a sudden: đùng một cái"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e209-v05",
+   "say": "where was I",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "where was I",
+    "break down",
+    "as it happened"
+   ],
+   "answer": "where was I",
+   "show": "where was I: tôi kể tới đâu rồi nhỉ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e209-v03",
+   "say": "as it happened",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "safe and sound",
+    "set off",
+    "as it happened"
+   ],
+   "answer": "as it happened",
+   "show": "as it happened: tình cờ đúng lúc ấy"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "safe and sound",
+     "bình an vô sự"
+    ],
+    [
+     "long story short",
+     "nói ngắn lại là"
+    ],
+    [
+     "set off",
+     "lên đường"
+    ],
+    [
+     "as it happened",
+     "tình cờ đúng lúc ấy"
+    ],
+    [
+     "before long",
+     "chẳng mấy chốc"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nói ngắn lại là",
+   "options": [
+    "safe and sound",
+    "long story short",
+    "where was I"
+   ],
+   "answer": "long story short"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hỏng giữa đường",
+   "options": [
+    "break down",
+    "before long",
+    "give a ride"
+   ],
+   "answer": "break down"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "By then, we ___ all our water.",
+   "options": [
+    "had drunk",
+    "drinking",
+    "have drunk"
+   ],
+   "answer": "had drunk",
+   "show": "By then, we had drunk all our water."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We had just ___ off when it started to pour.",
+   "options": [
+    "setting",
+    "sat",
+    "set"
+   ],
+   "answer": "set",
+   "show": "We had just set off when it started to pour."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "While we ___ for help, it got dark.",
+   "options": [
+    "wait",
+    "are waiting",
+    "were waiting"
+   ],
+   "answer": "were waiting",
+   "show": "While we were waiting for help, it got dark."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "To ___ a long story short, we missed the wedding.",
+   "options": [
+    "make",
+    "take",
+    "do"
+   ],
+   "answer": "make",
+   "show": "To make a long story short, we missed the wedding."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đúng lúc đó có đám rước dâu đi qua.",
+   "words": [
+    "it",
+    "wedding",
+    "as",
+    "happened",
+    "a",
+    "was",
+    "passing",
+    "party"
+   ],
+   "answer": "as it happened a wedding party was passing",
+   "show": "As it happened, a wedding party was passing."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mà tôi kể tới đâu rồi nhỉ?",
+   "words": [
+    "I",
+    "was",
+    "where",
+    "anyway"
+   ],
+   "answer": "anyway where was I",
+   "show": "Anyway, where was I?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e209-p02",
+   "say": "Anyway, where was I?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Anyway, where was I?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e209-d01",
+     "who": "A",
+     "en": "You haven't told me how the trip to the mountains went.",
+     "vi": ""
+    },
+    {
+     "id": "e209-d02",
+     "who": "B",
+     "en": "Well, we set off at dawn, and everyone was in a good mood.",
+     "vi": ""
+    },
+    {
+     "id": "e209-d03",
+     "who": "A",
+     "en": "That never lasts.",
+     "vi": ""
+    },
+    {
+     "id": "e209-d04",
+     "who": "B",
+     "en": "It didn't. Before long, the road turned to mud and we got stuck.",
+     "vi": ""
+    },
+    {
+     "id": "e209-d05",
+     "who": "A",
+     "en": "Did you call anyone?",
+     "vi": ""
+    },
+    {
+     "id": "e209-d06",
+     "who": "B",
+     "en": "There was no signal. Where was I? Oh yes. All of a sudden, we heard bells.",
+     "vi": ""
+    },
+    {
+     "id": "e209-d07",
+     "who": "A",
+     "en": "Bells?",
+     "vi": ""
+    },
+    {
+     "id": "e209-d08",
+     "who": "B",
+     "en": "A farmer with two buffaloes. To make a long story short, they pulled us out.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why did the car stop?",
+     "options": [
+      "It had a flat tire",
+      "It ran out of gas",
+      "It got stuck in the mud"
+     ],
+     "answer": "It got stuck in the mud"
+    },
+    {
+     "q": "Who helped them?",
+     "options": [
+      "A farmer with buffaloes",
+      "Another driver",
+      "The police"
+     ],
+     "answer": "A farmer with buffaloes"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r209",
+   "text": "We were supposed to be at my cousin's wedding at eleven. At nine we were still looking for my father's best shoes. At ten we set off, after my mother had gone back twice for the present. Halfway there, we realized that nobody had the address. As it happened, we saw a car covered in ribbons and followed it. It was a very nice wedding. We didn't know anyone there, but there was plenty of food. An old man at our table asked my father which side of the family we were from. \"The lost side,\" my father said. The whole table laughed, and someone called my cousin for us. He was standing outside a restaurant five kilometers away, still waiting. We got there just as they were cutting the cake. In every photo of that day, my father is wearing his best shoes, and both of them are covered in mud.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What delayed the family first?",
+     "options": [
+      "Heavy rain",
+      "Looking for the father's shoes",
+      "A flat tire"
+     ],
+     "answer": "Looking for the father's shoes"
+    },
+    {
+     "q": "Whose wedding did they go to?",
+     "options": [
+      "A colleague's",
+      "Their cousin's",
+      "Strangers'"
+     ],
+     "answer": "Strangers'"
+    },
+    {
+     "q": "How did the day end for the family?",
+     "options": [
+      "They reached the right wedding late",
+      "They stayed at the first wedding",
+      "They went straight home"
+     ],
+     "answer": "They reached the right wedding late"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chúng tôi vừa đi thì trời đổ mưa.",
+    "answers": [
+     "We had just set off when it started to rain.",
+     "We had just left when it began to rain.",
+     "We had just left when it started to rain."
+    ]
+   },
+   {
+    "vi": "Nói tóm lại, mọi người đều an toàn.",
+    "answers": [
+     "To make a long story short, everyone was safe.",
+     "Long story short, everyone was safe.",
+     "In short, everyone was safe.",
+     "To cut a long story short, everyone was safe."
+    ]
+   },
+   {
+    "audio_id": "e209-d03",
+    "answers": [
+     "That never lasts."
+    ]
+   },
+   {
+    "audio_id": "e209-d05",
+    "answers": [
+     "Did you call anyone?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một chuyến đi trắc trở từ đầu đến cuối.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể một chuyến đi trắc trở, bị chen ngang rồi kể tiếp",
+  "role": "một người bạn hay ngắt lời để hỏi"
+ },
+ "pron": {
+  "title": "Âm /ŋ/ cuối",
+  "explain": "sing, long, going: cuống lưỡi chạm ngạc mềm, không bật thêm g hay k và đừng đọc thành n.",
+  "words": [
+   {
+    "id": "w35-01",
+    "en": "sing",
+    "ipa": "sɪŋ"
+   },
+   {
+    "id": "w35-02",
+    "en": "long",
+    "ipa": "lɔːŋ"
+   },
+   {
+    "id": "w35-03",
+    "en": "going",
+    "ipa": "ɡoʊɪŋ"
+   },
+   {
+    "id": "w35-04",
+    "en": "morning",
+    "ipa": "ˈmɔːrnɪŋ"
+   },
+   {
+    "id": "w35-05",
+    "en": "thing",
+    "ipa": "θɪŋ"
+   },
+   {
+    "id": "w35-06",
+    "en": "wrong",
+    "ipa": "rɔːŋ"
+   }
+  ]
+ }
+}

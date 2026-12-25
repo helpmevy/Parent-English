@@ -1,293 +1,597 @@
 {
-  "day": 144,
-  "month": 5,
-  "type": "review",
-  "level": "B1",
-  "title": "Ôn tập ngày 139-143",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d139-v01",
-      "en": "should",
-      "vi": "nên",
-      "emoji": "💡"
-    },
-    {
-      "id": "d139-v02",
-      "en": "shouldn't",
-      "vi": "không nên",
-      "emoji": "💡"
-    },
-    {
-      "id": "d140-v01",
-      "en": "if",
-      "vi": "nếu",
-      "emoji": "🔀"
-    },
-    {
-      "id": "d140-v02",
-      "en": "unless",
-      "vi": "trừ khi",
-      "emoji": "🔀"
-    },
-    {
-      "id": "d141-v01",
-      "en": "why don't we",
-      "vi": "sao mình không",
-      "emoji": "🗨️"
-    },
-    {
-      "id": "d141-v02",
-      "en": "how about",
-      "vi": "hay là",
-      "emoji": "🗨️"
-    },
-    {
-      "id": "d142-v01",
-      "en": "the problem is",
-      "vi": "vấn đề là",
-      "emoji": "🧠"
-    },
-    {
-      "id": "d142-v02",
-      "en": "the reason",
-      "vi": "lý do",
-      "emoji": "🧠"
-    },
-    {
-      "id": "d143-v01",
-      "en": "calm down",
-      "vi": "bình tĩnh",
-      "emoji": "🕊️"
-    },
-    {
-      "id": "d143-v02",
-      "en": "misunderstanding",
-      "vi": "hiểu lầm",
-      "emoji": "🕊️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d139-p01",
-      "en": "You should talk to him.",
-      "vi": "Bạn nên nói chuyện với anh ấy.",
-      "reply_en": "Maybe you're right."
-    },
-    {
-      "id": "d140-p01",
-      "en": "If it rains, we'll stay home.",
-      "vi": "Nếu trời mưa, chúng ta sẽ ở nhà.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d141-p01",
-      "en": "Why don't we have dinner outside?",
-      "vi": "Sao mình không ăn tối bên ngoài?",
-      "reply_en": "Good idea."
-    },
-    {
-      "id": "d142-p01",
-      "en": "The problem is that we don't have enough time.",
-      "vi": "Vấn đề là chúng ta không đủ thời gian.",
-      "reply_en": "I see."
-    },
-    {
-      "id": "d143-p01",
-      "en": "I understand how you feel.",
-      "vi": "Tôi hiểu cảm giác của bạn.",
-      "reply_en": "Thank you."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 144,
+ "month": 5,
+ "type": "review",
+ "level": "A2",
+ "title": "Ôn tuần 4: Ý kiến của tôi",
+ "hero": "🏋️",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 12 từ có hình: nặng nhẹ, dày mỏng.",
+ "vocab": [
+  {
+   "id": "e144-v01",
+   "en": "heavy",
+   "vi": "nặng",
+   "emoji": "🏋️",
+   "ipa": "ˈhɛvi"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d142-v02",
-      "options": [
-        "the reason",
-        "the problem is",
-        "shouldn't"
-      ],
-      "answer": "the reason"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d143-v01",
-      "options": [
-        "shouldn't",
-        "should",
-        "calm down"
-      ],
-      "answer": "calm down"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d140-v02",
-      "options": [
-        "misunderstanding",
-        "the reason",
-        "unless"
-      ],
-      "answer": "unless"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d141-v02",
-      "options": [
-        "if",
-        "why don't we",
-        "how about"
-      ],
-      "answer": "how about"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "the problem is",
-          "vấn đề là"
-        ],
-        [
-          "calm down",
-          "bình tĩnh"
-        ],
-        [
-          "the reason",
-          "lý do"
-        ],
-        [
-          "if",
-          "nếu"
-        ],
-        [
-          "unless",
-          "trừ khi"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "lý do",
-      "options": [
-        "calm down",
-        "if",
-        "the reason"
-      ],
-      "answer": "the reason"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nếu",
-      "options": [
-        "if",
-        "should",
-        "the reason"
-      ],
-      "answer": "if"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn nên nói chuyện với anh ấy.",
-      "words": [
-        "him.",
-        "talk",
-        "to",
-        "should",
-        "You"
-      ],
-      "answer": "You should talk to him."
-    },
-    {
-      "type": "arrange",
-      "vi": "Nếu trời mưa, chúng ta sẽ ở nhà.",
-      "words": [
-        "we'll",
-        "it",
-        "rains,",
-        "home.",
-        "stay",
-        "If"
-      ],
-      "answer": "If it rains, we'll stay home."
-    },
-    {
-      "type": "arrange",
-      "vi": "Sao mình không ăn tối bên ngoài?",
-      "words": [
-        "we",
-        "have",
-        "Why",
-        "don't",
-        "dinner",
-        "outside?"
-      ],
-      "answer": "Why don't we have dinner outside?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Vấn đề là chúng ta không đủ thời gian.",
-      "words": [
-        "enough",
-        "have",
-        "time.",
-        "don't",
-        "that",
-        "we",
-        "The",
-        "is",
-        "problem"
-      ],
-      "answer": "The problem is that we don't have enough time."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi hiểu cảm giác của bạn.",
-      "words": [
-        "understand",
-        "feel.",
-        "how",
-        "I",
-        "you"
-      ],
-      "answer": "I understand how you feel."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "You should ____ to him.",
-      "options": [
-        "should",
-        "unless",
-        "talk"
-      ],
-      "answer": "talk"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "If it rains, we'll stay ____.",
-      "options": [
-        "if",
-        "home",
-        "shouldn't"
-      ],
-      "answer": "home"
-    }
-  ],
-  "review_from": [
-    139,
-    140,
-    141,
-    142,
-    143
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Đưa lời khuyên (should); If + hiện tại, will; Đề xuất; Giải thích vấn đề, tìm giải pháp; Xử lý bất đồng",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 144/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Đưa lời khuyên (should); If + hiện tại, will; Đề xuất; Giải thích vấn đề, tìm giải pháp; Xử lý bất đồng. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): You should talk to him.; If it rains, we'll stay home.; Why don't we have dinner outside?; The problem is that we don't have enough time.; I understand how you feel.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Đưa lời khuyên (should), If + hiện tại, will, Đề xuất, Giải thích vấn đề, tìm giải pháp, Xử lý bất đồng\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e144-v02",
+   "en": "light",
+   "vi": "nhẹ",
+   "emoji": "🪶",
+   "ipa": "laɪt"
+  },
+  {
+   "id": "e144-v03",
+   "en": "thick",
+   "vi": "dày",
+   "emoji": "📚",
+   "ipa": "θɪk"
+  },
+  {
+   "id": "e144-v04",
+   "en": "thin",
+   "vi": "mỏng",
+   "emoji": "📄",
+   "ipa": "θɪn"
+  },
+  {
+   "id": "e144-v05",
+   "en": "wide",
+   "vi": "rộng bề ngang",
+   "emoji": "🛣️",
+   "ipa": "waɪd"
+  },
+  {
+   "id": "e144-v06",
+   "en": "narrow",
+   "vi": "hẹp",
+   "emoji": "~narrow",
+   "ipa": "ˈnæroʊ"
+  },
+  {
+   "id": "e144-v07",
+   "en": "deep",
+   "vi": "sâu",
+   "emoji": "🕳️",
+   "ipa": "diːp"
+  },
+  {
+   "id": "e144-v08",
+   "en": "sharp",
+   "vi": "sắc, nhọn",
+   "emoji": "🔪",
+   "ipa": "ʃɑːrp"
+  },
+  {
+   "id": "e144-v09",
+   "en": "round",
+   "vi": "tròn",
+   "emoji": "🌕",
+   "ipa": "raʊnd"
+  },
+  {
+   "id": "e144-v10",
+   "en": "empty",
+   "vi": "trống không",
+   "emoji": "~empty",
+   "ipa": "ˈɛmpti"
+  },
+  {
+   "id": "e144-v11",
+   "en": "rich",
+   "vi": "giàu",
+   "emoji": "🤑",
+   "ipa": "rɪtʃ"
+  },
+  {
+   "id": "e144-v12",
+   "en": "poor",
+   "vi": "nghèo",
+   "emoji": "~num:$0",
+   "ipa": "pʊr"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e141-p01",
+   "en": "What do you think about online shopping?",
+   "vi": "Bạn nghĩ gì về mua hàng qua mạng?",
+   "reply_en": "I think it's very useful."
+  },
+  {
+   "id": "e140-p03",
+   "en": "Although it's tiring, I love my job.",
+   "vi": "Mặc dù mệt, tôi yêu công việc.",
+   "reply_en": "What do you love about it?"
+  },
+  {
+   "id": "e140-p02",
+   "en": "It was raining, so we stayed in.",
+   "vi": "Trời mưa nên chúng tôi ở nhà.",
+   "reply_en": "Good idea."
+  },
+  {
+   "id": "e139-p04",
+   "en": "The rent is too high for us.",
+   "vi": "Tiền thuê quá cao với chúng tôi.",
+   "reply_en": "What can you pay?"
+  },
+  {
+   "id": "e143-p02",
+   "en": "I'd rather stay in tonight.",
+   "vi": "Tối nay tôi muốn ở nhà hơn.",
+   "reply_en": "Okay, let's order food."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "so, such, too, enough • Mỗi câu một từ nối • Cách mở ý kiến • Phản đối lịch sự • prefer và would rather",
+  "examples": [
+   "too heavy to carry",
+   "Because I was late, I took a taxi.",
+   "I think it's useful because it's fast.",
+   "That's true, but...",
+   "I'd rather not go."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e144-v03",
+   "say": "thick",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🤑",
+    "~num:$0",
+    "📚",
+    "~empty"
+   ],
+   "answer": "📚",
+   "show": "thick: dày"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e144-v04",
+   "say": "thin",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~empty",
+    "~num:$0",
+    "🤑",
+    "📄"
+   ],
+   "answer": "📄",
+   "show": "thin: mỏng"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e144-v06",
+   "say": "narrow",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🤑",
+    "~narrow",
+    "🕳️",
+    "🏋️"
+   ],
+   "answer": "~narrow",
+   "show": "narrow: hẹp"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sâu",
+   "options": [
+    "thin",
+    "heavy",
+    "deep"
+   ],
+   "answer": "deep"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "light",
+     "nhẹ"
+    ],
+    [
+     "deep",
+     "sâu"
+    ],
+    [
+     "wide",
+     "rộng bề ngang"
+    ],
+    [
+     "thin",
+     "mỏng"
+    ],
+    [
+     "sharp",
+     "sắc, nhọn"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e141-v11",
+   "say": "actually",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thật ra",
+    "do bởi",
+    "đặc biệt là"
+   ],
+   "answer": "thật ra",
+   "show": "actually: thật ra"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e143-v08",
+   "say": "herbal tea",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trà thảo mộc",
+    "mặt hại",
+    "vừa túi tiền"
+   ],
+   "answer": "trà thảo mộc",
+   "show": "herbal tea: trà thảo mộc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e139-v03",
+   "say": "bright",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "rude",
+    "bright",
+    "due to"
+   ],
+   "answer": "bright",
+   "show": "bright: sáng sủa"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "stay in",
+     "ở trong nhà"
+    ],
+    [
+     "exactly",
+     "chính xác là vậy"
+    ],
+    [
+     "rude",
+     "bất lịch sự"
+    ],
+    [
+     "spacious",
+     "rộng rãi"
+    ],
+    [
+     "disadvantage",
+     "mặt hại"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "rộng rãi",
+   "options": [
+    "herbal tea",
+    "affordable",
+    "spacious"
+   ],
+   "answer": "spacious"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mặt hại",
+   "options": [
+    "disadvantage",
+    "stay in",
+    "especially"
+   ],
+   "answer": "disadvantage"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ with you.",
+   "options": [
+    "am agree",
+    "agree",
+    "agreeing"
+   ],
+   "answer": "agree",
+   "show": "I agree with you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The soup is ___ hot that I can't eat it.",
+   "options": [
+    "very",
+    "such",
+    "so"
+   ],
+   "answer": "so",
+   "show": "The soup is so hot that I can't eat it."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I see your ___, but I don't agree.",
+   "options": [
+    "pointed",
+    "pointing",
+    "point"
+   ],
+   "answer": "point",
+   "show": "I see your point, but I don't agree."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm not so ___ about that.",
+   "options": [
+    "surely",
+    "certainly",
+    "sure"
+   ],
+   "answer": "sure",
+   "show": "I'm not so sure about that."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Although it was cold, ___.",
+   "options": [
+    "but we went swimming",
+    "we went swimming",
+    "so we went swimming"
+   ],
+   "answer": "we went swimming",
+   "show": "Although it was cold, we went swimming."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tối nay tôi muốn ở nhà hơn.",
+   "words": [
+    "tonight",
+    "rather",
+    "in",
+    "stay",
+    "I'd"
+   ],
+   "answer": "I'd rather stay in tonight",
+   "show": "I'd rather stay in tonight.",
+   "also": [
+    "tonight i'd rather stay in"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn nghĩ gì về mua hàng qua mạng?",
+   "words": [
+    "you",
+    "do",
+    "what",
+    "about",
+    "online",
+    "shopping",
+    "think"
+   ],
+   "answer": "what do you think about online shopping",
+   "show": "What do you think about online shopping?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tiền thuê quá cao với chúng tôi.",
+   "words": [
+    "rent",
+    "the",
+    "us",
+    "high",
+    "is",
+    "too",
+    "for"
+   ],
+   "answer": "the rent is too high for us",
+   "show": "The rent is too high for us."
+  },
+  {
+   "type": "type",
+   "audio_id": "e139-p04",
+   "say": "The rent is too high for us.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The rent is too high for us."
+  }
+ ],
+ "review_from": [
+  139,
+  140,
+  141,
+  142,
+  143
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e142-d01",
+     "who": "A",
+     "en": "Let's go to the seaside this summer.",
+     "vi": "Hè này đi biển đi."
+    },
+    {
+     "id": "e142-d02",
+     "who": "B",
+     "en": "I'm not so sure. It's always crowded.",
+     "vi": "Anh không chắc. Biển lúc nào cũng đông."
+    },
+    {
+     "id": "e142-d03",
+     "who": "A",
+     "en": "That's true, but the children love swimming.",
+     "vi": "Đúng, nhưng bọn trẻ mê bơi."
+    },
+    {
+     "id": "e142-d04",
+     "who": "B",
+     "en": "I see your point. On the other hand, the mountains are cooler.",
+     "vi": "Anh hiểu. Nhưng mặt khác, núi mát hơn."
+    },
+    {
+     "id": "e142-d05",
+     "who": "A",
+     "en": "How about a compromise? A mountain resort with a pool.",
+     "vi": "Dàn xếp nhé? Khu nghỉ trên núi có bể bơi."
+    },
+    {
+     "id": "e142-d06",
+     "who": "B",
+     "en": "Fair enough. I agree.",
+     "vi": "Cũng có lý. Anh đồng ý."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the first speaker want at first?",
+     "options": [
+      "To climb a mountain",
+      "To go to the seaside",
+      "To stay home"
+     ],
+     "answer": "To go to the seaside"
+    },
+    {
+     "q": "What do they agree on?",
+     "options": [
+      "A mountain resort with a pool",
+      "A beach hotel",
+      "No vacation"
+     ],
+     "answer": "A mountain resort with a pool"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r144",
+   "text": "Our street held a meeting last week about a new rule: no karaoke after nine o'clock. Mrs. Hoa spoke first. \"In my opinion, nine is still too late. Babies go to bed at eight.\" Mr. Phuc disagreed. He said singing was his only hobby, and he finished work at eight. \"I see your point,\" said the street leader, \"but your neighbors have heard your song about the sea four hundred times.\" Everyone laughed, even Mr. Phuc. In the end, they agreed on a compromise. He can sing until nine on Fridays and Saturdays, but he must learn a new song first.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was the meeting about?",
+     "options": [
+      "Parking",
+      "A rule about karaoke",
+      "A new market"
+     ],
+     "answer": "A rule about karaoke"
+    },
+    {
+     "q": "Why did Mr. Phuc disagree?",
+     "options": [
+      "Singing is his hobby and he finishes work late",
+      "He has a baby",
+      "He dislikes Mrs. Hoa"
+     ],
+     "answer": "Singing is his hobby and he finishes work late"
+    },
+    {
+     "q": "What is the compromise?",
+     "options": [
+      "No singing at all",
+      "Singing until nine on Fridays and Saturdays",
+      "Singing every night"
+     ],
+     "answer": "Singing until nine on Fridays and Saturdays"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi học tiếng Anh vì tôi muốn đi du lịch.",
+    "answers": [
+     "I learn English because I want to travel.",
+     "I study English because I want to travel.",
+     "I am learning English because I want to travel."
+    ]
+   },
+   {
+    "vi": "Trà nóng quá không uống được.",
+    "answers": [
+     "The tea is too hot to drink.",
+     "The tea is so hot that I can't drink it."
+    ]
+   },
+   {
+    "vi": "Tôi đồng ý với bạn.",
+    "answers": [
+     "I agree with you."
+    ]
+   },
+   {
+    "vi": "Tôi hiểu ý bạn, nhưng tôi không đồng ý.",
+    "answers": [
+     "I see your point, but I disagree.",
+     "I see your point, but I don't agree.",
+     "I understand, but I disagree.",
+     "I see what you mean, but I don't agree."
+    ]
+   },
+   {
+    "audio_id": "e142-d06",
+    "answers": [
+     "Fair enough. I agree."
+    ]
+   },
+   {
+    "audio_id": "e142-d01",
+    "answers": [
+     "Let's go to the seaside this summer."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Quá, đủ, đến mức: too, enough, so, such, Vì, nên, nhưng, mặc dù, Nêu ý kiến, Đồng ý và không đồng ý, Thích cái nào hơn: prefer, would rather",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Nặng nhẹ, dày mỏng",
+ "pron": {
+  "title": "Âm nhẹ /ə/",
+  "explain": "Âm không nhấn trong tiếng Anh thường thành /ə/, như a trong about, er trong teacher. Đừng đọc rõ mọi âm như tiếng Việt.",
+  "words": [
+   {
+    "id": "w24-01",
+    "en": "about",
+    "ipa": "əˈbaʊt"
+   },
+   {
+    "id": "w24-02",
+    "en": "teacher",
+    "ipa": "ˈtiːtʃər"
+   },
+   {
+    "id": "w24-03",
+    "en": "today",
+    "ipa": "təˈdeɪ"
+   },
+   {
+    "id": "w24-04",
+    "en": "banana",
+    "ipa": "bəˈnænə"
+   },
+   {
+    "id": "w24-05",
+    "en": "problem",
+    "ipa": "ˈprɑːbləm"
+   },
+   {
+    "id": "w24-06",
+    "en": "support",
+    "ipa": "səˈpɔːrt"
+   }
+  ]
+ }
 }

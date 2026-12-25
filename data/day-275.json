@@ -1,0 +1,471 @@
+{
+ "day": 275,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Chia tay cho trọn",
+ "hero": "👋",
+ "goal": "Báo trước, nói lời hay rồi hẹn gặp lại.",
+ "vocab": [
+  {
+   "id": "e275-v01",
+   "en": "head off",
+   "vi": "lên đường ra về",
+   "emoji": "🚶",
+   "ipa": "hɛd ɔːf"
+  },
+  {
+   "id": "e275-v02",
+   "en": "safe travels",
+   "vi": "đi đường bình an",
+   "emoji": "🧳",
+   "ipa": "seɪf ˈtrævəlz"
+  },
+  {
+   "id": "e275-v03",
+   "en": "it's been ages",
+   "vi": "lâu lắm rồi mới gặp",
+   "emoji": "⏳",
+   "ipa": "ɪts bɪn ˈeɪdʒɪz"
+  },
+  {
+   "id": "e275-v04",
+   "en": "send my regards",
+   "vi": "cho tôi gửi lời hỏi thăm",
+   "emoji": "💐",
+   "ipa": "sɛnd maɪ rɪˈɡɑːrdz"
+  },
+  {
+   "id": "e275-v05",
+   "en": "take care",
+   "vi": "bảo trọng nhé",
+   "emoji": "🫶",
+   "ipa": "teɪk kɛr"
+  },
+  {
+   "id": "e275-v06",
+   "en": "see you around",
+   "vi": "hẹn gặp lại nhé",
+   "emoji": "👋",
+   "ipa": "siː juː əˈraʊnd"
+  },
+  {
+   "id": "e275-v07",
+   "en": "drop me a line",
+   "vi": "nhắn cho tôi vài chữ",
+   "emoji": "✉️",
+   "ipa": "drɑːp miː ə laɪn"
+  },
+  {
+   "id": "e275-v08",
+   "en": "I won't keep you",
+   "vi": "tôi không giữ bạn đâu",
+   "emoji": "🚪",
+   "ipa": "aɪ woʊnt kiːp juː"
+  },
+  {
+   "id": "e275-v09",
+   "en": "farewell",
+   "vi": "lời tiễn biệt",
+   "emoji": "🕊️",
+   "ipa": "fɛrˈwɛl"
+  },
+  {
+   "id": "e275-v10",
+   "en": "run into",
+   "vi": "tình cờ chạm mặt",
+   "emoji": "🤝",
+   "ipa": "rʌn ˈɪntuː"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e275-p01",
+   "en": "I'd better head off. It's getting late.",
+   "vi": "Tôi phải về đây, muộn rồi.",
+   "reply_en": "Already? Take care."
+  },
+  {
+   "id": "e275-p02",
+   "en": "I won't keep you. I know you're busy.",
+   "vi": "Tôi không giữ bạn đâu, biết bạn bận.",
+   "reply_en": "No, it was lovely."
+  },
+  {
+   "id": "e275-p03",
+   "en": "Let's catch up properly soon.",
+   "vi": "Hôm nào mình ngồi hàn huyên cho đã.",
+   "reply_en": "I'd love that."
+  },
+  {
+   "id": "e275-p04",
+   "en": "Send my regards to your parents.",
+   "vi": "Cho tôi gửi lời hỏi thăm hai bác.",
+   "reply_en": "I will."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Khép lại cuộc trò chuyện",
+  "explain_vi": "Ba bước: báo trước (Anyway, I'd better go), nói điều tốt đẹp (It was great to see you), rồi hẹn (Let's keep in touch).",
+  "examples": [
+   "It's been lovely.",
+   "Talk soon."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e275-v10",
+   "say": "run into",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đi đường bình an",
+    "tình cờ chạm mặt",
+    "bảo trọng nhé"
+   ],
+   "answer": "tình cờ chạm mặt",
+   "show": "run into: tình cờ chạm mặt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e275-v05",
+   "say": "take care",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lâu lắm rồi mới gặp",
+    "hẹn gặp lại nhé",
+    "bảo trọng nhé"
+   ],
+   "answer": "bảo trọng nhé",
+   "show": "take care: bảo trọng nhé"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e275-v06",
+   "say": "see you around",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "take care",
+    "see you around",
+    "it's been ages"
+   ],
+   "answer": "see you around",
+   "show": "see you around: hẹn gặp lại nhé"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e275-v09",
+   "say": "farewell",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "see you around",
+    "farewell",
+    "safe travels"
+   ],
+   "answer": "farewell",
+   "show": "farewell: lời tiễn biệt"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "farewell",
+     "lời tiễn biệt"
+    ],
+    [
+     "send my regards",
+     "cho tôi gửi lời hỏi thăm"
+    ],
+    [
+     "I won't keep you",
+     "tôi không giữ bạn đâu"
+    ],
+    [
+     "head off",
+     "lên đường ra về"
+    ],
+    [
+     "safe travels",
+     "đi đường bình an"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhắn cho tôi vài chữ",
+   "options": [
+    "safe travels",
+    "drop me a line",
+    "see you around"
+   ],
+   "answer": "drop me a line"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lên đường ra về",
+   "options": [
+    "head off",
+    "send my regards",
+    "farewell"
+   ],
+   "answer": "head off"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm looking forward to ___ you again.",
+   "options": [
+    "see",
+    "seeing",
+    "saw"
+   ],
+   "answer": "seeing",
+   "show": "I'm looking forward to seeing you again."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let's keep ___ touch.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": "in",
+   "show": "Let's keep in touch."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd better ___ off now.",
+   "options": [
+    "heading",
+    "head",
+    "to head"
+   ],
+   "answer": "head",
+   "show": "I'd better head off now."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please send my regards ___ your wife.",
+   "options": [
+    "for",
+    "at",
+    "to"
+   ],
+   "answer": "to",
+   "show": "Please send my regards to your wife."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi phải về đây, muộn rồi.",
+   "words": [
+    "I'd",
+    "off.",
+    "better",
+    "late",
+    "head",
+    "getting",
+    "It's"
+   ],
+   "answer": "I'd better head off. It's getting late",
+   "show": "I'd better head off. It's getting late."
+  },
+  {
+   "type": "arrange",
+   "vi": "Hôm nào mình ngồi hàn huyên cho đã.",
+   "words": [
+    "let's",
+    "properly",
+    "catch",
+    "soon",
+    "up"
+   ],
+   "answer": "let's catch up properly soon",
+   "show": "Let's catch up properly soon."
+  },
+  {
+   "type": "type",
+   "audio_id": "e275-p03",
+   "say": "Let's catch up properly soon.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Let's catch up properly soon."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e275-d01",
+     "who": "A",
+     "en": "Is that the time? I'd better head off.",
+     "vi": ""
+    },
+    {
+     "id": "e275-d02",
+     "who": "B",
+     "en": "Stay for one more cup.",
+     "vi": ""
+    },
+    {
+     "id": "e275-d03",
+     "who": "A",
+     "en": "I'd love to, but the last bus goes at nine.",
+     "vi": ""
+    },
+    {
+     "id": "e275-d04",
+     "who": "B",
+     "en": "Then I won't keep you. It was great to see you.",
+     "vi": ""
+    },
+    {
+     "id": "e275-d05",
+     "who": "A",
+     "en": "You too. Let's not wait so long next time.",
+     "vi": ""
+    },
+    {
+     "id": "e275-d06",
+     "who": "B",
+     "en": "Come on the fifteenth. I'm making duck.",
+     "vi": ""
+    },
+    {
+     "id": "e275-d07",
+     "who": "A",
+     "en": "In that case I'll put it in my calendar now.",
+     "vi": ""
+    },
+    {
+     "id": "e275-d08",
+     "who": "B",
+     "en": "Take care, and send my regards to your mom.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why does the visitor need to leave?",
+     "options": [
+      "The last bus goes at nine",
+      "The host is tired",
+      "It is going to rain"
+     ],
+     "answer": "The last bus goes at nine"
+    },
+    {
+     "q": "When are they likely to meet again?",
+     "options": [
+      "On the fifteenth",
+      "Tomorrow morning",
+      "Next year"
+     ],
+     "answer": "On the fifteenth"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r275",
+   "text": "A Vietnamese goodbye is a journey. It begins in the chair, with \"Well, I should go,\" which means nothing yet. About twenty minutes later the guest stands up. There is more talk on the way to the door. Shoes are put on slowly. At the gate, somebody remembers an important story about a neighbor, and this takes a quarter of an hour. Fruit appears. It is refused, accepted and tied to the motorbike. The engine starts, and over the noise the host shouts a recipe. My English friend Tom watched all this with wonder. At home, he said, goodbye takes about a minute, and his family thinks that his grandmother is slow because she takes three. He has now lived here for two years. Last week he left my house after fifty minutes and said that he was sorry to rush off.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "When does the story about the neighbor come up?",
+     "options": [
+      "In the chair",
+      "At the gate",
+      "On the phone later"
+     ],
+     "answer": "At the gate"
+    },
+    {
+     "q": "How has Tom changed?",
+     "options": [
+      "He leaves without saying goodbye",
+      "He now takes a very long time to leave",
+      "He never visits anyone"
+     ],
+     "answer": "He now takes a very long time to leave"
+    },
+    {
+     "q": "How long does a goodbye take at Tom's home?",
+     "options": [
+      "A whole evening",
+      "About a minute",
+      "Fifty minutes"
+     ],
+     "answer": "About a minute"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi phải đi đây, rất vui được gặp bạn.",
+    "answers": [
+     "I have to go. It was great to see you.",
+     "I had better go. It was nice to see you.",
+     "I have to go now. It was lovely seeing you.",
+     "I must go. It was great seeing you.",
+     "I have to go. It was nice seeing you."
+    ]
+   },
+   {
+    "vi": "Nhớ giữ liên lạc nhé.",
+    "answers": [
+     "Keep in touch.",
+     "Do keep in touch.",
+     "Remember to keep in touch.",
+     "Please keep in touch."
+    ]
+   },
+   {
+    "audio_id": "e275-d06",
+    "answers": [
+     "Come on the fifteenth. I'm making duck."
+    ]
+   },
+   {
+    "audio_id": "e275-d02",
+    "answers": [
+     "Stay for one more cup."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết lời cảm ơn sau buổi thăm nhà một người bạn cũ.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Xin phép ra về sau buổi thăm bạn cũ",
+  "role": "chủ nhà cứ muốn giữ khách"
+ },
+ "pron": {
+  "title": "Nói theo cụm ý",
+  "explain": "Chia câu dài thành từng cụm ngắn và ngắt rất nhẹ giữa các cụm. Người nghe dễ theo hơn, còn bạn kịp thở và kịp nghĩ.",
+  "words": [
+   {
+    "id": "w46-01",
+    "en": "to be honest, I'm not sure",
+    "ipa": "tuː biː ˈɑːnɪst aɪm nɑːt ʃʊr"
+   },
+   {
+    "id": "w46-02",
+    "en": "if you ask me, it's fine",
+    "ipa": "ɪf juː æsk miː ɪts faɪn"
+   },
+   {
+    "id": "w46-03",
+    "en": "after lunch, we went home",
+    "ipa": "ˈæftər lʌntʃ wiː wɛnt hoʊm"
+   },
+   {
+    "id": "w46-04",
+    "en": "the man in the hat is my uncle",
+    "ipa": "ðə mæn ɪn ðə hæt ɪz maɪ ˈʌŋkəl"
+   }
+  ]
+ }
+}

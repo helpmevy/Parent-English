@@ -1,261 +1,466 @@
 {
-  "day": 147,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Tiền bạc, tiết kiệm",
-  "hero": "💰",
-  "goal": "Cuối ngày bạn có thể: nói về tiền bạc và tiết kiệm.",
-  "vocab": [
-    {
-      "id": "d147-v01",
-      "en": "save money",
-      "vi": "tiết kiệm tiền",
-      "emoji": "💰"
-    },
-    {
-      "id": "d147-v02",
-      "en": "spend",
-      "vi": "tiêu",
-      "emoji": "💰"
-    },
-    {
-      "id": "d147-v03",
-      "en": "budget",
-      "vi": "ngân sách",
-      "emoji": "💰"
-    },
-    {
-      "id": "d147-v04",
-      "en": "afford",
-      "vi": "đủ khả năng mua",
-      "emoji": "💰"
-    },
-    {
-      "id": "d147-v05",
-      "en": "expensive",
-      "vi": "đắt",
-      "emoji": "💰"
-    },
-    {
-      "id": "d147-v06",
-      "en": "worth it",
-      "vi": "đáng tiền",
-      "emoji": "💰"
-    },
-    {
-      "id": "d147-v07",
-      "en": "borrow",
-      "vi": "vay, mượn",
-      "emoji": "💰"
-    },
-    {
-      "id": "d147-v08",
-      "en": "pay off",
-      "vi": "trả hết (nợ)",
-      "emoji": "💰"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d147-p01",
-      "en": "I try to save money every month.",
-      "vi": "Tôi cố tiết kiệm tiền mỗi tháng.",
-      "reply_en": "That's smart."
-    },
-    {
-      "id": "d147-p02",
-      "en": "I can't afford a new car.",
-      "vi": "Tôi không đủ tiền mua xe mới.",
-      "reply_en": "Me neither."
-    },
-    {
-      "id": "d147-p03",
-      "en": "It's expensive, but it's worth it.",
-      "vi": "Nó đắt nhưng đáng tiền.",
-      "reply_en": "Do you think so?"
-    },
-    {
-      "id": "d147-p04",
-      "en": "I spend too much on food.",
-      "vi": "Tôi tiêu quá nhiều cho ăn uống.",
-      "reply_en": "Maybe you should cook more."
-    }
-  ],
-  "grammar_tip": {
-    "title": "can / can't afford",
-    "explain_vi": "I can afford it = tôi đủ tiền mua. I can't afford it = tôi không đủ tiền. Dùng với danh từ hoặc to + V: I can't afford to travel.",
-    "examples": [
-      "I can't afford a house."
-    ]
+ "day": 147,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Tình huống khẩn cấp",
+ "hero": "🚑",
+ "goal": "Gọi cấp cứu, báo địa chỉ và tình trạng.",
+ "vocab": [
+  {
+   "id": "e147-v01",
+   "en": "emergency",
+   "vi": "trường hợp khẩn cấp",
+   "emoji": "🚨",
+   "ipa": "ɪˈmɜːrdʒənsi"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d147-v03",
-      "options": [
-        "afford",
-        "borrow",
-        "budget"
-      ],
-      "answer": "budget"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d147-v02",
-      "options": [
-        "spend",
-        "borrow",
-        "expensive"
-      ],
-      "answer": "spend"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d147-v07",
-      "options": [
-        "save money",
-        "spend",
-        "borrow"
-      ],
-      "answer": "borrow"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d147-v06",
-      "options": [
-        "save money",
-        "afford",
-        "worth it"
-      ],
-      "answer": "worth it"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "borrow",
-          "vay, mượn"
-        ],
-        [
-          "expensive",
-          "đắt"
-        ],
-        [
-          "save money",
-          "tiết kiệm tiền"
-        ],
-        [
-          "budget",
-          "ngân sách"
-        ],
-        [
-          "afford",
-          "đủ khả năng mua"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "vay, mượn",
-      "options": [
-        "spend",
-        "pay off",
-        "borrow"
-      ],
-      "answer": "borrow"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đắt",
-      "options": [
-        "expensive",
-        "worth it",
-        "spend"
-      ],
-      "answer": "expensive"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi cố tiết kiệm tiền mỗi tháng.",
-      "words": [
-        "money",
-        "save",
-        "try",
-        "I",
-        "every",
-        "month.",
-        "to"
-      ],
-      "answer": "I try to save money every month."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi không đủ tiền mua xe mới.",
-      "words": [
-        "afford",
-        "car.",
-        "can't",
-        "new",
-        "I",
-        "a"
-      ],
-      "answer": "I can't afford a new car."
-    },
-    {
-      "type": "arrange",
-      "vi": "Nó đắt nhưng đáng tiền.",
-      "words": [
-        "but",
-        "expensive,",
-        "worth",
-        "it.",
-        "It's",
-        "it's"
-      ],
-      "answer": "It's expensive, but it's worth it."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi tiêu quá nhiều cho ăn uống.",
-      "words": [
-        "food.",
-        "on",
-        "spend",
-        "much",
-        "I",
-        "too"
-      ],
-      "answer": "I spend too much on food."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I try to save money ____ month.",
-      "options": [
-        "budget",
-        "borrow",
-        "every"
-      ],
-      "answer": "every"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I can't afford a ____ car.",
-      "options": [
-        "spend",
-        "new",
-        "budget"
-      ],
-      "answer": "new"
-    }
-  ],
-  "review_from": [
-    145,
-    146
-  ],
-  "speaking": {
-    "scenario_vi": "Nói về tiền bạc và tiết kiệm",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 147/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nói về tiền bạc và tiết kiệm\nTÌNH HUỐNG: Nói về tiền bạc và tiết kiệm. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I try to save money every month.; I can't afford a new car.; It's expensive, but it's worth it.; I spend too much on food.; save money; spend; budget; afford\nCỤM CŨ CẦN GÀI LẠI: Air pollution is a big problem in the city.; We should recycle more plastic.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e147-v02",
+   "en": "ambulance",
+   "vi": "xe cứu thương",
+   "emoji": "🚑",
+   "ipa": "ˈæmbjʊləns"
+  },
+  {
+   "id": "e147-v03",
+   "en": "fire truck",
+   "vi": "xe cứu hỏa",
+   "emoji": "🚒",
+   "ipa": "faɪər trʌk"
+  },
+  {
+   "id": "e147-v04",
+   "en": "bleeding",
+   "vi": "đang chảy máu",
+   "emoji": "🩹",
+   "ipa": "ˈbliːdɪŋ"
+  },
+  {
+   "id": "e147-v05",
+   "en": "unconscious",
+   "vi": "bất tỉnh",
+   "emoji": "😵",
+   "ipa": "ʌŋˈkɑːnʃəs"
+  },
+  {
+   "id": "e147-v06",
+   "en": "breathe",
+   "vi": "hít thở",
+   "emoji": "🫁",
+   "ipa": "briːð"
+  },
+  {
+   "id": "e147-v07",
+   "en": "smoke",
+   "vi": "khói",
+   "emoji": "💨",
+   "ipa": "smoʊk"
+  },
+  {
+   "id": "e147-v08",
+   "en": "choke",
+   "vi": "bị hóc, nghẹn",
+   "emoji": "🥴",
+   "ipa": "tʃoʊk"
+  },
+  {
+   "id": "e147-v09",
+   "en": "first aid",
+   "vi": "việc sơ cứu",
+   "emoji": "⛑️",
+   "ipa": "fɜːrst eɪd"
+  },
+  {
+   "id": "e147-v10",
+   "en": "stay calm",
+   "vi": "giữ bình tĩnh",
+   "emoji": "🧘",
+   "ipa": "steɪ kɑːm"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e147-p01",
+   "en": "We need an ambulance, quickly!",
+   "vi": "Chúng tôi cần xe cấp cứu gấp!",
+   "reply_en": "What's your address?"
+  },
+  {
+   "id": "e147-p02",
+   "en": "Someone has fallen from a ladder.",
+   "vi": "Có người vừa ngã từ thang xuống.",
+   "reply_en": "Is he breathing?"
+  },
+  {
+   "id": "e147-p03",
+   "en": "There's smoke coming from the house next door.",
+   "vi": "Nhà bên đang bốc khói.",
+   "reply_en": "Is anyone inside?"
+  },
+  {
+   "id": "e147-p04",
+   "en": "Please stay calm and stay on the line.",
+   "vi": "Xin bình tĩnh và giữ máy.",
+   "reply_en": "Okay, I'm here."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Báo tin khẩn",
+  "explain_vi": "Nói ba điều: chuyện gì (Someone has...), ở đâu (We're at...), tình trạng (He's awake, She isn't breathing). Ở Mỹ, số khẩn cấp là 911, đọc là nine one one.",
+  "examples": [
+   "There's been an accident.",
+   "He has hurt his head."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e147-v03",
+   "say": "fire truck",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hít thở",
+    "xe cứu hỏa",
+    "bất tỉnh"
+   ],
+   "answer": "xe cứu hỏa",
+   "show": "fire truck: xe cứu hỏa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e147-v08",
+   "say": "choke",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "xe cứu thương",
+    "giữ bình tĩnh",
+    "bị hóc, nghẹn"
+   ],
+   "answer": "bị hóc, nghẹn",
+   "show": "choke: bị hóc, nghẹn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e147-v05",
+   "say": "unconscious",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "unconscious",
+    "ambulance",
+    "choke"
+   ],
+   "answer": "unconscious",
+   "show": "unconscious: bất tỉnh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e147-v09",
+   "say": "first aid",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "first aid",
+    "stay calm",
+    "fire truck"
+   ],
+   "answer": "first aid",
+   "show": "first aid: việc sơ cứu"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "unconscious",
+     "bất tỉnh"
+    ],
+    [
+     "stay calm",
+     "giữ bình tĩnh"
+    ],
+    [
+     "bleeding",
+     "đang chảy máu"
+    ],
+    [
+     "smoke",
+     "khói"
+    ],
+    [
+     "emergency",
+     "trường hợp khẩn cấp"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giữ bình tĩnh",
+   "options": [
+    "bleeding",
+    "stay calm",
+    "ambulance"
+   ],
+   "answer": "stay calm"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trường hợp khẩn cấp",
+   "options": [
+    "unconscious",
+    "emergency",
+    "smoke"
+   ],
+   "answer": "emergency"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There has ___ an accident on Main Street.",
+   "options": [
+    "be",
+    "was",
+    "been"
+   ],
+   "answer": "been",
+   "show": "There has been an accident on Main Street."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Call ___ ambulance, please.",
+   "options": [
+    "an",
+    "on",
+    "a"
+   ],
+   "answer": "an",
+   "show": "Call an ambulance, please."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She isn't ___. Please help!",
+   "options": [
+    "breath",
+    "breathing",
+    "breathes"
+   ],
+   "answer": "breathing",
+   "show": "She isn't breathing. Please help!"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Don't move him ___ the doctor comes.",
+   "options": [
+    "until",
+    "during",
+    "since"
+   ],
+   "answer": "until",
+   "show": "Don't move him until the doctor comes."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nhà bên đang bốc khói.",
+   "words": [
+    "next",
+    "coming",
+    "smoke",
+    "house",
+    "the",
+    "There's",
+    "from",
+    "door"
+   ],
+   "answer": "There's smoke coming from the house next door",
+   "show": "There's smoke coming from the house next door."
+  },
+  {
+   "type": "arrange",
+   "vi": "Có người vừa ngã từ thang xuống.",
+   "words": [
+    "ladder",
+    "has",
+    "fallen",
+    "someone",
+    "from",
+    "a"
+   ],
+   "answer": "someone has fallen from a ladder",
+   "show": "Someone has fallen from a ladder."
+  },
+  {
+   "type": "type",
+   "audio_id": "e147-p01",
+   "say": "We need an ambulance, quickly!",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We need an ambulance, quickly!"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e147-d01",
+     "who": "A",
+     "en": "Nine one one. What's your emergency?",
+     "vi": "Trung tâm khẩn cấp 911 nghe. Có chuyện gì ạ?"
+    },
+    {
+     "id": "e147-d02",
+     "who": "B",
+     "en": "My neighbor has fallen down the stairs.",
+     "vi": "Hàng xóm tôi bị ngã cầu thang."
+    },
+    {
+     "id": "e147-d03",
+     "who": "A",
+     "en": "Is she awake?",
+     "vi": "Bà ấy còn tỉnh không?"
+    },
+    {
+     "id": "e147-d04",
+     "who": "B",
+     "en": "Yes, but her leg looks wrong.",
+     "vi": "Tỉnh, nhưng chân trông không ổn."
+    },
+    {
+     "id": "e147-d05",
+     "who": "A",
+     "en": "Don't move her. What's the address?",
+     "vi": "Đừng di chuyển bà ấy. Địa chỉ ở đâu?"
+    },
+    {
+     "id": "e147-d06",
+     "who": "B",
+     "en": "Twelve Bamboo Lane, behind the school.",
+     "vi": "Số 12 ngõ Tre, sau trường học."
+    },
+    {
+     "id": "e147-d07",
+     "who": "A",
+     "en": "An ambulance is on the way. Stay with her.",
+     "vi": "Xe cấp cứu đang đến. Chị ở cạnh bà ấy nhé."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What happened?",
+     "options": [
+      "A neighbor fell down the stairs",
+      "A child is choking",
+      "There is a fire"
+     ],
+     "answer": "A neighbor fell down the stairs"
+    },
+    {
+     "q": "What should the caller not do?",
+     "options": [
+      "Talk to her",
+      "Move her",
+      "Stay with her"
+     ],
+     "answer": "Move her"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r147",
+   "text": "In an emergency, stay calm. Call for help first, and give your exact address. Answer the questions clearly. Do not move an injured person unless there is danger, for example a fire. If someone has a small burn, put it under cool water for ten minutes. Never put toothpaste on it. Learn these rules before you need them, because it is hard to think when you are scared. Keep a first aid kit at home. Teach your children their full name, their address, and the number to call. Last year a six-year-old girl in our city called an ambulance for her grandmother. She spoke slowly, gave the right address, and opened the door. The grandmother is fine today.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What should you give when you call?",
+     "options": [
+      "Your job",
+      "Your exact address",
+      "Your age"
+     ],
+     "answer": "Your exact address"
+    },
+    {
+     "q": "What should you use on a small burn?",
+     "options": [
+      "Toothpaste",
+      "Cool water",
+      "Oil"
+     ],
+     "answer": "Cool water"
+    },
+    {
+     "q": "Who called the ambulance in the story?",
+     "options": [
+      "A six-year-old girl",
+      "The grandmother",
+      "A neighbor"
+     ],
+     "answer": "A six-year-old girl"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Làm ơn gọi xe cấp cứu.",
+    "answers": [
+     "Please call an ambulance.",
+     "Call an ambulance, please."
+    ]
+   },
+   {
+    "vi": "Anh ấy không thở.",
+    "answers": [
+     "He is not breathing."
+    ]
+   },
+   {
+    "audio_id": "e147-d03",
+    "answers": [
+     "Is she awake?"
+    ]
+   },
+   {
+    "audio_id": "e147-d05",
+    "answers": [
+     "Don't move her. What's the address?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một tình huống khẩn cấp bạn từng gặp hoặc nghe kể.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Gọi số khẩn cấp khi hàng xóm bị nạn",
+  "role": "tổng đài viên cấp cứu"
+ },
+ "pron": {
+  "title": "Nhấn từ quan trọng trong câu",
+  "explain": "Danh từ, động từ, tính từ đọc to và dài hơn; a, the, to, of, and lướt nhanh và nhỏ.",
+  "words": [
+   {
+    "id": "w25-01",
+    "en": "call a doctor",
+    "ipa": "kɔːl ə ˈdɑːktər"
+   },
+   {
+    "id": "w25-02",
+    "en": "take a break",
+    "ipa": "teɪk ə breɪk"
+   },
+   {
+    "id": "w25-03",
+    "en": "a cup of tea",
+    "ipa": "ə kʌp ʌv tiː"
+   },
+   {
+    "id": "w25-04",
+    "en": "I need to rest",
+    "ipa": "aɪ niːd tuː rɛst"
+   },
+   {
+    "id": "w25-05",
+    "en": "go to the hospital",
+    "ipa": "ɡoʊ tuː ðə ˈhɑːspɪtəl"
+   }
+  ]
+ }
 }

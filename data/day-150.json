@@ -1,294 +1,798 @@
 {
-  "day": 150,
-  "month": 5,
-  "type": "test",
-  "level": "B1",
-  "title": "Kiểm tra tháng 5",
-  "hero": "🏆",
-  "goal": "Hoàn thành bài kiểm tra nói 10-12 phút và biết mình đang ở đâu.",
-  "vocab": [
-    {
-      "id": "d145-v01",
-      "en": "news",
-      "vi": "tin tức",
-      "emoji": "📰"
-    },
-    {
-      "id": "d145-v02",
-      "en": "according to",
-      "vi": "theo",
-      "emoji": "📰"
-    },
-    {
-      "id": "d146-v01",
-      "en": "environment",
-      "vi": "môi trường",
-      "emoji": "🌳"
-    },
-    {
-      "id": "d146-v02",
-      "en": "pollution",
-      "vi": "ô nhiễm",
-      "emoji": "🌳"
-    },
-    {
-      "id": "d147-v01",
-      "en": "save money",
-      "vi": "tiết kiệm tiền",
-      "emoji": "💰"
-    },
-    {
-      "id": "d147-v02",
-      "en": "spend",
-      "vi": "tiêu",
-      "emoji": "💰"
-    },
-    {
-      "id": "d148-v01",
-      "en": "tradition",
-      "vi": "truyền thống",
-      "emoji": "🇻🇳"
-    },
-    {
-      "id": "d148-v02",
-      "en": "festival",
-      "vi": "lễ hội",
-      "emoji": "🇻🇳"
-    },
-    {
-      "id": "d149-v01",
-      "en": "genre",
-      "vi": "thể loại",
-      "emoji": "🎵"
-    },
-    {
-      "id": "d149-v02",
-      "en": "favorite",
-      "vi": "yêu thích",
-      "emoji": "🎵"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d123-p01",
-      "en": "This phone is cheaper than that one.",
-      "vi": "Chiếc điện thoại này rẻ hơn chiếc kia.",
-      "reply_en": "But is it better?"
-    },
-    {
-      "id": "d129-p01",
-      "en": "It was my first time on a plane.",
-      "vi": "Đó là lần đầu tôi đi máy bay.",
-      "reply_en": "Were you nervous?"
-    },
-    {
-      "id": "d135-p01",
-      "en": "Tell me about yourself.",
-      "vi": "Hãy kể cho tôi về bản thân bạn.",
-      "reply_en": "Sure, my name is Linh."
-    },
-    {
-      "id": "d141-p01",
-      "en": "Why don't we have dinner outside?",
-      "vi": "Sao mình không ăn tối bên ngoài?",
-      "reply_en": "Good idea."
-    },
-    {
-      "id": "d147-p01",
-      "en": "I try to save money every month.",
-      "vi": "Tôi cố tiết kiệm tiền mỗi tháng.",
-      "reply_en": "That's smart."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Chuẩn bị kiểm tra",
-    "explain_vi": "Hôm nay làm bài kiểm tra nói. Đừng lo sai, mục đích là biết mình cần ôn gì. Trả lời bằng câu rõ, đầy đủ.",
-    "examples": []
+ "day": 150,
+ "month": 5,
+ "type": "test",
+ "level": "A2",
+ "title": "Kiểm tra tháng 5",
+ "hero": "🎯",
+ "goal": "Kiểm tra từ, ngữ pháp, nghe, đọc, viết và nói của cả tháng.",
+ "vocab": [
+  {
+   "id": "e122-v04",
+   "en": "done",
+   "vi": "đã làm (phân từ)",
+   "emoji": "✅",
+   "ipa": "dʌn"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d149-v02",
-      "options": [
-        "spend",
-        "favorite",
-        "genre"
-      ],
-      "answer": "favorite"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d148-v02",
-      "options": [
-        "according to",
-        "festival",
-        "save money"
-      ],
-      "answer": "festival"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d145-v01",
-      "options": [
-        "according to",
-        "news",
-        "tradition"
-      ],
-      "answer": "news"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d148-v01",
-      "options": [
-        "save money",
-        "news",
-        "tradition"
-      ],
-      "answer": "tradition"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "tradition",
-          "truyền thống"
-        ],
-        [
-          "news",
-          "tin tức"
-        ],
-        [
-          "save money",
-          "tiết kiệm tiền"
-        ],
-        [
-          "festival",
-          "lễ hội"
-        ],
-        [
-          "spend",
-          "tiêu"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "lễ hội",
-      "options": [
-        "save money",
-        "environment",
-        "festival"
-      ],
-      "answer": "festival"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "truyền thống",
-      "options": [
-        "news",
-        "save money",
-        "tradition"
-      ],
-      "answer": "tradition"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chiếc điện thoại này rẻ hơn chiếc kia.",
-      "words": [
-        "that",
-        "is",
-        "phone",
-        "cheaper",
-        "This",
-        "one.",
-        "than"
-      ],
-      "answer": "This phone is cheaper than that one."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đó là lần đầu tôi đi máy bay.",
-      "words": [
-        "my",
-        "time",
-        "plane.",
-        "a",
-        "first",
-        "It",
-        "was",
-        "on"
-      ],
-      "answer": "It was my first time on a plane."
-    },
-    {
-      "type": "arrange",
-      "vi": "Hãy kể cho tôi về bản thân bạn.",
-      "words": [
-        "me",
-        "about",
-        "yourself.",
-        "Tell"
-      ],
-      "answer": "Tell me about yourself."
-    },
-    {
-      "type": "arrange",
-      "vi": "Sao mình không ăn tối bên ngoài?",
-      "words": [
-        "outside?",
-        "dinner",
-        "we",
-        "Why",
-        "have",
-        "don't"
-      ],
-      "answer": "Why don't we have dinner outside?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi cố tiết kiệm tiền mỗi tháng.",
-      "words": [
-        "to",
-        "money",
-        "every",
-        "try",
-        "month.",
-        "save",
-        "I"
-      ],
-      "answer": "I try to save money every month."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "This phone is cheaper ____ that one.",
-      "options": [
-        "spend",
-        "than",
-        "favorite"
-      ],
-      "answer": "than"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "It was my first ____ on a plane.",
-      "options": [
-        "pollution",
-        "time",
-        "news"
-      ],
-      "answer": "time"
-    }
-  ],
-  "review_from": [
-    145,
-    146,
-    147,
-    148,
-    149
-  ],
-  "speaking": {
-    "scenario_vi": "Kiểm tra tháng 5",
-    "minutes": 20,
-    "prompt": "Bạn là giám khảo tiếng Anh chuyên nghiệp, thân thiện, quen đánh giá người lớn Việt Nam học theo lộ trình. Hôm nay là NGÀY 150/180: KIỂM TRA THÁNG 5, trình độ B1, thời lượng khoảng 10-12 phút.\n\nNHIỆM VỤ: phỏng vấn học viên bằng tiếng Anh, hỏi lần lượt khoảng 10-12 câu về các chủ đề: Đồng ý, không đồng ý lịch sự; Nêu lý do; Chuyện lần đầu tiên; Công việc hằng ngày, đồng nghiệp; Kế hoạch nghề nghiệp; If + hiện tại, will; Xử lý bất đồng; Tiền bạc, tiết kiệm. Câu hỏi tăng dần độ khó.\n\nQUY TẮC:\n1. Nói chậm và rõ. Nếu học viên không hiểu, nhắc lại chậm hơn một lần.\n2. TRONG KHI KIỂM TRA không sửa lỗi, chỉ ghi nhận. Có thể động viên ngắn.\n3. Nếu học viên im lặng quá lâu, gợi ý 1 câu mẫu rồi chuyển câu khác.\n4. Kết thúc, nhận xét bằng tiếng Việt: chấm trên 10 cho 4 tiêu chí (phát âm, từ vựng, ngữ pháp, phản xạ và độ trôi chảy), liệt kê 5 lỗi hay gặp nhất, nêu 3 chủ đề nên ôn lại nếu điểm thấp, và kết luận: ĐẠT (trên 6/10) hoặc CẦN ÔN LẠI TRƯỚC KHI SANG GIAI ĐOẠN SAU.\n5. Bắt đầu ngay bằng lời chào và câu hỏi đầu tiên."
+  {
+   "id": "e128-v05",
+   "en": "promotion",
+   "vi": "sự thăng chức",
+   "emoji": "📈",
+   "ipa": "prəˈmoʊʃən"
+  },
+  {
+   "id": "e134-v07",
+   "en": "hard-working",
+   "vi": "chăm chỉ",
+   "emoji": "🐝",
+   "ipa": "hɑːrd ˈwɜːrkɪŋ"
+  },
+  {
+   "id": "e121-v05",
+   "en": "snow",
+   "vi": "tuyết",
+   "emoji": "❄️",
+   "ipa": "snoʊ"
+  },
+  {
+   "id": "e148-v03",
+   "en": "relax",
+   "vi": "thư giãn",
+   "emoji": "🛀",
+   "ipa": "rɪˈlæks"
+  },
+  {
+   "id": "e148-v04",
+   "en": "take a break",
+   "vi": "nghỉ một lát",
+   "emoji": "☕",
+   "ipa": "teɪk ə breɪk"
+  },
+  {
+   "id": "e135-v01",
+   "en": "who",
+   "vi": "người mà",
+   "emoji": "🧑",
+   "ipa": "huː"
+  },
+  {
+   "id": "e128-v03",
+   "en": "win",
+   "vi": "thắng, giành được",
+   "emoji": "🏆",
+   "ipa": "wɪn"
+  },
+  {
+   "id": "e127-v01",
+   "en": "already",
+   "vi": "đã... rồi",
+   "emoji": "✔️",
+   "ipa": "ɔːlˈrɛdi"
+  },
+  {
+   "id": "e135-v10",
+   "en": "groom",
+   "vi": "chú rể",
+   "emoji": "🤵",
+   "ipa": "ɡruːm"
+  },
+  {
+   "id": "e126-v02",
+   "en": "basketball",
+   "vi": "bóng rổ",
+   "emoji": "🏀",
+   "ipa": "ˈbæskɪtˌbɔːl"
+  },
+  {
+   "id": "e144-v02",
+   "en": "light",
+   "vi": "nhẹ",
+   "emoji": "🪶",
+   "ipa": "laɪt"
+  },
+  {
+   "id": "e149-v01",
+   "en": "hospital room",
+   "vi": "phòng bệnh",
+   "emoji": "🏥",
+   "ipa": "ˈhɑːspɪtəl ruːm"
+  },
+  {
+   "id": "e132-v06",
+   "en": "singer",
+   "vi": "ca sĩ",
+   "emoji": "🧑‍🎤",
+   "ipa": "ˈsɪŋər"
+  },
+  {
+   "id": "e145-v02",
+   "en": "dizzy",
+   "vi": "chóng mặt",
+   "emoji": "😵‍💫",
+   "ipa": "ˈdɪzi"
+  },
+  {
+   "id": "e138-v06",
+   "en": "belt",
+   "vi": "thắt lưng",
+   "emoji": "~belt",
+   "ipa": "bɛlt"
+  },
+  {
+   "id": "e121-v04",
+   "en": "camping",
+   "vi": "đi cắm trại",
+   "emoji": "🏕️",
+   "ipa": "ˈkæmpɪŋ"
+  },
+  {
+   "id": "e126-v07",
+   "en": "run",
+   "vi": "chạy",
+   "emoji": "🏃",
+   "ipa": "rʌn"
+  },
+  {
+   "id": "e126-v09",
+   "en": "throw",
+   "vi": "ném",
+   "emoji": "🤾",
+   "ipa": "θroʊ"
+  },
+  {
+   "id": "e136-v06",
+   "en": "church",
+   "vi": "nhà thờ",
+   "emoji": "⛪",
+   "ipa": "tʃɜːrtʃ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e123-p04",
+   "en": "She's never been to the south.",
+   "vi": "Cô ấy chưa từng vào miền Nam.",
+   "reply_en": "We should take her."
+  },
+  {
+   "id": "e122-p03",
+   "en": "We've flown with that airline.",
+   "vi": "Chúng tôi từng bay hãng đó.",
+   "reply_en": "Was it good?"
+  },
+  {
+   "id": "e131-p04",
+   "en": "Let's keep in touch.",
+   "vi": "Giữ liên lạc nhé.",
+   "reply_en": "Definitely. Here's my number."
+  },
+  {
+   "id": "e140-p01",
+   "en": "I quit because the commute was too long.",
+   "vi": "Tôi nghỉ vì đường đi làm quá xa.",
+   "reply_en": "I understand."
+  },
+  {
+   "id": "e131-p03",
+   "en": "Has your father recovered?",
+   "vi": "Bố bạn khỏe lại chưa?",
+   "reply_en": "He's much better, thanks."
+  },
+  {
+   "id": "e122-p02",
+   "en": "She's spoken English on TV.",
+   "vi": "Cô ấy từng nói tiếng Anh trên ti vi.",
+   "reply_en": "How brave!"
+  },
+  {
+   "id": "e143-p01",
+   "en": "I prefer tea to coffee.",
+   "vi": "Tôi thích trà hơn cà phê.",
+   "reply_en": "Me too."
+  },
+  {
+   "id": "e123-p01",
+   "en": "He's gone to lunch.",
+   "vi": "Anh ấy đi ăn trưa rồi.",
+   "reply_en": "When will he be back?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Những điểm đã học tháng này",
+  "explain_vi": "so, such, too, enough • Mỗi câu một từ nối • Cách mở ý kiến • Phản đối lịch sự • prefer và would rather • Kể triệu chứng • cut down on, give up, start • Báo tin khẩn • Gợi ý nhẹ nhàng • myself, yourself, himself...",
+  "examples": [
+   "I've had a headache since Monday.",
+   "give up smoking",
+   "There's been an accident.",
+   "Have you tried walking?",
+   "Take care of yourself."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e144-v02",
+   "say": "light",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🪶",
+    "~belt",
+    "🏀",
+    "🏃"
+   ],
+   "answer": "🪶",
+   "show": "light: nhẹ"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e126-v07",
+   "say": "run",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🏃",
+    "🧑‍🎤",
+    "🤾",
+    "🏀"
+   ],
+   "answer": "🏃",
+   "show": "run: chạy"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e135-v10",
+   "say": "groom",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhà thờ",
+    "ca sĩ",
+    "chú rể"
+   ],
+   "answer": "chú rể",
+   "show": "groom: chú rể"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e132-v06",
+   "say": "singer",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thắng, giành được",
+    "chạy",
+    "ca sĩ"
+   ],
+   "answer": "ca sĩ",
+   "show": "singer: ca sĩ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e128-v05",
+   "say": "promotion",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sự thăng chức",
+    "phòng bệnh",
+    "đi cắm trại"
+   ],
+   "answer": "sự thăng chức",
+   "show": "promotion: sự thăng chức"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e148-v04",
+   "say": "take a break",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "already",
+    "take a break",
+    "hospital room"
+   ],
+   "answer": "take a break",
+   "show": "take a break: nghỉ một lát"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e128-v03",
+   "say": "win",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "run",
+    "hard-working",
+    "win"
+   ],
+   "answer": "win",
+   "show": "win: thắng, giành được"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "belt",
+     "thắt lưng"
+    ],
+    [
+     "already",
+     "đã... rồi"
+    ],
+    [
+     "singer",
+     "ca sĩ"
+    ],
+    [
+     "church",
+     "nhà thờ"
+    ],
+    [
+     "camping",
+     "đi cắm trại"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "promotion",
+     "sự thăng chức"
+    ],
+    [
+     "hard-working",
+     "chăm chỉ"
+    ],
+    [
+     "done",
+     "đã làm (phân từ)"
+    ],
+    [
+     "groom",
+     "chú rể"
+    ],
+    [
+     "camping",
+     "đi cắm trại"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bóng rổ",
+   "options": [
+    "basketball",
+    "who",
+    "camping"
+   ],
+   "answer": "basketball"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhà thờ",
+   "options": [
+    "light",
+    "church",
+    "done"
+   ],
+   "answer": "church"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thắt lưng",
+   "options": [
+    "belt",
+    "light",
+    "church"
+   ],
+   "answer": "belt"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My son is good ___ making people laugh.",
+   "options": [
+    "at",
+    "for",
+    "in"
+   ],
+   "answer": "at",
+   "show": "My son is good at making people laugh."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ you ever eaten Korean food?",
+   "options": [
+    "Are",
+    "Have",
+    "Did"
+   ],
+   "answer": "Have",
+   "show": "Have you ever eaten Korean food?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's the thing that you use ___ open a door.",
+   "options": [
+    "to",
+    "with",
+    "for"
+   ],
+   "answer": "to",
+   "show": "It's the thing that you use to open a door."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He hasn't arrived ___.",
+   "options": [
+    "already",
+    "just",
+    "yet"
+   ],
+   "answer": "yet",
+   "show": "He hasn't arrived yet."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I have ___ to Nha Trang three times. I love it.",
+   "options": [
+    "gone",
+    "been",
+    "go"
+   ],
+   "answer": "been",
+   "show": "I have been to Nha Trang three times. I love it."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Don't move him ___ the doctor comes.",
+   "options": [
+    "until",
+    "during",
+    "since"
+   ],
+   "answer": "until",
+   "show": "Don't move him until the doctor comes."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The doctor hasn't come ___.",
+   "options": [
+    "yet",
+    "just",
+    "already"
+   ],
+   "answer": "yet",
+   "show": "The doctor hasn't come yet."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It hurts when I ___.",
+   "options": [
+    "to swallow",
+    "swallowing",
+    "swallow"
+   ],
+   "answer": "swallow",
+   "show": "It hurts when I swallow."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We have never ___ that festival.",
+   "options": [
+    "saw",
+    "see",
+    "seen"
+   ],
+   "answer": "seen",
+   "show": "We have never seen that festival."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Exercise is good ___ your heart.",
+   "options": [
+    "for",
+    "to",
+    "with"
+   ],
+   "answer": "for",
+   "show": "Exercise is good for your heart."
+  },
+  {
+   "type": "arrange",
+   "vi": "Giữ liên lạc nhé.",
+   "words": [
+    "touch",
+    "keep",
+    "in",
+    "let's"
+   ],
+   "answer": "let's keep in touch",
+   "show": "Let's keep in touch."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy từng nói tiếng Anh trên ti vi.",
+   "words": [
+    "TV",
+    "she's",
+    "English",
+    "spoken",
+    "on"
+   ],
+   "answer": "she's spoken English on TV",
+   "show": "She's spoken English on TV."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bố bạn khỏe lại chưa?",
+   "words": [
+    "recovered",
+    "your",
+    "father",
+    "Has"
+   ],
+   "answer": "Has your father recovered",
+   "show": "Has your father recovered?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e122-p02",
+   "say": "She's spoken English on TV.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She's spoken English on TV."
+  }
+ ],
+ "review_from": [
+  145,
+  146,
+  147,
+  148,
+  149
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e143-d01",
+     "who": "A",
+     "en": "Do you want to go hiking on Sunday?",
+     "vi": "Chủ nhật đi leo núi không?"
+    },
+    {
+     "id": "e143-d02",
+     "who": "B",
+     "en": "Honestly, I'd rather not. My knees!",
+     "vi": "Thật lòng mình không muốn. Đau gối!"
+    },
+    {
+     "id": "e143-d03",
+     "who": "A",
+     "en": "A picnic, then?",
+     "vi": "Thế đi dã ngoại?"
+    },
+    {
+     "id": "e143-d04",
+     "who": "B",
+     "en": "I'd prefer that. Somewhere with trees.",
+     "vi": "Vậy được. Chỗ nào nhiều cây."
+    },
+    {
+     "id": "e143-d05",
+     "who": "A",
+     "en": "Would you rather bring food or drinks?",
+     "vi": "Bạn muốn mang đồ ăn hay đồ uống?"
+    },
+    {
+     "id": "e143-d06",
+     "who": "B",
+     "en": "Drinks. You're the better cook.",
+     "vi": "Đồ uống. Bạn nấu ngon hơn."
+    },
+    {
+     "id": "e130-d01",
+     "who": "A",
+     "en": "Is that your guitar? How long have you played?",
+     "vi": "Đàn của bạn à? Chơi bao lâu rồi?"
+    },
+    {
+     "id": "e130-d02",
+     "who": "B",
+     "en": "Since I was in school, but not very well.",
+     "vi": "Từ hồi đi học, mà chơi không hay."
+    },
+    {
+     "id": "e130-d03",
+     "who": "A",
+     "en": "I've had lessons for two months.",
+     "vi": "Mình học được hai tháng."
+    },
+    {
+     "id": "e130-d04",
+     "who": "B",
+     "en": "Really? Do you practice every day?",
+     "vi": "Thế à? Có tập hằng ngày không?"
+    },
+    {
+     "id": "e130-d05",
+     "who": "A",
+     "en": "I try. My neighbors aren't happy.",
+     "vi": "Cố gắng. Hàng xóm không vui lắm."
+    },
+    {
+     "id": "e130-d06",
+     "who": "B",
+     "en": "Come to our music club. We've had it for five years.",
+     "vi": "Đến câu lạc bộ nhạc của bọn mình đi. Lập được năm năm rồi."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why doesn't the second speaker want to go hiking?",
+     "options": [
+      "Because of work",
+      "Because of rain",
+      "Because of their knees"
+     ],
+     "answer": "Because of their knees"
+    },
+    {
+     "q": "What will the second speaker bring?",
+     "options": [
+      "Food",
+      "Drinks",
+      "A board game"
+     ],
+     "answer": "Drinks"
+    },
+    {
+     "q": "How long has the first speaker had lessons?",
+     "options": [
+      "Two months",
+      "Five years",
+      "Since school"
+     ],
+     "answer": "Two months"
+    },
+    {
+     "q": "How old is the music club?",
+     "options": [
+      "Two months",
+      "Five years",
+      "Ten years"
+     ],
+     "answer": "Five years"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r150",
+   "text": "It was half past two in the morning when my father knocked on my door. \"Your mother can't breathe well,\" he said. I have never dressed so fast. I called for an ambulance and gave our address twice. The woman on the phone was calm. \"Has she had this before? Is she allergic to anything?\" While we were waiting, I helped my mother sit up and opened the window. The ambulance arrived in twelve minutes. At the hospital, the doctor said it was an allergy to a new medicine. \"You called quickly. That was the right thing,\" she said. My mother has been fine since then. But now she reads every label, and she makes us read it too.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was wrong with the mother?",
+     "options": [
+      "She broke her leg",
+      "She couldn't breathe well",
+      "She had a high fever"
+     ],
+     "answer": "She couldn't breathe well"
+    },
+    {
+     "q": "What caused the problem?",
+     "options": [
+      "Cold air",
+      "Old food",
+      "An allergy to a new medicine"
+     ],
+     "answer": "An allergy to a new medicine"
+    },
+    {
+     "q": "What does the mother do now?",
+     "options": [
+      "Refuses all medicine",
+      "Reads every label",
+      "Calls an ambulance often"
+     ],
+     "answer": "Reads every label"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi đã gặp cô ấy tuần trước.",
+    "answers": [
+     "I met her last week.",
+     "Last week I met her.",
+     "I saw her last week."
+    ]
+   },
+   {
+    "vi": "Cái bàn này làm bằng gỗ.",
+    "answers": [
+     "This table is made of wood."
+    ]
+   },
+   {
+    "vi": "Hôm nay bạn thấy đỡ hơn chưa?",
+    "answers": [
+     "Do you feel better today?",
+     "Are you feeling better today?"
+    ]
+   },
+   {
+    "vi": "Phòng này không đủ sáng.",
+    "answers": [
+     "This room is not bright enough.",
+     "This room does not have enough light."
+    ]
+   },
+   {
+    "vi": "Tôi vừa nghe tin.",
+    "answers": [
+     "I have just heard the news.",
+     "I just heard the news.",
+     "I have just heard.",
+     "I just heard."
+    ]
+   },
+   {
+    "vi": "Bà ấy đã khỏe hơn nhiều rồi.",
+    "answers": [
+     "She is much better now.",
+     "She is a lot better now.",
+     "She has recovered a lot.",
+     "She is much better."
+    ]
+   },
+   {
+    "audio_id": "e143-d01",
+    "answers": [
+     "Do you want to go hiking on Sunday?"
+    ]
+   },
+   {
+    "audio_id": "e130-d03",
+    "answers": [
+     "I've had lessons for two months."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Giới thiệu một người bạn yêu quý và một trải nghiệm hai người có với nhau.",
+   "size": "5–6 câu",
+   "words": 40
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phỏng vấn kiểm tra tháng 5: Nêu ý kiến, Đồng ý và không đồng ý, Thích cái nào hơn: prefer, would rather, Đi khám bác sĩ, Sống lành mạnh, Tình huống khẩn cấp, Căng thẳng và nghỉ ngơi, Chăm sóc người thân",
+  "role": "giám khảo thân thiện"
+ },
+ "pron": {
+  "title": "Nhấn từ quan trọng trong câu",
+  "explain": "Danh từ, động từ, tính từ đọc to và dài hơn; a, the, to, of, and lướt nhanh và nhỏ.",
+  "words": [
+   {
+    "id": "w25-01",
+    "en": "call a doctor",
+    "ipa": "kɔːl ə ˈdɑːktər"
+   },
+   {
+    "id": "w25-02",
+    "en": "take a break",
+    "ipa": "teɪk ə breɪk"
+   },
+   {
+    "id": "w25-03",
+    "en": "a cup of tea",
+    "ipa": "ə kʌp ʌv tiː"
+   },
+   {
+    "id": "w25-04",
+    "en": "I need to rest",
+    "ipa": "aɪ niːd tuː rɛst"
+   },
+   {
+    "id": "w25-05",
+    "en": "go to the hospital",
+    "ipa": "ɡoʊ tuː ðə ˈhɑːspɪtəl"
+   }
+  ]
+ }
 }

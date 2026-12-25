@@ -1,267 +1,462 @@
 {
-  "day": 31,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Bữa sáng của tôi",
-  "hero": "🍳",
-  "goal": "Cuối ngày bạn có thể: nói và hỏi về món ăn sáng hằng ngày.",
-  "vocab": [
-    {
-      "id": "d031-v01",
-      "en": "cereal",
-      "vi": "ngũ cốc",
-      "pron_vi": "xi-ri-ồ",
-      "emoji": "🥣"
-    },
-    {
-      "id": "d031-v02",
-      "en": "noodles",
-      "vi": "mì, phở, bún",
-      "pron_vi": "nu-đồz",
-      "emoji": "🍜"
-    },
-    {
-      "id": "d031-v03",
-      "en": "sandwich",
-      "vi": "bánh mì kẹp",
-      "pron_vi": "xan-guịch",
-      "emoji": "🥪"
-    },
-    {
-      "id": "d031-v04",
-      "en": "milk",
-      "vi": "sữa",
-      "pron_vi": "mịlk",
-      "emoji": "🥛"
-    },
-    {
-      "id": "d031-v05",
-      "en": "juice",
-      "vi": "nước ép",
-      "pron_vi": "giu-x",
-      "emoji": "🧃"
-    },
-    {
-      "id": "d031-v06",
-      "en": "fruit",
-      "vi": "trái cây",
-      "pron_vi": "phrut",
-      "emoji": "🍎"
-    },
-    {
-      "id": "d031-v07",
-      "en": "yogurt",
-      "vi": "sữa chua",
-      "pron_vi": "giô-gịt",
-      "emoji": "🍦"
-    },
-    {
-      "id": "d031-v08",
-      "en": "porridge",
-      "vi": "cháo",
-      "pron_vi": "po-rịj",
-      "emoji": "🥣"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d031-p01",
-      "en": "What do you have for breakfast?",
-      "vi": "Bạn ăn gì vào bữa sáng?",
-      "reply_en": "I usually have noodles."
-    },
-    {
-      "id": "d031-p02",
-      "en": "I usually have noodles for breakfast.",
-      "vi": "Tôi thường ăn mì vào bữa sáng.",
-      "reply_en": "That sounds good."
-    },
-    {
-      "id": "d031-p03",
-      "en": "We don't eat breakfast at home.",
-      "vi": "Chúng tôi không ăn sáng ở nhà.",
-      "reply_en": "Where do you eat?"
-    },
-    {
-      "id": "d031-p04",
-      "en": "They drink milk every morning.",
-      "vi": "Họ uống sữa mỗi sáng.",
-      "reply_en": "Healthy!"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Phủ định với don't",
-    "explain_vi": "Phủ định hiện tại đơn: I/you/we/they + don't + động từ nguyên mẫu. Không thêm s vào động từ sau don't.",
-    "examples": [
-      "I don't eat meat.",
-      "We don't drink coffee."
-    ]
+ "day": 31,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Luôn luôn hay thỉnh thoảng?",
+ "hero": "🔁",
+ "goal": "Nói mức độ thường xuyên của việc mình làm.",
+ "vocab": [
+  {
+   "id": "e031-v01",
+   "en": "always",
+   "vi": "luôn luôn",
+   "emoji": "~freq:100",
+   "ipa": "ˈɔːlweɪz"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d031-v05",
-      "options": [
-        "juice",
-        "sandwich",
-        "fruit"
-      ],
-      "answer": "juice"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d031-v07",
-      "options": [
-        "juice",
-        "sandwich",
-        "yogurt"
-      ],
-      "answer": "yogurt"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d031-v01",
-      "options": [
-        "milk",
-        "juice",
-        "cereal"
-      ],
-      "answer": "cereal"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d031-v06",
-      "options": [
-        "juice",
-        "milk",
-        "fruit"
-      ],
-      "answer": "fruit"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "noodles",
-          "mì, phở, bún"
-        ],
-        [
-          "fruit",
-          "trái cây"
-        ],
-        [
-          "milk",
-          "sữa"
-        ],
-        [
-          "yogurt",
-          "sữa chua"
-        ],
-        [
-          "cereal",
-          "ngũ cốc"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "sữa chua",
-      "options": [
-        "porridge",
-        "cereal",
-        "yogurt"
-      ],
-      "answer": "yogurt"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "bánh mì kẹp",
-      "options": [
-        "fruit",
-        "sandwich",
-        "milk"
-      ],
-      "answer": "sandwich"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn ăn gì vào bữa sáng?",
-      "words": [
-        "What",
-        "breakfast?",
-        "have",
-        "you",
-        "do",
-        "for"
-      ],
-      "answer": "What do you have for breakfast?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thường ăn mì vào bữa sáng.",
-      "words": [
-        "usually",
-        "I",
-        "noodles",
-        "breakfast.",
-        "have",
-        "for"
-      ],
-      "answer": "I usually have noodles for breakfast."
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúng tôi không ăn sáng ở nhà.",
-      "words": [
-        "We",
-        "at",
-        "eat",
-        "home.",
-        "don't",
-        "breakfast"
-      ],
-      "answer": "We don't eat breakfast at home."
-    },
-    {
-      "type": "arrange",
-      "vi": "Họ uống sữa mỗi sáng.",
-      "words": [
-        "milk",
-        "every",
-        "They",
-        "morning.",
-        "drink"
-      ],
-      "answer": "They drink milk every morning."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What do you ____ for breakfast?",
-      "options": [
-        "cereal",
-        "noodles",
-        "have"
-      ],
-      "answer": "have"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I ____ have noodles for breakfast.",
-      "options": [
-        "usually",
-        "porridge",
-        "juice"
-      ],
-      "answer": "usually"
-    }
-  ],
-  "review_from": [
-    29
-  ],
-  "speaking": {
-    "scenario_vi": "Nói và hỏi về món ăn sáng hằng ngày",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 31/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nói và hỏi về món ăn sáng hằng ngày\nTÌNH HUỐNG: Nói và hỏi về món ăn sáng hằng ngày. Bạn đóng vai người bạn cùng phòng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What do you have for breakfast?; I usually have noodles for breakfast.; We don't eat breakfast at home.; They drink milk every morning.; cereal; noodles; sandwich; milk\nCỤM CŨ CẦN GÀI LẠI: Let me introduce myself.; My name is ... and I'm ... years old.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e031-v02",
+   "en": "usually",
+   "vi": "thường thường",
+   "emoji": "~freq:80",
+   "ipa": "ˈjuːʒuːəli"
+  },
+  {
+   "id": "e031-v03",
+   "en": "often",
+   "vi": "hay",
+   "emoji": "~freq:60",
+   "ipa": "ˈɔːfən"
+  },
+  {
+   "id": "e031-v04",
+   "en": "sometimes",
+   "vi": "thỉnh thoảng",
+   "emoji": "~freq:40",
+   "ipa": "ˈsʌmtaɪmz"
+  },
+  {
+   "id": "e031-v05",
+   "en": "never",
+   "vi": "không bao giờ",
+   "emoji": "~freq:0",
+   "ipa": "ˈnɛvər"
+  },
+  {
+   "id": "e031-v06",
+   "en": "early",
+   "vi": "sớm",
+   "emoji": "🌅",
+   "ipa": "ˈɜːrli"
+  },
+  {
+   "id": "e031-v07",
+   "en": "late",
+   "vi": "muộn",
+   "emoji": "🌃",
+   "ipa": "leɪt"
+  },
+  {
+   "id": "e031-v08",
+   "en": "exercise",
+   "vi": "tập thể dục",
+   "emoji": "🏃",
+   "ipa": "ˈɛksərˌsaɪz"
+  },
+  {
+   "id": "e031-v09",
+   "en": "news",
+   "vi": "tin tức",
+   "emoji": "📰",
+   "ipa": "nuːz"
+  },
+  {
+   "id": "e031-v10",
+   "en": "before",
+   "vi": "trước khi",
+   "emoji": "⏮️",
+   "ipa": "bɪˈfɔːr"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e031-p01",
+   "en": "I always get up early.",
+   "vi": "Tôi luôn dậy sớm.",
+   "reply_en": "That's a good habit."
+  },
+  {
+   "id": "e031-p02",
+   "en": "Do you often cook at home?",
+   "vi": "Bạn có hay nấu ăn ở nhà không?",
+   "reply_en": "Yes, I usually cook dinner."
+  },
+  {
+   "id": "e031-p03",
+   "en": "I never drink coffee at night.",
+   "vi": "Tôi không bao giờ uống cà phê buổi tối.",
+   "reply_en": "Me neither."
+  },
+  {
+   "id": "e031-p04",
+   "en": "What do you usually do before bed?",
+   "vi": "Trước khi ngủ bạn thường làm gì?",
+   "reply_en": "I sometimes read the news."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Trạng từ tần suất",
+  "explain_vi": "always, usually, often, sometimes, never đứng trước động từ thường, nhưng đứng sau am, is, are.",
+  "examples": [
+   "I usually walk.",
+   "She is always busy.",
+   "We never work on Sunday."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e031-v10",
+   "say": "before",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tập thể dục",
+    "trước khi",
+    "muộn"
+   ],
+   "answer": "trước khi",
+   "show": "before: trước khi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e031-v09",
+   "say": "news",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tập thể dục",
+    "hay",
+    "tin tức"
+   ],
+   "answer": "tin tức",
+   "show": "news: tin tức"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e031-v01",
+   "say": "always",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "usually",
+    "always",
+    "news"
+   ],
+   "answer": "always",
+   "show": "always: luôn luôn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e031-v08",
+   "say": "exercise",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "news",
+    "sometimes",
+    "exercise"
+   ],
+   "answer": "exercise",
+   "show": "exercise: tập thể dục"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "always",
+     "luôn luôn"
+    ],
+    [
+     "exercise",
+     "tập thể dục"
+    ],
+    [
+     "often",
+     "hay"
+    ],
+    [
+     "never",
+     "không bao giờ"
+    ],
+    [
+     "before",
+     "trước khi"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hay",
+   "options": [
+    "before",
+    "late",
+    "often"
+   ],
+   "answer": "often"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sớm",
+   "options": [
+    "late",
+    "news",
+    "early"
+   ],
+   "answer": "early"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ late.",
+   "options": [
+    "never",
+    "is never",
+    "never is"
+   ],
+   "answer": "is never",
+   "show": "She is never late."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Do you ___ exercise?",
+   "options": [
+    "often",
+    "every",
+    "many"
+   ],
+   "answer": "often",
+   "show": "Do you often exercise?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ breakfast at seven.",
+   "options": [
+    "have usually",
+    "usually has",
+    "usually have"
+   ],
+   "answer": "usually have",
+   "show": "I usually have breakfast at seven."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He is ___ happy.",
+   "options": [
+    "every",
+    "all",
+    "always"
+   ],
+   "answer": "always",
+   "show": "He is always happy."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi không bao giờ uống cà phê buổi tối.",
+   "words": [
+    "drink",
+    "I",
+    "never",
+    "coffee",
+    "night",
+    "at"
+   ],
+   "answer": "I never drink coffee at night",
+   "show": "I never drink coffee at night.",
+   "also": [
+    "at night i never drink coffee"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Trước khi ngủ bạn thường làm gì?",
+   "words": [
+    "you",
+    "usually",
+    "what",
+    "before",
+    "do",
+    "do",
+    "bed"
+   ],
+   "answer": "what do you usually do before bed",
+   "show": "What do you usually do before bed?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e031-p04",
+   "say": "What do you usually do before bed?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "What do you usually do before bed?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e031-d01",
+     "who": "A",
+     "en": "Do you usually get up early?",
+     "vi": "Anh có hay dậy sớm không?"
+    },
+    {
+     "id": "e031-d02",
+     "who": "B",
+     "en": "Yes, I always get up at five.",
+     "vi": "Có, tôi luôn dậy lúc năm giờ."
+    },
+    {
+     "id": "e031-d03",
+     "who": "A",
+     "en": "What do you do then?",
+     "vi": "Rồi anh làm gì?"
+    },
+    {
+     "id": "e031-d04",
+     "who": "B",
+     "en": "I often exercise, and then I read the news.",
+     "vi": "Tôi hay tập thể dục, rồi đọc tin."
+    },
+    {
+     "id": "e031-d05",
+     "who": "A",
+     "en": "Do you drink coffee?",
+     "vi": "Anh có uống cà phê không?"
+    },
+    {
+     "id": "e031-d06",
+     "who": "B",
+     "en": "Sometimes, but never at night.",
+     "vi": "Thỉnh thoảng, nhưng buổi tối thì không bao giờ."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người đàn ông dậy lúc mấy giờ?",
+     "options": [
+      "7 giờ",
+      "5 giờ",
+      "6 giờ"
+     ],
+     "answer": "5 giờ"
+    },
+    {
+     "q": "Khi nào ông ấy không uống cà phê?",
+     "options": [
+      "buổi sáng",
+      "buổi trưa",
+      "buổi tối"
+     ],
+     "answer": "buổi tối"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r031",
+   "text": "Mrs. Hoa has a healthy life. She always gets up at half past five. She usually walks in the park before breakfast. She often cooks vegetables and fish. She sometimes watches TV, but she never goes to bed late.",
+   "vi": "Cô Hoa sống lành mạnh. Cô luôn dậy lúc 5 rưỡi. Cô thường đi bộ trong công viên trước bữa sáng. Cô hay nấu rau và cá. Thỉnh thoảng cô xem ti vi, nhưng không bao giờ ngủ muộn.",
+   "questions": [
+    {
+     "q": "Trước bữa sáng cô Hoa làm gì?",
+     "options": [
+      "đọc báo",
+      "xem ti vi",
+      "đi bộ"
+     ],
+     "answer": "đi bộ"
+    },
+    {
+     "q": "Điều gì cô không bao giờ làm?",
+     "options": [
+      "dậy sớm",
+      "ngủ muộn",
+      "nấu cá"
+     ],
+     "answer": "ngủ muộn"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi luôn dậy sớm.",
+    "answers": [
+     "I always get up early."
+    ]
+   },
+   {
+    "vi": "Cô ấy không bao giờ uống cà phê.",
+    "answers": [
+     "She never drinks coffee."
+    ]
+   },
+   {
+    "audio_id": "e031-d02",
+    "answers": [
+     "Yes, I always get up at five."
+    ]
+   },
+   {
+    "audio_id": "e031-d04",
+    "answers": [
+     "I often exercise, and then I read the news."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I always get up early.",
+    "I never drink coffee at night."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nói về thói quen mỗi ngày và mỗi tuần",
+  "role": "một người bạn đang hỏi về thói quen của tôi"
+ },
+ "pron": {
+  "title": "Đuôi -s của động từ",
+  "explain": "He works đọc /s/, she lives đọc /z/, he watches thêm âm /ɪz/. Đừng nuốt đuôi này, người nghe sẽ tưởng sai ngữ pháp.",
+  "words": [
+   {
+    "id": "w06-01",
+    "en": "works",
+    "ipa": "wɜːrks"
+   },
+   {
+    "id": "w06-02",
+    "en": "lives",
+    "ipa": "lɪvz"
+   },
+   {
+    "id": "w06-03",
+    "en": "watches",
+    "ipa": "ˈwɑːtʃɪz"
+   },
+   {
+    "id": "w06-04",
+    "en": "goes",
+    "ipa": "ɡoʊz"
+   },
+   {
+    "id": "w06-05",
+    "en": "likes",
+    "ipa": "laɪks"
+   },
+   {
+    "id": "w06-06",
+    "en": "washes",
+    "ipa": "ˈwɑːʃɪz"
+   }
+  ]
+ }
 }

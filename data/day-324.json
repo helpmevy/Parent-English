@@ -1,0 +1,586 @@
+{
+ "day": 324,
+ "month": 11,
+ "type": "review",
+ "level": "B1+",
+ "title": "Ôn tuần 4: Việc chung của xóm phường",
+ "hero": "😁",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: nét mặt.",
+ "vocab": [
+  {
+   "id": "e324-v01",
+   "en": "grin",
+   "vi": "cười toe toét",
+   "emoji": "😁",
+   "ipa": "ɡrɪn"
+  },
+  {
+   "id": "e324-v02",
+   "en": "wink",
+   "vi": "nháy mắt",
+   "emoji": "😉",
+   "ipa": "wɪŋk"
+  },
+  {
+   "id": "e324-v03",
+   "en": "frown",
+   "vi": "cau mày",
+   "emoji": "🙁",
+   "ipa": "fraʊn"
+  },
+  {
+   "id": "e324-v04",
+   "en": "blush",
+   "vi": "đỏ mặt",
+   "emoji": "☺️",
+   "ipa": "blʌʃ"
+  },
+  {
+   "id": "e324-v05",
+   "en": "stare",
+   "vi": "nhìn chằm chằm",
+   "emoji": "👀",
+   "ipa": "stɛr"
+  },
+  {
+   "id": "e324-v06",
+   "en": "scream",
+   "vi": "hét lên",
+   "emoji": "😱",
+   "ipa": "skriːm"
+  },
+  {
+   "id": "e324-v07",
+   "en": "sigh",
+   "vi": "thở dài",
+   "emoji": "😮‍💨",
+   "ipa": "saɪ"
+  },
+  {
+   "id": "e324-v08",
+   "en": "sob",
+   "vi": "khóc nức nở",
+   "emoji": "😭",
+   "ipa": "sɑːb"
+  },
+  {
+   "id": "e324-v09",
+   "en": "snore",
+   "vi": "ngáy",
+   "emoji": "😴",
+   "ipa": "snɔːr"
+  },
+  {
+   "id": "e324-v10",
+   "en": "shrug",
+   "vi": "nhún vai",
+   "emoji": "🤷",
+   "ipa": "ʃrʌɡ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e323-p01",
+   "en": "In my view, the tree should stay.",
+   "vi": "Theo tôi, nên giữ lại cái cây.",
+   "reply_en": "And the traffic?"
+  },
+  {
+   "id": "e319-p03",
+   "en": "We've started a petition.",
+   "vi": "Chúng tôi đã khởi một đơn kiến nghị.",
+   "reply_en": "How many names so far?"
+  },
+  {
+   "id": "e322-p04",
+   "en": "I expect a reply within seven days.",
+   "vi": "Tôi mong được trả lời trong bảy ngày.",
+   "reply_en": "We'll do our best."
+  },
+  {
+   "id": "e320-p02",
+   "en": "You don't need any special skills.",
+   "vi": "Không cần tài cán gì đặc biệt đâu.",
+   "reply_en": "Are you sure?"
+  },
+  {
+   "id": "e320-p01",
+   "en": "Would you be interested in volunteering?",
+   "vi": "Bạn có muốn làm tình nguyện không?",
+   "reply_en": "What would I do?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "affect và effect • V-ing làm chủ ngữ • mustn't, don't have to, be entitled to • Giọng trang trọng, bình tĩnh • Bài nêu quan điểm",
+  "examples": [
+   "The noise affects my sleep.",
+   "Helping others feels good.",
+   "You mustn't smoke here.",
+   "I must ask you to resolve this.",
+   "Admittedly, it costs more."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e324-v06",
+   "say": "scream",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "😱",
+    "👀",
+    "😁",
+    "😉"
+   ],
+   "answer": "😱",
+   "show": "scream: hét lên"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e324-v08",
+   "say": "sob",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "😴",
+    "😭",
+    "🙁",
+    "😮‍💨"
+   ],
+   "answer": "😭",
+   "show": "sob: khóc nức nở"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e324-v03",
+   "say": "frown",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "☺️",
+    "🤷",
+    "🙁",
+    "😉"
+   ],
+   "answer": "🙁",
+   "show": "frown: cau mày"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đỏ mặt",
+   "options": [
+    "blush",
+    "snore",
+    "sigh"
+   ],
+   "answer": "blush"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "stare",
+     "nhìn chằm chằm"
+    ],
+    [
+     "grin",
+     "cười toe toét"
+    ],
+    [
+     "snore",
+     "ngáy"
+    ],
+    [
+     "wink",
+     "nháy mắt"
+    ],
+    [
+     "sob",
+     "khóc nức nở"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e321-v01",
+   "say": "law",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "quy định quản lý",
+    "luật pháp",
+    "ghi tên tham gia"
+   ],
+   "answer": "luật pháp",
+   "show": "law: luật pháp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e320-v04",
+   "say": "literacy class",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lập trường",
+    "chuyển lên cấp trên",
+    "lớp xóa mù chữ"
+   ],
+   "answer": "lớp xóa mù chữ",
+   "show": "literacy class: lớp xóa mù chữ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e321-v05",
+   "say": "obey",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "stance",
+    "literacy class",
+    "obey"
+   ],
+   "answer": "obey",
+   "show": "obey: tuân theo"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "literacy class",
+     "lớp xóa mù chữ"
+    ],
+    [
+     "escalate",
+     "chuyển lên cấp trên"
+    ],
+    [
+     "law",
+     "luật pháp"
+    ],
+    [
+     "obey",
+     "tuân theo"
+    ],
+    [
+     "charity event",
+     "sự kiện từ thiện"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chuyển lên cấp trên",
+   "options": [
+    "charity event",
+    "law",
+    "escalate"
+   ],
+   "answer": "escalate"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sự kiện từ thiện",
+   "options": [
+    "charity event",
+    "literacy class",
+    "fundraising"
+   ],
+   "answer": "charity event"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's free, so you ___ pay anything.",
+   "options": [
+    "have to",
+    "don't have to",
+    "must"
+   ],
+   "answer": "don't have to",
+   "show": "It's free, so you don't have to pay anything."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ to old people takes patience.",
+   "options": [
+    "Listening",
+    "Listens",
+    "Listen"
+   ],
+   "answer": "Listening",
+   "show": "Listening to old people takes patience."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ my view, we should wait.",
+   "options": [
+    "At",
+    "On",
+    "In"
+   ],
+   "answer": "In",
+   "show": "In my view, we should wait."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The new law had a big ___ on small shops.",
+   "options": [
+    "affect",
+    "effect",
+    "affection"
+   ],
+   "answer": "effect",
+   "show": "The new law had a big effect on small shops."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Volunteering ___ me meet new friends.",
+   "options": [
+    "help",
+    "helping",
+    "helps"
+   ],
+   "answer": "helps",
+   "show": "Volunteering helps me meet new friends."
+  },
+  {
+   "type": "arrange",
+   "vi": "Theo tôi, nên giữ lại cái cây.",
+   "words": [
+    "view",
+    "In",
+    "my",
+    "the",
+    "should",
+    "tree",
+    "stay"
+   ],
+   "answer": "In my view the tree should stay",
+   "show": "In my view, the tree should stay."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi mong được trả lời trong bảy ngày.",
+   "words": [
+    "expect",
+    "days",
+    "within",
+    "I",
+    "seven",
+    "reply",
+    "a"
+   ],
+   "answer": "I expect a reply within seven days",
+   "show": "I expect a reply within seven days."
+  },
+  {
+   "type": "arrange",
+   "vi": "Không cần tài cán gì đặc biệt đâu.",
+   "words": [
+    "need",
+    "don't",
+    "skills",
+    "special",
+    "any",
+    "you"
+   ],
+   "answer": "you don't need any special skills",
+   "show": "You don't need any special skills."
+  },
+  {
+   "type": "type",
+   "audio_id": "e320-p02",
+   "say": "You don't need any special skills.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "You don't need any special skills."
+  }
+ ],
+ "review_from": [
+  319,
+  320,
+  321,
+  322,
+  323
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e319-d01",
+     "who": "A",
+     "en": "What would you change about this neighborhood?",
+     "vi": ""
+    },
+    {
+     "id": "e319-d02",
+     "who": "B",
+     "en": "The lighting on the canal path.",
+     "vi": ""
+    },
+    {
+     "id": "e319-d03",
+     "who": "A",
+     "en": "Is it that bad?",
+     "vi": ""
+    },
+    {
+     "id": "e319-d04",
+     "who": "B",
+     "en": "Four lamps out of ten work. Women take the long way home.",
+     "vi": ""
+    },
+    {
+     "id": "e319-d05",
+     "who": "A",
+     "en": "Have you reported it?",
+     "vi": ""
+    },
+    {
+     "id": "e319-d06",
+     "who": "B",
+     "en": "Twice. The ward office says it belongs to the water company.",
+     "vi": ""
+    },
+    {
+     "id": "e319-d07",
+     "who": "A",
+     "en": "And the water company?",
+     "vi": ""
+    },
+    {
+     "id": "e319-d08",
+     "who": "B",
+     "en": "Says lamps aren't water. So this time eighty of us have signed a petition.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the problem?",
+     "options": [
+      "Dirty water",
+      "Poor lighting on a path",
+      "No school nearby"
+     ],
+     "answer": "Poor lighting on a path"
+    },
+    {
+     "q": "What have residents done this time?",
+     "options": [
+      "Moved away",
+      "Bought their own lamps",
+      "Signed a petition with eighty names"
+     ],
+     "answer": "Signed a petition with eighty names"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r324",
+   "text": "The ward wanted to turn the old pond into a parking lot, and the meeting to decide it was to be held on Thursday. Against the plan were the frogs, who were not invited, and Mrs. Lanh, aged seventy-nine, who was. She had never made a speech. Her granddaughter wrote her one with three reasons, a counterargument and a call to action. Mrs. Lanh practiced it faithfully. On Thursday a man from the district showed slides for half an hour. Then she stood up, unfolded her paper and discovered that she had brought the electricity bill. There was a long pause. \"I can't read this,\" she said. \"Well. I can, but it isn't about the pond.\" And she told them what had happened in the flood of 1999, when every house on the lower lane was saved because the water had somewhere to go. Three old people nodded. Then twenty. The man from the district began putting away his slides.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the ward want to build?",
+     "options": [
+      "A clinic",
+      "A school",
+      "A parking lot"
+     ],
+     "answer": "A parking lot"
+    },
+    {
+     "q": "What had Mrs. Lanh brought by mistake?",
+     "options": [
+      "An electricity bill",
+      "Her granddaughter's homework",
+      "A photo album"
+     ],
+     "answer": "An electricity bill"
+    },
+    {
+     "q": "What was her strongest argument?",
+     "options": [
+      "Cars are noisy",
+      "The pond had saved houses in a flood",
+      "Frogs are useful animals"
+     ],
+     "answer": "The pond had saved houses in a flood"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn không được hút thuốc ở đây.",
+    "answers": [
+     "You must not smoke here.",
+     "You are not allowed to smoke here.",
+     "You cannot smoke here."
+    ]
+   },
+   {
+    "vi": "Tôi có được hoàn tiền không?",
+    "answers": [
+     "Can I get a refund?",
+     "Am I entitled to a refund?",
+     "Can I have a refund?",
+     "Will I get a refund?"
+    ]
+   },
+   {
+    "vi": "Vấn đề này ảnh hưởng đến tất cả mọi người.",
+    "answers": [
+     "This problem affects everyone.",
+     "This problem affects everybody.",
+     "This issue affects everyone."
+    ]
+   },
+   {
+    "vi": "Mạng nhà tôi mất đã một tuần.",
+    "answers": [
+     "My internet has been down for a week.",
+     "Our internet has been down for a week.",
+     "My internet connection has been down for a week."
+    ]
+   },
+   {
+    "audio_id": "e319-d01",
+    "answers": [
+     "What would you change about this neighborhood?"
+    ]
+   },
+   {
+    "audio_id": "e319-d03",
+    "answers": [
+     "Is it that bad?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Chuyện trong khu phố, Làm việc thiện nguyện, Luật lệ và quyền lợi, Đơn khiếu nại, Phát biểu quan điểm",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Nét mặt",
+ "pron": {
+  "title": "Ngữ điệu câu hỏi đuôi",
+  "explain": "Xuống giọng ở đuôi khi chỉ mong người nghe đồng tình, lên giọng khi thật sự muốn hỏi. Cùng một câu mà thành hai ý khác nhau.",
+  "words": [
+   {
+    "id": "w54-01",
+    "en": "it's cold, isn't it",
+    "ipa": "ɪts koʊld ˈɪzənt ɪt"
+   },
+   {
+    "id": "w54-02",
+    "en": "you are coming, aren't you",
+    "ipa": "juː ɑːr ˈkʌmɪŋ ɑːrnt juː"
+   },
+   {
+    "id": "w54-03",
+    "en": "he didn't call, did he",
+    "ipa": "hiː dɪdnt kɔːl dɪd hiː"
+   },
+   {
+    "id": "w54-04",
+    "en": "we have met, haven't we",
+    "ipa": "wiː hæv mɛt ˈhævənt wiː"
+   }
+  ]
+ }
+}

@@ -1,0 +1,468 @@
+{
+ "day": 245,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Nơi đáng nhớ",
+ "hero": "🏞️",
+ "goal": "Tả một nơi chốn bằng điều mắt thấy, tai nghe, mũi ngửi.",
+ "vocab": [
+  {
+   "id": "e245-v01",
+   "en": "memorable",
+   "vi": "đáng nhớ",
+   "emoji": "📌",
+   "ipa": "ˈmɛmərəbəl"
+  },
+  {
+   "id": "e245-v02",
+   "en": "scent",
+   "vi": "hương thơm",
+   "emoji": "🌼",
+   "ipa": "sɛnt"
+  },
+  {
+   "id": "e245-v03",
+   "en": "echo",
+   "vi": "tiếng vọng",
+   "emoji": "📣",
+   "ipa": "ˈɛkoʊ"
+  },
+  {
+   "id": "e245-v04",
+   "en": "mist",
+   "vi": "sương mù mỏng",
+   "emoji": "🌫️",
+   "ipa": "mɪst"
+  },
+  {
+   "id": "e245-v05",
+   "en": "valley",
+   "vi": "thung lũng",
+   "emoji": "⛰️",
+   "ipa": "ˈvæli"
+  },
+  {
+   "id": "e245-v06",
+   "en": "cliff",
+   "vi": "vách đá",
+   "emoji": "🧗",
+   "ipa": "klɪf"
+  },
+  {
+   "id": "e245-v07",
+   "en": "breeze",
+   "vi": "làn gió nhẹ",
+   "emoji": "🍃",
+   "ipa": "briːz"
+  },
+  {
+   "id": "e245-v08",
+   "en": "lantern",
+   "vi": "đèn lồng",
+   "emoji": "🏮",
+   "ipa": "ˈlæntərn"
+  },
+  {
+   "id": "e245-v09",
+   "en": "alley",
+   "vi": "con hẻm",
+   "emoji": "🛤️",
+   "ipa": "ˈæli"
+  },
+  {
+   "id": "e245-v10",
+   "en": "waterfront",
+   "vi": "dải đất ven nước",
+   "emoji": "🌊",
+   "ipa": "ˈwɔːtərˌfrʌnt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e245-p01",
+   "en": "The air smelled of wet earth.",
+   "vi": "Không khí thoảng mùi đất ẩm.",
+   "reply_en": "After the rain?"
+  },
+  {
+   "id": "e245-p02",
+   "en": "You could hear the temple bells across the valley.",
+   "vi": "Đứng đó nghe được tiếng chuông chùa vọng qua thung lũng.",
+   "reply_en": "How peaceful."
+  },
+  {
+   "id": "e245-p03",
+   "en": "It's a place where time seems to stop.",
+   "vi": "Đó là nơi thời gian như ngừng trôi.",
+   "reply_en": "I'd love to go."
+  },
+  {
+   "id": "e245-p04",
+   "en": "I still remember the taste of the water.",
+   "vi": "Tôi vẫn nhớ vị nước ở đó.",
+   "reply_en": "Where was it?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "where và when trong mệnh đề quan hệ",
+  "explain_vi": "where chỉ nơi chốn: the house where I was born. when chỉ thời điểm: the day when we met (có thể lược when).",
+  "examples": [
+   "the market where my mom worked",
+   "the summer when it flooded"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e245-v09",
+   "say": "alley",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đáng nhớ",
+    "làn gió nhẹ",
+    "con hẻm"
+   ],
+   "answer": "con hẻm",
+   "show": "alley: con hẻm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e245-v10",
+   "say": "waterfront",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "con hẻm",
+    "dải đất ven nước",
+    "thung lũng"
+   ],
+   "answer": "dải đất ven nước",
+   "show": "waterfront: dải đất ven nước"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e245-v03",
+   "say": "echo",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "echo",
+    "cliff",
+    "scent"
+   ],
+   "answer": "echo",
+   "show": "echo: tiếng vọng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e245-v01",
+   "say": "memorable",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "memorable",
+    "valley",
+    "breeze"
+   ],
+   "answer": "memorable",
+   "show": "memorable: đáng nhớ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "alley",
+     "con hẻm"
+    ],
+    [
+     "valley",
+     "thung lũng"
+    ],
+    [
+     "lantern",
+     "đèn lồng"
+    ],
+    [
+     "mist",
+     "sương mù mỏng"
+    ],
+    [
+     "memorable",
+     "đáng nhớ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thung lũng",
+   "options": [
+    "alley",
+    "valley",
+    "breeze"
+   ],
+   "answer": "valley"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hương thơm",
+   "options": [
+    "scent",
+    "lantern",
+    "mist"
+   ],
+   "answer": "scent"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The soup smelled ___ ginger.",
+   "options": [
+    "of",
+    "at",
+    "to"
+   ],
+   "answer": "of",
+   "show": "The soup smelled of ginger."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You could ___ the waves from the window.",
+   "options": [
+    "sound",
+    "listen",
+    "hear"
+   ],
+   "answer": "hear",
+   "show": "You could hear the waves from the window."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'll never forget the day ___ I first saw the sea.",
+   "options": [
+    "where",
+    "when",
+    "who"
+   ],
+   "answer": "when",
+   "show": "I'll never forget the day when I first saw the sea."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That's the town ___ I grew up.",
+   "options": [
+    "where",
+    "which",
+    "who"
+   ],
+   "answer": "where",
+   "show": "That's the town where I grew up."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đó là nơi thời gian như ngừng trôi.",
+   "words": [
+    "a",
+    "time",
+    "seems",
+    "where",
+    "stop",
+    "place",
+    "it's",
+    "to"
+   ],
+   "answer": "it's a place where time seems to stop",
+   "show": "It's a place where time seems to stop."
+  },
+  {
+   "type": "arrange",
+   "vi": "Không khí thoảng mùi đất ẩm.",
+   "words": [
+    "earth",
+    "the",
+    "smelled",
+    "wet",
+    "of",
+    "air"
+   ],
+   "answer": "the air smelled of wet earth",
+   "show": "The air smelled of wet earth."
+  },
+  {
+   "type": "type",
+   "audio_id": "e245-p01",
+   "say": "The air smelled of wet earth.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The air smelled of wet earth."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e245-d01",
+     "who": "A",
+     "en": "Close your eyes. Which place do you remember best?",
+     "vi": ""
+    },
+    {
+     "id": "e245-d02",
+     "who": "B",
+     "en": "My grandfather's fish pond.",
+     "vi": ""
+    },
+    {
+     "id": "e245-d03",
+     "who": "A",
+     "en": "What can you see?",
+     "vi": ""
+    },
+    {
+     "id": "e245-d04",
+     "who": "B",
+     "en": "Green water, a wooden bridge and ducks that never behave.",
+     "vi": ""
+    },
+    {
+     "id": "e245-d05",
+     "who": "A",
+     "en": "And what can you hear?",
+     "vi": ""
+    },
+    {
+     "id": "e245-d06",
+     "who": "B",
+     "en": "Frogs in the evening, and my grandmother calling us to eat.",
+     "vi": ""
+    },
+    {
+     "id": "e245-d07",
+     "who": "A",
+     "en": "Can you still go there?",
+     "vi": ""
+    },
+    {
+     "id": "e245-d08",
+     "who": "B",
+     "en": "The pond's gone. There's a gas station where the bridge used to be.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Which place does the speaker remember?",
+     "options": [
+      "A mountain temple",
+      "A beach",
+      "A grandfather's fish pond"
+     ],
+     "answer": "A grandfather's fish pond"
+    },
+    {
+     "q": "What is there now?",
+     "options": [
+      "A gas station",
+      "A school",
+      "A new bridge"
+     ],
+     "answer": "A gas station"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r245",
+   "text": "The most memorable place I know is not beautiful in photographs. It is the night market behind the train station, where I worked when I was nineteen. At two in the morning, trucks arrive from the mountains and the air is suddenly full of the smell of cabbages and cilantro. Women shout prices, porters run with baskets on their backs, and someone is always frying something. By seven it is an empty, wet parking lot. Visitors walk across it and see nothing, but I can still hear it.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "When do the trucks arrive?",
+     "options": [
+      "At noon",
+      "At two in the morning",
+      "At seven"
+     ],
+     "answer": "At two in the morning"
+    },
+    {
+     "q": "What do visitors see later in the day?",
+     "options": [
+      "A crowded market",
+      "A new station",
+      "An empty, wet parking lot"
+     ],
+     "answer": "An empty, wet parking lot"
+    },
+    {
+     "q": "Why does the writer know this place so well?",
+     "options": [
+      "The writer was born there",
+      "The writer takes photos there",
+      "The writer worked there"
+     ],
+     "answer": "The writer worked there"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đó là ngôi làng nơi tôi lớn lên.",
+    "answers": [
+     "That is the village where I grew up.",
+     "It is the village where I grew up."
+    ]
+   },
+   {
+    "vi": "Tôi vẫn còn nhớ ngày chúng ta gặp nhau.",
+    "answers": [
+     "I still remember the day we met.",
+     "I still remember the day when we met."
+    ]
+   },
+   {
+    "audio_id": "e245-d05",
+    "answers": [
+     "And what can you hear?"
+    ]
+   },
+   {
+    "audio_id": "e245-d03",
+    "answers": [
+     "What can you see?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Tả một nơi bạn nhớ mãi, để người đọc hình dung được.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tả một nơi mình nhớ để người nghe hình dung ra",
+  "role": "một người vẽ tranh muốn vẽ lại nơi đó"
+ },
+ "pron": {
+  "title": "Ngắt nghỉ ở dấu phẩy",
+  "explain": "Khi liệt kê, lên giọng nhẹ ở mỗi món và xuống giọng ở món cuối để người nghe biết bạn đã nói xong. Phần thêm vào giữa hai dấu phẩy thì nghỉ ngắn trước và sau, đọc thấp giọng hơn.",
+  "words": [
+   {
+    "id": "w41-01",
+    "en": "rice, fish, and soup",
+    "ipa": "raɪs fɪʃ ænd suːp"
+   },
+   {
+    "id": "w41-02",
+    "en": "Monday, Tuesday, and Friday",
+    "ipa": "ˈmʌndeɪ ˈtuːzdeɪ ænd ˈfraɪdeɪ"
+   },
+   {
+    "id": "w41-03",
+    "en": "read, write, and speak",
+    "ipa": "riːd raɪt ænd spiːk"
+   },
+   {
+    "id": "w41-04",
+    "en": "my uncle, who is eighty, still drives",
+    "ipa": "maɪ ˈʌŋkəl huː ɪz ˈeɪti stɪl draɪvz"
+   }
+  ]
+ }
+}

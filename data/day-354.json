@@ -1,0 +1,589 @@
+{
+ "day": 354,
+ "month": 12,
+ "type": "review",
+ "level": "B1+",
+ "title": "Ôn tuần 4: Một ngày ở xứ người",
+ "hero": "🏧",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: biển báo nơi công cộng.",
+ "vocab": [
+  {
+   "id": "e354-v01",
+   "en": "ATM",
+   "vi": "cây rút tiền",
+   "emoji": "🏧",
+   "ipa": "ˌeɪˌtiːˈɛm"
+  },
+  {
+   "id": "e354-v02",
+   "en": "restroom",
+   "vi": "nhà vệ sinh công cộng",
+   "emoji": "🚻",
+   "ipa": "ˈrɛstruːm"
+  },
+  {
+   "id": "e354-v03",
+   "en": "information desk",
+   "vi": "quầy thông tin",
+   "emoji": "ℹ️",
+   "ipa": "ˌɪnfərˈmeɪʃən dɛsk"
+  },
+  {
+   "id": "e354-v04",
+   "en": "lockers",
+   "vi": "tủ gửi đồ",
+   "emoji": "🛅",
+   "ipa": "ˈlɑːkərz"
+  },
+  {
+   "id": "e354-v05",
+   "en": "wheelchair access",
+   "vi": "lối cho xe lăn",
+   "emoji": "♿",
+   "ipa": "ˈwiːltʃɛr ˈæksɛs"
+  },
+  {
+   "id": "e354-v06",
+   "en": "emergency exit",
+   "vi": "lối thoát hiểm",
+   "emoji": "🚪",
+   "scene": [
+    "🏃"
+   ],
+   "ipa": "ɪˈmɜːrdʒənsi ˈɛɡzɪt"
+  },
+  {
+   "id": "e354-v07",
+   "en": "drinking water",
+   "vi": "nước uống được",
+   "emoji": "🚰",
+   "ipa": "ˈdrɪŋkɪŋ ˈwɔːtər"
+  },
+  {
+   "id": "e354-v08",
+   "en": "recycling bin",
+   "vi": "thùng rác tái chế",
+   "emoji": "♻️",
+   "ipa": "rɪˈsaɪklɪŋ bɪn"
+  },
+  {
+   "id": "e354-v09",
+   "en": "smoking area",
+   "vi": "khu vực hút thuốc",
+   "emoji": "🚬",
+   "ipa": "ˈsmoʊkɪŋ ˈɛriə"
+  },
+  {
+   "id": "e354-v10",
+   "en": "no pets",
+   "vi": "cấm mang vật nuôi",
+   "emoji": "🐕",
+   "scene": [
+    "🚫"
+   ],
+   "ipa": "noʊ pɛts"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e350-p03",
+   "en": "Is this seat taken?",
+   "vi": "Chỗ này có ai ngồi chưa?",
+   "reply_en": "No, help yourself."
+  },
+  {
+   "id": "e349-p02",
+   "en": "What time is breakfast served?",
+   "vi": "Bữa sáng phục vụ lúc mấy giờ?",
+   "reply_en": "From six to ten."
+  },
+  {
+   "id": "e352-p01",
+   "en": "Is this your first time here?",
+   "vi": "Bạn mới tới đây lần đầu à?",
+   "reply_en": "No, I'm a regular."
+  },
+  {
+   "id": "e352-p04",
+   "en": "Shall we split the bill?",
+   "vi": "Mình chia tiền nhé?",
+   "reply_en": "Good idea."
+  },
+  {
+   "id": "e352-p03",
+   "en": "Dinner is my treat tonight.",
+   "vi": "Tối nay để tôi mời.",
+   "reply_en": "Absolutely not."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Nhờ vả ở khách sạn • Hỏi đường và xe cộ • Tả triệu chứng • Rủ và đáp lời mời • Kể lại một chuyến đi",
+  "examples": [
+   "Would it be possible to check out late?",
+   "Is this the right platform?",
+   "It hurts when I walk.",
+   "Do you feel like going for a walk?",
+   "What stayed with me was the people."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e354-v10",
+   "say": "no pets",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🐕 🚫",
+    "♻️",
+    "🏧",
+    "🚬"
+   ],
+   "answer": "🐕 🚫",
+   "show": "no pets: cấm mang vật nuôi"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e354-v08",
+   "say": "recycling bin",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🚰",
+    "🚬",
+    "♻️",
+    "🏧"
+   ],
+   "answer": "♻️",
+   "show": "recycling bin: thùng rác tái chế"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e354-v01",
+   "say": "ATM",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🚻",
+    "🏧",
+    "♻️",
+    "🚬"
+   ],
+   "answer": "🏧",
+   "show": "ATM: cây rút tiền"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhà vệ sinh công cộng",
+   "options": [
+    "emergency exit",
+    "restroom",
+    "drinking water"
+   ],
+   "answer": "restroom"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "restroom",
+     "nhà vệ sinh công cộng"
+    ],
+    [
+     "no pets",
+     "cấm mang vật nuôi"
+    ],
+    [
+     "recycling bin",
+     "thùng rác tái chế"
+    ],
+    [
+     "information desk",
+     "quầy thông tin"
+    ],
+    [
+     "wheelchair access",
+     "lối cho xe lăn"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e349-v09",
+   "say": "do not disturb",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mở mang tầm mắt",
+    "làm quen với nhau",
+    "xin đừng làm phiền"
+   ],
+   "answer": "xin đừng làm phiền",
+   "show": "do not disturb: xin đừng làm phiền"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e353-v08",
+   "say": "come flooding back",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "két sắt trong phòng",
+    "bỗng ùa về",
+    "xin đừng làm phiền"
+   ],
+   "answer": "bỗng ùa về",
+   "show": "come flooding back: bỗng ùa về"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e352-v05",
+   "say": "get acquainted",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "pass around",
+    "mingle",
+    "get acquainted"
+   ],
+   "answer": "get acquainted",
+   "show": "get acquainted: làm quen với nhau"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "wait in line",
+     "đứng xếp hàng"
+    ],
+    [
+     "my treat",
+     "để tôi đãi"
+    ],
+    [
+     "room service",
+     "phục vụ tại phòng"
+    ],
+    [
+     "come flooding back",
+     "bỗng ùa về"
+    ],
+    [
+     "eye-opening",
+     "mở mang tầm mắt"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đi quanh làm quen",
+   "options": [
+    "cheers",
+    "do not disturb",
+    "mingle"
+   ],
+   "answer": "mingle"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chuyền tay nhau xem",
+   "options": [
+    "pass around",
+    "safe",
+    "come flooding back"
+   ],
+   "answer": "pass around"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Do you feel like ___ a drink?",
+   "options": [
+    "to have",
+    "having",
+    "have"
+   ],
+   "answer": "having",
+   "show": "Do you feel like having a drink?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This photo reminds me ___ home.",
+   "options": [
+    "to",
+    "of",
+    "for"
+   ],
+   "answer": "of",
+   "show": "This photo reminds me of home."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The thing that ___ with me was their kindness.",
+   "options": [
+    "staying",
+    "stayed",
+    "stay"
+   ],
+   "answer": "stayed",
+   "show": "The thing that stayed with me was their kindness."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Are you allergic ___ any medicine?",
+   "options": [
+    "with",
+    "to",
+    "of"
+   ],
+   "answer": "to",
+   "show": "Are you allergic to any medicine?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ many stops is it from here?",
+   "options": [
+    "How",
+    "So",
+    "What"
+   ],
+   "answer": "How",
+   "show": "How many stops is it from here?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn mới tới đây lần đầu à?",
+   "words": [
+    "this",
+    "your",
+    "time",
+    "here",
+    "is",
+    "first"
+   ],
+   "answer": "is this your first time here",
+   "show": "Is this your first time here?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tối nay để tôi mời.",
+   "words": [
+    "tonight",
+    "is",
+    "dinner",
+    "treat",
+    "my"
+   ],
+   "answer": "dinner is my treat tonight",
+   "show": "Dinner is my treat tonight.",
+   "also": [
+    "tonight dinner is my treat"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Mình chia tiền nhé?",
+   "words": [
+    "we",
+    "shall",
+    "split",
+    "the",
+    "bill"
+   ],
+   "answer": "shall we split the bill",
+   "show": "Shall we split the bill?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e349-p02",
+   "say": "What time is breakfast served?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "What time is breakfast served?"
+  }
+ ],
+ "review_from": [
+  349,
+  350,
+  351,
+  352,
+  353
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e351-d01",
+     "who": "A",
+     "en": "I slipped on the museum steps. Can you look at this?",
+     "vi": ""
+    },
+    {
+     "id": "e351-d02",
+     "who": "B",
+     "en": "Oh, that's quite swollen. Can you move your toes?",
+     "vi": ""
+    },
+    {
+     "id": "e351-d03",
+     "who": "A",
+     "en": "Yes, but it hurts to stand.",
+     "vi": ""
+    },
+    {
+     "id": "e351-d04",
+     "who": "B",
+     "en": "It's probably a sprain. Ice it and keep it raised.",
+     "vi": ""
+    },
+    {
+     "id": "e351-d05",
+     "who": "A",
+     "en": "I'm supposed to walk around the old town tonight.",
+     "vi": ""
+    },
+    {
+     "id": "e351-d06",
+     "who": "B",
+     "en": "I'd advise against it.",
+     "vi": ""
+    },
+    {
+     "id": "e351-d07",
+     "who": "A",
+     "en": "Is there anything for the pain?",
+     "vi": ""
+    },
+    {
+     "id": "e351-d08",
+     "who": "B",
+     "en": "This one. Two now, and no more than six in a day.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What happened to the visitor?",
+     "options": [
+      "A crash with a tram",
+      "A bad meal",
+      "A slip on the museum steps"
+     ],
+     "answer": "A slip on the museum steps"
+    },
+    {
+     "q": "What advice is given?",
+     "options": [
+      "Walk on it as usual",
+      "Ice it and keep it raised",
+      "Go to work early"
+     ],
+     "answer": "Ice it and keep it raised"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r354",
+   "text": "The village sent Mrs. Binh, who grows pomelos, to a farming fair in Thailand, because she was the only member of the growers' group with a passport. She went with a bag of fruit and, as she said, two hundred words of English. At the fair, a buyer from Singapore tasted a slice and began asking questions. When was the harvest? How long did the fruit keep? Could she send five tons? She understood the first, guessed the second and was very frightened by the third. She did not say yes. She had once said yes too quickly in a lunch line, and had paid for it. \"Please write the number,\" she said, and he wrote it. \"I must ask my village. I answer Friday.\" The buyer said afterwards that many people at the fair had promised him anything he wanted, in excellent English. He placed a small order with the woman who wanted until Friday. The orders have been much larger since.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why was Mrs. Binh chosen?",
+     "options": [
+      "She alone had a passport",
+      "She spoke perfect English",
+      "She led the group"
+     ],
+     "answer": "She alone had a passport"
+    },
+    {
+     "q": "What did she do about the big request?",
+     "options": [
+      "Refused him",
+      "Said yes at once",
+      "Asked him to write it and promised an answer"
+     ],
+     "answer": "Asked him to write it and promised an answer"
+    },
+    {
+     "q": "Why did the buyer trust her?",
+     "options": [
+      "She did not promise what she wasn't sure of",
+      "She gave him free fruit",
+      "Her English was excellent"
+     ],
+     "answer": "She did not promise what she wasn't sure of"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tối nay để tôi mời.",
+    "answers": [
+     "Tonight is my treat.",
+     "It is my treat tonight.",
+     "Dinner is on me tonight.",
+     "Let me treat you tonight.",
+     "Dinner is my treat tonight."
+    ]
+   },
+   {
+    "vi": "Tôi đã đặt phòng qua mạng.",
+    "answers": [
+     "I booked a room online.",
+     "I have booked a room online.",
+     "I made a reservation online."
+    ]
+   },
+   {
+    "vi": "Tôi nhớ rõ nhất là mùi biển.",
+    "answers": [
+     "My most vivid memory is the smell of the sea.",
+     "The most vivid memory is the smell of the sea.",
+     "What I remember most is the smell of the sea."
+    ]
+   },
+   {
+    "vi": "Cho tôi một vé khứ hồi.",
+    "answers": [
+     "A round-trip ticket, please.",
+     "Can I have a round-trip ticket, please?",
+     "I would like a round-trip ticket, please.",
+     "Could I have a round-trip ticket, please?",
+     "A return ticket, please."
+    ]
+   },
+   {
+    "audio_id": "e351-d03",
+    "answers": [
+     "Yes, but it hurts to stand."
+    ]
+   },
+   {
+    "audio_id": "e351-d05",
+    "answers": [
+     "I'm supposed to walk around the old town tonight."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Buổi sáng ở khách sạn, Buổi trưa đi lại và ăn uống, Buổi chiều gặp sự cố, Buổi tối giao lưu, Về nhà kể lại",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Biển báo nơi công cộng",
+ "pron": {
+  "title": "Tự ghi âm để chữa lỗi",
+  "explain": "Đọc một đoạn, ghi âm, nghe lại rồi so với giọng mẫu. Mỗi lần chỉ sửa một điều, ví dụ âm cuối. Tai mình sẽ thính dần lên.",
+  "words": [
+   {
+    "id": "w59-01",
+    "en": "I booked a room online",
+    "ipa": "aɪ bʊkt ə ruːm ˈɑːnlaɪn"
+   },
+   {
+    "id": "w59-02",
+    "en": "could you tell me where it is",
+    "ipa": "kʊd juː tɛl miː wɛr ɪt ɪz"
+   },
+   {
+    "id": "w59-03",
+    "en": "I'd like to change my seat",
+    "ipa": "aɪd laɪk tuː tʃeɪndʒ maɪ siːt"
+   }
+  ]
+ }
+}

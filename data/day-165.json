@@ -1,264 +1,456 @@
 {
-  "day": 165,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Sự cố nhà cửa",
-  "hero": "🔌",
-  "goal": "Cuối ngày bạn có thể: báo sự cố trong nhà và hẹn thợ.",
-  "vocab": [
-    {
-      "id": "d165-v01",
-      "en": "power cut",
-      "vi": "cúp điện",
-      "emoji": "🔌"
-    },
-    {
-      "id": "d165-v02",
-      "en": "blocked",
-      "vi": "bị nghẹt",
-      "emoji": "🔌"
-    },
-    {
-      "id": "d165-v03",
-      "en": "burst pipe",
-      "vi": "ống nước vỡ",
-      "emoji": "🔌"
-    },
-    {
-      "id": "d165-v04",
-      "en": "flood",
-      "vi": "ngập nước",
-      "emoji": "🔌"
-    },
-    {
-      "id": "d165-v05",
-      "en": "urgent",
-      "vi": "khẩn cấp",
-      "emoji": "🔌"
-    },
-    {
-      "id": "d165-v06",
-      "en": "as soon as possible",
-      "vi": "càng sớm càng tốt",
-      "emoji": "🔌"
-    },
-    {
-      "id": "d165-v07",
-      "en": "how long will it take",
-      "vi": "sẽ mất bao lâu",
-      "emoji": "🔌"
-    },
-    {
-      "id": "d165-v08",
-      "en": "cost estimate",
-      "vi": "báo giá",
-      "emoji": "🔌"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d165-p01",
-      "en": "There's a power cut in my house.",
-      "vi": "Nhà tôi bị cúp điện.",
-      "reply_en": "Is it the whole building?"
-    },
-    {
-      "id": "d165-p02",
-      "en": "The sink is blocked and water is coming out.",
-      "vi": "Bồn rửa bị nghẹt và nước tràn ra.",
-      "reply_en": "I can come this afternoon."
-    },
-    {
-      "id": "d165-p03",
-      "en": "Can you come as soon as possible?",
-      "vi": "Bạn đến càng sớm càng tốt được không?",
-      "reply_en": "I'll be there in an hour."
-    },
-    {
-      "id": "d165-p04",
-      "en": "How much will it cost?",
-      "vi": "Sẽ tốn bao nhiêu tiền?",
-      "reply_en": "I'll give you an estimate."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Báo sự cố khẩn",
-    "explain_vi": "There's a... / My... is... Giải thích mức độ (urgent) và yêu cầu thời gian: Can you come today? How long will it take? Hỏi giá trước khi sửa.",
-    "examples": [
-      "It's urgent. Can you come today?"
-    ]
+ "day": 165,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Những thay đổi trong đời",
+ "hero": "🦋",
+ "goal": "Nói thay đổi từ trước đến nay và cảm nhận của mình.",
+ "vocab": [
+  {
+   "id": "e165-v01",
+   "en": "change",
+   "vi": "sự thay đổi",
+   "emoji": "🦋",
+   "ipa": "tʃeɪndʒ"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d165-v05",
-      "options": [
-        "power cut",
-        "urgent",
-        "cost estimate"
-      ],
-      "answer": "urgent"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d165-v04",
-      "options": [
-        "as soon as possible",
-        "blocked",
-        "flood"
-      ],
-      "answer": "flood"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d165-v02",
-      "options": [
-        "flood",
-        "urgent",
-        "blocked"
-      ],
-      "answer": "blocked"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d165-v07",
-      "options": [
-        "how long will it take",
-        "as soon as possible",
-        "power cut"
-      ],
-      "answer": "how long will it take"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "as soon as possible",
-          "càng sớm càng tốt"
-        ],
-        [
-          "flood",
-          "ngập nước"
-        ],
-        [
-          "power cut",
-          "cúp điện"
-        ],
-        [
-          "burst pipe",
-          "ống nước vỡ"
-        ],
-        [
-          "cost estimate",
-          "báo giá"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "khẩn cấp",
-      "options": [
-        "how long will it take",
-        "blocked",
-        "urgent"
-      ],
-      "answer": "urgent"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "sẽ mất bao lâu",
-      "options": [
-        "how long will it take",
-        "blocked",
-        "cost estimate"
-      ],
-      "answer": "how long will it take"
-    },
-    {
-      "type": "arrange",
-      "vi": "Nhà tôi bị cúp điện.",
-      "words": [
-        "There's",
-        "house.",
-        "power",
-        "a",
-        "my",
-        "cut",
-        "in"
-      ],
-      "answer": "There's a power cut in my house."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bồn rửa bị nghẹt và nước tràn ra.",
-      "words": [
-        "sink",
-        "is",
-        "is",
-        "coming",
-        "and",
-        "out.",
-        "The",
-        "water",
-        "blocked"
-      ],
-      "answer": "The sink is blocked and water is coming out."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn đến càng sớm càng tốt được không?",
-      "words": [
-        "come",
-        "as",
-        "as",
-        "soon",
-        "possible?",
-        "you",
-        "Can"
-      ],
-      "answer": "Can you come as soon as possible?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Sẽ tốn bao nhiêu tiền?",
-      "words": [
-        "will",
-        "cost?",
-        "much",
-        "How",
-        "it"
-      ],
-      "answer": "How much will it cost?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "There's a power cut in my ____.",
-      "options": [
-        "blocked",
-        "house",
-        "urgent"
-      ],
-      "answer": "house"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "The ____ is blocked and water is coming out.",
-      "options": [
-        "blocked",
-        "flood",
-        "sink"
-      ],
-      "answer": "sink"
-    }
-  ],
-  "review_from": [
-    163,
-    164
-  ],
-  "speaking": {
-    "scenario_vi": "Báo sự cố trong nhà và hẹn thợ",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 165/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Báo sự cố trong nhà và hẹn thợ\nTÌNH HUỐNG: Báo sự cố trong nhà và hẹn thợ. Bạn đóng vai thợ sửa chữa; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): There's a power cut in my house.; The sink is blocked and water is coming out.; Can you come as soon as possible?; How much will it cost?; power cut; blocked; burst pipe; flood\nCỤM CŨ CẦN GÀI LẠI: I'd like to report a stolen phone.; I lost my wallet at the market.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e165-v02",
+   "en": "become",
+   "vi": "trở thành",
+   "emoji": "🎭",
+   "ipa": "bɪˈkʌm"
+  },
+  {
+   "id": "e165-v03",
+   "en": "get used to",
+   "vi": "quen dần với",
+   "emoji": "🧩",
+   "ipa": "ɡɛt juːst tuː"
+  },
+  {
+   "id": "e165-v04",
+   "en": "move out",
+   "vi": "dọn ra ở riêng",
+   "emoji": "📦",
+   "ipa": "muːv aʊt"
+  },
+  {
+   "id": "e165-v05",
+   "en": "parenthood",
+   "vi": "việc làm cha mẹ",
+   "emoji": "👶",
+   "ipa": "ˈpɛrəntˌhʊd"
+  },
+  {
+   "id": "e165-v06",
+   "en": "career",
+   "vi": "sự nghiệp",
+   "emoji": "💼",
+   "ipa": "kəˈrɪr"
+  },
+  {
+   "id": "e165-v07",
+   "en": "independent",
+   "vi": "tự lập",
+   "emoji": "🕊️",
+   "ipa": "ˌɪndɪˈpɛndənt"
+  },
+  {
+   "id": "e165-v08",
+   "en": "confident",
+   "vi": "tự tin",
+   "emoji": "😎",
+   "ipa": "ˈkɑːnfɪdənt"
+  },
+  {
+   "id": "e165-v09",
+   "en": "compared with",
+   "vi": "đem so với",
+   "emoji": "⚖️",
+   "ipa": "kəmˈpɛrd wɪð"
+  },
+  {
+   "id": "e165-v10",
+   "en": "these days",
+   "vi": "thời gian này",
+   "emoji": "📅",
+   "ipa": "ðiːz deɪz"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e165-p01",
+   "en": "My life has changed a lot.",
+   "vi": "Cuộc sống của tôi thay đổi nhiều.",
+   "reply_en": "In what way?"
+  },
+  {
+   "id": "e165-p02",
+   "en": "I've become more confident.",
+   "vi": "Tôi đã trở nên tự tin hơn.",
+   "reply_en": "I can see that."
+  },
+  {
+   "id": "e165-p03",
+   "en": "It took me a while to get used to it.",
+   "vi": "Tôi mất một thời gian mới quen.",
+   "reply_en": "That's natural."
+  },
+  {
+   "id": "e165-p04",
+   "en": "Compared with ten years ago, I'm much happier.",
+   "vi": "So với mười năm trước, tôi vui hơn nhiều.",
+   "reply_en": "I'm glad."
+  }
+ ],
+ "grammar_tip": {
+  "title": "get used to + danh từ hoặc V-ing",
+  "explain_vi": "get used to: dần quen với điều mới, khác used to là thói quen cũ. I'm getting used to getting up early.",
+  "examples": [
+   "I got used to the noise.",
+   "She can't get used to driving on the left."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e165-v03",
+   "say": "get used to",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sự thay đổi",
+    "dọn ra ở riêng",
+    "quen dần với"
+   ],
+   "answer": "quen dần với",
+   "show": "get used to: quen dần với"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e165-v09",
+   "say": "compared with",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tự lập",
+    "việc làm cha mẹ",
+    "đem so với"
+   ],
+   "answer": "đem so với",
+   "show": "compared with: đem so với"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e165-v05",
+   "say": "parenthood",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "independent",
+    "parenthood",
+    "career"
+   ],
+   "answer": "parenthood",
+   "show": "parenthood: việc làm cha mẹ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e165-v02",
+   "say": "become",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "confident",
+    "become",
+    "career"
+   ],
+   "answer": "become",
+   "show": "become: trở thành"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "confident",
+     "tự tin"
+    ],
+    [
+     "these days",
+     "thời gian này"
+    ],
+    [
+     "career",
+     "sự nghiệp"
+    ],
+    [
+     "compared with",
+     "đem so với"
+    ],
+    [
+     "get used to",
+     "quen dần với"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sự nghiệp",
+   "options": [
+    "change",
+    "career",
+    "move out"
+   ],
+   "answer": "career"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thời gian này",
+   "options": [
+    "independent",
+    "these days",
+    "become"
+   ],
+   "answer": "these days"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm getting used to ___ alone.",
+   "options": [
+    "live",
+    "living",
+    "lived"
+   ],
+   "answer": "living",
+   "show": "I'm getting used to living alone."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My life has ___ a lot.",
+   "options": [
+    "changed",
+    "change",
+    "changing"
+   ],
+   "answer": "changed",
+   "show": "My life has changed a lot."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He's ___ a very good cook.",
+   "options": [
+    "becoming",
+    "become",
+    "became"
+   ],
+   "answer": "become",
+   "show": "He's become a very good cook."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Compared ___ last year, I'm healthier.",
+   "options": [
+    "of",
+    "than",
+    "with"
+   ],
+   "answer": "with",
+   "show": "Compared with last year, I'm healthier."
+  },
+  {
+   "type": "arrange",
+   "vi": "So với mười năm trước, tôi vui hơn nhiều.",
+   "words": [
+    "ten",
+    "ago",
+    "with",
+    "compared",
+    "years",
+    "I'm",
+    "much",
+    "happier"
+   ],
+   "answer": "compared with ten years ago I'm much happier",
+   "show": "Compared with ten years ago, I'm much happier."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cuộc sống của tôi thay đổi nhiều.",
+   "words": [
+    "a",
+    "has",
+    "my",
+    "lot",
+    "life",
+    "changed"
+   ],
+   "answer": "my life has changed a lot",
+   "show": "My life has changed a lot."
+  },
+  {
+   "type": "type",
+   "audio_id": "e165-p01",
+   "say": "My life has changed a lot.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "My life has changed a lot."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e165-d01",
+     "who": "A",
+     "en": "You look different! What's changed?",
+     "vi": "Trông bạn khác quá! Có gì thay đổi vậy?"
+    },
+    {
+     "id": "e165-d02",
+     "who": "B",
+     "en": "Everything. I've started a business of my own.",
+     "vi": "Mọi thứ. Mình đã mở cơ sở làm ăn riêng."
+    },
+    {
+     "id": "e165-d03",
+     "who": "A",
+     "en": "Really? You used to be so shy.",
+     "vi": "Thật à? Ngày xưa bạn nhát lắm mà."
+    },
+    {
+     "id": "e165-d04",
+     "who": "B",
+     "en": "I still am, a little. But I've gotten used to talking to customers.",
+     "vi": "Vẫn hơi nhát. Nhưng mình quen nói chuyện với khách rồi."
+    },
+    {
+     "id": "e165-d05",
+     "who": "A",
+     "en": "And your daughter?",
+     "vi": "Còn con gái?"
+    },
+    {
+     "id": "e165-d06",
+     "who": "B",
+     "en": "She's moved out. The house is very quiet these days.",
+     "vi": "Nó ra ở riêng rồi. Dạo này nhà vắng lắm."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What has the second speaker started?",
+     "options": [
+      "A family",
+      "A business",
+      "A new course"
+     ],
+     "answer": "A business"
+    },
+    {
+     "q": "Why is the house quiet?",
+     "options": [
+      "The speaker travels",
+      "The daughter has moved out",
+      "The neighbors left"
+     ],
+     "answer": "The daughter has moved out"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r165",
+   "text": "Five years ago I lived in a big family house and never cooked. Then I moved to the city for work. I got used to cooking rice for one, paying bills and fixing the sink. It wasn't easy, and I cried in the first month. Compared with then, I'm a different person. Last weekend my parents came to visit for the first time. My mother opened my fridge and found vegetables, eggs, and a pot of soup. She tasted the soup and didn't speak for a moment. \"Is it that bad?\" I asked. \"No,\" she said. \"It's just like mine. You don't need me anymore.\" But she washed all my dishes and stayed for a week.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the writer never do five years ago?",
+     "options": [
+      "Work",
+      "Cry",
+      "Cook"
+     ],
+     "answer": "Cook"
+    },
+    {
+     "q": "How did the writer feel in the first month?",
+     "options": [
+      "Excited",
+      "Bored",
+      "Sad"
+     ],
+     "answer": "Sad"
+    },
+    {
+     "q": "What did the mother say about the soup?",
+     "options": [
+      "It was cold",
+      "It was too salty",
+      "It was just like hers"
+     ],
+     "answer": "It was just like hers"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi đang dần quen với công việc mới.",
+    "answers": [
+     "I am getting used to my new job."
+    ]
+   },
+   {
+    "vi": "So với trước đây, tôi tự tin hơn.",
+    "answers": [
+     "Compared with before, I am more confident.",
+     "Compared to before, I am more confident.",
+     "I am more confident than before."
+    ]
+   },
+   {
+    "audio_id": "e165-d05",
+    "answers": [
+     "And your daughter?"
+    ]
+   },
+   {
+    "audio_id": "e165-d03",
+    "answers": [
+     "Really? You used to be so shy."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Mười năm qua đời bạn thay đổi thế nào? Bạn đã quen với điều gì?",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Gặp bạn xa cách mười năm, kể những đổi thay",
+  "role": "một người bạn mười năm mới gặp"
+ },
+ "pron": {
+  "title": "Âm t vỗ kiểu Mỹ",
+  "explain": "t đứng giữa hai nguyên âm và không nhấn đọc lướt gần như âm đ: water, city, better. Người Mỹ nói vậy rất thường xuyên.",
+  "words": [
+   {
+    "id": "w28-01",
+    "en": "water",
+    "ipa": "ˈwɔːtər"
+   },
+   {
+    "id": "w28-02",
+    "en": "city",
+    "ipa": "ˈsɪti"
+   },
+   {
+    "id": "w28-03",
+    "en": "better",
+    "ipa": "ˈbɛtər"
+   },
+   {
+    "id": "w28-04",
+    "en": "a lot of",
+    "ipa": "ə lɑːt ʌv"
+   }
+  ]
+ }
 }

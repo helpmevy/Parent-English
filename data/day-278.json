@@ -1,0 +1,479 @@
+{
+ "day": 278,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Suýt nữa: could have",
+ "hero": "😮",
+ "goal": "Kể chuyện suýt xảy ra và cơ hội đã lỡ.",
+ "vocab": [
+  {
+   "id": "e278-v01",
+   "en": "narrow escape",
+   "vi": "phen thoát trong gang tấc",
+   "emoji": "😮‍💨",
+   "ipa": "ˈnæroʊ ɪˈskeɪp"
+  },
+  {
+   "id": "e278-v02",
+   "en": "in the nick of time",
+   "vi": "vừa kịp lúc",
+   "emoji": "⏱️",
+   "ipa": "ɪn ðə nɪk ʌv taɪm"
+  },
+  {
+   "id": "e278-v03",
+   "en": "fall off",
+   "vi": "ngã khỏi",
+   "emoji": "🪜",
+   "ipa": "fɔːl ɔːf"
+  },
+  {
+   "id": "e278-v04",
+   "en": "lucky break",
+   "vi": "dịp may bất ngờ",
+   "emoji": "🍀",
+   "ipa": "ˈlʌki breɪk"
+  },
+  {
+   "id": "e278-v05",
+   "en": "end up",
+   "vi": "rốt cuộc thành ra",
+   "emoji": "🏁",
+   "ipa": "ɛnd ʌp"
+  },
+  {
+   "id": "e278-v06",
+   "en": "skid",
+   "vi": "trượt bánh",
+   "emoji": "🛞",
+   "ipa": "skɪd"
+  },
+  {
+   "id": "e278-v07",
+   "en": "slip",
+   "vi": "trượt chân",
+   "emoji": "🍌",
+   "ipa": "slɪp"
+  },
+  {
+   "id": "e278-v08",
+   "en": "get hurt",
+   "vi": "bị thương tích",
+   "emoji": "🤕",
+   "ipa": "ɡɛt hɜːrt"
+  },
+  {
+   "id": "e278-v09",
+   "en": "near miss",
+   "vi": "pha suýt va chạm",
+   "emoji": "⚠️",
+   "ipa": "nɪr mɪs"
+  },
+  {
+   "id": "e278-v10",
+   "en": "good thing",
+   "vi": "cũng may là",
+   "emoji": "🙏",
+   "ipa": "ɡʊd θɪŋ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e278-p01",
+   "en": "You could have been hurt!",
+   "vi": "Bạn suýt bị thương đấy!",
+   "reply_en": "I know. I was lucky."
+  },
+  {
+   "id": "e278-p02",
+   "en": "It could have been much worse.",
+   "vi": "Đáng ra đã có thể tệ hơn nhiều.",
+   "reply_en": "That's true."
+  },
+  {
+   "id": "e278-p03",
+   "en": "I could have gone abroad, but I stayed.",
+   "vi": "Tôi từng có thể ra nước ngoài nhưng đã ở lại.",
+   "reply_en": "Do you regret it?"
+  },
+  {
+   "id": "e278-p04",
+   "en": "Good thing you checked the brakes.",
+   "vi": "Cũng may bạn đã kiểm tra phanh.",
+   "reply_en": "I almost didn't."
+  }
+ ],
+ "grammar_tip": {
+  "title": "could have + phân từ",
+  "explain_vi": "Có thể đã xảy ra nhưng không xảy ra, hoặc một khả năng đã bỏ qua: I could have fallen. Khác should have ở chỗ không trách, chỉ nêu khả năng.",
+  "examples": [
+   "We could have taken a taxi.",
+   "It could have rained."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e278-v01",
+   "say": "narrow escape",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phen thoát trong gang tấc",
+    "trượt chân",
+    "pha suýt va chạm"
+   ],
+   "answer": "phen thoát trong gang tấc",
+   "show": "narrow escape: phen thoát trong gang tấc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e278-v02",
+   "say": "in the nick of time",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bị thương tích",
+    "vừa kịp lúc",
+    "trượt chân"
+   ],
+   "answer": "vừa kịp lúc",
+   "show": "in the nick of time: vừa kịp lúc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e278-v03",
+   "say": "fall off",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "fall off",
+    "narrow escape",
+    "slip"
+   ],
+   "answer": "fall off",
+   "show": "fall off: ngã khỏi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e278-v05",
+   "say": "end up",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "near miss",
+    "end up",
+    "good thing"
+   ],
+   "answer": "end up",
+   "show": "end up: rốt cuộc thành ra"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "skid",
+     "trượt bánh"
+    ],
+    [
+     "get hurt",
+     "bị thương tích"
+    ],
+    [
+     "end up",
+     "rốt cuộc thành ra"
+    ],
+    [
+     "slip",
+     "trượt chân"
+    ],
+    [
+     "in the nick of time",
+     "vừa kịp lúc"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dịp may bất ngờ",
+   "options": [
+    "get hurt",
+    "narrow escape",
+    "lucky break"
+   ],
+   "answer": "lucky break"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trượt bánh",
+   "options": [
+    "in the nick of time",
+    "skid",
+    "fall off"
+   ],
+   "answer": "skid"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I almost missed the step. It ___ have been nasty.",
+   "options": [
+    "was",
+    "can",
+    "could"
+   ],
+   "answer": "could",
+   "show": "I almost missed the step. It could have been nasty."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Take a coat; ___ you'll be cold.",
+   "options": [
+    "otherwise",
+    "unless",
+    "although"
+   ],
+   "answer": "otherwise",
+   "show": "Take a coat; otherwise you'll be cold."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That glass nearly fell. It could have ___.",
+   "options": [
+    "broke",
+    "break",
+    "broken"
+   ],
+   "answer": "broken",
+   "show": "That glass nearly fell. It could have broken."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You ___ have asked me. I'd have helped with pleasure.",
+   "options": [
+    "can",
+    "could",
+    "will"
+   ],
+   "answer": "could",
+   "show": "You could have asked me. I'd have helped with pleasure."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đáng ra đã có thể tệ hơn nhiều.",
+   "words": [
+    "have",
+    "been",
+    "much",
+    "could",
+    "worse",
+    "it"
+   ],
+   "answer": "it could have been much worse",
+   "show": "It could have been much worse."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi từng có thể ra nước ngoài nhưng đã ở lại.",
+   "words": [
+    "I",
+    "abroad",
+    "have",
+    "I",
+    "but",
+    "gone",
+    "could",
+    "stayed"
+   ],
+   "answer": "I could have gone abroad but I stayed",
+   "show": "I could have gone abroad, but I stayed."
+  },
+  {
+   "type": "type",
+   "audio_id": "e278-p02",
+   "say": "It could have been much worse.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It could have been much worse."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e278-d01",
+     "who": "A",
+     "en": "You're shaking. What happened?",
+     "vi": ""
+    },
+    {
+     "id": "e278-d02",
+     "who": "B",
+     "en": "A pan of oil caught fire in the kitchen.",
+     "vi": ""
+    },
+    {
+     "id": "e278-d03",
+     "who": "A",
+     "en": "Oh no! Is everyone all right?",
+     "vi": ""
+    },
+    {
+     "id": "e278-d04",
+     "who": "B",
+     "en": "Yes. I put the lid on it, but I nearly used water.",
+     "vi": ""
+    },
+    {
+     "id": "e278-d05",
+     "who": "A",
+     "en": "That could have burned the whole house down.",
+     "vi": ""
+    },
+    {
+     "id": "e278-d06",
+     "who": "B",
+     "en": "I know. I only remembered because of a video I watched last week.",
+     "vi": ""
+    },
+    {
+     "id": "e278-d07",
+     "who": "A",
+     "en": "So your phone habit saved us.",
+     "vi": ""
+    },
+    {
+     "id": "e278-d08",
+     "who": "B",
+     "en": "I've been telling you that for months.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What caught fire?",
+     "options": [
+      "A motorbike",
+      "A pan of oil",
+      "A curtain"
+     ],
+     "answer": "A pan of oil"
+    },
+    {
+     "q": "What helped the speaker do the right thing?",
+     "options": [
+      "A video watched the week before",
+      "A cooking class",
+      "A neighbor's shout"
+     ],
+     "answer": "A video watched the week before"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r278",
+   "text": "In 1998 my mother was offered a job in a clothing factory in the south. She could have gone. Her bag was packed, and the bus ticket was in the pocket of her best pants. The night before she was due to leave, my grandmother slipped in the yard and broke her hip. My mother unpacked. She ended up selling noodles by our gate, which she did for twenty years. Her friend took the place at the factory, became a manager and now owns two houses. When I was young and foolish, I asked whether she was sorry about the bus. \"I could have had two houses,\" she said, \"and someone else could have fed your grandmother.\" Then she told me to wash the bowls, which, I noticed, she could have done herself.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did the mother not go?",
+     "options": [
+      "She lost the ticket",
+      "The factory closed",
+      "The grandmother broke her hip"
+     ],
+     "answer": "The grandmother broke her hip"
+    },
+    {
+     "q": "What did she do for twenty years?",
+     "options": [
+      "Drove a bus",
+      "Managed a factory",
+      "Sold noodles"
+     ],
+     "answer": "Sold noodles"
+    },
+    {
+     "q": "What happened to the mother's friend?",
+     "options": [
+      "She became a manager",
+      "She sold noodles",
+      "She broke her hip"
+     ],
+     "answer": "She became a manager"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn đã có thể gọi cho tôi mà.",
+    "answers": [
+     "You could have called me.",
+     "You could have given me a call.",
+     "You could have phoned me."
+    ]
+   },
+   {
+    "vi": "Chuyện đã có thể tệ hơn.",
+    "answers": [
+     "It could have been worse.",
+     "Things could have been worse."
+    ]
+   },
+   {
+    "audio_id": "e278-d05",
+    "answers": [
+     "That could have burned the whole house down."
+    ]
+   },
+   {
+    "audio_id": "e278-d03",
+    "answers": [
+     "Oh no! Is everyone all right?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một phen hú vía: suýt nữa thì chuyện gì xảy ra? Dùng \"could have\".",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể một phen hú vía",
+  "role": "một người nghe hay xuýt xoa"
+ },
+ "pron": {
+  "title": "should have nghe như should've",
+  "explain": "Trong lời nói, have sau should, could, would, must đọc rất nhẹ thành /əv/. Đừng đọc rõ thành \"háp\", cũng đừng viết nhầm thành of.",
+  "words": [
+   {
+    "id": "w47-01",
+    "en": "should have",
+    "ipa": "ʃʊd hæv"
+   },
+   {
+    "id": "w47-02",
+    "en": "could have",
+    "ipa": "kʊd hæv"
+   },
+   {
+    "id": "w47-03",
+    "en": "would have",
+    "ipa": "wʊd hæv"
+   },
+   {
+    "id": "w47-04",
+    "en": "must have",
+    "ipa": "mʌst hæv"
+   },
+   {
+    "id": "w47-05",
+    "en": "might have",
+    "ipa": "maɪt hæv"
+   },
+   {
+    "id": "w47-06",
+    "en": "I should have known",
+    "ipa": "aɪ ʃʊd hæv noʊn"
+   }
+  ]
+ }
+}

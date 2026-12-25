@@ -1,259 +1,464 @@
 {
-  "day": 107,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Lên kế hoạch cuối tuần, kỳ nghỉ",
-  "hero": "🗓️",
-  "goal": "Cuối ngày bạn có thể: cùng bạn lên kế hoạch cuối tuần hoặc kỳ nghỉ.",
-  "vocab": [
-    {
-      "id": "d107-v01",
-      "en": "plan",
-      "vi": "lên kế hoạch",
-      "emoji": "📌"
-    },
-    {
-      "id": "d107-v02",
-      "en": "decide",
-      "vi": "quyết định",
-      "emoji": "✅"
-    },
-    {
-      "id": "d107-v03",
-      "en": "choose",
-      "vi": "chọn",
-      "emoji": "👆"
-    },
-    {
-      "id": "d107-v04",
-      "en": "budget",
-      "vi": "ngân sách",
-      "emoji": "💰"
-    },
-    {
-      "id": "d107-v05",
-      "en": "book",
-      "vi": "đặt chỗ",
-      "emoji": "📅"
-    },
-    {
-      "id": "d107-v06",
-      "en": "leave",
-      "vi": "khởi hành",
-      "emoji": "🚗"
-    },
-    {
-      "id": "d107-v07",
-      "en": "return",
-      "vi": "trở về",
-      "emoji": "↩️"
-    },
-    {
-      "id": "d107-v08",
-      "en": "together",
-      "vi": "cùng nhau",
-      "emoji": "🤝"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d107-p01",
-      "en": "What shall we do this weekend?",
-      "vi": "Cuối tuần này chúng ta làm gì?",
-      "reply_en": "Let's go to the beach."
-    },
-    {
-      "id": "d107-p02",
-      "en": "How long are we going to stay?",
-      "vi": "Chúng ta sẽ ở bao lâu?",
-      "reply_en": "Three days."
-    },
-    {
-      "id": "d107-p03",
-      "en": "We should book the hotel soon.",
-      "vi": "Chúng ta nên đặt khách sạn sớm.",
-      "reply_en": "Good idea."
-    },
-    {
-      "id": "d107-p04",
-      "en": "Let's leave at seven.",
-      "vi": "Mình khởi hành lúc bảy giờ nhé.",
-      "reply_en": "OK."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Cùng bàn kế hoạch",
-    "explain_vi": "Let's + động từ, Shall we...?, We should..., How about...? giúp đề xuất và quyết định cùng nhau.",
-    "examples": [
-      "How about Saturday?"
-    ]
+ "day": 107,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Có thể xảy ra: may, might",
+ "hero": "🌦️",
+ "goal": "Nói điều có khả năng xảy ra nhưng chưa chắc.",
+ "vocab": [
+  {
+   "id": "e107-v01",
+   "en": "might",
+   "vi": "có thể",
+   "emoji": "🎲",
+   "ipa": "maɪt"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d107-v07",
-      "options": [
-        "return",
-        "leave",
-        "together"
-      ],
-      "answer": "return"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d107-v03",
-      "options": [
-        "choose",
-        "budget",
-        "leave"
-      ],
-      "answer": "choose"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d107-v01",
-      "options": [
-        "decide",
-        "book",
-        "plan"
-      ],
-      "answer": "plan"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d107-v02",
-      "options": [
-        "decide",
-        "together",
-        "book"
-      ],
-      "answer": "decide"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "together",
-          "cùng nhau"
-        ],
-        [
-          "choose",
-          "chọn"
-        ],
-        [
-          "budget",
-          "ngân sách"
-        ],
-        [
-          "plan",
-          "lên kế hoạch"
-        ],
-        [
-          "return",
-          "trở về"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đặt chỗ",
-      "options": [
-        "budget",
-        "choose",
-        "book"
-      ],
-      "answer": "book"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "ngân sách",
-      "options": [
-        "return",
-        "leave",
-        "budget"
-      ],
-      "answer": "budget"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cuối tuần này chúng ta làm gì?",
-      "words": [
-        "this",
-        "shall",
-        "do",
-        "we",
-        "weekend?",
-        "What"
-      ],
-      "answer": "What shall we do this weekend?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúng ta sẽ ở bao lâu?",
-      "words": [
-        "long",
-        "to",
-        "we",
-        "stay?",
-        "How",
-        "are",
-        "going"
-      ],
-      "answer": "How long are we going to stay?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúng ta nên đặt khách sạn sớm.",
-      "words": [
-        "the",
-        "hotel",
-        "book",
-        "should",
-        "soon.",
-        "We"
-      ],
-      "answer": "We should book the hotel soon."
-    },
-    {
-      "type": "arrange",
-      "vi": "Mình khởi hành lúc bảy giờ nhé.",
-      "words": [
-        "Let's",
-        "seven.",
-        "at",
-        "leave"
-      ],
-      "answer": "Let's leave at seven."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What shall we do this ____?",
-      "options": [
-        "weekend",
-        "return",
-        "choose"
-      ],
-      "answer": "weekend"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How ____ are we going to stay?",
-      "options": [
-        "leave",
-        "choose",
-        "long"
-      ],
-      "answer": "long"
-    }
-  ],
-  "review_from": [
-    105,
-    106
-  ],
-  "speaking": {
-    "scenario_vi": "Cùng bạn lên kế hoạch cuối tuần hoặc kỳ nghỉ",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 107/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Cùng bạn lên kế hoạch cuối tuần hoặc kỳ nghỉ\nTÌNH HUỐNG: Cùng bạn lên kế hoạch cuối tuần hoặc kỳ nghỉ. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What shall we do this weekend?; How long are we going to stay?; We should book the hotel soon.; Let's leave at seven.; plan; decide; choose; budget\nCỤM CŨ CẦN GÀI LẠI: I'd love to, but I'm busy.; Unfortunately, I can't come.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e107-v02",
+   "en": "sure",
+   "vi": "chắc chắn",
+   "emoji": "💯",
+   "ipa": "ʃʊr"
+  },
+  {
+   "id": "e107-v03",
+   "en": "not sure",
+   "vi": "không chắc",
+   "emoji": "🤷",
+   "ipa": "nɑːt ʃʊr"
+  },
+  {
+   "id": "e107-v04",
+   "en": "storm",
+   "vi": "cơn bão",
+   "emoji": "⛈️",
+   "ipa": "stɔːrm"
+  },
+  {
+   "id": "e107-v05",
+   "en": "forecast",
+   "vi": "dự báo",
+   "emoji": "📡",
+   "ipa": "ˈfɔːrkæst"
+  },
+  {
+   "id": "e107-v06",
+   "en": "flood",
+   "vi": "lũ lụt",
+   "emoji": "🌊",
+   "ipa": "flʌd"
+  },
+  {
+   "id": "e107-v07",
+   "en": "chance",
+   "vi": "khả năng",
+   "emoji": "🎯",
+   "ipa": "tʃæns"
+  },
+  {
+   "id": "e107-v08",
+   "en": "depend on",
+   "vi": "tùy vào",
+   "emoji": "⚖️",
+   "ipa": "dɪˈpɛnd ɔːn"
+  },
+  {
+   "id": "e107-v09",
+   "en": "cancel the trip",
+   "vi": "hủy chuyến đi",
+   "emoji": "❌",
+   "ipa": "ˈkænsəl ðə trɪp"
+  },
+  {
+   "id": "e107-v10",
+   "en": "just in case",
+   "vi": "phòng khi",
+   "emoji": "🧯",
+   "ipa": "dʒʌst ɪn keɪs"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e107-p01",
+   "en": "It might rain this afternoon.",
+   "vi": "Chiều nay có thể mưa.",
+   "reply_en": "Let's take umbrellas."
+  },
+  {
+   "id": "e107-p02",
+   "en": "I'm not sure. I may stay home.",
+   "vi": "Tôi chưa chắc. Có thể tôi ở nhà.",
+   "reply_en": "Tell me later, then."
+  },
+  {
+   "id": "e107-p03",
+   "en": "It depends on the weather.",
+   "vi": "Còn tùy thời tiết.",
+   "reply_en": "The forecast says it's fine."
+  },
+  {
+   "id": "e107-p04",
+   "en": "Take a jacket, just in case.",
+   "vi": "Mang áo khoác phòng khi cần.",
+   "reply_en": "Good idea."
+  }
+ ],
+ "grammar_tip": {
+  "title": "may, might + nguyên mẫu",
+  "explain_vi": "Diễn tả khả năng, không chia theo ngôi, không thêm to. might thường ít chắc hơn may một chút. Phủ định: may not, might not.",
+  "examples": [
+   "He might be late.",
+   "We may not go."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e107-v03",
+   "say": "not sure",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lũ lụt",
+    "không chắc",
+    "tùy vào"
+   ],
+   "answer": "không chắc",
+   "show": "not sure: không chắc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e107-v07",
+   "say": "chance",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khả năng",
+    "dự báo",
+    "không chắc"
+   ],
+   "answer": "khả năng",
+   "show": "chance: khả năng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e107-v06",
+   "say": "flood",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "forecast",
+    "depend on",
+    "flood"
+   ],
+   "answer": "flood",
+   "show": "flood: lũ lụt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e107-v08",
+   "say": "depend on",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "cancel the trip",
+    "sure",
+    "depend on"
+   ],
+   "answer": "depend on",
+   "show": "depend on: tùy vào"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "depend on",
+     "tùy vào"
+    ],
+    [
+     "chance",
+     "khả năng"
+    ],
+    [
+     "sure",
+     "chắc chắn"
+    ],
+    [
+     "just in case",
+     "phòng khi"
+    ],
+    [
+     "cancel the trip",
+     "hủy chuyến đi"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dự báo",
+   "options": [
+    "not sure",
+    "depend on",
+    "forecast"
+   ],
+   "answer": "forecast"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chắc chắn",
+   "options": [
+    "chance",
+    "sure",
+    "flood"
+   ],
+   "answer": "sure"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Take an umbrella. It ___ rain.",
+   "options": [
+    "is",
+    "might to",
+    "might"
+   ],
+   "answer": "might",
+   "show": "Take an umbrella. It might rain."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ come. She's very busy.",
+   "options": [
+    "doesn't might",
+    "might not",
+    "not might"
+   ],
+   "answer": "might not",
+   "show": "She might not come. She's very busy."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It depends ___ the price.",
+   "options": [
+    "on",
+    "of",
+    "in"
+   ],
+   "answer": "on",
+   "show": "It depends on the price."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm not sure what to do. I ___ call my sister.",
+   "options": [
+    "may",
+    "have",
+    "am"
+   ],
+   "answer": "may",
+   "show": "I'm not sure what to do. I may call my sister."
+  },
+  {
+   "type": "arrange",
+   "vi": "Còn tùy thời tiết.",
+   "words": [
+    "weather",
+    "on",
+    "depends",
+    "the",
+    "it"
+   ],
+   "answer": "it depends on the weather",
+   "show": "It depends on the weather."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chiều nay có thể mưa.",
+   "words": [
+    "it",
+    "this",
+    "might",
+    "rain",
+    "afternoon"
+   ],
+   "answer": "it might rain this afternoon",
+   "show": "It might rain this afternoon.",
+   "also": [
+    "this afternoon it might rain"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e107-p03",
+   "say": "It depends on the weather.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It depends on the weather."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e107-d01",
+     "who": "A",
+     "en": "Are we still going to the island tomorrow?",
+     "vi": "Mai mình vẫn ra đảo chứ?"
+    },
+    {
+     "id": "e107-d02",
+     "who": "B",
+     "en": "I'm not sure. There might be a storm.",
+     "vi": "Chưa chắc. Có thể có bão."
+    },
+    {
+     "id": "e107-d03",
+     "who": "A",
+     "en": "The forecast says there's a small chance.",
+     "vi": "Dự báo nói khả năng thấp."
+    },
+    {
+     "id": "e107-d04",
+     "who": "B",
+     "en": "If the boats stop, we may have to cancel.",
+     "vi": "Nếu tàu nghỉ thì có thể phải hủy."
+    },
+    {
+     "id": "e107-d05",
+     "who": "A",
+     "en": "What can we do instead?",
+     "vi": "Thế mình làm gì thay?"
+    },
+    {
+     "id": "e107-d06",
+     "who": "B",
+     "en": "We might visit the old market. It depends on the rain.",
+     "vi": "Có thể đi chợ cổ. Còn tùy mưa."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What are they worried about?",
+     "options": [
+      "The price of tickets",
+      "A possible storm",
+      "A traffic jam"
+     ],
+     "answer": "A possible storm"
+    },
+    {
+     "q": "What might they do instead?",
+     "options": [
+      "Stay in bed",
+      "Visit the old market",
+      "Fly home"
+     ],
+     "answer": "Visit the old market"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r107",
+   "text": "The radio says a storm may arrive tonight. Some schools might close tomorrow. People near the river may have to leave their homes. You should charge your phone, buy some water and candles, and keep your documents in a plastic bag, just in case. My neighbor, Mrs. Ba, is eighty-two, and she isn't worried. \"I remember many storms,\" she says. \"This one might turn north. It might not.\" But her chickens are already in the kitchen. My son asked, \"Can I sleep at her house tonight?\" I said yes. She may need help, and he may get fresh eggs for breakfast.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What might close tomorrow?",
+     "options": [
+      "All shops",
+      "The airport for a week",
+      "Some schools"
+     ],
+     "answer": "Some schools"
+    },
+    {
+     "q": "Where should you keep documents?",
+     "options": [
+      "Near the window",
+      "In the car",
+      "In a plastic bag"
+     ],
+     "answer": "In a plastic bag"
+    },
+    {
+     "q": "Where are Mrs. Ba's chickens now?",
+     "options": [
+      "At the writer's house",
+      "By the river",
+      "In the kitchen"
+     ],
+     "answer": "In the kitchen"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Trời có thể mưa.",
+    "answers": [
+     "It might rain.",
+     "It may rain."
+    ]
+   },
+   {
+    "vi": "Tôi không chắc.",
+    "answers": [
+     "I am not sure."
+    ]
+   },
+   {
+    "audio_id": "e107-d05",
+    "answers": [
+     "What can we do instead?"
+    ]
+   },
+   {
+    "audio_id": "e107-d04",
+    "answers": [
+     "If the boats stop, we may have to cancel."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Cuối tuần này bạn có thể sẽ làm gì? Dùng \"may\" hoặc \"might\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bàn kế hoạch khi thời tiết chưa rõ",
+  "role": "một người bạn cùng đi dã ngoại"
+ },
+ "pron": {
+  "title": "Âm /r/ kiểu Mỹ",
+  "explain": "right, around, car: lưỡi cong lên nhưng không chạm, môi hơi tròn. Không rung lưỡi như r tiếng Việt miền Nam.",
+  "words": [
+   {
+    "id": "w18-01",
+    "en": "right",
+    "ipa": "raɪt"
+   },
+   {
+    "id": "w18-02",
+    "en": "around",
+    "ipa": "əˈraʊnd"
+   },
+   {
+    "id": "w18-03",
+    "en": "car",
+    "ipa": "kɑːr"
+   },
+   {
+    "id": "w18-04",
+    "en": "very",
+    "ipa": "ˈvɛri"
+   },
+   {
+    "id": "w18-05",
+    "en": "three",
+    "ipa": "θriː"
+   },
+   {
+    "id": "w18-06",
+    "en": "morning",
+    "ipa": "ˈmɔːrnɪŋ"
+   }
+  ]
+ }
 }

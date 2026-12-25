@@ -1,297 +1,577 @@
 {
-  "day": 84,
-  "month": 3,
-  "type": "review",
-  "level": "A2",
-  "title": "Ôn tập ngày 79-83",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d079-v01",
-      "en": "head",
-      "vi": "đầu",
-      "pron_vi": "hét",
-      "emoji": "🧑"
-    },
-    {
-      "id": "d079-v02",
-      "en": "eye",
-      "vi": "mắt",
-      "pron_vi": "ai",
-      "emoji": "👁️"
-    },
-    {
-      "id": "d080-v01",
-      "en": "hurt",
-      "vi": "đau",
-      "pron_vi": "hớt",
-      "emoji": "🤕"
-    },
-    {
-      "id": "d080-v02",
-      "en": "pain",
-      "vi": "cơn đau",
-      "pron_vi": "pêin",
-      "emoji": "😣"
-    },
-    {
-      "id": "d081-v01",
-      "en": "doctor",
-      "vi": "bác sĩ",
-      "pron_vi": "đóc-tơ",
-      "emoji": "👨‍⚕️"
-    },
-    {
-      "id": "d081-v02",
-      "en": "hospital",
-      "vi": "bệnh viện",
-      "pron_vi": "hós-pi-tồ",
-      "emoji": "🏥"
-    },
-    {
-      "id": "d082-v01",
-      "en": "pharmacy",
-      "vi": "hiệu thuốc",
-      "pron_vi": "pha-ma-xi",
-      "emoji": "💊"
-    },
-    {
-      "id": "d082-v02",
-      "en": "pill",
-      "vi": "viên thuốc",
-      "pron_vi": "pil",
-      "emoji": "💊"
-    },
-    {
-      "id": "d083-v01",
-      "en": "healthy",
-      "vi": "khỏe mạnh",
-      "pron_vi": "hel-thi",
-      "emoji": "💪"
-    },
-    {
-      "id": "d083-v02",
-      "en": "exercise",
-      "vi": "tập thể dục",
-      "pron_vi": "éc-xơ-xai-z",
-      "emoji": "🏃"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d079-p01",
-      "en": "This is my head.",
-      "vi": "Đây là đầu tôi.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d080-p01",
-      "en": "My head hurts.",
-      "vi": "Tôi bị đau đầu.",
-      "reply_en": "How long?"
-    },
-    {
-      "id": "d081-p01",
-      "en": "I'd like to see a doctor.",
-      "vi": "Tôi muốn khám bác sĩ.",
-      "reply_en": "Do you have an appointment?"
-    },
-    {
-      "id": "d082-p01",
-      "en": "Do you have something for a cough?",
-      "vi": "Bạn có thuốc ho không?",
-      "reply_en": "Yes, try this syrup."
-    },
-    {
-      "id": "d083-p01",
-      "en": "How often do you exercise?",
-      "vi": "Bạn tập thể dục bao lâu một lần?",
-      "reply_en": "Three times a week."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 84,
+ "month": 3,
+ "type": "review",
+ "level": "A1+",
+ "title": "Ôn tuần 4: Của ai và dịch vụ",
+ "hero": "⬆️",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: ở phía nào?.",
+ "vocab": [
+  {
+   "id": "e084-v01",
+   "en": "above",
+   "vi": "ở phía trên",
+   "emoji": "~prep:above",
+   "ipa": "əˈbʌv"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d083-v01",
-      "options": [
-        "hurt",
-        "pharmacy",
-        "healthy"
-      ],
-      "answer": "healthy"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d081-v01",
-      "options": [
-        "pharmacy",
-        "hurt",
-        "doctor"
-      ],
-      "answer": "doctor"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d079-v01",
-      "options": [
-        "hospital",
-        "head",
-        "hurt"
-      ],
-      "answer": "head"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d082-v02",
-      "options": [
-        "eye",
-        "doctor",
-        "pill"
-      ],
-      "answer": "pill"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "pharmacy",
-          "hiệu thuốc"
-        ],
-        [
-          "pain",
-          "cơn đau"
-        ],
-        [
-          "doctor",
-          "bác sĩ"
-        ],
-        [
-          "hurt",
-          "đau"
-        ],
-        [
-          "eye",
-          "mắt"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "viên thuốc",
-      "options": [
-        "exercise",
-        "hospital",
-        "pill"
-      ],
-      "answer": "pill"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đầu",
-      "options": [
-        "hurt",
-        "pain",
-        "head"
-      ],
-      "answer": "head"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đây là đầu tôi.",
-      "words": [
-        "This",
-        "my",
-        "head.",
-        "is"
-      ],
-      "answer": "This is my head."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi bị đau đầu.",
-      "words": [
-        "hurts.",
-        "My",
-        "head"
-      ],
-      "answer": "My head hurts."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn khám bác sĩ.",
-      "words": [
-        "like",
-        "I'd",
-        "see",
-        "a",
-        "to",
-        "doctor."
-      ],
-      "answer": "I'd like to see a doctor."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn có thuốc ho không?",
-      "words": [
-        "you",
-        "Do",
-        "for",
-        "cough?",
-        "a",
-        "have",
-        "something"
-      ],
-      "answer": "Do you have something for a cough?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn tập thể dục bao lâu một lần?",
-      "words": [
-        "exercise?",
-        "you",
-        "often",
-        "How",
-        "do"
-      ],
-      "answer": "How often do you exercise?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "This is my ____.",
-      "options": [
-        "pharmacy",
-        "head",
-        "pill"
-      ],
-      "answer": "head"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "My head ____.",
-      "options": [
-        "pill",
-        "hurts",
-        "pharmacy"
-      ],
-      "answer": "hurts"
-    }
-  ],
-  "review_from": [
-    79,
-    80,
-    81,
-    82,
-    83
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Bộ phận cơ thể; Triệu chứng, đau ở đâu; Đi bác sĩ; Hiệu thuốc (should); Thói quen lành mạnh",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 84/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Bộ phận cơ thể; Triệu chứng, đau ở đâu; Đi bác sĩ; Hiệu thuốc (should); Thói quen lành mạnh. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): This is my head.; My head hurts.; I'd like to see a doctor.; Do you have something for a cough?; How often do you exercise?\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Bộ phận cơ thể, Triệu chứng, đau ở đâu, Đi bác sĩ, Hiệu thuốc (should), Thói quen lành mạnh\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e084-v02",
+   "en": "below",
+   "vi": "ở phía dưới",
+   "emoji": "~prep:below",
+   "ipa": "bɪˈloʊ"
+  },
+  {
+   "id": "e084-v03",
+   "en": "inside",
+   "vi": "bên trong",
+   "emoji": "~prep:inside",
+   "ipa": "ɪnˈsaɪd"
+  },
+  {
+   "id": "e084-v04",
+   "en": "outside",
+   "vi": "bên ngoài",
+   "emoji": "~prep:outside",
+   "ipa": "aʊtˈsaɪd"
+  },
+  {
+   "id": "e084-v05",
+   "en": "in front of",
+   "vi": "ở phía trước",
+   "emoji": "~prep:front",
+   "ipa": "ɪn frʌnt ʌv"
+  },
+  {
+   "id": "e084-v06",
+   "en": "around",
+   "vi": "vòng quanh",
+   "emoji": "~prep:around",
+   "ipa": "əˈraʊnd"
+  },
+  {
+   "id": "e084-v07",
+   "en": "through",
+   "vi": "xuyên qua",
+   "emoji": "~prep:through",
+   "ipa": "θruː"
+  },
+  {
+   "id": "e084-v08",
+   "en": "against",
+   "vi": "tựa vào",
+   "emoji": "~prep:against",
+   "ipa": "əˈɡɛnst"
+  },
+  {
+   "id": "e084-v09",
+   "en": "up",
+   "vi": "lên trên",
+   "emoji": "⬆️",
+   "ipa": "ʌp"
+  },
+  {
+   "id": "e084-v10",
+   "en": "down",
+   "vi": "xuống dưới",
+   "emoji": "⬇️",
+   "ipa": "daʊn"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e081-p01",
+   "en": "I bought this yesterday, but it's broken.",
+   "vi": "Tôi mua cái này hôm qua nhưng nó bị hỏng.",
+   "reply_en": "Do you have the receipt?"
+  },
+  {
+   "id": "e082-p04",
+   "en": "I want to transfer money to my son.",
+   "vi": "Tôi muốn chuyển tiền cho con trai.",
+   "reply_en": "Please fill in this form."
+  },
+  {
+   "id": "e083-p04",
+   "en": "Be careful. It's fragile.",
+   "vi": "Cẩn thận nhé. Đồ dễ vỡ.",
+   "reply_en": "I'll put a label on it."
+  },
+  {
+   "id": "e080-p04",
+   "en": "Is this on sale?",
+   "vi": "Cái này có giảm giá không?",
+   "reply_en": "Yes, it's half price."
+  },
+  {
+   "id": "e081-p04",
+   "en": "Could I have a refund?",
+   "vi": "Cho tôi xin hoàn tiền được không?",
+   "reply_en": "Let me ask the manager."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "my và mine • fit và suit • Nói về lỗi hàng • I'd like to + động từ • Hỏi giá và thời gian",
+  "examples": [
+   "This is my bag. It's mine.",
+   "These jeans fit me.",
+   "There's a hole in it.",
+   "I'd like to withdraw some cash.",
+   "It costs five dollars."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e084-v08",
+   "say": "against",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~prep:above",
+    "~prep:outside",
+    "⬆️",
+    "~prep:against"
+   ],
+   "answer": "~prep:against",
+   "show": "against: tựa vào"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e084-v05",
+   "say": "in front of",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~prep:outside",
+    "~prep:front",
+    "⬇️",
+    "~prep:below"
+   ],
+   "answer": "~prep:front",
+   "show": "in front of: ở phía trước"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e084-v10",
+   "say": "down",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~prep:outside",
+    "~prep:front",
+    "~prep:around",
+    "⬇️"
+   ],
+   "answer": "⬇️",
+   "show": "down: xuống dưới"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bên trong",
+   "options": [
+    "against",
+    "inside",
+    "below"
+   ],
+   "answer": "inside"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "through",
+     "xuyên qua"
+    ],
+    [
+     "outside",
+     "bên ngoài"
+    ],
+    [
+     "against",
+     "tựa vào"
+    ],
+    [
+     "inside",
+     "bên trong"
+    ],
+    [
+     "above",
+     "ở phía trên"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e080-v06",
+   "say": "fit",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "vừa người",
+    "chuyển khoản",
+    "cân, nặng (bao nhiêu)"
+   ],
+   "answer": "vừa người",
+   "show": "fit: vừa người"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e079-v03",
+   "say": "yours",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "của bạn",
+    "va li",
+    "chuyển khoản"
+   ],
+   "answer": "của bạn",
+   "show": "yours: của bạn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e082-v04",
+   "say": "transfer",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "zipper",
+    "manager",
+    "transfer"
+   ],
+   "answer": "transfer",
+   "show": "transfer: chuyển khoản"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "coat",
+     "áo măng tô"
+    ],
+    [
+     "yours",
+     "của bạn"
+    ],
+    [
+     "exchange rate",
+     "tỷ giá"
+    ],
+    [
+     "suitcase",
+     "va li"
+    ],
+    [
+     "hole",
+     "lỗ thủng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lỗ thủng",
+   "options": [
+    "yours",
+    "hole",
+    "fit"
+   ],
+   "answer": "hole"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tỷ giá",
+   "options": [
+    "zipper",
+    "suitcase",
+    "exchange rate"
+   ],
+   "answer": "exchange rate"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ phone is ringing?",
+   "options": [
+    "Whose",
+    "Who's",
+    "Who"
+   ],
+   "answer": "Whose",
+   "show": "Whose phone is ringing?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd like to ___ this package.",
+   "options": [
+    "send",
+    "sending",
+    "sent"
+   ],
+   "answer": "send",
+   "show": "I'd like to send this package."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "These shoes don't ___ me. They're too small.",
+   "options": [
+    "fit",
+    "fits",
+    "fitting"
+   ],
+   "answer": "fit",
+   "show": "These shoes don't fit me. They're too small."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd like to ___ some money.",
+   "options": [
+    "changed",
+    "change",
+    "changing"
+   ],
+   "answer": "change",
+   "show": "I'd like to change some money."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Is that umbrella ___?",
+   "options": [
+    "her",
+    "she",
+    "hers"
+   ],
+   "answer": "hers",
+   "show": "Is that umbrella hers?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi mua cái này hôm qua nhưng nó bị hỏng.",
+   "words": [
+    "but",
+    "bought",
+    "this",
+    "I",
+    "it's",
+    "broken",
+    "yesterday"
+   ],
+   "answer": "I bought this yesterday but it's broken",
+   "show": "I bought this yesterday, but it's broken."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi muốn chuyển tiền cho con trai.",
+   "words": [
+    "to",
+    "transfer",
+    "money",
+    "son",
+    "want",
+    "I",
+    "to",
+    "my"
+   ],
+   "answer": "I want to transfer money to my son",
+   "show": "I want to transfer money to my son."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cẩn thận nhé. Đồ dễ vỡ.",
+   "words": [
+    "careful.",
+    "be",
+    "fragile",
+    "It's"
+   ],
+   "answer": "be careful. It's fragile",
+   "show": "Be careful. It's fragile."
+  },
+  {
+   "type": "type",
+   "audio_id": "e080-p04",
+   "say": "Is this on sale?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Is this on sale?"
+  }
+ ],
+ "review_from": [
+  79,
+  80,
+  81,
+  82,
+  83
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e083-d01",
+     "who": "A",
+     "en": "I want to send this package to Australia.",
+     "vi": "Tôi muốn gửi gói này sang Úc."
+    },
+    {
+     "id": "e083-d02",
+     "who": "B",
+     "en": "Could you put it on the scale? Two kilos.",
+     "vi": "Chị đặt lên cân giúp. Hai cân."
+    },
+    {
+     "id": "e083-d03",
+     "who": "A",
+     "en": "What does it cost by airmail?",
+     "vi": "Gửi máy bay hết bao nhiêu?"
+    },
+    {
+     "id": "e083-d04",
+     "who": "B",
+     "en": "Forty dollars. It takes one week.",
+     "vi": "Bốn mươi đô, mất một tuần."
+    },
+    {
+     "id": "e083-d05",
+     "who": "A",
+     "en": "And by sea?",
+     "vi": "Còn đường biển?"
+    },
+    {
+     "id": "e083-d06",
+     "who": "B",
+     "en": "Only fifteen dollars, but two months!",
+     "vi": "Mười lăm đô thôi, nhưng hai tháng!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Gói hàng nặng bao nhiêu?",
+     "options": [
+      "4 cân",
+      "2 cân",
+      "1 cân"
+     ],
+     "answer": "2 cân"
+    },
+    {
+     "q": "Gửi máy bay mất bao lâu?",
+     "options": [
+      "1 tuần",
+      "2 tuần",
+      "2 tháng"
+     ],
+     "answer": "1 tuần"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r084",
+   "text": "Yesterday was a day of problems. First, I went to the bank, but I didn't have my ID card. \"Is this yours?\" asked a man at the door. It was my own card: I dropped it outside! Then I bought a coat for my husband. At home he tried it on. It was too tight. \"Whose size is this?\" he laughed. \"Not mine!\" So I went back to the shop to exchange it. The woman was very kind and gave me a bigger one. Finally, I sent a package to my sister. It was the best part of the day, because nothing went wrong.",
+   "vi": "Hôm qua là ngày rắc rối. Đầu tiên ra ngân hàng mà không có căn cước. \"Cái này của chị phải không?\" một anh ở cửa hỏi. Đúng thẻ của tôi: rơi ngay ngoài cửa! Rồi mua áo cho chồng. Về nhà anh mặc thử, chật quá. Anh cười: \"Cỡ của ai đây? Không phải của anh!\" Tôi quay lại đổi. Cô bán hàng tốt, đổi cho cái to hơn. Cuối cùng gửi đồ cho em gái. Đó là phần hay nhất trong ngày vì không có gì trục trặc.",
+   "questions": [
+    {
+     "q": "Căn cước ở đâu?",
+     "options": [
+      "rơi ngoài cửa ngân hàng",
+      "ở nhà",
+      "trong túi áo"
+     ],
+     "answer": "rơi ngoài cửa ngân hàng"
+    },
+    {
+     "q": "Áo mua cho chồng bị gì?",
+     "options": [
+      "chật quá",
+      "sai màu",
+      "rộng quá"
+     ],
+     "answer": "chật quá"
+    },
+    {
+     "q": "Việc nào suôn sẻ?",
+     "options": [
+      "gửi đồ cho em gái",
+      "mở tài khoản",
+      "mua áo"
+     ],
+     "answer": "gửi đồ cho em gái"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Nó hơi chật.",
+    "answers": [
+     "It is a bit tight.",
+     "It is a little tight."
+    ]
+   },
+   {
+    "vi": "Gửi cái này hết bao nhiêu tiền?",
+    "answers": [
+     "How much is it to send this?",
+     "How much does it cost to send this?"
+    ]
+   },
+   {
+    "vi": "Tôi muốn đổi cái này.",
+    "answers": [
+     "I would like to exchange this.",
+     "I want to exchange this."
+    ]
+   },
+   {
+    "vi": "Cái này của ai?",
+    "answers": [
+     "Whose is this?"
+    ]
+   },
+   {
+    "audio_id": "e083-d04",
+    "answers": [
+     "Forty dollars. It takes one week."
+    ]
+   },
+   {
+    "audio_id": "e083-d05",
+    "answers": [
+     "And by sea?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Của ai? Whose và mine, yours, Mua quần áo, Đổi trả hàng, Ở ngân hàng, Gửi và nhận hàng",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Ở phía nào?",
+ "pron": {
+  "title": "Âm /ɜːr/",
+  "explain": "work, bird, first đọc như nhau: lưỡi cong nhẹ lên, giữ dài. Đừng đọc thành o hay ơ ngắn.",
+  "words": [
+   {
+    "id": "w14-01",
+    "en": "work",
+    "ipa": "wɜːrk"
+   },
+   {
+    "id": "w14-02",
+    "en": "word",
+    "ipa": "wɜːrd"
+   },
+   {
+    "id": "w14-03",
+    "en": "first",
+    "ipa": "fɜːrst"
+   },
+   {
+    "id": "w14-04",
+    "en": "shirt",
+    "ipa": "ʃɜːrt"
+   },
+   {
+    "id": "w14-05",
+    "en": "bird",
+    "ipa": "bɜːrd"
+   },
+   {
+    "id": "w14-06",
+    "en": "nurse",
+    "ipa": "nɜːrs"
+   }
+  ]
+ }
 }

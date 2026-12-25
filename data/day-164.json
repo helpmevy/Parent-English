@@ -1,262 +1,459 @@
 {
-  "day": 164,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Mất đồ, báo công an",
-  "hero": "🚔",
-  "goal": "Cuối ngày bạn có thể: báo mất đồ và mô tả món đồ.",
-  "vocab": [
-    {
-      "id": "d164-v01",
-      "en": "stolen",
-      "vi": "bị lấy cắp",
-      "emoji": "🚔"
-    },
-    {
-      "id": "d164-v02",
-      "en": "lost",
-      "vi": "bị mất",
-      "emoji": "🚔"
-    },
-    {
-      "id": "d164-v03",
-      "en": "report",
-      "vi": "báo cáo, trình báo",
-      "emoji": "🚔"
-    },
-    {
-      "id": "d164-v04",
-      "en": "describe",
-      "vi": "mô tả",
-      "emoji": "🚔"
-    },
-    {
-      "id": "d164-v05",
-      "en": "wallet",
-      "vi": "ví",
-      "emoji": "🚔"
-    },
-    {
-      "id": "d164-v06",
-      "en": "last seen",
-      "vi": "lần cuối thấy",
-      "emoji": "🚔"
-    },
-    {
-      "id": "d164-v07",
-      "en": "contact number",
-      "vi": "số liên lạc",
-      "emoji": "🚔"
-    },
-    {
-      "id": "d164-v08",
-      "en": "file a report",
-      "vi": "làm biên bản",
-      "emoji": "🚔"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d164-p01",
-      "en": "I'd like to report a stolen phone.",
-      "vi": "Tôi muốn trình báo mất điện thoại.",
-      "reply_en": "When did it happen?"
-    },
-    {
-      "id": "d164-p02",
-      "en": "I lost my wallet at the market.",
-      "vi": "Tôi làm mất ví ở chợ.",
-      "reply_en": "What does it look like?"
-    },
-    {
-      "id": "d164-p03",
-      "en": "It's black leather with a gold zipper.",
-      "vi": "Nó bằng da đen có khóa kéo màu vàng.",
-      "reply_en": "What was inside?"
-    },
-    {
-      "id": "d164-p04",
-      "en": "This is my contact number.",
-      "vi": "Đây là số liên lạc của tôi.",
-      "reply_en": "We'll call you."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Mô tả đồ vật",
-    "explain_vi": "Màu sắc, chất liệu, kích thước, đặc điểm riêng, nơi và lúc mất. Dùng It's + tính từ + danh từ. Thêm there was/were inside để liệt kê đồ bên trong.",
-    "examples": [
-      "It's a small blue bag."
-    ]
+ "day": 164,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Ngày xưa làm gì có: didn't use to",
+ "hero": "📻",
+ "goal": "Phủ định và hỏi về thói quen ngày trước.",
+ "vocab": [
+  {
+   "id": "e164-v01",
+   "en": "generation",
+   "vi": "thế hệ",
+   "emoji": "👵",
+   "ipa": "ˌdʒɛnəˈreɪʃən"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d164-v01",
-      "options": [
-        "describe",
-        "contact number",
-        "stolen"
-      ],
-      "answer": "stolen"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d164-v03",
-      "options": [
-        "contact number",
-        "report",
-        "wallet"
-      ],
-      "answer": "report"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d164-v06",
-      "options": [
-        "stolen",
-        "last seen",
-        "describe"
-      ],
-      "answer": "last seen"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d164-v07",
-      "options": [
-        "file a report",
-        "lost",
-        "contact number"
-      ],
-      "answer": "contact number"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "contact number",
-          "số liên lạc"
-        ],
-        [
-          "lost",
-          "bị mất"
-        ],
-        [
-          "last seen",
-          "lần cuối thấy"
-        ],
-        [
-          "wallet",
-          "ví"
-        ],
-        [
-          "file a report",
-          "làm biên bản"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "bị lấy cắp",
-      "options": [
-        "last seen",
-        "report",
-        "stolen"
-      ],
-      "answer": "stolen"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "ví",
-      "options": [
-        "wallet",
-        "report",
-        "file a report"
-      ],
-      "answer": "wallet"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn trình báo mất điện thoại.",
-      "words": [
-        "phone.",
-        "I'd",
-        "like",
-        "report",
-        "to",
-        "a",
-        "stolen"
-      ],
-      "answer": "I'd like to report a stolen phone."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi làm mất ví ở chợ.",
-      "words": [
-        "lost",
-        "at",
-        "wallet",
-        "market.",
-        "the",
-        "my",
-        "I"
-      ],
-      "answer": "I lost my wallet at the market."
-    },
-    {
-      "type": "arrange",
-      "vi": "Nó bằng da đen có khóa kéo màu vàng.",
-      "words": [
-        "zipper.",
-        "leather",
-        "gold",
-        "It's",
-        "a",
-        "with",
-        "black"
-      ],
-      "answer": "It's black leather with a gold zipper."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đây là số liên lạc của tôi.",
-      "words": [
-        "number.",
-        "my",
-        "contact",
-        "This",
-        "is"
-      ],
-      "answer": "This is my contact number."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'd like to report a stolen ____.",
-      "options": [
-        "stolen",
-        "wallet",
-        "phone"
-      ],
-      "answer": "phone"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I lost my wallet at the ____.",
-      "options": [
-        "market",
-        "wallet",
-        "describe"
-      ],
-      "answer": "market"
-    }
-  ],
-  "review_from": [
-    161,
-    163
-  ],
-  "speaking": {
-    "scenario_vi": "Báo mất đồ và mô tả món đồ",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 164/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Báo mất đồ và mô tả món đồ\nTÌNH HUỐNG: Báo mất đồ và mô tả món đồ. Bạn đóng vai nhân viên công an; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like to report a stolen phone.; I lost my wallet at the market.; It's black leather with a gold zipper.; This is my contact number.; stolen; lost; report; describe\nCỤM CŨ CẦN GÀI LẠI: I need an ambulance. It's an emergency.; He is unconscious and not breathing.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e164-v02",
+   "en": "pocket money",
+   "vi": "tiền tiêu vặt",
+   "emoji": "🪙",
+   "ipa": "ˈpɑːkɪt ˈmʌni"
+  },
+  {
+   "id": "e164-v03",
+   "en": "permission",
+   "vi": "sự cho phép",
+   "emoji": "🔓",
+   "ipa": "pərˈmɪʃən"
+  },
+  {
+   "id": "e164-v04",
+   "en": "curfew",
+   "vi": "giờ giới nghiêm",
+   "emoji": "🕘",
+   "ipa": "ˈkɜːrfjuː"
+  },
+  {
+   "id": "e164-v05",
+   "en": "habit",
+   "vi": "thói quen",
+   "emoji": "🔂",
+   "ipa": "ˈhæbɪt"
+  },
+  {
+   "id": "e164-v06",
+   "en": "entertainment",
+   "vi": "trò giải trí",
+   "emoji": "🎭",
+   "ipa": "ˌɛntərˈteɪnmənt"
+  },
+  {
+   "id": "e164-v07",
+   "en": "washing machine",
+   "vi": "máy giặt",
+   "emoji": "🫧",
+   "ipa": "ˈwɑːʃɪŋ məˈʃiːn"
+  },
+  {
+   "id": "e164-v08",
+   "en": "running water",
+   "vi": "nước máy",
+   "emoji": "🚰",
+   "ipa": "ˈrʌnɪŋ ˈwɔːtər"
+  },
+  {
+   "id": "e164-v09",
+   "en": "air conditioning",
+   "vi": "máy điều hòa",
+   "emoji": "❄️",
+   "ipa": "ɛr kənˈdɪʃənɪŋ"
+  },
+  {
+   "id": "e164-v10",
+   "en": "radio",
+   "vi": "đài radio",
+   "emoji": "📻",
+   "ipa": "ˈreɪdɪˌoʊ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e164-p01",
+   "en": "We didn't use to have a fridge.",
+   "vi": "Ngày xưa chúng tôi làm gì có tủ lạnh.",
+   "reply_en": "How did you keep food?"
+  },
+  {
+   "id": "e164-p02",
+   "en": "Did you use to have strict parents?",
+   "vi": "Hồi xưa bố mẹ bạn có nghiêm không?",
+   "reply_en": "Very strict."
+  },
+  {
+   "id": "e164-p03",
+   "en": "I didn't use to like coffee.",
+   "vi": "Trước đây tôi không thích cà phê.",
+   "reply_en": "And now?"
+  },
+  {
+   "id": "e164-p04",
+   "en": "What did you use to do for fun?",
+   "vi": "Ngày xưa bạn giải trí bằng gì?",
+   "reply_en": "We played in the rice fields."
+  }
+ ],
+ "grammar_tip": {
+  "title": "didn't use to và Did you use to",
+  "explain_vi": "Đã có did mang nghĩa quá khứ nên viết use, không có d: didn't use to, Did you use to...?",
+  "examples": [
+   "He didn't use to cook.",
+   "Did they use to live here?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e164-v03",
+   "say": "permission",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thói quen",
+    "sự cho phép",
+    "trò giải trí"
+   ],
+   "answer": "sự cho phép",
+   "show": "permission: sự cho phép"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e164-v04",
+   "say": "curfew",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giờ giới nghiêm",
+    "nước máy",
+    "tiền tiêu vặt"
+   ],
+   "answer": "giờ giới nghiêm",
+   "show": "curfew: giờ giới nghiêm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e164-v10",
+   "say": "radio",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "permission",
+    "radio",
+    "air conditioning"
+   ],
+   "answer": "radio",
+   "show": "radio: đài radio"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e164-v07",
+   "say": "washing machine",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "running water",
+    "entertainment",
+    "washing machine"
+   ],
+   "answer": "washing machine",
+   "show": "washing machine: máy giặt"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "habit",
+     "thói quen"
+    ],
+    [
+     "entertainment",
+     "trò giải trí"
+    ],
+    [
+     "running water",
+     "nước máy"
+    ],
+    [
+     "washing machine",
+     "máy giặt"
+    ],
+    [
+     "pocket money",
+     "tiền tiêu vặt"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thế hệ",
+   "options": [
+    "generation",
+    "pocket money",
+    "curfew"
+   ],
+   "answer": "generation"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nước máy",
+   "options": [
+    "running water",
+    "air conditioning",
+    "pocket money"
+   ],
+   "answer": "running water"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I didn't ___ to like fish.",
+   "options": [
+    "use",
+    "using",
+    "used"
+   ],
+   "answer": "use",
+   "show": "I didn't use to like fish."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ use to wear glasses.",
+   "options": [
+    "wasn't",
+    "hasn't",
+    "didn't"
+   ],
+   "answer": "didn't",
+   "show": "She didn't use to wear glasses."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What did you use to ___ on weekends?",
+   "options": [
+    "do",
+    "did",
+    "doing"
+   ],
+   "answer": "do",
+   "show": "What did you use to do on weekends?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ you use to play outside?",
+   "options": [
+    "Have",
+    "Were",
+    "Did"
+   ],
+   "answer": "Did",
+   "show": "Did you use to play outside?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Ngày xưa bạn giải trí bằng gì?",
+   "words": [
+    "fun",
+    "what",
+    "to",
+    "do",
+    "use",
+    "did",
+    "you",
+    "for"
+   ],
+   "answer": "what did you use to do for fun",
+   "show": "What did you use to do for fun?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Ngày xưa chúng tôi làm gì có tủ lạnh.",
+   "words": [
+    "fridge",
+    "to",
+    "didn't",
+    "a",
+    "have",
+    "use",
+    "we"
+   ],
+   "answer": "we didn't use to have a fridge",
+   "show": "We didn't use to have a fridge."
+  },
+  {
+   "type": "type",
+   "audio_id": "e164-p01",
+   "say": "We didn't use to have a fridge.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We didn't use to have a fridge."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e164-d01",
+     "who": "A",
+     "en": "Grandma, did you use to have a washing machine?",
+     "vi": "Bà ơi, ngày xưa bà có máy giặt không?"
+    },
+    {
+     "id": "e164-d02",
+     "who": "B",
+     "en": "Of course not. I washed everything in the river.",
+     "vi": "Làm gì có. Bà giặt hết ngoài sông."
+    },
+    {
+     "id": "e164-d03",
+     "who": "A",
+     "en": "Did you use to watch TV?",
+     "vi": "Thế bà có xem ti vi không?"
+    },
+    {
+     "id": "e164-d04",
+     "who": "B",
+     "en": "We didn't use to have one. We listened to the radio.",
+     "vi": "Hồi đó không có. Bà nghe đài."
+    },
+    {
+     "id": "e164-d05",
+     "who": "A",
+     "en": "Weren't you bored?",
+     "vi": "Bà không chán ạ?"
+    },
+    {
+     "id": "e164-d06",
+     "who": "B",
+     "en": "I didn't use to have time to be bored!",
+     "vi": "Làm gì có thời gian mà chán!"
+    }
+   ],
+   "cast": "MF",
+   "questions": [
+    {
+     "q": "Where did Grandma wash clothes?",
+     "options": [
+      "In the river",
+      "In a machine",
+      "At a neighbor's house"
+     ],
+     "answer": "In the river"
+    },
+    {
+     "q": "What did the family listen to?",
+     "options": [
+      "Cassettes",
+      "The TV",
+      "The radio"
+     ],
+     "answer": "The radio"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r164",
+   "text": "My parents didn't use to talk about money in front of us. We didn't use to eat meat every day either, but I never felt poor. My own children have everything: a fridge full of food, air conditioning and tablets. Still, they say they're bored. I don't understand it. Last month I tried something. I put all the screens in a box for one Sunday. For the first hour, the kids lay on the floor and looked at the ceiling. In the second hour, they started to fight. In the third hour, it was suddenly quiet, so I went to check. They were building a house from old boxes, with a kitchen and a cat inside. In the evening they asked, \"Can we be bored again next Sunday?\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What didn't the parents talk about in front of the children?",
+     "options": [
+      "Food",
+      "School",
+      "Money"
+     ],
+     "answer": "Money"
+    },
+    {
+     "q": "What do the writer's children say?",
+     "options": [
+      "They are hungry",
+      "They are poor",
+      "They are bored"
+     ],
+     "answer": "They are bored"
+    },
+    {
+     "q": "What did the children do in the third hour?",
+     "options": [
+      "Watched TV",
+      "Built a house from boxes",
+      "Went to sleep"
+     ],
+     "answer": "Built a house from boxes"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Ngày xưa chúng tôi không có điện thoại.",
+    "answers": [
+     "We did not use to have phones.",
+     "We did not use to have a phone.",
+     "We did not have phones back then.",
+     "We did not have a phone back then."
+    ]
+   },
+   {
+    "vi": "Hồi nhỏ bạn hay chơi gì?",
+    "answers": [
+     "What did you use to play?",
+     "What did you use to play when you were a child?"
+    ]
+   },
+   {
+    "audio_id": "e164-d01",
+    "answers": [
+     "Grandma, did you use to have a washing machine?"
+    ]
+   },
+   {
+    "audio_id": "e164-d03",
+    "answers": [
+     "Did you use to watch TV?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Thời ông bà bạn không có những gì? Họ làm thế nào? Dùng \"didn't use to\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phỏng vấn về thời trước",
+  "role": "một người trẻ đang làm bài tập về thế hệ ông bà"
+ },
+ "pron": {
+  "title": "Âm t vỗ kiểu Mỹ",
+  "explain": "t đứng giữa hai nguyên âm và không nhấn đọc lướt gần như âm đ: water, city, better. Người Mỹ nói vậy rất thường xuyên.",
+  "words": [
+   {
+    "id": "w28-01",
+    "en": "water",
+    "ipa": "ˈwɔːtər"
+   },
+   {
+    "id": "w28-02",
+    "en": "city",
+    "ipa": "ˈsɪti"
+   },
+   {
+    "id": "w28-03",
+    "en": "better",
+    "ipa": "ˈbɛtər"
+   },
+   {
+    "id": "w28-04",
+    "en": "a lot of",
+    "ipa": "ə lɑːt ʌv"
+   }
+  ]
+ }
 }

@@ -1,258 +1,470 @@
 {
-  "day": 104,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Quyết định, dự đoán (will)",
-  "hero": "🔮",
-  "goal": "Cuối ngày bạn có thể: quyết định tại chỗ và dự đoán.",
-  "vocab": [
-    {
-      "id": "d104-v01",
-      "en": "will",
-      "vi": "sẽ",
-      "emoji": "🔮"
-    },
-    {
-      "id": "d104-v02",
-      "en": "probably",
-      "vi": "có lẽ",
-      "emoji": "🤔"
-    },
-    {
-      "id": "d104-v03",
-      "en": "maybe",
-      "vi": "có thể",
-      "emoji": "🤷"
-    },
-    {
-      "id": "d104-v04",
-      "en": "I think",
-      "vi": "tôi nghĩ",
-      "emoji": "💭"
-    },
-    {
-      "id": "d104-v05",
-      "en": "I promise",
-      "vi": "tôi hứa",
-      "emoji": "🤞"
-    },
-    {
-      "id": "d104-v06",
-      "en": "offer",
-      "vi": "đề nghị giúp",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d104-v07",
-      "en": "rain",
-      "vi": "mưa",
-      "emoji": "🌧️"
-    },
-    {
-      "id": "d104-v08",
-      "en": "win",
-      "vi": "thắng",
-      "emoji": "🏆"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d104-p01",
-      "en": "I'll help you with that.",
-      "vi": "Tôi sẽ giúp bạn việc đó.",
-      "reply_en": "Thank you."
-    },
-    {
-      "id": "d104-p02",
-      "en": "I think it will rain tomorrow.",
-      "vi": "Tôi nghĩ ngày mai trời sẽ mưa.",
-      "reply_en": "Maybe."
-    },
-    {
-      "id": "d104-p03",
-      "en": "I won't be late.",
-      "vi": "Tôi sẽ không đến trễ.",
-      "reply_en": "I promise?"
-    },
-    {
-      "id": "d104-p04",
-      "en": "Will you come to the party?",
-      "vi": "Bạn sẽ đến buổi tiệc chứ?",
-      "reply_en": "Yes, I will."
-    }
-  ],
-  "grammar_tip": {
-    "title": "will và going to",
-    "explain_vi": "will: quyết định ngay lúc nói, lời hứa, dự đoán (I think it will rain). going to: kế hoạch đã có sẵn. Phủ định will: won't.",
-    "examples": [
-      "I'll open the window.",
-      "I'm going to buy a car."
-    ]
+ "day": 104,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Bắt buộc và cấm: must, mustn't",
+ "hero": "🚫",
+ "goal": "Hiểu biển báo và nói điều bắt buộc, điều cấm.",
+ "vocab": [
+  {
+   "id": "e104-v01",
+   "en": "must",
+   "vi": "bắt buộc phải",
+   "emoji": "❗",
+   "ipa": "mʌst"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d104-v01",
-      "options": [
-        "win",
-        "I think",
-        "will"
-      ],
-      "answer": "will"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d104-v08",
-      "options": [
-        "will",
-        "win",
-        "probably"
-      ],
-      "answer": "win"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d104-v02",
-      "options": [
-        "rain",
-        "win",
-        "probably"
-      ],
-      "answer": "probably"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d104-v07",
-      "options": [
-        "I think",
-        "rain",
-        "I promise"
-      ],
-      "answer": "rain"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "offer",
-          "đề nghị giúp"
-        ],
-        [
-          "probably",
-          "có lẽ"
-        ],
-        [
-          "I promise",
-          "tôi hứa"
-        ],
-        [
-          "rain",
-          "mưa"
-        ],
-        [
-          "win",
-          "thắng"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "có lẽ",
-      "options": [
-        "will",
-        "I promise",
-        "probably"
-      ],
-      "answer": "probably"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "sẽ",
-      "options": [
-        "will",
-        "I think",
-        "probably"
-      ],
-      "answer": "will"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi sẽ giúp bạn việc đó.",
-      "words": [
-        "I'll",
-        "that.",
-        "you",
-        "help",
-        "with"
-      ],
-      "answer": "I'll help you with that."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi nghĩ ngày mai trời sẽ mưa.",
-      "words": [
-        "rain",
-        "I",
-        "will",
-        "it",
-        "think",
-        "tomorrow."
-      ],
-      "answer": "I think it will rain tomorrow."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi sẽ không đến trễ.",
-      "words": [
-        "be",
-        "late.",
-        "I",
-        "won't"
-      ],
-      "answer": "I won't be late."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn sẽ đến buổi tiệc chứ?",
-      "words": [
-        "party?",
-        "to",
-        "the",
-        "come",
-        "Will",
-        "you"
-      ],
-      "answer": "Will you come to the party?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'll help ____ with that.",
-      "options": [
-        "you",
-        "win",
-        "will"
-      ],
-      "answer": "you"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I think it will ____ tomorrow.",
-      "options": [
-        "win",
-        "offer",
-        "rain"
-      ],
-      "answer": "rain"
-    }
-  ],
-  "review_from": [
-    101,
-    103
-  ],
-  "speaking": {
-    "scenario_vi": "Quyết định tại chỗ và dự đoán",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 104/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Quyết định tại chỗ và dự đoán\nTÌNH HUỐNG: Quyết định tại chỗ và dự đoán. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'll help you with that.; I think it will rain tomorrow.; I won't be late.; Will you come to the party?; will; probably; maybe; I think\nCỤM CŨ CẦN GÀI LẠI: I'm going to visit my parents next week.; What are you going to do this weekend?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e104-v02",
+   "en": "mustn't",
+   "vi": "không được",
+   "emoji": "🙅",
+   "ipa": "ˈmʌsənt"
+  },
+  {
+   "id": "e104-v03",
+   "en": "sign",
+   "vi": "biển báo",
+   "emoji": "🚸",
+   "ipa": "saɪn"
+  },
+  {
+   "id": "e104-v04",
+   "en": "no smoking",
+   "vi": "cấm hút thuốc",
+   "emoji": "🚭",
+   "ipa": "noʊ ˈsmoʊkɪŋ"
+  },
+  {
+   "id": "e104-v05",
+   "en": "no parking",
+   "vi": "cấm đỗ xe",
+   "emoji": "🅿️",
+   "ipa": "noʊ ˈpɑːrkɪŋ"
+  },
+  {
+   "id": "e104-v06",
+   "en": "no entry",
+   "vi": "cấm vào",
+   "emoji": "⛔",
+   "ipa": "noʊ ˈɛntri"
+  },
+  {
+   "id": "e104-v07",
+   "en": "helmet",
+   "vi": "mũ bảo hiểm",
+   "emoji": "⛑️",
+   "ipa": "ˈhɛlmɪt"
+  },
+  {
+   "id": "e104-v08",
+   "en": "quiet please",
+   "vi": "xin giữ yên lặng",
+   "emoji": "🤫",
+   "ipa": "kwaɪət pliːz"
+  },
+  {
+   "id": "e104-v09",
+   "en": "fine",
+   "vi": "tiền phạt",
+   "emoji": "💸",
+   "ipa": "faɪn"
+  },
+  {
+   "id": "e104-v10",
+   "en": "allowed",
+   "vi": "được phép",
+   "emoji": "✅",
+   "ipa": "əˈlaʊd"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e104-p01",
+   "en": "You must wear a helmet.",
+   "vi": "Bạn phải đội mũ bảo hiểm.",
+   "reply_en": "Even for a short ride?"
+  },
+  {
+   "id": "e104-p02",
+   "en": "You mustn't park here.",
+   "vi": "Bạn không được đỗ xe ở đây.",
+   "reply_en": "Oh, I didn't see the sign."
+  },
+  {
+   "id": "e104-p03",
+   "en": "Are we allowed to take photos?",
+   "vi": "Chúng tôi được chụp ảnh không?",
+   "reply_en": "Yes, but without flash."
+  },
+  {
+   "id": "e104-p04",
+   "en": "We must be quiet. The baby is asleep.",
+   "vi": "Phải giữ yên lặng. Em bé đang ngủ.",
+   "reply_en": "Sorry!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "must, mustn't, don't have to",
+  "explain_vi": "must: bắt buộc. mustn't: cấm; khi nói chuyện người Mỹ hay dùng can't thay cho mustn't. don't have to: không cần, làm cũng được. be allowed to + động từ: được phép.",
+  "examples": [
+   "You mustn't smoke here.",
+   "You can't park here.",
+   "You don't have to come."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e104-v05",
+   "say": "no parking",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tiền phạt",
+    "cấm đỗ xe",
+    "biển báo"
+   ],
+   "answer": "cấm đỗ xe",
+   "show": "no parking: cấm đỗ xe"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e104-v10",
+   "say": "allowed",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cấm vào",
+    "được phép",
+    "bắt buộc phải"
+   ],
+   "answer": "được phép",
+   "show": "allowed: được phép"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e104-v06",
+   "say": "no entry",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "no parking",
+    "no smoking",
+    "no entry"
+   ],
+   "answer": "no entry",
+   "show": "no entry: cấm vào"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e104-v01",
+   "say": "must",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "must",
+    "helmet",
+    "sign"
+   ],
+   "answer": "must",
+   "show": "must: bắt buộc phải"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "mustn't",
+     "không được"
+    ],
+    [
+     "helmet",
+     "mũ bảo hiểm"
+    ],
+    [
+     "no parking",
+     "cấm đỗ xe"
+    ],
+    [
+     "quiet please",
+     "xin giữ yên lặng"
+    ],
+    [
+     "allowed",
+     "được phép"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "biển báo",
+   "options": [
+    "mustn't",
+    "no parking",
+    "sign"
+   ],
+   "answer": "sign"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "xin giữ yên lặng",
+   "options": [
+    "no parking",
+    "quiet please",
+    "no smoking"
+   ],
+   "answer": "quiet please"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's a free museum. You ___ pay.",
+   "options": [
+    "don't have to",
+    "mustn't",
+    "aren't allowed"
+   ],
+   "answer": "don't have to",
+   "show": "It's a free museum. You don't have to pay."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You ___ smoke in the hospital.",
+   "options": [
+    "aren't",
+    "don't have to",
+    "mustn't"
+   ],
+   "answer": "mustn't",
+   "show": "You mustn't smoke in the hospital."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Are we allowed ___ here?",
+   "options": [
+    "swimming",
+    "swim",
+    "to swim"
+   ],
+   "answer": "to swim",
+   "show": "Are we allowed to swim here?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Drivers ___ stop at a red light.",
+   "options": [
+    "must to",
+    "must",
+    "mustn't"
+   ],
+   "answer": "must",
+   "show": "Drivers must stop at a red light."
+  },
+  {
+   "type": "arrange",
+   "vi": "Phải giữ yên lặng. Em bé đang ngủ.",
+   "words": [
+    "quiet.",
+    "must",
+    "The",
+    "be",
+    "asleep",
+    "we",
+    "is",
+    "baby"
+   ],
+   "answer": "we must be quiet. The baby is asleep",
+   "show": "We must be quiet. The baby is asleep."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn không được đỗ xe ở đây.",
+   "words": [
+    "mustn't",
+    "here",
+    "park",
+    "you"
+   ],
+   "answer": "you mustn't park here",
+   "show": "You mustn't park here."
+  },
+  {
+   "type": "type",
+   "audio_id": "e104-p03",
+   "say": "Are we allowed to take photos?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Are we allowed to take photos?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e104-d01",
+     "who": "A",
+     "en": "Welcome to our building. There are a few rules.",
+     "vi": "Chào mừng bạn đến chung cư. Có vài quy định."
+    },
+    {
+     "id": "e104-d02",
+     "who": "B",
+     "en": "Sure. Can I park my motorbike here?",
+     "vi": "Vâng. Tôi để xe máy đây được không?"
+    },
+    {
+     "id": "e104-d03",
+     "who": "A",
+     "en": "No, you mustn't. Park it in the basement.",
+     "vi": "Không được. Phải để dưới hầm."
+    },
+    {
+     "id": "e104-d04",
+     "who": "B",
+     "en": "Is there a fee?",
+     "vi": "Có mất phí không?"
+    },
+    {
+     "id": "e104-d05",
+     "who": "A",
+     "en": "You don't have to pay. It's free.",
+     "vi": "Không phải trả. Miễn phí."
+    },
+    {
+     "id": "e104-d06",
+     "who": "B",
+     "en": "And can I keep a dog?",
+     "vi": "Tôi nuôi chó được không?"
+    },
+    {
+     "id": "e104-d07",
+     "who": "A",
+     "en": "Yes, but you must clean up after it.",
+     "vi": "Được, nhưng phải dọn sạch sau nó."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Where must the motorbike go?",
+     "options": [
+      "In front of the door",
+      "On the street",
+      "In the basement"
+     ],
+     "answer": "In the basement"
+    },
+    {
+     "q": "Is there a parking fee?",
+     "options": [
+      "Yes, daily",
+      "Yes, monthly",
+      "No, it's free"
+     ],
+     "answer": "No, it's free"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r104",
+   "text": "SWIMMING POOL RULES. You must take a shower before you swim. Children under ten must be with an adult. You mustn't run near the water. Food and glass bottles are not allowed. You don't have to bring a towel; we have free ones. If you have long hair, you must wear a swimming cap. You may take photos of your family, but you mustn't take photos of other people. The small pool is for children only. If you see a problem, you must tell the staff right away. The pool closes at 8 p.m., and everyone must leave the water ten minutes before that.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What must you do before swimming?",
+     "options": [
+      "Take a shower",
+      "Eat something",
+      "Buy a towel"
+     ],
+     "answer": "Take a shower"
+    },
+    {
+     "q": "What is not allowed?",
+     "options": [
+      "Adults",
+      "Swimming caps",
+      "Glass bottles"
+     ],
+     "answer": "Glass bottles"
+    },
+    {
+     "q": "When must people leave the water?",
+     "options": [
+      "At 8:10 p.m.",
+      "At 9 p.m.",
+      "At 7:50 p.m."
+     ],
+     "answer": "At 7:50 p.m."
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn không được đỗ xe ở đây.",
+    "answers": [
+     "You must not park here.",
+     "You cannot park here."
+    ]
+   },
+   {
+    "vi": "Bạn phải đội mũ bảo hiểm.",
+    "answers": [
+     "You must wear a helmet."
+    ]
+   },
+   {
+    "audio_id": "e104-d05",
+    "answers": [
+     "You don't have to pay. It's free."
+    ]
+   },
+   {
+    "audio_id": "e104-d07",
+    "answers": [
+     "Yes, but you must clean up after it."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết ba nội quy cho nhà bạn hoặc chỗ làm của bạn. Dùng \"must\" và \"mustn't\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Giải thích quy định cho người mới đến",
+  "role": "một người mới đến chung cư của tôi"
+ },
+ "pron": {
+  "title": "Âm /r/ kiểu Mỹ",
+  "explain": "right, around, car: lưỡi cong lên nhưng không chạm, môi hơi tròn. Không rung lưỡi như r tiếng Việt miền Nam.",
+  "words": [
+   {
+    "id": "w18-01",
+    "en": "right",
+    "ipa": "raɪt"
+   },
+   {
+    "id": "w18-02",
+    "en": "around",
+    "ipa": "əˈraʊnd"
+   },
+   {
+    "id": "w18-03",
+    "en": "car",
+    "ipa": "kɑːr"
+   },
+   {
+    "id": "w18-04",
+    "en": "very",
+    "ipa": "ˈvɛri"
+   },
+   {
+    "id": "w18-05",
+    "en": "three",
+    "ipa": "θriː"
+   },
+   {
+    "id": "w18-06",
+    "en": "morning",
+    "ipa": "ˈmɔːrnɪŋ"
+   }
+  ]
+ }
 }

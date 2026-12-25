@@ -1,0 +1,471 @@
+{
+ "day": 347,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Đọc bài dài",
+ "hero": "📚",
+ "goal": "Đọc theo mục đích và đoán nghĩa nhờ ngữ cảnh.",
+ "vocab": [
+  {
+   "id": "e347-v01",
+   "en": "scan",
+   "vi": "dò tìm một thông tin",
+   "emoji": "🔎",
+   "ipa": "skæn"
+  },
+  {
+   "id": "e347-v02",
+   "en": "context",
+   "vi": "ngữ cảnh",
+   "emoji": "🧩",
+   "ipa": "ˈkɑːntɛkst"
+  },
+  {
+   "id": "e347-v03",
+   "en": "infer",
+   "vi": "suy ra từ lời văn",
+   "emoji": "🧠",
+   "ipa": "ɪnˈfɜːr"
+  },
+  {
+   "id": "e347-v04",
+   "en": "passage",
+   "vi": "đoạn văn trích",
+   "emoji": "📃",
+   "ipa": "ˈpæsɪdʒ"
+  },
+  {
+   "id": "e347-v05",
+   "en": "topic sentence",
+   "vi": "câu chủ đề",
+   "emoji": "🔝",
+   "ipa": "ˈtɑːpɪk ˈsɛntəns"
+  },
+  {
+   "id": "e347-v06",
+   "en": "implication",
+   "vi": "điều ngụ ý",
+   "emoji": "🌫️",
+   "ipa": "ˌɪmplɪˈkeɪʃən"
+  },
+  {
+   "id": "e347-v07",
+   "en": "comprehension",
+   "vi": "khả năng hiểu bài",
+   "emoji": "💡",
+   "ipa": "ˌkɑːmpriˈhɛnʃən"
+  },
+  {
+   "id": "e347-v08",
+   "en": "bookmark",
+   "vi": "đánh dấu trang",
+   "emoji": "🔖",
+   "ipa": "ˈbʊkmɑːrk"
+  },
+  {
+   "id": "e347-v09",
+   "en": "cover to cover",
+   "vi": "từ trang đầu đến trang cuối",
+   "emoji": "📕",
+   "ipa": "ˈkʌvər tuː ˈkʌvər"
+  },
+  {
+   "id": "e347-v10",
+   "en": "page-turner",
+   "vi": "sách cuốn không dứt ra được",
+   "emoji": "🔥",
+   "ipa": "peɪdʒ ˈtɜːrnər"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e347-p01",
+   "en": "You can often guess a word from context.",
+   "vi": "Nhiều khi nhờ ngữ cảnh mà đoán ra nghĩa.",
+   "reply_en": "And if you can't?"
+  },
+  {
+   "id": "e347-p02",
+   "en": "Read the first sentence of each paragraph.",
+   "vi": "Đọc trước câu đầu mỗi đoạn.",
+   "reply_en": "What for?"
+  },
+  {
+   "id": "e347-p03",
+   "en": "I couldn't put it down.",
+   "vi": "Tôi đọc mà không dứt ra được.",
+   "reply_en": "What's it called?"
+  },
+  {
+   "id": "e347-p04",
+   "en": "What do you think the writer is implying?",
+   "vi": "Theo bạn tác giả đang ngụ ý gì?",
+   "reply_en": "Something unkind."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Đọc theo mục đích",
+  "explain_vi": "Tìm một con số thì scan. Nắm đại ý thì skim. Muốn hiểu sâu thì đọc chậm và hỏi: tác giả muốn mình nghĩ gì?",
+  "examples": [
+   "Scan the page for dates.",
+   "The writer seems to suggest that."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e347-v08",
+   "say": "bookmark",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "câu chủ đề",
+    "đánh dấu trang",
+    "ngữ cảnh"
+   ],
+   "answer": "đánh dấu trang",
+   "show": "bookmark: đánh dấu trang"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e347-v09",
+   "say": "cover to cover",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "điều ngụ ý",
+    "suy ra từ lời văn",
+    "từ trang đầu đến trang cuối"
+   ],
+   "answer": "từ trang đầu đến trang cuối",
+   "show": "cover to cover: từ trang đầu đến trang cuối"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e347-v04",
+   "say": "passage",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "passage",
+    "comprehension",
+    "topic sentence"
+   ],
+   "answer": "passage",
+   "show": "passage: đoạn văn trích"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e347-v07",
+   "say": "comprehension",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "cover to cover",
+    "comprehension",
+    "context"
+   ],
+   "answer": "comprehension",
+   "show": "comprehension: khả năng hiểu bài"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "implication",
+     "điều ngụ ý"
+    ],
+    [
+     "cover to cover",
+     "từ trang đầu đến trang cuối"
+    ],
+    [
+     "topic sentence",
+     "câu chủ đề"
+    ],
+    [
+     "infer",
+     "suy ra từ lời văn"
+    ],
+    [
+     "page-turner",
+     "sách cuốn không dứt ra được"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dò tìm một thông tin",
+   "options": [
+    "scan",
+    "infer",
+    "cover to cover"
+   ],
+   "answer": "scan"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sách cuốn không dứt ra được",
+   "options": [
+    "topic sentence",
+    "implication",
+    "page-turner"
+   ],
+   "answer": "page-turner"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I read the book from cover to ___.",
+   "options": [
+    "cover",
+    "back",
+    "end"
+   ],
+   "answer": "cover",
+   "show": "I read the book from cover to cover."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I couldn't put the book ___.",
+   "options": [
+    "off",
+    "out",
+    "down"
+   ],
+   "answer": "down",
+   "show": "I couldn't put the book down."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The writer seems ___ that he was unhappy.",
+   "options": [
+    "to suggest",
+    "suggesting",
+    "suggest"
+   ],
+   "answer": "to suggest",
+   "show": "The writer seems to suggest that he was unhappy."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Try to guess the meaning ___ the context.",
+   "options": [
+    "of",
+    "from",
+    "at"
+   ],
+   "answer": "from",
+   "show": "Try to guess the meaning from the context."
+  },
+  {
+   "type": "arrange",
+   "vi": "Theo bạn tác giả đang ngụ ý gì?",
+   "words": [
+    "you",
+    "think",
+    "is",
+    "the",
+    "what",
+    "do",
+    "writer",
+    "implying"
+   ],
+   "answer": "what do you think the writer is implying",
+   "show": "What do you think the writer is implying?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Đọc trước câu đầu mỗi đoạn.",
+   "words": [
+    "the",
+    "first",
+    "sentence",
+    "read",
+    "of",
+    "each",
+    "paragraph"
+   ],
+   "answer": "read the first sentence of each paragraph",
+   "show": "Read the first sentence of each paragraph."
+  },
+  {
+   "type": "type",
+   "audio_id": "e347-p03",
+   "say": "I couldn't put it down.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I couldn't put it down."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e347-d01",
+     "who": "A",
+     "en": "How do you manage to read English books?",
+     "vi": ""
+    },
+    {
+     "id": "e347-d02",
+     "who": "B",
+     "en": "Badly, at first. I looked up every word.",
+     "vi": ""
+    },
+    {
+     "id": "e347-d03",
+     "who": "A",
+     "en": "And?",
+     "vi": ""
+    },
+    {
+     "id": "e347-d04",
+     "who": "B",
+     "en": "I reached page three in a week and hated the author.",
+     "vi": ""
+    },
+    {
+     "id": "e347-d05",
+     "who": "A",
+     "en": "What do you do now?",
+     "vi": ""
+    },
+    {
+     "id": "e347-d06",
+     "who": "B",
+     "en": "I only look up a word if it keeps coming back.",
+     "vi": ""
+    },
+    {
+     "id": "e347-d07",
+     "who": "A",
+     "en": "And the rest?",
+     "vi": ""
+    },
+    {
+     "id": "e347-d08",
+     "who": "B",
+     "en": "I let them go. The story carries me.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What was the problem at first?",
+     "options": [
+      "Reading too fast",
+      "Choosing a short book",
+      "Looking up every word"
+     ],
+     "answer": "Looking up every word"
+    },
+    {
+     "q": "When does the speaker look up a word now?",
+     "options": [
+      "Every single time",
+      "When it keeps appearing",
+      "Never at all"
+     ],
+     "answer": "When it keeps appearing"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r347",
+   "text": "The first book that I finished in English was about a man who walked the length of a river. I was fifty. It took me from the start of the rains until after Tet. There were words for birds and kinds of mud that I did not know in any language, and I let them pass. By the middle, something odd happened. I was sitting on the step, and my husband asked me twice whether the rice was on. I did not hear him. I was not reading English. I was cold, on a river bank somewhere, with a blistered foot, wondering whether the ferryman would come. When I looked up, the rice had burned and it was dark. My husband was very patient about it. He asked what had happened to the man. I began to tell him in Vietnamese, and discovered that I had to search for the words.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How long did the book take?",
+     "options": [
+      "One week",
+      "From the rains until after Tet",
+      "Two years"
+     ],
+     "answer": "From the rains until after Tet"
+    },
+    {
+     "q": "What surprised the writer at the end?",
+     "options": [
+      "The man never walked",
+      "Having to search for Vietnamese words",
+      "The husband was angry"
+     ],
+     "answer": "Having to search for Vietnamese words"
+    },
+    {
+     "q": "What happened to the rice?",
+     "options": [
+      "The dog ate it",
+      "It burned",
+      "The husband cooked it"
+     ],
+     "answer": "It burned"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn có thể đoán nghĩa nhờ ngữ cảnh.",
+    "answers": [
+     "You can guess the meaning from context.",
+     "You can guess the meaning from the context.",
+     "You can work out the meaning from the context."
+    ]
+   },
+   {
+    "vi": "Tôi không dứt ra khỏi cuốn sách đó được.",
+    "answers": [
+     "I could not put that book down.",
+     "I could not stop reading that book.",
+     "I could not put the book down."
+    ]
+   },
+   {
+    "audio_id": "e347-d02",
+    "answers": [
+     "Badly, at first. I looked up every word."
+    ]
+   },
+   {
+    "audio_id": "e347-d07",
+    "answers": [
+     "And the rest?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết cách đọc một cuốn sách tiếng Anh mà không bỏ cuộc.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chỉ cách đọc sách tiếng Anh mà không bỏ cuộc",
+  "role": "một người muốn đọc nhưng hay nản"
+ },
+ "pron": {
+  "title": "Ngữ điệu khi trình bày",
+  "explain": "Xuống giọng dứt khoát khi hết ý, giữ giọng hơi cao khi còn nói tiếp. Đều đều một giọng khiến người nghe lơ đãng dù câu cú đúng hết.",
+  "words": [
+   {
+    "id": "w58-01",
+    "en": "first, the price",
+    "ipa": "fɜːrst ðə praɪs"
+   },
+   {
+    "id": "w58-02",
+    "en": "second, the time",
+    "ipa": "ˈsɛkənd ðə taɪm"
+   },
+   {
+    "id": "w58-03",
+    "en": "thank you for listening",
+    "ipa": "θæŋk juː fɔːr ˈlɪsənɪŋ"
+   },
+   {
+    "id": "w58-04",
+    "en": "are there any questions",
+    "ipa": "ɑːr ðɛr ˈɛni ˈkwɛstʃənz"
+   }
+  ]
+ }
+}

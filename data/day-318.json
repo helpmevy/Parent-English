@@ -1,0 +1,596 @@
+{
+ "day": 318,
+ "month": 11,
+ "type": "review",
+ "level": "B1+",
+ "title": "Ôn tuần 3: Phỏng vấn xin việc",
+ "hero": "🥇",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: chất liệu và hoa văn.",
+ "vocab": [
+  {
+   "id": "e318-v01",
+   "en": "gold",
+   "vi": "vàng",
+   "emoji": "🥇",
+   "ipa": "ɡoʊld"
+  },
+  {
+   "id": "e318-v02",
+   "en": "silver",
+   "vi": "bạc",
+   "emoji": "🥈",
+   "ipa": "ˈsɪlvər"
+  },
+  {
+   "id": "e318-v03",
+   "en": "diamond",
+   "vi": "kim cương",
+   "emoji": "💎",
+   "ipa": "ˈdaɪəmənd"
+  },
+  {
+   "id": "e318-v04",
+   "en": "steel",
+   "vi": "thép",
+   "emoji": "🔩",
+   "ipa": "stiːl"
+  },
+  {
+   "id": "e318-v05",
+   "en": "rubber",
+   "vi": "cao su",
+   "emoji": "🛞",
+   "ipa": "ˈrʌbər"
+  },
+  {
+   "id": "e318-v06",
+   "en": "stone",
+   "vi": "đá tảng",
+   "emoji": "🪨",
+   "ipa": "stoʊn"
+  },
+  {
+   "id": "e318-v07",
+   "en": "clay",
+   "vi": "đất sét",
+   "emoji": "🏺",
+   "ipa": "kleɪ"
+  },
+  {
+   "id": "e318-v08",
+   "en": "striped",
+   "vi": "kẻ sọc",
+   "emoji": "~pattern:stripes",
+   "ipa": "straɪpt"
+  },
+  {
+   "id": "e318-v09",
+   "en": "plaid",
+   "vi": "kẻ ca-rô",
+   "emoji": "~pattern:plaid",
+   "ipa": "plæd"
+  },
+  {
+   "id": "e318-v10",
+   "en": "polka-dot",
+   "vi": "chấm bi",
+   "emoji": "~pattern:dots",
+   "ipa": "ˈpoʊlkə dɑːt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e313-p01",
+   "en": "I'd say I'm organized and calm under pressure.",
+   "vi": "Tôi nghĩ mình nề nếp và bình tĩnh khi bị ép.",
+   "reply_en": "Can you give an example?"
+  },
+  {
+   "id": "e317-p04",
+   "en": "I am available for an interview at any time.",
+   "vi": "Tôi đến phỏng vấn lúc nào cũng được.",
+   "reply_en": "How about Tuesday?"
+  },
+  {
+   "id": "e316-p04",
+   "en": "When can I expect to hear back?",
+   "vi": "Chừng nào tôi nhận được hồi âm?",
+   "reply_en": "By next Friday."
+  },
+  {
+   "id": "e315-p04",
+   "en": "In five years, I hope to run my own team.",
+   "vi": "Năm năm nữa tôi mong được dẫn dắt một nhóm.",
+   "reply_en": "That's ambitious."
+  },
+  {
+   "id": "e314-p01",
+   "en": "I have eight years of experience in catering.",
+   "vi": "Tôi có tám năm kinh nghiệm nấu tiệc.",
+   "reply_en": "In what role?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Nói điểm yếu cho khéo • have done và did khi kể kinh nghiệm • Khung kể tình huống • Hỏi lịch sự và đúng lúc • Bố cục thư xin việc",
+  "examples": [
+   "I tend to rush, so I check twice.",
+   "I've worked in three kitchens.",
+   "As a result, we kept the customer.",
+   "I was wondering whether training is provided.",
+   "I would welcome the chance to discuss it."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e318-v03",
+   "say": "diamond",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🔩",
+    "🛞",
+    "~pattern:plaid",
+    "💎"
+   ],
+   "answer": "💎",
+   "show": "diamond: kim cương"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e318-v06",
+   "say": "stone",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~pattern:dots",
+    "🪨",
+    "🏺",
+    "~pattern:stripes"
+   ],
+   "answer": "🪨",
+   "show": "stone: đá tảng"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e318-v05",
+   "say": "rubber",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🛞",
+    "💎",
+    "~pattern:stripes",
+    "🥇"
+   ],
+   "answer": "🛞",
+   "show": "rubber: cao su"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "kẻ sọc",
+   "options": [
+    "striped",
+    "clay",
+    "steel"
+   ],
+   "answer": "striped"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "steel",
+     "thép"
+    ],
+    [
+     "diamond",
+     "kim cương"
+    ],
+    [
+     "rubber",
+     "cao su"
+    ],
+    [
+     "gold",
+     "vàng"
+    ],
+    [
+     "polka-dot",
+     "chấm bi"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e317-v10",
+   "say": "regards",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lời chào cuối thư",
+    "bề dày thành tích",
+    "kết cục"
+   ],
+   "answer": "lời chào cuối thư",
+   "show": "regards: lời chào cuối thư"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e314-v08",
+   "say": "track record",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "quãng nghỉ việc",
+    "bề dày thành tích",
+    "sự tự hiểu mình"
+   ],
+   "answer": "bề dày thành tích",
+   "show": "track record: bề dày thành tích"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e316-v05",
+   "say": "paid vacation",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "track record",
+    "conflict",
+    "paid vacation"
+   ],
+   "answer": "paid vacation",
+   "show": "paid vacation: ngày nghỉ có lương"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "training provided",
+     "có đào tạo sẵn"
+    ],
+    [
+     "track record",
+     "bề dày thành tích"
+    ],
+    [
+     "paid vacation",
+     "ngày nghỉ có lương"
+    ],
+    [
+     "self-motivated",
+     "tự giác làm"
+    ],
+    [
+     "outcome",
+     "kết cục"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thư giới thiệu",
+   "options": [
+    "track record",
+    "conflict",
+    "reference letter"
+   ],
+   "answer": "reference letter"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "kết cục",
+   "options": [
+    "outcome",
+    "resolve",
+    "conflict"
+   ],
+   "answer": "outcome"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I find it difficult ___ say no.",
+   "options": [
+    "for",
+    "to",
+    "of"
+   ],
+   "answer": "to",
+   "show": "I find it difficult to say no."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would it be possible ___ the workshop?",
+   "options": [
+    "seeing",
+    "to see",
+    "see"
+   ],
+   "answer": "to see",
+   "show": "Would it be possible to see the workshop?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "In 2023 I ___ a new menu.",
+   "options": [
+    "have launched",
+    "launching",
+    "launched"
+   ],
+   "answer": "launched",
+   "show": "In 2023 I launched a new menu."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I learned a lot from ___ mistake.",
+   "options": [
+    "those",
+    "these",
+    "that"
+   ],
+   "answer": "that",
+   "show": "I learned a lot from that mistake."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Tell me about a time ___ you solved a problem.",
+   "options": [
+    "when",
+    "which",
+    "who"
+   ],
+   "answer": "when",
+   "show": "Tell me about a time when you solved a problem."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi nghĩ mình nề nếp và bình tĩnh khi bị ép.",
+   "words": [
+    "under",
+    "pressure",
+    "calm",
+    "I'd",
+    "say",
+    "I'm",
+    "and",
+    "organized"
+   ],
+   "answer": "I'd say I'm organized and calm under pressure",
+   "show": "I'd say I'm organized and calm under pressure."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi có tám năm kinh nghiệm nấu tiệc.",
+   "words": [
+    "in",
+    "eight",
+    "experience",
+    "I",
+    "years",
+    "have",
+    "of",
+    "catering"
+   ],
+   "answer": "I have eight years of experience in catering",
+   "show": "I have eight years of experience in catering."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chừng nào tôi nhận được hồi âm?",
+   "words": [
+    "to",
+    "When",
+    "I",
+    "hear",
+    "expect",
+    "can",
+    "back"
+   ],
+   "answer": "When can I expect to hear back",
+   "show": "When can I expect to hear back?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e316-p04",
+   "say": "When can I expect to hear back?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "When can I expect to hear back?"
+  }
+ ],
+ "review_from": [
+  313,
+  314,
+  315,
+  316,
+  317
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e315-d01",
+     "who": "A",
+     "en": "Why is there a two-year gap in your work history?",
+     "vi": ""
+    },
+    {
+     "id": "e315-d02",
+     "who": "B",
+     "en": "I was looking after my mother, who had had a stroke.",
+     "vi": ""
+    },
+    {
+     "id": "e315-d03",
+     "who": "A",
+     "en": "I'm sorry. What did you do during that time, apart from caring for her?",
+     "vi": ""
+    },
+    {
+     "id": "e315-d04",
+     "who": "B",
+     "en": "I managed her medicines, her money and three brothers with opinions.",
+     "vi": ""
+    },
+    {
+     "id": "e315-d05",
+     "who": "A",
+     "en": "Tell me about a conflict you solved.",
+     "vi": ""
+    },
+    {
+     "id": "e315-d06",
+     "who": "B",
+     "en": "My brothers wanted to send her away. I made a weekly schedule.",
+     "vi": ""
+    },
+    {
+     "id": "e315-d07",
+     "who": "A",
+     "en": "Did it work?",
+     "vi": ""
+    },
+    {
+     "id": "e315-d08",
+     "who": "B",
+     "en": "She stayed at home. Two of them even show up.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What explains the gap?",
+     "options": [
+      "Traveling abroad",
+      "Studying at university",
+      "Caring for a sick mother"
+     ],
+     "answer": "Caring for a sick mother"
+    },
+    {
+     "q": "How was the family conflict solved?",
+     "options": [
+      "With a weekly schedule",
+      "By sending the mother away",
+      "By selling the house"
+     ],
+     "answer": "With a weekly schedule"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r318",
+   "text": "Mrs. Hanh was fifty-three when the shoe factory closed, and she had not had an interview since she was nineteen. Her son downloaded a program so that she could practice. Every night she sat at the kitchen table and told a polite artificial voice about her strengths. On the first night she cried. On the fifth she said that she had none. By the second week she had an answer about a broken machine in 2011 that lasted a little under two minutes. The real interview was for a job in a school kitchen. The head cook did not ask about strengths. She put down a sack of shallots and two knives. \"Talk while you work,\" she said. Mrs. Hanh talked about the broken machine while peeling, from beginning to end, without looking up. When she finished, the head cook had peeled nine and Mrs. Hanh twenty-six. \"When can you start?\" asked the cook.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How did Mrs. Hanh prepare?",
+     "options": [
+      "By practicing with a computer voice",
+      "With a paid teacher",
+      "By reading a book"
+     ],
+     "answer": "By practicing with a computer voice"
+    },
+    {
+     "q": "What did the head cook ask her to do?",
+     "options": [
+      "Write about herself",
+      "Cook a full meal",
+      "Talk while peeling shallots"
+     ],
+     "answer": "Talk while peeling shallots"
+    },
+    {
+     "q": "What impressed the head cook?",
+     "options": [
+      "She peeled far more while telling her story",
+      "She arrived early",
+      "She spoke without any mistakes"
+     ],
+     "answer": "She peeled far more while telling her story"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Thời gian thử việc là bao lâu?",
+    "answers": [
+     "How long is the probation period?",
+     "How long is the probation?"
+    ]
+   },
+   {
+    "vi": "Chúng tôi đã giải quyết được vấn đề.",
+    "answers": [
+     "We managed to solve the problem.",
+     "We were able to solve the problem.",
+     "We solved the problem."
+    ]
+   },
+   {
+    "vi": "Tôi làm việc ở đó từ năm 2020.",
+    "answers": [
+     "I have worked there since 2020.",
+     "I have been working there since 2020."
+    ]
+   },
+   {
+    "vi": "Tôi học việc rất nhanh.",
+    "answers": [
+     "I am a quick learner.",
+     "I learn very quickly.",
+     "I learn new things quickly."
+    ]
+   },
+   {
+    "audio_id": "e315-d05",
+    "answers": [
+     "Tell me about a conflict you solved."
+    ]
+   },
+   {
+    "audio_id": "e315-d07",
+    "answers": [
+     "Did it work?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Điểm mạnh, điểm yếu, Kinh nghiệm và thành tích, Câu phỏng vấn hóc búa, Đến lượt mình hỏi, Thư xin việc",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Chất liệu và hoa văn",
+ "pron": {
+  "title": "Nối âm với you",
+  "explain": "Khi nói nhanh, did you thành /ˈdɪdʒə/, would you thành /ˈwʊdʒə/. Nghe quen để không bị hụt; lúc nói thì nối nhẹ là đủ.",
+  "words": [
+   {
+    "id": "w53-01",
+    "en": "did you",
+    "ipa": "dɪd juː"
+   },
+   {
+    "id": "w53-02",
+    "en": "would you",
+    "ipa": "wʊd juː"
+   },
+   {
+    "id": "w53-03",
+    "en": "could you",
+    "ipa": "kʊd juː"
+   },
+   {
+    "id": "w53-04",
+    "en": "don't you",
+    "ipa": "doʊnt juː"
+   },
+   {
+    "id": "w53-05",
+    "en": "can't you",
+    "ipa": "kænt juː"
+   },
+   {
+    "id": "w53-06",
+    "en": "what did you do",
+    "ipa": "wʌt dɪd juː duː"
+   }
+  ]
+ }
+}

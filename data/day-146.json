@@ -1,266 +1,467 @@
 {
-  "day": 146,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Môi trường, thành phố",
-  "hero": "🌳",
-  "goal": "Cuối ngày bạn có thể: nói về môi trường và đời sống thành phố.",
-  "vocab": [
-    {
-      "id": "d146-v01",
-      "en": "environment",
-      "vi": "môi trường",
-      "emoji": "🌳"
-    },
-    {
-      "id": "d146-v02",
-      "en": "pollution",
-      "vi": "ô nhiễm",
-      "emoji": "🌳"
-    },
-    {
-      "id": "d146-v03",
-      "en": "recycle",
-      "vi": "tái chế",
-      "emoji": "🌳"
-    },
-    {
-      "id": "d146-v04",
-      "en": "plastic",
-      "vi": "nhựa",
-      "emoji": "🌳"
-    },
-    {
-      "id": "d146-v05",
-      "en": "traffic jam",
-      "vi": "kẹt xe",
-      "emoji": "🌳"
-    },
-    {
-      "id": "d146-v06",
-      "en": "public transport",
-      "vi": "giao thông công cộng",
-      "emoji": "🌳"
-    },
-    {
-      "id": "d146-v07",
-      "en": "green space",
-      "vi": "không gian xanh",
-      "emoji": "🌳"
-    },
-    {
-      "id": "d146-v08",
-      "en": "save energy",
-      "vi": "tiết kiệm năng lượng",
-      "emoji": "🌳"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d146-p01",
-      "en": "Air pollution is a big problem in the city.",
-      "vi": "Ô nhiễm không khí là vấn đề lớn ở thành phố.",
-      "reply_en": "I agree."
-    },
-    {
-      "id": "d146-p02",
-      "en": "We should recycle more plastic.",
-      "vi": "Chúng ta nên tái chế nhiều nhựa hơn.",
-      "reply_en": "Yes, we should."
-    },
-    {
-      "id": "d146-p03",
-      "en": "There are too many cars on the road.",
-      "vi": "Có quá nhiều xe trên đường.",
-      "reply_en": "That causes traffic jams."
-    },
-    {
-      "id": "d146-p04",
-      "en": "I try to save energy at home.",
-      "vi": "Tôi cố tiết kiệm năng lượng ở nhà.",
-      "reply_en": "Good habit."
-    }
-  ],
-  "grammar_tip": {
-    "title": "too many / too much",
-    "explain_vi": "too many + danh từ đếm được (too many cars). too much + danh từ không đếm được (too much noise). Cả hai đều chỉ mức quá nhiều.",
-    "examples": [
-      "too much traffic",
-      "too many people"
-    ]
+ "day": 146,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Sống lành mạnh",
+ "hero": "🥗",
+ "goal": "Nói thói quen tốt đã bắt đầu và nên bỏ.",
+ "vocab": [
+  {
+   "id": "e146-v01",
+   "en": "lifestyle",
+   "vi": "lối sống",
+   "emoji": "🌿",
+   "ipa": "ˈlaɪfstaɪl"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d146-v03",
-      "options": [
-        "green space",
-        "recycle",
-        "public transport"
-      ],
-      "answer": "recycle"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d146-v05",
-      "options": [
-        "traffic jam",
-        "public transport",
-        "green space"
-      ],
-      "answer": "traffic jam"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d146-v08",
-      "options": [
-        "recycle",
-        "save energy",
-        "traffic jam"
-      ],
-      "answer": "save energy"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d146-v01",
-      "options": [
-        "public transport",
-        "environment",
-        "green space"
-      ],
-      "answer": "environment"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "traffic jam",
-          "kẹt xe"
-        ],
-        [
-          "pollution",
-          "ô nhiễm"
-        ],
-        [
-          "green space",
-          "không gian xanh"
-        ],
-        [
-          "plastic",
-          "nhựa"
-        ],
-        [
-          "environment",
-          "môi trường"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "kẹt xe",
-      "options": [
-        "traffic jam",
-        "public transport",
-        "environment"
-      ],
-      "answer": "traffic jam"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "giao thông công cộng",
-      "options": [
-        "public transport",
-        "plastic",
-        "pollution"
-      ],
-      "answer": "public transport"
-    },
-    {
-      "type": "arrange",
-      "vi": "Ô nhiễm không khí là vấn đề lớn ở thành phố.",
-      "words": [
-        "is",
-        "problem",
-        "Air",
-        "city.",
-        "pollution",
-        "a",
-        "the",
-        "in",
-        "big"
-      ],
-      "answer": "Air pollution is a big problem in the city."
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúng ta nên tái chế nhiều nhựa hơn.",
-      "words": [
-        "should",
-        "more",
-        "plastic.",
-        "recycle",
-        "We"
-      ],
-      "answer": "We should recycle more plastic."
-    },
-    {
-      "type": "arrange",
-      "vi": "Có quá nhiều xe trên đường.",
-      "words": [
-        "road.",
-        "are",
-        "too",
-        "on",
-        "cars",
-        "the",
-        "many",
-        "There"
-      ],
-      "answer": "There are too many cars on the road."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi cố tiết kiệm năng lượng ở nhà.",
-      "words": [
-        "I",
-        "save",
-        "at",
-        "try",
-        "home.",
-        "to",
-        "energy"
-      ],
-      "answer": "I try to save energy at home."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Air ____ is a big problem in the city.",
-      "options": [
-        "pollution",
-        "environment",
-        "recycle"
-      ],
-      "answer": "pollution"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "We should ____ more plastic.",
-      "options": [
-        "plastic",
-        "pollution",
-        "recycle"
-      ],
-      "answer": "recycle"
-    }
-  ],
-  "review_from": [
-    143,
-    145
-  ],
-  "speaking": {
-    "scenario_vi": "Nói về môi trường và đời sống thành phố",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 146/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nói về môi trường và đời sống thành phố\nTÌNH HUỐNG: Nói về môi trường và đời sống thành phố. Bạn đóng vai một người bạn quan tâm môi trường; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Air pollution is a big problem in the city.; We should recycle more plastic.; There are too many cars on the road.; I try to save energy at home.; environment; pollution; recycle; plastic\nCỤM CŨ CẦN GÀI LẠI: Did you hear the news?; I heard that prices are going up.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e146-v02",
+   "en": "diet",
+   "vi": "chế độ ăn uống",
+   "emoji": "🥗",
+   "ipa": "daɪət"
+  },
+  {
+   "id": "e146-v03",
+   "en": "work out",
+   "vi": "tập luyện thể hình",
+   "emoji": "🏋️",
+   "ipa": "wɜːrk aʊt"
+  },
+  {
+   "id": "e146-v04",
+   "en": "jog",
+   "vi": "chạy bộ",
+   "emoji": "🏃",
+   "ipa": "dʒɑːɡ"
+  },
+  {
+   "id": "e146-v05",
+   "en": "stretch",
+   "vi": "giãn cơ",
+   "emoji": "🤸",
+   "ipa": "strɛtʃ"
+  },
+  {
+   "id": "e146-v06",
+   "en": "junk food",
+   "vi": "đồ ăn vặt hại sức",
+   "emoji": "🍟",
+   "ipa": "dʒʌŋk fuːd"
+  },
+  {
+   "id": "e146-v07",
+   "en": "vitamin",
+   "vi": "vi-ta-min",
+   "emoji": "🍊",
+   "ipa": "ˈvaɪtəmɪn"
+  },
+  {
+   "id": "e146-v08",
+   "en": "lose weight",
+   "vi": "giảm cân",
+   "emoji": "⚖️",
+   "ipa": "luːz weɪt"
+  },
+  {
+   "id": "e146-v09",
+   "en": "cut down on",
+   "vi": "cắt giảm",
+   "emoji": "✂️",
+   "ipa": "kʌt daʊn ɔːn"
+  },
+  {
+   "id": "e146-v10",
+   "en": "give up smoking",
+   "vi": "cai thuốc lá",
+   "emoji": "🚭",
+   "ipa": "ɡɪv ʌp ˈsmoʊkɪŋ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e146-p01",
+   "en": "I've started jogging every morning.",
+   "vi": "Tôi đã bắt đầu chạy bộ mỗi sáng.",
+   "reply_en": "How do you feel?"
+  },
+  {
+   "id": "e146-p02",
+   "en": "I'm trying to cut down on sugar.",
+   "vi": "Tôi đang cố bớt ăn đường.",
+   "reply_en": "That's hard, isn't it?"
+  },
+  {
+   "id": "e146-p03",
+   "en": "You should get more exercise.",
+   "vi": "Bạn nên vận động nhiều hơn.",
+   "reply_en": "I know, but I'm always busy."
+  },
+  {
+   "id": "e146-p04",
+   "en": "He's given up smoking.",
+   "vi": "Anh ấy đã bỏ thuốc lá.",
+   "reply_en": "Good for him!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "cut down on, give up, start",
+  "explain_vi": "cut down on + danh từ: giảm bớt. give up + V-ing: bỏ hẳn. start + V-ing: bắt đầu làm.",
+  "examples": [
+   "give up smoking",
+   "cut down on salt"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e146-v08",
+   "say": "lose weight",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giảm cân",
+    "giãn cơ",
+    "cắt giảm"
+   ],
+   "answer": "giảm cân",
+   "show": "lose weight: giảm cân"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e146-v10",
+   "say": "give up smoking",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cai thuốc lá",
+    "lối sống",
+    "vi-ta-min"
+   ],
+   "answer": "cai thuốc lá",
+   "show": "give up smoking: cai thuốc lá"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e146-v02",
+   "say": "diet",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "vitamin",
+    "stretch",
+    "diet"
+   ],
+   "answer": "diet",
+   "show": "diet: chế độ ăn uống"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e146-v07",
+   "say": "vitamin",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "lifestyle",
+    "diet",
+    "vitamin"
+   ],
+   "answer": "vitamin",
+   "show": "vitamin: vi-ta-min"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "lose weight",
+     "giảm cân"
+    ],
+    [
+     "lifestyle",
+     "lối sống"
+    ],
+    [
+     "vitamin",
+     "vi-ta-min"
+    ],
+    [
+     "give up smoking",
+     "cai thuốc lá"
+    ],
+    [
+     "diet",
+     "chế độ ăn uống"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tập luyện thể hình",
+   "options": [
+    "lifestyle",
+    "give up smoking",
+    "work out"
+   ],
+   "answer": "work out"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chạy bộ",
+   "options": [
+    "lose weight",
+    "give up smoking",
+    "jog"
+   ],
+   "answer": "jog"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've given ___ drinking soda.",
+   "options": [
+    "off",
+    "out",
+    "up"
+   ],
+   "answer": "up",
+   "show": "I've given up drinking soda."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You should cut down ___ fried food.",
+   "options": [
+    "on",
+    "at",
+    "of"
+   ],
+   "answer": "on",
+   "show": "You should cut down on fried food."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She goes ___ three times a week.",
+   "options": [
+    "jog",
+    "jogging",
+    "to jog"
+   ],
+   "answer": "jogging",
+   "show": "She goes jogging three times a week."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Exercise is good ___ your heart.",
+   "options": [
+    "with",
+    "to",
+    "for"
+   ],
+   "answer": "for",
+   "show": "Exercise is good for your heart."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi đã bắt đầu chạy bộ mỗi sáng.",
+   "words": [
+    "started",
+    "morning",
+    "I've",
+    "every",
+    "jogging"
+   ],
+   "answer": "I've started jogging every morning",
+   "show": "I've started jogging every morning.",
+   "also": [
+    "every morning i've started jogging"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Anh ấy đã bỏ thuốc lá.",
+   "words": [
+    "he's",
+    "given",
+    "smoking",
+    "up"
+   ],
+   "answer": "he's given up smoking",
+   "show": "He's given up smoking."
+  },
+  {
+   "type": "type",
+   "audio_id": "e146-p04",
+   "say": "He's given up smoking.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "He's given up smoking."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e146-d01",
+     "who": "A",
+     "en": "I want to be healthier this year. Any advice?",
+     "vi": "Năm nay mình muốn khỏe hơn. Khuyên gì đi?"
+    },
+    {
+     "id": "e146-d02",
+     "who": "B",
+     "en": "Do you exercise at all?",
+     "vi": "Bạn có tập gì không?"
+    },
+    {
+     "id": "e146-d03",
+     "who": "A",
+     "en": "I walk to the fridge.",
+     "vi": "Đi bộ ra tủ lạnh."
+    },
+    {
+     "id": "e146-d04",
+     "who": "B",
+     "en": "Start with a twenty-minute walk outside.",
+     "vi": "Bắt đầu đi bộ ngoài trời hai mươi phút."
+    },
+    {
+     "id": "e146-d05",
+     "who": "A",
+     "en": "And food?",
+     "vi": "Còn ăn uống?"
+    },
+    {
+     "id": "e146-d06",
+     "who": "B",
+     "en": "Don't give up everything. Just cut down on sugar.",
+     "vi": "Đừng kiêng hết. Chỉ cần bớt đường."
+    },
+    {
+     "id": "e146-d07",
+     "who": "A",
+     "en": "I can do that. After this cake.",
+     "vi": "Được. Ăn nốt cái bánh này đã."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What should the first speaker do first?",
+     "options": [
+      "Join a gym",
+      "Stop eating rice",
+      "Walk for twenty minutes"
+     ],
+     "answer": "Walk for twenty minutes"
+    },
+    {
+     "q": "What should they cut down on?",
+     "options": [
+      "Sugar",
+      "Salt",
+      "Rice"
+     ],
+     "answer": "Sugar"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r146",
+   "text": "Last year my doctor told me to change my life. I gave up late-night television and started going to bed at ten. I cut down on salt. I also joined the women who exercise by the lake at five. I haven't lost much weight, but I have made eight new friends. At first, getting up so early was terrible. The first week, I put my alarm clock in the kitchen because I always turned it off in my sleep. Now I wake up before it rings. After exercise, we all have breakfast together and talk about our children. My doctor was surprised when he saw me in June. \"What medicine are you taking?\" he asked. \"Eight women and a lake,\" I said.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the writer give up?",
+     "options": [
+      "Coffee",
+      "Late-night television",
+      "Exercise"
+     ],
+     "answer": "Late-night television"
+    },
+    {
+     "q": "What has the writer gained?",
+     "options": [
+      "A lot of weight",
+      "New friends",
+      "A new job"
+     ],
+     "answer": "New friends"
+    },
+    {
+     "q": "Why was the alarm clock in the kitchen?",
+     "options": [
+      "It was broken",
+      "So the writer had to get out of bed",
+      "It was too loud"
+     ],
+     "answer": "So the writer had to get out of bed"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn nên ngủ đủ giấc.",
+    "answers": [
+     "You should get enough sleep.",
+     "You should sleep enough.",
+     "You need to get enough sleep."
+    ]
+   },
+   {
+    "vi": "Tôi đã bỏ hút thuốc.",
+    "answers": [
+     "I have given up smoking.",
+     "I have stopped smoking.",
+     "I have quit smoking."
+    ]
+   },
+   {
+    "audio_id": "e146-d07",
+    "answers": [
+     "I can do that. After this cake."
+    ]
+   },
+   {
+    "audio_id": "e146-d02",
+    "answers": [
+     "Do you exercise at all?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết kế hoạch sống khỏe của bạn: bỏ gì, giảm gì, bắt đầu gì.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Lập kế hoạch sống khỏe hơn",
+  "role": "một huấn luyện viên sức khỏe thân thiện"
+ },
+ "pron": {
+  "title": "Nhấn từ quan trọng trong câu",
+  "explain": "Danh từ, động từ, tính từ đọc to và dài hơn; a, the, to, of, and lướt nhanh và nhỏ.",
+  "words": [
+   {
+    "id": "w25-01",
+    "en": "call a doctor",
+    "ipa": "kɔːl ə ˈdɑːktər"
+   },
+   {
+    "id": "w25-02",
+    "en": "take a break",
+    "ipa": "teɪk ə breɪk"
+   },
+   {
+    "id": "w25-03",
+    "en": "a cup of tea",
+    "ipa": "ə kʌp ʌv tiː"
+   },
+   {
+    "id": "w25-04",
+    "en": "I need to rest",
+    "ipa": "aɪ niːd tuː rɛst"
+   },
+   {
+    "id": "w25-05",
+    "en": "go to the hospital",
+    "ipa": "ɡoʊ tuː ðə ˈhɑːspɪtəl"
+   }
+  ]
+ }
 }

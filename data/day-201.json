@@ -1,0 +1,483 @@
+{
+ "day": 201,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Cụm động từ khi gọi điện",
+ "hero": "📞",
+ "goal": "Xử lý cuộc gọi: sóng yếu, nhắn lại, hẹn gọi lại.",
+ "vocab": [
+  {
+   "id": "e201-v01",
+   "en": "put on speaker",
+   "vi": "bật loa ngoài",
+   "emoji": "🔊",
+   "ipa": "pʊt ɔːn ˈspiːkər"
+  },
+  {
+   "id": "e201-v02",
+   "en": "hang up on",
+   "vi": "cúp máy ngang",
+   "emoji": "📵",
+   "ipa": "hæŋ ʌp ɔːn"
+  },
+  {
+   "id": "e201-v03",
+   "en": "cut off",
+   "vi": "bị ngắt giữa chừng",
+   "emoji": "✂️",
+   "ipa": "kʌt ɔːf"
+  },
+  {
+   "id": "e201-v04",
+   "en": "get through",
+   "vi": "gọi thông",
+   "emoji": "📶",
+   "ipa": "ɡɛt θruː"
+  },
+  {
+   "id": "e201-v05",
+   "en": "speak up",
+   "vi": "nói lớn hơn",
+   "emoji": "📢",
+   "ipa": "spiːk ʌp"
+  },
+  {
+   "id": "e201-v06",
+   "en": "pass on a message",
+   "vi": "nhắn lại lời",
+   "emoji": "📨",
+   "ipa": "pæs ɔːn ə ˈmɛsɪdʒ"
+  },
+  {
+   "id": "e201-v07",
+   "en": "look into",
+   "vi": "tìm hiểu vụ việc",
+   "emoji": "🔍",
+   "ipa": "lʊk ˈɪntuː"
+  },
+  {
+   "id": "e201-v08",
+   "en": "get back to",
+   "vi": "phản hồi lại",
+   "emoji": "↩️",
+   "ipa": "ɡɛt bæk tuː"
+  },
+  {
+   "id": "e201-v09",
+   "en": "note down",
+   "vi": "ghi vào sổ",
+   "emoji": "📝",
+   "ipa": "noʊt daʊn"
+  },
+  {
+   "id": "e201-v10",
+   "en": "break up",
+   "vi": "sóng bị đứt quãng",
+   "emoji": "📡",
+   "ipa": "breɪk ʌp"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e201-p01",
+   "en": "Could you speak up? You're breaking up.",
+   "vi": "Bạn nói to lên được không? Sóng đang đứt quãng.",
+   "reply_en": "Is this better?"
+  },
+  {
+   "id": "e201-p02",
+   "en": "I couldn't get through this morning.",
+   "vi": "Sáng nay tôi gọi mãi không được.",
+   "reply_en": "Sorry, I was on another call."
+  },
+  {
+   "id": "e201-p03",
+   "en": "I'll look into it and get back to you.",
+   "vi": "Tôi sẽ tìm hiểu rồi phản hồi.",
+   "reply_en": "When, roughly?"
+  },
+  {
+   "id": "e201-p04",
+   "en": "We got cut off. I didn't hang up on you!",
+   "vi": "Máy bị ngắt, tôi không cúp ngang đâu!",
+   "reply_en": "Don't worry."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Cụm ba từ không tách",
+  "explain_vi": "get back to, hang up on, run out of luôn đi liền: get back to you, không nói get you back to.",
+  "examples": [
+   "I'll get back to her.",
+   "He hung up on me."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e201-v04",
+   "say": "get through",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phản hồi lại",
+    "nhắn lại lời",
+    "gọi thông"
+   ],
+   "answer": "gọi thông",
+   "show": "get through: gọi thông"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e201-v03",
+   "say": "cut off",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bị ngắt giữa chừng",
+    "nhắn lại lời",
+    "gọi thông"
+   ],
+   "answer": "bị ngắt giữa chừng",
+   "show": "cut off: bị ngắt giữa chừng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e201-v06",
+   "say": "pass on a message",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "pass on a message",
+    "speak up",
+    "hang up on"
+   ],
+   "answer": "pass on a message",
+   "show": "pass on a message: nhắn lại lời"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e201-v02",
+   "say": "hang up on",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "cut off",
+    "hang up on",
+    "break up"
+   ],
+   "answer": "hang up on",
+   "show": "hang up on: cúp máy ngang"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "speak up",
+     "nói lớn hơn"
+    ],
+    [
+     "pass on a message",
+     "nhắn lại lời"
+    ],
+    [
+     "put on speaker",
+     "bật loa ngoài"
+    ],
+    [
+     "look into",
+     "tìm hiểu vụ việc"
+    ],
+    [
+     "hang up on",
+     "cúp máy ngang"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sóng bị đứt quãng",
+   "options": [
+    "break up",
+    "get through",
+    "look into"
+   ],
+   "answer": "break up"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phản hồi lại",
+   "options": [
+    "note down",
+    "look into",
+    "get back to"
+   ],
+   "answer": "get back to"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Sorry, we got cut ___.",
+   "options": [
+    "off",
+    "out",
+    "down"
+   ],
+   "answer": "off",
+   "show": "Sorry, we got cut off."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'll get back ___ tomorrow.",
+   "options": [
+    "to you",
+    "you",
+    "for you"
+   ],
+   "answer": "to you",
+   "show": "I'll get back to you tomorrow."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can you pass ___ a message?",
+   "options": [
+    "on",
+    "up",
+    "out"
+   ],
+   "answer": "on",
+   "show": "Can you pass on a message?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please speak ___. I can't hear you.",
+   "options": [
+    "up",
+    "off",
+    "on"
+   ],
+   "answer": "up",
+   "show": "Please speak up. I can't hear you."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn nói to lên được không? Sóng đang đứt quãng.",
+   "words": [
+    "up?",
+    "breaking",
+    "Could",
+    "up",
+    "you",
+    "speak",
+    "You're"
+   ],
+   "answer": "Could you speak up? You're breaking up",
+   "show": "Could you speak up? You're breaking up."
+  },
+  {
+   "type": "arrange",
+   "vi": "Sáng nay tôi gọi mãi không được.",
+   "words": [
+    "get",
+    "this",
+    "I",
+    "couldn't",
+    "through",
+    "morning"
+   ],
+   "answer": "I couldn't get through this morning",
+   "show": "I couldn't get through this morning.",
+   "also": [
+    "this morning i couldn't get through"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e201-p01",
+   "say": "Could you speak up? You're breaking up.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Could you speak up? You're breaking up."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e201-d01",
+     "who": "A",
+     "en": "Good morning. Could I speak to Mr. Sato?",
+     "vi": ""
+    },
+    {
+     "id": "e201-d02",
+     "who": "B",
+     "en": "I'm afraid he's away from his desk. Can I take a message?",
+     "vi": ""
+    },
+    {
+     "id": "e201-d03",
+     "who": "A",
+     "en": "Yes, please. It's about the delivery.",
+     "vi": ""
+    },
+    {
+     "id": "e201-d04",
+     "who": "B",
+     "en": "Sorry, you're breaking up. Could you speak up?",
+     "vi": ""
+    },
+    {
+     "id": "e201-d05",
+     "who": "A",
+     "en": "The delivery! It's going to be late.",
+     "vi": ""
+    },
+    {
+     "id": "e201-d06",
+     "who": "B",
+     "en": "I've got that. And your number?",
+     "vi": ""
+    },
+    {
+     "id": "e201-d07",
+     "who": "A",
+     "en": "He has it. Could you ask him to call me back before five?",
+     "vi": ""
+    },
+    {
+     "id": "e201-d08",
+     "who": "B",
+     "en": "Of course. I'll pass it on as soon as he comes in.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why can't the caller speak to Mr. Sato?",
+     "options": [
+      "He is away from his desk",
+      "He has left the company",
+      "He refuses to talk"
+     ],
+     "answer": "He is away from his desk"
+    },
+    {
+     "q": "What is the message about?",
+     "options": [
+      "A payment",
+      "A job interview",
+      "A late delivery"
+     ],
+     "answer": "A late delivery"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r201",
+   "text": "My grandmother had one rule on the telephone: she never said goodbye. When she finished talking, she simply hung up. People thought the line was broken and called her back. She answered, said, \"I told you everything,\" and hung up again. She wasn't being rude. Calls used to be expensive, and she never got used to the idea that they are almost free now. Last year we taught her to use video calls. At first she put the phone against her ear, so for a month we mostly talked to her earring. Now she loves it. She shows us the soup, the cat, and the new bridge across the river. She still never says goodbye. When she has seen enough, she puts the phone face down on the table, and we can hear her singing in the dark.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the grandmother never say?",
+     "options": [
+      "Her name",
+      "Goodbye",
+      "Hello"
+     ],
+     "answer": "Goodbye"
+    },
+    {
+     "q": "Why did she hang up so quickly?",
+     "options": [
+      "She was angry",
+      "Her phone was broken",
+      "Calls used to be expensive"
+     ],
+     "answer": "Calls used to be expensive"
+    },
+    {
+     "q": "What did the family see during the first video calls?",
+     "options": [
+      "A bowl of soup",
+      "The new bridge",
+      "Her ear"
+     ],
+     "answer": "Her ear"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi sẽ gọi lại cho bạn.",
+    "answers": [
+     "I will call you back."
+    ]
+   },
+   {
+    "vi": "Bạn nói to hơn được không?",
+    "answers": [
+     "Could you speak up?",
+     "Can you speak up?",
+     "Could you speak louder?",
+     "Can you speak louder?",
+     "Could you speak a bit louder?",
+     "Could you speak a little louder?"
+    ]
+   },
+   {
+    "audio_id": "e201-d03",
+    "answers": [
+     "Yes, please. It's about the delivery."
+    ]
+   },
+   {
+    "audio_id": "e201-d01",
+    "answers": [
+     "Good morning. Could I speak to Mr. Sato?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Bạn gọi nhưng không ai bắt máy. Viết tin nhắn thay cho cuộc gọi.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Gọi điện khi người cần gặp đi vắng và sóng kém",
+  "role": "người nghe máy hộ"
+ },
+ "pron": {
+  "title": "Nối phụ âm cuối với nguyên âm",
+  "explain": "Từ trước hết bằng phụ âm, từ sau bắt đầu bằng nguyên âm thì đọc dính liền: turn it off nghe như tur-ni-toff, pick it up nghe như pi-ki-tup. Đọc rời từng từ nghe rất cứng.",
+  "words": [
+   {
+    "id": "w34-01",
+    "en": "turn it off",
+    "ipa": "tɜːrn ɪt ɔːf"
+   },
+   {
+    "id": "w34-02",
+    "en": "pick it up",
+    "ipa": "pɪk ɪt ʌp"
+   },
+   {
+    "id": "w34-03",
+    "en": "put it on",
+    "ipa": "pʊt ɪt ɔːn"
+   },
+   {
+    "id": "w34-04",
+    "en": "look it up",
+    "ipa": "lʊk ɪt ʌp"
+   },
+   {
+    "id": "w34-05",
+    "en": "think about it",
+    "ipa": "θɪŋk əˈbaʊt ɪt"
+   },
+   {
+    "id": "w34-06",
+    "en": "run out of it",
+    "ipa": "rʌn aʊt ʌv ɪt"
+   }
+  ]
+ }
+}

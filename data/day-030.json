@@ -1,298 +1,785 @@
 {
-  "day": 30,
-  "month": 1,
-  "type": "test",
-  "level": "A1",
-  "title": "Kiểm tra tháng 1",
-  "hero": "🏆",
-  "goal": "Hoàn thành bài kiểm tra nói 5-8 phút và biết mình đang ở đâu.",
-  "vocab": [
-    {
-      "id": "d025-v01",
-      "en": "money",
-      "vi": "tiền",
-      "pron_vi": "măn-ni",
-      "emoji": "💰"
-    },
-    {
-      "id": "d025-v02",
-      "en": "price",
-      "vi": "giá",
-      "pron_vi": "prai-x",
-      "emoji": "🏷️"
-    },
-    {
-      "id": "d026-v01",
-      "en": "rice",
-      "vi": "cơm, gạo",
-      "pron_vi": "rai-x",
-      "emoji": "🍚"
-    },
-    {
-      "id": "d026-v02",
-      "en": "bread",
-      "vi": "bánh mì",
-      "pron_vi": "bret",
-      "emoji": "🍞"
-    },
-    {
-      "id": "d027-v01",
-      "en": "menu",
-      "vi": "thực đơn",
-      "pron_vi": "men-iu",
-      "emoji": "📖"
-    },
-    {
-      "id": "d027-v02",
-      "en": "order",
-      "vi": "gọi món",
-      "pron_vi": "o-đơ",
-      "emoji": "📝"
-    },
-    {
-      "id": "d028-v01",
-      "en": "like",
-      "vi": "thích",
-      "pron_vi": "lai-k",
-      "emoji": "👍"
-    },
-    {
-      "id": "d028-v02",
-      "en": "love",
-      "vi": "yêu thích",
-      "pron_vi": "lắv",
-      "emoji": "😍"
-    },
-    {
-      "id": "d029-v01",
-      "en": "introduce",
-      "vi": "giới thiệu",
-      "pron_vi": "in-trờ-đius",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d029-v02",
-      "en": "myself",
-      "vi": "bản thân tôi",
-      "pron_vi": "mai-xelf",
-      "emoji": "🙋"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d003-p01",
-      "en": "Could you say that again, please?",
-      "vi": "Bạn nói lại được không?",
-      "reply_en": "Sure. Hello!"
-    },
-    {
-      "id": "d009-p01",
-      "en": "What do you do?",
-      "vi": "Bạn làm nghề gì?",
-      "reply_en": "I'm a driver."
-    },
-    {
-      "id": "d016-p04",
-      "en": "Where is my phone?",
-      "vi": "Điện thoại của tôi đâu?",
-      "reply_en": "It's behind the sofa."
-    },
-    {
-      "id": "d022-p04",
-      "en": "How often do you exercise?",
-      "vi": "Bạn tập thể dục thường xuyên không?",
-      "reply_en": "I exercise twice a week."
-    },
-    {
-      "id": "d027-p02",
-      "en": "I'd like a cup of coffee, please.",
-      "vi": "Cho tôi một tách cà phê.",
-      "reply_en": "Anything else?"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Chuẩn bị kiểm tra",
-    "explain_vi": "Hôm nay làm bài kiểm tra nói. Đừng lo sai, mục đích là biết mình cần ôn gì. Trả lời bằng câu ngắn, rõ.",
-    "examples": []
+ "day": 30,
+ "month": 1,
+ "type": "test",
+ "level": "A1",
+ "title": "Kiểm tra tháng 1",
+ "hero": "🎯",
+ "goal": "Kiểm tra từ, ngữ pháp, nghe, đọc, viết và nói của cả tháng.",
+ "vocab": [
+  {
+   "id": "d001-v02",
+   "en": "Hi",
+   "vi": "Chào (thân mật)",
+   "pron_vi": "hai",
+   "emoji": "🙋",
+   "ipa": "haɪ"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d025-v02",
-      "options": [
-        "price",
-        "money",
-        "order"
-      ],
-      "answer": "price"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d027-v02",
-      "options": [
-        "order",
-        "menu",
-        "introduce"
-      ],
-      "answer": "order"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d029-v02",
-      "options": [
-        "menu",
-        "price",
-        "myself"
-      ],
-      "answer": "myself"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d026-v02",
-      "options": [
-        "bread",
-        "myself",
-        "like"
-      ],
-      "answer": "bread"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "menu",
-          "thực đơn"
-        ],
-        [
-          "rice",
-          "cơm, gạo"
-        ],
-        [
-          "love",
-          "yêu thích"
-        ],
-        [
-          "bread",
-          "bánh mì"
-        ],
-        [
-          "myself",
-          "bản thân tôi"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "gọi món",
-      "options": [
-        "money",
-        "bread",
-        "order"
-      ],
-      "answer": "order"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "bản thân tôi",
-      "options": [
-        "myself",
-        "introduce",
-        "like"
-      ],
-      "answer": "myself"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn nói lại được không?",
-      "words": [
-        "that",
-        "again,",
-        "you",
-        "please?",
-        "say",
-        "Could"
-      ],
-      "answer": "Could you say that again, please?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn làm nghề gì?",
-      "words": [
-        "you",
-        "What",
-        "do",
-        "do?"
-      ],
-      "answer": "What do you do?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Điện thoại của tôi đâu?",
-      "words": [
-        "Where",
-        "phone?",
-        "my",
-        "is"
-      ],
-      "answer": "Where is my phone?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn tập thể dục thường xuyên không?",
-      "words": [
-        "How",
-        "exercise?",
-        "often",
-        "you",
-        "do"
-      ],
-      "answer": "How often do you exercise?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cho tôi một tách cà phê.",
-      "words": [
-        "a",
-        "please.",
-        "cup",
-        "coffee,",
-        "of",
-        "like",
-        "I'd"
-      ],
-      "answer": "I'd like a cup of coffee, please."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Could you say ____ again, please?",
-      "options": [
-        "bread",
-        "that",
-        "myself"
-      ],
-      "answer": "that"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What do ____ do?",
-      "options": [
-        "you",
-        "money",
-        "bread"
-      ],
-      "answer": "you"
-    }
-  ],
-  "review_from": [
-    25,
-    26,
-    27,
-    28,
-    29
-  ],
-  "speaking": {
-    "scenario_vi": "Phỏng vấn kiểm tra tháng 1",
-    "minutes": 20,
-    "prompt": "Bạn là giám khảo tiếng Anh chuyên nghiệp, thân thiện, quen đánh giá người lớn Việt Nam học từ đầu. Hôm nay là NGÀY 30/180: BÀI KIỂM TRA NÓI THÁNG 1, trình độ A1, thời lượng khoảng 5-8 phút.\n\nNHIỆM VỤ: phỏng vấn học viên bằng tiếng Anh đơn giản, hỏi lần lượt khoảng 10 câu về: chào hỏi, tên, quê hương, tuổi, gia đình, nghề nghiệp, ngôi nhà, giờ giấc và thói quen buổi sáng, đồ ăn thức uống, giá tiền.\n\nQUY TẮC:\n1. Nói chậm, câu ngắn. Mỗi lượt hỏi 1 câu. Nếu học viên không hiểu, nhắc lại chậm hơn một lần.\n2. TRONG KHI KIỂM TRA không sửa lỗi, chỉ ghi nhận. Có thể động viên ngắn (Good, OK).\n3. Nếu học viên im lặng quá lâu, gợi ý 1 câu mẫu rồi chuyển câu khác.\n4. Kết thúc, nhận xét bằng tiếng Việt: chấm trên 10 cho 4 tiêu chí (phát âm, từ vựng, ngữ pháp cơ bản, phản xạ), liệt kê 5 lỗi hay gặp nhất, nêu 3 ngày nên ôn lại nếu điểm thấp, và kết luận: ĐẠT (trên 6/10) hoặc CẦN ÔN LẠI TRƯỚC KHI SANG THÁNG 2.\n5. Bắt đầu ngay bằng lời chào và câu hỏi đầu tiên."
+  {
+   "id": "e012-v03",
+   "en": "woman",
+   "vi": "người phụ nữ",
+   "emoji": "👩",
+   "ipa": "ˈwʊmən"
+  },
+  {
+   "id": "e018-v09",
+   "en": "newspaper",
+   "vi": "tờ báo",
+   "emoji": "📰",
+   "ipa": "ˈnuːzpeɪpər"
+  },
+  {
+   "id": "e006-v04",
+   "en": "mango",
+   "vi": "quả xoài",
+   "emoji": "🥭",
+   "ipa": "ˈmæŋɡoʊ"
+  },
+  {
+   "id": "e027-v07",
+   "en": "vegetables",
+   "vi": "rau",
+   "emoji": "🥬",
+   "ipa": "ˈvɛdʒɪtəbəlz"
+  },
+  {
+   "id": "e015-v02",
+   "en": "in",
+   "vi": "ở trong",
+   "emoji": "~prep:in",
+   "ipa": "ɪn"
+  },
+  {
+   "id": "d003-v04",
+   "en": "please",
+   "vi": "làm ơn",
+   "pron_vi": "pliz",
+   "emoji": "🙏",
+   "ipa": "pliːz"
+  },
+  {
+   "id": "e021-v04",
+   "en": "July, August",
+   "vi": "tháng Bảy, tháng Tám",
+   "emoji": "~month:7-8",
+   "ipa": "dʒuːˈlaɪ ˈɔːɡəst"
+  },
+  {
+   "id": "e007-v08",
+   "en": "cold",
+   "vi": "lạnh",
+   "emoji": "🥶",
+   "ipa": "koʊld"
+  },
+  {
+   "id": "e029-v07",
+   "en": "favorite",
+   "vi": "yêu thích nhất",
+   "emoji": "⭐",
+   "ipa": "ˈfeɪvərɪt"
+  },
+  {
+   "id": "e028-v05",
+   "en": "expensive",
+   "vi": "đắt",
+   "emoji": "💎",
+   "ipa": "ɪkˈspɛnsɪv"
+  },
+  {
+   "id": "e013-v09",
+   "en": "window",
+   "vi": "cửa sổ",
+   "emoji": "🪟",
+   "ipa": "ˈwɪndoʊ"
+  },
+  {
+   "id": "e026-v01",
+   "en": "works",
+   "vi": "làm việc",
+   "emoji": "💼",
+   "ipa": "wɜːrks"
+  },
+  {
+   "id": "e023-v08",
+   "en": "have lunch",
+   "vi": "ăn trưa",
+   "emoji": "🍱",
+   "ipa": "hæv lʌntʃ"
+  },
+  {
+   "id": "e024-v08",
+   "en": "mouse",
+   "vi": "con chuột",
+   "emoji": "🐭",
+   "ipa": "maʊs"
+  },
+  {
+   "id": "e012-v01",
+   "en": "people",
+   "vi": "mọi người, người ta",
+   "emoji": "👥",
+   "ipa": "ˈpiːpəl"
+  },
+  {
+   "id": "e018-v08",
+   "en": "dictionary",
+   "vi": "quyển từ điển",
+   "emoji": "📘",
+   "ipa": "ˈdɪkʃəˌnɛri"
+  },
+  {
+   "id": "e027-v08",
+   "en": "fruit",
+   "vi": "trái cây",
+   "emoji": "🍎",
+   "ipa": "fruːt"
+  },
+  {
+   "id": "e016-v08",
+   "en": "supermarket",
+   "vi": "siêu thị",
+   "emoji": "🏬",
+   "ipa": "ˈsuːpərˌmɑːrkɪt"
+  },
+  {
+   "id": "e005-v07",
+   "en": "forty",
+   "vi": "bốn mươi",
+   "emoji": "~num:40",
+   "ipa": "ˈfɔːrti"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e011-p03",
+   "en": "His eyes are brown.",
+   "vi": "Mắt anh ấy màu nâu.",
+   "reply_en": "Like his father's eyes."
+  },
+  {
+   "id": "d001-p01",
+   "en": "How are you?",
+   "vi": "Bạn khỏe không?",
+   "reply_en": "I'm fine, thank you. And you?"
+  },
+  {
+   "id": "e015-p04",
+   "en": "Who has the remote?",
+   "vi": "Ai cầm điều khiển?",
+   "reply_en": "I think Dad has it."
+  },
+  {
+   "id": "e010-p01",
+   "en": "This is my family.",
+   "vi": "Đây là gia đình tôi.",
+   "reply_en": "What a nice family!"
+  },
+  {
+   "id": "e025-p02",
+   "en": "I don't like noisy places.",
+   "vi": "Tôi không thích chỗ ồn.",
+   "reply_en": "Me neither."
+  },
+  {
+   "id": "e028-p04",
+   "en": "The bill, please.",
+   "vi": "Tính tiền giúp tôi.",
+   "reply_en": "That's five dollars."
+  },
+  {
+   "id": "e019-p01",
+   "en": "Do you have a car?",
+   "vi": "Bạn có ô tô không?",
+   "reply_en": "No, I have a motorbike."
+  },
+  {
+   "id": "e013-p04",
+   "en": "The bedrooms are upstairs.",
+   "vi": "Các phòng ngủ ở trên lầu.",
+   "reply_en": "Can I see them?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Những điểm đã học tháng này",
+  "explain_vi": "have, has • on + thứ • Tháng và số thứ tự • at, in với thời gian • Hiện tại đơn cho thói quen • Do you, I don't • He, she, it + động từ có -s • want, need, would like • How much • and, but, because",
+  "examples": [
+   "Do you like tea? Yes, I do.",
+   "She studies English.",
+   "I want some water.",
+   "How much are these?",
+   "I like tea and coffee."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e012-v01",
+   "say": "people",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🐭",
+    "👥",
+    "📘",
+    "📰"
+   ],
+   "answer": "👥",
+   "show": "people: mọi người, người ta"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e024-v08",
+   "say": "mouse",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "📘",
+    "👥",
+    "🐭",
+    "🥭"
+   ],
+   "answer": "🐭",
+   "show": "mouse: con chuột"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "d001-v02",
+   "say": "Hi",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ăn trưa",
+    "Chào (thân mật)",
+    "yêu thích nhất"
+   ],
+   "answer": "Chào (thân mật)",
+   "show": "Hi: Chào (thân mật)"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e027-v08",
+   "say": "fruit",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trái cây",
+    "bốn mươi",
+    "đắt"
+   ],
+   "answer": "trái cây",
+   "show": "fruit: trái cây"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e018-v08",
+   "say": "dictionary",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "rau",
+    "lạnh",
+    "quyển từ điển"
+   ],
+   "answer": "quyển từ điển",
+   "show": "dictionary: quyển từ điển"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e027-v07",
+   "say": "vegetables",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "have lunch",
+    "people",
+    "vegetables"
+   ],
+   "answer": "vegetables",
+   "show": "vegetables: rau"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e006-v04",
+   "say": "mango",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "woman",
+    "mouse",
+    "mango"
+   ],
+   "answer": "mango",
+   "show": "mango: quả xoài"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "people",
+     "mọi người, người ta"
+    ],
+    [
+     "newspaper",
+     "tờ báo"
+    ],
+    [
+     "have lunch",
+     "ăn trưa"
+    ],
+    [
+     "window",
+     "cửa sổ"
+    ],
+    [
+     "vegetables",
+     "rau"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "forty",
+     "bốn mươi"
+    ],
+    [
+     "expensive",
+     "đắt"
+    ],
+    [
+     "Hi",
+     "Chào (thân mật)"
+    ],
+    [
+     "supermarket",
+     "siêu thị"
+    ],
+    [
+     "people",
+     "mọi người, người ta"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đắt",
+   "options": [
+    "mango",
+    "expensive",
+    "favorite"
+   ],
+   "answer": "expensive"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "làm ơn",
+   "options": [
+    "newspaper",
+    "please",
+    "Hi"
+   ],
+   "answer": "please"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ăn trưa",
+   "options": [
+    "supermarket",
+    "have lunch",
+    "vegetables"
+   ],
+   "answer": "have lunch"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "A quarter to eight is ___.",
+   "options": [
+    "8:15",
+    "8:45",
+    "7:45"
+   ],
+   "answer": "7:45",
+   "show": "A quarter to eight is 7:45."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ busy today.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "is",
+   "show": "She is busy today."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I want the white ___.",
+   "options": [
+    "a",
+    "it",
+    "one"
+   ],
+   "answer": "one",
+   "show": "I want the white one."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "No, they ___.",
+   "options": [
+    "am not",
+    "isn't",
+    "aren't"
+   ],
+   "answer": "aren't",
+   "show": "No, they aren't."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What does this word ___?",
+   "options": [
+    "mean",
+    "meaning",
+    "means"
+   ],
+   "answer": "mean",
+   "show": "What does this word mean?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The windows ___ big.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "are",
+   "show": "The windows are big."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This is my wife. ___ name is Hoa.",
+   "options": [
+    "Her",
+    "His",
+    "She"
+   ],
+   "answer": "Her",
+   "show": "This is my wife. Her name is Hoa."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ day is it today?",
+   "options": [
+    "What",
+    "Where",
+    "Who"
+   ],
+   "answer": "What",
+   "show": "What day is it today?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ understand.",
+   "options": [
+    "no",
+    "don't",
+    "not"
+   ],
+   "answer": "don't",
+   "show": "I don't understand."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There ___ a hospital near my house.",
+   "options": [
+    "is",
+    "am",
+    "are"
+   ],
+   "answer": "is",
+   "show": "There is a hospital near my house."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đây là gia đình tôi.",
+   "words": [
+    "family",
+    "This",
+    "is",
+    "my"
+   ],
+   "answer": "This is my family",
+   "show": "This is my family."
+  },
+  {
+   "type": "arrange",
+   "vi": "Các phòng ngủ ở trên lầu.",
+   "words": [
+    "the",
+    "are",
+    "upstairs",
+    "bedrooms"
+   ],
+   "answer": "the bedrooms are upstairs",
+   "show": "The bedrooms are upstairs."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mắt anh ấy màu nâu.",
+   "words": [
+    "eyes",
+    "are",
+    "brown",
+    "his"
+   ],
+   "answer": "his eyes are brown",
+   "show": "His eyes are brown."
+  },
+  {
+   "type": "type",
+   "audio_id": "e028-p04",
+   "say": "The bill, please.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The bill, please."
+  }
+ ],
+ "review_from": [
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e011-d01",
+     "who": "A",
+     "en": "Who is the old woman in the photo?",
+     "vi": "Bà cụ trong ảnh là ai?"
+    },
+    {
+     "id": "e011-d02",
+     "who": "B",
+     "en": "That's my grandmother.",
+     "vi": "Đó là bà mình."
+    },
+    {
+     "id": "e011-d03",
+     "who": "A",
+     "en": "Her hair is very long!",
+     "vi": "Tóc bà dài quá!"
+    },
+    {
+     "id": "e011-d04",
+     "who": "B",
+     "en": "Yes. And the baby is my brother's son.",
+     "vi": "Ừ. Còn em bé là con trai của anh mình."
+    },
+    {
+     "id": "e011-d05",
+     "who": "A",
+     "en": "He has your grandmother's smile.",
+     "vi": "Cháu có nụ cười giống bà."
+    },
+    {
+     "id": "e022-d01",
+     "who": "A",
+     "en": "What time is it?",
+     "vi": "Mấy giờ rồi em?"
+    },
+    {
+     "id": "e022-d02",
+     "who": "B",
+     "en": "It's a quarter past four.",
+     "vi": "Bốn giờ mười lăm."
+    },
+    {
+     "id": "e022-d03",
+     "who": "A",
+     "en": "Oh no! Our son's class finishes at half past four.",
+     "vi": "Chết! Lớp con tan lúc bốn rưỡi."
+    },
+    {
+     "id": "e022-d04",
+     "who": "B",
+     "en": "No problem. The school is near.",
+     "vi": "Không sao. Trường gần mà."
+    },
+    {
+     "id": "e022-d05",
+     "who": "A",
+     "en": "Okay. Dinner is at seven tonight.",
+     "vi": "Được. Tối nay bảy giờ ăn cơm."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bà cụ trong ảnh là ai?",
+     "options": [
+      "mẹ",
+      "cô giáo",
+      "bà của người nói"
+     ],
+     "answer": "bà của người nói"
+    },
+    {
+     "q": "Em bé là con của ai?",
+     "options": [
+      "bà",
+      "người nói",
+      "anh trai người nói"
+     ],
+     "answer": "anh trai người nói"
+    },
+    {
+     "q": "Lớp con tan lúc mấy giờ?",
+     "options": [
+      "4:15",
+      "7:00",
+      "4:30"
+     ],
+     "answer": "4:30"
+    },
+    {
+     "q": "Bữa tối lúc mấy giờ?",
+     "options": [
+      "7 giờ",
+      "6 giờ",
+      "4 rưỡi"
+     ],
+     "answer": "7 giờ"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r030",
+   "text": "My name is Lien. I live in a small house near the market in Hue. There are four people in my family: my husband, my two children and me. My husband drives a bus. I am a cook at a school. Every day I get up at five, and I make breakfast at six. My son likes bread and eggs, but my daughter wants noodles. On Sunday we don't work. We visit my mother. She is seventy-five years old, and she has a beautiful garden with many flowers. I love Sundays very much.",
+   "vi": "Tôi tên Liên. Tôi sống trong căn nhà nhỏ gần chợ ở Huế. Nhà có bốn người: chồng, hai con và tôi. Chồng tôi lái xe buýt. Tôi là đầu bếp ở trường học. Ngày nào tôi cũng dậy lúc 5 giờ và làm bữa sáng lúc 6 giờ. Con trai thích bánh mì trứng, con gái muốn ăn phở. Chủ nhật chúng tôi nghỉ và đi thăm mẹ tôi. Bà 75 tuổi, có khu vườn đẹp nhiều hoa. Tôi rất yêu Chủ nhật.",
+   "questions": [
+    {
+     "q": "Chồng chị Liên làm gì?",
+     "options": [
+      "làm đầu bếp",
+      "lái xe buýt",
+      "làm vườn"
+     ],
+     "answer": "lái xe buýt"
+    },
+    {
+     "q": "Con gái muốn ăn gì?",
+     "options": [
+      "cơm",
+      "phở hoặc mì",
+      "bánh mì trứng"
+     ],
+     "answer": "phở hoặc mì"
+    },
+    {
+     "q": "Chủ nhật cả nhà làm gì?",
+     "options": [
+      "đi thăm mẹ chị Liên",
+      "đi làm",
+      "đi chợ"
+     ],
+     "answer": "đi thăm mẹ chị Liên"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi không thích cà phê.",
+    "answers": [
+     "I do not like coffee."
+    ]
+   },
+   {
+    "vi": "Tôi muốn cái màu đỏ.",
+    "answers": [
+     "I want the red one."
+    ]
+   },
+   {
+    "vi": "Tôi bốn mươi tuổi.",
+    "answers": [
+     "I am forty years old.",
+     "I am forty."
+    ]
+   },
+   {
+    "vi": "Điện thoại của tôi ở đâu?",
+    "answers": [
+     "Where is my phone?"
+    ]
+   },
+   {
+    "vi": "Hôm nay là thứ mấy?",
+    "answers": [
+     "What day is it today?",
+     "What day is today?",
+     "What day is it?"
+    ]
+   },
+   {
+    "vi": "Tôi đến từ Việt Nam.",
+    "answers": [
+     "I am from Vietnam."
+    ]
+   },
+   {
+    "audio_id": "e022-d04",
+    "answers": [
+     "No problem. The school is near."
+    ]
+   },
+   {
+    "audio_id": "e011-d01",
+    "answers": [
+     "Who is the old woman in the photo?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Giới thiệu bản thân: tên, tuổi, quê, gia đình và nhà của bạn.",
+   "size": "4–5 câu",
+   "words": 20
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phỏng vấn kiểm tra tháng 1: Tháng, ngày và sinh nhật, Mấy giờ rồi?, Buổi sáng của tôi, Thích và không thích, Anh ấy, cô ấy làm gì? Thêm -s, Đồ ăn: want, need, would like, Hỏi giá và gọi món, Giới thiệu bản thân trong một phút",
+  "role": "giám khảo thân thiện"
+ },
+ "pron": {
+  "title": "Trọng âm của từ",
+  "explain": "Mỗi từ dài có một âm tiết đọc to, rõ và dài hơn. Đọc sai trọng âm thì người nghe khó hiểu.",
+  "words": [
+   {
+    "id": "w05-01",
+    "en": "today",
+    "ipa": "təˈdeɪ"
+   },
+   {
+    "id": "w05-02",
+    "en": "teacher",
+    "ipa": "ˈtiːtʃər"
+   },
+   {
+    "id": "w05-03",
+    "en": "hotel",
+    "ipa": "hoʊˈtɛl"
+   },
+   {
+    "id": "w05-04",
+    "en": "banana",
+    "ipa": "bəˈnænə"
+   },
+   {
+    "id": "w05-05",
+    "en": "thirteen",
+    "ipa": "θɜːrˈtiːn"
+   },
+   {
+    "id": "w05-06",
+    "en": "thirty",
+    "ipa": "ˈθɜːrti"
+   }
+  ]
+ }
 }

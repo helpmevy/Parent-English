@@ -1,246 +1,458 @@
 {
-  "day": 70,
-  "month": 3,
-  "type": "learn",
-  "level": "A2",
-  "title": "Quá khứ bất quy tắc 2",
-  "hero": "🔁",
-  "goal": "Cuối ngày bạn có thể: kể việc đã làm bằng động từ bất quy tắc nhóm 2.",
-  "vocab": [
-    {
-      "id": "d070-v01",
-      "en": "take, took",
-      "vi": "lấy, mất → đã lấy",
-      "pron_vi": "têik, túc",
-      "emoji": "✋"
-    },
-    {
-      "id": "d070-v02",
-      "en": "give, gave",
-      "vi": "cho → đã cho",
-      "pron_vi": "gív, gêiv",
-      "emoji": "🎁"
-    },
-    {
-      "id": "d070-v03",
-      "en": "write, wrote",
-      "vi": "viết → đã viết",
-      "pron_vi": "rai-t, rốut",
-      "emoji": "✍️"
-    },
-    {
-      "id": "d070-v04",
-      "en": "read, read",
-      "vi": "đọc → đã đọc",
-      "pron_vi": "rít, red",
-      "emoji": "📖"
-    },
-    {
-      "id": "d070-v05",
-      "en": "drink, drank",
-      "vi": "uống → đã uống",
-      "pron_vi": "đrinh-k, đranh-k",
-      "emoji": "🥤"
-    },
-    {
-      "id": "d070-v06",
-      "en": "sleep, slept",
-      "vi": "ngủ → đã ngủ",
-      "pron_vi": "xlíp, xlép-t",
-      "emoji": "😴"
-    },
-    {
-      "id": "d070-v07",
-      "en": "meet, met",
-      "vi": "gặp → đã gặp",
-      "pron_vi": "mít, mét",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d070-v08",
-      "en": "say, said",
-      "vi": "nói → đã nói",
-      "pron_vi": "xây, xéd",
-      "emoji": "💬"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d070-p01",
-      "en": "I took a taxi to work.",
-      "vi": "Tôi đã đi taxi đến chỗ làm.",
-      "reply_en": "Was it expensive?"
-    },
-    {
-      "id": "d070-p02",
-      "en": "She gave me a gift.",
-      "vi": "Cô ấy đã tặng tôi một món quà.",
-      "reply_en": "How nice!"
-    },
-    {
-      "id": "d070-p03",
-      "en": "I slept well last night.",
-      "vi": "Tối qua tôi ngủ ngon.",
-      "reply_en": "Good."
-    },
-    {
-      "id": "d070-p04",
-      "en": "We met at the station.",
-      "vi": "Chúng tôi đã gặp nhau ở nhà ga.",
-      "reply_en": "On time?"
-    }
-  ],
-  "grammar_tip": {
-    "title": "read: viết giống, đọc khác",
-    "explain_vi": "Quá khứ của read vẫn viết là read nhưng đọc là red. Một số động từ có quá khứ giống nguyên mẫu: put, cut, read.",
-    "examples": [
-      "I read a book.",
-      "He put it there."
-    ]
+ "day": 70,
+ "month": 3,
+ "type": "learn",
+ "level": "A1+",
+ "title": "Đã không làm: didn't",
+ "hero": "🚫",
+ "goal": "Nói việc đã không làm.",
+ "vocab": [
+  {
+   "id": "e070-v01",
+   "en": "didn't",
+   "vi": "đã không",
+   "emoji": "🚫",
+   "ipa": "dɪdnt"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d070-v04",
-      "options": [
-        "drink, drank",
-        "read, read",
-        "sleep, slept"
-      ],
-      "answer": "read, read"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d070-v03",
-      "options": [
-        "write, wrote",
-        "sleep, slept",
-        "drink, drank"
-      ],
-      "answer": "write, wrote"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d070-v01",
-      "options": [
-        "write, wrote",
-        "read, read",
-        "take, took"
-      ],
-      "answer": "take, took"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d070-v06",
-      "options": [
-        "sleep, slept",
-        "write, wrote",
-        "read, read"
-      ],
-      "answer": "sleep, slept"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "give, gave",
-          "cho → đã cho"
-        ],
-        [
-          "read, read",
-          "đọc → đã đọc"
-        ],
-        [
-          "meet, met",
-          "gặp → đã gặp"
-        ],
-        [
-          "sleep, slept",
-          "ngủ → đã ngủ"
-        ],
-        [
-          "take, took",
-          "lấy, mất → đã lấy"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nói → đã nói",
-      "options": [
-        "say, said",
-        "drink, drank",
-        "write, wrote"
-      ],
-      "answer": "say, said"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "lấy, mất → đã lấy",
-      "options": [
-        "give, gave",
-        "meet, met",
-        "take, took"
-      ],
-      "answer": "take, took"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đã đi taxi đến chỗ làm.",
-      "words": [
-        "I",
-        "taxi",
-        "took",
-        "a",
-        "work.",
-        "to"
-      ],
-      "answer": "I took a taxi to work."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cô ấy đã tặng tôi một món quà.",
-      "words": [
-        "a",
-        "gave",
-        "She",
-        "gift.",
-        "me"
-      ],
-      "answer": "She gave me a gift."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tối qua tôi ngủ ngon.",
-      "words": [
-        "I",
-        "night.",
-        "last",
-        "well",
-        "slept"
-      ],
-      "answer": "I slept well last night."
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúng tôi đã gặp nhau ở nhà ga.",
-      "words": [
-        "met",
-        "station.",
-        "We",
-        "the",
-        "at"
-      ],
-      "answer": "We met at the station."
-    }
-  ],
-  "review_from": [
-    68,
-    69
-  ],
-  "speaking": {
-    "scenario_vi": "Kể việc đã làm bằng động từ bất quy tắc nhóm 2",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 70/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Kể việc đã làm bằng động từ bất quy tắc nhóm 2\nTÌNH HUỐNG: Kể việc đã làm bằng động từ bất quy tắc nhóm 2. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I took a taxi to work.; She gave me a gift.; I slept well last night.; We met at the station.; take, took; give, gave; write, wrote; read, read\nCỤM CŨ CẦN GÀI LẠI: I went to the market yesterday.; We ate rice and fish.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e070-v02",
+   "en": "forget",
+   "vi": "quên",
+   "emoji": "🤷",
+   "ipa": "fərˈɡɛt"
+  },
+  {
+   "id": "e070-v03",
+   "en": "remember",
+   "vi": "nhớ ra",
+   "emoji": "🧠",
+   "ipa": "rɪˈmɛmbər"
+  },
+  {
+   "id": "e070-v04",
+   "en": "finish",
+   "vi": "làm xong",
+   "emoji": "🏁",
+   "ipa": "ˈfɪnɪʃ"
+  },
+  {
+   "id": "e070-v05",
+   "en": "pay",
+   "vi": "trả tiền",
+   "emoji": "💳",
+   "ipa": "peɪ"
+  },
+  {
+   "id": "e070-v06",
+   "en": "phone bill",
+   "vi": "hóa đơn điện thoại",
+   "emoji": "🧾",
+   "ipa": "foʊn bɪl"
+  },
+  {
+   "id": "e070-v07",
+   "en": "homework",
+   "vi": "bài tập về nhà",
+   "emoji": "📝",
+   "ipa": "ˈhoʊmwɜːrk"
+  },
+  {
+   "id": "e070-v08",
+   "en": "enough",
+   "vi": "đủ",
+   "emoji": "✅",
+   "ipa": "ɪˈnʌf"
+  },
+  {
+   "id": "e070-v09",
+   "en": "because of",
+   "vi": "vì, do",
+   "emoji": "🔗",
+   "ipa": "bɪˈkʌz ʌv"
+  },
+  {
+   "id": "e070-v10",
+   "en": "rain",
+   "vi": "cơn mưa",
+   "emoji": "🌧️",
+   "ipa": "reɪn"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e070-p01",
+   "en": "I didn't sleep well last night.",
+   "vi": "Tối qua tôi ngủ không ngon.",
+   "reply_en": "Why not?"
+  },
+  {
+   "id": "e070-p02",
+   "en": "We didn't go out because of the rain.",
+   "vi": "Chúng tôi không ra ngoài vì mưa.",
+   "reply_en": "That's too bad."
+  },
+  {
+   "id": "e070-p03",
+   "en": "I forgot. I didn't remember.",
+   "vi": "Tôi quên mất, không nhớ ra.",
+   "reply_en": "Don't worry."
+  },
+  {
+   "id": "e070-p04",
+   "en": "He didn't finish his homework.",
+   "vi": "Cậu ấy chưa làm xong bài.",
+   "reply_en": "Again?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "didn't + nguyên mẫu",
+  "explain_vi": "Phủ định quá khứ: didn't + động từ nguyên mẫu. Đã có didn't thì động từ không chia quá khứ nữa: I didn't go, không nói I didn't went.",
+  "examples": [
+   "I didn't see him.",
+   "She didn't call.",
+   "They didn't have time."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e070-v06",
+   "say": "phone bill",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hóa đơn điện thoại",
+    "đủ",
+    "làm xong"
+   ],
+   "answer": "hóa đơn điện thoại",
+   "show": "phone bill: hóa đơn điện thoại"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e070-v02",
+   "say": "forget",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhớ ra",
+    "quên",
+    "làm xong"
+   ],
+   "answer": "quên",
+   "show": "forget: quên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e070-v08",
+   "say": "enough",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "finish",
+    "enough",
+    "rain"
+   ],
+   "answer": "enough",
+   "show": "enough: đủ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e070-v01",
+   "say": "didn't",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "didn't",
+    "enough",
+    "rain"
+   ],
+   "answer": "didn't",
+   "show": "didn't: đã không"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "forget",
+     "quên"
+    ],
+    [
+     "phone bill",
+     "hóa đơn điện thoại"
+    ],
+    [
+     "didn't",
+     "đã không"
+    ],
+    [
+     "because of",
+     "vì, do"
+    ],
+    [
+     "remember",
+     "nhớ ra"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cơn mưa",
+   "options": [
+    "enough",
+    "rain",
+    "remember"
+   ],
+   "answer": "rain"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhớ ra",
+   "options": [
+    "rain",
+    "remember",
+    "finish"
+   ],
+   "answer": "remember"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I didn't ___ to work yesterday.",
+   "options": [
+    "going",
+    "go",
+    "went"
+   ],
+   "answer": "go",
+   "show": "I didn't go to work yesterday."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We didn't ___ enough money.",
+   "options": [
+    "had",
+    "has",
+    "have"
+   ],
+   "answer": "have",
+   "show": "We didn't have enough money."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Yesterday she ___ pay the phone bill.",
+   "options": [
+    "not",
+    "doesn't",
+    "didn't"
+   ],
+   "answer": "didn't",
+   "show": "Yesterday she didn't pay the phone bill."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He ___ breakfast, so he was hungry.",
+   "options": [
+    "not ate",
+    "didn't eat",
+    "didn't ate"
+   ],
+   "answer": "didn't eat",
+   "show": "He didn't eat breakfast, so he was hungry."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi quên mất, không nhớ ra.",
+   "words": [
+    "I",
+    "remember",
+    "forgot.",
+    "I",
+    "didn't"
+   ],
+   "answer": "I forgot. I didn't remember",
+   "show": "I forgot. I didn't remember."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cậu ấy chưa làm xong bài.",
+   "words": [
+    "finish",
+    "his",
+    "he",
+    "didn't",
+    "homework"
+   ],
+   "answer": "he didn't finish his homework",
+   "show": "He didn't finish his homework."
+  },
+  {
+   "type": "type",
+   "audio_id": "e070-p03",
+   "say": "I forgot. I didn't remember.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I forgot. I didn't remember."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e070-d01",
+     "who": "A",
+     "en": "Did you pay the electricity bill?",
+     "vi": "Anh đóng tiền điện chưa?"
+    },
+    {
+     "id": "e070-d02",
+     "who": "B",
+     "en": "Sorry, I didn't. I forgot.",
+     "vi": "Xin lỗi, chưa. Anh quên."
+    },
+    {
+     "id": "e070-d03",
+     "who": "A",
+     "en": "And did you buy rice?",
+     "vi": "Thế anh mua gạo chưa?"
+    },
+    {
+     "id": "e070-d04",
+     "who": "B",
+     "en": "No, I didn't have enough time.",
+     "vi": "Chưa, anh không kịp."
+    },
+    {
+     "id": "e070-d05",
+     "who": "A",
+     "en": "What did you do all day?",
+     "vi": "Thế cả ngày anh làm gì?"
+    },
+    {
+     "id": "e070-d06",
+     "who": "B",
+     "en": "I didn't stop working! Really!",
+     "vi": "Anh làm không ngơi tay! Thật mà!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người chồng quên gì?",
+     "options": [
+      "nấu cơm",
+      "đón con",
+      "đóng tiền điện"
+     ],
+     "answer": "đóng tiền điện"
+    },
+    {
+     "q": "Vì sao chưa mua gạo?",
+     "options": [
+      "chợ đóng cửa",
+      "không đủ tiền",
+      "không đủ thời gian"
+     ],
+     "answer": "không đủ thời gian"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r070",
+   "text": "My first day in English class was funny. I didn't understand the teacher. I didn't know the words. I didn't even find the right room! But I didn't go home. Now I come every week.",
+   "vi": "Buổi học tiếng Anh đầu tiên của tôi buồn cười lắm. Tôi không hiểu cô giáo, không biết từ. Đến phòng học còn tìm nhầm! Nhưng tôi không bỏ về. Giờ tuần nào tôi cũng đi học.",
+   "questions": [
+    {
+     "q": "Người viết không tìm được gì?",
+     "options": [
+      "cô giáo",
+      "sách",
+      "đúng phòng học"
+     ],
+     "answer": "đúng phòng học"
+    },
+    {
+     "q": "Người viết có bỏ về không?",
+     "options": [
+      "không",
+      "có",
+      "về sớm một chút"
+     ],
+     "answer": "không"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi không đi làm hôm qua.",
+    "answers": [
+     "I did not go to work yesterday.",
+     "Yesterday I did not go to work."
+    ]
+   },
+   {
+    "vi": "Tối qua cô ấy không gọi cho tôi.",
+    "answers": [
+     "She did not call me last night.",
+     "Last night she did not call me."
+    ]
+   },
+   {
+    "audio_id": "e070-d02",
+    "answers": [
+     "Sorry, I didn't. I forgot."
+    ]
+   },
+   {
+    "audio_id": "e070-d04",
+    "answers": [
+     "No, I didn't have enough time."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I didn't sleep well last night.",
+    "We didn't go out because of the rain."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Giải thích vì sao chưa làm xong việc được giao",
+  "role": "người nhà đang hỏi sao chưa làm việc"
+ },
+ "pron": {
+  "title": "Đuôi -ed: /t/, /d/, /ɪd/",
+  "explain": "Sau p, k, s, sh, ch đọc /t/: worked. Sau âm rung và nguyên âm đọc /d/: played. Chỉ sau t và d mới thêm âm tiết /ɪd/: wanted.",
+  "words": [
+   {
+    "id": "w12-01",
+    "en": "worked",
+    "ipa": "wɜːrkt"
+   },
+   {
+    "id": "w12-02",
+    "en": "watched",
+    "ipa": "wɑːtʃt"
+   },
+   {
+    "id": "w12-03",
+    "en": "played",
+    "ipa": "pleɪd"
+   },
+   {
+    "id": "w12-04",
+    "en": "cleaned",
+    "ipa": "kliːnd"
+   },
+   {
+    "id": "w12-05",
+    "en": "wanted",
+    "ipa": "ˈwɑːntɪd"
+   },
+   {
+    "id": "w12-06",
+    "en": "needed",
+    "ipa": "ˈniːdɪd"
+   }
+  ]
+ }
 }

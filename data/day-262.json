@@ -1,0 +1,481 @@
+{
+ "day": 262,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Để mà: so that, in order to",
+ "hero": "🎯",
+ "goal": "Nói mục đích của một việc mình làm.",
+ "vocab": [
+  {
+   "id": "e262-v01",
+   "en": "reminder",
+   "vi": "lời nhắc",
+   "emoji": "🔔",
+   "ipa": "rɪˈmaɪndər"
+  },
+  {
+   "id": "e262-v02",
+   "en": "routine",
+   "vi": "nếp sinh hoạt",
+   "emoji": "🔁",
+   "ipa": "ruːˈtiːn"
+  },
+  {
+   "id": "e262-v03",
+   "en": "so as to",
+   "vi": "cốt để",
+   "emoji": "🧭",
+   "ipa": "soʊ æz tuː"
+  },
+  {
+   "id": "e262-v04",
+   "en": "so that",
+   "vi": "để cho",
+   "emoji": "🪜",
+   "ipa": "soʊ ðæt"
+  },
+  {
+   "id": "e262-v05",
+   "en": "ward off",
+   "vi": "ngăn từ trước",
+   "emoji": "🛡️",
+   "ipa": "wɔːrd ɔːf"
+  },
+  {
+   "id": "e262-v06",
+   "en": "boost",
+   "vi": "tăng cường",
+   "emoji": "🚀",
+   "ipa": "buːst"
+  },
+  {
+   "id": "e262-v07",
+   "en": "memory",
+   "vi": "trí nhớ",
+   "emoji": "🧠",
+   "ipa": "ˈmɛməri"
+  },
+  {
+   "id": "e262-v08",
+   "en": "posture",
+   "vi": "tư thế",
+   "emoji": "🧍",
+   "ipa": "ˈpɑːstʃər"
+  },
+  {
+   "id": "e262-v09",
+   "en": "breathe deeply",
+   "vi": "hít thở sâu",
+   "emoji": "🌬️",
+   "ipa": "briːð ˈdiːpli"
+  },
+  {
+   "id": "e262-v10",
+   "en": "stay alert",
+   "vi": "giữ cho tỉnh táo",
+   "emoji": "👀",
+   "ipa": "steɪ əˈlɜːrt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e262-p01",
+   "en": "I get up early so that I can study.",
+   "vi": "Tôi dậy sớm để còn học.",
+   "reply_en": "How early?"
+  },
+  {
+   "id": "e262-p02",
+   "en": "She walks to work in order to stay in shape.",
+   "vi": "Cô ấy đi bộ đi làm cho khỏe người.",
+   "reply_en": "How far is it?"
+  },
+  {
+   "id": "e262-p03",
+   "en": "I label everything to avoid arguments.",
+   "vi": "Tôi dán nhãn mọi thứ cho khỏi cãi nhau.",
+   "reply_en": "Does it work?"
+  },
+  {
+   "id": "e262-p04",
+   "en": "Speak slowly so that he can follow.",
+   "vi": "Nói chậm cho ông ấy theo kịp.",
+   "reply_en": "Sorry, I'll try."
+  }
+ ],
+ "grammar_tip": {
+  "title": "to, in order to, so that",
+  "explain_vi": "to, in order to + nguyên mẫu. so that + chủ ngữ + can, could, will, would + động từ. Phủ định: in order not to; so that... won't.",
+  "examples": [
+   "I saved to buy it.",
+   "Be quiet so that the baby won't wake."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e262-v04",
+   "say": "so that",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "để cho",
+    "hít thở sâu",
+    "trí nhớ"
+   ],
+   "answer": "để cho",
+   "show": "so that: để cho"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e262-v06",
+   "say": "boost",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hít thở sâu",
+    "tư thế",
+    "tăng cường"
+   ],
+   "answer": "tăng cường",
+   "show": "boost: tăng cường"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e262-v10",
+   "say": "stay alert",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "stay alert",
+    "so that",
+    "posture"
+   ],
+   "answer": "stay alert",
+   "show": "stay alert: giữ cho tỉnh táo"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e262-v08",
+   "say": "posture",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "posture",
+    "stay alert",
+    "so as to"
+   ],
+   "answer": "posture",
+   "show": "posture: tư thế"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "ward off",
+     "ngăn từ trước"
+    ],
+    [
+     "routine",
+     "nếp sinh hoạt"
+    ],
+    [
+     "stay alert",
+     "giữ cho tỉnh táo"
+    ],
+    [
+     "so as to",
+     "cốt để"
+    ],
+    [
+     "boost",
+     "tăng cường"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lời nhắc",
+   "options": [
+    "reminder",
+    "ward off",
+    "memory"
+   ],
+   "answer": "reminder"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trí nhớ",
+   "options": [
+    "stay alert",
+    "breathe deeply",
+    "memory"
+   ],
+   "answer": "memory"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm studying ___ get a better job.",
+   "options": [
+    "so that",
+    "for",
+    "to"
+   ],
+   "answer": "to",
+   "show": "I'm studying to get a better job."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I wrote it down ___ I wouldn't forget.",
+   "options": [
+    "because of",
+    "in order to",
+    "so that"
+   ],
+   "answer": "so that",
+   "show": "I wrote it down so that I wouldn't forget."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He left early ___ catch the first bus.",
+   "options": [
+    "for to",
+    "in order to",
+    "so that"
+   ],
+   "answer": "in order to",
+   "show": "He left early in order to catch the first bus."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She whispered in order ___ wake anyone.",
+   "options": [
+    "don't",
+    "to not have",
+    "not to"
+   ],
+   "answer": "not to",
+   "show": "She whispered in order not to wake anyone."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nói chậm cho ông ấy theo kịp.",
+   "words": [
+    "slowly",
+    "he",
+    "that",
+    "speak",
+    "can",
+    "so",
+    "follow"
+   ],
+   "answer": "speak slowly so that he can follow",
+   "show": "Speak slowly so that he can follow."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi dán nhãn mọi thứ cho khỏi cãi nhau.",
+   "words": [
+    "avoid",
+    "I",
+    "arguments",
+    "everything",
+    "to",
+    "label"
+   ],
+   "answer": "I label everything to avoid arguments",
+   "show": "I label everything to avoid arguments."
+  },
+  {
+   "type": "type",
+   "audio_id": "e262-p03",
+   "say": "I label everything to avoid arguments.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I label everything to avoid arguments."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e262-d01",
+     "who": "A",
+     "en": "I've seen you walking around the lake at five. Why so early?",
+     "vi": ""
+    },
+    {
+     "id": "e262-d02",
+     "who": "B",
+     "en": "To avoid the heat, and so that I can think.",
+     "vi": ""
+    },
+    {
+     "id": "e262-d03",
+     "who": "A",
+     "en": "What do you think about?",
+     "vi": ""
+    },
+    {
+     "id": "e262-d04",
+     "who": "B",
+     "en": "I repeat English sentences in order to remember them.",
+     "vi": ""
+    },
+    {
+     "id": "e262-d05",
+     "who": "A",
+     "en": "Out loud?",
+     "vi": ""
+    },
+    {
+     "id": "e262-d06",
+     "who": "B",
+     "en": "Quietly, so that people won't stare.",
+     "vi": ""
+    },
+    {
+     "id": "e262-d07",
+     "who": "A",
+     "en": "I stared.",
+     "vi": ""
+    },
+    {
+     "id": "e262-d08",
+     "who": "B",
+     "en": "That's why I now walk with a phone at my ear.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why does the speaker walk at five?",
+     "options": [
+      "To catch a bus",
+      "To avoid the heat and to think",
+      "To meet friends"
+     ],
+     "answer": "To avoid the heat and to think"
+    },
+    {
+     "q": "Why does the speaker hold a phone?",
+     "options": [
+      "So that people won't stare",
+      "To call home every day",
+      "To check the time"
+     ],
+     "answer": "So that people won't stare"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r262",
+   "text": "My mother-in-law, who is seventy-four, has a routine. At six she stretches in order to keep her back straight. At seven she reads the newspaper aloud so that her voice stays strong. At eight she plays cards with the neighbors to train her memory. At nine she loses, and says that she let them win so that they would come back. They always come back. They say it is in order to help her, because she obviously needs the practice. Last week she won for the first time in a month, and she was very upset. \"Why didn't you try harder?\" she asked them.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why does she read the newspaper aloud?",
+     "options": [
+      "To learn English",
+      "So that others can sleep",
+      "So that her voice stays strong"
+     ],
+     "answer": "So that her voice stays strong"
+    },
+    {
+     "q": "Why do the neighbors say they come back?",
+     "options": [
+      "Because she asks them",
+      "To eat her food",
+      "To help her practice"
+     ],
+     "answer": "To help her practice"
+    },
+    {
+     "q": "How did she feel when she won?",
+     "options": [
+      "Proud",
+      "Sleepy",
+      "Upset"
+     ],
+     "answer": "Upset"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi học tiếng Anh để tìm việc tốt hơn.",
+    "answers": [
+     "I study English to get a better job.",
+     "I am learning English to get a better job.",
+     "I study English in order to get a better job.",
+     "I am learning English to find a better job.",
+     "I study English to find a better job."
+    ]
+   },
+   {
+    "vi": "Nói nhỏ để em bé khỏi thức.",
+    "answers": [
+     "Speak quietly so that the baby does not wake up.",
+     "Speak quietly so that the baby will not wake up.",
+     "Speak quietly so the baby does not wake up."
+    ]
+   },
+   {
+    "audio_id": "e262-d03",
+    "answers": [
+     "What do you think about?"
+    ]
+   },
+   {
+    "audio_id": "e262-d06",
+    "answers": [
+     "Quietly, so that people won't stare."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Bạn đã đổi một thói quen. Đổi gì và để làm gì? Dùng \"so that\".",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Giải thích vì sao mình đổi nếp sinh hoạt",
+  "role": "một người hàng xóm tò mò"
+ },
+ "pron": {
+  "title": "Trọng âm với đuôi -ic và -ity",
+  "explain": "Trọng âm thường rơi ngay trước -ic và -ity: ecoNOMic, elecTRIcity. Thêm đuôi vào là trọng âm có thể nhảy sang chỗ khác.",
+  "words": [
+   {
+    "id": "w44-01",
+    "en": "economy",
+    "ipa": "ɪˈkɑːnəmi"
+   },
+   {
+    "id": "w44-02",
+    "en": "economic",
+    "ipa": "ˌiːkəˈnɑːmɪk"
+   },
+   {
+    "id": "w44-03",
+    "en": "electric",
+    "ipa": "ɪˈlɛktrɪk"
+   },
+   {
+    "id": "w44-04",
+    "en": "electricity",
+    "ipa": "ɪlɛkˈtrɪsɪti"
+   },
+   {
+    "id": "w44-05",
+    "en": "possible",
+    "ipa": "ˈpɑːsɪbəl"
+   },
+   {
+    "id": "w44-06",
+    "en": "possibility",
+    "ipa": "ˌpɑːsəˈbɪlɪti"
+   }
+  ]
+ }
+}

@@ -1,268 +1,457 @@
 {
-  "day": 16,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Vị trí: in, on, under...",
-  "hero": "📦",
-  "goal": "Cuối ngày bạn có thể: Nói đồ vật đang ở đâu bằng giới từ.",
-  "vocab": [
-    {
-      "id": "d016-v01",
-      "en": "in",
-      "vi": "trong",
-      "pron_vi": "in",
-      "emoji": "📥"
-    },
-    {
-      "id": "d016-v02",
-      "en": "on",
-      "vi": "trên (có tiếp xúc)",
-      "pron_vi": "ôn",
-      "emoji": "⬆️"
-    },
-    {
-      "id": "d016-v03",
-      "en": "under",
-      "vi": "dưới",
-      "pron_vi": "ăn-đơ",
-      "emoji": "⬇️"
-    },
-    {
-      "id": "d016-v04",
-      "en": "next to",
-      "vi": "bên cạnh",
-      "pron_vi": "nếch tu",
-      "emoji": "↔️"
-    },
-    {
-      "id": "d016-v05",
-      "en": "behind",
-      "vi": "phía sau",
-      "pron_vi": "bi-hai-nđ",
-      "emoji": "⏪"
-    },
-    {
-      "id": "d016-v06",
-      "en": "in front of",
-      "vi": "phía trước",
-      "pron_vi": "in phrănt ốp",
-      "emoji": "⏩"
-    },
-    {
-      "id": "d016-v07",
-      "en": "between",
-      "vi": "ở giữa",
-      "pron_vi": "bi-tuyn",
-      "emoji": "🔀"
-    },
-    {
-      "id": "d016-v08",
-      "en": "near",
-      "vi": "gần",
-      "pron_vi": "ni-ơ",
-      "emoji": "📍"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d016-p01",
-      "en": "The remote is on the table.",
-      "vi": "Điều khiển ở trên bàn.",
-      "reply_en": "Thank you!"
-    },
-    {
-      "id": "d016-p02",
-      "en": "The cat is under the bed.",
-      "vi": "Con mèo ở dưới giường.",
-      "reply_en": "Oh, there it is."
-    },
-    {
-      "id": "d016-p03",
-      "en": "The bag is next to the chair.",
-      "vi": "Cái túi ở cạnh cái ghế.",
-      "reply_en": "I see it."
-    },
-    {
-      "id": "d016-p04",
-      "en": "Where is my phone?",
-      "vi": "Điện thoại của tôi đâu?",
-      "reply_en": "It's behind the sofa."
-    }
-  ],
-  "grammar_tip": {
-    "title": "in / on / under",
-    "explain_vi": "in = bên trong, on = bên trên và chạm vào, under = bên dưới. Dùng sau is/are để nói vị trí.",
-    "examples": [
-      "The milk is in the fridge.",
-      "The book is on the table."
-    ]
+ "day": 16,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "There is và There are",
+ "hero": "🏘️",
+ "goal": "Nói trong khu phố có gì.",
+ "vocab": [
+  {
+   "id": "e016-v01",
+   "en": "street",
+   "vi": "con phố",
+   "emoji": "🛣️",
+   "ipa": "striːt"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d016-v06",
-      "options": [
-        "on",
-        "in front of",
-        "near"
-      ],
-      "answer": "in front of"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d016-v07",
-      "options": [
-        "next to",
-        "on",
-        "between"
-      ],
-      "answer": "between"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d016-v08",
-      "options": [
-        "near",
-        "between",
-        "behind"
-      ],
-      "answer": "near"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d016-v05",
-      "options": [
-        "under",
-        "behind",
-        "near"
-      ],
-      "answer": "behind"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "behind",
-          "phía sau"
-        ],
-        [
-          "between",
-          "ở giữa"
-        ],
-        [
-          "on",
-          "trên (có tiếp xúc)"
-        ],
-        [
-          "in front of",
-          "phía trước"
-        ],
-        [
-          "near",
-          "gần"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "bên cạnh",
-      "options": [
-        "in",
-        "between",
-        "next to"
-      ],
-      "answer": "next to"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "phía trước",
-      "options": [
-        "near",
-        "in front of",
-        "under"
-      ],
-      "answer": "in front of"
-    },
-    {
-      "type": "arrange",
-      "vi": "Điều khiển ở trên bàn.",
-      "words": [
-        "is",
-        "remote",
-        "on",
-        "table.",
-        "The",
-        "the"
-      ],
-      "answer": "The remote is on the table."
-    },
-    {
-      "type": "arrange",
-      "vi": "Con mèo ở dưới giường.",
-      "words": [
-        "under",
-        "the",
-        "is",
-        "cat",
-        "bed.",
-        "The"
-      ],
-      "answer": "The cat is under the bed."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cái túi ở cạnh cái ghế.",
-      "words": [
-        "chair.",
-        "The",
-        "bag",
-        "to",
-        "next",
-        "is",
-        "the"
-      ],
-      "answer": "The bag is next to the chair."
-    },
-    {
-      "type": "arrange",
-      "vi": "Điện thoại của tôi đâu?",
-      "words": [
-        "Where",
-        "phone?",
-        "is",
-        "my"
-      ],
-      "answer": "Where is my phone?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "The remote is on the ____.",
-      "options": [
-        "in",
-        "on",
-        "table"
-      ],
-      "answer": "table"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "The cat is ____ the bed.",
-      "options": [
-        "under",
-        "between",
-        "near"
-      ],
-      "answer": "under"
-    }
-  ],
-  "review_from": [
-    14,
-    15
-  ],
-  "speaking": {
-    "scenario_vi": "Tìm đồ bị thất lạc trong nhà: hỏi và chỉ đồ đang ở đâu",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 16/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Nói đồ vật đang ở đâu bằng giới từ.\nTÌNH HUỐNG: Tìm đồ bị thất lạc trong nhà: hỏi và chỉ đồ đang ở đâu. Bạn đóng vai người nhà giúp tìm đồ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): The remote is on the table.; The cat is under the bed.; The bag is next to the chair.; Where is my phone?; in; on; under; next to\nCỤM CŨ CẦN GÀI LẠI: Where is the fridge?; Where is the soap?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e016-v02",
+   "en": "market",
+   "vi": "chợ",
+   "emoji": "🛒",
+   "ipa": "ˈmɑːrkɪt"
+  },
+  {
+   "id": "e016-v03",
+   "en": "school",
+   "vi": "trường học",
+   "emoji": "🏫",
+   "ipa": "skuːl"
+  },
+  {
+   "id": "e016-v04",
+   "en": "hospital",
+   "vi": "bệnh viện",
+   "emoji": "🏥",
+   "ipa": "ˈhɑːspɪtəl"
+  },
+  {
+   "id": "e016-v05",
+   "en": "park",
+   "vi": "công viên",
+   "emoji": "🏞️",
+   "ipa": "pɑːrk"
+  },
+  {
+   "id": "e016-v06",
+   "en": "bank",
+   "vi": "ngân hàng",
+   "emoji": "🏦",
+   "ipa": "bæŋk"
+  },
+  {
+   "id": "e016-v07",
+   "en": "coffee shop",
+   "vi": "quán cà phê",
+   "emoji": "☕",
+   "ipa": "ˈkɔːfi ʃɑːp"
+  },
+  {
+   "id": "e016-v08",
+   "en": "supermarket",
+   "vi": "siêu thị",
+   "emoji": "🏬",
+   "ipa": "ˈsuːpərˌmɑːrkɪt"
+  },
+  {
+   "id": "e016-v09",
+   "en": "neighborhood",
+   "vi": "khu phố",
+   "emoji": "🏘️",
+   "ipa": "ˈneɪbərˌhʊd"
+  },
+  {
+   "id": "e016-v10",
+   "en": "near",
+   "vi": "gần",
+   "emoji": "📌",
+   "ipa": "nɪr"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e016-p01",
+   "en": "There is a park near my house.",
+   "vi": "Có một công viên gần nhà tôi.",
+   "reply_en": "How nice!"
+  },
+  {
+   "id": "e016-p02",
+   "en": "There are two schools on my street.",
+   "vi": "Phố tôi có hai trường học.",
+   "reply_en": "Are they good?"
+  },
+  {
+   "id": "e016-p03",
+   "en": "Is there a bank near here?",
+   "vi": "Gần đây có ngân hàng không?",
+   "reply_en": "Yes, there is. It's next to the market."
+  },
+  {
+   "id": "e016-p04",
+   "en": "There isn't a supermarket here.",
+   "vi": "Ở đây không có siêu thị.",
+   "reply_en": "But there's a market."
+  }
+ ],
+ "grammar_tip": {
+  "title": "There is, There are",
+  "explain_vi": "There is đi với một vật, There are đi với nhiều vật. Phủ định: there isn't, there aren't. Hỏi: Is there, Are there. Chữ \"có\" nghĩa là \"ở đó có\" thì không dùng have.",
+  "examples": [
+   "There's a market.",
+   "There are many shops.",
+   "Is there a coffee shop?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e016-v06",
+   "say": "bank",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ngân hàng",
+    "khu phố",
+    "gần"
+   ],
+   "answer": "ngân hàng",
+   "show": "bank: ngân hàng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e016-v07",
+   "say": "coffee shop",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trường học",
+    "khu phố",
+    "quán cà phê"
+   ],
+   "answer": "quán cà phê",
+   "show": "coffee shop: quán cà phê"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e016-v10",
+   "say": "near",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "near",
+    "market",
+    "supermarket"
+   ],
+   "answer": "near",
+   "show": "near: gần"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e016-v08",
+   "say": "supermarket",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "supermarket",
+    "park",
+    "street"
+   ],
+   "answer": "supermarket",
+   "show": "supermarket: siêu thị"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "hospital",
+     "bệnh viện"
+    ],
+    [
+     "bank",
+     "ngân hàng"
+    ],
+    [
+     "park",
+     "công viên"
+    ],
+    [
+     "neighborhood",
+     "khu phố"
+    ],
+    [
+     "street",
+     "con phố"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "công viên",
+   "options": [
+    "near",
+    "park",
+    "coffee shop"
+   ],
+   "answer": "park"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chợ",
+   "options": [
+    "market",
+    "coffee shop",
+    "bank"
+   ],
+   "answer": "market"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There ___ a hospital near my house.",
+   "options": [
+    "are",
+    "am",
+    "is"
+   ],
+   "answer": "is",
+   "show": "There is a hospital near my house."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There ___ any parks here.",
+   "options": [
+    "aren't",
+    "don't",
+    "isn't"
+   ],
+   "answer": "aren't",
+   "show": "There aren't any parks here."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There ___ three banks on this street.",
+   "options": [
+    "is",
+    "be",
+    "are"
+   ],
+   "answer": "are",
+   "show": "There are three banks on this street."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ there a school near here?",
+   "options": [
+    "Is",
+    "Have",
+    "Are"
+   ],
+   "answer": "Is",
+   "show": "Is there a school near here?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Gần đây có ngân hàng không?",
+   "words": [
+    "near",
+    "a",
+    "is",
+    "there",
+    "here",
+    "bank"
+   ],
+   "answer": "is there a bank near here",
+   "show": "Is there a bank near here?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Ở đây không có siêu thị.",
+   "words": [
+    "There",
+    "here",
+    "a",
+    "isn't",
+    "supermarket"
+   ],
+   "answer": "There isn't a supermarket here",
+   "show": "There isn't a supermarket here."
+  },
+  {
+   "type": "type",
+   "audio_id": "e016-p01",
+   "say": "There is a park near my house.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "There is a park near my house."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e016-d01",
+     "who": "A",
+     "en": "Is there a supermarket near here?",
+     "vi": "Gần đây có siêu thị không?"
+    },
+    {
+     "id": "e016-d02",
+     "who": "B",
+     "en": "No, there isn't. But there's a big market.",
+     "vi": "Không có. Nhưng có một cái chợ lớn."
+    },
+    {
+     "id": "e016-d03",
+     "who": "A",
+     "en": "Are there any good coffee shops?",
+     "vi": "Có quán cà phê nào ngon không?"
+    },
+    {
+     "id": "e016-d04",
+     "who": "B",
+     "en": "Yes! There are two on my street.",
+     "vi": "Có! Phố mình có hai quán."
+    },
+    {
+     "id": "e016-d05",
+     "who": "A",
+     "en": "Great. And a bank?",
+     "vi": "Tuyệt. Còn ngân hàng?"
+    },
+    {
+     "id": "e016-d06",
+     "who": "B",
+     "en": "There's one next to the school.",
+     "vi": "Có một cái cạnh trường học."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Gần đó có siêu thị không?",
+     "options": [
+      "có hai cái",
+      "không, chỉ có chợ",
+      "có một cái"
+     ],
+     "answer": "không, chỉ có chợ"
+    },
+    {
+     "q": "Ngân hàng ở đâu?",
+     "options": [
+      "trong công viên",
+      "cạnh chợ",
+      "cạnh trường học"
+     ],
+     "answer": "cạnh trường học"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r016",
+   "text": "I live in a quiet neighborhood. There is a small market near my house. There are two schools and a park. There isn't a hospital here, but there is a doctor on the next street.",
+   "vi": "Tôi sống ở một khu phố yên tĩnh. Gần nhà có một chợ nhỏ. Có hai trường học và một công viên. Ở đây không có bệnh viện, nhưng phố bên có một bác sĩ.",
+   "questions": [
+    {
+     "q": "Khu phố có gì?",
+     "options": [
+      "chợ nhỏ và công viên",
+      "bệnh viện lớn",
+      "rạp chiếu phim"
+     ],
+     "answer": "chợ nhỏ và công viên"
+    },
+    {
+     "q": "Bác sĩ ở đâu?",
+     "options": [
+      "phố bên cạnh",
+      "cạnh trường",
+      "trong chợ"
+     ],
+     "answer": "phố bên cạnh"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Có một công viên gần nhà tôi.",
+    "answers": [
+     "There is a park near my house."
+    ]
+   },
+   {
+    "vi": "Gần đây có ngân hàng không?",
+    "answers": [
+     "Is there a bank near here?"
+    ]
+   },
+   {
+    "audio_id": "e016-d06",
+    "answers": [
+     "There's one next to the school."
+    ]
+   },
+   {
+    "audio_id": "e016-d01",
+    "answers": [
+     "Is there a supermarket near here?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "There is a park near my house.",
+    "There are two schools on my street."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể về khu phố nơi mình sống",
+  "role": "một người đang định chuyển đến khu phố của tôi"
+ },
+ "pron": {
+  "title": "Đuôi số nhiều /s/, /z/, /ɪz/",
+  "explain": "Sau p, t, k đọc /s/: cups. Sau nguyên âm và âm rung đọc /z/: chairs. Sau s, ch, sh thêm hẳn một âm /ɪz/: glasses.",
+  "words": [
+   {
+    "id": "w03-01",
+    "en": "books",
+    "ipa": "bʊks"
+   },
+   {
+    "id": "w03-02",
+    "en": "cups",
+    "ipa": "kʌps"
+   },
+   {
+    "id": "w03-03",
+    "en": "chairs",
+    "ipa": "tʃɛrz"
+   },
+   {
+    "id": "w03-04",
+    "en": "keys",
+    "ipa": "kiːz"
+   },
+   {
+    "id": "w03-05",
+    "en": "boxes",
+    "ipa": "ˈbɑːksɪz"
+   },
+   {
+    "id": "w03-06",
+    "en": "houses",
+    "ipa": "ˈhaʊzɪz"
+   }
+  ]
+ }
 }

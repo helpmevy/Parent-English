@@ -1,0 +1,839 @@
+{
+ "day": 330,
+ "month": 11,
+ "type": "test",
+ "level": "B1+",
+ "title": "Kiểm tra tháng 11",
+ "hero": "🎯",
+ "goal": "Kiểm tra từ, ngữ pháp, nghe, đọc, viết và nói của cả tháng.",
+ "vocab": [
+  {
+   "id": "e312-v01",
+   "en": "highway",
+   "vi": "đường cao tốc",
+   "emoji": "🛣️",
+   "ipa": "ˈhaɪweɪ"
+  },
+  {
+   "id": "e308-v02",
+   "en": "wholesale",
+   "vi": "bán sỉ",
+   "emoji": "🏭",
+   "ipa": "ˈhoʊlseɪl"
+  },
+  {
+   "id": "e315-v10",
+   "en": "self-awareness",
+   "vi": "sự tự hiểu mình",
+   "emoji": "🧠",
+   "ipa": "sɛlf əˈwɛrnəs"
+  },
+  {
+   "id": "e313-v07",
+   "en": "delegate",
+   "vi": "giao bớt việc",
+   "emoji": "🤲",
+   "ipa": "ˈdɛlɪˌɡeɪt"
+  },
+  {
+   "id": "e318-v02",
+   "en": "silver",
+   "vi": "bạc",
+   "emoji": "🥈",
+   "ipa": "ˈsɪlvər"
+  },
+  {
+   "id": "e304-v10",
+   "en": "leave time for",
+   "vi": "chừa thời gian cho",
+   "emoji": "⏳",
+   "ipa": "liːv taɪm fɔːr"
+  },
+  {
+   "id": "e325-v03",
+   "en": "refreshments",
+   "vi": "đồ ăn uống nhẹ",
+   "emoji": "🧃",
+   "ipa": "rɪˈfrɛʃmənts"
+  },
+  {
+   "id": "e309-v01",
+   "en": "concession",
+   "vi": "sự nhượng bộ",
+   "emoji": "🤲",
+   "ipa": "kənˈsɛʃən"
+  },
+  {
+   "id": "e312-v06",
+   "en": "tow truck",
+   "vi": "xe kéo cứu hộ",
+   "emoji": "🛻",
+   "ipa": "toʊ trʌk"
+  },
+  {
+   "id": "e328-v09",
+   "en": "furious",
+   "vi": "giận tím mặt",
+   "emoji": "🤬",
+   "ipa": "ˈfjʊriəs"
+  },
+  {
+   "id": "e323-v01",
+   "en": "in my view",
+   "vi": "theo chỗ tôi thấy",
+   "emoji": "👁️",
+   "ipa": "ɪn maɪ vjuː"
+  },
+  {
+   "id": "e306-v08",
+   "en": "highlighter",
+   "vi": "bút dạ quang",
+   "emoji": "🖍️",
+   "ipa": "ˈhaɪlaɪtər"
+  },
+  {
+   "id": "e318-v07",
+   "en": "clay",
+   "vi": "đất sét",
+   "emoji": "🏺",
+   "ipa": "kleɪ"
+  },
+  {
+   "id": "e324-v01",
+   "en": "grin",
+   "vi": "cười toe toét",
+   "emoji": "😁",
+   "ipa": "ɡrɪn"
+  },
+  {
+   "id": "e329-v10",
+   "en": "warmth",
+   "vi": "sự nồng hậu",
+   "emoji": "🔥",
+   "ipa": "wɔːrmθ"
+  },
+  {
+   "id": "e328-v08",
+   "en": "reassure",
+   "vi": "trấn an",
+   "emoji": "🤗",
+   "ipa": "ˌriːəˈʃʊr"
+  },
+  {
+   "id": "e325-v02",
+   "en": "after you",
+   "vi": "xin mời đi trước",
+   "emoji": "🚪",
+   "ipa": "ˈæftər juː"
+  },
+  {
+   "id": "e307-v07",
+   "en": "free of charge",
+   "vi": "không tính tiền",
+   "emoji": "🆓",
+   "ipa": "friː ʌv tʃɑːrdʒ"
+  },
+  {
+   "id": "e329-v09",
+   "en": "pleasure",
+   "vi": "niềm hân hạnh",
+   "emoji": "☺️",
+   "ipa": "ˈplɛʒər"
+  },
+  {
+   "id": "e326-v09",
+   "en": "handicraft",
+   "vi": "đồ thủ công",
+   "emoji": "🧺",
+   "ipa": "ˈhændɪˌkræft"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e327-p02",
+   "en": "You wrap it in lettuce and dip it in the sauce.",
+   "vi": "Cuốn trong xà lách rồi chấm nước mắm.",
+   "reply_en": "With my hands?"
+  },
+  {
+   "id": "e309-p03",
+   "en": "What matters most to you?",
+   "vi": "Với bạn điều gì quan trọng nhất?",
+   "reply_en": "Seeing my father."
+  },
+  {
+   "id": "e325-p04",
+   "en": "If you need anything, just let me know.",
+   "vi": "Cần gì cứ bảo tôi nhé.",
+   "reply_en": "That's very kind."
+  },
+  {
+   "id": "e314-p01",
+   "en": "I have eight years of experience in catering.",
+   "vi": "Tôi có tám năm kinh nghiệm nấu tiệc.",
+   "reply_en": "In what role?"
+  },
+  {
+   "id": "e303-p04",
+   "en": "This picture speaks for itself.",
+   "vi": "Bức hình này tự nó đã nói hết.",
+   "reply_en": "It certainly does."
+  },
+  {
+   "id": "e319-p01",
+   "en": "Our community needs a safe playground.",
+   "vi": "Khu mình cần một sân chơi an toàn.",
+   "reply_en": "Where would it go?"
+  },
+  {
+   "id": "e304-p01",
+   "en": "To wrap up, let me repeat the main point.",
+   "vi": "Để khép lại, cho tôi nhắc ý chính.",
+   "reply_en": "Please do."
+  },
+  {
+   "id": "e315-p01",
+   "en": "Can you tell me about a time you failed?",
+   "vi": "Bạn kể một lần mình thất bại được không?",
+   "reply_en": "Yes, I can think of one."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Những điểm đã học tháng này",
+  "explain_vi": "affect và effect • V-ing làm chủ ngữ • mustn't, don't have to, be entitled to • Giọng trang trọng, bình tĩnh • Bài nêu quan điểm • Mời và đề nghị lịch sự • Ngôn ngữ dẫn đoàn • Tả món ăn • Bốn bước xử lý • Khép chuyến thăm",
+  "examples": [
+   "Shall I carry that?",
+   "This street is famous for silver.",
+   "It's made from sticky rice.",
+   "What I can do is move you today.",
+   "We've learned a lot from you."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e318-v02",
+   "say": "silver",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🖍️",
+    "🛣️",
+    "🛻",
+    "🥈"
+   ],
+   "answer": "🥈",
+   "show": "silver: bạc"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e306-v08",
+   "say": "highlighter",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🛣️",
+    "🥈",
+    "🖍️",
+    "😁"
+   ],
+   "answer": "🖍️",
+   "show": "highlighter: bút dạ quang"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e308-v02",
+   "say": "wholesale",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bán sỉ",
+    "cười toe toét",
+    "giao bớt việc"
+   ],
+   "answer": "bán sỉ",
+   "show": "wholesale: bán sỉ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e318-v07",
+   "say": "clay",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đất sét",
+    "xin mời đi trước",
+    "niềm hân hạnh"
+   ],
+   "answer": "đất sét",
+   "show": "clay: đất sét"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e325-v03",
+   "say": "refreshments",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giận tím mặt",
+    "đường cao tốc",
+    "đồ ăn uống nhẹ"
+   ],
+   "answer": "đồ ăn uống nhẹ",
+   "show": "refreshments: đồ ăn uống nhẹ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e324-v01",
+   "say": "grin",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "highlighter",
+    "grin",
+    "furious"
+   ],
+   "answer": "grin",
+   "show": "grin: cười toe toét"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e318-v02",
+   "say": "silver",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "in my view",
+    "wholesale",
+    "silver"
+   ],
+   "answer": "silver",
+   "show": "silver: bạc"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "reassure",
+     "trấn an"
+    ],
+    [
+     "refreshments",
+     "đồ ăn uống nhẹ"
+    ],
+    [
+     "pleasure",
+     "niềm hân hạnh"
+    ],
+    [
+     "free of charge",
+     "không tính tiền"
+    ],
+    [
+     "wholesale",
+     "bán sỉ"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "furious",
+     "giận tím mặt"
+    ],
+    [
+     "reassure",
+     "trấn an"
+    ],
+    [
+     "leave time for",
+     "chừa thời gian cho"
+    ],
+    [
+     "tow truck",
+     "xe kéo cứu hộ"
+    ],
+    [
+     "delegate",
+     "giao bớt việc"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chừa thời gian cho",
+   "options": [
+    "leave time for",
+    "warmth",
+    "handicraft"
+   ],
+   "answer": "leave time for"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bút dạ quang",
+   "options": [
+    "refreshments",
+    "highlighter",
+    "clay"
+   ],
+   "answer": "highlighter"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đồ thủ công",
+   "options": [
+    "highway",
+    "handicraft",
+    "leave time for"
+   ],
+   "answer": "handicraft"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The price seems rather ___ to me.",
+   "options": [
+    "high",
+    "highly",
+    "height"
+   ],
+   "answer": "high",
+   "show": "The price seems rather high to me."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That brings me ___ my second point.",
+   "options": [
+    "to",
+    "at",
+    "in"
+   ],
+   "answer": "to",
+   "show": "That brings me to my second point."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let me find ___ and let you know.",
+   "options": [
+    "off",
+    "up",
+    "out"
+   ],
+   "answer": "out",
+   "show": "Let me find out and let you know."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Shall we go there ___ foot?",
+   "options": [
+    "on",
+    "by",
+    "with"
+   ],
+   "answer": "on",
+   "show": "Shall we go there on foot?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My talk is divided ___ three parts.",
+   "options": [
+    "by",
+    "into",
+    "at"
+   ],
+   "answer": "into",
+   "show": "My talk is divided into three parts."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm allergic ___ shellfish.",
+   "options": [
+    "to",
+    "of",
+    "with"
+   ],
+   "answer": "to",
+   "show": "I'm allergic to shellfish."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let me ___ by introducing myself.",
+   "options": [
+    "to start",
+    "start",
+    "starting"
+   ],
+   "answer": "start",
+   "show": "Let me start by introducing myself."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've signed ___ for the Saturday class.",
+   "options": [
+    "over",
+    "up",
+    "off"
+   ],
+   "answer": "up",
+   "show": "I've signed up for the Saturday class."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I look forward to ___ from you.",
+   "options": [
+    "heard",
+    "hear",
+    "hearing"
+   ],
+   "answer": "hearing",
+   "show": "I look forward to hearing from you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please make yourself at ___.",
+   "options": [
+    "house",
+    "home",
+    "place"
+   ],
+   "answer": "home",
+   "show": "Please make yourself at home."
+  },
+  {
+   "type": "arrange",
+   "vi": "Với bạn điều gì quan trọng nhất?",
+   "words": [
+    "what",
+    "to",
+    "you",
+    "most",
+    "matters"
+   ],
+   "answer": "what matters most to you",
+   "show": "What matters most to you?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Cần gì cứ bảo tôi nhé.",
+   "words": [
+    "know",
+    "anything",
+    "you",
+    "just",
+    "need",
+    "me",
+    "let",
+    "If"
+   ],
+   "answer": "If you need anything just let me know",
+   "show": "If you need anything, just let me know."
+  },
+  {
+   "type": "arrange",
+   "vi": "Khu mình cần một sân chơi an toàn.",
+   "words": [
+    "a",
+    "community",
+    "Our",
+    "playground",
+    "safe",
+    "needs"
+   ],
+   "answer": "Our community needs a safe playground",
+   "show": "Our community needs a safe playground."
+  },
+  {
+   "type": "type",
+   "audio_id": "e319-p01",
+   "say": "Our community needs a safe playground.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Our community needs a safe playground."
+  }
+ ],
+ "review_from": [
+  325,
+  326,
+  327,
+  328,
+  329
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e303-d01",
+     "who": "A",
+     "en": "Here's my slide. What do you think?",
+     "vi": ""
+    },
+    {
+     "id": "e303-d02",
+     "who": "B",
+     "en": "I think I need glasses. What are all these numbers?",
+     "vi": ""
+    },
+    {
+     "id": "e303-d03",
+     "who": "A",
+     "en": "Sales for every day of the year.",
+     "vi": ""
+    },
+    {
+     "id": "e303-d04",
+     "who": "B",
+     "en": "What do you want me to notice?",
+     "vi": ""
+    },
+    {
+     "id": "e303-d05",
+     "who": "A",
+     "en": "That we sell most in August.",
+     "vi": ""
+    },
+    {
+     "id": "e303-d06",
+     "who": "B",
+     "en": "Then show me twelve columns, and color August red.",
+     "vi": ""
+    },
+    {
+     "id": "e303-d07",
+     "who": "A",
+     "en": "Only twelve?",
+     "vi": ""
+    },
+    {
+     "id": "e303-d08",
+     "who": "B",
+     "en": "If I see three hundred and sixty-five, I'll notice nothing at all.",
+     "vi": ""
+    },
+    {
+     "id": "e329-d01",
+     "who": "A",
+     "en": "Is that everything? Passport, ticket, coconut candy?",
+     "vi": ""
+    },
+    {
+     "id": "e329-d02",
+     "who": "B",
+     "en": "Three boxes of it. I'm not sure the bag will close.",
+     "vi": ""
+    },
+    {
+     "id": "e329-d03",
+     "who": "A",
+     "en": "This is a little something from the workshop.",
+     "vi": ""
+    },
+    {
+     "id": "e329-d04",
+     "who": "B",
+     "en": "A shirt! With my name on it.",
+     "vi": ""
+    },
+    {
+     "id": "e329-d05",
+     "who": "A",
+     "en": "The team sewed it last night. One sleeve may be longer.",
+     "vi": ""
+    },
+    {
+     "id": "e329-d06",
+     "who": "B",
+     "en": "Then I'll treasure it even more.",
+     "vi": ""
+    },
+    {
+     "id": "e329-d07",
+     "who": "A",
+     "en": "What will you tell people at home?",
+     "vi": ""
+    },
+    {
+     "id": "e329-d08",
+     "who": "B",
+     "en": "That I came to check a factory and found friends. And that it's never cool here.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What was wrong with the slide?",
+     "options": [
+      "No numbers at all",
+      "The wrong month",
+      "Too many numbers"
+     ],
+     "answer": "Too many numbers"
+    },
+    {
+     "q": "What should be colored red?",
+     "options": [
+      "January",
+      "August",
+      "Every column"
+     ],
+     "answer": "August"
+    },
+    {
+     "q": "What gift does the guest receive?",
+     "options": [
+      "A painting",
+      "A box of tea",
+      "A shirt with their name"
+     ],
+     "answer": "A shirt with their name"
+    },
+    {
+     "q": "What was the original purpose of the visit?",
+     "options": [
+      "To take a vacation",
+      "To learn cooking",
+      "To check a factory"
+     ],
+     "answer": "To check a factory"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r330",
+   "text": "The foreign professor was supposed to stay with us for two nights while she studied our village's way of storing seed rice. On the third morning the river rose and cut the only road. Nobody had prepared for a guest who could not leave. My father, who had given a very fine speech of welcome, had no second speech. By the fourth day she had stopped being a guest. She was given a basket and sent to pick beans. My grandmother, who speaks no English, corrected the way she held the knife, and she corrected the way my grandmother took her medicine. On the seventh day the road opened. The professor looked at her clean shoes and her bag, and then at the sky, for a long time. \"It may rain again,\" she said hopefully. My grandmother understood this without any help. \"Tell her,\" she said, \"that rain or no rain, the beans are not finished.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why couldn't the professor leave?",
+     "options": [
+      "The river cut the road",
+      "Her research had failed",
+      "She had lost her passport"
+     ],
+     "answer": "The river cut the road"
+    },
+    {
+     "q": "What job was she given?",
+     "options": [
+      "Cooking soup",
+      "Teaching children",
+      "Picking beans"
+     ],
+     "answer": "Picking beans"
+    },
+    {
+     "q": "Why did she say that it might rain again?",
+     "options": [
+      "She was afraid of floods",
+      "She wanted to stay longer",
+      "She studied the weather"
+     ],
+     "answer": "She wanted to stay longer"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Như tôi đã nói lúc trước, chúng tôi cần thêm người.",
+    "answers": [
+     "As I mentioned earlier, we need more people.",
+     "As I said earlier, we need more people.",
+     "As I mentioned before, we need more staff.",
+     "As I mentioned earlier, we need more staff."
+    ]
+   },
+   {
+    "vi": "Tôi học việc rất nhanh.",
+    "answers": [
+     "I am a quick learner.",
+     "I learn very quickly.",
+     "I learn new things quickly."
+    ]
+   },
+   {
+    "vi": "Giúp đỡ người khác làm tôi vui.",
+    "answers": [
+     "Helping others makes me happy.",
+     "Helping other people makes me happy."
+    ]
+   },
+   {
+    "vi": "Tôi muốn lắm nhưng e là tôi không thể.",
+    "answers": [
+     "I would love to, but I am afraid I cannot.",
+     "I would like to, but I am afraid I cannot.",
+     "I would love to, but unfortunately I cannot.",
+     "I would love to, but I cannot."
+    ]
+   },
+   {
+    "vi": "Tôi viết thư để ứng tuyển vị trí kế toán.",
+    "answers": [
+     "I am writing to apply for the position of accountant.",
+     "I am writing to apply for the accountant position.",
+     "I am writing to apply for the job of accountant.",
+     "I am writing to apply for the post of accountant."
+    ]
+   },
+   {
+    "vi": "Bạn bớt cho tôi được không?",
+    "answers": [
+     "Could you give me a discount?",
+     "Can you give me a discount?",
+     "Could you do any better on the price?",
+     "Can you lower the price?",
+     "Could you lower the price?"
+    ]
+   },
+   {
+    "audio_id": "e329-d06",
+    "answers": [
+     "Then I'll treasure it even more."
+    ]
+   },
+   {
+    "audio_id": "e303-d01",
+    "answers": [
+     "Here's my slide. What do you think?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết một bài nói ngắn ba phần về một việc bạn muốn mọi người ủng hộ.",
+   "size": "100–120 từ",
+   "words": 95
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phỏng vấn kiểm tra tháng 11: Luật lệ và quyền lợi, Đơn khiếu nại, Phát biểu quan điểm, Đón khách phương xa, Làm người dẫn đoàn, Giới thiệu món Việt, Xử lý khách phàn nàn, Tiễn khách",
+  "role": "giám khảo thân thiện"
+ },
+ "pron": {
+  "title": "Âm /ʒ/",
+  "explain": "Chu môi như /ʃ/ nhưng rung dây thanh. Hay gặp trong usually, decision, pleasure. Tiếng Việt không có âm này nên phải nghe thật kỹ.",
+  "words": [
+   {
+    "id": "w55-01",
+    "en": "usually",
+    "ipa": "ˈjuːʒuːəli"
+   },
+   {
+    "id": "w55-02",
+    "en": "measure",
+    "ipa": "ˈmɛʒər"
+   },
+   {
+    "id": "w55-03",
+    "en": "decision",
+    "ipa": "dɪˈsɪʒən"
+   },
+   {
+    "id": "w55-04",
+    "en": "pleasure",
+    "ipa": "ˈplɛʒər"
+   },
+   {
+    "id": "w55-05",
+    "en": "television",
+    "ipa": "ˈtɛlɪˌvɪʒən"
+   },
+   {
+    "id": "w55-06",
+    "en": "Asia",
+    "ipa": "ˈeɪʒə"
+   }
+  ]
+ }
+}

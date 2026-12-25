@@ -1,264 +1,454 @@
 {
-  "day": 20,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Thứ, ngày, tháng",
-  "hero": "📅",
-  "goal": "Cuối ngày bạn có thể: Hỏi thứ, ngày, hẹn lịch rảnh.",
-  "vocab": [
-    {
-      "id": "d020-v01",
-      "en": "Monday",
-      "vi": "thứ Hai",
-      "pron_vi": "măn-đây",
-      "emoji": "📅"
-    },
-    {
-      "id": "d020-v02",
-      "en": "Friday",
-      "vi": "thứ Sáu",
-      "pron_vi": "phrai-đây",
-      "emoji": "📅"
-    },
-    {
-      "id": "d020-v03",
-      "en": "Saturday",
-      "vi": "thứ Bảy",
-      "pron_vi": "xát-tơ-đây",
-      "emoji": "📅"
-    },
-    {
-      "id": "d020-v04",
-      "en": "Sunday",
-      "vi": "Chủ nhật",
-      "pron_vi": "xăn-đây",
-      "emoji": "📅"
-    },
-    {
-      "id": "d020-v05",
-      "en": "today",
-      "vi": "hôm nay",
-      "pron_vi": "tu-đây",
-      "emoji": "📆"
-    },
-    {
-      "id": "d020-v06",
-      "en": "tomorrow",
-      "vi": "ngày mai",
-      "pron_vi": "tu-mó-rô",
-      "emoji": "➡️"
-    },
-    {
-      "id": "d020-v07",
-      "en": "yesterday",
-      "vi": "hôm qua",
-      "pron_vi": "ye-xờ-tờ-đây",
-      "emoji": "⬅️"
-    },
-    {
-      "id": "d020-v08",
-      "en": "weekend",
-      "vi": "cuối tuần",
-      "pron_vi": "uýc-kend",
-      "emoji": "🎉"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d020-p01",
-      "en": "What day is it today?",
-      "vi": "Hôm nay là thứ mấy?",
-      "reply_en": "It's Monday."
-    },
-    {
-      "id": "d020-p02",
-      "en": "My birthday is in May.",
-      "vi": "Sinh nhật tôi vào tháng Năm.",
-      "reply_en": "Happy early birthday!"
-    },
-    {
-      "id": "d020-p03",
-      "en": "I'm free on Sunday.",
-      "vi": "Tôi rảnh vào Chủ nhật.",
-      "reply_en": "Great, let's meet."
-    },
-    {
-      "id": "d020-p04",
-      "en": "See you on Friday.",
-      "vi": "Hẹn gặp thứ Sáu.",
-      "reply_en": "See you!"
-    }
-  ],
-  "grammar_tip": {
-    "title": "on / in / at",
-    "explain_vi": "on + thứ/ngày (on Monday), in + tháng/năm (in May), at + giờ (at nine). Ba giới từ này dùng rất nhiều.",
-    "examples": [
-      "on Friday",
-      "in May",
-      "at 7 o'clock"
-    ]
+ "day": 20,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Bảy ngày trong tuần",
+ "hero": "📆",
+ "goal": "Nói đủ bảy thứ và lịch trong tuần.",
+ "vocab": [
+  {
+   "id": "e020-v01",
+   "en": "Monday",
+   "vi": "thứ Hai",
+   "emoji": "~day:T2",
+   "ipa": "ˈmʌndeɪ"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d020-v01",
-      "options": [
-        "Friday",
-        "Monday",
-        "weekend"
-      ],
-      "answer": "Monday"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d020-v04",
-      "options": [
-        "today",
-        "Sunday",
-        "tomorrow"
-      ],
-      "answer": "Sunday"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d020-v06",
-      "options": [
-        "today",
-        "tomorrow",
-        "Saturday"
-      ],
-      "answer": "tomorrow"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d020-v03",
-      "options": [
-        "Saturday",
-        "Monday",
-        "weekend"
-      ],
-      "answer": "Saturday"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "Saturday",
-          "thứ Bảy"
-        ],
-        [
-          "Friday",
-          "thứ Sáu"
-        ],
-        [
-          "tomorrow",
-          "ngày mai"
-        ],
-        [
-          "yesterday",
-          "hôm qua"
-        ],
-        [
-          "Sunday",
-          "Chủ nhật"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "thứ Bảy",
-      "options": [
-        "Saturday",
-        "today",
-        "Friday"
-      ],
-      "answer": "Saturday"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "cuối tuần",
-      "options": [
-        "weekend",
-        "Monday",
-        "Saturday"
-      ],
-      "answer": "weekend"
-    },
-    {
-      "type": "arrange",
-      "vi": "Hôm nay là thứ mấy?",
-      "words": [
-        "day",
-        "today?",
-        "it",
-        "is",
-        "What"
-      ],
-      "answer": "What day is it today?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Sinh nhật tôi vào tháng Năm.",
-      "words": [
-        "is",
-        "in",
-        "May.",
-        "My",
-        "birthday"
-      ],
-      "answer": "My birthday is in May."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi rảnh vào Chủ nhật.",
-      "words": [
-        "on",
-        "free",
-        "I'm",
-        "Sunday."
-      ],
-      "answer": "I'm free on Sunday."
-    },
-    {
-      "type": "arrange",
-      "vi": "Hẹn gặp thứ Sáu.",
-      "words": [
-        "you",
-        "on",
-        "Friday.",
-        "See"
-      ],
-      "answer": "See you on Friday."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What day is it ____?",
-      "options": [
-        "tomorrow",
-        "Friday",
-        "today"
-      ],
-      "answer": "today"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "My ____ is in May.",
-      "options": [
-        "birthday",
-        "Friday",
-        "weekend"
-      ],
-      "answer": "birthday"
-    }
-  ],
-  "review_from": [
-    17,
-    19
-  ],
-  "speaking": {
-    "scenario_vi": "Hẹn lịch: hỏi thứ, ngày, tháng và khi nào rảnh",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 20/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Hỏi thứ, ngày, hẹn lịch rảnh.\nTÌNH HUỐNG: Hẹn lịch: hỏi thứ, ngày, tháng và khi nào rảnh. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What day is it today?; My birthday is in May.; I'm free on Sunday.; See you on Friday.; Monday; Friday; Saturday; Sunday\nCỤM CŨ CẦN GÀI LẠI: What time is it?; It's half past six.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e020-v02",
+   "en": "Tuesday",
+   "vi": "thứ Ba",
+   "emoji": "~day:T3",
+   "ipa": "ˈtuːzdeɪ"
+  },
+  {
+   "id": "e020-v03",
+   "en": "Wednesday",
+   "vi": "thứ Tư",
+   "emoji": "~day:T4",
+   "ipa": "ˈwɛnzdeɪ"
+  },
+  {
+   "id": "e020-v04",
+   "en": "Thursday",
+   "vi": "thứ Năm",
+   "emoji": "~day:T5",
+   "ipa": "ˈθɜːrzdeɪ"
+  },
+  {
+   "id": "e020-v05",
+   "en": "Friday",
+   "vi": "thứ Sáu",
+   "emoji": "~day:T6",
+   "ipa": "ˈfraɪdeɪ"
+  },
+  {
+   "id": "e020-v06",
+   "en": "Saturday",
+   "vi": "thứ Bảy",
+   "emoji": "~day:T7",
+   "ipa": "ˈsætərˌdeɪ"
+  },
+  {
+   "id": "e020-v07",
+   "en": "Sunday",
+   "vi": "Chủ nhật",
+   "emoji": "~day:CN",
+   "ipa": "ˈsʌndeɪ"
+  },
+  {
+   "id": "e020-v08",
+   "en": "week",
+   "vi": "tuần",
+   "emoji": "🗓️",
+   "ipa": "wiːk"
+  },
+  {
+   "id": "e020-v09",
+   "en": "weekend",
+   "vi": "cuối tuần",
+   "emoji": "🏖️",
+   "ipa": "ˈwiːkɛnd"
+  },
+  {
+   "id": "e020-v10",
+   "en": "tomorrow",
+   "vi": "ngày mai",
+   "emoji": "➡️",
+   "ipa": "təˈmɑːroʊ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e020-p01",
+   "en": "What day is it today?",
+   "vi": "Hôm nay là thứ mấy?",
+   "reply_en": "It's Tuesday."
+  },
+  {
+   "id": "e020-p02",
+   "en": "I'm free on Saturday.",
+   "vi": "Thứ Bảy tôi rảnh.",
+   "reply_en": "Great! See you then."
+  },
+  {
+   "id": "e020-p03",
+   "en": "Are you busy on Friday?",
+   "vi": "Thứ Sáu bạn bận không?",
+   "reply_en": "Yes, I am. Sorry."
+  },
+  {
+   "id": "e020-p04",
+   "en": "I have English class on Wednesday.",
+   "vi": "Thứ Tư tôi có lớp tiếng Anh.",
+   "reply_en": "Good luck!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "on + thứ",
+  "explain_vi": "Dùng on trước thứ: on Monday. Thứ luôn viết hoa. Cuối tuần: on the weekend.",
+  "examples": [
+   "on Monday",
+   "on Friday morning",
+   "on the weekend"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e020-v02",
+   "say": "Tuesday",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thứ Ba",
+    "Chủ nhật",
+    "tuần"
+   ],
+   "answer": "thứ Ba",
+   "show": "Tuesday: thứ Ba"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e020-v01",
+   "say": "Monday",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tuần",
+    "thứ Bảy",
+    "thứ Hai"
+   ],
+   "answer": "thứ Hai",
+   "show": "Monday: thứ Hai"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e020-v08",
+   "say": "week",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "week",
+    "Tuesday",
+    "Wednesday"
+   ],
+   "answer": "week",
+   "show": "week: tuần"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e020-v07",
+   "say": "Sunday",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "Monday",
+    "Sunday",
+    "Thursday"
+   ],
+   "answer": "Sunday",
+   "show": "Sunday: Chủ nhật"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "Tuesday",
+     "thứ Ba"
+    ],
+    [
+     "Wednesday",
+     "thứ Tư"
+    ],
+    [
+     "Sunday",
+     "Chủ nhật"
+    ],
+    [
+     "week",
+     "tuần"
+    ],
+    [
+     "Thursday",
+     "thứ Năm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thứ Năm",
+   "options": [
+    "week",
+    "tomorrow",
+    "Thursday"
+   ],
+   "answer": "Thursday"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thứ Sáu",
+   "options": [
+    "Saturday",
+    "Tuesday",
+    "Friday"
+   ],
+   "answer": "Friday"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Saturday and Sunday are the ___.",
+   "options": [
+    "today",
+    "week",
+    "weekend"
+   ],
+   "answer": "weekend",
+   "show": "Saturday and Sunday are the weekend."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "See you ___ Thursday.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "on",
+   "show": "See you on Thursday."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Today is Monday. Tomorrow is ___.",
+   "options": [
+    "Sunday",
+    "Tuesday",
+    "Thursday"
+   ],
+   "answer": "Tuesday",
+   "show": "Today is Monday. Tomorrow is Tuesday."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ day is it today?",
+   "options": [
+    "What",
+    "Who",
+    "Where"
+   ],
+   "answer": "What",
+   "show": "What day is it today?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Thứ Bảy tôi rảnh.",
+   "words": [
+    "on",
+    "free",
+    "Saturday",
+    "I'm"
+   ],
+   "answer": "I'm free on Saturday",
+   "show": "I'm free on Saturday.",
+   "also": [
+    "on saturday i'm free"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Thứ Sáu bạn bận không?",
+   "words": [
+    "busy",
+    "you",
+    "Friday",
+    "Are",
+    "on"
+   ],
+   "answer": "Are you busy on Friday",
+   "show": "Are you busy on Friday?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e020-p02",
+   "say": "I'm free on Saturday.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'm free on Saturday."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e020-d01",
+     "who": "A",
+     "en": "Are you free on Tuesday?",
+     "vi": "Thứ Ba bạn rảnh không?"
+    },
+    {
+     "id": "e020-d02",
+     "who": "B",
+     "en": "No, sorry. I work on Tuesday and Thursday.",
+     "vi": "Không, xin lỗi. Thứ Ba và thứ Năm mình đi làm."
+    },
+    {
+     "id": "e020-d03",
+     "who": "A",
+     "en": "How about Saturday?",
+     "vi": "Thế thứ Bảy thì sao?"
+    },
+    {
+     "id": "e020-d04",
+     "who": "B",
+     "en": "Saturday morning is fine.",
+     "vi": "Sáng thứ Bảy được."
+    },
+    {
+     "id": "e020-d05",
+     "who": "A",
+     "en": "Great. See you on Saturday!",
+     "vi": "Tuyệt. Hẹn gặp thứ Bảy!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người thứ hai đi làm ngày nào?",
+     "options": [
+      "thứ Bảy",
+      "thứ Hai và thứ Sáu",
+      "thứ Ba và thứ Năm"
+     ],
+     "answer": "thứ Ba và thứ Năm"
+    },
+    {
+     "q": "Họ hẹn gặp khi nào?",
+     "options": [
+      "tối Chủ nhật",
+      "sáng thứ Bảy",
+      "sáng thứ Ba"
+     ],
+     "answer": "sáng thứ Bảy"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r020",
+   "text": "My week is busy. On Monday and Wednesday, I have English class. On Friday, I visit my parents. On Saturday, I go to the market. Sunday is my favorite day because I don't work.",
+   "vi": "Tuần của tôi bận. Thứ Hai và thứ Tư tôi học tiếng Anh. Thứ Sáu tôi thăm bố mẹ. Thứ Bảy tôi đi chợ. Chủ nhật là ngày tôi thích nhất vì không đi làm.",
+   "questions": [
+    {
+     "q": "Người viết đi chợ ngày nào?",
+     "options": [
+      "thứ Bảy",
+      "thứ Sáu",
+      "Chủ nhật"
+     ],
+     "answer": "thứ Bảy"
+    },
+    {
+     "q": "Vì sao thích Chủ nhật?",
+     "options": [
+      "vì không đi làm",
+      "vì được đi chợ",
+      "vì được đi học"
+     ],
+     "answer": "vì không đi làm"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Hôm nay là thứ mấy?",
+    "answers": [
+     "What day is it today?",
+     "What day is today?",
+     "What day is it?"
+    ]
+   },
+   {
+    "vi": "Thứ Sáu tôi bận.",
+    "answers": [
+     "I am busy on Friday."
+    ]
+   },
+   {
+    "audio_id": "e020-d02",
+    "answers": [
+     "No, sorry. I work on Tuesday and Thursday."
+    ]
+   },
+   {
+    "audio_id": "e020-d03",
+    "answers": [
+     "How about Saturday?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I'm free on Saturday.",
+    "I have English class on Wednesday."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hẹn gặp nhau trong tuần",
+  "role": "một người bạn muốn hẹn gặp"
+ },
+ "pron": {
+  "title": "Âm /θ/ và /ð/",
+  "explain": "Đặt đầu lưỡi giữa hai hàm răng rồi đẩy hơi. three, thank đọc không rung cổ; this, mother có rung. Đừng đọc thành t, đ, s hay d.",
+  "words": [
+   {
+    "id": "w04-01",
+    "en": "three",
+    "ipa": "θriː"
+   },
+   {
+    "id": "w04-02",
+    "en": "thank",
+    "ipa": "θæŋk"
+   },
+   {
+    "id": "w04-03",
+    "en": "Thursday",
+    "ipa": "ˈθɜːrzdeɪ"
+   },
+   {
+    "id": "w04-04",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w04-05",
+    "en": "that",
+    "ipa": "ðæt"
+   },
+   {
+    "id": "w04-06",
+    "en": "mother",
+    "ipa": "ˈmʌðər"
+   }
+  ]
+ }
 }

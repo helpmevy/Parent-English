@@ -1,0 +1,466 @@
+{
+ "day": 242,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Của ai: whose",
+ "hero": "🔑",
+ "goal": "Chỉ người qua thứ họ sở hữu và hỏi đồ của ai.",
+ "vocab": [
+  {
+   "id": "e242-v01",
+   "en": "owner",
+   "vi": "chủ nhân của món đồ",
+   "emoji": "🙋",
+   "ipa": "ˈoʊnər"
+  },
+  {
+   "id": "e242-v02",
+   "en": "belongings",
+   "vi": "đồ đạc cá nhân",
+   "emoji": "🎒",
+   "ipa": "bɪˈlɔːŋɪŋz"
+  },
+  {
+   "id": "e242-v03",
+   "en": "turn in",
+   "vi": "nộp lại đồ nhặt được",
+   "emoji": "📥",
+   "ipa": "tɜːrn ɪn"
+  },
+  {
+   "id": "e242-v04",
+   "en": "claim",
+   "vi": "đến nhận lại",
+   "emoji": "🙌",
+   "ipa": "kleɪm"
+  },
+  {
+   "id": "e242-v05",
+   "en": "briefcase",
+   "vi": "cặp đựng tài liệu",
+   "emoji": "💼",
+   "ipa": "ˈbriːfkeɪs"
+  },
+  {
+   "id": "e242-v06",
+   "en": "engraved",
+   "vi": "được khắc chữ",
+   "emoji": "✒️",
+   "ipa": "ɪnˈɡreɪvd"
+  },
+  {
+   "id": "e242-v07",
+   "en": "initials",
+   "vi": "chữ cái viết tắt tên",
+   "emoji": "🔤",
+   "ipa": "ɪˈnɪʃəlz"
+  },
+  {
+   "id": "e242-v08",
+   "en": "leather",
+   "vi": "da thuộc",
+   "emoji": "👜",
+   "ipa": "ˈlɛðər"
+  },
+  {
+   "id": "e242-v09",
+   "en": "strap",
+   "vi": "dây đeo",
+   "emoji": "🎗️",
+   "ipa": "stræp"
+  },
+  {
+   "id": "e242-v10",
+   "en": "hearing aid",
+   "vi": "máy trợ thính",
+   "emoji": "🦻",
+   "ipa": "ˈhɪrɪŋ eɪd"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e242-p01",
+   "en": "Whose bag is this?",
+   "vi": "Cái túi này của ai?",
+   "reply_en": "I think it's mine."
+  },
+  {
+   "id": "e242-p02",
+   "en": "That's the man whose phone we found.",
+   "vi": "Đó là người mà mình nhặt được điện thoại.",
+   "reply_en": "Let's tell him."
+  },
+  {
+   "id": "e242-p03",
+   "en": "The woman whose bag was stolen is at the desk.",
+   "vi": "Người phụ nữ bị mất túi đang ở quầy.",
+   "reply_en": "Poor thing."
+  },
+  {
+   "id": "e242-p04",
+   "en": "It has my initials on the strap.",
+   "vi": "Trên dây đeo có chữ cái tên tôi.",
+   "reply_en": "Then it's yours."
+  }
+ ],
+ "grammar_tip": {
+  "title": "whose chỉ sở hữu",
+  "explain_vi": "whose + danh từ thay cho his, her, their: the man whose car... Câu hỏi: Whose...? Đừng nhầm với who's (who is, who has).",
+  "examples": [
+   "I know a girl whose mother is a pilot.",
+   "Whose turn is it?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e242-v02",
+   "say": "belongings",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đến nhận lại",
+    "đồ đạc cá nhân",
+    "chữ cái viết tắt tên"
+   ],
+   "answer": "đồ đạc cá nhân",
+   "show": "belongings: đồ đạc cá nhân"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e242-v09",
+   "say": "strap",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "da thuộc",
+    "dây đeo",
+    "nộp lại đồ nhặt được"
+   ],
+   "answer": "dây đeo",
+   "show": "strap: dây đeo"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e242-v06",
+   "say": "engraved",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "briefcase",
+    "owner",
+    "engraved"
+   ],
+   "answer": "engraved",
+   "show": "engraved: được khắc chữ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e242-v07",
+   "say": "initials",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "hearing aid",
+    "initials",
+    "briefcase"
+   ],
+   "answer": "initials",
+   "show": "initials: chữ cái viết tắt tên"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "initials",
+     "chữ cái viết tắt tên"
+    ],
+    [
+     "engraved",
+     "được khắc chữ"
+    ],
+    [
+     "briefcase",
+     "cặp đựng tài liệu"
+    ],
+    [
+     "hearing aid",
+     "máy trợ thính"
+    ],
+    [
+     "leather",
+     "da thuộc"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đến nhận lại",
+   "options": [
+    "initials",
+    "briefcase",
+    "claim"
+   ],
+   "answer": "claim"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chủ nhân của món đồ",
+   "options": [
+    "owner",
+    "turn in",
+    "engraved"
+   ],
+   "answer": "owner"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The boy ___ bike I borrowed wants it back.",
+   "options": [
+    "whose",
+    "that",
+    "who"
+   ],
+   "answer": "whose",
+   "show": "The boy whose bike I borrowed wants it back."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She's the neighbor ___ dog sings at night.",
+   "options": [
+    "which",
+    "whose",
+    "who"
+   ],
+   "answer": "whose",
+   "show": "She's the neighbor whose dog sings at night."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ coming to dinner tonight?",
+   "options": [
+    "Whom",
+    "Whose",
+    "Who's"
+   ],
+   "answer": "Who's",
+   "show": "Who's coming to dinner tonight?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ keys are these?",
+   "options": [
+    "Whose",
+    "Who's",
+    "Who"
+   ],
+   "answer": "Whose",
+   "show": "Whose keys are these?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Đó là người mà mình nhặt được điện thoại.",
+   "words": [
+    "man",
+    "whose",
+    "found",
+    "That's",
+    "the",
+    "phone",
+    "we"
+   ],
+   "answer": "That's the man whose phone we found",
+   "show": "That's the man whose phone we found."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cái túi này của ai?",
+   "words": [
+    "this",
+    "is",
+    "bag",
+    "Whose"
+   ],
+   "answer": "Whose bag is this",
+   "show": "Whose bag is this?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e242-p04",
+   "say": "It has my initials on the strap.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It has my initials on the strap."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e242-d01",
+     "who": "A",
+     "en": "Excuse me, somebody left this briefcase on the bench.",
+     "vi": ""
+    },
+    {
+     "id": "e242-d02",
+     "who": "B",
+     "en": "Thank you. Is there a name on it?",
+     "vi": ""
+    },
+    {
+     "id": "e242-d03",
+     "who": "A",
+     "en": "Only some initials near the handle: T.H.",
+     "vi": ""
+    },
+    {
+     "id": "e242-d04",
+     "who": "B",
+     "en": "There's a guest whose name is Tran Hai in room six.",
+     "vi": ""
+    },
+    {
+     "id": "e242-d05",
+     "who": "A",
+     "en": "Is that the one whose taxi has just left?",
+     "vi": ""
+    },
+    {
+     "id": "e242-d06",
+     "who": "B",
+     "en": "No, that's a woman whose hat is still on the counter.",
+     "vi": ""
+    },
+    {
+     "id": "e242-d07",
+     "who": "A",
+     "en": "People leave everything here.",
+     "vi": ""
+    },
+    {
+     "id": "e242-d08",
+     "who": "B",
+     "en": "Last week a man forgot his wife. He came back very fast.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What did the first speaker find?",
+     "options": [
+      "A phone",
+      "A hat",
+      "A briefcase"
+     ],
+     "answer": "A briefcase"
+    },
+    {
+     "q": "What did one man leave behind last week?",
+     "options": [
+      "His suitcase",
+      "His wallet",
+      "His wife"
+     ],
+     "answer": "His wife"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r242",
+   "text": "The lost-and-found room at our bus station is run by Mr. Tam, whose memory is famous. On his shelves there are umbrellas, single shoes, a set of false teeth and a drum. Most people come back within a day, but the drum has been there for three years. Once a woman whose wedding ring was lost cried so much that Mr. Tam searched two buses on his knees. He found it. She offered him money, which he refused. Now she sends him a cake every year, which he accepts immediately.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What is Mr. Tam famous for?",
+     "options": [
+      "His drumming",
+      "His memory",
+      "His cooking"
+     ],
+     "answer": "His memory"
+    },
+    {
+     "q": "How does the woman thank him now?",
+     "options": [
+      "With money",
+      "With an umbrella",
+      "With a cake every year"
+     ],
+     "answer": "With a cake every year"
+    },
+    {
+     "q": "What has been in the room for three years?",
+     "options": [
+      "A raincoat",
+      "A wedding ring",
+      "A drum"
+     ],
+     "answer": "A drum"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cái ô này của ai?",
+    "answers": [
+     "Whose umbrella is this?"
+    ]
+   },
+   {
+    "vi": "Tôi biết một người có con trai làm phi công.",
+    "answers": [
+     "I know a man whose son is a pilot.",
+     "I know a woman whose son is a pilot.",
+     "I know someone whose son is a pilot.",
+     "I know a person whose son is a pilot."
+    ]
+   },
+   {
+    "audio_id": "e242-d05",
+    "answers": [
+     "Is that the one whose taxi has just left?"
+    ]
+   },
+   {
+    "audio_id": "e242-d07",
+    "answers": [
+     "People leave everything here."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết thông báo tìm chủ nhân món đồ bạn nhặt được. Dùng \"whose\".",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nhặt được đồ bỏ quên và tìm chủ nhân",
+  "role": "nhân viên ở bàn lễ tân"
+ },
+ "pron": {
+  "title": "Ngắt nghỉ ở dấu phẩy",
+  "explain": "Khi liệt kê, lên giọng nhẹ ở mỗi món và xuống giọng ở món cuối để người nghe biết bạn đã nói xong. Phần thêm vào giữa hai dấu phẩy thì nghỉ ngắn trước và sau, đọc thấp giọng hơn.",
+  "words": [
+   {
+    "id": "w41-01",
+    "en": "rice, fish, and soup",
+    "ipa": "raɪs fɪʃ ænd suːp"
+   },
+   {
+    "id": "w41-02",
+    "en": "Monday, Tuesday, and Friday",
+    "ipa": "ˈmʌndeɪ ˈtuːzdeɪ ænd ˈfraɪdeɪ"
+   },
+   {
+    "id": "w41-03",
+    "en": "read, write, and speak",
+    "ipa": "riːd raɪt ænd spiːk"
+   },
+   {
+    "id": "w41-04",
+    "en": "my uncle, who is eighty, still drives",
+    "ipa": "maɪ ˈʌŋkəl huː ɪz ˈeɪti stɪl draɪvz"
+   }
+  ]
+ }
+}

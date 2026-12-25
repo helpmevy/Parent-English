@@ -1,264 +1,471 @@
 {
-  "day": 118,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Gọi điện đặt chỗ, để lại lời nhắn",
-  "hero": "📲",
-  "goal": "Cuối ngày bạn có thể: gọi điện đặt chỗ và để lại lời nhắn.",
-  "vocab": [
-    {
-      "id": "d118-v01",
-      "en": "speak to",
-      "vi": "nói chuyện với",
-      "emoji": "☎️"
-    },
-    {
-      "id": "d118-v02",
-      "en": "hold on",
-      "vi": "chờ máy",
-      "emoji": "⏳"
-    },
-    {
-      "id": "d118-v03",
-      "en": "leave a message",
-      "vi": "để lại lời nhắn",
-      "emoji": "📝"
-    },
-    {
-      "id": "d118-v04",
-      "en": "take a message",
-      "vi": "ghi lời nhắn",
-      "emoji": "✍️"
-    },
-    {
-      "id": "d118-v05",
-      "en": "call back",
-      "vi": "gọi lại",
-      "emoji": "↩️"
-    },
-    {
-      "id": "d118-v06",
-      "en": "available",
-      "vi": "có mặt",
-      "emoji": "✅"
-    },
-    {
-      "id": "d118-v07",
-      "en": "spell",
-      "vi": "đánh vần",
-      "emoji": "🔡"
-    },
-    {
-      "id": "d118-v08",
-      "en": "number",
-      "vi": "số",
-      "emoji": "🔢"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d118-p01",
-      "en": "Could I speak to Mr. Nam, please?",
-      "vi": "Cho tôi nói chuyện với ông Nam.",
-      "reply_en": "Hold on, please."
-    },
-    {
-      "id": "d118-p02",
-      "en": "He isn't available. Can I take a message?",
-      "vi": "Ông ấy không có mặt. Tôi ghi lời nhắn nhé?",
-      "reply_en": "Yes, please."
-    },
-    {
-      "id": "d118-p03",
-      "en": "Please ask him to call me back.",
-      "vi": "Nhờ ông ấy gọi lại cho tôi.",
-      "reply_en": "Sure."
-    },
-    {
-      "id": "d118-p04",
-      "en": "Could you spell your name, please?",
-      "vi": "Bạn đánh vần tên giúp tôi được không?",
-      "reply_en": "L-I-N-H."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Gọi điện lịch sự",
-    "explain_vi": "Could I speak to...? Can I take a message? Please ask him/her to call me back. This is + tên (khi tự giới thiệu qua điện thoại).",
-    "examples": [
-      "This is Linh speaking."
-    ]
+ "day": 118,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Tết và phong tục",
+ "hero": "🧧",
+ "goal": "Giải thích ngày Tết cho người nước ngoài.",
+ "vocab": [
+  {
+   "id": "e118-v01",
+   "en": "Lunar New Year",
+   "vi": "Tết Âm lịch",
+   "emoji": "🧨",
+   "ipa": "ˈluːnər nuː jɪr"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d118-v02",
-      "options": [
-        "call back",
-        "hold on",
-        "leave a message"
-      ],
-      "answer": "hold on"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d118-v08",
-      "options": [
-        "take a message",
-        "number",
-        "leave a message"
-      ],
-      "answer": "number"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d118-v01",
-      "options": [
-        "speak to",
-        "number",
-        "spell"
-      ],
-      "answer": "speak to"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d118-v07",
-      "options": [
-        "take a message",
-        "spell",
-        "hold on"
-      ],
-      "answer": "spell"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "take a message",
-          "ghi lời nhắn"
-        ],
-        [
-          "leave a message",
-          "để lại lời nhắn"
-        ],
-        [
-          "hold on",
-          "chờ máy"
-        ],
-        [
-          "number",
-          "số"
-        ],
-        [
-          "available",
-          "có mặt"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "để lại lời nhắn",
-      "options": [
-        "leave a message",
-        "available",
-        "speak to"
-      ],
-      "answer": "leave a message"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đánh vần",
-      "options": [
-        "leave a message",
-        "hold on",
-        "spell"
-      ],
-      "answer": "spell"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cho tôi nói chuyện với ông Nam.",
-      "words": [
-        "Mr.",
-        "speak",
-        "to",
-        "I",
-        "Nam,",
-        "Could",
-        "please?"
-      ],
-      "answer": "Could I speak to Mr. Nam, please?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Ông ấy không có mặt. Tôi ghi lời nhắn nhé?",
-      "words": [
-        "take",
-        "a",
-        "message?",
-        "He",
-        "available.",
-        "isn't",
-        "Can",
-        "I"
-      ],
-      "answer": "He isn't available. Can I take a message?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Nhờ ông ấy gọi lại cho tôi.",
-      "words": [
-        "call",
-        "to",
-        "ask",
-        "him",
-        "back.",
-        "Please",
-        "me"
-      ],
-      "answer": "Please ask him to call me back."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn đánh vần tên giúp tôi được không?",
-      "words": [
-        "your",
-        "name,",
-        "spell",
-        "Could",
-        "please?",
-        "you"
-      ],
-      "answer": "Could you spell your name, please?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Could I speak to Mr. Nam, ____?",
-      "options": [
-        "number",
-        "please",
-        "available"
-      ],
-      "answer": "please"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "He isn't ____. Can I take a message?",
-      "options": [
-        "number",
-        "available",
-        "spell"
-      ],
-      "answer": "available"
-    }
-  ],
-  "review_from": [
-    116,
-    117
-  ],
-  "speaking": {
-    "scenario_vi": "Gọi điện đặt chỗ và để lại lời nhắn",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 118/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Gọi điện đặt chỗ và để lại lời nhắn\nTÌNH HUỐNG: Gọi điện đặt chỗ và để lại lời nhắn. Bạn đóng vai nhân viên nghe điện thoại; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Could I speak to Mr. Nam, please?; He isn't available. Can I take a message?; Please ask him to call me back.; Could you spell your name, please?; speak to; hold on; leave a message; take a message\nCỤM CŨ CẦN GÀI LẠI: I'd like to make an appointment.; Do you have anything available on Friday?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e118-v02",
+   "en": "lucky money",
+   "vi": "tiền lì xì",
+   "emoji": "🧧",
+   "ipa": "ˈlʌki ˈmʌni"
+  },
+  {
+   "id": "e118-v03",
+   "en": "peach blossom",
+   "vi": "hoa đào",
+   "emoji": "🌸",
+   "ipa": "piːtʃ ˈblɑːsəm"
+  },
+  {
+   "id": "e118-v04",
+   "en": "apricot blossom",
+   "vi": "hoa mai",
+   "emoji": "🌼",
+   "ipa": "ˈeɪprɪˌkɑːt ˈblɑːsəm"
+  },
+  {
+   "id": "e118-v05",
+   "en": "sticky rice cake",
+   "vi": "bánh chưng, bánh tét",
+   "emoji": "🍘",
+   "ipa": "ˈstɪki raɪs keɪk"
+  },
+  {
+   "id": "e118-v06",
+   "en": "ancestor",
+   "vi": "tổ tiên",
+   "emoji": "🕯️",
+   "ipa": "ˈænsɛstər"
+  },
+  {
+   "id": "e118-v07",
+   "en": "firework",
+   "vi": "pháo hoa",
+   "emoji": "🎆",
+   "ipa": "ˈfaɪərwɜːrk"
+  },
+  {
+   "id": "e118-v08",
+   "en": "tradition",
+   "vi": "phong tục",
+   "emoji": "🏮",
+   "ipa": "trəˈdɪʃən"
+  },
+  {
+   "id": "e118-v09",
+   "en": "gather",
+   "vi": "sum họp",
+   "emoji": "👨‍👩‍👧‍👦",
+   "ipa": "ˈɡæðər"
+  },
+  {
+   "id": "e118-v10",
+   "en": "wish",
+   "vi": "chúc, điều ước",
+   "emoji": "🙏",
+   "ipa": "wɪʃ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e118-p01",
+   "en": "We celebrate Tet with our family.",
+   "vi": "Chúng tôi đón Tết cùng gia đình.",
+   "reply_en": "How long is the holiday?"
+  },
+  {
+   "id": "e118-p02",
+   "en": "Children get lucky money in red envelopes.",
+   "vi": "Trẻ con được lì xì trong phong bao đỏ.",
+   "reply_en": "What a nice tradition!"
+  },
+  {
+   "id": "e118-p03",
+   "en": "We usually clean the house before Tet.",
+   "vi": "Chúng tôi thường dọn nhà trước Tết.",
+   "reply_en": "Why is that?"
+  },
+  {
+   "id": "e118-p04",
+   "en": "I wish you health and happiness.",
+   "vi": "Chúc bạn mạnh khỏe và hạnh phúc.",
+   "reply_en": "The same to you!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Giải thích phong tục",
+  "explain_vi": "Dùng hiện tại đơn và We usually..., People..., It means... Chúc: I wish you + danh từ.",
+  "examples": [
+   "Red means good luck.",
+   "I wish you a happy new year."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e118-v04",
+   "say": "apricot blossom",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hoa mai",
+    "tiền lì xì",
+    "Tết Âm lịch"
+   ],
+   "answer": "hoa mai",
+   "show": "apricot blossom: hoa mai"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e118-v09",
+   "say": "gather",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sum họp",
+    "hoa mai",
+    "pháo hoa"
+   ],
+   "answer": "sum họp",
+   "show": "gather: sum họp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e118-v01",
+   "say": "Lunar New Year",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "Lunar New Year",
+    "ancestor",
+    "firework"
+   ],
+   "answer": "Lunar New Year",
+   "show": "Lunar New Year: Tết Âm lịch"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e118-v07",
+   "say": "firework",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "firework",
+    "tradition",
+    "sticky rice cake"
+   ],
+   "answer": "firework",
+   "show": "firework: pháo hoa"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "tradition",
+     "phong tục"
+    ],
+    [
+     "Lunar New Year",
+     "Tết Âm lịch"
+    ],
+    [
+     "apricot blossom",
+     "hoa mai"
+    ],
+    [
+     "gather",
+     "sum họp"
+    ],
+    [
+     "firework",
+     "pháo hoa"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tiền lì xì",
+   "options": [
+    "lucky money",
+    "ancestor",
+    "tradition"
+   ],
+   "answer": "lucky money"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bánh chưng, bánh tét",
+   "options": [
+    "wish",
+    "gather",
+    "sticky rice cake"
+   ],
+   "answer": "sticky rice cake"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Children ___ lucky money at Tet.",
+   "options": [
+    "get",
+    "gets",
+    "getting"
+   ],
+   "answer": "get",
+   "show": "Children get lucky money at Tet."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Families gather ___ eat together.",
+   "options": [
+    "for",
+    "to",
+    "at"
+   ],
+   "answer": "to",
+   "show": "Families gather to eat together."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I wish you a ___ new year.",
+   "options": [
+    "happy",
+    "happily",
+    "happiness"
+   ],
+   "answer": "happy",
+   "show": "I wish you a happy new year."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Red ___ good luck.",
+   "options": [
+    "meaning",
+    "mean",
+    "means"
+   ],
+   "answer": "means",
+   "show": "Red means good luck."
+  },
+  {
+   "type": "arrange",
+   "vi": "Trẻ con được lì xì trong phong bao đỏ.",
+   "words": [
+    "envelopes",
+    "children",
+    "lucky",
+    "money",
+    "get",
+    "in",
+    "red"
+   ],
+   "answer": "children get lucky money in red envelopes",
+   "show": "Children get lucky money in red envelopes."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chúng tôi đón Tết cùng gia đình.",
+   "words": [
+    "celebrate",
+    "Tet",
+    "we",
+    "our",
+    "family",
+    "with"
+   ],
+   "answer": "we celebrate Tet with our family",
+   "show": "We celebrate Tet with our family."
+  },
+  {
+   "type": "type",
+   "audio_id": "e118-p03",
+   "say": "We usually clean the house before Tet.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We usually clean the house before Tet."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e118-d01",
+     "who": "A",
+     "en": "What do you do at Tet?",
+     "vi": "Tết bạn làm gì?"
+    },
+    {
+     "id": "e118-d02",
+     "who": "B",
+     "en": "We clean the house and buy flowers first.",
+     "vi": "Trước hết dọn nhà và mua hoa."
+    },
+    {
+     "id": "e118-d03",
+     "who": "A",
+     "en": "What do you eat?",
+     "vi": "Ăn món gì?"
+    },
+    {
+     "id": "e118-d04",
+     "who": "B",
+     "en": "Sticky rice cakes. We stay up all night to cook them.",
+     "vi": "Bánh chưng. Cả nhà thức đêm nấu."
+    },
+    {
+     "id": "e118-d05",
+     "who": "A",
+     "en": "And on the first day?",
+     "vi": "Còn mùng một?"
+    },
+    {
+     "id": "e118-d06",
+     "who": "B",
+     "en": "We visit our parents, and the children get lucky money.",
+     "vi": "Về thăm bố mẹ, bọn trẻ được lì xì."
+    },
+    {
+     "id": "e118-d07",
+     "who": "A",
+     "en": "Can adults get some too? I hope so!",
+     "vi": "Người lớn có được không? Mong là có!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What do they cook all night?",
+     "options": [
+      "Sticky rice cakes",
+      "Spring rolls",
+      "Fish soup"
+     ],
+     "answer": "Sticky rice cakes"
+    },
+    {
+     "q": "Who gets lucky money?",
+     "options": [
+      "The children",
+      "The parents only",
+      "The guests only"
+     ],
+     "answer": "The children"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r118",
+   "text": "Tet is the most important holiday in Vietnam. Before the new year, people pay their debts, clean their homes and remember their ancestors. In the north, they buy peach blossoms; in the south, apricot blossoms. The first visitor of the year is important, so families often invite someone who is kind and successful. At midnight, there are fireworks in the big cities, and millions of people stay awake to watch them. On the first day, nobody sweeps the floor, because the good luck might go out with the dirt. People wear new clothes and only say kind things. By the fourth or fifth day, most families are tired of sticky rice cakes, but nobody wants the holiday to end.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Which flowers are popular in the south?",
+     "options": [
+      "Apricot blossoms",
+      "Peach blossoms",
+      "Roses"
+     ],
+     "answer": "Apricot blossoms"
+    },
+    {
+     "q": "Why do families choose the first visitor carefully?",
+     "options": [
+      "To get free food",
+      "To save money",
+      "The first visitor is important for luck"
+     ],
+     "answer": "The first visitor is important for luck"
+    },
+    {
+     "q": "Why does nobody sweep the floor on the first day?",
+     "options": [
+      "It is too cold",
+      "Good luck might go out",
+      "There are too many guests"
+     ],
+     "answer": "Good luck might go out"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chúc mừng năm mới.",
+    "answers": [
+     "Happy New Year."
+    ]
+   },
+   {
+    "vi": "Trẻ con được tiền lì xì.",
+    "answers": [
+     "Children get lucky money.",
+     "Children receive lucky money.",
+     "Kids get lucky money."
+    ]
+   },
+   {
+    "audio_id": "e118-d03",
+    "answers": [
+     "What do you eat?"
+    ]
+   },
+   {
+    "audio_id": "e118-d05",
+    "answers": [
+     "And on the first day?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Nhà bạn làm gì trước Tết và trong ba ngày Tết?",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể về Tết cho một người bạn chưa từng đến Việt Nam",
+  "role": "một người bạn nước ngoài tò mò"
+ },
+ "pron": {
+  "title": "Âm 'll rút gọn",
+  "explain": "I'll, we'll, it'll: thêm một âm /l/ rất ngắn sau đại từ. Nghe kỹ để không nhầm I go với I'll go.",
+  "words": [
+   {
+    "id": "w20-01",
+    "en": "I'll",
+    "ipa": "aɪl"
+   },
+   {
+    "id": "w20-02",
+    "en": "we'll",
+    "ipa": "wiːl"
+   },
+   {
+    "id": "w20-03",
+    "en": "it'll",
+    "ipa": "ˈɪtəl"
+   },
+   {
+    "id": "w20-04",
+    "en": "you'll",
+    "ipa": "juːl"
+   },
+   {
+    "id": "w20-05",
+    "en": "they'll",
+    "ipa": "ðeɪl"
+   },
+   {
+    "id": "w20-06",
+    "en": "he'll",
+    "ipa": "hiːl"
+   }
+  ]
+ }
 }

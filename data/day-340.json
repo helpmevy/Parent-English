@@ -1,0 +1,479 @@
+{
+ "day": 340,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Tiền và hạnh phúc",
+ "hero": "💎",
+ "goal": "Tranh luận có sắc thái về tiền, thời gian và sự đủ đầy.",
+ "vocab": [
+  {
+   "id": "e340-v01",
+   "en": "wealth",
+   "vi": "sự giàu có",
+   "emoji": "💰",
+   "ipa": "wɛlθ"
+  },
+  {
+   "id": "e340-v02",
+   "en": "contentment",
+   "vi": "sự mãn nguyện",
+   "emoji": "😌",
+   "ipa": "kənˈtɛntmənt"
+  },
+  {
+   "id": "e340-v03",
+   "en": "greed",
+   "vi": "lòng tham",
+   "emoji": "🐊",
+   "ipa": "ɡriːd"
+  },
+  {
+   "id": "e340-v04",
+   "en": "materialistic",
+   "vi": "trọng vật chất",
+   "emoji": "🛍️",
+   "ipa": "məˈtɪriəˈlɪstɪk"
+  },
+  {
+   "id": "e340-v05",
+   "en": "status",
+   "vi": "địa vị",
+   "emoji": "🎖️",
+   "ipa": "ˈstætəs"
+  },
+  {
+   "id": "e340-v06",
+   "en": "sense of security",
+   "vi": "cảm giác yên tâm",
+   "emoji": "🔐",
+   "ipa": "sɛns ʌv sɪˈkjʊrɪti"
+  },
+  {
+   "id": "e340-v07",
+   "en": "envy",
+   "vi": "sự ganh tị",
+   "emoji": "👀",
+   "ipa": "ˈɛnvi"
+  },
+  {
+   "id": "e340-v08",
+   "en": "sufficient",
+   "vi": "đủ để dùng",
+   "emoji": "🥣",
+   "ipa": "səˈfɪʃənt"
+  },
+  {
+   "id": "e340-v09",
+   "en": "priceless",
+   "vi": "vô giá",
+   "emoji": "💎",
+   "ipa": "ˈpraɪsləs"
+  },
+  {
+   "id": "e340-v10",
+   "en": "splurge",
+   "vi": "vung tay một phen",
+   "emoji": "🎆",
+   "ipa": "splɜːrdʒ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e340-p01",
+   "en": "Money can't buy everything.",
+   "vi": "Tiền không mua được mọi thứ.",
+   "reply_en": "It helps, though."
+  },
+  {
+   "id": "e340-p02",
+   "en": "Up to a point, more money does help.",
+   "vi": "Đến một mức nào đó, thêm tiền đúng là có ích.",
+   "reply_en": "And beyond that?"
+  },
+  {
+   "id": "e340-p03",
+   "en": "What makes you feel content?",
+   "vi": "Điều gì làm bạn thấy mãn nguyện?",
+   "reply_en": "A full table."
+  },
+  {
+   "id": "e340-p04",
+   "en": "I'd rather have time than status.",
+   "vi": "Tôi thà có thời gian còn hơn địa vị.",
+   "reply_en": "So would I."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Tranh luận có sắc thái",
+  "explain_vi": "To some extent..., Up to a point..., There's something in that, but... It's not so much... as...: không hẳn là cái này mà là cái kia.",
+  "examples": [
+   "It's not so much the money as the freedom.",
+   "To some extent, yes."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e340-v06",
+   "say": "sense of security",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đủ để dùng",
+    "cảm giác yên tâm",
+    "vung tay một phen"
+   ],
+   "answer": "cảm giác yên tâm",
+   "show": "sense of security: cảm giác yên tâm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e340-v09",
+   "say": "priceless",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lòng tham",
+    "vô giá",
+    "sự giàu có"
+   ],
+   "answer": "vô giá",
+   "show": "priceless: vô giá"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e340-v03",
+   "say": "greed",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "greed",
+    "priceless",
+    "contentment"
+   ],
+   "answer": "greed",
+   "show": "greed: lòng tham"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e340-v08",
+   "say": "sufficient",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "contentment",
+    "sense of security",
+    "sufficient"
+   ],
+   "answer": "sufficient",
+   "show": "sufficient: đủ để dùng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "envy",
+     "sự ganh tị"
+    ],
+    [
+     "splurge",
+     "vung tay một phen"
+    ],
+    [
+     "sufficient",
+     "đủ để dùng"
+    ],
+    [
+     "status",
+     "địa vị"
+    ],
+    [
+     "materialistic",
+     "trọng vật chất"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sự giàu có",
+   "options": [
+    "sufficient",
+    "wealth",
+    "priceless"
+   ],
+   "answer": "wealth"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "vung tay một phen",
+   "options": [
+    "greed",
+    "splurge",
+    "sufficient"
+   ],
+   "answer": "splurge"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ some extent, I agree.",
+   "options": [
+    "In",
+    "To",
+    "At"
+   ],
+   "answer": "To",
+   "show": "To some extent, I agree."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She's content ___ what she has.",
+   "options": [
+    "with",
+    "of",
+    "to"
+   ],
+   "answer": "with",
+   "show": "She's content with what she has."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's not so much the salary ___ the people.",
+   "options": [
+    "than",
+    "as",
+    "but"
+   ],
+   "answer": "as",
+   "show": "It's not so much the salary as the people."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Money can't ___ happiness.",
+   "options": [
+    "buy",
+    "pay",
+    "sell"
+   ],
+   "answer": "buy",
+   "show": "Money can't buy happiness."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đến một mức nào đó, thêm tiền đúng là có ích.",
+   "words": [
+    "a",
+    "money",
+    "to",
+    "more",
+    "does",
+    "up",
+    "point",
+    "help"
+   ],
+   "answer": "up to a point more money does help",
+   "show": "Up to a point, more money does help."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi thà có thời gian còn hơn địa vị.",
+   "words": [
+    "status",
+    "time",
+    "than",
+    "have",
+    "rather",
+    "I'd"
+   ],
+   "answer": "I'd rather have time than status",
+   "show": "I'd rather have time than status."
+  },
+  {
+   "type": "type",
+   "audio_id": "e340-p01",
+   "say": "Money can't buy everything.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Money can't buy everything."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e340-d01",
+     "who": "A",
+     "en": "If your salary doubled tomorrow, would you be happier?",
+     "vi": ""
+    },
+    {
+     "id": "e340-d02",
+     "who": "B",
+     "en": "For about a month. After that, very possibly.",
+     "vi": ""
+    },
+    {
+     "id": "e340-d03",
+     "who": "A",
+     "en": "You sound sure.",
+     "vi": ""
+    },
+    {
+     "id": "e340-d04",
+     "who": "B",
+     "en": "The roof leaks. Money is extremely good at roofs.",
+     "vi": ""
+    },
+    {
+     "id": "e340-d05",
+     "who": "A",
+     "en": "And once it's fixed?",
+     "vi": ""
+    },
+    {
+     "id": "e340-d06",
+     "who": "B",
+     "en": "Then I'd want more evenings, not more roofs.",
+     "vi": ""
+    },
+    {
+     "id": "e340-d07",
+     "who": "A",
+     "en": "So it's time you're after.",
+     "vi": ""
+    },
+    {
+     "id": "e340-d08",
+     "who": "B",
+     "en": "Time with a dry floor.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What would the money fix first?",
+     "options": [
+      "A debt",
+      "A broken motorbike",
+      "A leaking roof"
+     ],
+     "answer": "A leaking roof"
+    },
+    {
+     "q": "What does the speaker want after that?",
+     "options": [
+      "More free evenings",
+      "A second roof",
+      "A bigger house"
+     ],
+     "answer": "More free evenings"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r340",
+   "text": "A fisherman I know came into some money when the government built a bridge across his mother's land. It was more than he had earned in his whole life. He did what people advise. He repaired the house, paid for his daughter's studies and put a quarter in the bank. With the rest he bought the thing that he had wanted for twenty years, a large new boat with a loud engine. It could go much farther out than the old one. This meant that he set off earlier, returned later and paid a great deal for fuel. He caught more fish and saw less of everybody. After two seasons he sold it and bought back his old boat from his cousin, paying more than he had sold it for. He does not call this a mistake. He calls it the price of finding out.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did he do with the money first?",
+     "options": [
+      "Gave it all away",
+      "Repaired the house and paid for studies",
+      "Bought a car"
+     ],
+     "answer": "Repaired the house and paid for studies"
+    },
+    {
+     "q": "Why did he sell the new boat?",
+     "options": [
+      "His cousin demanded it",
+      "It sank in a storm",
+      "It took him too far from his old life"
+     ],
+     "answer": "It took him too far from his old life"
+    },
+    {
+     "q": "What did he do in the end?",
+     "options": [
+      "Kept both boats",
+      "Moved to the city",
+      "Bought back his old boat"
+     ],
+     "answer": "Bought back his old boat"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tiền không mua được hạnh phúc.",
+    "answers": [
+     "Money cannot buy happiness.",
+     "Money cannot buy you happiness."
+    ]
+   },
+   {
+    "vi": "Không hẳn là vì lương mà là vì đồng nghiệp.",
+    "answers": [
+     "It is not so much the salary as the colleagues.",
+     "It is not so much the pay as the people.",
+     "It is not so much the salary as the people."
+    ]
+   },
+   {
+    "audio_id": "e340-d07",
+    "answers": [
+     "So it's time you're after."
+    ]
+   },
+   {
+    "audio_id": "e340-d03",
+    "answers": [
+     "You sound sure."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Tiền mua được gì và không mua được gì? Nêu ví dụ từ đời bạn.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bàn xem tăng lương gấp đôi có làm mình vui hơn",
+  "role": "một người bạn cho rằng tiền là tất cả"
+ },
+ "pron": {
+  "title": "Giữ âm cuối khi nói nhanh",
+  "explain": "Nói nhanh vẫn phải giữ âm cuối vì đó là thứ phân biệt nghĩa. Người bản ngữ có thể lướt /t/ kẹp giữa hai phụ âm như last night, nhưng -s, -ed và âm cuối đứng trước nguyên âm thì luôn giữ.",
+  "words": [
+   {
+    "id": "w57-01",
+    "en": "last night",
+    "ipa": "læst naɪt"
+   },
+   {
+    "id": "w57-02",
+    "en": "next week",
+    "ipa": "nɛkst wiːk"
+   },
+   {
+    "id": "w57-03",
+    "en": "cold drink",
+    "ipa": "koʊld drɪŋk"
+   },
+   {
+    "id": "w57-04",
+    "en": "asked for",
+    "ipa": "æskt fɔːr"
+   },
+   {
+    "id": "w57-05",
+    "en": "hold the door",
+    "ipa": "hoʊld ðə dɔːr"
+   },
+   {
+    "id": "w57-06",
+    "en": "helped me",
+    "ipa": "hɛlpt miː"
+   }
+  ]
+ }
+}

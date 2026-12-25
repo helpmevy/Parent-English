@@ -1,266 +1,462 @@
 {
-  "day": 13,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Các phòng trong nhà",
-  "hero": "🏠",
-  "goal": "Cuối ngày bạn có thể: Giới thiệu nhà mình có những phòng nào.",
-  "vocab": [
-    {
-      "id": "d013-v01",
-      "en": "house",
-      "vi": "ngôi nhà",
-      "pron_vi": "hao-xờ",
-      "emoji": "🏠"
-    },
-    {
-      "id": "d013-v02",
-      "en": "apartment",
-      "vi": "căn hộ",
-      "pron_vi": "ờ-pát-mần",
-      "emoji": "🏢"
-    },
-    {
-      "id": "d013-v03",
-      "en": "living room",
-      "vi": "phòng khách",
-      "pron_vi": "li-vinh rum",
-      "emoji": "🛋️"
-    },
-    {
-      "id": "d013-v04",
-      "en": "bedroom",
-      "vi": "phòng ngủ",
-      "pron_vi": "bét-rum",
-      "emoji": "🛏️"
-    },
-    {
-      "id": "d013-v05",
-      "en": "kitchen",
-      "vi": "nhà bếp",
-      "pron_vi": "kít-chần",
-      "emoji": "🍳"
-    },
-    {
-      "id": "d013-v06",
-      "en": "bathroom",
-      "vi": "phòng tắm",
-      "pron_vi": "ba-thờ-rum",
-      "emoji": "🛁"
-    },
-    {
-      "id": "d013-v07",
-      "en": "garden",
-      "vi": "khu vườn",
-      "pron_vi": "gá-đần",
-      "emoji": "🌳"
-    },
-    {
-      "id": "d013-v08",
-      "en": "balcony",
-      "vi": "ban công",
-      "pron_vi": "bál-cơ-ni",
-      "emoji": "🌇"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d013-p01",
-      "en": "I live in a small house.",
-      "vi": "Tôi sống trong một ngôi nhà nhỏ.",
-      "reply_en": "It sounds nice."
-    },
-    {
-      "id": "d013-p02",
-      "en": "There is a kitchen in my house.",
-      "vi": "Nhà tôi có một nhà bếp.",
-      "reply_en": "Great!"
-    },
-    {
-      "id": "d013-p03",
-      "en": "There are three bedrooms.",
-      "vi": "Có ba phòng ngủ.",
-      "reply_en": "That's big!"
-    },
-    {
-      "id": "d013-p04",
-      "en": "Is there a garden?",
-      "vi": "Có vườn không?",
-      "reply_en": "Yes, there is."
-    }
-  ],
-  "grammar_tip": {
-    "title": "There is / There are",
-    "explain_vi": "There is + danh từ số ít, There are + danh từ số nhiều. Hỏi: Is there...? Are there...? Trả lời: Yes, there is. / No, there isn't.",
-    "examples": [
-      "There is a sofa.",
-      "There are two chairs."
-    ]
+ "day": 13,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Trong nhà và số nhiều",
+ "hero": "🏠",
+ "goal": "Gọi tên các phòng, đồ đạc và dạng số nhiều.",
+ "vocab": [
+  {
+   "id": "e013-v01",
+   "en": "house",
+   "vi": "ngôi nhà",
+   "emoji": "🏠",
+   "ipa": "haʊs"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d013-v07",
-      "options": [
-        "house",
-        "garden",
-        "bathroom"
-      ],
-      "answer": "garden"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d013-v02",
-      "options": [
-        "living room",
-        "balcony",
-        "apartment"
-      ],
-      "answer": "apartment"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d013-v05",
-      "options": [
-        "kitchen",
-        "bedroom",
-        "living room"
-      ],
-      "answer": "kitchen"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d013-v03",
-      "options": [
-        "kitchen",
-        "living room",
-        "apartment"
-      ],
-      "answer": "living room"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "apartment",
-          "căn hộ"
-        ],
-        [
-          "kitchen",
-          "nhà bếp"
-        ],
-        [
-          "house",
-          "ngôi nhà"
-        ],
-        [
-          "living room",
-          "phòng khách"
-        ],
-        [
-          "bathroom",
-          "phòng tắm"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "khu vườn",
-      "options": [
-        "garden",
-        "kitchen",
-        "apartment"
-      ],
-      "answer": "garden"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nhà bếp",
-      "options": [
-        "living room",
-        "kitchen",
-        "balcony"
-      ],
-      "answer": "kitchen"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi sống trong một ngôi nhà nhỏ.",
-      "words": [
-        "in",
-        "small",
-        "I",
-        "a",
-        "live",
-        "house."
-      ],
-      "answer": "I live in a small house."
-    },
-    {
-      "type": "arrange",
-      "vi": "Nhà tôi có một nhà bếp.",
-      "words": [
-        "house.",
-        "is",
-        "There",
-        "kitchen",
-        "a",
-        "my",
-        "in"
-      ],
-      "answer": "There is a kitchen in my house."
-    },
-    {
-      "type": "arrange",
-      "vi": "Có ba phòng ngủ.",
-      "words": [
-        "bedrooms.",
-        "There",
-        "three",
-        "are"
-      ],
-      "answer": "There are three bedrooms."
-    },
-    {
-      "type": "arrange",
-      "vi": "Có vườn không?",
-      "words": [
-        "garden?",
-        "a",
-        "there",
-        "Is"
-      ],
-      "answer": "Is there a garden?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I live in a ____ house.",
-      "options": [
-        "balcony",
-        "small",
-        "house"
-      ],
-      "answer": "small"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "There is a ____ in my house.",
-      "options": [
-        "balcony",
-        "kitchen",
-        "bedroom"
-      ],
-      "answer": "kitchen"
-    }
-  ],
-  "review_from": [
-    10,
-    11
-  ],
-  "speaking": {
-    "scenario_vi": "Giới thiệu nhà mình cho bạn đến thăm lần đầu",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 13/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Giới thiệu nhà mình có những phòng nào.\nTÌNH HUỐNG: Giới thiệu nhà mình cho bạn đến thăm lần đầu. Bạn đóng vai một người bạn đến thăm nhà lần đầu; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I live in a small house.; There is a kitchen in my house.; There are three bedrooms.; Is there a garden?; house; apartment; living room; bedroom\nCỤM CŨ CẦN GÀI LẠI: Do you have any children?; Are you married?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e013-v02",
+   "en": "room",
+   "vi": "căn phòng",
+   "emoji": "🚪",
+   "ipa": "ruːm"
+  },
+  {
+   "id": "e013-v03",
+   "en": "kitchen",
+   "vi": "nhà bếp",
+   "emoji": "🍳",
+   "ipa": "ˈkɪtʃən"
+  },
+  {
+   "id": "e013-v04",
+   "en": "bedroom",
+   "vi": "phòng ngủ",
+   "emoji": "🛏️",
+   "ipa": "ˈbɛdruːm"
+  },
+  {
+   "id": "e013-v05",
+   "en": "bathroom",
+   "vi": "phòng tắm",
+   "emoji": "🛁",
+   "ipa": "ˈbæθruːm"
+  },
+  {
+   "id": "e013-v06",
+   "en": "living room",
+   "vi": "phòng khách",
+   "emoji": "🛋️",
+   "ipa": "ˈlɪvɪŋ ruːm"
+  },
+  {
+   "id": "e013-v07",
+   "en": "table",
+   "vi": "cái bàn",
+   "emoji": "🍽️",
+   "ipa": "ˈteɪbəl"
+  },
+  {
+   "id": "e013-v08",
+   "en": "chair",
+   "vi": "cái ghế",
+   "emoji": "🪑",
+   "ipa": "tʃɛr"
+  },
+  {
+   "id": "e013-v09",
+   "en": "window",
+   "vi": "cửa sổ",
+   "emoji": "🪟",
+   "ipa": "ˈwɪndoʊ"
+  },
+  {
+   "id": "e013-v10",
+   "en": "garden",
+   "vi": "khu vườn",
+   "emoji": "🌷",
+   "ipa": "ˈɡɑːrdən"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e013-p01",
+   "en": "Come in, please!",
+   "vi": "Mời bạn vào!",
+   "reply_en": "Thank you. What a nice house!"
+  },
+  {
+   "id": "e013-p02",
+   "en": "This is the living room.",
+   "vi": "Đây là phòng khách.",
+   "reply_en": "It's very big."
+  },
+  {
+   "id": "e013-p03",
+   "en": "Where is the bathroom?",
+   "vi": "Phòng tắm ở đâu?",
+   "reply_en": "It's over there."
+  },
+  {
+   "id": "e013-p04",
+   "en": "The bedrooms are upstairs.",
+   "vi": "Các phòng ngủ ở trên lầu.",
+   "reply_en": "Can I see them?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Số nhiều",
+  "explain_vi": "Thêm -s: chair thành chairs. Từ kết thúc bằng s, sh, ch, x thêm -es: box thành boxes. Bất quy tắc: child thành children, man thành men, woman thành women.",
+  "examples": [
+   "two chairs",
+   "three boxes",
+   "two children"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e013-v08",
+   "say": "chair",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cái ghế",
+    "phòng tắm",
+    "ngôi nhà"
+   ],
+   "answer": "cái ghế",
+   "show": "chair: cái ghế"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e013-v05",
+   "say": "bathroom",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phòng tắm",
+    "căn phòng",
+    "cửa sổ"
+   ],
+   "answer": "phòng tắm",
+   "show": "bathroom: phòng tắm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e013-v03",
+   "say": "kitchen",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "kitchen",
+    "window",
+    "house"
+   ],
+   "answer": "kitchen",
+   "show": "kitchen: nhà bếp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e013-v09",
+   "say": "window",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "window",
+    "room",
+    "kitchen"
+   ],
+   "answer": "window",
+   "show": "window: cửa sổ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "bedroom",
+     "phòng ngủ"
+    ],
+    [
+     "room",
+     "căn phòng"
+    ],
+    [
+     "kitchen",
+     "nhà bếp"
+    ],
+    [
+     "garden",
+     "khu vườn"
+    ],
+    [
+     "house",
+     "ngôi nhà"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cái bàn",
+   "options": [
+    "table",
+    "bathroom",
+    "room"
+   ],
+   "answer": "table"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ngôi nhà",
+   "options": [
+    "house",
+    "room",
+    "bathroom"
+   ],
+   "answer": "house"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The windows ___ big.",
+   "options": [
+    "are",
+    "am",
+    "is"
+   ],
+   "answer": "are",
+   "show": "The windows are big."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There are three ___ on the table.",
+   "options": [
+    "glasses",
+    "a glass",
+    "glass"
+   ],
+   "answer": "glasses",
+   "show": "There are three glasses on the table."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I see two ___.",
+   "options": [
+    "chairs",
+    "a chair",
+    "chair"
+   ],
+   "answer": "chairs",
+   "show": "I see two chairs."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She has two ___.",
+   "options": [
+    "a child",
+    "child",
+    "children"
+   ],
+   "answer": "children",
+   "show": "She has two children."
+  },
+  {
+   "type": "arrange",
+   "vi": "Phòng tắm ở đâu?",
+   "words": [
+    "bathroom",
+    "Where",
+    "is",
+    "the"
+   ],
+   "answer": "Where is the bathroom",
+   "show": "Where is the bathroom?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Mời bạn vào!",
+   "words": [
+    "in",
+    "please",
+    "come"
+   ],
+   "answer": "come in please",
+   "show": "Come in, please!",
+   "also": [
+    "please come in"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e013-p04",
+   "say": "The bedrooms are upstairs.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The bedrooms are upstairs."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e013-d01",
+     "who": "A",
+     "en": "Come in, please!",
+     "vi": "Mời vào!"
+    },
+    {
+     "id": "e013-d02",
+     "who": "B",
+     "en": "Thank you. What a nice house!",
+     "vi": "Cảm ơn. Nhà đẹp quá!"
+    },
+    {
+     "id": "e013-d03",
+     "who": "A",
+     "en": "This is the living room.",
+     "vi": "Đây là phòng khách."
+    },
+    {
+     "id": "e013-d04",
+     "who": "B",
+     "en": "The windows are very big.",
+     "vi": "Cửa sổ to thật."
+    },
+    {
+     "id": "e013-d05",
+     "who": "A",
+     "en": "The kitchen is here. The bedrooms are upstairs.",
+     "vi": "Bếp ở đây. Phòng ngủ ở trên lầu."
+    },
+    {
+     "id": "e013-d06",
+     "who": "B",
+     "en": "How many bedrooms? Two?",
+     "vi": "Mấy phòng ngủ? Hai à?"
+    },
+    {
+     "id": "e013-d07",
+     "who": "A",
+     "en": "No, three!",
+     "vi": "Không, ba!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người khách khen gì?",
+     "options": [
+      "khu vườn rộng",
+      "bữa ăn ngon",
+      "ngôi nhà đẹp"
+     ],
+     "answer": "ngôi nhà đẹp"
+    },
+    {
+     "q": "Có mấy phòng ngủ?",
+     "options": [
+      "5",
+      "3",
+      "2"
+     ],
+     "answer": "3"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r013",
+   "text": "Our house is small. It has a living room, a kitchen, two bedrooms and one bathroom. In the garden, there are flowers and a table with four chairs. We love our house.",
+   "vi": "Nhà chúng tôi nhỏ. Có phòng khách, bếp, hai phòng ngủ và một phòng tắm. Trong vườn có hoa và một cái bàn với bốn ghế. Chúng tôi yêu ngôi nhà.",
+   "questions": [
+    {
+     "q": "Nhà có mấy phòng tắm?",
+     "options": [
+      "4",
+      "1",
+      "2"
+     ],
+     "answer": "1"
+    },
+    {
+     "q": "Cái bàn có mấy ghế?",
+     "options": [
+      "6",
+      "2",
+      "4"
+     ],
+     "answer": "4"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Phòng tắm ở đâu?",
+    "answers": [
+     "Where is the bathroom?"
+    ]
+   },
+   {
+    "vi": "Các phòng ngủ ở trên lầu.",
+    "answers": [
+     "The bedrooms are upstairs."
+    ]
+   },
+   {
+    "audio_id": "e013-d06",
+    "answers": [
+     "How many bedrooms? Two?"
+    ]
+   },
+   {
+    "audio_id": "e013-d03",
+    "answers": [
+     "This is the living room."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "This is the living room.",
+    "The bedrooms are upstairs."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Đưa khách đi xem nhà",
+  "role": "một người khách đến thăm nhà tôi"
+ },
+ "pron": {
+  "title": "Đuôi số nhiều /s/, /z/, /ɪz/",
+  "explain": "Sau p, t, k đọc /s/: cups. Sau nguyên âm và âm rung đọc /z/: chairs. Sau s, ch, sh thêm hẳn một âm /ɪz/: glasses.",
+  "words": [
+   {
+    "id": "w03-01",
+    "en": "books",
+    "ipa": "bʊks"
+   },
+   {
+    "id": "w03-02",
+    "en": "cups",
+    "ipa": "kʌps"
+   },
+   {
+    "id": "w03-03",
+    "en": "chairs",
+    "ipa": "tʃɛrz"
+   },
+   {
+    "id": "w03-04",
+    "en": "keys",
+    "ipa": "kiːz"
+   },
+   {
+    "id": "w03-05",
+    "en": "boxes",
+    "ipa": "ˈbɑːksɪz"
+   },
+   {
+    "id": "w03-06",
+    "en": "houses",
+    "ipa": "ˈhaʊzɪz"
+   }
+  ]
+ }
 }

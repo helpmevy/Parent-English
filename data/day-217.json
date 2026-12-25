@@ -1,0 +1,480 @@
+{
+ "day": 217,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Thuật lại lời người khác",
+ "hero": "💬",
+ "goal": "Kể lại ai đã nói gì, biết lùi thì.",
+ "vocab": [
+  {
+   "id": "e217-v01",
+   "en": "mention",
+   "vi": "nhắc tới",
+   "emoji": "🗣️",
+   "ipa": "ˈmɛnʃən"
+  },
+  {
+   "id": "e217-v02",
+   "en": "explain",
+   "vi": "giải thích",
+   "emoji": "🧑‍🏫",
+   "ipa": "ɪkˈspleɪn"
+  },
+  {
+   "id": "e217-v03",
+   "en": "complain",
+   "vi": "than phiền",
+   "emoji": "😤",
+   "ipa": "kəmˈpleɪn"
+  },
+  {
+   "id": "e217-v04",
+   "en": "insist",
+   "vi": "khăng khăng",
+   "emoji": "✊",
+   "ipa": "ɪnˈsɪst"
+  },
+  {
+   "id": "e217-v05",
+   "en": "admit",
+   "vi": "thừa nhận",
+   "emoji": "🙇",
+   "ipa": "ədˈmɪt"
+  },
+  {
+   "id": "e217-v06",
+   "en": "claim",
+   "vi": "quả quyết",
+   "emoji": "📢",
+   "ipa": "kleɪm"
+  },
+  {
+   "id": "e217-v07",
+   "en": "deny",
+   "vi": "chối",
+   "emoji": "🙅",
+   "ipa": "dɪˈnaɪ"
+  },
+  {
+   "id": "e217-v08",
+   "en": "warn",
+   "vi": "cảnh báo",
+   "emoji": "⚠️",
+   "ipa": "wɔːrn"
+  },
+  {
+   "id": "e217-v09",
+   "en": "according to her",
+   "vi": "theo lời cô ấy",
+   "emoji": "👩",
+   "ipa": "əˈkɔːrdɪŋ tuː hɜːr"
+  },
+  {
+   "id": "e217-v10",
+   "en": "disappear",
+   "vi": "biến mất",
+   "emoji": "🫥",
+   "ipa": "ˌdɪsəˈpɪr"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e217-p01",
+   "en": "He said he was tired.",
+   "vi": "Anh ấy nói là anh ấy mệt.",
+   "reply_en": "He always says that."
+  },
+  {
+   "id": "e217-p02",
+   "en": "She explained that the shop was closed.",
+   "vi": "Cô ấy giải thích là cửa hàng đóng cửa.",
+   "reply_en": "Until when?"
+  },
+  {
+   "id": "e217-p03",
+   "en": "They said they would come on Sunday.",
+   "vi": "Họ nói Chủ nhật sẽ đến.",
+   "reply_en": "Great, I'll cook."
+  },
+  {
+   "id": "e217-p04",
+   "en": "He admitted that he had forgotten.",
+   "vi": "Anh ấy thừa nhận đã quên.",
+   "reply_en": "At least he's honest."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Lùi thì khi thuật lại",
+  "explain_vi": "Thuật lại trong quá khứ thì động từ thường lùi một thì: am thành was, will thành would, did thành had done. \"I'm busy\" thành He said he was busy.",
+  "examples": [
+   "She said she liked it.",
+   "He said he'd call."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e217-v01",
+   "say": "mention",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "than phiền",
+    "cảnh báo",
+    "nhắc tới"
+   ],
+   "answer": "nhắc tới",
+   "show": "mention: nhắc tới"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e217-v09",
+   "say": "according to her",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giải thích",
+    "quả quyết",
+    "theo lời cô ấy"
+   ],
+   "answer": "theo lời cô ấy",
+   "show": "according to her: theo lời cô ấy"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e217-v03",
+   "say": "complain",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "complain",
+    "explain",
+    "warn"
+   ],
+   "answer": "complain",
+   "show": "complain: than phiền"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e217-v06",
+   "say": "claim",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "complain",
+    "claim",
+    "admit"
+   ],
+   "answer": "claim",
+   "show": "claim: quả quyết"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "admit",
+     "thừa nhận"
+    ],
+    [
+     "warn",
+     "cảnh báo"
+    ],
+    [
+     "deny",
+     "chối"
+    ],
+    [
+     "disappear",
+     "biến mất"
+    ],
+    [
+     "insist",
+     "khăng khăng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giải thích",
+   "options": [
+    "claim",
+    "admit",
+    "explain"
+   ],
+   "answer": "explain"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "khăng khăng",
+   "options": [
+    "admit",
+    "insist",
+    "complain"
+   ],
+   "answer": "insist"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "\"We will help.\" They said they ___ help.",
+   "options": [
+    "will to",
+    "would",
+    "are"
+   ],
+   "answer": "would",
+   "show": "\"We will help.\" They said they would help."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "\"I am hungry.\" He said he ___ hungry.",
+   "options": [
+    "is being",
+    "were",
+    "was"
+   ],
+   "answer": "was",
+   "show": "\"I am hungry.\" He said he was hungry."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "\"I saw the movie.\" She said she ___ the movie.",
+   "options": [
+    "sees",
+    "has see",
+    "had seen"
+   ],
+   "answer": "had seen",
+   "show": "\"I saw the movie.\" She said she had seen the movie."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The driver ___ that the road was closed.",
+   "options": [
+    "asked",
+    "explained",
+    "told"
+   ],
+   "answer": "explained",
+   "show": "The driver explained that the road was closed."
+  },
+  {
+   "type": "arrange",
+   "vi": "Họ nói Chủ nhật sẽ đến.",
+   "words": [
+    "would",
+    "they",
+    "Sunday",
+    "come",
+    "on",
+    "they",
+    "said"
+   ],
+   "answer": "they said they would come on Sunday",
+   "show": "They said they would come on Sunday.",
+   "also": [
+    "on sunday they said they would come"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Anh ấy nói là anh ấy mệt.",
+   "words": [
+    "was",
+    "tired",
+    "he",
+    "said",
+    "he"
+   ],
+   "answer": "he said he was tired",
+   "show": "He said he was tired."
+  },
+  {
+   "type": "type",
+   "audio_id": "e217-p02",
+   "say": "She explained that the shop was closed.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She explained that the shop was closed."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e217-d01",
+     "who": "A",
+     "en": "What did the doctor say?",
+     "vi": ""
+    },
+    {
+     "id": "e217-d02",
+     "who": "B",
+     "en": "She said it wasn't serious.",
+     "vi": ""
+    },
+    {
+     "id": "e217-d03",
+     "who": "A",
+     "en": "Thank goodness. Anything else?",
+     "vi": ""
+    },
+    {
+     "id": "e217-d04",
+     "who": "B",
+     "en": "She explained that my blood pressure was a bit high.",
+     "vi": ""
+    },
+    {
+     "id": "e217-d05",
+     "who": "A",
+     "en": "Did she give you any medicine?",
+     "vi": ""
+    },
+    {
+     "id": "e217-d06",
+     "who": "B",
+     "en": "No. She said I should walk more and eat less salt.",
+     "vi": ""
+    },
+    {
+     "id": "e217-d07",
+     "who": "A",
+     "en": "And what about fish sauce?",
+     "vi": ""
+    },
+    {
+     "id": "e217-d08",
+     "who": "B",
+     "en": "She didn't mention it, so I'm not going to ask.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What did the doctor say about the problem?",
+     "options": [
+      "It was very bad",
+      "She didn't know",
+      "It wasn't serious"
+     ],
+     "answer": "It wasn't serious"
+    },
+    {
+     "q": "What did the doctor advise?",
+     "options": [
+      "Taking medicine",
+      "Walking more and eating less salt",
+      "Staying in bed"
+     ],
+     "answer": "Walking more and eating less salt"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r217",
+   "text": "I asked three people about the new bridge. My neighbor said it would open in June. The woman at the market claimed it would never open because the money had disappeared. A builder, who was eating lunch under it, said that he was only paid until Friday and did not want to think about anything after that. I decided to keep taking the boat. In June I took the boat to the market as usual. From the middle of the river I saw flags and flowers on the bridge. It was open. My neighbor waved at me with both arms. \"I told you!\" he shouted. The next day I walked across it once, to be polite. Then I went down to the river and took the boat.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the neighbor say?",
+     "options": [
+      "The money was gone",
+      "The bridge would open in June",
+      "The bridge was too small"
+     ],
+     "answer": "The bridge would open in June"
+    },
+    {
+     "q": "What did the writer decide to do?",
+     "options": [
+      "Keep taking the boat",
+      "Walk across the bridge",
+      "Ask a fourth person"
+     ],
+     "answer": "Keep taking the boat"
+    },
+    {
+     "q": "What happened in June?",
+     "options": [
+      "The boat sank",
+      "The bridge opened",
+      "The neighbor moved away"
+     ],
+     "answer": "The bridge opened"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cô ấy nói cô ấy đang bận.",
+    "answers": [
+     "She said she was busy.",
+     "She said that she was busy."
+    ]
+   },
+   {
+    "vi": "Họ nói họ sẽ đến vào hôm sau.",
+    "answers": [
+     "They said they would come the next day.",
+     "They said that they would come the next day.",
+     "They said they would come the following day."
+    ]
+   },
+   {
+    "audio_id": "e217-d07",
+    "answers": [
+     "And what about fish sauce?"
+    ]
+   },
+   {
+    "audio_id": "e217-d05",
+    "answers": [
+     "Did she give you any medicine?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết lại lời bác sĩ hoặc người thân đã dặn bạn gần đây.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể cho người nhà nghe bác sĩ đã dặn gì",
+  "role": "người nhà không đi cùng, muốn biết hết"
+ },
+ "pron": {
+  "title": "said và says",
+  "explain": "said đọc /sɛd/, says đọc /sɛz/, không đọc theo mặt chữ. asked phải đọc đủ cả cụm phụ âm cuối.",
+  "words": [
+   {
+    "id": "w37-01",
+    "en": "said",
+    "ipa": "sɛd"
+   },
+   {
+    "id": "w37-02",
+    "en": "says",
+    "ipa": "sɛz"
+   },
+   {
+    "id": "w37-03",
+    "en": "asked",
+    "ipa": "æskt"
+   },
+   {
+    "id": "w37-04",
+    "en": "told",
+    "ipa": "toʊld"
+   },
+   {
+    "id": "w37-05",
+    "en": "answered",
+    "ipa": "ˈænsərd"
+   },
+   {
+    "id": "w37-06",
+    "en": "explained",
+    "ipa": "ɪkˈspleɪnd"
+   }
+  ]
+ }
+}

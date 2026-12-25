@@ -1,259 +1,477 @@
 {
-  "day": 133,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Công việc hằng ngày, đồng nghiệp",
-  "hero": "🧑‍💼",
-  "goal": "Cuối ngày bạn có thể: nói về công việc hằng ngày và đồng nghiệp.",
-  "vocab": [
-    {
-      "id": "d133-v01",
-      "en": "colleague",
-      "vi": "đồng nghiệp",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d133-v02",
-      "en": "boss",
-      "vi": "sếp",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d133-v03",
-      "en": "deadline",
-      "vi": "hạn chót",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d133-v04",
-      "en": "workload",
-      "vi": "khối lượng công việc",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d133-v05",
-      "en": "overtime",
-      "vi": "làm thêm giờ",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d133-v06",
-      "en": "break",
-      "vi": "giờ nghỉ",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d133-v07",
-      "en": "report",
-      "vi": "báo cáo",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d133-v08",
-      "en": "get along with",
-      "vi": "hòa hợp với",
-      "emoji": "🧑‍💼"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d133-p01",
-      "en": "I get along well with my colleagues.",
-      "vi": "Tôi hòa hợp với đồng nghiệp.",
-      "reply_en": "That's important."
-    },
-    {
-      "id": "d133-p02",
-      "en": "I have a deadline on Friday.",
-      "vi": "Tôi có hạn chót vào thứ Sáu.",
-      "reply_en": "Do you need help?"
-    },
-    {
-      "id": "d133-p03",
-      "en": "We sometimes work overtime.",
-      "vi": "Thỉnh thoảng chúng tôi làm thêm giờ.",
-      "reply_en": "That's tough."
-    },
-    {
-      "id": "d133-p04",
-      "en": "My boss is very supportive.",
-      "vi": "Sếp của tôi rất ủng hộ.",
-      "reply_en": "You're lucky."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Từ vựng công sở",
-    "explain_vi": "Combine: have a deadline, work overtime, get along with, take a break, write a report. Học cả cụm, không học từ lẻ.",
-    "examples": [
-      "take a break",
-      "write a report"
-    ]
+ "day": 133,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Tả ngoại hình",
+ "hero": "🧔",
+ "goal": "Tả dáng người, tóc và khuôn mặt.",
+ "vocab": [
+  {
+   "id": "e133-v01",
+   "en": "look like",
+   "vi": "trông giống, trông như",
+   "emoji": "🪞",
+   "ipa": "lʊk laɪk"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d133-v04",
-      "options": [
-        "colleague",
-        "workload",
-        "boss"
-      ],
-      "answer": "workload"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d133-v02",
-      "options": [
-        "boss",
-        "get along with",
-        "deadline"
-      ],
-      "answer": "boss"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d133-v07",
-      "options": [
-        "deadline",
-        "report",
-        "overtime"
-      ],
-      "answer": "report"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d133-v01",
-      "options": [
-        "colleague",
-        "report",
-        "break"
-      ],
-      "answer": "colleague"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "colleague",
-          "đồng nghiệp"
-        ],
-        [
-          "workload",
-          "khối lượng công việc"
-        ],
-        [
-          "break",
-          "giờ nghỉ"
-        ],
-        [
-          "deadline",
-          "hạn chót"
-        ],
-        [
-          "boss",
-          "sếp"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "hòa hợp với",
-      "options": [
-        "break",
-        "get along with",
-        "overtime"
-      ],
-      "answer": "get along with"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "khối lượng công việc",
-      "options": [
-        "break",
-        "boss",
-        "workload"
-      ],
-      "answer": "workload"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi hòa hợp với đồng nghiệp.",
-      "words": [
-        "my",
-        "well",
-        "I",
-        "get",
-        "with",
-        "colleagues.",
-        "along"
-      ],
-      "answer": "I get along well with my colleagues."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi có hạn chót vào thứ Sáu.",
-      "words": [
-        "have",
-        "on",
-        "a",
-        "Friday.",
-        "deadline",
-        "I"
-      ],
-      "answer": "I have a deadline on Friday."
-    },
-    {
-      "type": "arrange",
-      "vi": "Thỉnh thoảng chúng tôi làm thêm giờ.",
-      "words": [
-        "sometimes",
-        "work",
-        "overtime.",
-        "We"
-      ],
-      "answer": "We sometimes work overtime."
-    },
-    {
-      "type": "arrange",
-      "vi": "Sếp của tôi rất ủng hộ.",
-      "words": [
-        "is",
-        "My",
-        "very",
-        "boss",
-        "supportive."
-      ],
-      "answer": "My boss is very supportive."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I get ____ well with my colleagues.",
-      "options": [
-        "along",
-        "break",
-        "boss"
-      ],
-      "answer": "along"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I have a ____ on Friday.",
-      "options": [
-        "deadline",
-        "overtime",
-        "workload"
-      ],
-      "answer": "deadline"
-    }
-  ],
-  "review_from": [
-    130,
-    131
-  ],
-  "speaking": {
-    "scenario_vi": "Nói về công việc hằng ngày và đồng nghiệp",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 133/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nói về công việc hằng ngày và đồng nghiệp\nTÌNH HUỐNG: Nói về công việc hằng ngày và đồng nghiệp. Bạn đóng vai đồng nghiệp mới; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I get along well with my colleagues.; I have a deadline on Friday.; We sometimes work overtime.; My boss is very supportive.; colleague; boss; deadline; workload\nCỤM CŨ CẦN GÀI LẠI: It's about a family in the countryside.; The main character is a kind woman.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e133-v02",
+   "en": "slim",
+   "vi": "mảnh mai",
+   "emoji": "🧍",
+   "ipa": "slɪm"
+  },
+  {
+   "id": "e133-v03",
+   "en": "well-built",
+   "vi": "vạm vỡ",
+   "emoji": "💪",
+   "ipa": "wɛl bɪlt"
+  },
+  {
+   "id": "e133-v04",
+   "en": "medium height",
+   "vi": "cao trung bình",
+   "emoji": "📏",
+   "ipa": "ˈmiːdiəm haɪt"
+  },
+  {
+   "id": "e133-v05",
+   "en": "curly hair",
+   "vi": "tóc xoăn",
+   "emoji": "👩‍🦱",
+   "ipa": "ˈkɜːrli hɛr"
+  },
+  {
+   "id": "e133-v06",
+   "en": "ponytail",
+   "vi": "tóc đuôi ngựa",
+   "emoji": "👱‍♀️",
+   "ipa": "ˈpoʊnɪˌteɪl"
+  },
+  {
+   "id": "e133-v07",
+   "en": "beard",
+   "vi": "bộ râu",
+   "emoji": "🧔",
+   "ipa": "bɪrd"
+  },
+  {
+   "id": "e133-v08",
+   "en": "bald",
+   "vi": "hói đầu",
+   "emoji": "👨‍🦲",
+   "ipa": "bɔːld"
+  },
+  {
+   "id": "e133-v09",
+   "en": "wear glasses",
+   "vi": "đeo kính",
+   "emoji": "👓",
+   "ipa": "wɛr ˈɡlæsɪz"
+  },
+  {
+   "id": "e133-v10",
+   "en": "in her forties",
+   "vi": "ngoài bốn mươi tuổi",
+   "emoji": "🎂",
+   "ipa": "ɪn hɜːr ˈfɔːrtiz"
+  },
+  {
+   "id": "e133-v11",
+   "en": "handsome",
+   "vi": "đẹp trai",
+   "emoji": "🤵",
+   "ipa": "ˈhændsʌm"
+  },
+  {
+   "id": "e133-v12",
+   "en": "pretty",
+   "vi": "xinh xắn",
+   "emoji": "👧",
+   "ipa": "ˈprɪti"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e133-p01",
+   "en": "What does he look like?",
+   "vi": "Anh ấy trông thế nào?",
+   "reply_en": "He's tall and slim."
+  },
+  {
+   "id": "e133-p02",
+   "en": "She has long curly hair.",
+   "vi": "Cô ấy tóc dài xoăn.",
+   "reply_en": "What color is it?"
+  },
+  {
+   "id": "e133-p03",
+   "en": "He's the man with the gray beard.",
+   "vi": "Ông ấy là người có râu bạc.",
+   "reply_en": "I can see him."
+  },
+  {
+   "id": "e133-p04",
+   "en": "She looks like her mother.",
+   "vi": "Cô ấy giống mẹ.",
+   "reply_en": "Yes, the same smile."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Tả ngoại hình",
+  "explain_vi": "What does he look like? He is tall. He has short hair. He wears glasses. Tính từ xếp theo độ dài trước, màu sau: long black hair.",
+  "examples": [
+   "She has brown eyes.",
+   "He looks young."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e133-v07",
+   "say": "beard",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trông giống, trông như",
+    "bộ râu",
+    "mảnh mai"
+   ],
+   "answer": "bộ râu",
+   "show": "beard: bộ râu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e133-v08",
+   "say": "bald",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "vạm vỡ",
+    "hói đầu",
+    "đeo kính"
+   ],
+   "answer": "hói đầu",
+   "show": "bald: hói đầu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e133-v05",
+   "say": "curly hair",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "curly hair",
+    "slim",
+    "medium height"
+   ],
+   "answer": "curly hair",
+   "show": "curly hair: tóc xoăn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e133-v04",
+   "say": "medium height",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "in her forties",
+    "wear glasses",
+    "medium height"
+   ],
+   "answer": "medium height",
+   "show": "medium height: cao trung bình"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "pretty",
+     "xinh xắn"
+    ],
+    [
+     "look like",
+     "trông giống, trông như"
+    ],
+    [
+     "curly hair",
+     "tóc xoăn"
+    ],
+    [
+     "ponytail",
+     "tóc đuôi ngựa"
+    ],
+    [
+     "in her forties",
+     "ngoài bốn mươi tuổi"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "vạm vỡ",
+   "options": [
+    "well-built",
+    "ponytail",
+    "in her forties"
+   ],
+   "answer": "well-built"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tóc đuôi ngựa",
+   "options": [
+    "ponytail",
+    "wear glasses",
+    "bald"
+   ],
+   "answer": "ponytail"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He is ___ his thirties.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "in",
+   "show": "He is in his thirties."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What ___ your boss look like?",
+   "options": [
+    "is",
+    "does",
+    "has"
+   ],
+   "answer": "does",
+   "show": "What does your boss look like?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She has long ___ hair.",
+   "options": [
+    "black",
+    "blacks",
+    "a black"
+   ],
+   "answer": "black",
+   "show": "She has long black hair."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My son looks ___ his father.",
+   "options": [
+    "like",
+    "as",
+    "same"
+   ],
+   "answer": "like",
+   "show": "My son looks like his father."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy giống mẹ.",
+   "words": [
+    "she",
+    "looks",
+    "mother",
+    "her",
+    "like"
+   ],
+   "answer": "she looks like her mother",
+   "show": "She looks like her mother."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ông ấy là người có râu bạc.",
+   "words": [
+    "with",
+    "he's",
+    "the",
+    "beard",
+    "man",
+    "the",
+    "gray"
+   ],
+   "answer": "he's the man with the gray beard",
+   "show": "He's the man with the gray beard."
+  },
+  {
+   "type": "type",
+   "audio_id": "e133-p03",
+   "say": "He's the man with the gray beard.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "He's the man with the gray beard."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e133-d01",
+     "who": "A",
+     "en": "My cousin is arriving tonight. Can you meet her?",
+     "vi": "Tối nay em họ tôi đến. Anh đón giúp được không?"
+    },
+    {
+     "id": "e133-d02",
+     "who": "B",
+     "en": "Sure. What does she look like?",
+     "vi": "Được. Cô ấy trông thế nào?"
+    },
+    {
+     "id": "e133-d03",
+     "who": "A",
+     "en": "She's medium height and quite slim.",
+     "vi": "Cao trung bình, khá mảnh."
+    },
+    {
+     "id": "e133-d04",
+     "who": "B",
+     "en": "Long hair or short?",
+     "vi": "Tóc dài hay ngắn?"
+    },
+    {
+     "id": "e133-d05",
+     "who": "A",
+     "en": "Short and curly. She wears red glasses.",
+     "vi": "Ngắn, xoăn. Đeo kính đỏ."
+    },
+    {
+     "id": "e133-d06",
+     "who": "B",
+     "en": "Easy. Red glasses. I'll find her.",
+     "vi": "Dễ. Kính đỏ. Tôi sẽ tìm ra."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the cousin wear?",
+     "options": [
+      "A red hat",
+      "A red coat",
+      "Red glasses"
+     ],
+     "answer": "Red glasses"
+    },
+    {
+     "q": "What is her hair like?",
+     "options": [
+      "Short and curly",
+      "Long and curly",
+      "Long and straight"
+     ],
+     "answer": "Short and curly"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r133",
+   "text": "My grandfather was a tall man with thick white hair and big hands. He had a deep voice, but he never shouted. People said I looked like him, and I didn't like it when I was young: he had a very large nose. Now I'm proud of my nose. It's his. Last year my first grandson was born. The whole family came to the hospital and looked at him. \"He has his mother's eyes,\" somebody said. \"He has his father's chin.\" Then the baby turned his head, and everyone started to laugh. There it was, in the middle of that tiny face. My grandfather passed away a long time ago, but his nose is still with us.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the grandfather never do?",
+     "options": [
+      "Shout",
+      "Smile",
+      "Work"
+     ],
+     "answer": "Shout"
+    },
+    {
+     "q": "How does the writer feel about the nose now?",
+     "options": [
+      "Angry",
+      "Shy",
+      "Proud"
+     ],
+     "answer": "Proud"
+    },
+    {
+     "q": "What did everyone notice about the baby?",
+     "options": [
+      "He has the family nose",
+      "He has a deep voice",
+      "He has white hair"
+     ],
+     "answer": "He has the family nose"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Anh ấy trông như thế nào?",
+    "answers": [
+     "What does he look like?"
+    ]
+   },
+   {
+    "vi": "Cô ấy có mái tóc ngắn màu đen.",
+    "answers": [
+     "She has short black hair.",
+     "Her hair is short and black."
+    ]
+   },
+   {
+    "audio_id": "e133-d06",
+    "answers": [
+     "Easy. Red glasses. I'll find her."
+    ]
+   },
+   {
+    "audio_id": "e133-d02",
+    "answers": [
+     "Sure. What does she look like?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Tả ngoại hình một người thân để người khác nhận ra họ ở sân bay.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nhờ người đi đón khách bằng cách tả ngoại hình",
+  "role": "một người đi đón khách hộ tôi"
+ },
+ "pron": {
+  "title": "Phân biệt /v/, /w/, /b/",
+  "explain": "v: răng trên chạm nhẹ môi dưới rồi rung. w: chu tròn môi rồi mở. b: mím hai môi rồi bật.",
+  "words": [
+   {
+    "id": "w23-01",
+    "en": "vest",
+    "ipa": "vɛst"
+   },
+   {
+    "id": "w23-02",
+    "en": "west",
+    "ipa": "wɛst"
+   },
+   {
+    "id": "w23-03",
+    "en": "best",
+    "ipa": "bɛst"
+   },
+   {
+    "id": "w23-04",
+    "en": "vet",
+    "ipa": "vɛt"
+   },
+   {
+    "id": "w23-05",
+    "en": "wet",
+    "ipa": "wɛt"
+   },
+   {
+    "id": "w23-06",
+    "en": "bet",
+    "ipa": "bɛt"
+   }
+  ]
+ }
 }

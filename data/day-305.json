@@ -1,0 +1,488 @@
+{
+ "day": 305,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Đỡ câu hỏi khó",
+ "hero": "🛡️",
+ "goal": "Giữ bình tĩnh, hỏi lại, hẹn trả lời và không bịa.",
+ "vocab": [
+  {
+   "id": "e305-v01",
+   "en": "challenge",
+   "vi": "chất vấn, bắt bẻ",
+   "emoji": "🥊",
+   "ipa": "ˈtʃælɪndʒ"
+  },
+  {
+   "id": "e305-v02",
+   "en": "sensitive",
+   "vi": "nhạy cảm",
+   "emoji": "🌡️",
+   "ipa": "ˈsɛnsɪˌtɪv"
+  },
+  {
+   "id": "e305-v03",
+   "en": "off the top of my head",
+   "vi": "nhớ tới đâu nói tới đó",
+   "emoji": "🎩",
+   "ipa": "ɔːf ðə tɑːp ʌv maɪ hɛd"
+  },
+  {
+   "id": "e305-v04",
+   "en": "find out",
+   "vi": "tìm cho ra",
+   "emoji": "🔎",
+   "ipa": "faɪnd aʊt"
+  },
+  {
+   "id": "e305-v05",
+   "en": "rephrase",
+   "vi": "diễn đạt lại cách khác",
+   "emoji": "🔄",
+   "ipa": "rɪˈfreɪz"
+  },
+  {
+   "id": "e305-v06",
+   "en": "address",
+   "vi": "giải quyết thẳng vào",
+   "emoji": "🎯",
+   "ipa": "əˈdrɛs"
+  },
+  {
+   "id": "e305-v07",
+   "en": "composure",
+   "vi": "sự điềm tĩnh",
+   "emoji": "🧘",
+   "ipa": "kəmˈpoʊʒər"
+  },
+  {
+   "id": "e305-v08",
+   "en": "defensive",
+   "vi": "thủ thế chống đỡ",
+   "emoji": "🐢",
+   "ipa": "dɪˈfɛnsɪv"
+  },
+  {
+   "id": "e305-v09",
+   "en": "fair point",
+   "vi": "ý xác đáng",
+   "emoji": "✔️",
+   "ipa": "fɛr pɔɪnt"
+  },
+  {
+   "id": "e305-v10",
+   "en": "outside my field",
+   "vi": "ngoài chuyên môn của tôi",
+   "emoji": "🌾",
+   "ipa": "aʊtˈsaɪd maɪ fiːld"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e305-p01",
+   "en": "That's a fair question.",
+   "vi": "Câu hỏi đó rất xác đáng.",
+   "reply_en": "I thought so."
+  },
+  {
+   "id": "e305-p02",
+   "en": "I don't know off the top of my head.",
+   "vi": "Tôi chưa nhớ ra để trả lời ngay.",
+   "reply_en": "Can you check?"
+  },
+  {
+   "id": "e305-p03",
+   "en": "Let me find out and get back to you.",
+   "vi": "Để tôi tìm hiểu rồi báo lại.",
+   "reply_en": "By when?"
+  },
+  {
+   "id": "e305-p04",
+   "en": "If I understand you, you're asking about safety.",
+   "vi": "Nếu tôi hiểu đúng, bạn đang hỏi về an toàn.",
+   "reply_en": "Exactly."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Đỡ câu hỏi khó",
+  "explain_vi": "Ghi nhận câu hỏi, nhắc lại cho rõ, đáp phần mình biết, hẹn phần chưa biết, rồi hỏi: Does that help? Không bịa số.",
+  "examples": [
+   "I'm glad you raised that.",
+   "I'd rather not guess."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e305-v03",
+   "say": "off the top of my head",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giải quyết thẳng vào",
+    "tìm cho ra",
+    "nhớ tới đâu nói tới đó"
+   ],
+   "answer": "nhớ tới đâu nói tới đó",
+   "show": "off the top of my head: nhớ tới đâu nói tới đó"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e305-v08",
+   "say": "defensive",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thủ thế chống đỡ",
+    "chất vấn, bắt bẻ",
+    "ngoài chuyên môn của tôi"
+   ],
+   "answer": "thủ thế chống đỡ",
+   "show": "defensive: thủ thế chống đỡ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e305-v07",
+   "say": "composure",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "composure",
+    "rephrase",
+    "find out"
+   ],
+   "answer": "composure",
+   "show": "composure: sự điềm tĩnh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e305-v10",
+   "say": "outside my field",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "outside my field",
+    "composure",
+    "find out"
+   ],
+   "answer": "outside my field",
+   "show": "outside my field: ngoài chuyên môn của tôi"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "address",
+     "giải quyết thẳng vào"
+    ],
+    [
+     "challenge",
+     "chất vấn, bắt bẻ"
+    ],
+    [
+     "off the top of my head",
+     "nhớ tới đâu nói tới đó"
+    ],
+    [
+     "rephrase",
+     "diễn đạt lại cách khác"
+    ],
+    [
+     "composure",
+     "sự điềm tĩnh"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tìm cho ra",
+   "options": [
+    "outside my field",
+    "find out",
+    "defensive"
+   ],
+   "answer": "find out"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giải quyết thẳng vào",
+   "options": [
+    "fair point",
+    "address",
+    "off the top of my head"
+   ],
+   "answer": "address"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I don't have the figures ___ me.",
+   "options": [
+    "at",
+    "with",
+    "of"
+   ],
+   "answer": "with",
+   "show": "I don't have the figures with me."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let me find ___ and let you know.",
+   "options": [
+    "off",
+    "out",
+    "up"
+   ],
+   "answer": "out",
+   "show": "Let me find out and let you know."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If I understand you ___, you mean the cost.",
+   "options": [
+    "correctly",
+    "correction",
+    "correct"
+   ],
+   "answer": "correctly",
+   "show": "If I understand you correctly, you mean the cost."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd rather not ___ without checking.",
+   "options": [
+    "guess",
+    "to guess",
+    "guessing"
+   ],
+   "answer": "guess",
+   "show": "I'd rather not guess without checking."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nếu tôi hiểu đúng, bạn đang hỏi về an toàn.",
+   "words": [
+    "safety",
+    "asking",
+    "you",
+    "I",
+    "understand",
+    "about",
+    "you're",
+    "If"
+   ],
+   "answer": "If I understand you you're asking about safety",
+   "show": "If I understand you, you're asking about safety."
+  },
+  {
+   "type": "arrange",
+   "vi": "Câu hỏi đó rất xác đáng.",
+   "words": [
+    "a",
+    "fair",
+    "That's",
+    "question"
+   ],
+   "answer": "That's a fair question",
+   "show": "That's a fair question."
+  },
+  {
+   "type": "type",
+   "audio_id": "e305-p01",
+   "say": "That's a fair question.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "That's a fair question."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e305-d01",
+     "who": "A",
+     "en": "You say your delivery is reliable. What about last September?",
+     "vi": ""
+    },
+    {
+     "id": "e305-d02",
+     "who": "B",
+     "en": "That's a fair question. We were late twice.",
+     "vi": ""
+    },
+    {
+     "id": "e305-d03",
+     "who": "A",
+     "en": "Twice? I heard five times.",
+     "vi": ""
+    },
+    {
+     "id": "e305-d04",
+     "who": "B",
+     "en": "I don't recognize that figure, but I'll check our records.",
+     "vi": ""
+    },
+    {
+     "id": "e305-d05",
+     "who": "A",
+     "en": "And how do you know it won't happen again?",
+     "vi": ""
+    },
+    {
+     "id": "e305-d06",
+     "who": "B",
+     "en": "I can't promise that nothing will ever go wrong.",
+     "vi": ""
+    },
+    {
+     "id": "e305-d07",
+     "who": "A",
+     "en": "That's not very reassuring.",
+     "vi": ""
+    },
+    {
+     "id": "e305-d08",
+     "who": "B",
+     "en": "What I can tell you is that we now keep a month of extra cloth.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the speaker admit?",
+     "options": [
+      "Being late five times",
+      "Being late twice",
+      "Never being late"
+     ],
+     "answer": "Being late twice"
+    },
+    {
+     "q": "What has changed since then?",
+     "options": [
+      "They hired five drivers",
+      "They keep extra cloth in stock",
+      "They stopped September orders"
+     ],
+     "answer": "They keep extra cloth in stock"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r305",
+   "text": "For many years I believed that the worst thing a presenter could say was \"I don't know.\" I would rather have invented a number. Once I did. A man from a bank asked what share of our customers paid late, and I said, with great confidence, \"Seven percent.\" He wrote it down. Three weeks later he called to say that it was closer to thirty and that he had been rather surprised to find that out. We did not get the loan. Last month the same man came to another meeting and asked me something else that I could not answer. \"I don't know,\" I said. \"I'll send it to you on Thursday.\" I sent it on Wednesday. He replied in one line, saying that it was the first time he had completely believed me. The answer itself was not good news, but it was true.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the writer do the first time?",
+     "options": [
+      "Refused to answer",
+      "Asked for help",
+      "Invented a figure"
+     ],
+     "answer": "Invented a figure"
+    },
+    {
+     "q": "What did the writer do the second time?",
+     "options": [
+      "Admitted not knowing and followed up",
+      "Canceled the meeting",
+      "Invented a better figure"
+     ],
+     "answer": "Admitted not knowing and followed up"
+    },
+    {
+     "q": "When did the writer send the second answer?",
+     "options": [
+      "A day earlier than promised",
+      "Three weeks late",
+      "On Thursday"
+     ],
+     "answer": "A day earlier than promised"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đó là câu hỏi hay. Để tôi kiểm tra rồi báo lại.",
+    "answers": [
+     "That is a good question. Let me check and get back to you.",
+     "That is a good question. Let me find out and get back to you.",
+     "Good question. Let me check and get back to you.",
+     "That is a good question. I will check and get back to you."
+    ]
+   },
+   {
+    "vi": "Tôi không muốn đoán mò.",
+    "answers": [
+     "I would rather not guess.",
+     "I do not want to guess."
+    ]
+   },
+   {
+    "audio_id": "e305-d06",
+    "answers": [
+     "I can't promise that nothing will ever go wrong."
+    ]
+   },
+   {
+    "audio_id": "e305-d05",
+    "answers": [
+     "And how do you know it won't happen again?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết một câu hỏi khó người nghe có thể hỏi và câu trả lời của bạn.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bị chất vấn dồn sau bài trình bày",
+  "role": "một người nghe hay bắt bẻ"
+ },
+ "pron": {
+  "title": "Ôn lại /θ/ và /ð/",
+  "explain": "Đầu lưỡi chạm nhẹ giữa hai hàm răng. /θ/ chỉ có hơi như trong think, /ð/ rung dây thanh như trong this. Đừng thay bằng t, s, d hay z.",
+  "words": [
+   {
+    "id": "w51-01",
+    "en": "think",
+    "ipa": "θɪŋk"
+   },
+   {
+    "id": "w51-02",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w51-03",
+    "en": "three",
+    "ipa": "θriː"
+   },
+   {
+    "id": "w51-04",
+    "en": "there",
+    "ipa": "ðɛr"
+   },
+   {
+    "id": "w51-05",
+    "en": "thank",
+    "ipa": "θæŋk"
+   },
+   {
+    "id": "w51-06",
+    "en": "mother",
+    "ipa": "ˈmʌðər"
+   },
+   {
+    "id": "w51-07",
+    "en": "months",
+    "ipa": "mʌnθs"
+   },
+   {
+    "id": "w51-08",
+    "en": "clothes",
+    "ipa": "kloʊðz"
+   }
+  ]
+ }
+}

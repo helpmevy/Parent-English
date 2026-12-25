@@ -1,0 +1,469 @@
+{
+ "day": 335,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Kể chuyện cười",
+ "hero": "😂",
+ "goal": "Kể một chuyện vui có dựng cảnh và câu chốt.",
+ "vocab": [
+  {
+   "id": "e335-v01",
+   "en": "hilarious",
+   "vi": "buồn cười vỡ bụng",
+   "emoji": "🤣",
+   "ipa": "hɪˈlɛriəs"
+  },
+  {
+   "id": "e335-v02",
+   "en": "punchline",
+   "vi": "câu chốt gây cười",
+   "emoji": "🥁",
+   "ipa": "ˈpʌntʃlaɪn"
+  },
+  {
+   "id": "e335-v03",
+   "en": "crack up",
+   "vi": "cười lăn cười bò",
+   "emoji": "😆",
+   "ipa": "kræk ʌp"
+  },
+  {
+   "id": "e335-v04",
+   "en": "keep a straight face",
+   "vi": "nín cười làm tỉnh",
+   "emoji": "😐",
+   "ipa": "kiːp ə streɪt feɪs"
+  },
+  {
+   "id": "e335-v05",
+   "en": "prank",
+   "vi": "trò chơi khăm",
+   "emoji": "🤡",
+   "ipa": "præŋk"
+  },
+  {
+   "id": "e335-v06",
+   "en": "mix-up",
+   "vi": "vụ lộn xộn nhầm lẫn",
+   "emoji": "🌀",
+   "ipa": "mɪks ʌp"
+  },
+  {
+   "id": "e335-v07",
+   "en": "silly",
+   "vi": "ngớ ngẩn",
+   "emoji": "🤪",
+   "ipa": "ˈsɪli"
+  },
+  {
+   "id": "e335-v08",
+   "en": "giggle",
+   "vi": "cười khúc khích",
+   "emoji": "🤭",
+   "ipa": "ˈɡɪɡəl"
+  },
+  {
+   "id": "e335-v09",
+   "en": "laugh it off",
+   "vi": "cười xòa cho qua",
+   "emoji": "😅",
+   "ipa": "læf ɪt ɔːf"
+  },
+  {
+   "id": "e335-v10",
+   "en": "tease",
+   "vi": "trêu ghẹo",
+   "emoji": "😜",
+   "ipa": "tiːz"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e335-p01",
+   "en": "You'll never believe what happened to me.",
+   "vi": "Bạn không tin nổi chuyện vừa xảy ra với tôi đâu.",
+   "reply_en": "Try me."
+  },
+  {
+   "id": "e335-p02",
+   "en": "I couldn't keep a straight face.",
+   "vi": "Tôi không tài nào làm mặt tỉnh được.",
+   "reply_en": "What did you do?"
+  },
+  {
+   "id": "e335-p03",
+   "en": "Everyone burst out laughing.",
+   "vi": "Cả phòng phá lên cười.",
+   "reply_en": "You poor thing!"
+  },
+  {
+   "id": "e335-p04",
+   "en": "It was a complete mix-up.",
+   "vi": "Nhầm lẫn từ đầu đến đuôi.",
+   "reply_en": "How did it start?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Kể chuyện cười",
+  "explain_vi": "Dựng cảnh ngắn bằng quá khứ tiếp diễn, sự việc bằng quá khứ đơn, để câu chốt ở cuối. Đừng báo trước cái kết, nghỉ một nhịp rồi mới chốt.",
+  "examples": [
+   "So there I was, standing there.",
+   "And then she said it again."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e335-v09",
+   "say": "laugh it off",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cười lăn cười bò",
+    "cười xòa cho qua",
+    "cười khúc khích"
+   ],
+   "answer": "cười xòa cho qua",
+   "show": "laugh it off: cười xòa cho qua"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e335-v02",
+   "say": "punchline",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cười lăn cười bò",
+    "câu chốt gây cười",
+    "cười xòa cho qua"
+   ],
+   "answer": "câu chốt gây cười",
+   "show": "punchline: câu chốt gây cười"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e335-v03",
+   "say": "crack up",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "prank",
+    "crack up",
+    "hilarious"
+   ],
+   "answer": "crack up",
+   "show": "crack up: cười lăn cười bò"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e335-v07",
+   "say": "silly",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "giggle",
+    "hilarious",
+    "silly"
+   ],
+   "answer": "silly",
+   "show": "silly: ngớ ngẩn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "mix-up",
+     "vụ lộn xộn nhầm lẫn"
+    ],
+    [
+     "laugh it off",
+     "cười xòa cho qua"
+    ],
+    [
+     "crack up",
+     "cười lăn cười bò"
+    ],
+    [
+     "giggle",
+     "cười khúc khích"
+    ],
+    [
+     "punchline",
+     "câu chốt gây cười"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cười khúc khích",
+   "options": [
+    "tease",
+    "laugh it off",
+    "giggle"
+   ],
+   "answer": "giggle"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trò chơi khăm",
+   "options": [
+    "prank",
+    "crack up",
+    "mix-up"
+   ],
+   "answer": "prank"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Everyone burst ___ laughing.",
+   "options": [
+    "off",
+    "up",
+    "out"
+   ],
+   "answer": "out",
+   "show": "Everyone burst out laughing."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "So there I ___, in my pajamas.",
+   "options": [
+    "were",
+    "was",
+    "be"
+   ],
+   "answer": "was",
+   "show": "So there I was, in my pajamas."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "In the end, we all laughed it ___.",
+   "options": [
+    "on",
+    "up",
+    "off"
+   ],
+   "answer": "off",
+   "show": "In the end, we all laughed it off."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I couldn't help ___.",
+   "options": [
+    "to laugh",
+    "laughing",
+    "laugh"
+   ],
+   "answer": "laughing",
+   "show": "I couldn't help laughing."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn không tin nổi chuyện vừa xảy ra với tôi đâu.",
+   "words": [
+    "never",
+    "what",
+    "you'll",
+    "me",
+    "believe",
+    "to",
+    "happened"
+   ],
+   "answer": "you'll never believe what happened to me",
+   "show": "You'll never believe what happened to me."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi không tài nào làm mặt tỉnh được.",
+   "words": [
+    "face",
+    "keep",
+    "I",
+    "straight",
+    "a",
+    "couldn't"
+   ],
+   "answer": "I couldn't keep a straight face",
+   "show": "I couldn't keep a straight face."
+  },
+  {
+   "type": "type",
+   "audio_id": "e335-p01",
+   "say": "You'll never believe what happened to me.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "You'll never believe what happened to me."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e335-d01",
+     "who": "A",
+     "en": "So there I was at the wedding, giving my speech.",
+     "vi": ""
+    },
+    {
+     "id": "e335-d02",
+     "who": "B",
+     "en": "Go on.",
+     "vi": ""
+    },
+    {
+     "id": "e335-d03",
+     "who": "A",
+     "en": "I said how beautiful the bride looked and how lucky Nam was.",
+     "vi": ""
+    },
+    {
+     "id": "e335-d04",
+     "who": "B",
+     "en": "Very nice.",
+     "vi": ""
+    },
+    {
+     "id": "e335-d05",
+     "who": "A",
+     "en": "The groom's name was Tuan.",
+     "vi": ""
+    },
+    {
+     "id": "e335-d06",
+     "who": "B",
+     "en": "Oh no. Who's Nam?",
+     "vi": ""
+    },
+    {
+     "id": "e335-d07",
+     "who": "A",
+     "en": "Her previous boyfriend. I'd heard so much about him.",
+     "vi": ""
+    },
+    {
+     "id": "e335-d08",
+     "who": "B",
+     "en": "What did you do?",
+     "vi": ""
+    },
+    {
+     "id": "e335-d09",
+     "who": "A",
+     "en": "I said it again. I was very nervous.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What mistake did the speaker make?",
+     "options": [
+      "Forgot the whole speech",
+      "Used the wrong name for the groom",
+      "Arrived late"
+     ],
+     "answer": "Used the wrong name for the groom"
+    },
+    {
+     "q": "Who was Nam?",
+     "options": [
+      "The groom's brother",
+      "The bride's father",
+      "The bride's former boyfriend"
+     ],
+     "answer": "The bride's former boyfriend"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r335",
+   "text": "My mother had been learning English for two months when she decided to try it on a real foreigner. She chose a tall man who was studying the fruit at our stall. She had prepared carefully. She wished to say that the mangoes were very sweet and that he should buy some. What came out was, \"You are very sweet. I should buy you.\" The man looked at the mangoes and then at my mother. She smiled warmly and repeated it, more slowly, because she thought that he had not understood. He had understood. He said that he was flattered but that he was already married. My mother, who caught the word \"married\", said \"Congratulations!\" and gave him a free mango. He has been back every week since, and he always brings his wife.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the mother mean to say?",
+     "options": [
+      "He was very tall",
+      "The mangoes were sweet and he should buy some",
+      "She wanted to marry him"
+     ],
+     "answer": "The mangoes were sweet and he should buy some"
+    },
+    {
+     "q": "What has happened since?",
+     "options": [
+      "He visits every week with his wife",
+      "He bought the whole stall",
+      "He never returned"
+     ],
+     "answer": "He visits every week with his wife"
+    },
+    {
+     "q": "What did the mother give the man?",
+     "options": [
+      "A free mango",
+      "A discount",
+      "Her phone number"
+     ],
+     "answer": "A free mango"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Mọi người phá lên cười.",
+    "answers": [
+     "Everyone burst out laughing.",
+     "Everybody burst out laughing.",
+     "Everyone burst into laughter."
+    ]
+   },
+   {
+    "vi": "Tôi không nhịn được cười.",
+    "answers": [
+     "I could not help laughing.",
+     "I could not stop laughing."
+    ]
+   },
+   {
+    "audio_id": "e335-d08",
+    "answers": [
+     "What did you do?"
+    ]
+   },
+   {
+    "audio_id": "e335-d05",
+    "answers": [
+     "The groom's name was Tuan."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một lần quê độ của bạn sao cho người đọc phải cười.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể một phen quê độ cho bạn bè cười",
+  "role": "một nhóm bạn đang đợi chuyện"
+ },
+ "pron": {
+  "title": "Ngắt nghỉ khi đọc thành tiếng",
+  "explain": "Nghỉ một nhịp ở dấu phẩy, hai nhịp ở dấu chấm. Đừng đọc một mạch đến hụt hơi; người nghe cần khoảng lặng để theo kịp.",
+  "words": [
+   {
+    "id": "w56-01",
+    "en": "when I was young, we had no car",
+    "ipa": "wɛn aɪ wʌz jʌŋ wiː hæd noʊ kɑːr"
+   },
+   {
+    "id": "w56-02",
+    "en": "after lunch, we walked home",
+    "ipa": "ˈæftər lʌntʃ wiː wɔːkt hoʊm"
+   },
+   {
+    "id": "w56-03",
+    "en": "the man, who was very old, sat down",
+    "ipa": "ðə mæn huː wʌz ˈvɛri oʊld sæt daʊn"
+   }
+  ]
+ }
+}

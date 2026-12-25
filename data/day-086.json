@@ -1,262 +1,459 @@
 {
-  "day": 86,
-  "month": 3,
-  "type": "learn",
-  "level": "A2",
-  "title": "Hỏi giá, mặc cả, đổi trả",
-  "hero": "💬",
-  "goal": "Cuối ngày bạn có thể: hỏi giá, mặc cả, hỏi đổi trả.",
-  "vocab": [
-    {
-      "id": "d086-v01",
-      "en": "How much?",
-      "vi": "bao nhiêu tiền?",
-      "pron_vi": "hao măt-ch",
-      "emoji": "💵"
-    },
-    {
-      "id": "d086-v02",
-      "en": "discount",
-      "vi": "giảm giá",
-      "pron_vi": "đít-caot",
-      "emoji": "🏷️"
-    },
-    {
-      "id": "d086-v03",
-      "en": "last price",
-      "vi": "giá cuối",
-      "pron_vi": "lát prai-x",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d086-v04",
-      "en": "too expensive",
-      "vi": "đắt quá",
-      "pron_vi": "tu ích-xpen-xív",
-      "emoji": "💸"
-    },
-    {
-      "id": "d086-v05",
-      "en": "return",
-      "vi": "trả hàng",
-      "pron_vi": "ri-tớn",
-      "emoji": "↩️"
-    },
-    {
-      "id": "d086-v06",
-      "en": "exchange",
-      "vi": "đổi hàng",
-      "pron_vi": "íx-chêinj",
-      "emoji": "🔄"
-    },
-    {
-      "id": "d086-v07",
-      "en": "refund",
-      "vi": "hoàn tiền",
-      "pron_vi": "ri-phănd",
-      "emoji": "💰"
-    },
-    {
-      "id": "d086-v08",
-      "en": "warranty",
-      "vi": "bảo hành",
-      "pron_vi": "guo-rần-ti",
-      "emoji": "📜"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d086-p01",
-      "en": "Is there a discount?",
-      "vi": "Có giảm giá không?",
-      "reply_en": "Ten percent."
-    },
-    {
-      "id": "d086-p02",
-      "en": "Can you lower the price?",
-      "vi": "Bạn bớt giá được không?",
-      "reply_en": "OK, last price."
-    },
-    {
-      "id": "d086-p03",
-      "en": "Can I return this?",
-      "vi": "Tôi trả món này được không?",
-      "reply_en": "Yes, within seven days."
-    },
-    {
-      "id": "d086-p04",
-      "en": "Can I get a refund?",
-      "vi": "Tôi được hoàn tiền không?",
-      "reply_en": "Do you have the receipt?"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Mặc cả lịch sự",
-    "explain_vi": "Can you...? Could you give me a better price? How about...? Nói vui vẻ, mỉm cười, không ép. Cảm ơn dù mua hay không.",
-    "examples": [
-      "How about forty?"
-    ]
+ "day": 86,
+ "month": 3,
+ "type": "learn",
+ "level": "A1+",
+ "title": "Lúc đó đang làm gì: was doing",
+ "hero": "🎞️",
+ "goal": "Tả việc đang diễn ra tại một thời điểm đã qua.",
+ "vocab": [
+  {
+   "id": "e086-v01",
+   "en": "at eight o'clock",
+   "vi": "lúc tám giờ",
+   "emoji": "🕗",
+   "ipa": "æt eɪt əˈklɑːk"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d086-v06",
-      "options": [
-        "last price",
-        "warranty",
-        "exchange"
-      ],
-      "answer": "exchange"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d086-v07",
-      "options": [
-        "refund",
-        "exchange",
-        "How much?"
-      ],
-      "answer": "refund"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d086-v04",
-      "options": [
-        "too expensive",
-        "return",
-        "discount"
-      ],
-      "answer": "too expensive"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d086-v05",
-      "options": [
-        "exchange",
-        "How much?",
-        "return"
-      ],
-      "answer": "return"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "warranty",
-          "bảo hành"
-        ],
-        [
-          "too expensive",
-          "đắt quá"
-        ],
-        [
-          "return",
-          "trả hàng"
-        ],
-        [
-          "refund",
-          "hoàn tiền"
-        ],
-        [
-          "exchange",
-          "đổi hàng"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "hoàn tiền",
-      "options": [
-        "refund",
-        "warranty",
-        "exchange"
-      ],
-      "answer": "refund"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "giá cuối",
-      "options": [
-        "warranty",
-        "last price",
-        "discount"
-      ],
-      "answer": "last price"
-    },
-    {
-      "type": "arrange",
-      "vi": "Có giảm giá không?",
-      "words": [
-        "discount?",
-        "a",
-        "there",
-        "Is"
-      ],
-      "answer": "Is there a discount?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn bớt giá được không?",
-      "words": [
-        "lower",
-        "the",
-        "you",
-        "Can",
-        "price?"
-      ],
-      "answer": "Can you lower the price?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi trả món này được không?",
-      "words": [
-        "this?",
-        "Can",
-        "return",
-        "I"
-      ],
-      "answer": "Can I return this?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi được hoàn tiền không?",
-      "words": [
-        "Can",
-        "a",
-        "I",
-        "get",
-        "refund?"
-      ],
-      "answer": "Can I get a refund?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Is there a ____?",
-      "options": [
-        "refund",
-        "warranty",
-        "discount"
-      ],
-      "answer": "discount"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Can you ____ the price?",
-      "options": [
-        "exchange",
-        "lower",
-        "warranty"
-      ],
-      "answer": "lower"
-    }
-  ],
-  "review_from": [
-    83,
-    85
-  ],
-  "speaking": {
-    "scenario_vi": "Hỏi giá, mặc cả, hỏi đổi trả",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 86/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Hỏi giá, mặc cả, hỏi đổi trả\nTÌNH HUỐNG: Hỏi giá, mặc cả, hỏi đổi trả. Bạn đóng vai người bán hàng ở chợ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Is there a discount?; Can you lower the price?; Can I return this?; Can I get a refund?; How much?; discount; last price; too expensive\nCỤM CŨ CẦN GÀI LẠI: I'm looking for a rice cooker.; Where can I find soap?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e086-v02",
+   "en": "at that moment",
+   "vi": "vào lúc đó",
+   "emoji": "⏺️",
+   "ipa": "æt ðæt ˈmoʊmənt"
+  },
+  {
+   "id": "e086-v03",
+   "en": "was waiting",
+   "vi": "đang đợi",
+   "emoji": "⏳",
+   "ipa": "wʌz ˈweɪtɪŋ"
+  },
+  {
+   "id": "e086-v04",
+   "en": "was having",
+   "vi": "đang ăn, đang dùng",
+   "emoji": "🍽️",
+   "ipa": "wʌz ˈhævɪŋ"
+  },
+  {
+   "id": "e086-v05",
+   "en": "were talking",
+   "vi": "đang trò chuyện",
+   "emoji": "💬",
+   "ipa": "wɜːr ˈtɔːkɪŋ"
+  },
+  {
+   "id": "e086-v06",
+   "en": "was driving",
+   "vi": "đang lái",
+   "emoji": "🚗",
+   "ipa": "wʌz ˈdraɪvɪŋ"
+  },
+  {
+   "id": "e086-v07",
+   "en": "was raining",
+   "vi": "đang mưa",
+   "emoji": "🌧️",
+   "ipa": "wʌz ˈreɪnɪŋ"
+  },
+  {
+   "id": "e086-v08",
+   "en": "power outage",
+   "vi": "mất điện",
+   "emoji": "🔌",
+   "ipa": "paʊər ˈaʊtɪdʒ"
+  },
+  {
+   "id": "e086-v09",
+   "en": "candle",
+   "vi": "cây nến",
+   "emoji": "🕯️",
+   "ipa": "ˈkændəl"
+  },
+  {
+   "id": "e086-v10",
+   "en": "dark",
+   "vi": "tối",
+   "emoji": "🌑",
+   "ipa": "dɑːrk"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e086-p01",
+   "en": "What were you doing at eight last night?",
+   "vi": "Tám giờ tối qua bạn đang làm gì?",
+   "reply_en": "I was having dinner."
+  },
+  {
+   "id": "e086-p02",
+   "en": "It was raining when I left.",
+   "vi": "Lúc tôi đi trời đang mưa.",
+   "reply_en": "Did you get wet?"
+  },
+  {
+   "id": "e086-p03",
+   "en": "We were watching TV at that moment.",
+   "vi": "Lúc đó chúng tôi đang xem ti vi.",
+   "reply_en": "So you didn't hear anything?"
+  },
+  {
+   "id": "e086-p04",
+   "en": "I wasn't sleeping. I was reading.",
+   "vi": "Tôi không ngủ. Tôi đang đọc.",
+   "reply_en": "In the dark?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "was, were + V-ing",
+  "explain_vi": "Việc đang diễn ra ở một thời điểm trong quá khứ. I, he, she, it: was. You, we, they: were.",
+  "examples": [
+   "I was cooking at six.",
+   "They were waiting."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e086-v10",
+   "say": "dark",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cây nến",
+    "mất điện",
+    "tối"
+   ],
+   "answer": "tối",
+   "show": "dark: tối"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e086-v07",
+   "say": "was raining",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lúc tám giờ",
+    "đang mưa",
+    "vào lúc đó"
+   ],
+   "answer": "đang mưa",
+   "show": "was raining: đang mưa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e086-v06",
+   "say": "was driving",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "were talking",
+    "was driving",
+    "was having"
+   ],
+   "answer": "was driving",
+   "show": "was driving: đang lái"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e086-v09",
+   "say": "candle",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "was driving",
+    "candle",
+    "was waiting"
+   ],
+   "answer": "candle",
+   "show": "candle: cây nến"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "was waiting",
+     "đang đợi"
+    ],
+    [
+     "power outage",
+     "mất điện"
+    ],
+    [
+     "at that moment",
+     "vào lúc đó"
+    ],
+    [
+     "were talking",
+     "đang trò chuyện"
+    ],
+    [
+     "was driving",
+     "đang lái"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mất điện",
+   "options": [
+    "power outage",
+    "was waiting",
+    "was raining"
+   ],
+   "answer": "power outage"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đang ăn, đang dùng",
+   "options": [
+    "was having",
+    "at eight o'clock",
+    "was driving"
+   ],
+   "answer": "was having"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It ___ raining this morning.",
+   "options": [
+    "was",
+    "were",
+    "did"
+   ],
+   "answer": "was",
+   "show": "It was raining this morning."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What ___ you doing at noon?",
+   "options": [
+    "did",
+    "were",
+    "was"
+   ],
+   "answer": "were",
+   "show": "What were you doing at noon?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "At nine o'clock last night, I ___ TV.",
+   "options": [
+    "am watching",
+    "was watching",
+    "watching"
+   ],
+   "answer": "was watching",
+   "show": "At nine o'clock last night, I was watching TV."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The children ___ sleeping.",
+   "options": [
+    "was",
+    "is",
+    "were"
+   ],
+   "answer": "were",
+   "show": "The children were sleeping."
+  },
+  {
+   "type": "arrange",
+   "vi": "Lúc tôi đi trời đang mưa.",
+   "words": [
+    "when",
+    "raining",
+    "left",
+    "it",
+    "I",
+    "was"
+   ],
+   "answer": "it was raining when I left",
+   "show": "It was raining when I left."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi không ngủ. Tôi đang đọc.",
+   "words": [
+    "sleeping.",
+    "wasn't",
+    "reading",
+    "I",
+    "I",
+    "was"
+   ],
+   "answer": "I wasn't sleeping. I was reading",
+   "show": "I wasn't sleeping. I was reading."
+  },
+  {
+   "type": "type",
+   "audio_id": "e086-p03",
+   "say": "We were watching TV at that moment.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We were watching TV at that moment."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e086-d01",
+     "who": "A",
+     "en": "There was a power outage last night. What were you doing?",
+     "vi": "Tối qua mất điện. Lúc đó bạn đang làm gì?"
+    },
+    {
+     "id": "e086-d02",
+     "who": "B",
+     "en": "I was cooking. My kitchen was completely dark!",
+     "vi": "Mình đang nấu ăn. Bếp tối om!"
+    },
+    {
+     "id": "e086-d03",
+     "who": "A",
+     "en": "We were having dinner.",
+     "vi": "Nhà mình đang ăn tối."
+    },
+    {
+     "id": "e086-d04",
+     "who": "B",
+     "en": "Were the children scared?",
+     "vi": "Bọn trẻ có sợ không?"
+    },
+    {
+     "id": "e086-d05",
+     "who": "A",
+     "en": "No, they were laughing. We found some candles.",
+     "vi": "Không, chúng cười. Bọn mình tìm được mấy cây nến."
+    },
+    {
+     "id": "e086-d06",
+     "who": "B",
+     "en": "That sounds romantic!",
+     "vi": "Nghe lãng mạn đấy!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Lúc mất điện người thứ hai đang làm gì?",
+     "options": [
+      "xem ti vi",
+      "ăn tối",
+      "nấu ăn"
+     ],
+     "answer": "nấu ăn"
+    },
+    {
+     "q": "Bọn trẻ phản ứng thế nào?",
+     "options": [
+      "cười",
+      "ngủ",
+      "khóc"
+     ],
+     "answer": "cười"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r086",
+   "text": "At seven yesterday evening, everything in our house was normal. My husband was reading, my son was playing a game, and I was washing the dishes. Then the lights went out. Suddenly everyone was talking to each other!",
+   "vi": "7 giờ tối qua mọi thứ vẫn bình thường. Chồng đang đọc, con đang chơi game, tôi đang rửa bát. Rồi đèn tắt. Bỗng nhiên cả nhà nói chuyện với nhau!",
+   "questions": [
+    {
+     "q": "Người viết đang làm gì lúc đó?",
+     "options": [
+      "rửa bát",
+      "chơi game",
+      "đọc sách"
+     ],
+     "answer": "rửa bát"
+    },
+    {
+     "q": "Khi mất điện điều gì xảy ra?",
+     "options": [
+      "mọi người đi ngủ",
+      "con khóc",
+      "cả nhà trò chuyện"
+     ],
+     "answer": "cả nhà trò chuyện"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tối qua lúc tám giờ tôi đang nấu ăn.",
+    "answers": [
+     "I was cooking at eight last night.",
+     "At eight last night I was cooking."
+    ]
+   },
+   {
+    "vi": "Bạn đang làm gì lúc đó?",
+    "answers": [
+     "What were you doing at that time?",
+     "What were you doing then?"
+    ]
+   },
+   {
+    "audio_id": "e086-d06",
+    "answers": [
+     "That sounds romantic!"
+    ]
+   },
+   {
+    "audio_id": "e086-d04",
+    "answers": [
+     "Were the children scared?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "It was raining when I left.",
+    "We were watching TV at that moment."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể tối qua lúc mất điện mỗi người đang làm gì",
+  "role": "hàng xóm cùng khu mất điện"
+ },
+ "pron": {
+  "title": "Cụm phụ âm đầu st, sp, sk",
+  "explain": "stop, sport, school: đọc /s/ rồi vào ngay phụ âm sau, không chèn nguyên âm thành sờ-top.",
+  "words": [
+   {
+    "id": "w15-01",
+    "en": "stop",
+    "ipa": "stɑːp"
+   },
+   {
+    "id": "w15-02",
+    "en": "start",
+    "ipa": "stɑːrt"
+   },
+   {
+    "id": "w15-03",
+    "en": "sport",
+    "ipa": "spɔːrt"
+   },
+   {
+    "id": "w15-04",
+    "en": "speak",
+    "ipa": "spiːk"
+   },
+   {
+    "id": "w15-05",
+    "en": "school",
+    "ipa": "skuːl"
+   },
+   {
+    "id": "w15-06",
+    "en": "street",
+    "ipa": "striːt"
+   }
+  ]
+ }
 }

@@ -1,0 +1,479 @@
+{
+ "day": 232,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Nên làm: ought to, had better",
+ "hero": "⚠️",
+ "goal": "Khuyên và nhắc bổn phận với mức mạnh nhẹ khác nhau.",
+ "vocab": [
+  {
+   "id": "e232-v01",
+   "en": "drain",
+   "vi": "cống thoát nước",
+   "emoji": "🕳️",
+   "ipa": "dreɪn"
+  },
+  {
+   "id": "e232-v02",
+   "en": "blocked",
+   "vi": "bị tắc",
+   "emoji": "🚱",
+   "ipa": "blɑːkt"
+  },
+  {
+   "id": "e232-v03",
+   "en": "trim the trees",
+   "vi": "tỉa cây",
+   "emoji": "✂️",
+   "ipa": "trɪm ðə triːz"
+  },
+  {
+   "id": "e232-v04",
+   "en": "sandbag",
+   "vi": "bao cát",
+   "emoji": "🧱",
+   "ipa": "ˈsændbæɡ"
+  },
+  {
+   "id": "e232-v05",
+   "en": "emergency kit",
+   "vi": "túi đồ khẩn cấp",
+   "emoji": "🎒",
+   "ipa": "ɪˈmɜːrdʒənsi kɪt"
+  },
+  {
+   "id": "e232-v06",
+   "en": "flashlight",
+   "vi": "đèn pin",
+   "emoji": "🔦",
+   "ipa": "ˈflæʃlaɪt"
+  },
+  {
+   "id": "e232-v07",
+   "en": "spare batteries",
+   "vi": "pin dự phòng",
+   "emoji": "🔋",
+   "ipa": "spɛr ˈbætəriz"
+  },
+  {
+   "id": "e232-v08",
+   "en": "evacuate",
+   "vi": "đi sơ tán",
+   "emoji": "🏃",
+   "ipa": "ɪˈvækjuːˌeɪt"
+  },
+  {
+   "id": "e232-v09",
+   "en": "precaution",
+   "vi": "biện pháp phòng ngừa",
+   "emoji": "🛡️",
+   "ipa": "prɪˈkɔːʃən"
+  },
+  {
+   "id": "e232-v10",
+   "en": "elderly",
+   "vi": "người cao tuổi",
+   "emoji": "👵",
+   "ipa": "ˈɛldərli"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e232-p01",
+   "en": "We ought to clear the drains.",
+   "vi": "Ta nên khơi cống.",
+   "reply_en": "Before the rain starts."
+  },
+  {
+   "id": "e232-p02",
+   "en": "You'd better charge your phone.",
+   "vi": "Bạn nên sạc điện thoại đi.",
+   "reply_en": "Right now?"
+  },
+  {
+   "id": "e232-p03",
+   "en": "The city ought to trim these trees.",
+   "vi": "Thành phố nên tỉa mấy cái cây này.",
+   "reply_en": "I'll write to them."
+  },
+  {
+   "id": "e232-p04",
+   "en": "We shouldn't wait until it floods.",
+   "vi": "Không nên đợi đến khi ngập.",
+   "reply_en": "Absolutely."
+  }
+ ],
+ "grammar_tip": {
+  "title": "should, ought to, had better",
+  "explain_vi": "should và ought to gần nghĩa: nên. had better mạnh hơn: không làm sẽ có hậu quả. Phủ định: had better not.",
+  "examples": [
+   "You ought to rest.",
+   "You'd better not be late."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e232-v10",
+   "say": "elderly",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "người cao tuổi",
+    "tỉa cây",
+    "cống thoát nước"
+   ],
+   "answer": "người cao tuổi",
+   "show": "elderly: người cao tuổi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e232-v03",
+   "say": "trim the trees",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bị tắc",
+    "tỉa cây",
+    "đi sơ tán"
+   ],
+   "answer": "tỉa cây",
+   "show": "trim the trees: tỉa cây"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e232-v05",
+   "say": "emergency kit",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "spare batteries",
+    "emergency kit",
+    "drain"
+   ],
+   "answer": "emergency kit",
+   "show": "emergency kit: túi đồ khẩn cấp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e232-v04",
+   "say": "sandbag",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sandbag",
+    "evacuate",
+    "drain"
+   ],
+   "answer": "sandbag",
+   "show": "sandbag: bao cát"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "blocked",
+     "bị tắc"
+    ],
+    [
+     "spare batteries",
+     "pin dự phòng"
+    ],
+    [
+     "trim the trees",
+     "tỉa cây"
+    ],
+    [
+     "elderly",
+     "người cao tuổi"
+    ],
+    [
+     "flashlight",
+     "đèn pin"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bị tắc",
+   "options": [
+    "elderly",
+    "emergency kit",
+    "blocked"
+   ],
+   "answer": "blocked"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cống thoát nước",
+   "options": [
+    "drain",
+    "sandbag",
+    "spare batteries"
+   ],
+   "answer": "drain"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He had better ___ drive in this weather.",
+   "options": [
+    "not",
+    "don't",
+    "no"
+   ],
+   "answer": "not",
+   "show": "He had better not drive in this weather."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You'd better ___ that window.",
+   "options": [
+    "to close",
+    "close",
+    "closing"
+   ],
+   "answer": "close",
+   "show": "You'd better close that window."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We ought ___ prepare for the storm.",
+   "options": [
+    "of",
+    "for",
+    "to"
+   ],
+   "answer": "to",
+   "show": "We ought to prepare for the storm."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The city should ___ the drains.",
+   "options": [
+    "to clean",
+    "cleaning",
+    "clean"
+   ],
+   "answer": "clean",
+   "show": "The city should clean the drains."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ta nên khơi cống.",
+   "words": [
+    "to",
+    "ought",
+    "clear",
+    "we",
+    "drains",
+    "the"
+   ],
+   "answer": "we ought to clear the drains",
+   "show": "We ought to clear the drains."
+  },
+  {
+   "type": "arrange",
+   "vi": "Thành phố nên tỉa mấy cái cây này.",
+   "words": [
+    "to",
+    "trees",
+    "trim",
+    "city",
+    "the",
+    "ought",
+    "these"
+   ],
+   "answer": "the city ought to trim these trees",
+   "show": "The city ought to trim these trees."
+  },
+  {
+   "type": "type",
+   "audio_id": "e232-p01",
+   "say": "We ought to clear the drains.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We ought to clear the drains."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e232-d01",
+     "who": "A",
+     "en": "The storm's expected on Thursday. Are we ready?",
+     "vi": ""
+    },
+    {
+     "id": "e232-d02",
+     "who": "B",
+     "en": "Not really. The drain at the corner is still blocked.",
+     "vi": ""
+    },
+    {
+     "id": "e232-d03",
+     "who": "A",
+     "en": "We'd better clear it today.",
+     "vi": ""
+    },
+    {
+     "id": "e232-d04",
+     "who": "B",
+     "en": "We also ought to check on Mrs. Duyen. She lives alone.",
+     "vi": ""
+    },
+    {
+     "id": "e232-d05",
+     "who": "A",
+     "en": "Good point. Does she have a flashlight?",
+     "vi": ""
+    },
+    {
+     "id": "e232-d06",
+     "who": "B",
+     "en": "I doubt it. I'll take her one.",
+     "vi": ""
+    },
+    {
+     "id": "e232-d07",
+     "who": "A",
+     "en": "And we should tell people not to park under the old tree.",
+     "vi": ""
+    },
+    {
+     "id": "e232-d08",
+     "who": "B",
+     "en": "I've told them. They had better listen this time.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is blocked?",
+     "options": [
+      "Mrs. Duyen's door",
+      "The main road",
+      "The drain at the corner"
+     ],
+     "answer": "The drain at the corner"
+    },
+    {
+     "q": "What will the second speaker take to Mrs. Duyen?",
+     "options": [
+      "An umbrella",
+      "Some food",
+      "A flashlight"
+     ],
+     "answer": "A flashlight"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r232",
+   "text": "Before the storm season, every house ought to have a small emergency kit. Put in a flashlight, spare batteries, drinking water, dry food for three days and any medicine you take. Keep copies of important papers in a plastic bag. You had better decide now who will pick up the children or help an elderly neighbor. When the water is at your door, it is too late to have a meeting. Check your kit twice a year, because batteries die and children eat the cookies. In our family, each person also packs one small thing that keeps them calm. My father packs playing cards. My daughter packs a photo of the dog. The dog, of course, is coming with us. Last year we sat in the dark for two nights, and the thing we used most was the cards.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How many days of food should the kit hold?",
+     "options": [
+      "Ten",
+      "One",
+      "Three"
+     ],
+     "answer": "Three"
+    },
+    {
+     "q": "What goes in a plastic bag?",
+     "options": [
+      "The flashlight",
+      "The batteries",
+      "Copies of important papers"
+     ],
+     "answer": "Copies of important papers"
+    },
+    {
+     "q": "What did the family use most last year?",
+     "options": [
+      "The dry food",
+      "The playing cards",
+      "The batteries"
+     ],
+     "answer": "The playing cards"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chúng ta nên chuẩn bị trước.",
+    "answers": [
+     "We ought to prepare in advance.",
+     "We should prepare in advance.",
+     "We had better prepare in advance."
+    ]
+   },
+   {
+    "vi": "Bạn không nên lái xe lúc bão.",
+    "answers": [
+     "You should not drive during a storm.",
+     "You had better not drive in a storm.",
+     "You should not drive in a storm."
+    ]
+   },
+   {
+    "audio_id": "e232-d08",
+    "answers": [
+     "I've told them. They had better listen this time."
+    ]
+   },
+   {
+    "audio_id": "e232-d06",
+    "answers": [
+     "I doubt it. I'll take her one."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết những việc nhà bạn nên làm trước mùa bão và lý do.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bàn việc phải làm trước mùa bão",
+  "role": "tổ trưởng dân phố"
+ },
+ "pron": {
+  "title": "Trọng âm từ ghép",
+  "explain": "Danh từ ghép thường nhấn vào từ đầu: BUS stop, TOOTHbrush, PARKing lot. Còn tính từ đi với danh từ thì nhấn từ sau.",
+  "words": [
+   {
+    "id": "w39-01",
+    "en": "bus stop",
+    "ipa": "bʌs stɑːp"
+   },
+   {
+    "id": "w39-02",
+    "en": "toothbrush",
+    "ipa": "ˈtuːθbrʌʃ"
+   },
+   {
+    "id": "w39-03",
+    "en": "greenhouse",
+    "ipa": "ˈɡriːnhaʊs"
+   },
+   {
+    "id": "w39-04",
+    "en": "trash can",
+    "ipa": "træʃ kæn"
+   },
+   {
+    "id": "w39-05",
+    "en": "parking lot",
+    "ipa": "ˈpɑːrkɪŋ lɑːt"
+   },
+   {
+    "id": "w39-06",
+    "en": "traffic light",
+    "ipa": "ˈtræfɪk laɪt"
+   }
+  ]
+ }
+}

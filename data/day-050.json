@@ -1,261 +1,458 @@
 {
-  "day": 50,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Thịt, cá, gia vị",
-  "hero": "🥩",
-  "goal": "Cuối ngày bạn có thể: mua thịt cá và nêm nếm gia vị.",
-  "vocab": [
-    {
-      "id": "d050-v01",
-      "en": "pork",
-      "vi": "thịt heo",
-      "pron_vi": "pok",
-      "emoji": "🥩"
-    },
-    {
-      "id": "d050-v02",
-      "en": "beef",
-      "vi": "thịt bò",
-      "pron_vi": "bíf",
-      "emoji": "🥩"
-    },
-    {
-      "id": "d050-v03",
-      "en": "shrimp",
-      "vi": "tôm",
-      "pron_vi": "xrimp",
-      "emoji": "🦐"
-    },
-    {
-      "id": "d050-v04",
-      "en": "pepper",
-      "vi": "tiêu",
-      "pron_vi": "pé-pơ",
-      "emoji": "🌶️"
-    },
-    {
-      "id": "d050-v05",
-      "en": "garlic",
-      "vi": "tỏi",
-      "pron_vi": "ga-lịc",
-      "emoji": "🧄"
-    },
-    {
-      "id": "d050-v06",
-      "en": "sauce",
-      "vi": "nước sốt",
-      "pron_vi": "xôx",
-      "emoji": "🥫"
-    },
-    {
-      "id": "d050-v07",
-      "en": "fish sauce",
-      "vi": "nước mắm",
-      "pron_vi": "phịs xôx",
-      "emoji": "🐟"
-    },
-    {
-      "id": "d050-v08",
-      "en": "soup",
-      "vi": "món canh, súp",
-      "pron_vi": "xúp",
-      "emoji": "🍲"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d050-p01",
-      "en": "I'd like some beef.",
-      "vi": "Tôi muốn mua ít thịt bò.",
-      "reply_en": "How much?"
-    },
-    {
-      "id": "d050-p02",
-      "en": "Is the soup salty?",
-      "vi": "Canh có mặn không?",
-      "reply_en": "A little."
-    },
-    {
-      "id": "d050-p03",
-      "en": "Add a little pepper.",
-      "vi": "Thêm một chút tiêu.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d050-p04",
-      "en": "It needs more salt.",
-      "vi": "Nó cần thêm muối.",
-      "reply_en": "Here you go."
-    }
-  ],
-  "grammar_tip": {
-    "title": "a little và a few",
-    "explain_vi": "a little + danh từ không đếm được (a little salt). a few + danh từ đếm được số nhiều (a few eggs).",
-    "examples": [
-      "a little sugar",
-      "a few onions"
-    ]
+ "day": 50,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "some và any",
+ "hero": "🛒",
+ "goal": "Nói có một ít, không có chút nào và hỏi còn không.",
+ "vocab": [
+  {
+   "id": "e050-v01",
+   "en": "sugar",
+   "vi": "đường",
+   "emoji": "🍬",
+   "ipa": "ˈʃʊɡər"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d050-v06",
-      "options": [
-        "beef",
-        "sauce",
-        "pepper"
-      ],
-      "answer": "sauce"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d050-v04",
-      "options": [
-        "pork",
-        "pepper",
-        "fish sauce"
-      ],
-      "answer": "pepper"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d050-v01",
-      "options": [
-        "soup",
-        "pork",
-        "fish sauce"
-      ],
-      "answer": "pork"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d050-v08",
-      "options": [
-        "shrimp",
-        "soup",
-        "sauce"
-      ],
-      "answer": "soup"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "beef",
-          "thịt bò"
-        ],
-        [
-          "garlic",
-          "tỏi"
-        ],
-        [
-          "sauce",
-          "nước sốt"
-        ],
-        [
-          "soup",
-          "món canh, súp"
-        ],
-        [
-          "shrimp",
-          "tôm"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tiêu",
-      "options": [
-        "pepper",
-        "soup",
-        "sauce"
-      ],
-      "answer": "pepper"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "món canh, súp",
-      "options": [
-        "soup",
-        "beef",
-        "fish sauce"
-      ],
-      "answer": "soup"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn mua ít thịt bò.",
-      "words": [
-        "some",
-        "like",
-        "beef.",
-        "I'd"
-      ],
-      "answer": "I'd like some beef."
-    },
-    {
-      "type": "arrange",
-      "vi": "Canh có mặn không?",
-      "words": [
-        "soup",
-        "the",
-        "Is",
-        "salty?"
-      ],
-      "answer": "Is the soup salty?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Thêm một chút tiêu.",
-      "words": [
-        "pepper.",
-        "little",
-        "Add",
-        "a"
-      ],
-      "answer": "Add a little pepper."
-    },
-    {
-      "type": "arrange",
-      "vi": "Nó cần thêm muối.",
-      "words": [
-        "salt.",
-        "needs",
-        "more",
-        "It"
-      ],
-      "answer": "It needs more salt."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'd like some ____.",
-      "options": [
-        "beef",
-        "sauce",
-        "shrimp"
-      ],
-      "answer": "beef"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Is the ____ salty?",
-      "options": [
-        "pepper",
-        "shrimp",
-        "soup"
-      ],
-      "answer": "soup"
-    }
-  ],
-  "review_from": [
-    47,
-    49
-  ],
-  "speaking": {
-    "scenario_vi": "Mua thịt cá và nêm nếm gia vị",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 50/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Mua thịt cá và nêm nếm gia vị\nTÌNH HUỐNG: Mua thịt cá và nêm nếm gia vị. Bạn đóng vai người bán thịt ở chợ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like some beef.; Is the soup salty?; Add a little pepper.; It needs more salt.; pork; beef; shrimp; pepper\nCỤM CŨ CẦN GÀI LẠI: I like fresh fruit.; Do you eat vegetables every day?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e050-v02",
+   "en": "salt",
+   "vi": "muối",
+   "emoji": "🧂",
+   "ipa": "sɔːlt"
+  },
+  {
+   "id": "e050-v03",
+   "en": "oil",
+   "vi": "dầu ăn",
+   "emoji": "🫗",
+   "ipa": "ɔɪl"
+  },
+  {
+   "id": "e050-v04",
+   "en": "butter",
+   "vi": "bơ",
+   "emoji": "🧈",
+   "ipa": "ˈbʌtər"
+  },
+  {
+   "id": "e050-v05",
+   "en": "cheese",
+   "vi": "phô mai",
+   "emoji": "🧀",
+   "ipa": "tʃiːz"
+  },
+  {
+   "id": "e050-v06",
+   "en": "onion",
+   "vi": "hành tây",
+   "emoji": "🧅",
+   "ipa": "ˈʌniən"
+  },
+  {
+   "id": "e050-v07",
+   "en": "tomato",
+   "vi": "cà chua",
+   "emoji": "🍅",
+   "ipa": "təˈmeɪtoʊ"
+  },
+  {
+   "id": "e050-v08",
+   "en": "potato",
+   "vi": "khoai tây",
+   "emoji": "🥔",
+   "ipa": "pəˈteɪtoʊ"
+  },
+  {
+   "id": "e050-v09",
+   "en": "garlic",
+   "vi": "tỏi",
+   "emoji": "🧄",
+   "ipa": "ˈɡɑːrlɪk"
+  },
+  {
+   "id": "e050-v10",
+   "en": "fish sauce",
+   "vi": "nước mắm",
+   "emoji": "🍶",
+   "ipa": "fɪʃ sɔːs"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e050-p01",
+   "en": "Do we have any eggs?",
+   "vi": "Nhà còn trứng không?",
+   "reply_en": "No, we don't have any."
+  },
+  {
+   "id": "e050-p02",
+   "en": "We have some rice.",
+   "vi": "Nhà còn ít gạo.",
+   "reply_en": "Good. That's enough."
+  },
+  {
+   "id": "e050-p03",
+   "en": "There isn't any sugar.",
+   "vi": "Hết đường rồi.",
+   "reply_en": "I'll get some."
+  },
+  {
+   "id": "e050-p04",
+   "en": "Can I have some more soup?",
+   "vi": "Cho tôi thêm ít canh được không?",
+   "reply_en": "Of course."
+  }
+ ],
+ "grammar_tip": {
+  "title": "some và any",
+  "explain_vi": "some: câu khẳng định và lời mời, lời xin. any: câu phủ định và câu hỏi thông thường.",
+  "examples": [
+   "I have some bread.",
+   "I don't have any milk.",
+   "Is there any oil?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e050-v06",
+   "say": "onion",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hành tây",
+    "khoai tây",
+    "cà chua"
+   ],
+   "answer": "hành tây",
+   "show": "onion: hành tây"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e050-v07",
+   "say": "tomato",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cà chua",
+    "muối",
+    "nước mắm"
+   ],
+   "answer": "cà chua",
+   "show": "tomato: cà chua"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e050-v08",
+   "say": "potato",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "potato",
+    "onion",
+    "oil"
+   ],
+   "answer": "potato",
+   "show": "potato: khoai tây"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e050-v03",
+   "say": "oil",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "salt",
+    "tomato",
+    "oil"
+   ],
+   "answer": "oil",
+   "show": "oil: dầu ăn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "garlic",
+     "tỏi"
+    ],
+    [
+     "tomato",
+     "cà chua"
+    ],
+    [
+     "potato",
+     "khoai tây"
+    ],
+    [
+     "oil",
+     "dầu ăn"
+    ],
+    [
+     "butter",
+     "bơ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đường",
+   "options": [
+    "tomato",
+    "garlic",
+    "sugar"
+   ],
+   "answer": "sugar"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nước mắm",
+   "options": [
+    "fish sauce",
+    "garlic",
+    "onion"
+   ],
+   "answer": "fish sauce"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Is there ___ butter?",
+   "options": [
+    "any",
+    "a",
+    "many"
+   ],
+   "answer": "any",
+   "show": "Is there any butter?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There are ___ tomatoes in the basket.",
+   "options": [
+    "some",
+    "any",
+    "a"
+   ],
+   "answer": "some",
+   "show": "There are some tomatoes in the basket."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We don't have ___ salt.",
+   "options": [
+    "a",
+    "any",
+    "some"
+   ],
+   "answer": "any",
+   "show": "We don't have any salt."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would you like ___ tea?",
+   "options": [
+    "some",
+    "a",
+    "many"
+   ],
+   "answer": "some",
+   "show": "Would you like some tea?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Cho tôi thêm ít canh được không?",
+   "words": [
+    "more",
+    "I",
+    "have",
+    "some",
+    "soup",
+    "Can"
+   ],
+   "answer": "Can I have some more soup",
+   "show": "Can I have some more soup?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Nhà còn ít gạo.",
+   "words": [
+    "rice",
+    "have",
+    "some",
+    "we"
+   ],
+   "answer": "we have some rice",
+   "show": "We have some rice."
+  },
+  {
+   "type": "type",
+   "audio_id": "e050-p04",
+   "say": "Can I have some more soup?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Can I have some more soup?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e050-d01",
+     "who": "A",
+     "en": "What do we need? Do we have any oil?",
+     "vi": "Mình cần gì nhỉ? Còn dầu ăn không?"
+    },
+    {
+     "id": "e050-d02",
+     "who": "B",
+     "en": "Yes, we have some. But there isn't any fish sauce.",
+     "vi": "Còn ít. Nhưng hết nước mắm rồi."
+    },
+    {
+     "id": "e050-d03",
+     "who": "A",
+     "en": "Okay. Are there any tomatoes?",
+     "vi": "Được. Còn cà chua không?"
+    },
+    {
+     "id": "e050-d04",
+     "who": "B",
+     "en": "No, and we need some onions, too.",
+     "vi": "Không, mua thêm ít hành tây nữa."
+    },
+    {
+     "id": "e050-d05",
+     "who": "A",
+     "en": "What about potatoes?",
+     "vi": "Còn khoai tây?"
+    },
+    {
+     "id": "e050-d06",
+     "who": "B",
+     "en": "We have some. Don't buy any.",
+     "vi": "Còn. Đừng mua nữa."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Nhà hết thứ gì?",
+     "options": [
+      "khoai tây",
+      "nước mắm",
+      "dầu ăn"
+     ],
+     "answer": "nước mắm"
+    },
+    {
+     "q": "Không cần mua gì?",
+     "options": [
+      "cà chua",
+      "khoai tây",
+      "hành tây"
+     ],
+     "answer": "khoai tây"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r050",
+   "text": "Today I want to make soup. I have some tomatoes and some garlic, but I don't have any onions. There is some salt, but there isn't any fish sauce. I need to go to the market.",
+   "vi": "Hôm nay tôi muốn nấu canh. Tôi có ít cà chua và tỏi, nhưng không có hành tây. Còn muối, nhưng hết nước mắm. Tôi phải ra chợ.",
+   "questions": [
+    {
+     "q": "Người viết muốn nấu gì?",
+     "options": [
+      "bánh",
+      "canh",
+      "cơm chiên"
+     ],
+     "answer": "canh"
+    },
+    {
+     "q": "Thiếu những gì?",
+     "options": [
+      "hành tây và nước mắm",
+      "cà chua và tỏi",
+      "muối và đường"
+     ],
+     "answer": "hành tây và nước mắm"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Nhà còn sữa không?",
+    "answers": [
+     "Do we have any milk?",
+     "Is there any milk?"
+    ]
+   },
+   {
+    "vi": "Chúng tôi không có đường.",
+    "answers": [
+     "We do not have any sugar.",
+     "There is not any sugar."
+    ]
+   },
+   {
+    "audio_id": "e050-d06",
+    "answers": [
+     "We have some. Don't buy any."
+    ]
+   },
+   {
+    "audio_id": "e050-d03",
+    "answers": [
+     "Okay. Are there any tomatoes?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "We have some rice.",
+    "There isn't any sugar."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kiểm tra tủ lạnh để lập danh sách đi chợ",
+  "role": "người nhà đang ghi danh sách đi chợ"
+ },
+ "pron": {
+  "title": "Âm /ʃ/, /tʃ/, /dʒ/",
+  "explain": "she đọc /ʃ/ (chu môi, hơi kéo dài), cheap đọc /tʃ/ (bật hơi), juice đọc /dʒ/ (bật, có rung). Đừng đọc cả ba thành một âm.",
+  "words": [
+   {
+    "id": "w09-01",
+    "en": "she",
+    "ipa": "ʃiː"
+   },
+   {
+    "id": "w09-02",
+    "en": "shop",
+    "ipa": "ʃɑːp"
+   },
+   {
+    "id": "w09-03",
+    "en": "cheap",
+    "ipa": "tʃiːp"
+   },
+   {
+    "id": "w09-04",
+    "en": "chicken",
+    "ipa": "ˈtʃɪkɪn"
+   },
+   {
+    "id": "w09-05",
+    "en": "juice",
+    "ipa": "dʒuːs"
+   },
+   {
+    "id": "w09-06",
+    "en": "orange",
+    "ipa": "ˈɔːrɪndʒ"
+   }
+  ]
+ }
 }

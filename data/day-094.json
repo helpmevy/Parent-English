@@ -1,255 +1,467 @@
 {
-  "day": 94,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Lái xe, đổ xăng, đỗ xe",
-  "hero": "⛽",
-  "goal": "Cuối ngày bạn có thể: nói chuyện khi lái xe, đổ xăng, tìm chỗ đỗ.",
-  "vocab": [
-    {
-      "id": "d094-v01",
-      "en": "gas station",
-      "vi": "trạm xăng",
-      "emoji": "⛽"
-    },
-    {
-      "id": "d094-v02",
-      "en": "fill up",
-      "vi": "đổ đầy",
-      "emoji": "⛽"
-    },
-    {
-      "id": "d094-v03",
-      "en": "parking",
-      "vi": "chỗ đỗ xe",
-      "emoji": "🅿️"
-    },
-    {
-      "id": "d094-v04",
-      "en": "license",
-      "vi": "bằng lái",
-      "emoji": "🪪"
-    },
-    {
-      "id": "d094-v05",
-      "en": "speed limit",
-      "vi": "giới hạn tốc độ",
-      "emoji": "🚫"
-    },
-    {
-      "id": "d094-v06",
-      "en": "tire",
-      "vi": "lốp xe",
-      "emoji": "🛞"
-    },
-    {
-      "id": "d094-v07",
-      "en": "flat",
-      "vi": "xẹp (lốp)",
-      "emoji": "😵"
-    },
-    {
-      "id": "d094-v08",
-      "en": "fine",
-      "vi": "tiền phạt",
-      "emoji": "💸"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d094-p01",
-      "en": "Fill it up, please.",
-      "vi": "Làm ơn đổ đầy bình.",
-      "reply_en": "Regular or premium?"
-    },
-    {
-      "id": "d094-p02",
-      "en": "Is there parking near here?",
-      "vi": "Gần đây có chỗ đỗ xe không?",
-      "reply_en": "Yes, behind the mall."
-    },
-    {
-      "id": "d094-p03",
-      "en": "I have a flat tire.",
-      "vi": "Lốp xe tôi bị xẹp.",
-      "reply_en": "I can help you."
-    },
-    {
-      "id": "d094-p04",
-      "en": "Please show me your license.",
-      "vi": "Làm ơn cho xem bằng lái.",
-      "reply_en": "Here it is."
-    }
-  ],
-  "grammar_tip": {
-    "title": "have a + vấn đề",
-    "explain_vi": "Nói xe gặp trục trặc: I have a flat tire. My car broke down. The engine won't start. Sau đó hỏi: Can you help me?",
-    "examples": [
-      "My car broke down."
-    ]
+ "day": 94,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Đặt lịch hẹn",
+ "hero": "📞",
+ "goal": "Gọi điện đặt, đổi và hủy lịch hẹn.",
+ "vocab": [
+  {
+   "id": "e094-v01",
+   "en": "appointment",
+   "vi": "cuộc hẹn",
+   "emoji": "📅",
+   "ipa": "əˈpɔɪntmənt"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d094-v02",
-      "options": [
-        "fine",
-        "license",
-        "fill up"
-      ],
-      "answer": "fill up"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d094-v06",
-      "options": [
-        "speed limit",
-        "license",
-        "tire"
-      ],
-      "answer": "tire"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d094-v01",
-      "options": [
-        "parking",
-        "gas station",
-        "tire"
-      ],
-      "answer": "gas station"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d094-v08",
-      "options": [
-        "license",
-        "parking",
-        "fine"
-      ],
-      "answer": "fine"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "tire",
-          "lốp xe"
-        ],
-        [
-          "gas station",
-          "trạm xăng"
-        ],
-        [
-          "parking",
-          "chỗ đỗ xe"
-        ],
-        [
-          "flat",
-          "xẹp (lốp)"
-        ],
-        [
-          "fine",
-          "tiền phạt"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "bằng lái",
-      "options": [
-        "flat",
-        "speed limit",
-        "license"
-      ],
-      "answer": "license"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tiền phạt",
-      "options": [
-        "speed limit",
-        "flat",
-        "fine"
-      ],
-      "answer": "fine"
-    },
-    {
-      "type": "arrange",
-      "vi": "Làm ơn đổ đầy bình.",
-      "words": [
-        "Fill",
-        "up,",
-        "please.",
-        "it"
-      ],
-      "answer": "Fill it up, please."
-    },
-    {
-      "type": "arrange",
-      "vi": "Gần đây có chỗ đỗ xe không?",
-      "words": [
-        "there",
-        "here?",
-        "near",
-        "Is",
-        "parking"
-      ],
-      "answer": "Is there parking near here?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Lốp xe tôi bị xẹp.",
-      "words": [
-        "a",
-        "tire.",
-        "I",
-        "have",
-        "flat"
-      ],
-      "answer": "I have a flat tire."
-    },
-    {
-      "type": "arrange",
-      "vi": "Làm ơn cho xem bằng lái.",
-      "words": [
-        "Please",
-        "me",
-        "your",
-        "license.",
-        "show"
-      ],
-      "answer": "Please show me your license."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Fill it up, ____.",
-      "options": [
-        "flat",
-        "please",
-        "license"
-      ],
-      "answer": "please"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Is there parking near ____?",
-      "options": [
-        "parking",
-        "here",
-        "flat"
-      ],
-      "answer": "here"
-    }
-  ],
-  "review_from": [
-    92,
-    93
-  ],
-  "speaking": {
-    "scenario_vi": "Nói chuyện khi lái xe, đổ xăng, tìm chỗ đỗ",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 94/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Nói chuyện khi lái xe, đổ xăng, tìm chỗ đỗ\nTÌNH HUỐNG: Nói chuyện khi lái xe, đổ xăng, tìm chỗ đỗ. Bạn đóng vai nhân viên trạm xăng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Fill it up, please.; Is there parking near here?; I have a flat tire.; Please show me your license.; gas station; fill up; parking; license\nCỤM CŨ CẦN GÀI LẠI: One ticket to the city center, please.; What time is the next bus?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e094-v02",
+   "en": "book",
+   "vi": "đặt trước",
+   "emoji": "📖",
+   "ipa": "bʊk"
+  },
+  {
+   "id": "e094-v03",
+   "en": "cancel",
+   "vi": "hủy",
+   "emoji": "❌",
+   "ipa": "ˈkænsəl"
+  },
+  {
+   "id": "e094-v04",
+   "en": "change the time",
+   "vi": "đổi giờ",
+   "emoji": "🔄",
+   "ipa": "tʃeɪndʒ ðə taɪm"
+  },
+  {
+   "id": "e094-v05",
+   "en": "receptionist",
+   "vi": "lễ tân",
+   "emoji": "🛎️",
+   "ipa": "rɪˈsɛpʃəˌnɪst"
+  },
+  {
+   "id": "e094-v06",
+   "en": "clinic",
+   "vi": "phòng khám",
+   "emoji": "🏥",
+   "ipa": "ˈklɪnɪk"
+  },
+  {
+   "id": "e094-v07",
+   "en": "fully booked",
+   "vi": "hết chỗ",
+   "emoji": "🈵",
+   "ipa": "ˈfʊli bʊkt"
+  },
+  {
+   "id": "e094-v08",
+   "en": "earlier",
+   "vi": "sớm hơn",
+   "emoji": "⏪",
+   "ipa": "ˈɜːrliər"
+  },
+  {
+   "id": "e094-v09",
+   "en": "time slot",
+   "vi": "khung giờ hẹn",
+   "emoji": "🕒",
+   "ipa": "taɪm slɑːt"
+  },
+  {
+   "id": "e094-v10",
+   "en": "confirm",
+   "vi": "xác nhận",
+   "emoji": "✔️",
+   "ipa": "kənˈfɜːrm"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e094-p01",
+   "en": "I'd like to make an appointment.",
+   "vi": "Tôi muốn đặt lịch hẹn.",
+   "reply_en": "What day would you like?"
+  },
+  {
+   "id": "e094-p02",
+   "en": "Do you have anything earlier?",
+   "vi": "Còn giờ nào sớm hơn không?",
+   "reply_en": "We have nine fifteen."
+  },
+  {
+   "id": "e094-p03",
+   "en": "I'm afraid I need to cancel.",
+   "vi": "Rất tiếc tôi phải hủy lịch.",
+   "reply_en": "Would you like another day?"
+  },
+  {
+   "id": "e094-p04",
+   "en": "Could you confirm the time, please?",
+   "vi": "Bạn xác nhận lại giờ giúp tôi.",
+   "reply_en": "Tuesday at two thirty."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Nói nhẹ nhàng khi đổi hẹn",
+  "explain_vi": "I'm afraid... và I'm sorry, but... làm câu từ chối mềm hơn. Could you...? lịch sự hơn Can you...?",
+  "examples": [
+   "I'm afraid we're fully booked.",
+   "Could we make it later?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e094-v09",
+   "say": "time slot",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khung giờ hẹn",
+    "phòng khám",
+    "sớm hơn"
+   ],
+   "answer": "khung giờ hẹn",
+   "show": "time slot: khung giờ hẹn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e094-v10",
+   "say": "confirm",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sớm hơn",
+    "xác nhận",
+    "khung giờ hẹn"
+   ],
+   "answer": "xác nhận",
+   "show": "confirm: xác nhận"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e094-v06",
+   "say": "clinic",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "cancel",
+    "earlier",
+    "clinic"
+   ],
+   "answer": "clinic",
+   "show": "clinic: phòng khám"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e094-v08",
+   "say": "earlier",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "clinic",
+    "earlier",
+    "cancel"
+   ],
+   "answer": "earlier",
+   "show": "earlier: sớm hơn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "appointment",
+     "cuộc hẹn"
+    ],
+    [
+     "book",
+     "đặt trước"
+    ],
+    [
+     "time slot",
+     "khung giờ hẹn"
+    ],
+    [
+     "clinic",
+     "phòng khám"
+    ],
+    [
+     "cancel",
+     "hủy"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đổi giờ",
+   "options": [
+    "change the time",
+    "earlier",
+    "confirm"
+   ],
+   "answer": "change the time"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cuộc hẹn",
+   "options": [
+    "appointment",
+    "receptionist",
+    "earlier"
+   ],
+   "answer": "appointment"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could we make it an hour ___?",
+   "options": [
+    "latest",
+    "late",
+    "later"
+   ],
+   "answer": "later",
+   "show": "Could we make it an hour later?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm afraid we are fully ___.",
+   "options": [
+    "book",
+    "booked",
+    "booking"
+   ],
+   "answer": "booked",
+   "show": "I'm afraid we are fully booked."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I need to ___ my appointment. I can't come.",
+   "options": [
+    "cancel",
+    "confirm",
+    "book"
+   ],
+   "answer": "cancel",
+   "show": "I need to cancel my appointment. I can't come."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd like to ___ an appointment with Dr. Kim.",
+   "options": [
+    "say",
+    "make",
+    "do"
+   ],
+   "answer": "make",
+   "show": "I'd like to make an appointment with Dr. Kim."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi muốn đặt lịch hẹn.",
+   "words": [
+    "I'd",
+    "appointment",
+    "make",
+    "an",
+    "to",
+    "like"
+   ],
+   "answer": "I'd like to make an appointment",
+   "show": "I'd like to make an appointment."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn xác nhận lại giờ giúp tôi.",
+   "words": [
+    "Could",
+    "you",
+    "the",
+    "time",
+    "please",
+    "confirm"
+   ],
+   "answer": "Could you confirm the time please",
+   "show": "Could you confirm the time, please?",
+   "also": [
+    "please could you confirm the time"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e094-p04",
+   "say": "Could you confirm the time, please?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Could you confirm the time, please?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e094-d01",
+     "who": "A",
+     "en": "Sunrise Clinic. How may I help you?",
+     "vi": "Phòng khám Sunrise xin nghe."
+    },
+    {
+     "id": "e094-d02",
+     "who": "B",
+     "en": "I'd like to see a dentist this week.",
+     "vi": "Tôi muốn khám răng trong tuần này."
+    },
+    {
+     "id": "e094-d03",
+     "who": "A",
+     "en": "We're fully booked on Monday and Tuesday. Is Thursday all right?",
+     "vi": "Thứ Hai, thứ Ba kín rồi. Thứ Năm được không ạ?"
+    },
+    {
+     "id": "e094-d04",
+     "who": "B",
+     "en": "Thursday is fine. Do you have a time after five?",
+     "vi": "Thứ Năm được. Có giờ nào sau năm giờ không?"
+    },
+    {
+     "id": "e094-d05",
+     "who": "A",
+     "en": "Five thirty. Can I have your name?",
+     "vi": "Năm rưỡi. Cho tôi xin tên."
+    },
+    {
+     "id": "e094-d06",
+     "who": "B",
+     "en": "It's Vu Thi Hoa. H, O, A.",
+     "vi": "Vũ Thị Hoa. H, O, A."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Which days are full?",
+     "options": [
+      "Only Monday",
+      "Thursday and Friday",
+      "Monday and Tuesday"
+     ],
+     "answer": "Monday and Tuesday"
+    },
+    {
+     "q": "What time is the appointment?",
+     "options": [
+      "3:50",
+      "5:00",
+      "5:30"
+     ],
+     "answer": "5:30"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r094",
+   "text": "Dear Mr. Long, this is a reminder of your appointment on Friday, June 6th, at 10:00 a.m. Please arrive ten minutes early and bring your ID card. If you need to change or cancel, call us at least one day before. Green Clinic. If you have a fever or a cough, please wear a mask when you come in. Parking is free behind the building, but there are only six spaces, so we recommend a taxi. The doctor may ask about your medicine. Please write down the names before you come. We look forward to seeing you.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "When should Mr. Long arrive?",
+     "options": [
+      "At 10:10",
+      "At 9:50",
+      "At 9:00"
+     ],
+     "answer": "At 9:50"
+    },
+    {
+     "q": "What must he bring?",
+     "options": [
+      "His money only",
+      "His ID card",
+      "A photo"
+     ],
+     "answer": "His ID card"
+    },
+    {
+     "q": "What should he write down before he comes?",
+     "options": [
+      "The names of his medicine",
+      "The number of his car",
+      "The doctor's address"
+     ],
+     "answer": "The names of his medicine"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi muốn đặt lịch hẹn.",
+    "answers": [
+     "I would like to make an appointment.",
+     "I want to make an appointment."
+    ]
+   },
+   {
+    "vi": "Chúng ta đổi giờ được không?",
+    "answers": [
+     "Can we change the time?",
+     "Could we change the time?"
+    ]
+   },
+   {
+    "audio_id": "e094-d02",
+    "answers": [
+     "I'd like to see a dentist this week."
+    ]
+   },
+   {
+    "audio_id": "e094-d06",
+    "answers": [
+     "It's Vu Thi Hoa. H, O, A."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Nhắn cho phòng khám để đổi lịch hẹn. Nói lý do và xin giờ mới.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Gọi đặt lịch khám răng rồi xin đổi giờ",
+  "role": "lễ tân phòng khám"
+ },
+ "pron": {
+  "title": "Cụm phụ âm cuối -nd, -st, -ks",
+  "explain": "and, last, thanks: đọc đủ cả hai âm cuối. Người Việt hay đọc thiếu một âm, ví dụ last thành las.",
+  "words": [
+   {
+    "id": "w16-01",
+    "en": "and",
+    "ipa": "ænd"
+   },
+   {
+    "id": "w16-02",
+    "en": "last",
+    "ipa": "læst"
+   },
+   {
+    "id": "w16-03",
+    "en": "next",
+    "ipa": "nɛkst"
+   },
+   {
+    "id": "w16-04",
+    "en": "thanks",
+    "ipa": "θæŋks"
+   },
+   {
+    "id": "w16-05",
+    "en": "friend",
+    "ipa": "frɛnd"
+   },
+   {
+    "id": "w16-06",
+    "en": "books",
+    "ipa": "bʊks"
+   }
+  ]
+ }
 }

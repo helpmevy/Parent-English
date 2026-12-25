@@ -1,264 +1,466 @@
 {
-  "day": 44,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Trường học, bài tập",
-  "hero": "🎒",
-  "goal": "Cuối ngày bạn có thể: hỏi về trường lớp, môn học và bài tập của con.",
-  "vocab": [
-    {
-      "id": "d044-v01",
-      "en": "school",
-      "vi": "trường học",
-      "pron_vi": "xcun",
-      "emoji": "🏫"
-    },
-    {
-      "id": "d044-v02",
-      "en": "class",
-      "vi": "lớp học",
-      "pron_vi": "clát-x",
-      "emoji": "🧑‍🏫"
-    },
-    {
-      "id": "d044-v03",
-      "en": "subject",
-      "vi": "môn học",
-      "pron_vi": "xắp-giịct",
-      "emoji": "📚"
-    },
-    {
-      "id": "d044-v04",
-      "en": "homework",
-      "vi": "bài tập về nhà",
-      "pron_vi": "hâum-guớc",
-      "emoji": "📝"
-    },
-    {
-      "id": "d044-v05",
-      "en": "math",
-      "vi": "toán",
-      "pron_vi": "mát",
-      "emoji": "➗"
-    },
-    {
-      "id": "d044-v06",
-      "en": "exam",
-      "vi": "kỳ thi",
-      "pron_vi": "ig-dam",
-      "emoji": "📋"
-    },
-    {
-      "id": "d044-v07",
-      "en": "notebook",
-      "vi": "vở",
-      "pron_vi": "nốt-búc",
-      "emoji": "📓"
-    },
-    {
-      "id": "d044-v08",
-      "en": "pencil",
-      "vi": "bút chì",
-      "pron_vi": "pen-xồ",
-      "emoji": "✏️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d044-p01",
-      "en": "What subject do you like?",
-      "vi": "Con thích môn nào?",
-      "reply_en": "I like math."
-    },
-    {
-      "id": "d044-p02",
-      "en": "I have math today.",
-      "vi": "Hôm nay tôi có tiết toán.",
-      "reply_en": "Good luck."
-    },
-    {
-      "id": "d044-p03",
-      "en": "Do you have homework today?",
-      "vi": "Hôm nay con có bài tập không?",
-      "reply_en": "Yes, a little."
-    },
-    {
-      "id": "d044-p04",
-      "en": "The exam is next week.",
-      "vi": "Tuần sau thi.",
-      "reply_en": "Study hard."
-    }
-  ],
-  "grammar_tip": {
-    "title": "What + danh từ...?",
-    "explain_vi": "What subject/color/time...? dùng để hỏi cụ thể về một loại thông tin: What subject do you like?",
-    "examples": [
-      "What color is it?",
-      "What time is class?"
-    ]
+ "day": 44,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Quần áo: đang mặc gì?",
+ "hero": "👕",
+ "goal": "Gọi tên quần áo và tả người đang mặc gì.",
+ "vocab": [
+  {
+   "id": "e044-v01",
+   "en": "shirt",
+   "vi": "áo sơ mi",
+   "emoji": "👔",
+   "ipa": "ʃɜːrt"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d044-v03",
-      "options": [
-        "school",
-        "exam",
-        "subject"
-      ],
-      "answer": "subject"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d044-v04",
-      "options": [
-        "notebook",
-        "school",
-        "homework"
-      ],
-      "answer": "homework"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d044-v02",
-      "options": [
-        "homework",
-        "class",
-        "school"
-      ],
-      "answer": "class"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d044-v06",
-      "options": [
-        "exam",
-        "math",
-        "homework"
-      ],
-      "answer": "exam"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "pencil",
-          "bút chì"
-        ],
-        [
-          "exam",
-          "kỳ thi"
-        ],
-        [
-          "school",
-          "trường học"
-        ],
-        [
-          "class",
-          "lớp học"
-        ],
-        [
-          "subject",
-          "môn học"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "trường học",
-      "options": [
-        "subject",
-        "class",
-        "school"
-      ],
-      "answer": "school"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "vở",
-      "options": [
-        "class",
-        "school",
-        "notebook"
-      ],
-      "answer": "notebook"
-    },
-    {
-      "type": "arrange",
-      "vi": "Con thích môn nào?",
-      "words": [
-        "you",
-        "like?",
-        "do",
-        "What",
-        "subject"
-      ],
-      "answer": "What subject do you like?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Hôm nay tôi có tiết toán.",
-      "words": [
-        "I",
-        "today.",
-        "have",
-        "math"
-      ],
-      "answer": "I have math today."
-    },
-    {
-      "type": "arrange",
-      "vi": "Hôm nay con có bài tập không?",
-      "words": [
-        "you",
-        "have",
-        "homework",
-        "Do",
-        "today?"
-      ],
-      "answer": "Do you have homework today?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tuần sau thi.",
-      "words": [
-        "week.",
-        "exam",
-        "next",
-        "is",
-        "The"
-      ],
-      "answer": "The exam is next week."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What ____ do you like?",
-      "options": [
-        "math",
-        "exam",
-        "subject"
-      ],
-      "answer": "subject"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I have math ____.",
-      "options": [
-        "school",
-        "today",
-        "subject"
-      ],
-      "answer": "today"
-    }
-  ],
-  "review_from": [
-    41,
-    43
-  ],
-  "speaking": {
-    "scenario_vi": "Hỏi về trường lớp, môn học và bài tập của con",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 44/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Hỏi về trường lớp, môn học và bài tập của con\nTÌNH HUỐNG: Hỏi về trường lớp, môn học và bài tập của con. Bạn đóng vai giáo viên của con; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What subject do you like?; I have math today.; Do you have homework today?; The exam is next week.; school; class; subject; homework\nCỤM CŨ CẦN GÀI LẠI: I feed the baby at seven.; Please wash your hands.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e044-v02",
+   "en": "T-shirt",
+   "vi": "áo thun",
+   "emoji": "👕",
+   "ipa": "tiː ʃɜːrt"
+  },
+  {
+   "id": "e044-v03",
+   "en": "pants",
+   "vi": "quần dài",
+   "emoji": "👖",
+   "ipa": "pænts"
+  },
+  {
+   "id": "e044-v04",
+   "en": "dress",
+   "vi": "váy liền",
+   "emoji": "👗",
+   "ipa": "drɛs"
+  },
+  {
+   "id": "e044-v05",
+   "en": "shoes",
+   "vi": "đôi giày",
+   "emoji": "👞",
+   "ipa": "ʃuːz"
+  },
+  {
+   "id": "e044-v06",
+   "en": "hat",
+   "vi": "cái mũ",
+   "emoji": "👒",
+   "ipa": "hæt"
+  },
+  {
+   "id": "e044-v07",
+   "en": "jacket",
+   "vi": "áo khoác",
+   "emoji": "🧥",
+   "ipa": "ˈdʒækɪt"
+  },
+  {
+   "id": "e044-v08",
+   "en": "socks",
+   "vi": "đôi tất",
+   "emoji": "🧦",
+   "ipa": "sɑːks"
+  },
+  {
+   "id": "e044-v09",
+   "en": "wear",
+   "vi": "mặc, đội, đeo",
+   "emoji": "🕶️",
+   "ipa": "wɛr"
+  },
+  {
+   "id": "e044-v10",
+   "en": "put on",
+   "vi": "mặc vào",
+   "emoji": "🧤",
+   "ipa": "pʊt ɔːn"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e044-p01",
+   "en": "What are you wearing?",
+   "vi": "Bạn đang mặc gì?",
+   "reply_en": "I'm wearing a blue shirt."
+  },
+  {
+   "id": "e044-p02",
+   "en": "She's wearing a red dress.",
+   "vi": "Cô ấy đang mặc váy đỏ.",
+   "reply_en": "I see her!"
+  },
+  {
+   "id": "e044-p03",
+   "en": "Put on your jacket. It's cold.",
+   "vi": "Mặc áo khoác vào. Lạnh đấy.",
+   "reply_en": "Okay, Mom."
+  },
+  {
+   "id": "e044-p04",
+   "en": "He always wears a hat.",
+   "vi": "Anh ấy lúc nào cũng đội mũ.",
+   "reply_en": "Even at home?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "wear và is wearing",
+  "explain_vi": "is wearing: đang mặc lúc này. wears: hay mặc. Quần, giày, tất dùng số nhiều: these pants, my shoes.",
+  "examples": [
+   "Today she is wearing pants.",
+   "She usually wears a dress."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e044-v04",
+   "say": "dress",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đôi giày",
+    "váy liền",
+    "mặc vào"
+   ],
+   "answer": "váy liền",
+   "show": "dress: váy liền"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e044-v06",
+   "say": "hat",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "áo sơ mi",
+    "áo khoác",
+    "cái mũ"
+   ],
+   "answer": "cái mũ",
+   "show": "hat: cái mũ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e044-v08",
+   "say": "socks",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "socks",
+    "jacket",
+    "dress"
+   ],
+   "answer": "socks",
+   "show": "socks: đôi tất"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e044-v07",
+   "say": "jacket",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "jacket",
+    "pants",
+    "socks"
+   ],
+   "answer": "jacket",
+   "show": "jacket: áo khoác"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "socks",
+     "đôi tất"
+    ],
+    [
+     "dress",
+     "váy liền"
+    ],
+    [
+     "pants",
+     "quần dài"
+    ],
+    [
+     "T-shirt",
+     "áo thun"
+    ],
+    [
+     "jacket",
+     "áo khoác"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mặc, đội, đeo",
+   "options": [
+    "wear",
+    "dress",
+    "T-shirt"
+   ],
+   "answer": "wear"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mặc vào",
+   "options": [
+    "put on",
+    "dress",
+    "pants"
+   ],
+   "answer": "put on"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My pants ___ too long.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "are",
+   "show": "My pants are too long."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Today he ___ a black jacket.",
+   "options": [
+    "is wearing",
+    "wear",
+    "wearing"
+   ],
+   "answer": "is wearing",
+   "show": "Today he is wearing a black jacket."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "These ___ are new.",
+   "options": [
+    "shoe",
+    "a shoe",
+    "shoes"
+   ],
+   "answer": "shoes",
+   "show": "These shoes are new."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please ___ your shoes. We're going out.",
+   "options": [
+    "put",
+    "put on",
+    "wear on"
+   ],
+   "answer": "put on",
+   "show": "Please put on your shoes. We're going out."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy đang mặc váy đỏ.",
+   "words": [
+    "wearing",
+    "a",
+    "red",
+    "dress",
+    "she's"
+   ],
+   "answer": "she's wearing a red dress",
+   "show": "She's wearing a red dress."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mặc áo khoác vào. Lạnh đấy.",
+   "words": [
+    "It's",
+    "put",
+    "on",
+    "jacket.",
+    "cold",
+    "your"
+   ],
+   "answer": "put on your jacket. It's cold",
+   "show": "Put on your jacket. It's cold."
+  },
+  {
+   "type": "type",
+   "audio_id": "e044-p03",
+   "say": "Put on your jacket. It's cold.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Put on your jacket. It's cold."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e044-d01",
+     "who": "A",
+     "en": "I'm at the bus station. Where is your brother?",
+     "vi": "Tôi ở bến xe rồi. Anh trai bạn đâu?"
+    },
+    {
+     "id": "e044-d02",
+     "who": "B",
+     "en": "He's wearing a white T-shirt and black pants.",
+     "vi": "Anh ấy mặc áo thun trắng và quần đen."
+    },
+    {
+     "id": "e044-d03",
+     "who": "A",
+     "en": "Many people are wearing white T-shirts!",
+     "vi": "Nhiều người mặc áo thun trắng lắm!"
+    },
+    {
+     "id": "e044-d04",
+     "who": "B",
+     "en": "He's wearing a green hat, too.",
+     "vi": "Anh ấy còn đội mũ xanh lá."
+    },
+    {
+     "id": "e044-d05",
+     "who": "A",
+     "en": "Oh, I see him. He's carrying a big bag.",
+     "vi": "À, thấy rồi. Anh ấy xách cái túi to."
+    },
+    {
+     "id": "e044-d06",
+     "who": "B",
+     "en": "Yes, that's him!",
+     "vi": "Đúng anh ấy đấy!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Anh trai mặc quần màu gì?",
+     "options": [
+      "đen",
+      "xanh",
+      "trắng"
+     ],
+     "answer": "đen"
+    },
+    {
+     "q": "Mũ của anh ấy màu gì?",
+     "options": [
+      "đen",
+      "xanh lá",
+      "trắng"
+     ],
+     "answer": "xanh lá"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r044",
+   "text": "It is the first morning of Tet, and everyone in my family is wearing new clothes. My mother is wearing a beautiful red ao dai. My father is wearing a white shirt. The children are wearing new shoes, and they look very happy.",
+   "vi": "Sáng mùng một Tết, cả nhà tôi đang mặc đồ mới. Mẹ mặc áo dài đỏ rất đẹp. Bố mặc sơ mi trắng. Bọn trẻ đi giày mới và trông rất vui.",
+   "questions": [
+    {
+     "q": "Mẹ mặc gì?",
+     "options": [
+      "váy trắng",
+      "áo dài đỏ",
+      "áo khoác"
+     ],
+     "answer": "áo dài đỏ"
+    },
+    {
+     "q": "Trẻ con có gì mới?",
+     "options": [
+      "cặp",
+      "mũ",
+      "giày"
+     ],
+     "answer": "giày"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn đang mặc gì?",
+    "answers": [
+     "What are you wearing?"
+    ]
+   },
+   {
+    "vi": "Cô ấy đang mặc váy liền màu đỏ.",
+    "answers": [
+     "She is wearing a red dress."
+    ]
+   },
+   {
+    "audio_id": "e044-d06",
+    "answers": [
+     "Yes, that's him!"
+    ]
+   },
+   {
+    "audio_id": "e044-d02",
+    "answers": [
+     "He's wearing a white T-shirt and black pants."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "She's wearing a red dress.",
+    "Put on your jacket. It's cold."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tả một người để bạn tìm ra trong đám đông",
+  "role": "một người đang tìm bạn của tôi ở bến xe"
+ },
+ "pron": {
+  "title": "Âm /p/ và /b/ đầu từ",
+  "explain": "Tiếng Việt ít có /p/ đứng đầu nên hay đọc pen thành ben. /p/: mím môi rồi bật hơi mạnh, để tay trước miệng thấy có gió. /b/: rung cổ, không có gió.",
+  "words": [
+   {
+    "id": "w08-01",
+    "en": "pen",
+    "ipa": "pɛn"
+   },
+   {
+    "id": "w08-02",
+    "en": "Ben",
+    "ipa": "bɛn"
+   },
+   {
+    "id": "w08-03",
+    "en": "pay",
+    "ipa": "peɪ"
+   },
+   {
+    "id": "w08-04",
+    "en": "bay",
+    "ipa": "beɪ"
+   },
+   {
+    "id": "w08-05",
+    "en": "park",
+    "ipa": "pɑːrk"
+   },
+   {
+    "id": "w08-06",
+    "en": "bark",
+    "ipa": "bɑːrk"
+   },
+   {
+    "id": "w08-07",
+    "en": "pack",
+    "ipa": "pæk"
+   },
+   {
+    "id": "w08-08",
+    "en": "back",
+    "ipa": "bæk"
+   }
+  ]
+ }
 }

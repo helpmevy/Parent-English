@@ -1,266 +1,466 @@
 {
-  "day": 173,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Mô phỏng: phỏng vấn xin việc",
-  "hero": "🧑‍💼",
-  "goal": "Cuối ngày bạn có thể: mô phỏng một buổi phỏng vấn xin việc.",
-  "vocab": [
-    {
-      "id": "d173-v01",
-      "en": "resume",
-      "vi": "sơ yếu lý lịch",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d173-v02",
-      "en": "qualification",
-      "vi": "bằng cấp, trình độ",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d173-v03",
-      "en": "challenge",
-      "vi": "thử thách",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d173-v04",
-      "en": "achievement",
-      "vi": "thành tựu",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d173-v05",
-      "en": "team player",
-      "vi": "người làm việc nhóm tốt",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d173-v06",
-      "en": "work under pressure",
-      "vi": "làm việc dưới áp lực",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d173-v07",
-      "en": "notice period",
-      "vi": "thời gian báo trước",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d173-v08",
-      "en": "do you have any questions",
-      "vi": "bạn có câu hỏi không",
-      "emoji": "🧑‍💼"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d173-p01",
-      "en": "I have five years of experience in sales.",
-      "vi": "Tôi có năm năm kinh nghiệm bán hàng.",
-      "reply_en": "Tell me about an achievement."
-    },
-    {
-      "id": "d173-p02",
-      "en": "One challenge was working under pressure.",
-      "vi": "Một thử thách là làm việc dưới áp lực.",
-      "reply_en": "How did you handle it?"
-    },
-    {
-      "id": "d173-p03",
-      "en": "I'm a team player and I learn quickly.",
-      "vi": "Tôi làm việc nhóm tốt và học nhanh.",
-      "reply_en": "That's what we need."
-    },
-    {
-      "id": "d173-p04",
-      "en": "Could you tell me more about the team?",
-      "vi": "Bạn kể thêm về đội ngũ được không?",
-      "reply_en": "Sure."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Phỏng vấn ở mức khá hơn",
-    "explain_vi": "Dùng STAR: Situation (tình huống), Task (nhiệm vụ), Action (hành động), Result (kết quả). Trả lời có số liệu hoặc ví dụ. Cuối buổi luôn hỏi lại 1 câu hỏi.",
-    "examples": [
-      "One challenge was..."
-    ]
+ "day": 173,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Nhìn lại việc học tiếng Anh",
+ "hero": "📚",
+ "goal": "Nói mình tiến bộ gì, khó ở đâu, muốn đạt gì.",
+ "vocab": [
+  {
+   "id": "e173-v01",
+   "en": "progress",
+   "vi": "sự tiến bộ",
+   "emoji": "📈",
+   "ipa": "ˈprɑːɡrɛs"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d173-v03",
-      "options": [
-        "team player",
-        "achievement",
-        "challenge"
-      ],
-      "answer": "challenge"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d173-v07",
-      "options": [
-        "notice period",
-        "achievement",
-        "qualification"
-      ],
-      "answer": "notice period"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d173-v08",
-      "options": [
-        "achievement",
-        "do you have any questions",
-        "team player"
-      ],
-      "answer": "do you have any questions"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d173-v06",
-      "options": [
-        "resume",
-        "achievement",
-        "work under pressure"
-      ],
-      "answer": "work under pressure"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "resume",
-          "sơ yếu lý lịch"
-        ],
-        [
-          "achievement",
-          "thành tựu"
-        ],
-        [
-          "challenge",
-          "thử thách"
-        ],
-        [
-          "notice period",
-          "thời gian báo trước"
-        ],
-        [
-          "work under pressure",
-          "làm việc dưới áp lực"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "làm việc dưới áp lực",
-      "options": [
-        "notice period",
-        "challenge",
-        "work under pressure"
-      ],
-      "answer": "work under pressure"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "bằng cấp, trình độ",
-      "options": [
-        "team player",
-        "qualification",
-        "do you have any questions"
-      ],
-      "answer": "qualification"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi có năm năm kinh nghiệm bán hàng.",
-      "words": [
-        "have",
-        "of",
-        "five",
-        "in",
-        "experience",
-        "years",
-        "I",
-        "sales."
-      ],
-      "answer": "I have five years of experience in sales."
-    },
-    {
-      "type": "arrange",
-      "vi": "Một thử thách là làm việc dưới áp lực.",
-      "words": [
-        "pressure.",
-        "challenge",
-        "One",
-        "was",
-        "working",
-        "under"
-      ],
-      "answer": "One challenge was working under pressure."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi làm việc nhóm tốt và học nhanh.",
-      "words": [
-        "player",
-        "team",
-        "and",
-        "I'm",
-        "a",
-        "I",
-        "quickly.",
-        "learn"
-      ],
-      "answer": "I'm a team player and I learn quickly."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn kể thêm về đội ngũ được không?",
-      "words": [
-        "you",
-        "the",
-        "about",
-        "team?",
-        "more",
-        "Could",
-        "me",
-        "tell"
-      ],
-      "answer": "Could you tell me more about the team?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I have ____ years of experience in sales.",
-      "options": [
-        "achievement",
-        "five",
-        "challenge"
-      ],
-      "answer": "five"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "One challenge ____ working under pressure.",
-      "options": [
-        "challenge",
-        "resume",
-        "was"
-      ],
-      "answer": "was"
-    }
-  ],
-  "review_from": [
-    171,
-    172
-  ],
-  "speaking": {
-    "scenario_vi": "Mô phỏng một buổi phỏng vấn xin việc",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 173/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Mô phỏng một buổi phỏng vấn xin việc\nTÌNH HUỐNG: Mô phỏng một buổi phỏng vấn xin việc. Bạn đóng vai nhà tuyển dụng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I have five years of experience in sales.; One challenge was working under pressure.; I'm a team player and I learn quickly.; Could you tell me more about the team?; resume; qualification; challenge; achievement\nCỤM CŨ CẦN GÀI LẠI: How much is the rent per month?; Is the apartment furnished?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e173-v02",
+   "en": "fluent",
+   "vi": "trôi chảy",
+   "emoji": "💧",
+   "ipa": "fluːənt"
+  },
+  {
+   "id": "e173-v03",
+   "en": "pronunciation",
+   "vi": "cách phát âm",
+   "emoji": "🗣️",
+   "ipa": "prəˌnʌnsɪˈeɪʃən"
+  },
+  {
+   "id": "e173-v04",
+   "en": "vocabulary",
+   "vi": "vốn từ vựng",
+   "emoji": "📚",
+   "ipa": "voʊˈkæbjʊˌlɛri"
+  },
+  {
+   "id": "e173-v05",
+   "en": "grammar",
+   "vi": "ngữ pháp",
+   "emoji": "🧩",
+   "ipa": "ˈɡræmər"
+  },
+  {
+   "id": "e173-v06",
+   "en": "challenge",
+   "vi": "thử thách",
+   "emoji": "🧗",
+   "ipa": "ˈtʃælɪndʒ"
+  },
+  {
+   "id": "e173-v07",
+   "en": "listening skill",
+   "vi": "kỹ năng nghe",
+   "emoji": "👂",
+   "ipa": "ˈlɪsənɪŋ skɪl"
+  },
+  {
+   "id": "e173-v08",
+   "en": "struggle with",
+   "vi": "chật vật với",
+   "emoji": "😣",
+   "ipa": "ˈstrʌɡəl wɪð"
+  },
+  {
+   "id": "e173-v09",
+   "en": "keep it up",
+   "vi": "cứ thế phát huy",
+   "emoji": "💪",
+   "ipa": "kiːp ɪt ʌp"
+  },
+  {
+   "id": "e173-v10",
+   "en": "halfway",
+   "vi": "được nửa chặng đường",
+   "emoji": "🏁",
+   "ipa": "ˈhæfweɪ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e173-p01",
+   "en": "I've made good progress since January.",
+   "vi": "Từ tháng Giêng tôi tiến bộ nhiều.",
+   "reply_en": "You certainly have."
+  },
+  {
+   "id": "e173-p02",
+   "en": "I still struggle with listening.",
+   "vi": "Phần nghe tôi vẫn chật vật.",
+   "reply_en": "Try short clips every day."
+  },
+  {
+   "id": "e173-p03",
+   "en": "My goal is to have real conversations.",
+   "vi": "Mục tiêu của tôi là trò chuyện được thật sự.",
+   "reply_en": "You're nearly there."
+  },
+  {
+   "id": "e173-p04",
+   "en": "The more I practice, the easier it gets.",
+   "vi": "Càng tập càng thấy dễ.",
+   "reply_en": "Exactly."
+  }
+ ],
+ "grammar_tip": {
+  "title": "the more..., the more...",
+  "explain_vi": "The + so sánh hơn, the + so sánh hơn: càng... càng... The more you speak, the less you worry.",
+  "examples": [
+   "The sooner, the better.",
+   "The older I get, the more I learn."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e173-v07",
+   "say": "listening skill",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cách phát âm",
+    "ngữ pháp",
+    "kỹ năng nghe"
+   ],
+   "answer": "kỹ năng nghe",
+   "show": "listening skill: kỹ năng nghe"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e173-v03",
+   "say": "pronunciation",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cách phát âm",
+    "vốn từ vựng",
+    "trôi chảy"
+   ],
+   "answer": "cách phát âm",
+   "show": "pronunciation: cách phát âm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e173-v10",
+   "say": "halfway",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "grammar",
+    "vocabulary",
+    "halfway"
+   ],
+   "answer": "halfway",
+   "show": "halfway: được nửa chặng đường"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e173-v06",
+   "say": "challenge",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "fluent",
+    "vocabulary",
+    "challenge"
+   ],
+   "answer": "challenge",
+   "show": "challenge: thử thách"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "challenge",
+     "thử thách"
+    ],
+    [
+     "struggle with",
+     "chật vật với"
+    ],
+    [
+     "fluent",
+     "trôi chảy"
+    ],
+    [
+     "vocabulary",
+     "vốn từ vựng"
+    ],
+    [
+     "pronunciation",
+     "cách phát âm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chật vật với",
+   "options": [
+    "struggle with",
+    "vocabulary",
+    "pronunciation"
+   ],
+   "answer": "struggle with"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trôi chảy",
+   "options": [
+    "fluent",
+    "challenge",
+    "listening skill"
+   ],
+   "answer": "fluent"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The more I read, ___ I understand.",
+   "options": [
+    "more",
+    "the most",
+    "the more"
+   ],
+   "answer": "the more",
+   "show": "The more I read, the more I understand."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've made a lot of ___.",
+   "options": [
+    "progresses",
+    "progressing",
+    "progress"
+   ],
+   "answer": "progress",
+   "show": "I've made a lot of progress."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My goal is ___ movies without subtitles.",
+   "options": [
+    "watch",
+    "watched",
+    "to watch"
+   ],
+   "answer": "to watch",
+   "show": "My goal is to watch movies without subtitles."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I struggle ___ pronunciation.",
+   "options": [
+    "of",
+    "with",
+    "at"
+   ],
+   "answer": "with",
+   "show": "I struggle with pronunciation."
+  },
+  {
+   "type": "arrange",
+   "vi": "Phần nghe tôi vẫn chật vật.",
+   "words": [
+    "still",
+    "I",
+    "with",
+    "struggle",
+    "listening"
+   ],
+   "answer": "I still struggle with listening",
+   "show": "I still struggle with listening."
+  },
+  {
+   "type": "arrange",
+   "vi": "Từ tháng Giêng tôi tiến bộ nhiều.",
+   "words": [
+    "since",
+    "progress",
+    "made",
+    "good",
+    "January",
+    "I've"
+   ],
+   "answer": "I've made good progress since January",
+   "show": "I've made good progress since January."
+  },
+  {
+   "type": "type",
+   "audio_id": "e173-p01",
+   "say": "I've made good progress since January.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I've made good progress since January."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e173-d01",
+     "who": "A",
+     "en": "We're halfway through the year. How do you feel?",
+     "vi": "Đi được nửa năm rồi. Bạn thấy thế nào?"
+    },
+    {
+     "id": "e173-d02",
+     "who": "B",
+     "en": "Proud! I can talk about my family and my past.",
+     "vi": "Tự hào! Mình nói được về gia đình và chuyện cũ."
+    },
+    {
+     "id": "e173-d03",
+     "who": "A",
+     "en": "What's still difficult?",
+     "vi": "Còn khó ở đâu?"
+    },
+    {
+     "id": "e173-d04",
+     "who": "B",
+     "en": "Understanding people who speak fast.",
+     "vi": "Nghe người ta nói nhanh."
+    },
+    {
+     "id": "e173-d05",
+     "who": "A",
+     "en": "What would you like to do by December?",
+     "vi": "Đến tháng 12 bạn muốn làm được gì?"
+    },
+    {
+     "id": "e173-d06",
+     "who": "B",
+     "en": "I'd like to chat for fifteen minutes without Vietnamese.",
+     "vi": "Mình muốn tán chuyện mười lăm phút không cần tiếng Việt."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What can the learner talk about now?",
+     "options": [
+      "Business and law",
+      "Family and the past",
+      "Nothing yet"
+     ],
+     "answer": "Family and the past"
+    },
+    {
+     "q": "What is still difficult?",
+     "options": [
+      "Reading short notes",
+      "Saying names",
+      "Understanding fast speech"
+     ],
+     "answer": "Understanding fast speech"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r173",
+   "text": "Six months ago I could only say \"hello\" and \"thank you\". Yesterday I helped a lost tourist find the post office. I made three mistakes, maybe four. She didn't mind. She understood me, she thanked me, and she said my English was good. I walked home feeling ten years younger. My secret is not very exciting. I study for one hour every day, even when I'm tired. I write my mistakes in a small red notebook, and every Sunday I read them again. Some of them are still there after six months! But most of them are gone. My daughter asked me, \"When will you be finished?\" I told her the truth: \"Never. And that's the best part.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the writer do yesterday?",
+     "options": [
+      "Wrote a letter",
+      "Took an exam",
+      "Helped a tourist"
+     ],
+     "answer": "Helped a tourist"
+    },
+    {
+     "q": "How did the writer feel afterwards?",
+     "options": [
+      "Very tired",
+      "Much younger",
+      "Embarrassed"
+     ],
+     "answer": "Much younger"
+    },
+    {
+     "q": "What does the writer do every Sunday?",
+     "options": [
+      "Reads old mistakes again",
+      "Takes a test",
+      "Helps tourists"
+     ],
+     "answer": "Reads old mistakes again"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi đã tiến bộ nhiều.",
+    "answers": [
+     "I have made a lot of progress.",
+     "I have improved a lot.",
+     "I have made good progress."
+    ]
+   },
+   {
+    "vi": "Càng luyện tập, tôi càng tự tin.",
+    "answers": [
+     "The more I practice, the more confident I am.",
+     "The more I practice, the more confident I become.",
+     "The more I practice, the more confident I feel.",
+     "The more I practice, the more confident I get."
+    ]
+   },
+   {
+    "audio_id": "e173-d05",
+    "answers": [
+     "What would you like to do by December?"
+    ]
+   },
+   {
+    "audio_id": "e173-d06",
+    "answers": [
+     "I'd like to chat for fifteen minutes without Vietnamese."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Sáu tháng qua tiếng Anh của bạn tiến bộ ở đâu? Phần nào còn khó?",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trao đổi với huấn luyện viên về nửa năm qua và nửa năm tới",
+  "role": "một huấn luyện viên ngôn ngữ biết động viên"
+ },
+ "pron": {
+  "title": "Chữ câm",
+  "explain": "hour, honest không đọc h. know, write, walk, listen có chữ câm k, w, l, t. Đừng đọc theo mặt chữ.",
+  "words": [
+   {
+    "id": "w29-01",
+    "en": "hour",
+    "ipa": "aʊər"
+   },
+   {
+    "id": "w29-02",
+    "en": "honest",
+    "ipa": "ˈɑːnɪst"
+   },
+   {
+    "id": "w29-03",
+    "en": "know",
+    "ipa": "noʊ"
+   },
+   {
+    "id": "w29-04",
+    "en": "write",
+    "ipa": "raɪt"
+   },
+   {
+    "id": "w29-05",
+    "en": "walk",
+    "ipa": "wɔːk"
+   },
+   {
+    "id": "w29-06",
+    "en": "listen",
+    "ipa": "ˈlɪsən"
+   }
+  ]
+ }
 }

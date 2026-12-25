@@ -1,0 +1,463 @@
+{
+ "day": 350,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Buổi trưa đi lại và ăn uống",
+ "hero": "🚋",
+ "goal": "Hỏi tuyến xe, mua vé và gọi bữa trưa.",
+ "vocab": [
+  {
+   "id": "e350-v01",
+   "en": "tram",
+   "vi": "xe điện",
+   "emoji": "🚋",
+   "ipa": "træm"
+  },
+  {
+   "id": "e350-v02",
+   "en": "day pass",
+   "vi": "vé đi cả ngày",
+   "emoji": "🎟️",
+   "ipa": "deɪ pæs"
+  },
+  {
+   "id": "e350-v03",
+   "en": "change lines",
+   "vi": "đổi sang tuyến khác",
+   "emoji": "🔁",
+   "ipa": "tʃeɪndʒ laɪnz"
+  },
+  {
+   "id": "e350-v04",
+   "en": "wait in line",
+   "vi": "đứng xếp hàng",
+   "emoji": "🧍",
+   "ipa": "weɪt ɪn laɪn"
+  },
+  {
+   "id": "e350-v05",
+   "en": "takeout",
+   "vi": "đồ mua mang về",
+   "emoji": "🥡",
+   "ipa": "ˈteɪkaʊt"
+  },
+  {
+   "id": "e350-v06",
+   "en": "set menu",
+   "vi": "thực đơn theo suất",
+   "emoji": "📋",
+   "ipa": "sɛt ˈmɛnjuː"
+  },
+  {
+   "id": "e350-v07",
+   "en": "tap water",
+   "vi": "nước lấy từ vòi",
+   "emoji": "🚰",
+   "ipa": "tæp ˈwɔːtər"
+  },
+  {
+   "id": "e350-v08",
+   "en": "contactless",
+   "vi": "trả tiền bằng chạm thẻ",
+   "emoji": "📶",
+   "ipa": "ˈkɑːntæktləs"
+  },
+  {
+   "id": "e350-v09",
+   "en": "vending machine",
+   "vi": "máy bán hàng tự động",
+   "emoji": "🥤",
+   "ipa": "ˈvɛndɪŋ məˈʃiːn"
+  },
+  {
+   "id": "e350-v10",
+   "en": "street musician",
+   "vi": "nghệ sĩ hát rong",
+   "emoji": "🎻",
+   "ipa": "striːt mjuːˈzɪʃən"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e350-p01",
+   "en": "Which line goes to the museum?",
+   "vi": "Tuyến nào đi tới bảo tàng?",
+   "reply_en": "Take the blue one."
+  },
+  {
+   "id": "e350-p02",
+   "en": "A round-trip ticket to the city center, please.",
+   "vi": "Cho tôi vé khứ hồi vào trung tâm.",
+   "reply_en": "That's six dollars."
+  },
+  {
+   "id": "e350-p03",
+   "en": "Is this seat taken?",
+   "vi": "Chỗ này có ai ngồi chưa?",
+   "reply_en": "No, help yourself."
+  },
+  {
+   "id": "e350-p04",
+   "en": "Could I have a glass of tap water?",
+   "vi": "Cho tôi xin ly nước lọc từ vòi.",
+   "reply_en": "Sure, no charge."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Hỏi đường và xe cộ",
+  "explain_vi": "Does this bus go to...? Where do I change? How many stops is it? Could you tell me when we get there?",
+  "examples": [
+   "Is this the right platform?",
+   "How often do they run?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e350-v08",
+   "say": "contactless",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đồ mua mang về",
+    "trả tiền bằng chạm thẻ",
+    "đứng xếp hàng"
+   ],
+   "answer": "trả tiền bằng chạm thẻ",
+   "show": "contactless: trả tiền bằng chạm thẻ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e350-v01",
+   "say": "tram",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đồ mua mang về",
+    "xe điện",
+    "nước lấy từ vòi"
+   ],
+   "answer": "xe điện",
+   "show": "tram: xe điện"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e350-v04",
+   "say": "wait in line",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "wait in line",
+    "vending machine",
+    "tap water"
+   ],
+   "answer": "wait in line",
+   "show": "wait in line: đứng xếp hàng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e350-v05",
+   "say": "takeout",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "takeout",
+    "tap water",
+    "set menu"
+   ],
+   "answer": "takeout",
+   "show": "takeout: đồ mua mang về"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "wait in line",
+     "đứng xếp hàng"
+    ],
+    [
+     "change lines",
+     "đổi sang tuyến khác"
+    ],
+    [
+     "street musician",
+     "nghệ sĩ hát rong"
+    ],
+    [
+     "tap water",
+     "nước lấy từ vòi"
+    ],
+    [
+     "tram",
+     "xe điện"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "vé đi cả ngày",
+   "options": [
+    "tram",
+    "takeout",
+    "day pass"
+   ],
+   "answer": "day pass"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thực đơn theo suất",
+   "options": [
+    "street musician",
+    "takeout",
+    "set menu"
+   ],
+   "answer": "set menu"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This bus goes ___ the airport.",
+   "options": [
+    "to",
+    "in",
+    "at"
+   ],
+   "answer": "to",
+   "show": "This bus goes to the airport."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ many stops is it from here?",
+   "options": [
+    "What",
+    "So",
+    "How"
+   ],
+   "answer": "How",
+   "show": "How many stops is it from here?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You need to change lines ___ Central.",
+   "options": [
+    "at",
+    "on",
+    "to"
+   ],
+   "answer": "at",
+   "show": "You need to change lines at Central."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could you tell me where ___?",
+   "options": [
+    "the station",
+    "the station is",
+    "is the station"
+   ],
+   "answer": "the station is",
+   "show": "Could you tell me where the station is?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Chỗ này có ai ngồi chưa?",
+   "words": [
+    "this",
+    "is",
+    "seat",
+    "taken"
+   ],
+   "answer": "is this seat taken",
+   "show": "Is this seat taken?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Cho tôi xin ly nước lọc từ vòi.",
+   "words": [
+    "Could",
+    "glass",
+    "have",
+    "tap",
+    "of",
+    "a",
+    "I",
+    "water"
+   ],
+   "answer": "Could I have a glass of tap water",
+   "show": "Could I have a glass of tap water?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e350-p03",
+   "say": "Is this seat taken?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Is this seat taken?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e350-d01",
+     "who": "A",
+     "en": "Excuse me, does this tram go to the harbor?",
+     "vi": ""
+    },
+    {
+     "id": "e350-d02",
+     "who": "B",
+     "en": "No, you want the number sixteen, across the street.",
+     "vi": ""
+    },
+    {
+     "id": "e350-d03",
+     "who": "A",
+     "en": "How often does it come?",
+     "vi": ""
+    },
+    {
+     "id": "e350-d04",
+     "who": "B",
+     "en": "Every ten minutes, in theory.",
+     "vi": ""
+    },
+    {
+     "id": "e350-d05",
+     "who": "A",
+     "en": "Can I pay the driver?",
+     "vi": ""
+    },
+    {
+     "id": "e350-d06",
+     "who": "B",
+     "en": "Not with cash. Tap your card by the door.",
+     "vi": ""
+    },
+    {
+     "id": "e350-d07",
+     "who": "A",
+     "en": "And how will I know where to get off?",
+     "vi": ""
+    },
+    {
+     "id": "e350-d08",
+     "who": "B",
+     "en": "When you smell fish and everybody stands up.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Which tram goes to the harbor?",
+     "options": [
+      "The blue line",
+      "The one they are on",
+      "Number sixteen"
+     ],
+     "answer": "Number sixteen"
+    },
+    {
+     "q": "How should the visitor pay?",
+     "options": [
+      "With cash to the driver",
+      "By tapping a card",
+      "With coins in a box"
+     ],
+     "answer": "By tapping a card"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r350",
+   "text": "At lunch I joined the longest line that I could find, on the principle that local people know where the food is. It moved slowly. I rehearsed my order. When I reached the window, the woman spoke so quickly that I caught only the last word, which was \"that\". I said yes. She asked another question. I said yes. By the end I had a large paper bag, a numbered ticket and a bill for twice what I had expected. It turned out that the line was for family meals. I sat on a bench with enough food for four people, looking, I suppose, rather helpless. A young street musician who had been playing the violin nearby, and not very successfully, looked at me and then at the bag. We ate all of it together, and he played me something cheerful, rather better than before.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did the writer get so much food?",
+     "options": [
+      "By choosing the cheapest item",
+      "By saying yes without understanding",
+      "By ordering for friends"
+     ],
+     "answer": "By saying yes without understanding"
+    },
+    {
+     "q": "Who shared the meal?",
+     "options": [
+      "The woman at the window",
+      "A young violinist",
+      "A police officer"
+     ],
+     "answer": "A young violinist"
+    },
+    {
+     "q": "Why did the writer choose that line?",
+     "options": [
+      "It was the shortest one",
+      "It was the longest one",
+      "A friend was in it"
+     ],
+     "answer": "It was the longest one"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Xe buýt này có đi tới sân bay không?",
+    "answers": [
+     "Does this bus go to the airport?"
+    ]
+   },
+   {
+    "vi": "Cho tôi một vé khứ hồi.",
+    "answers": [
+     "A round-trip ticket, please.",
+     "Can I have a round-trip ticket, please?",
+     "I would like a round-trip ticket, please.",
+     "Could I have a round-trip ticket, please?",
+     "A return ticket, please."
+    ]
+   },
+   {
+    "audio_id": "e350-d07",
+    "answers": [
+     "And how will I know where to get off?"
+    ]
+   },
+   {
+    "audio_id": "e350-d01",
+    "answers": [
+     "Excuse me, does this tram go to the harbor?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể buổi trưa đi lạc và tìm chỗ ăn ở một thành phố lạ.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tìm đường ra bến cảng và mua đồ ăn trưa",
+  "role": "một người qua đường tốt bụng"
+ },
+ "pron": {
+  "title": "Tự ghi âm để chữa lỗi",
+  "explain": "Đọc một đoạn, ghi âm, nghe lại rồi so với giọng mẫu. Mỗi lần chỉ sửa một điều, ví dụ âm cuối. Tai mình sẽ thính dần lên.",
+  "words": [
+   {
+    "id": "w59-01",
+    "en": "I booked a room online",
+    "ipa": "aɪ bʊkt ə ruːm ˈɑːnlaɪn"
+   },
+   {
+    "id": "w59-02",
+    "en": "could you tell me where it is",
+    "ipa": "kʊd juː tɛl miː wɛr ɪt ɪz"
+   },
+   {
+    "id": "w59-03",
+    "en": "I'd like to change my seat",
+    "ipa": "aɪd laɪk tuː tʃeɪndʒ maɪ siːt"
+   }
+  ]
+ }
+}

@@ -1,0 +1,495 @@
+{
+ "day": 301,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Mở đầu bài nói",
+ "hero": "🎤",
+ "goal": "Chào, giới thiệu đề tài và nêu bố cục bài nói.",
+ "vocab": [
+  {
+   "id": "e301-v01",
+   "en": "presentation",
+   "vi": "bài thuyết trình",
+   "emoji": "🖥️",
+   "ipa": "ˌprɛzənˈteɪʃən"
+  },
+  {
+   "id": "e301-v02",
+   "en": "audience",
+   "vi": "khán giả",
+   "emoji": "👥",
+   "ipa": "ˈɔːdiəns"
+  },
+  {
+   "id": "e301-v03",
+   "en": "opening line",
+   "vi": "câu mở đầu",
+   "emoji": "🎬",
+   "ipa": "ˈoʊpənɪŋ laɪn"
+  },
+  {
+   "id": "e301-v04",
+   "en": "outline",
+   "vi": "dàn ý",
+   "emoji": "🗒️",
+   "ipa": "ˈaʊtlaɪn"
+  },
+  {
+   "id": "e301-v05",
+   "en": "brief",
+   "vi": "ngắn gọn",
+   "emoji": "⏱️",
+   "ipa": "briːf"
+  },
+  {
+   "id": "e301-v06",
+   "en": "speaker",
+   "vi": "diễn giả",
+   "emoji": "🗣️",
+   "ipa": "ˈspiːkər"
+  },
+  {
+   "id": "e301-v07",
+   "en": "microphone",
+   "vi": "micrô",
+   "emoji": "🎙️",
+   "ipa": "ˈmaɪkrəˌfoʊn"
+  },
+  {
+   "id": "e301-v08",
+   "en": "rehearse",
+   "vi": "tập dượt trước",
+   "emoji": "🔁",
+   "ipa": "rɪˈhɜːrs"
+  },
+  {
+   "id": "e301-v09",
+   "en": "first of all",
+   "vi": "trước hết",
+   "emoji": "1️⃣",
+   "ipa": "fɜːrst ʌv ɔːl"
+  },
+  {
+   "id": "e301-v10",
+   "en": "kick off",
+   "vi": "mở màn",
+   "emoji": "🚀",
+   "ipa": "kɪk ɔːf"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e301-p01",
+   "en": "Good morning, and thank you for coming.",
+   "vi": "Chào buổi sáng, cảm ơn quý vị đã đến.",
+   "reply_en": "Thank you for having us."
+  },
+  {
+   "id": "e301-p02",
+   "en": "Today I'd like to talk about our workshop.",
+   "vi": "Hôm nay tôi xin nói về xưởng của chúng tôi.",
+   "reply_en": "We're looking forward to it."
+  },
+  {
+   "id": "e301-p03",
+   "en": "I'll cover three main points.",
+   "vi": "Tôi sẽ trình bày ba điểm chính.",
+   "reply_en": "Please go ahead."
+  },
+  {
+   "id": "e301-p04",
+   "en": "Feel free to ask questions at any time.",
+   "vi": "Quý vị cứ hỏi bất cứ lúc nào.",
+   "reply_en": "Thank you."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Khung mở đầu",
+  "explain_vi": "Chào và cảm ơn, nêu đề tài (I'd like to talk about...), nêu bố cục (First..., then..., finally...), nói lúc nào được hỏi. Gói trong một phút.",
+  "examples": [
+   "My talk is divided into three parts.",
+   "Let me start with a question."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e301-v07",
+   "say": "microphone",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "diễn giả",
+    "micrô",
+    "bài thuyết trình"
+   ],
+   "answer": "micrô",
+   "show": "microphone: micrô"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e301-v08",
+   "say": "rehearse",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tập dượt trước",
+    "ngắn gọn",
+    "micrô"
+   ],
+   "answer": "tập dượt trước",
+   "show": "rehearse: tập dượt trước"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e301-v06",
+   "say": "speaker",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "opening line",
+    "rehearse",
+    "speaker"
+   ],
+   "answer": "speaker",
+   "show": "speaker: diễn giả"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e301-v09",
+   "say": "first of all",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "rehearse",
+    "opening line",
+    "first of all"
+   ],
+   "answer": "first of all",
+   "show": "first of all: trước hết"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "microphone",
+     "micrô"
+    ],
+    [
+     "outline",
+     "dàn ý"
+    ],
+    [
+     "brief",
+     "ngắn gọn"
+    ],
+    [
+     "audience",
+     "khán giả"
+    ],
+    [
+     "first of all",
+     "trước hết"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bài thuyết trình",
+   "options": [
+    "presentation",
+    "first of all",
+    "opening line"
+   ],
+   "answer": "presentation"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mở màn",
+   "options": [
+    "microphone",
+    "audience",
+    "kick off"
+   ],
+   "answer": "kick off"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My talk is divided ___ three parts.",
+   "options": [
+    "at",
+    "into",
+    "by"
+   ],
+   "answer": "into",
+   "show": "My talk is divided into three parts."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Feel free ___ ask questions.",
+   "options": [
+    "of",
+    "for",
+    "to"
+   ],
+   "answer": "to",
+   "show": "Feel free to ask questions."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd like to talk ___ our new product.",
+   "options": [
+    "about",
+    "of",
+    "for"
+   ],
+   "answer": "about",
+   "show": "I'd like to talk about our new product."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let me ___ by introducing myself.",
+   "options": [
+    "start",
+    "starting",
+    "to start"
+   ],
+   "answer": "start",
+   "show": "Let me start by introducing myself."
+  },
+  {
+   "type": "arrange",
+   "vi": "Quý vị cứ hỏi bất cứ lúc nào.",
+   "words": [
+    "free",
+    "at",
+    "time",
+    "feel",
+    "ask",
+    "any",
+    "to",
+    "questions"
+   ],
+   "answer": "feel free to ask questions at any time",
+   "show": "Feel free to ask questions at any time."
+  },
+  {
+   "type": "arrange",
+   "vi": "Hôm nay tôi xin nói về xưởng của chúng tôi.",
+   "words": [
+    "to",
+    "like",
+    "our",
+    "about",
+    "I'd",
+    "workshop",
+    "talk",
+    "Today"
+   ],
+   "answer": "Today I'd like to talk about our workshop",
+   "show": "Today I'd like to talk about our workshop.",
+   "also": [
+    "i'd like to talk about our workshop today"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e301-p03",
+   "say": "I'll cover three main points.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'll cover three main points."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e301-d01",
+     "who": "A",
+     "en": "I have to give my first presentation tomorrow. Can you listen?",
+     "vi": ""
+    },
+    {
+     "id": "e301-d02",
+     "who": "B",
+     "en": "Of course. I'll pretend to be the visitors.",
+     "vi": ""
+    },
+    {
+     "id": "e301-d03",
+     "who": "A",
+     "en": "Hello. Um. I am talking now about shirts.",
+     "vi": ""
+    },
+    {
+     "id": "e301-d04",
+     "who": "B",
+     "en": "Let's try again. Greet us and say who you are.",
+     "vi": ""
+    },
+    {
+     "id": "e301-d05",
+     "who": "A",
+     "en": "Good morning. My name is Tam, and I manage the sewing room.",
+     "vi": ""
+    },
+    {
+     "id": "e301-d06",
+     "who": "B",
+     "en": "Much better. Now tell us what's coming.",
+     "vi": ""
+    },
+    {
+     "id": "e301-d07",
+     "who": "A",
+     "en": "I'll show you three things: our cloth, our team and our orders.",
+     "vi": ""
+    },
+    {
+     "id": "e301-d08",
+     "who": "B",
+     "en": "Excellent. I already want to see the cloth.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the first speaker preparing?",
+     "options": [
+      "A presentation",
+      "A job interview",
+      "A wedding speech"
+     ],
+     "answer": "A presentation"
+    },
+    {
+     "q": "What three things will be shown?",
+     "options": [
+      "Prices, colors and maps",
+      "Cloth, team and orders",
+      "Food, rooms and cars"
+     ],
+     "answer": "Cloth, team and orders"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r301",
+   "text": "The most useful advice I have ever received about public speaking came from a woman who sells kitchen knives at night markets. I had asked how she stops people from walking past. \"The first sentence,\" she said, \"is not about the knife.\" She never begins with the name of her company or the quality of the steel. She begins with a tomato. \"Has anyone here,\" she asks, holding it up, \"ever squashed one of these while trying to cut it?\" Everyone has. People stop, nod and move closer, and only then does she mention what she is holding in her other hand. I had spent a week preparing an opening that listed my job, my department and the history of our workshop. I threw it away. The next morning I held up a school shirt with a torn pocket and asked, \"Whose child has done this?\" Six hands went up.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How does the knife seller begin?",
+     "options": [
+      "With the price",
+      "With a question about a tomato",
+      "With the company name"
+     ],
+     "answer": "With a question about a tomato"
+    },
+    {
+     "q": "What did the writer hold up?",
+     "options": [
+      "A shirt with a torn pocket",
+      "A list of departments",
+      "A new knife"
+     ],
+     "answer": "A shirt with a torn pocket"
+    },
+    {
+     "q": "How did the audience react to the shirt?",
+     "options": [
+      "Everybody walked out",
+      "Nobody answered",
+      "Six people raised their hands"
+     ],
+     "answer": "Six people raised their hands"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Hôm nay tôi xin nói về công ty của chúng tôi.",
+    "answers": [
+     "Today I would like to talk about our company.",
+     "Today I would like to talk to you about our company.",
+     "Today I want to talk about our company."
+    ]
+   },
+   {
+    "vi": "Trước hết, cho phép tôi tự giới thiệu.",
+    "answers": [
+     "First of all, let me introduce myself.",
+     "First, let me introduce myself.",
+     "Firstly, let me introduce myself."
+    ]
+   },
+   {
+    "audio_id": "e301-d02",
+    "answers": [
+     "Of course. I'll pretend to be the visitors."
+    ]
+   },
+   {
+    "audio_id": "e301-d06",
+    "answers": [
+     "Much better. Now tell us what's coming."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết phần mở đầu cho bài nói về công việc hoặc sở thích của bạn.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Mở đầu buổi giới thiệu xưởng với đoàn khách nước ngoài",
+  "role": "trưởng đoàn khách lắng nghe và hỏi thêm"
+ },
+ "pron": {
+  "title": "Ôn lại /θ/ và /ð/",
+  "explain": "Đầu lưỡi chạm nhẹ giữa hai hàm răng. /θ/ chỉ có hơi như trong think, /ð/ rung dây thanh như trong this. Đừng thay bằng t, s, d hay z.",
+  "words": [
+   {
+    "id": "w51-01",
+    "en": "think",
+    "ipa": "θɪŋk"
+   },
+   {
+    "id": "w51-02",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w51-03",
+    "en": "three",
+    "ipa": "θriː"
+   },
+   {
+    "id": "w51-04",
+    "en": "there",
+    "ipa": "ðɛr"
+   },
+   {
+    "id": "w51-05",
+    "en": "thank",
+    "ipa": "θæŋk"
+   },
+   {
+    "id": "w51-06",
+    "en": "mother",
+    "ipa": "ˈmʌðər"
+   },
+   {
+    "id": "w51-07",
+    "en": "months",
+    "ipa": "mʌnθs"
+   },
+   {
+    "id": "w51-08",
+    "en": "clothes",
+    "ipa": "kloʊðz"
+   }
+  ]
+ }
+}

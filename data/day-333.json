@@ -1,0 +1,465 @@
+{
+ "day": 333,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Người ảnh hưởng đến đời tôi",
+ "hero": "🕯️",
+ "goal": "Kể một người đã định hình cách sống của mình.",
+ "vocab": [
+  {
+   "id": "e333-v01",
+   "en": "shape",
+   "vi": "uốn nắn, định hình",
+   "emoji": "🏺",
+   "ipa": "ʃeɪp"
+  },
+  {
+   "id": "e333-v02",
+   "en": "principle",
+   "vi": "nguyên tắc sống",
+   "emoji": "📏",
+   "ipa": "ˈprɪnsɪpəl"
+  },
+  {
+   "id": "e333-v03",
+   "en": "integrity",
+   "vi": "sự chính trực",
+   "emoji": "⚖️",
+   "ipa": "ɪnˈtɛɡrɪti"
+  },
+  {
+   "id": "e333-v04",
+   "en": "lead by example",
+   "vi": "lấy mình làm gương",
+   "emoji": "🚶",
+   "ipa": "liːd baɪ ɪɡˈzæmpəl"
+  },
+  {
+   "id": "e333-v05",
+   "en": "words of wisdom",
+   "vi": "lời khôn ngoan",
+   "emoji": "🦉",
+   "ipa": "wɜːrdz ʌv ˈwɪzdəm"
+  },
+  {
+   "id": "e333-v06",
+   "en": "owe",
+   "vi": "mang ơn",
+   "emoji": "🙏",
+   "ipa": "oʊ"
+  },
+  {
+   "id": "e333-v07",
+   "en": "kindness",
+   "vi": "lòng tử tế",
+   "emoji": "💗",
+   "ipa": "ˈkaɪndnəs"
+  },
+  {
+   "id": "e333-v08",
+   "en": "see the good in",
+   "vi": "nhìn ra điều hay ở",
+   "emoji": "🌞",
+   "ipa": "siː ðə ɡʊd ɪn"
+  },
+  {
+   "id": "e333-v09",
+   "en": "stay with me",
+   "vi": "đọng mãi trong tôi",
+   "emoji": "📌",
+   "ipa": "steɪ wɪð miː"
+  },
+  {
+   "id": "e333-v10",
+   "en": "encouragement",
+   "vi": "lời động viên",
+   "emoji": "📣",
+   "ipa": "ɪnˈkɜːrɪdʒmənt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e333-p01",
+   "en": "She shaped the way I think.",
+   "vi": "Bà ấy đã uốn nắn cách nghĩ của tôi.",
+   "reply_en": "In what way?"
+  },
+  {
+   "id": "e333-p02",
+   "en": "He never lectured. He led by example.",
+   "vi": "Ông không giảng giải, ông sống làm gương.",
+   "reply_en": "That's the best way."
+  },
+  {
+   "id": "e333-p03",
+   "en": "I owe her more than I can say.",
+   "vi": "Tôi mang ơn cô ấy không lời nào kể xiết.",
+   "reply_en": "Have you told her?"
+  },
+  {
+   "id": "e333-p04",
+   "en": "Those words have stayed with me.",
+   "vi": "Những lời ấy đọng mãi trong tôi.",
+   "reply_en": "What were they?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "It was... who, it is... that",
+  "explain_vi": "Làm nổi đúng phần muốn nói: It was my aunt who taught me. It's her patience that I remember.",
+  "examples": [
+   "It was he who paid my fees.",
+   "It's the little things that matter."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e333-v08",
+   "say": "see the good in",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lòng tử tế",
+    "nhìn ra điều hay ở",
+    "lời động viên"
+   ],
+   "answer": "nhìn ra điều hay ở",
+   "show": "see the good in: nhìn ra điều hay ở"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e333-v06",
+   "say": "owe",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mang ơn",
+    "lòng tử tế",
+    "lời khôn ngoan"
+   ],
+   "answer": "mang ơn",
+   "show": "owe: mang ơn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e333-v02",
+   "say": "principle",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "principle",
+    "lead by example",
+    "kindness"
+   ],
+   "answer": "principle",
+   "show": "principle: nguyên tắc sống"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e333-v10",
+   "say": "encouragement",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "words of wisdom",
+    "lead by example",
+    "encouragement"
+   ],
+   "answer": "encouragement",
+   "show": "encouragement: lời động viên"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "shape",
+     "uốn nắn, định hình"
+    ],
+    [
+     "kindness",
+     "lòng tử tế"
+    ],
+    [
+     "stay with me",
+     "đọng mãi trong tôi"
+    ],
+    [
+     "encouragement",
+     "lời động viên"
+    ],
+    [
+     "integrity",
+     "sự chính trực"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đọng mãi trong tôi",
+   "options": [
+    "stay with me",
+    "encouragement",
+    "words of wisdom"
+   ],
+   "answer": "stay with me"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lấy mình làm gương",
+   "options": [
+    "lead by example",
+    "shape",
+    "kindness"
+   ],
+   "answer": "lead by example"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He taught me ___ be honest.",
+   "options": [
+    "that",
+    "to",
+    "for"
+   ],
+   "answer": "to",
+   "show": "He taught me to be honest."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It was my teacher ___ first believed in me.",
+   "options": [
+    "which",
+    "whom",
+    "who"
+   ],
+   "answer": "who",
+   "show": "It was my teacher who first believed in me."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'll never forget what he said ___ me.",
+   "options": [
+    "at",
+    "to",
+    "for"
+   ],
+   "answer": "to",
+   "show": "I'll never forget what he said to me."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ a huge influence on me.",
+   "options": [
+    "made",
+    "had",
+    "did"
+   ],
+   "answer": "had",
+   "show": "She had a huge influence on me."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi mang ơn cô ấy không lời nào kể xiết.",
+   "words": [
+    "I",
+    "can",
+    "owe",
+    "say",
+    "than",
+    "more",
+    "her",
+    "I"
+   ],
+   "answer": "I owe her more than I can say",
+   "show": "I owe her more than I can say."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bà ấy đã uốn nắn cách nghĩ của tôi.",
+   "words": [
+    "she",
+    "shaped",
+    "way",
+    "I",
+    "the",
+    "think"
+   ],
+   "answer": "she shaped the way I think",
+   "show": "She shaped the way I think."
+  },
+  {
+   "type": "type",
+   "audio_id": "e333-p01",
+   "say": "She shaped the way I think.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She shaped the way I think."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e333-d01",
+     "who": "A",
+     "en": "Who has had the most influence on your life?",
+     "vi": ""
+    },
+    {
+     "id": "e333-d02",
+     "who": "B",
+     "en": "You'll laugh. A woman who collected bus fares.",
+     "vi": ""
+    },
+    {
+     "id": "e333-d03",
+     "who": "A",
+     "en": "How?",
+     "vi": ""
+    },
+    {
+     "id": "e333-d04",
+     "who": "B",
+     "en": "I was nine and had lost my money. She paid for me without telling anyone.",
+     "vi": ""
+    },
+    {
+     "id": "e333-d05",
+     "who": "A",
+     "en": "Is that all?",
+     "vi": ""
+    },
+    {
+     "id": "e333-d06",
+     "who": "B",
+     "en": "Then she said, \"Your face can stop now. It happens to everybody.\"",
+     "vi": ""
+    },
+    {
+     "id": "e333-d07",
+     "who": "A",
+     "en": "And you've remembered it for forty years?",
+     "vi": ""
+    },
+    {
+     "id": "e333-d08",
+     "who": "B",
+     "en": "I say it to my own children, word for word.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Who influenced the speaker?",
+     "options": [
+      "A grandfather",
+      "A teacher",
+      "A bus fare collector"
+     ],
+     "answer": "A bus fare collector"
+    },
+    {
+     "q": "What did the woman do?",
+     "options": [
+      "Told the speaker's parents",
+      "Gave the speaker a job",
+      "Paid the fare quietly"
+     ],
+     "answer": "Paid the fare quietly"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r333",
+   "text": "When people are asked who shaped their lives, they usually name someone grand, or at least a parent. I have to name a man who repaired televisions. He had a shop the width of a door near my school, and I used to stand in it to get out of the sun. He did not invite me to sit and he did not send me away. He worked. What I noticed, over perhaps three years, was that when he could not fix a set, he said so and charged nothing. Once a rich customer offered to pay him to tell a buyer that an old television was worth more than it was. He looked surprised, as if he had been asked to fly, and went back to his wires. He never gave me a single piece of advice. I have been trying to follow it ever since.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the repairer do when he couldn't fix a set?",
+     "options": [
+      "Said so and charged nothing",
+      "Charged double",
+      "Sold a new one"
+     ],
+     "answer": "Said so and charged nothing"
+    },
+    {
+     "q": "What advice did he give in words?",
+     "options": [
+      "To avoid rich people",
+      "None at all",
+      "To study hard"
+     ],
+     "answer": "None at all"
+    },
+    {
+     "q": "What did the rich customer want him to do?",
+     "options": [
+      "Lie about an old television",
+      "Sell the shop",
+      "Repair it for free"
+     ],
+     "answer": "Lie about an old television"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chính bà tôi là người dạy tôi nấu ăn.",
+    "answers": [
+     "It was my grandmother who taught me to cook.",
+     "It was my grandmother who taught me how to cook."
+    ]
+   },
+   {
+    "vi": "Tôi mang ơn thầy ấy rất nhiều.",
+    "answers": [
+     "I owe him a great deal.",
+     "I owe that teacher a lot.",
+     "I owe him a lot.",
+     "I owe my teacher a lot."
+    ]
+   },
+   {
+    "audio_id": "e333-d07",
+    "answers": [
+     "And you've remembered it for forty years?"
+    ]
+   },
+   {
+    "audio_id": "e333-d01",
+    "answers": [
+     "Who has had the most influence on your life?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Ai ảnh hưởng đến bạn nhiều nhất? Kể một việc họ đã làm.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trả lời câu hỏi ai ảnh hưởng đến mình nhiều nhất",
+  "role": "một người phỏng vấn cho sách kỷ niệm"
+ },
+ "pron": {
+  "title": "Ngắt nghỉ khi đọc thành tiếng",
+  "explain": "Nghỉ một nhịp ở dấu phẩy, hai nhịp ở dấu chấm. Đừng đọc một mạch đến hụt hơi; người nghe cần khoảng lặng để theo kịp.",
+  "words": [
+   {
+    "id": "w56-01",
+    "en": "when I was young, we had no car",
+    "ipa": "wɛn aɪ wʌz jʌŋ wiː hæd noʊ kɑːr"
+   },
+   {
+    "id": "w56-02",
+    "en": "after lunch, we walked home",
+    "ipa": "ˈæftər lʌntʃ wiː wɔːkt hoʊm"
+   },
+   {
+    "id": "w56-03",
+    "en": "the man, who was very old, sat down",
+    "ipa": "ðə mæn huː wʌz ˈvɛri oʊld sæt daʊn"
+   }
+  ]
+ }
+}

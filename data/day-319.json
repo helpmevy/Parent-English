@@ -1,0 +1,466 @@
+{
+ "day": 319,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Chuyện trong khu phố",
+ "hero": "🏘️",
+ "goal": "Nói về vấn đề chung và ai chịu ảnh hưởng.",
+ "vocab": [
+  {
+   "id": "e319-v01",
+   "en": "neighborhood meeting",
+   "vi": "buổi họp tổ dân phố",
+   "emoji": "👥",
+   "ipa": "ˈneɪbərˌhʊd ˈmiːtɪŋ"
+  },
+  {
+   "id": "e319-v02",
+   "en": "facility",
+   "vi": "công trình tiện ích",
+   "emoji": "🏟️",
+   "ipa": "fəˈsɪlɪti"
+  },
+  {
+   "id": "e319-v03",
+   "en": "footbridge",
+   "vi": "cầu đi bộ",
+   "emoji": "🌉",
+   "ipa": "ˈfʊtbrɪdʒ"
+  },
+  {
+   "id": "e319-v04",
+   "en": "streetlight",
+   "vi": "đèn đường",
+   "emoji": "💡",
+   "ipa": "ˈstriːtlaɪt"
+  },
+  {
+   "id": "e319-v05",
+   "en": "drainage",
+   "vi": "hệ thống thoát nước",
+   "emoji": "🕳️",
+   "ipa": "ˈdreɪnɪdʒ"
+  },
+  {
+   "id": "e319-v06",
+   "en": "affect",
+   "vi": "tác động đến",
+   "emoji": "🌊",
+   "ipa": "əˈfɛkt"
+  },
+  {
+   "id": "e319-v07",
+   "en": "long overdue",
+   "vi": "đáng lẽ phải làm từ lâu",
+   "emoji": "⏳",
+   "ipa": "lɔːŋ ˌoʊvərˈduː"
+  },
+  {
+   "id": "e319-v08",
+   "en": "speak up for",
+   "vi": "lên tiếng bênh vực",
+   "emoji": "📢",
+   "ipa": "spiːk ʌp fɔːr"
+  },
+  {
+   "id": "e319-v09",
+   "en": "petition",
+   "vi": "đơn kiến nghị tập thể",
+   "emoji": "🖊️",
+   "ipa": "pəˈtɪʃən"
+  },
+  {
+   "id": "e319-v10",
+   "en": "ward office",
+   "vi": "trụ sở phường",
+   "emoji": "🏛️",
+   "ipa": "wɔːrd ˈɑːfɪs"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e319-p01",
+   "en": "Our community needs a safe playground.",
+   "vi": "Khu mình cần một sân chơi an toàn.",
+   "reply_en": "Where would it go?"
+  },
+  {
+   "id": "e319-p02",
+   "en": "The broken streetlights affect everyone.",
+   "vi": "Đèn đường hỏng làm khổ tất cả mọi người.",
+   "reply_en": "Especially at night."
+  },
+  {
+   "id": "e319-p03",
+   "en": "We've started a petition.",
+   "vi": "Chúng tôi đã khởi một đơn kiến nghị.",
+   "reply_en": "How many names so far?"
+  },
+  {
+   "id": "e319-p04",
+   "en": "It's long overdue.",
+   "vi": "Việc này đáng lẽ phải làm từ lâu.",
+   "reply_en": "I agree."
+  }
+ ],
+ "grammar_tip": {
+  "title": "affect và effect",
+  "explain_vi": "affect thường là động từ: It affects children. effect thường là danh từ: It has an effect on children.",
+  "examples": [
+   "The noise affects my sleep.",
+   "It had no effect."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e319-v07",
+   "say": "long overdue",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cầu đi bộ",
+    "lên tiếng bênh vực",
+    "đáng lẽ phải làm từ lâu"
+   ],
+   "answer": "đáng lẽ phải làm từ lâu",
+   "show": "long overdue: đáng lẽ phải làm từ lâu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e319-v05",
+   "say": "drainage",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trụ sở phường",
+    "công trình tiện ích",
+    "hệ thống thoát nước"
+   ],
+   "answer": "hệ thống thoát nước",
+   "show": "drainage: hệ thống thoát nước"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e319-v08",
+   "say": "speak up for",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "streetlight",
+    "speak up for",
+    "petition"
+   ],
+   "answer": "speak up for",
+   "show": "speak up for: lên tiếng bênh vực"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e319-v01",
+   "say": "neighborhood meeting",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "neighborhood meeting",
+    "streetlight",
+    "drainage"
+   ],
+   "answer": "neighborhood meeting",
+   "show": "neighborhood meeting: buổi họp tổ dân phố"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "streetlight",
+     "đèn đường"
+    ],
+    [
+     "footbridge",
+     "cầu đi bộ"
+    ],
+    [
+     "long overdue",
+     "đáng lẽ phải làm từ lâu"
+    ],
+    [
+     "speak up for",
+     "lên tiếng bênh vực"
+    ],
+    [
+     "ward office",
+     "trụ sở phường"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tác động đến",
+   "options": [
+    "affect",
+    "neighborhood meeting",
+    "streetlight"
+   ],
+   "answer": "affect"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đèn đường",
+   "options": [
+    "streetlight",
+    "long overdue",
+    "drainage"
+   ],
+   "answer": "streetlight"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The new law had a big ___ on small shops.",
+   "options": [
+    "effect",
+    "affection",
+    "affect"
+   ],
+   "answer": "effect",
+   "show": "The new law had a big effect on small shops."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We're collecting names ___ a petition.",
+   "options": [
+    "to",
+    "of",
+    "for"
+   ],
+   "answer": "for",
+   "show": "We're collecting names for a petition."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Traffic noise ___ our sleep.",
+   "options": [
+    "affect",
+    "affects",
+    "effects"
+   ],
+   "answer": "affects",
+   "show": "Traffic noise affects our sleep."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There's a lack ___ places for children to play.",
+   "options": [
+    "for",
+    "in",
+    "of"
+   ],
+   "answer": "of",
+   "show": "There's a lack of places for children to play."
+  },
+  {
+   "type": "arrange",
+   "vi": "Khu mình cần một sân chơi an toàn.",
+   "words": [
+    "playground",
+    "Our",
+    "a",
+    "community",
+    "needs",
+    "safe"
+   ],
+   "answer": "Our community needs a safe playground",
+   "show": "Our community needs a safe playground."
+  },
+  {
+   "type": "arrange",
+   "vi": "Việc này đáng lẽ phải làm từ lâu.",
+   "words": [
+    "overdue",
+    "it's",
+    "long"
+   ],
+   "answer": "it's long overdue",
+   "show": "It's long overdue."
+  },
+  {
+   "type": "type",
+   "audio_id": "e319-p01",
+   "say": "Our community needs a safe playground.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Our community needs a safe playground."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e319-d01",
+     "who": "A",
+     "en": "What would you change about this neighborhood?",
+     "vi": ""
+    },
+    {
+     "id": "e319-d02",
+     "who": "B",
+     "en": "The lighting on the canal path.",
+     "vi": ""
+    },
+    {
+     "id": "e319-d03",
+     "who": "A",
+     "en": "Is it that bad?",
+     "vi": ""
+    },
+    {
+     "id": "e319-d04",
+     "who": "B",
+     "en": "Four lamps out of ten work. Women take the long way home.",
+     "vi": ""
+    },
+    {
+     "id": "e319-d05",
+     "who": "A",
+     "en": "Have you reported it?",
+     "vi": ""
+    },
+    {
+     "id": "e319-d06",
+     "who": "B",
+     "en": "Twice. The ward office says it belongs to the water company.",
+     "vi": ""
+    },
+    {
+     "id": "e319-d07",
+     "who": "A",
+     "en": "And the water company?",
+     "vi": ""
+    },
+    {
+     "id": "e319-d08",
+     "who": "B",
+     "en": "Says lamps aren't water. So this time eighty of us have signed a petition.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the problem?",
+     "options": [
+      "Dirty water",
+      "Poor lighting on a path",
+      "No school nearby"
+     ],
+     "answer": "Poor lighting on a path"
+    },
+    {
+     "q": "What have residents done this time?",
+     "options": [
+      "Moved away",
+      "Bought their own lamps",
+      "Signed a petition with eighty names"
+     ],
+     "answer": "Signed a petition with eighty names"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r319",
+   "text": "Our lane has no name on any map, and for a long time we behaved accordingly. Each family swept as far as its own gate. Then Mr. Tan, who is blind, fell into an uncovered drain on his way to buy bread. Nobody was responsible for the drain, so everyone was, and for once we noticed. We met on the step of the noodle shop. A bricklayer said that he could make a cover. A student wrote to the ward office. The children were told to report holes, and reported forty, most of them made by themselves. Within a month the drain was covered and the lamp at the corner was working. We still quarrel about parking and about whose dog is guilty. But when the storm came last fall, people knew which doors to knock on, and that had not been true before.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What made the neighbors act?",
+     "options": [
+      "A blind man fell into a drain",
+      "The storm damaged houses",
+      "A dog bit a child"
+     ],
+     "answer": "A blind man fell into a drain"
+    },
+    {
+     "q": "What lasting change does the writer mention?",
+     "options": [
+      "The lane got an official name",
+      "People now know whom to check on",
+      "Nobody quarrels anymore"
+     ],
+     "answer": "People now know whom to check on"
+    },
+    {
+     "q": "What did the bricklayer do?",
+     "options": [
+      "Offered to make a cover",
+      "Reported forty holes",
+      "Wrote to the ward office"
+     ],
+     "answer": "Offered to make a cover"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Khu phố chúng tôi cần thêm đèn đường.",
+    "answers": [
+     "Our neighborhood needs more streetlights.",
+     "Our neighbourhood needs more streetlights.",
+     "We need more streetlights in our neighborhood.",
+     "We need more streetlights in our neighbourhood."
+    ]
+   },
+   {
+    "vi": "Vấn đề này ảnh hưởng đến tất cả mọi người.",
+    "answers": [
+     "This problem affects everyone.",
+     "This problem affects everybody.",
+     "This issue affects everyone."
+    ]
+   },
+   {
+    "audio_id": "e319-d03",
+    "answers": [
+     "Is it that bad?"
+    ]
+   },
+   {
+    "audio_id": "e319-d05",
+    "answers": [
+     "Have you reported it?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Khu bạn ở có vấn đề gì? Nó ảnh hưởng đến ai, nên làm gì?",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trả lời phóng viên về khu mình ở",
+  "role": "phóng viên đài phường"
+ },
+ "pron": {
+  "title": "Ngữ điệu câu hỏi đuôi",
+  "explain": "Xuống giọng ở đuôi khi chỉ mong người nghe đồng tình, lên giọng khi thật sự muốn hỏi. Cùng một câu mà thành hai ý khác nhau.",
+  "words": [
+   {
+    "id": "w54-01",
+    "en": "it's cold, isn't it",
+    "ipa": "ɪts koʊld ˈɪzənt ɪt"
+   },
+   {
+    "id": "w54-02",
+    "en": "you are coming, aren't you",
+    "ipa": "juː ɑːr ˈkʌmɪŋ ɑːrnt juː"
+   },
+   {
+    "id": "w54-03",
+    "en": "he didn't call, did he",
+    "ipa": "hiː dɪdnt kɔːl dɪd hiː"
+   },
+   {
+    "id": "w54-04",
+    "en": "we have met, haven't we",
+    "ipa": "wiː hæv mɛt ˈhævənt wiː"
+   }
+  ]
+ }
+}

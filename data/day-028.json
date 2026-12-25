@@ -1,261 +1,462 @@
 {
-  "day": 28,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Thích và không thích",
-  "hero": "❤️",
-  "goal": "Cuối ngày bạn có thể: Nói thích và không thích về ăn uống, giải trí.",
-  "vocab": [
-    {
-      "id": "d028-v01",
-      "en": "like",
-      "vi": "thích",
-      "pron_vi": "lai-k",
-      "emoji": "👍"
-    },
-    {
-      "id": "d028-v02",
-      "en": "love",
-      "vi": "yêu thích",
-      "pron_vi": "lắv",
-      "emoji": "😍"
-    },
-    {
-      "id": "d028-v03",
-      "en": "don't like",
-      "vi": "không thích",
-      "pron_vi": "đôn lai-k",
-      "emoji": "👎"
-    },
-    {
-      "id": "d028-v04",
-      "en": "favorite",
-      "vi": "yêu thích nhất",
-      "pron_vi": "phây-vơ-rịt",
-      "emoji": "⭐"
-    },
-    {
-      "id": "d028-v05",
-      "en": "music",
-      "vi": "âm nhạc",
-      "pron_vi": "miu-zịc",
-      "emoji": "🎵"
-    },
-    {
-      "id": "d028-v06",
-      "en": "movie",
-      "vi": "bộ phim",
-      "pron_vi": "mu-vi",
-      "emoji": "🎬"
-    },
-    {
-      "id": "d028-v07",
-      "en": "football",
-      "vi": "bóng đá",
-      "pron_vi": "phút-bol",
-      "emoji": "⚽"
-    },
-    {
-      "id": "d028-v08",
-      "en": "shopping",
-      "vi": "mua sắm",
-      "pron_vi": "sóp-pinh",
-      "emoji": "🛍️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d028-p01",
-      "en": "I like music.",
-      "vi": "Tôi thích âm nhạc.",
-      "reply_en": "What kind of music?"
-    },
-    {
-      "id": "d028-p02",
-      "en": "I don't like spicy food.",
-      "vi": "Tôi không thích đồ cay.",
-      "reply_en": "OK, no spicy."
-    },
-    {
-      "id": "d028-p03",
-      "en": "Do you like football?",
-      "vi": "Bạn có thích bóng đá không?",
-      "reply_en": "Yes, I do. / No, I don't."
-    },
-    {
-      "id": "d028-p04",
-      "en": "What's your favorite food?",
-      "vi": "Món ăn yêu thích của bạn là gì?",
-      "reply_en": "I love pho."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Do you like...?",
-    "explain_vi": "Hỏi: Do you like + danh từ? Trả lời: Yes, I do. / No, I don't. Nói mạnh hơn: I love..., Nói phủ định: I don't like...",
-    "examples": [
-      "Do you like coffee? - Yes, I do.",
-      "I love movies."
-    ]
+ "day": 28,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Hỏi giá và gọi món",
+ "hero": "💰",
+ "goal": "Hỏi giá, trả tiền và gọi món đơn giản.",
+ "vocab": [
+  {
+   "id": "e028-v01",
+   "en": "how much",
+   "vi": "bao nhiêu tiền",
+   "emoji": "💰",
+   "ipa": "haʊ mʌtʃ"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d028-v05",
-      "options": [
-        "shopping",
-        "music",
-        "don't like"
-      ],
-      "answer": "music"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d028-v01",
-      "options": [
-        "shopping",
-        "music",
-        "like"
-      ],
-      "answer": "like"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d028-v04",
-      "options": [
-        "don't like",
-        "football",
-        "favorite"
-      ],
-      "answer": "favorite"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d028-v03",
-      "options": [
-        "shopping",
-        "don't like",
-        "favorite"
-      ],
-      "answer": "don't like"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "don't like",
-          "không thích"
-        ],
-        [
-          "movie",
-          "bộ phim"
-        ],
-        [
-          "football",
-          "bóng đá"
-        ],
-        [
-          "music",
-          "âm nhạc"
-        ],
-        [
-          "love",
-          "yêu thích"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "yêu thích nhất",
-      "options": [
-        "football",
-        "like",
-        "favorite"
-      ],
-      "answer": "favorite"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "yêu thích",
-      "options": [
-        "love",
-        "favorite",
-        "football"
-      ],
-      "answer": "love"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thích âm nhạc.",
-      "words": [
-        "like",
-        "I",
-        "music."
-      ],
-      "answer": "I like music."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi không thích đồ cay.",
-      "words": [
-        "food.",
-        "I",
-        "don't",
-        "spicy",
-        "like"
-      ],
-      "answer": "I don't like spicy food."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn có thích bóng đá không?",
-      "words": [
-        "like",
-        "football?",
-        "Do",
-        "you"
-      ],
-      "answer": "Do you like football?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Món ăn yêu thích của bạn là gì?",
-      "words": [
-        "your",
-        "food?",
-        "favorite",
-        "What's"
-      ],
-      "answer": "What's your favorite food?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I like ____.",
-      "options": [
-        "music",
-        "love",
-        "shopping"
-      ],
-      "answer": "music"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I don't like ____ food.",
-      "options": [
-        "favorite",
-        "spicy",
-        "football"
-      ],
-      "answer": "spicy"
-    }
-  ],
-  "review_from": [
-    26,
-    27
-  ],
-  "speaking": {
-    "scenario_vi": "Nói thích hay không thích về ăn uống, âm nhạc, thể thao",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 28/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Nói thích và không thích về ăn uống, giải trí.\nTÌNH HUỐNG: Nói thích hay không thích về ăn uống, âm nhạc, thể thao. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I like music.; I don't like spicy food.; Do you like football?; What's your favorite food?; like; love; don't like; favorite\nCỤM CŨ CẦN GÀI LẠI: Can I have the menu, please?; I'd like a cup of coffee, please.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e028-v02",
+   "en": "price",
+   "vi": "giá tiền",
+   "emoji": "🏷️",
+   "ipa": "praɪs"
+  },
+  {
+   "id": "e028-v03",
+   "en": "money",
+   "vi": "tiền",
+   "emoji": "💵",
+   "ipa": "ˈmʌni"
+  },
+  {
+   "id": "e028-v04",
+   "en": "cheap",
+   "vi": "rẻ",
+   "emoji": "🪙",
+   "ipa": "tʃiːp"
+  },
+  {
+   "id": "e028-v05",
+   "en": "expensive",
+   "vi": "đắt",
+   "emoji": "💎",
+   "ipa": "ɪkˈspɛnsɪv"
+  },
+  {
+   "id": "e028-v06",
+   "en": "dollar",
+   "vi": "đô la",
+   "emoji": "💲",
+   "ipa": "ˈdɑːlər"
+  },
+  {
+   "id": "e028-v07",
+   "en": "menu",
+   "vi": "thực đơn",
+   "emoji": "📋",
+   "ipa": "ˈmɛnjuː"
+  },
+  {
+   "id": "e028-v08",
+   "en": "bill",
+   "vi": "hóa đơn",
+   "emoji": "🧾",
+   "ipa": "bɪl"
+  },
+  {
+   "id": "e028-v09",
+   "en": "change",
+   "vi": "tiền thừa trả lại",
+   "emoji": "💴",
+   "ipa": "tʃeɪndʒ"
+  },
+  {
+   "id": "e028-v10",
+   "en": "delicious",
+   "vi": "ngon",
+   "emoji": "😋",
+   "ipa": "dɪˈlɪʃəs"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e028-p01",
+   "en": "How much is this?",
+   "vi": "Cái này bao nhiêu tiền?",
+   "reply_en": "It's two dollars."
+  },
+  {
+   "id": "e028-p02",
+   "en": "Can I have the menu, please?",
+   "vi": "Cho tôi xem thực đơn được không?",
+   "reply_en": "Of course. Here you are."
+  },
+  {
+   "id": "e028-p03",
+   "en": "I'll have a bowl of noodles.",
+   "vi": "Cho tôi một bát phở.",
+   "reply_en": "Anything to drink?"
+  },
+  {
+   "id": "e028-p04",
+   "en": "The bill, please.",
+   "vi": "Tính tiền giúp tôi.",
+   "reply_en": "That's five dollars."
+  }
+ ],
+ "grammar_tip": {
+  "title": "How much",
+  "explain_vi": "How much is it? hỏi một thứ. How much are they? hỏi nhiều thứ. Gọi món lịch sự: Can I have..., please? hoặc I'll have... Người Mỹ hay nói the check thay cho the bill.",
+  "examples": [
+   "How much are these?",
+   "Can I have some water, please?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e028-v08",
+   "say": "bill",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bao nhiêu tiền",
+    "ngon",
+    "hóa đơn"
+   ],
+   "answer": "hóa đơn",
+   "show": "bill: hóa đơn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e028-v07",
+   "say": "menu",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "rẻ",
+    "giá tiền",
+    "thực đơn"
+   ],
+   "answer": "thực đơn",
+   "show": "menu: thực đơn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e028-v05",
+   "say": "expensive",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "menu",
+    "delicious",
+    "expensive"
+   ],
+   "answer": "expensive",
+   "show": "expensive: đắt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e028-v09",
+   "say": "change",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "expensive",
+    "change",
+    "cheap"
+   ],
+   "answer": "change",
+   "show": "change: tiền thừa trả lại"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "expensive",
+     "đắt"
+    ],
+    [
+     "price",
+     "giá tiền"
+    ],
+    [
+     "dollar",
+     "đô la"
+    ],
+    [
+     "cheap",
+     "rẻ"
+    ],
+    [
+     "delicious",
+     "ngon"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giá tiền",
+   "options": [
+    "how much",
+    "price",
+    "expensive"
+   ],
+   "answer": "price"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "rẻ",
+   "options": [
+    "cheap",
+    "bill",
+    "money"
+   ],
+   "answer": "cheap"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can I ___ the menu, please?",
+   "options": [
+    "am",
+    "have",
+    "has"
+   ],
+   "answer": "have",
+   "show": "Can I have the menu, please?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The coffee is two ___.",
+   "options": [
+    "money",
+    "dollars",
+    "dollar"
+   ],
+   "answer": "dollars",
+   "show": "The coffee is two dollars."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How much ___ these apples?",
+   "options": [
+    "is",
+    "am",
+    "are"
+   ],
+   "answer": "are",
+   "show": "How much are these apples?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This bag is very ___. I can't buy it.",
+   "options": [
+    "expensive",
+    "cheap",
+    "delicious"
+   ],
+   "answer": "expensive",
+   "show": "This bag is very expensive. I can't buy it."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cho tôi xem thực đơn được không?",
+   "words": [
+    "the",
+    "Can",
+    "I",
+    "please",
+    "menu",
+    "have"
+   ],
+   "answer": "Can I have the menu please",
+   "show": "Can I have the menu, please?",
+   "also": [
+    "please can i have the menu"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Cái này bao nhiêu tiền?",
+   "words": [
+    "much",
+    "is",
+    "this",
+    "how"
+   ],
+   "answer": "how much is this",
+   "show": "How much is this?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e028-p02",
+   "say": "Can I have the menu, please?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Can I have the menu, please?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e028-d01",
+     "who": "A",
+     "en": "Good afternoon. Here's the menu.",
+     "vi": "Chào anh. Đây là thực đơn."
+    },
+    {
+     "id": "e028-d02",
+     "who": "B",
+     "en": "Thank you. How much is the chicken rice?",
+     "vi": "Cảm ơn. Cơm gà bao nhiêu?"
+    },
+    {
+     "id": "e028-d03",
+     "who": "A",
+     "en": "It's three dollars.",
+     "vi": "Ba đô ạ."
+    },
+    {
+     "id": "e028-d04",
+     "who": "B",
+     "en": "I'll have that, and a cup of tea.",
+     "vi": "Cho tôi phần đó và một tách trà."
+    },
+    {
+     "id": "e028-d05",
+     "who": "A",
+     "en": "Anything else?",
+     "vi": "Còn gì nữa không ạ?"
+    },
+    {
+     "id": "e028-d06",
+     "who": "B",
+     "en": "No, thank you. Can I have the bill?",
+     "vi": "Không, cảm ơn. Cho tôi hóa đơn."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Cơm gà giá bao nhiêu?",
+     "options": [
+      "5 đô",
+      "2 đô",
+      "3 đô"
+     ],
+     "answer": "3 đô"
+    },
+    {
+     "q": "Khách gọi đồ uống gì?",
+     "options": [
+      "nước suối",
+      "cà phê",
+      "trà"
+     ],
+     "answer": "trà"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r028",
+   "text": "This little coffee shop is cheap and the food is delicious. A bowl of noodles is two dollars. A cup of coffee is one dollar. The cake is a little expensive: it is four dollars.",
+   "vi": "Quán nhỏ này rẻ và đồ ăn ngon. Một bát phở 2 đô. Một tách cà phê 1 đô. Bánh ngọt hơi đắt: 4 đô.",
+   "questions": [
+    {
+     "q": "Một bát phở giá bao nhiêu?",
+     "options": [
+      "4 đô",
+      "1 đô",
+      "2 đô"
+     ],
+     "answer": "2 đô"
+    },
+    {
+     "q": "Món gì hơi đắt?",
+     "options": [
+      "cà phê",
+      "bánh ngọt",
+      "phở"
+     ],
+     "answer": "bánh ngọt"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cái này bao nhiêu tiền?",
+    "answers": [
+     "How much is this?",
+     "How much is it?"
+    ]
+   },
+   {
+    "vi": "Làm ơn tính tiền.",
+    "answers": [
+     "The bill, please.",
+     "The check, please.",
+     "Can I have the bill, please?",
+     "Can I have the check, please?"
+    ]
+   },
+   {
+    "audio_id": "e028-d01",
+    "answers": [
+     "Good afternoon. Here's the menu."
+    ]
+   },
+   {
+    "audio_id": "e028-d06",
+    "answers": [
+     "No, thank you. Can I have the bill?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I'll have a bowl of noodles.",
+    "The bill, please."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Mua đồ ăn ở quán",
+  "role": "người bán hàng ở quán ăn"
+ },
+ "pron": {
+  "title": "Trọng âm của từ",
+  "explain": "Mỗi từ dài có một âm tiết đọc to, rõ và dài hơn. Đọc sai trọng âm thì người nghe khó hiểu.",
+  "words": [
+   {
+    "id": "w05-01",
+    "en": "today",
+    "ipa": "təˈdeɪ"
+   },
+   {
+    "id": "w05-02",
+    "en": "teacher",
+    "ipa": "ˈtiːtʃər"
+   },
+   {
+    "id": "w05-03",
+    "en": "hotel",
+    "ipa": "hoʊˈtɛl"
+   },
+   {
+    "id": "w05-04",
+    "en": "banana",
+    "ipa": "bəˈnænə"
+   },
+   {
+    "id": "w05-05",
+    "en": "thirteen",
+    "ipa": "θɜːrˈtiːn"
+   },
+   {
+    "id": "w05-06",
+    "en": "thirty",
+    "ipa": "ˈθɜːrti"
+   }
+  ]
+ }
 }

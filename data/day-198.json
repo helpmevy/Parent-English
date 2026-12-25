@@ -1,0 +1,579 @@
+{
+ "day": 198,
+ "month": 7,
+ "type": "review",
+ "level": "A2+",
+ "title": "Ôn tuần 3: Công nghệ quanh ta",
+ "hero": "🔨",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: dụng cụ sửa chữa.",
+ "vocab": [
+  {
+   "id": "e198-v01",
+   "en": "hammer",
+   "vi": "cái búa",
+   "emoji": "🔨",
+   "ipa": "ˈhæmər"
+  },
+  {
+   "id": "e198-v02",
+   "en": "screwdriver",
+   "vi": "tua vít",
+   "emoji": "🪛",
+   "ipa": "ˈskruːdraɪvər"
+  },
+  {
+   "id": "e198-v03",
+   "en": "wrench",
+   "vi": "cờ lê",
+   "emoji": "🔧",
+   "ipa": "rɛntʃ"
+  },
+  {
+   "id": "e198-v04",
+   "en": "saw",
+   "vi": "cái cưa",
+   "emoji": "🪚",
+   "ipa": "sɔː"
+  },
+  {
+   "id": "e198-v05",
+   "en": "ladder",
+   "vi": "cái thang",
+   "emoji": "🪜",
+   "ipa": "ˈlædər"
+  },
+  {
+   "id": "e198-v06",
+   "en": "rope",
+   "vi": "dây thừng",
+   "emoji": "🪢",
+   "ipa": "roʊp"
+  },
+  {
+   "id": "e198-v07",
+   "en": "needle",
+   "vi": "cái kim",
+   "emoji": "🪡",
+   "ipa": "ˈniːdəl"
+  },
+  {
+   "id": "e198-v08",
+   "en": "thread",
+   "vi": "sợi chỉ",
+   "emoji": "🧵",
+   "ipa": "θrɛd"
+  },
+  {
+   "id": "e198-v09",
+   "en": "paintbrush",
+   "vi": "chổi sơn, cọ vẽ",
+   "emoji": "🖌️",
+   "ipa": "ˈpeɪntbrʌʃ"
+  },
+  {
+   "id": "e198-v10",
+   "en": "toolbox",
+   "vi": "hộp đồ nghề",
+   "emoji": "🧰",
+   "ipa": "ˈtuːlbɑːks"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e195-p04",
+   "en": "Most of it is exported.",
+   "vi": "Phần lớn được xuất khẩu.",
+   "reply_en": "Where to?"
+  },
+  {
+   "id": "e196-p01",
+   "en": "Don't click on that link.",
+   "vi": "Đừng bấm vào đường link đó.",
+   "reply_en": "But it says I've won!"
+  },
+  {
+   "id": "e193-p02",
+   "en": "Swipe up to close it.",
+   "vi": "Vuốt lên để đóng lại.",
+   "reply_en": "Oh, it's gone!"
+  },
+  {
+   "id": "e197-p02",
+   "en": "Can I pay cash on delivery?",
+   "vi": "Tôi trả tiền khi nhận hàng được không?",
+   "reply_en": "Of course."
+  },
+  {
+   "id": "e194-p02",
+   "en": "Then select the language.",
+   "vi": "Sau đó chọn ngôn ngữ.",
+   "reply_en": "English, please."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Câu hướng dẫn • Thứ tự các bước • am, is, are + phân từ • Cảnh báo và khuyên • as + phân từ",
+  "examples": [
+   "All you have to do is tap here.",
+   "Once you've washed it, cut it.",
+   "English is spoken here.",
+   "If you're not sure, ask.",
+   "as promised"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e198-v02",
+   "say": "screwdriver",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🔧",
+    "🔨",
+    "🪛",
+    "🖌️"
+   ],
+   "answer": "🪛",
+   "show": "screwdriver: tua vít"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e198-v05",
+   "say": "ladder",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🪡",
+    "🧰",
+    "🪜",
+    "🖌️"
+   ],
+   "answer": "🪜",
+   "show": "ladder: cái thang"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e198-v07",
+   "say": "needle",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🪛",
+    "🧰",
+    "🔨",
+    "🪡"
+   ],
+   "answer": "🪡",
+   "show": "needle: cái kim"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chổi sơn, cọ vẽ",
+   "options": [
+    "paintbrush",
+    "ladder",
+    "toolbox"
+   ],
+   "answer": "paintbrush"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "wrench",
+     "cờ lê"
+    ],
+    [
+     "needle",
+     "cái kim"
+    ],
+    [
+     "ladder",
+     "cái thang"
+    ],
+    [
+     "saw",
+     "cái cưa"
+    ],
+    [
+     "thread",
+     "sợi chỉ"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e195-v05",
+   "say": "ground",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "được xay",
+    "giỏ hàng",
+    "thứ nhất là"
+   ],
+   "answer": "được xay",
+   "show": "ground: được xay"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e193-v07",
+   "say": "storage",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bộ nhớ máy",
+    "trò lừa đảo",
+    "bước làm"
+   ],
+   "answer": "bộ nhớ máy",
+   "show": "storage: bộ nhớ máy"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e195-v04",
+   "say": "roasted",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "roasted",
+    "firstly",
+    "ground"
+   ],
+   "answer": "roasted",
+   "show": "roasted: được rang"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "step",
+     "bước làm"
+    ],
+    [
+     "trick",
+     "đánh lừa"
+    ],
+    [
+     "storage",
+     "bộ nhớ máy"
+    ],
+    [
+     "roasted",
+     "được rang"
+    ],
+    [
+     "urgent message",
+     "tin nhắn giục gấp"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bước làm",
+   "options": [
+    "roasted",
+    "urgent message",
+    "step"
+   ],
+   "answer": "step"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đánh lừa",
+   "options": [
+    "shopping cart",
+    "trick",
+    "firstly"
+   ],
+   "answer": "trick"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You can ___ your package online.",
+   "options": [
+    "trick",
+    "track",
+    "trail"
+   ],
+   "answer": "track",
+   "show": "You can track your package online."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ the icon twice to open it.",
+   "options": [
+    "Tap",
+    "Taps",
+    "Tapping"
+   ],
+   "answer": "Tap",
+   "show": "Tap the icon twice to open it."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Firstly, ___ the water.",
+   "options": [
+    "boils",
+    "boiling",
+    "boil"
+   ],
+   "answer": "boil",
+   "show": "Firstly, boil the water."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Never ___ your password to anyone.",
+   "options": [
+    "to give",
+    "giving",
+    "give"
+   ],
+   "answer": "give",
+   "show": "Never give your password to anyone."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The coffee is ___ before it is sold.",
+   "options": [
+    "roast",
+    "roasting",
+    "roasted"
+   ],
+   "answer": "roasted",
+   "show": "The coffee is roasted before it is sold."
+  },
+  {
+   "type": "arrange",
+   "vi": "Vuốt lên để đóng lại.",
+   "words": [
+    "swipe",
+    "to",
+    "it",
+    "close",
+    "up"
+   ],
+   "answer": "swipe up to close it",
+   "show": "Swipe up to close it."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi trả tiền khi nhận hàng được không?",
+   "words": [
+    "Can",
+    "I",
+    "pay",
+    "delivery",
+    "on",
+    "cash"
+   ],
+   "answer": "Can I pay cash on delivery",
+   "show": "Can I pay cash on delivery?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Phần lớn được xuất khẩu.",
+   "words": [
+    "it",
+    "most",
+    "exported",
+    "of",
+    "is"
+   ],
+   "answer": "most of it is exported",
+   "show": "Most of it is exported."
+  },
+  {
+   "type": "type",
+   "audio_id": "e197-p02",
+   "say": "Can I pay cash on delivery?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Can I pay cash on delivery?"
+  }
+ ],
+ "review_from": [
+  193,
+  194,
+  195,
+  196,
+  197
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e193-d01",
+     "who": "A",
+     "en": "I want to see the baby. Which button do I press?",
+     "vi": ""
+    },
+    {
+     "id": "e193-d02",
+     "who": "B",
+     "en": "First tap the blue icon with the camera.",
+     "vi": ""
+    },
+    {
+     "id": "e193-d03",
+     "who": "A",
+     "en": "There are two blue ones.",
+     "vi": ""
+    },
+    {
+     "id": "e193-d04",
+     "who": "B",
+     "en": "The one on the left. Good. Now tap your daughter's name.",
+     "vi": ""
+    },
+    {
+     "id": "e193-d05",
+     "who": "A",
+     "en": "It says \"calling\". What do I do?",
+     "vi": ""
+    },
+    {
+     "id": "e193-d06",
+     "who": "B",
+     "en": "Just wait. Hold the phone in front of your face.",
+     "vi": ""
+    },
+    {
+     "id": "e193-d07",
+     "who": "A",
+     "en": "I can see an ear!",
+     "vi": ""
+    },
+    {
+     "id": "e193-d08",
+     "who": "B",
+     "en": "That's your grandson. He's holding the phone too close.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the grandmother want to do?",
+     "options": [
+      "Take a photo",
+      "Make a video call",
+      "Send money"
+     ],
+     "answer": "Make a video call"
+    },
+    {
+     "q": "What does she see first?",
+     "options": [
+      "A cake",
+      "An ear",
+      "Her daughter's face"
+     ],
+     "answer": "An ear"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r198",
+   "text": "Grandpa Loi, who is eighty-one, refused to have a smartphone for years. \"A telephone is for talking,\" he said. Then his eyes got weak and he could no longer read the newspaper. His granddaughter gave him her old phone and showed him just one thing: how to make it read aloud. \"Press and hold here,\" she said. He practiced for a week. Now he listens to the news every morning, sends voice messages to his old army friends and checks the price of rice. Last month he got a message: \"Congratulations! You have won a motorbike. Send your code now.\" Grandpa Loi listened to it twice. Then he sent back a voice message twelve minutes long about his first motorbike, in 1975, and all its repairs. The stranger blocked him.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did Grandpa Loi start using a smartphone?",
+     "options": [
+      "His eyes became weak",
+      "His radio broke",
+      "He wanted to play games"
+     ],
+     "answer": "His eyes became weak"
+    },
+    {
+     "q": "What prize did the message promise?",
+     "options": [
+      "A motorbike",
+      "Some money",
+      "A new phone"
+     ],
+     "answer": "A motorbike"
+    },
+    {
+     "q": "What did he send back?",
+     "options": [
+      "His code",
+      "A photo",
+      "A very long voice message"
+     ],
+     "answer": "A very long voice message"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Món này còn hàng không?",
+    "answers": [
+     "Is this still in stock?",
+     "Is this item still available?",
+     "Is this in stock?"
+    ]
+   },
+   {
+    "vi": "Đừng quên lấy biên lai.",
+    "answers": [
+     "Do not forget to take your receipt.",
+     "Remember to take your receipt."
+    ]
+   },
+   {
+    "vi": "Cà phê được trồng ở Tây Nguyên.",
+    "answers": [
+     "Coffee is grown in the Central Highlands.",
+     "Coffee is grown in the highlands."
+    ]
+   },
+   {
+    "vi": "Điện thoại của tôi đầy bộ nhớ rồi.",
+    "answers": [
+     "My phone storage is full.",
+     "The storage on my phone is full.",
+     "My phone is out of storage."
+    ]
+   },
+   {
+    "audio_id": "e193-d03",
+    "answers": [
+     "There are two blue ones."
+    ]
+   },
+   {
+    "audio_id": "e193-d02",
+    "answers": [
+     "First tap the blue icon with the camera."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Điện thoại và ứng dụng, Hướng dẫn từng bước, Bị động hiện tại: is made, An toàn trên mạng, Mua hàng trên mạng",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Dụng cụ sửa chữa",
+ "pron": {
+  "title": "Âm yếu của of, to, for, and",
+  "explain": "of /əv/, to /tə/, for /fər/, and /ən/ đọc rất nhẹ và dính vào từ bên cạnh. Nghe quen thì mới theo kịp người bản ngữ.",
+  "words": [
+   {
+    "id": "w33-01",
+    "en": "a cup of tea",
+    "ipa": "ə kʌp ʌv tiː"
+   },
+   {
+    "id": "w33-02",
+    "en": "go to bed",
+    "ipa": "ɡoʊ tuː bɛd"
+   },
+   {
+    "id": "w33-03",
+    "en": "for a while",
+    "ipa": "fɔːr ə waɪl"
+   },
+   {
+    "id": "w33-04",
+    "en": "bread and butter",
+    "ipa": "brɛd ænd ˈbʌtər"
+   }
+  ]
+ }
+}

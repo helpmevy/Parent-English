@@ -1,298 +1,589 @@
 {
-  "day": 78,
-  "month": 3,
-  "type": "review",
-  "level": "A2",
-  "title": "Ôn tập ngày 73-77",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d073-v01",
-      "en": "on Saturday",
-      "vi": "vào thứ Bảy",
-      "pron_vi": "ôn xát-tơ-đây",
-      "emoji": "📅"
-    },
-    {
-      "id": "d073-v02",
-      "en": "in the morning",
-      "vi": "vào buổi sáng",
-      "pron_vi": "in đờ mó-ninh",
-      "emoji": "🌅"
-    },
-    {
-      "id": "d074-v01",
-      "en": "trip",
-      "vi": "chuyến đi",
-      "pron_vi": "trip",
-      "emoji": "🧳"
-    },
-    {
-      "id": "d074-v02",
-      "en": "holiday",
-      "vi": "kỳ nghỉ",
-      "pron_vi": "hó-lơ-đây",
-      "emoji": "🏖️"
-    },
-    {
-      "id": "d075-v01",
-      "en": "childhood",
-      "vi": "thời thơ ấu",
-      "pron_vi": "chai-lđ-hút",
-      "emoji": "🧒"
-    },
-    {
-      "id": "d075-v02",
-      "en": "used to",
-      "vi": "đã từng (thói quen cũ)",
-      "pron_vi": "iu-xt tu",
-      "emoji": "⏮️"
-    },
-    {
-      "id": "d076-v01",
-      "en": "get lost",
-      "vi": "bị lạc",
-      "pron_vi": "get lóst",
-      "emoji": "🧭"
-    },
-    {
-      "id": "d076-v02",
-      "en": "lose",
-      "vi": "làm mất",
-      "pron_vi": "luz",
-      "emoji": "😟"
-    },
-    {
-      "id": "d077-v01",
-      "en": "first",
-      "vi": "đầu tiên",
-      "pron_vi": "phớt",
-      "emoji": "1️⃣"
-    },
-    {
-      "id": "d077-v02",
-      "en": "then",
-      "vi": "sau đó",
-      "pron_vi": "đen",
-      "emoji": "2️⃣"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d073-p01",
-      "en": "How was your weekend?",
-      "vi": "Cuối tuần của bạn thế nào?",
-      "reply_en": "It was great."
-    },
-    {
-      "id": "d074-p01",
-      "en": "Where did you go on holiday?",
-      "vi": "Kỳ nghỉ bạn đã đi đâu?",
-      "reply_en": "I went to Da Nang."
-    },
-    {
-      "id": "d075-p01",
-      "en": "I used to live in a village.",
-      "vi": "Hồi nhỏ tôi sống ở làng quê.",
-      "reply_en": "Did you like it?"
-    },
-    {
-      "id": "d076-p01",
-      "en": "I got lost yesterday.",
-      "vi": "Hôm qua tôi bị lạc đường.",
-      "reply_en": "What happened?"
-    },
-    {
-      "id": "d077-p01",
-      "en": "First, I woke up late.",
-      "vi": "Đầu tiên, tôi dậy trễ.",
-      "reply_en": "Oh no."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 78,
+ "month": 3,
+ "type": "review",
+ "level": "A1+",
+ "title": "Ôn tuần 3: Kể chuyện và so sánh",
+ "hero": "😢",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: tâm trạng và tính nết.",
+ "vocab": [
+  {
+   "id": "e078-v01",
+   "en": "sad",
+   "vi": "buồn",
+   "emoji": "😢",
+   "ipa": "sæd"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d077-v01",
-      "options": [
-        "in the morning",
-        "first",
-        "on Saturday"
-      ],
-      "answer": "first"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d073-v01",
-      "options": [
-        "in the morning",
-        "on Saturday",
-        "childhood"
-      ],
-      "answer": "on Saturday"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d074-v02",
-      "options": [
-        "trip",
-        "holiday",
-        "used to"
-      ],
-      "answer": "holiday"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d076-v01",
-      "options": [
-        "get lost",
-        "holiday",
-        "childhood"
-      ],
-      "answer": "get lost"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "in the morning",
-          "vào buổi sáng"
-        ],
-        [
-          "get lost",
-          "bị lạc"
-        ],
-        [
-          "then",
-          "sau đó"
-        ],
-        [
-          "lose",
-          "làm mất"
-        ],
-        [
-          "used to",
-          "đã từng (thói quen cũ)"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "vào thứ Bảy",
-      "options": [
-        "lose",
-        "get lost",
-        "on Saturday"
-      ],
-      "answer": "on Saturday"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "sau đó",
-      "options": [
-        "first",
-        "then",
-        "on Saturday"
-      ],
-      "answer": "then"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cuối tuần của bạn thế nào?",
-      "words": [
-        "was",
-        "How",
-        "weekend?",
-        "your"
-      ],
-      "answer": "How was your weekend?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Kỳ nghỉ bạn đã đi đâu?",
-      "words": [
-        "holiday?",
-        "you",
-        "go",
-        "did",
-        "Where",
-        "on"
-      ],
-      "answer": "Where did you go on holiday?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Hồi nhỏ tôi sống ở làng quê.",
-      "words": [
-        "to",
-        "village.",
-        "in",
-        "used",
-        "I",
-        "live",
-        "a"
-      ],
-      "answer": "I used to live in a village."
-    },
-    {
-      "type": "arrange",
-      "vi": "Hôm qua tôi bị lạc đường.",
-      "words": [
-        "lost",
-        "yesterday.",
-        "got",
-        "I"
-      ],
-      "answer": "I got lost yesterday."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đầu tiên, tôi dậy trễ.",
-      "words": [
-        "late.",
-        "up",
-        "I",
-        "First,",
-        "woke"
-      ],
-      "answer": "First, I woke up late."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How ____ your weekend?",
-      "options": [
-        "was",
-        "first",
-        "holiday"
-      ],
-      "answer": "was"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Where ____ you go on holiday?",
-      "options": [
-        "did",
-        "childhood",
-        "trip"
-      ],
-      "answer": "did"
-    }
-  ],
-  "review_from": [
-    73,
-    74,
-    75,
-    76,
-    77
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Cuối tuần vừa rồi; Kỳ nghỉ, chuyến đi; Thời thơ ấu (used to); Kể sự cố; Thứ tự sự kiện",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 78/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Cuối tuần vừa rồi; Kỳ nghỉ, chuyến đi; Thời thơ ấu (used to); Kể sự cố; Thứ tự sự kiện. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How was your weekend?; Where did you go on holiday?; I used to live in a village.; I got lost yesterday.; First, I woke up late.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Cuối tuần vừa rồi, Kỳ nghỉ, chuyến đi, Thời thơ ấu (used to), Kể sự cố, Thứ tự sự kiện\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e078-v02",
+   "en": "angry",
+   "vi": "tức giận",
+   "emoji": "😠",
+   "ipa": "ˈæŋɡri"
+  },
+  {
+   "id": "e078-v03",
+   "en": "scared",
+   "vi": "sợ hãi",
+   "emoji": "😨",
+   "ipa": "skɛrd"
+  },
+  {
+   "id": "e078-v04",
+   "en": "worried",
+   "vi": "lo lắng",
+   "emoji": "😟",
+   "ipa": "ˈwʌrid"
+  },
+  {
+   "id": "e078-v05",
+   "en": "bored",
+   "vi": "buồn chán",
+   "emoji": "🥱",
+   "ipa": "bɔːrd"
+  },
+  {
+   "id": "e078-v06",
+   "en": "funny",
+   "vi": "hài hước, buồn cười",
+   "emoji": "😄",
+   "ipa": "ˈfʌni"
+  },
+  {
+   "id": "e078-v07",
+   "en": "lazy",
+   "vi": "lười biếng",
+   "emoji": "🦥",
+   "ipa": "ˈleɪzi"
+  },
+  {
+   "id": "e078-v08",
+   "en": "smart",
+   "vi": "thông minh",
+   "emoji": "🧠",
+   "ipa": "smɑːrt"
+  },
+  {
+   "id": "e078-v09",
+   "en": "brave",
+   "vi": "dũng cảm",
+   "emoji": "🦸",
+   "ipa": "breɪv"
+  },
+  {
+   "id": "e078-v10",
+   "en": "careful",
+   "vi": "cẩn thận",
+   "emoji": "🧐",
+   "ipa": "ˈkɛrfəl"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e075-p03",
+   "en": "This one is more expensive than that one.",
+   "vi": "Cái này đắt hơn cái kia.",
+   "reply_en": "Then I'll take that one."
+  },
+  {
+   "id": "e073-p04",
+   "en": "In the end, we didn't want to leave.",
+   "vi": "Cuối cùng thì chẳng ai muốn về.",
+   "reply_en": "I want to go, too!"
+  },
+  {
+   "id": "e074-p01",
+   "en": "When I was a child, I was very shy.",
+   "vi": "Hồi nhỏ tôi rất nhút nhát.",
+   "reply_en": "Really? Not now!"
+  },
+  {
+   "id": "e075-p04",
+   "en": "My English is better than last month.",
+   "vi": "Tiếng Anh của tôi khá hơn tháng trước.",
+   "reply_en": "Well done!"
+  },
+  {
+   "id": "e076-p04",
+   "en": "It was the worst day of my life.",
+   "vi": "Đó là ngày tệ nhất đời tôi.",
+   "reply_en": "What happened?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Khung kể chuyện • When I was... và could • -er than và more ... than • the -est và the most • too, enough, a bit",
+  "examples": [
+   "First we flew.",
+   "I could swim when I was six.",
+   "taller than me",
+   "the smallest room",
+   "too expensive"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e078-v04",
+   "say": "worried",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🦥",
+    "🥱",
+    "😠",
+    "😟"
+   ],
+   "answer": "😟",
+   "show": "worried: lo lắng"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e078-v07",
+   "say": "lazy",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🦥",
+    "😠",
+    "😟",
+    "🧐"
+   ],
+   "answer": "🦥",
+   "show": "lazy: lười biếng"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e078-v05",
+   "say": "bored",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🥱",
+    "😄",
+    "🦸",
+    "😠"
+   ],
+   "answer": "🥱",
+   "show": "bored: buồn chán"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tức giận",
+   "options": [
+    "funny",
+    "sad",
+    "angry"
+   ],
+   "answer": "angry"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "funny",
+     "hài hước, buồn cười"
+    ],
+    [
+     "angry",
+     "tức giận"
+    ],
+    [
+     "lazy",
+     "lười biếng"
+    ],
+    [
+     "scared",
+     "sợ hãi"
+    ],
+    [
+     "smart",
+     "thông minh"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e075-v09",
+   "say": "better",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nghịch ngợm",
+    "chiều hôm đó",
+    "tốt hơn"
+   ],
+   "answer": "tốt hơn",
+   "show": "better: tốt hơn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e074-v05",
+   "say": "hide-and-seek",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đẹp hơn",
+    "trốn tìm",
+    "đi bộ đến trường"
+   ],
+   "answer": "trốn tìm",
+   "show": "hide-and-seek: trốn tìm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e073-v05",
+   "say": "seafood",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "seafood",
+    "later that day",
+    "sunset"
+   ],
+   "answer": "seafood",
+   "show": "seafood: hải sản"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "faster",
+     "nhanh hơn"
+    ],
+    [
+     "walk to school",
+     "đi bộ đến trường"
+    ],
+    [
+     "later that day",
+     "chiều hôm đó"
+    ],
+    [
+     "the best",
+     "tốt nhất"
+    ],
+    [
+     "memory",
+     "kỷ niệm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tốt nhất",
+   "options": [
+    "later that day",
+    "sunset",
+    "the best"
+   ],
+   "answer": "the best"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đi bộ đến trường",
+   "options": [
+    "better",
+    "walk to school",
+    "the best"
+   ],
+   "answer": "walk to school"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I wanted ___ a teacher.",
+   "options": [
+    "to be",
+    "be",
+    "being"
+   ],
+   "answer": "to be",
+   "show": "I wanted to be a teacher."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "When I ___ a child, I lived in Vinh.",
+   "options": [
+    "was",
+    "did",
+    "am"
+   ],
+   "answer": "was",
+   "show": "When I was a child, I lived in Vinh."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My house is ___ than yours.",
+   "options": [
+    "smaller",
+    "small",
+    "more small"
+   ],
+   "answer": "smaller",
+   "show": "My house is smaller than yours."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's ___ expensive. I can't buy it.",
+   "options": [
+    "enough",
+    "much",
+    "too"
+   ],
+   "answer": "too",
+   "show": "It's too expensive. I can't buy it."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ the end, we were very tired.",
+   "options": [
+    "On",
+    "At",
+    "In"
+   ],
+   "answer": "In",
+   "show": "In the end, we were very tired."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cuối cùng thì chẳng ai muốn về.",
+   "words": [
+    "to",
+    "end",
+    "we",
+    "the",
+    "In",
+    "want",
+    "leave",
+    "didn't"
+   ],
+   "answer": "In the end we didn't want to leave",
+   "show": "In the end, we didn't want to leave."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đó là ngày tệ nhất đời tôi.",
+   "words": [
+    "it",
+    "my",
+    "day",
+    "the",
+    "of",
+    "worst",
+    "life",
+    "was"
+   ],
+   "answer": "it was the worst day of my life",
+   "show": "It was the worst day of my life."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tiếng Anh của tôi khá hơn tháng trước.",
+   "words": [
+    "month",
+    "last",
+    "than",
+    "my",
+    "better",
+    "English",
+    "is"
+   ],
+   "answer": "my English is better than last month",
+   "show": "My English is better than last month.",
+   "also": [
+    "last month my english is better than"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e075-p04",
+   "say": "My English is better than last month.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "My English is better than last month."
+  }
+ ],
+ "review_from": [
+  73,
+  74,
+  75,
+  76,
+  77
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e077-d01",
+     "who": "A",
+     "en": "How much is this silk scarf?",
+     "vi": "Khăn lụa này bao nhiêu?"
+    },
+    {
+     "id": "e077-d02",
+     "who": "B",
+     "en": "Fifteen dollars. It's handmade.",
+     "vi": "Mười lăm đô. Hàng làm tay đấy."
+    },
+    {
+     "id": "e077-d03",
+     "who": "A",
+     "en": "Hmm. That one is cheaper.",
+     "vi": "Ừm. Cái kia rẻ hơn."
+    },
+    {
+     "id": "e077-d04",
+     "who": "B",
+     "en": "Yes, but this one is softer and better.",
+     "vi": "Vâng, nhưng cái này mềm hơn, tốt hơn."
+    },
+    {
+     "id": "e077-d05",
+     "who": "A",
+     "en": "Can you give me a better price for two?",
+     "vi": "Lấy hai cái bớt được không?"
+    },
+    {
+     "id": "e077-d06",
+     "who": "B",
+     "en": "Okay, twenty-five for both. Deal?",
+     "vi": "Được, hai lăm đô cả hai. Chốt nhé?"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Khăn lụa giá ban đầu bao nhiêu?",
+     "options": [
+      "25 đô",
+      "15 đô",
+      "10 đô"
+     ],
+     "answer": "15 đô"
+    },
+    {
+     "q": "Giá cuối cho hai cái là bao nhiêu?",
+     "options": [
+      "30 đô",
+      "20 đô",
+      "25 đô"
+     ],
+     "answer": "25 đô"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r078",
+   "text": "When I was young, my family had a small noodle shop. It was the oldest shop on the street, but not the biggest. Across the street, a new shop opened. It was bigger, brighter and cheaper than ours. My father was worried. \"Their shop is better,\" he said. My mother didn't agree. \"Their noodles are cheaper, but ours are the most delicious.\" She worked harder than before. She woke up at four and made fresh soup. One year later, the new shop closed. Our little shop is still there today.",
+   "vi": "Hồi tôi còn nhỏ, nhà có quán phở nhỏ. Đó là quán lâu đời nhất phố nhưng không to nhất. Bên kia đường mở quán mới, to hơn, sáng hơn, rẻ hơn. Bố lo: \"Quán họ hơn mình.\" Mẹ không đồng ý: \"Phở họ rẻ hơn, nhưng phở mình ngon nhất.\" Mẹ làm chăm hơn, 4 giờ đã dậy nấu nước dùng. Một năm sau, quán mới đóng cửa. Quán nhỏ nhà tôi nay vẫn còn.",
+   "questions": [
+    {
+     "q": "Quán của gia đình thế nào?",
+     "options": [
+      "lâu đời nhất phố",
+      "mới nhất phố",
+      "to nhất phố"
+     ],
+     "answer": "lâu đời nhất phố"
+    },
+    {
+     "q": "Quán mới hơn ở điểm nào?",
+     "options": [
+      "lâu đời hơn",
+      "ngon hơn",
+      "to hơn và rẻ hơn"
+     ],
+     "answer": "to hơn và rẻ hơn"
+    },
+    {
+     "q": "Cuối cùng chuyện gì xảy ra?",
+     "options": [
+      "quán mới đóng cửa",
+      "quán cũ đóng cửa",
+      "hai quán gộp lại"
+     ],
+     "answer": "quán mới đóng cửa"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn bớt giá được không?",
+    "answers": [
+     "Can you give me a better price?",
+     "Can you make it cheaper?",
+     "Can you lower the price?",
+     "Can you give me a discount?"
+    ]
+   },
+   {
+    "vi": "Bố tôi cao nhất nhà.",
+    "answers": [
+     "My father is the tallest in my family.",
+     "My dad is the tallest in my family."
+    ]
+   },
+   {
+    "vi": "Hồi nhỏ bạn muốn làm nghề gì?",
+    "answers": [
+     "What did you want to be when you were a child?",
+     "What did you want to be as a child?",
+     "What did you want to be when you were little?",
+     "What did you want to be?"
+    ]
+   },
+   {
+    "vi": "Anh ấy cao hơn tôi.",
+    "answers": [
+     "He is taller than me.",
+     "He is taller than I am."
+    ]
+   },
+   {
+    "audio_id": "e077-d03",
+    "answers": [
+     "Hmm. That one is cheaper."
+    ]
+   },
+   {
+    "audio_id": "e077-d01",
+    "answers": [
+     "How much is this silk scarf?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Kể một chuyến đi, Tuổi thơ của tôi, So sánh hơn, So sánh nhất, Chọn đồ và trả giá",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Tâm trạng và tính nết",
+ "pron": {
+  "title": "Âm /ʊ/ và /uː/",
+  "explain": "look, good đọc ngắn, môi hơi tròn; food, two đọc dài, môi tròn và đưa ra trước.",
+  "words": [
+   {
+    "id": "w13-01",
+    "en": "look",
+    "ipa": "lʊk"
+   },
+   {
+    "id": "w13-02",
+    "en": "good",
+    "ipa": "ɡʊd"
+   },
+   {
+    "id": "w13-03",
+    "en": "book",
+    "ipa": "bʊk"
+   },
+   {
+    "id": "w13-04",
+    "en": "food",
+    "ipa": "fuːd"
+   },
+   {
+    "id": "w13-05",
+    "en": "two",
+    "ipa": "tuː"
+   },
+   {
+    "id": "w13-06",
+    "en": "school",
+    "ipa": "skuːl"
+   }
+  ]
+ }
 }

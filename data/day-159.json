@@ -1,248 +1,467 @@
 {
-  "day": 159,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Khi quên từ",
-  "hero": "🧩",
-  "goal": "Cuối ngày bạn có thể: diễn đạt khi quên từ bằng cách nói vòng.",
-  "vocab": [
-    {
-      "id": "d159-v01",
-      "en": "how do you say",
-      "vi": "nói... thế nào",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d159-v02",
-      "en": "what's the word for",
-      "vi": "từ chỉ... là gì",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d159-v03",
-      "en": "it's a kind of",
-      "vi": "nó là một loại",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d159-v04",
-      "en": "it's something you use",
-      "vi": "nó là thứ bạn dùng",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d159-v05",
-      "en": "I mean",
-      "vi": "ý tôi là",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d159-v06",
-      "en": "you know",
-      "vi": "bạn biết đấy",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d159-v07",
-      "en": "how can I put it",
-      "vi": "nên nói sao nhỉ",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d159-v08",
-      "en": "something like",
-      "vi": "giống như",
-      "emoji": "🧩"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d159-p01",
-      "en": "How do you say this in English?",
-      "vi": "Cái này nói tiếng Anh thế nào?",
-      "reply_en": "You say umbrella."
-    },
-    {
-      "id": "d159-p02",
-      "en": "What's the word for a person who fixes cars?",
-      "vi": "Từ chỉ người sửa ô tô là gì?",
-      "reply_en": "A mechanic."
-    },
-    {
-      "id": "d159-p03",
-      "en": "It's something you use to cut vegetables.",
-      "vi": "Đó là thứ bạn dùng để thái rau.",
-      "reply_en": "A knife?"
-    },
-    {
-      "id": "d159-p04",
-      "en": "It's a kind of fruit, it's yellow and long.",
-      "vi": "Đó là một loại trái cây, màu vàng và dài.",
-      "reply_en": "A banana!"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Nói vòng khi quên từ",
-    "explain_vi": "Mô tả bằng: it's a kind of..., it's something you use to..., it's a place where... Cách này giúp bạn không bao giờ bị kẹt, và người nghe sẽ nói từ đúng cho bạn.",
-    "examples": [
-      "It's a place where you buy medicine."
-    ]
+ "day": 159,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Mạng và điện thoại trục trặc",
+ "hero": "📶",
+ "goal": "Tả sự cố công nghệ và làm theo hướng dẫn.",
+ "vocab": [
+  {
+   "id": "e159-v01",
+   "en": "router",
+   "vi": "cục phát Wi-Fi",
+   "emoji": "📡",
+   "ipa": "ˈraʊtər"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d159-v03",
-      "options": [
-        "I mean",
-        "how can I put it",
-        "it's a kind of"
-      ],
-      "answer": "it's a kind of"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d159-v08",
-      "options": [
-        "you know",
-        "how can I put it",
-        "something like"
-      ],
-      "answer": "something like"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d159-v02",
-      "options": [
-        "it's something you use",
-        "what's the word for",
-        "something like"
-      ],
-      "answer": "what's the word for"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d159-v01",
-      "options": [
-        "something like",
-        "how do you say",
-        "it's a kind of"
-      ],
-      "answer": "how do you say"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "it's a kind of",
-          "nó là một loại"
-        ],
-        [
-          "what's the word for",
-          "từ chỉ... là gì"
-        ],
-        [
-          "it's something you use",
-          "nó là thứ bạn dùng"
-        ],
-        [
-          "how can I put it",
-          "nên nói sao nhỉ"
-        ],
-        [
-          "how do you say",
-          "nói... thế nào"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nó là thứ bạn dùng",
-      "options": [
-        "something like",
-        "it's a kind of",
-        "it's something you use"
-      ],
-      "answer": "it's something you use"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nói... thế nào",
-      "options": [
-        "I mean",
-        "it's something you use",
-        "how do you say"
-      ],
-      "answer": "how do you say"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cái này nói tiếng Anh thế nào?",
-      "words": [
-        "say",
-        "How",
-        "this",
-        "you",
-        "do",
-        "English?",
-        "in"
-      ],
-      "answer": "How do you say this in English?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Từ chỉ người sửa ô tô là gì?",
-      "words": [
-        "a",
-        "fixes",
-        "for",
-        "the",
-        "What's",
-        "cars?",
-        "person",
-        "who",
-        "word"
-      ],
-      "answer": "What's the word for a person who fixes cars?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đó là thứ bạn dùng để thái rau.",
-      "words": [
-        "you",
-        "It's",
-        "to",
-        "cut",
-        "use",
-        "vegetables.",
-        "something"
-      ],
-      "answer": "It's something you use to cut vegetables."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đó là một loại trái cây, màu vàng và dài.",
-      "words": [
-        "long.",
-        "fruit,",
-        "a",
-        "of",
-        "and",
-        "it's",
-        "It's",
-        "yellow",
-        "kind"
-      ],
-      "answer": "It's a kind of fruit, it's yellow and long."
-    }
-  ],
-  "review_from": [
-    157,
-    158
-  ],
-  "speaking": {
-    "scenario_vi": "Diễn đạt khi quên từ bằng cách nói vòng",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 159/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Diễn đạt khi quên từ bằng cách nói vòng\nTÌNH HUỐNG: Diễn đạt khi quên từ bằng cách nói vòng. Bạn đóng vai người bạn hay giúp từ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How do you say this in English?; What's the word for a person who fixes cars?; It's something you use to cut vegetables.; It's a kind of fruit, it's yellow and long.; how do you say; what's the word for; it's a kind of; it's something you use\nCỤM CŨ CẦN GÀI LẠI: Sorry to interrupt, but can I ask a question?; Can I add something?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e159-v02",
+   "en": "restart",
+   "vi": "khởi động lại",
+   "emoji": "🔄",
+   "ipa": "rɪˈstɑːrt"
+  },
+  {
+   "id": "e159-v03",
+   "en": "plug in",
+   "vi": "cắm điện",
+   "emoji": "🔌",
+   "ipa": "plʌɡ ɪn"
+  },
+  {
+   "id": "e159-v04",
+   "en": "unplug",
+   "vi": "rút điện",
+   "emoji": "⏏️",
+   "ipa": "ʌnˈplʌɡ"
+  },
+  {
+   "id": "e159-v05",
+   "en": "signal",
+   "vi": "sóng mạng",
+   "emoji": "📶",
+   "ipa": "ˈsɪɡnəl"
+  },
+  {
+   "id": "e159-v06",
+   "en": "blink",
+   "vi": "nhấp nháy",
+   "emoji": "✨",
+   "ipa": "blɪŋk"
+  },
+  {
+   "id": "e159-v07",
+   "en": "cable",
+   "vi": "dây cáp",
+   "emoji": "🪢",
+   "ipa": "ˈkeɪbəl"
+  },
+  {
+   "id": "e159-v08",
+   "en": "settings",
+   "vi": "phần cài đặt",
+   "emoji": "⚙️",
+   "ipa": "ˈsɛtɪŋz"
+  },
+  {
+   "id": "e159-v09",
+   "en": "freeze",
+   "vi": "bị đơ",
+   "emoji": "🥶",
+   "ipa": "friːz"
+  },
+  {
+   "id": "e159-v10",
+   "en": "update",
+   "vi": "bản cập nhật",
+   "emoji": "⬆️",
+   "ipa": "ˈʌpdeɪt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e159-p01",
+   "en": "The internet has been down since this morning.",
+   "vi": "Mạng mất từ sáng đến giờ.",
+   "reply_en": "Have you restarted the router?"
+  },
+  {
+   "id": "e159-p02",
+   "en": "The red light is blinking.",
+   "vi": "Đèn đỏ đang nhấp nháy.",
+   "reply_en": "Please unplug it for a minute."
+  },
+  {
+   "id": "e159-p03",
+   "en": "My phone keeps freezing.",
+   "vi": "Điện thoại tôi cứ bị đơ.",
+   "reply_en": "Have you installed the latest update?"
+  },
+  {
+   "id": "e159-p04",
+   "en": "Can you send someone tomorrow?",
+   "vi": "Mai cho người đến được không?",
+   "reply_en": "Between eight and twelve."
+  }
+ ],
+ "grammar_tip": {
+  "title": "keep + V-ing",
+  "explain_vi": "keep + V-ing: cứ lặp đi lặp lại: It keeps stopping. Làm theo chỉ dẫn: First..., Then..., Now...",
+  "examples": [
+   "It keeps ringing.",
+   "The screen keeps freezing."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e159-v04",
+   "say": "unplug",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cục phát Wi-Fi",
+    "cắm điện",
+    "rút điện"
+   ],
+   "answer": "rút điện",
+   "show": "unplug: rút điện"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e159-v07",
+   "say": "cable",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bản cập nhật",
+    "dây cáp",
+    "bị đơ"
+   ],
+   "answer": "dây cáp",
+   "show": "cable: dây cáp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e159-v08",
+   "say": "settings",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "blink",
+    "settings",
+    "signal"
+   ],
+   "answer": "settings",
+   "show": "settings: phần cài đặt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e159-v02",
+   "say": "restart",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "signal",
+    "restart",
+    "freeze"
+   ],
+   "answer": "restart",
+   "show": "restart: khởi động lại"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "settings",
+     "phần cài đặt"
+    ],
+    [
+     "unplug",
+     "rút điện"
+    ],
+    [
+     "restart",
+     "khởi động lại"
+    ],
+    [
+     "router",
+     "cục phát Wi-Fi"
+    ],
+    [
+     "freeze",
+     "bị đơ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cắm điện",
+   "options": [
+    "plug in",
+    "router",
+    "cable"
+   ],
+   "answer": "plug in"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sóng mạng",
+   "options": [
+    "signal",
+    "settings",
+    "plug in"
+   ],
+   "answer": "signal"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There's no ___ in my bedroom.",
+   "options": [
+    "signal",
+    "signature",
+    "sign"
+   ],
+   "answer": "signal",
+   "show": "There's no signal in my bedroom."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Have you tried ___ your phone?",
+   "options": [
+    "restarted",
+    "restarting",
+    "restarts"
+   ],
+   "answer": "restarting",
+   "show": "Have you tried restarting your phone?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The app keeps ___.",
+   "options": [
+    "froze",
+    "freezing",
+    "freeze"
+   ],
+   "answer": "freezing",
+   "show": "The app keeps freezing."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please ___ the router and plug it in again.",
+   "options": [
+    "update",
+    "unplug",
+    "print"
+   ],
+   "answer": "unplug",
+   "show": "Please unplug the router and plug it in again."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mạng mất từ sáng đến giờ.",
+   "words": [
+    "the",
+    "has",
+    "down",
+    "morning",
+    "since",
+    "been",
+    "this",
+    "internet"
+   ],
+   "answer": "the internet has been down since this morning",
+   "show": "The internet has been down since this morning.",
+   "also": [
+    "this morning the internet has been down since"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Điện thoại tôi cứ bị đơ.",
+   "words": [
+    "keeps",
+    "my",
+    "freezing",
+    "phone"
+   ],
+   "answer": "my phone keeps freezing",
+   "show": "My phone keeps freezing."
+  },
+  {
+   "type": "type",
+   "audio_id": "e159-p04",
+   "say": "Can you send someone tomorrow?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Can you send someone tomorrow?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e159-d01",
+     "who": "A",
+     "en": "Technical support. What's the problem?",
+     "vi": "Hỗ trợ kỹ thuật. Anh gặp vấn đề gì ạ?"
+    },
+    {
+     "id": "e159-d02",
+     "who": "B",
+     "en": "Our Wi-Fi keeps stopping.",
+     "vi": "Wi-Fi nhà tôi cứ mất liên tục."
+    },
+    {
+     "id": "e159-d03",
+     "who": "A",
+     "en": "What color is the light on the router?",
+     "vi": "Đèn trên cục phát màu gì ạ?"
+    },
+    {
+     "id": "e159-d04",
+     "who": "B",
+     "en": "It's red, and it's blinking.",
+     "vi": "Đỏ, đang nhấp nháy."
+    },
+    {
+     "id": "e159-d05",
+     "who": "A",
+     "en": "Please unplug it, wait one minute, and plug it in again.",
+     "vi": "Anh rút điện, đợi một phút rồi cắm lại."
+    },
+    {
+     "id": "e159-d06",
+     "who": "B",
+     "en": "Done. Now it's green. No, red again.",
+     "vi": "Xong. Xanh rồi. Không, lại đỏ."
+    },
+    {
+     "id": "e159-d07",
+     "who": "A",
+     "en": "Then the cable may be damaged. We'll send someone.",
+     "vi": "Vậy có thể dây hỏng. Chúng tôi sẽ cho người đến."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What color is the light at first?",
+     "options": [
+      "Blue",
+      "Green",
+      "Red"
+     ],
+     "answer": "Red"
+    },
+    {
+     "q": "What does the technician think is damaged?",
+     "options": [
+      "The cable",
+      "The phone",
+      "The computer"
+     ],
+     "answer": "The cable"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r159",
+   "text": "Before you call us, try these steps. Turn your phone off and on again. Check that it has the latest update. Delete apps you don't use. Make sure you have enough free space. If your phone still freezes, bring it to our shop with the charger. Please save your photos first! If you forget your password, don't try more than five times, or your phone will lock itself. Never give your password to anyone on the phone, even if the person says they work for us. We will never ask for it. Monday morning is our busiest time, so please come on a quiet day. And if you are bringing your grandmother's phone, please bring your grandmother, too. We give her free tea!",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What should you do first?",
+     "options": [
+      "Turn it off and on",
+      "Call the police",
+      "Buy a new one"
+     ],
+     "answer": "Turn it off and on"
+    },
+    {
+     "q": "What should you save before visiting the shop?",
+     "options": [
+      "Your photos",
+      "Your charger",
+      "Your money"
+     ],
+     "answer": "Your photos"
+    },
+    {
+     "q": "What will the company never ask for?",
+     "options": [
+      "Your name",
+      "Your password",
+      "Your charger"
+     ],
+     "answer": "Your password"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Mạng nhà tôi mất từ sáng.",
+    "answers": [
+     "My internet has been down since this morning.",
+     "The internet at home has been down since this morning.",
+     "The internet has been down since this morning.",
+     "My internet has not worked since this morning.",
+     "Our internet has been down since this morning."
+    ]
+   },
+   {
+    "vi": "Bạn đã thử khởi động lại chưa?",
+    "answers": [
+     "Have you tried restarting it?",
+     "Did you try restarting it?",
+     "Have you tried to restart it?"
+    ]
+   },
+   {
+    "audio_id": "e159-d04",
+    "answers": [
+     "It's red, and it's blinking."
+    ]
+   },
+   {
+    "audio_id": "e159-d06",
+    "answers": [
+     "Done. Now it's green. No, red again."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Nhắn cho kỹ thuật viên: mạng bị gì, từ khi nào, bạn đã thử gì.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Gọi kỹ thuật vì mạng ở nhà chập chờn",
+  "role": "kỹ thuật viên hỗ trợ từ xa"
+ },
+ "pron": {
+  "title": "want to, have to nói nhanh",
+  "explain": "Nói nhanh, want to thường thành wanna, have to thành hafta, has to thành hasta. Cần nghe ra, không bắt buộc phải nói như vậy.",
+  "words": [
+   {
+    "id": "w27-01",
+    "en": "want to",
+    "ipa": "wɑːnt tuː"
+   },
+   {
+    "id": "w27-02",
+    "en": "have to",
+    "ipa": "hæv tuː"
+   },
+   {
+    "id": "w27-03",
+    "en": "has to",
+    "ipa": "hæz tuː"
+   },
+   {
+    "id": "w27-04",
+    "en": "I want to go",
+    "ipa": "aɪ wɑːnt tuː ɡoʊ"
+   }
+  ]
+ }
 }

@@ -1,0 +1,476 @@
+{
+ "day": 218,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "said hay told",
+ "hero": "🗣️",
+ "goal": "Phân biệt said và told khi kể lại.",
+ "vocab": [
+  {
+   "id": "e218-v01",
+   "en": "lie",
+   "vi": "lời nói dối",
+   "emoji": "🤥",
+   "ipa": "laɪ"
+  },
+  {
+   "id": "e218-v02",
+   "en": "truth",
+   "vi": "sự thật",
+   "emoji": "😇",
+   "ipa": "truːθ"
+  },
+  {
+   "id": "e218-v03",
+   "en": "tell the difference",
+   "vi": "phân biệt được",
+   "emoji": "🔍",
+   "ipa": "tɛl ðə ˈdɪfrəns"
+  },
+  {
+   "id": "e218-v04",
+   "en": "say goodbye",
+   "vi": "nói lời tạm biệt",
+   "emoji": "👋",
+   "ipa": "seɪ ɡʊdˈbaɪ"
+  },
+  {
+   "id": "e218-v05",
+   "en": "swear",
+   "vi": "thề",
+   "emoji": "✋",
+   "ipa": "swɛr"
+  },
+  {
+   "id": "e218-v06",
+   "en": "whisper",
+   "vi": "thì thầm",
+   "emoji": "🤫",
+   "ipa": "ˈwɪspər"
+  },
+  {
+   "id": "e218-v07",
+   "en": "exclaim",
+   "vi": "thốt lên",
+   "emoji": "❗",
+   "ipa": "ɪkˈskleɪm"
+  },
+  {
+   "id": "e218-v08",
+   "en": "propose",
+   "vi": "cầu hôn",
+   "emoji": "💍",
+   "ipa": "prəˈpoʊz"
+  },
+  {
+   "id": "e218-v09",
+   "en": "engaged",
+   "vi": "đã đính hôn",
+   "emoji": "💐",
+   "ipa": "ɪnˈɡeɪdʒd"
+  },
+  {
+   "id": "e218-v10",
+   "en": "rumor has it",
+   "vi": "có tin đồn là",
+   "emoji": "👂",
+   "ipa": "ˈruːmər hæz ɪt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e218-p01",
+   "en": "She told me she was moving.",
+   "vi": "Cô ấy bảo tôi là sắp chuyển nhà.",
+   "reply_en": "Where to?"
+  },
+  {
+   "id": "e218-p02",
+   "en": "He said that he'd be late.",
+   "vi": "Anh ấy nói sẽ đến muộn.",
+   "reply_en": "How late?"
+  },
+  {
+   "id": "e218-p03",
+   "en": "Tell me the truth.",
+   "vi": "Nói thật cho tôi nghe.",
+   "reply_en": "All right."
+  },
+  {
+   "id": "e218-p04",
+   "en": "I told you so!",
+   "vi": "Tôi đã bảo rồi mà!",
+   "reply_en": "Yes, you did."
+  }
+ ],
+ "grammar_tip": {
+  "title": "say không kèm người nghe, tell có",
+  "explain_vi": "told + người nghe: He told me... said + nội dung: He said... Nếu muốn nêu người nghe với say thì thêm to: He said to me. Cụm cố định: tell a lie, tell the truth, say sorry.",
+  "examples": [
+   "She told us the news.",
+   "He said he was sorry."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e218-v09",
+   "say": "engaged",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đã đính hôn",
+    "thốt lên",
+    "phân biệt được"
+   ],
+   "answer": "đã đính hôn",
+   "show": "engaged: đã đính hôn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e218-v03",
+   "say": "tell the difference",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lời nói dối",
+    "nói lời tạm biệt",
+    "phân biệt được"
+   ],
+   "answer": "phân biệt được",
+   "show": "tell the difference: phân biệt được"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e218-v02",
+   "say": "truth",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "truth",
+    "tell the difference",
+    "rumor has it"
+   ],
+   "answer": "truth",
+   "show": "truth: sự thật"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e218-v05",
+   "say": "swear",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "swear",
+    "exclaim",
+    "whisper"
+   ],
+   "answer": "swear",
+   "show": "swear: thề"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "propose",
+     "cầu hôn"
+    ],
+    [
+     "engaged",
+     "đã đính hôn"
+    ],
+    [
+     "exclaim",
+     "thốt lên"
+    ],
+    [
+     "swear",
+     "thề"
+    ],
+    [
+     "say goodbye",
+     "nói lời tạm biệt"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lời nói dối",
+   "options": [
+    "rumor has it",
+    "truth",
+    "lie"
+   ],
+   "answer": "lie"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "có tin đồn là",
+   "options": [
+    "rumor has it",
+    "whisper",
+    "tell the difference"
+   ],
+   "answer": "rumor has it"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Don't ___ lies.",
+   "options": [
+    "tell",
+    "say",
+    "speak"
+   ],
+   "answer": "tell",
+   "show": "Don't tell lies."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He ___ me that he was leaving.",
+   "options": [
+    "said",
+    "told",
+    "spoke"
+   ],
+   "answer": "told",
+   "show": "He told me that he was leaving."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "They ___ goodbye and left.",
+   "options": [
+    "told",
+    "spoke",
+    "said"
+   ],
+   "answer": "said",
+   "show": "They said goodbye and left."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ that she liked the apartment.",
+   "options": [
+    "talked",
+    "said",
+    "told"
+   ],
+   "answer": "said",
+   "show": "She said that she liked the apartment."
+  },
+  {
+   "type": "arrange",
+   "vi": "Anh ấy nói sẽ đến muộn.",
+   "words": [
+    "he",
+    "late",
+    "he'd",
+    "said",
+    "that",
+    "be"
+   ],
+   "answer": "he said that he'd be late",
+   "show": "He said that he'd be late."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy bảo tôi là sắp chuyển nhà.",
+   "words": [
+    "me",
+    "was",
+    "she",
+    "moving",
+    "she",
+    "told"
+   ],
+   "answer": "she told me she was moving",
+   "show": "She told me she was moving."
+  },
+  {
+   "type": "type",
+   "audio_id": "e218-p02",
+   "say": "He said that he'd be late.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "He said that he'd be late."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e218-d01",
+     "who": "A",
+     "en": "Mom, Auntie Lan just called.",
+     "vi": ""
+    },
+    {
+     "id": "e218-d02",
+     "who": "B",
+     "en": "What did she say?",
+     "vi": ""
+    },
+    {
+     "id": "e218-d03",
+     "who": "A",
+     "en": "She told me that she was getting married.",
+     "vi": ""
+    },
+    {
+     "id": "e218-d04",
+     "who": "B",
+     "en": "Married! At fifty-eight?",
+     "vi": ""
+    },
+    {
+     "id": "e218-d05",
+     "who": "A",
+     "en": "She said it was never too late.",
+     "vi": ""
+    },
+    {
+     "id": "e218-d06",
+     "who": "B",
+     "en": "Did she tell you who he is?",
+     "vi": ""
+    },
+    {
+     "id": "e218-d07",
+     "who": "A",
+     "en": "The man who repaired her roof.",
+     "vi": ""
+    },
+    {
+     "id": "e218-d08",
+     "who": "B",
+     "en": "I told her that roof was taking a very long time.",
+     "vi": ""
+    }
+   ],
+   "cast": "MF",
+   "questions": [
+    {
+     "q": "What is Auntie Lan's news?",
+     "options": [
+      "She is moving abroad",
+      "Her roof fell in",
+      "She is getting married"
+     ],
+     "answer": "She is getting married"
+    },
+    {
+     "q": "Who is she going to marry?",
+     "options": [
+      "A doctor",
+      "A neighbor's son",
+      "The man who repaired the roof"
+     ],
+     "answer": "The man who repaired the roof"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r218",
+   "text": "My son is six. Yesterday he told me that a tiger was living in the bathroom. I said that tigers did not like soap. He told me this one did. I asked what the tiger wanted. He explained that it wanted me to stop asking him to wash. I said I would think about it and that, meanwhile, the tiger could have the first bath. After lunch the bathroom was very quiet. I knocked on the door. \"Who is it?\" asked a deep voice. I told the tiger that there would be fried fish for dinner, but only for clean animals. There was a long silence, and then I heard water. Ten minutes later my son came out, wet and shining, and told me that the tiger had left through the window.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the son say was in the bathroom?",
+     "options": [
+      "A snake",
+      "A cat",
+      "A tiger"
+     ],
+     "answer": "A tiger"
+    },
+    {
+     "q": "What did the tiger want, according to the son?",
+     "options": [
+      "More soap",
+      "No more requests to wash",
+      "Some dinner"
+     ],
+     "answer": "No more requests to wash"
+    },
+    {
+     "q": "Where did the tiger go, according to the son?",
+     "options": [
+      "Into the kitchen",
+      "Out through the window",
+      "Under the bed"
+     ],
+     "answer": "Out through the window"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Anh ấy bảo tôi là anh ấy bận.",
+    "answers": [
+     "He told me he was busy.",
+     "He told me that he was busy."
+    ]
+   },
+   {
+    "vi": "Hãy nói cho tôi sự thật.",
+    "answers": [
+     "Tell me the truth.",
+     "Please tell me the truth."
+    ]
+   },
+   {
+    "audio_id": "e218-d03",
+    "answers": [
+     "She told me that she was getting married."
+    ]
+   },
+   {
+    "audio_id": "e218-d05",
+    "answers": [
+     "She said it was never too late."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể lại một cuộc gọi gần đây: ai nói gì, bạn đáp thế nào.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể lại một cuộc gọi của người thân cho cả nhà",
+  "role": "người nhà đang hóng chuyện"
+ },
+ "pron": {
+  "title": "said và says",
+  "explain": "said đọc /sɛd/, says đọc /sɛz/, không đọc theo mặt chữ. asked phải đọc đủ cả cụm phụ âm cuối.",
+  "words": [
+   {
+    "id": "w37-01",
+    "en": "said",
+    "ipa": "sɛd"
+   },
+   {
+    "id": "w37-02",
+    "en": "says",
+    "ipa": "sɛz"
+   },
+   {
+    "id": "w37-03",
+    "en": "asked",
+    "ipa": "æskt"
+   },
+   {
+    "id": "w37-04",
+    "en": "told",
+    "ipa": "toʊld"
+   },
+   {
+    "id": "w37-05",
+    "en": "answered",
+    "ipa": "ˈænsərd"
+   },
+   {
+    "id": "w37-06",
+    "en": "explained",
+    "ipa": "ɪkˈspleɪnd"
+   }
+  ]
+ }
+}

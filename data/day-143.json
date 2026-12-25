@@ -1,256 +1,468 @@
 {
-  "day": 143,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Xử lý bất đồng",
-  "hero": "🕊️",
-  "goal": "Cuối ngày bạn có thể: giữ bình tĩnh khi có bất đồng.",
-  "vocab": [
-    {
-      "id": "d143-v01",
-      "en": "calm down",
-      "vi": "bình tĩnh",
-      "emoji": "🕊️"
-    },
-    {
-      "id": "d143-v02",
-      "en": "misunderstanding",
-      "vi": "hiểu lầm",
-      "emoji": "🕊️"
-    },
-    {
-      "id": "d143-v03",
-      "en": "I understand how you feel",
-      "vi": "tôi hiểu cảm giác của bạn",
-      "emoji": "🕊️"
-    },
-    {
-      "id": "d143-v04",
-      "en": "let's talk",
-      "vi": "mình nói chuyện nhé",
-      "emoji": "🕊️"
-    },
-    {
-      "id": "d143-v05",
-      "en": "compromise",
-      "vi": "thỏa hiệp",
-      "emoji": "🕊️"
-    },
-    {
-      "id": "d143-v06",
-      "en": "I apologize",
-      "vi": "tôi xin lỗi",
-      "emoji": "🕊️"
-    },
-    {
-      "id": "d143-v07",
-      "en": "that's not what I meant",
-      "vi": "ý tôi không phải vậy",
-      "emoji": "🕊️"
-    },
-    {
-      "id": "d143-v08",
-      "en": "let's find a solution",
-      "vi": "mình tìm giải pháp nhé",
-      "emoji": "🕊️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d143-p01",
-      "en": "I understand how you feel.",
-      "vi": "Tôi hiểu cảm giác của bạn.",
-      "reply_en": "Thank you."
-    },
-    {
-      "id": "d143-p02",
-      "en": "That's not what I meant.",
-      "vi": "Ý tôi không phải như vậy.",
-      "reply_en": "Oh, I'm sorry."
-    },
-    {
-      "id": "d143-p03",
-      "en": "Let's calm down and talk.",
-      "vi": "Mình bình tĩnh nói chuyện nhé.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d143-p04",
-      "en": "Let's find a solution together.",
-      "vi": "Cùng tìm giải pháp nhé.",
-      "reply_en": "Yes, please."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Giữ bình tĩnh khi bất đồng",
-    "explain_vi": "Công thức: thừa nhận cảm xúc (I understand...) + nêu quan điểm bằng I (I feel...) + đề xuất cùng giải quyết (Let's...). Tránh You always...",
-    "examples": [
-      "I feel worried when..."
-    ]
+ "day": 143,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Thích cái nào hơn: prefer, would rather",
+ "hero": "🫖",
+ "goal": "Nói lựa chọn của mình.",
+ "vocab": [
+  {
+   "id": "e143-v01",
+   "en": "prefer",
+   "vi": "thích hơn",
+   "emoji": "💚",
+   "ipa": "prɪˈfɜːr"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d143-v04",
-      "options": [
-        "misunderstanding",
-        "compromise",
-        "let's talk"
-      ],
-      "answer": "let's talk"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d143-v02",
-      "options": [
-        "compromise",
-        "I understand how you feel",
-        "misunderstanding"
-      ],
-      "answer": "misunderstanding"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d143-v05",
-      "options": [
-        "compromise",
-        "I apologize",
-        "misunderstanding"
-      ],
-      "answer": "compromise"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d143-v08",
-      "options": [
-        "let's find a solution",
-        "I understand how you feel",
-        "that's not what I meant"
-      ],
-      "answer": "let's find a solution"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "compromise",
-          "thỏa hiệp"
-        ],
-        [
-          "that's not what I meant",
-          "ý tôi không phải vậy"
-        ],
-        [
-          "let's talk",
-          "mình nói chuyện nhé"
-        ],
-        [
-          "let's find a solution",
-          "mình tìm giải pháp nhé"
-        ],
-        [
-          "calm down",
-          "bình tĩnh"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tôi hiểu cảm giác của bạn",
-      "options": [
-        "let's talk",
-        "I understand how you feel",
-        "let's find a solution"
-      ],
-      "answer": "I understand how you feel"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "ý tôi không phải vậy",
-      "options": [
-        "that's not what I meant",
-        "calm down",
-        "let's talk"
-      ],
-      "answer": "that's not what I meant"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi hiểu cảm giác của bạn.",
-      "words": [
-        "understand",
-        "you",
-        "how",
-        "feel.",
-        "I"
-      ],
-      "answer": "I understand how you feel."
-    },
-    {
-      "type": "arrange",
-      "vi": "Ý tôi không phải như vậy.",
-      "words": [
-        "meant.",
-        "not",
-        "I",
-        "That's",
-        "what"
-      ],
-      "answer": "That's not what I meant."
-    },
-    {
-      "type": "arrange",
-      "vi": "Mình bình tĩnh nói chuyện nhé.",
-      "words": [
-        "down",
-        "Let's",
-        "calm",
-        "talk.",
-        "and"
-      ],
-      "answer": "Let's calm down and talk."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cùng tìm giải pháp nhé.",
-      "words": [
-        "solution",
-        "a",
-        "together.",
-        "find",
-        "Let's"
-      ],
-      "answer": "Let's find a solution together."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I understand how you ____.",
-      "options": [
-        "feel",
-        "misunderstanding",
-        "compromise"
-      ],
-      "answer": "feel"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "That's not ____ I meant.",
-      "options": [
-        "compromise",
-        "misunderstanding",
-        "what"
-      ],
-      "answer": "what"
-    }
-  ],
-  "review_from": [
-    141,
-    142
-  ],
-  "speaking": {
-    "scenario_vi": "Giữ bình tĩnh khi có bất đồng",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 143/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Giữ bình tĩnh khi có bất đồng\nTÌNH HUỐNG: Giữ bình tĩnh khi có bất đồng. Bạn đóng vai người đối thoại đang bực bội; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I understand how you feel.; That's not what I meant.; Let's calm down and talk.; Let's find a solution together.; calm down; misunderstanding; I understand how you feel; let's talk\nCỤM CŨ CẦN GÀI LẠI: The problem is that we don't have enough time.; What should we do?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e143-v02",
+   "en": "would rather",
+   "vi": "muốn... hơn",
+   "emoji": "🤔",
+   "ipa": "wʊd ˈræðər"
+  },
+  {
+   "id": "e143-v03",
+   "en": "stay in",
+   "vi": "ở trong nhà",
+   "emoji": "🛋️",
+   "ipa": "steɪ ɪn"
+  },
+  {
+   "id": "e143-v04",
+   "en": "order in",
+   "vi": "gọi đồ về nhà ăn",
+   "emoji": "🛵",
+   "ipa": "ˈɔːrdər ɪn"
+  },
+  {
+   "id": "e143-v05",
+   "en": "boat ride",
+   "vi": "đi thuyền dạo",
+   "emoji": "⛵",
+   "ipa": "boʊt raɪd"
+  },
+  {
+   "id": "e143-v06",
+   "en": "board game",
+   "vi": "trò chơi cờ bàn",
+   "emoji": "♟️",
+   "ipa": "bɔːrd ɡeɪm"
+  },
+  {
+   "id": "e143-v07",
+   "en": "hiking",
+   "vi": "đi bộ đường dài",
+   "emoji": "🥾",
+   "ipa": "ˈhaɪkɪŋ"
+  },
+  {
+   "id": "e143-v08",
+   "en": "herbal tea",
+   "vi": "trà thảo mộc",
+   "emoji": "🫖",
+   "ipa": "ˈhɜːrbəl tiː"
+  },
+  {
+   "id": "e143-v09",
+   "en": "live music",
+   "vi": "nhạc sống",
+   "emoji": "🎸",
+   "ipa": "laɪv ˈmjuːzɪk"
+  },
+  {
+   "id": "e143-v10",
+   "en": "knee",
+   "vi": "đầu gối",
+   "emoji": "🦵",
+   "ipa": "niː"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e143-p01",
+   "en": "I prefer tea to coffee.",
+   "vi": "Tôi thích trà hơn cà phê.",
+   "reply_en": "Me too."
+  },
+  {
+   "id": "e143-p02",
+   "en": "I'd rather stay in tonight.",
+   "vi": "Tối nay tôi muốn ở nhà hơn.",
+   "reply_en": "Okay, let's order food."
+  },
+  {
+   "id": "e143-p03",
+   "en": "Would you rather walk or take a taxi?",
+   "vi": "Bạn muốn đi bộ hay đi taxi?",
+   "reply_en": "I'd rather walk."
+  },
+  {
+   "id": "e143-p04",
+   "en": "I prefer reading to watching TV.",
+   "vi": "Tôi thích đọc sách hơn xem ti vi.",
+   "reply_en": "What are you reading now?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "prefer và would rather",
+  "explain_vi": "prefer A to B: I prefer swimming to running. would rather + nguyên mẫu + than: I'd rather swim than run.",
+  "examples": [
+   "I'd rather not go.",
+   "Which do you prefer?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e143-v04",
+   "say": "order in",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trò chơi cờ bàn",
+    "đầu gối",
+    "gọi đồ về nhà ăn"
+   ],
+   "answer": "gọi đồ về nhà ăn",
+   "show": "order in: gọi đồ về nhà ăn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e143-v06",
+   "say": "board game",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đi thuyền dạo",
+    "đầu gối",
+    "trò chơi cờ bàn"
+   ],
+   "answer": "trò chơi cờ bàn",
+   "show": "board game: trò chơi cờ bàn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e143-v07",
+   "say": "hiking",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "hiking",
+    "live music",
+    "knee"
+   ],
+   "answer": "hiking",
+   "show": "hiking: đi bộ đường dài"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e143-v03",
+   "say": "stay in",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "stay in",
+    "boat ride",
+    "order in"
+   ],
+   "answer": "stay in",
+   "show": "stay in: ở trong nhà"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "hiking",
+     "đi bộ đường dài"
+    ],
+    [
+     "herbal tea",
+     "trà thảo mộc"
+    ],
+    [
+     "live music",
+     "nhạc sống"
+    ],
+    [
+     "board game",
+     "trò chơi cờ bàn"
+    ],
+    [
+     "order in",
+     "gọi đồ về nhà ăn"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "muốn... hơn",
+   "options": [
+    "would rather",
+    "hiking",
+    "board game"
+   ],
+   "answer": "would rather"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhạc sống",
+   "options": [
+    "prefer",
+    "live music",
+    "would rather"
+   ],
+   "answer": "live music"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I prefer rice ___ bread.",
+   "options": [
+    "than",
+    "to",
+    "from"
+   ],
+   "answer": "to",
+   "show": "I prefer rice to bread."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would you rather eat out ___ cook?",
+   "options": [
+    "or",
+    "to",
+    "then"
+   ],
+   "answer": "or",
+   "show": "Would you rather eat out or cook?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She prefers ___ to driving.",
+   "options": [
+    "walking",
+    "walk",
+    "walks"
+   ],
+   "answer": "walking",
+   "show": "She prefers walking to driving."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd rather ___ at home.",
+   "options": [
+    "staying",
+    "stay",
+    "to stay"
+   ],
+   "answer": "stay",
+   "show": "I'd rather stay at home."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi thích đọc sách hơn xem ti vi.",
+   "words": [
+    "prefer",
+    "watching",
+    "to",
+    "I",
+    "TV",
+    "reading"
+   ],
+   "answer": "I prefer reading to watching TV",
+   "show": "I prefer reading to watching TV."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tối nay tôi muốn ở nhà hơn.",
+   "words": [
+    "in",
+    "I'd",
+    "stay",
+    "rather",
+    "tonight"
+   ],
+   "answer": "I'd rather stay in tonight",
+   "show": "I'd rather stay in tonight.",
+   "also": [
+    "tonight i'd rather stay in"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e143-p02",
+   "say": "I'd rather stay in tonight.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'd rather stay in tonight."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e143-d01",
+     "who": "A",
+     "en": "Do you want to go hiking on Sunday?",
+     "vi": "Chủ nhật đi leo núi không?"
+    },
+    {
+     "id": "e143-d02",
+     "who": "B",
+     "en": "Honestly, I'd rather not. My knees!",
+     "vi": "Thật lòng mình không muốn. Đau gối!"
+    },
+    {
+     "id": "e143-d03",
+     "who": "A",
+     "en": "A picnic, then?",
+     "vi": "Thế đi dã ngoại?"
+    },
+    {
+     "id": "e143-d04",
+     "who": "B",
+     "en": "I'd prefer that. Somewhere with trees.",
+     "vi": "Vậy được. Chỗ nào nhiều cây."
+    },
+    {
+     "id": "e143-d05",
+     "who": "A",
+     "en": "Would you rather bring food or drinks?",
+     "vi": "Bạn muốn mang đồ ăn hay đồ uống?"
+    },
+    {
+     "id": "e143-d06",
+     "who": "B",
+     "en": "Drinks. You're the better cook.",
+     "vi": "Đồ uống. Bạn nấu ngon hơn."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why doesn't the second speaker want to go hiking?",
+     "options": [
+      "Because of work",
+      "Because of rain",
+      "Because of their knees"
+     ],
+     "answer": "Because of their knees"
+    },
+    {
+     "q": "What will the second speaker bring?",
+     "options": [
+      "Food",
+      "Drinks",
+      "A board game"
+     ],
+     "answer": "Drinks"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r143",
+   "text": "My husband prefers the mountains, and I prefer the sea. He would rather get up early; I would rather sleep. He likes board games, while I prefer television. People ask how we have stayed married for thirty years. Easy: we both prefer each other to anyone else. Our vacations are a little complicated, of course. One year we go up, and the next year we go down to the beach. In the mountains, I sit on the balcony with a cup of herbal tea while he hikes for six hours. At the beach, he sits under an umbrella in a hat and a long shirt, with a very sad face. But at dinner we always have a lot to tell each other.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Which does the husband prefer?",
+     "options": [
+      "The mountains",
+      "Television",
+      "The sea"
+     ],
+     "answer": "The mountains"
+    },
+    {
+     "q": "Why are they still happily married?",
+     "options": [
+      "They like the same things",
+      "They prefer each other to anyone else",
+      "They never talk"
+     ],
+     "answer": "They prefer each other to anyone else"
+    },
+    {
+     "q": "What does the writer do in the mountains?",
+     "options": [
+      "Swims in the lake",
+      "Hikes for six hours",
+      "Drinks tea on the balcony"
+     ],
+     "answer": "Drinks tea on the balcony"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi thích đi bộ hơn lái xe.",
+    "answers": [
+     "I prefer walking to driving.",
+     "I would rather walk than drive.",
+     "I prefer to walk rather than drive.",
+     "I like walking more than driving."
+    ]
+   },
+   {
+    "vi": "Tối nay tôi không muốn ra ngoài.",
+    "answers": [
+     "I would rather not go out tonight.",
+     "I don't want to go out tonight."
+    ]
+   },
+   {
+    "audio_id": "e143-d05",
+    "answers": [
+     "Would you rather bring food or drinks?"
+    ]
+   },
+   {
+    "audio_id": "e143-d03",
+    "answers": [
+     "A picnic, then?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Cuối tuần bạn thích ở nhà hay ra ngoài? Dùng \"prefer\" và \"would rather\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chọn việc làm cuối tuần cùng nhau",
+  "role": "một người bạn đang rủ đi chơi"
+ },
+ "pron": {
+  "title": "Âm nhẹ /ə/",
+  "explain": "Âm không nhấn trong tiếng Anh thường thành /ə/, như a trong about, er trong teacher. Đừng đọc rõ mọi âm như tiếng Việt.",
+  "words": [
+   {
+    "id": "w24-01",
+    "en": "about",
+    "ipa": "əˈbaʊt"
+   },
+   {
+    "id": "w24-02",
+    "en": "teacher",
+    "ipa": "ˈtiːtʃər"
+   },
+   {
+    "id": "w24-03",
+    "en": "today",
+    "ipa": "təˈdeɪ"
+   },
+   {
+    "id": "w24-04",
+    "en": "banana",
+    "ipa": "bəˈnænə"
+   },
+   {
+    "id": "w24-05",
+    "en": "problem",
+    "ipa": "ˈprɑːbləm"
+   },
+   {
+    "id": "w24-06",
+    "en": "support",
+    "ipa": "səˈpɔːrt"
+   }
+  ]
+ }
 }

@@ -1,16 +1,21 @@
-importScripts('./ui/cache.js?v=180')
-const nameKey='parent-english-v5-'+self.registration.scope
-const files=['./','index.html','style.css?v=course182','cloud.js?v=3','app.js?v=course182','speaking.js?v=180','ui/cache.js?v=180',...uiFiles,'manifest.json','mascot-192.png','mascot-512.png','data/roadmap.json?v=180']
-files.push('data/day-001.json')
+importScripts('./ui/cache.js?v=360')
+const scope=self.registration.scope,nameKey='parent-english-v6-'+scope
+const files=['./','index.html','style.css?v=360','cloud.js?v=4','app.js?v=360','speaking.js?v=360','ui/cache.js?v=360',...uiFiles,'manifest.json','mascot-192.png','mascot-512.png','data/roadmap.json?v=360']
+files.push('data/day-001.json?v=360')
 self.oninstall=e=>e.waitUntil(caches.open(nameKey).then(c=>c.addAll(files.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting()))
-self.onactivate=e=>e.waitUntil(self.clients.claim())
+// Lessons and voices from before the one-year plan are dropped. Progress is not kept here.
+self.onactivate=e=>e.waitUntil((async()=>{
+ for(const name of await caches.keys())if(name!==nameKey&&name.replace(/^parent-english-v\d+-/,'')===scope)await caches.delete(name)
+ await self.clients.claim()
+})())
 async function get(request,audio=false){
  const cache=await caches.open(nameKey)
  const url=typeof request==='string'?request:request.url
  const old=await cache.match(url)
  if((audio||url.endsWith('.webp'))&&old)return old
  try{
- const res=await fetch(url)
+ // Always ask the server, so an older reading of a sentence never stays on the phone.
+ const res=await fetch(url,{cache:'no-cache'})
  if(res.ok&&res.status===200)await cache.put(url,res.clone())
  return res
  }catch{return old||Response.error()}

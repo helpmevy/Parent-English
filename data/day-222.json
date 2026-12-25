@@ -1,0 +1,592 @@
+{
+ "day": 222,
+ "month": 8,
+ "type": "review",
+ "level": "B1",
+ "title": "Ôn tuần 2: Thuật lại lời nói",
+ "hero": "🌍",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: trái đất và vũ trụ.",
+ "vocab": [
+  {
+   "id": "e222-v01",
+   "en": "Earth",
+   "vi": "Trái Đất",
+   "emoji": "🌍",
+   "ipa": "ɜːrθ"
+  },
+  {
+   "id": "e222-v02",
+   "en": "planet",
+   "vi": "hành tinh",
+   "emoji": "🪐",
+   "ipa": "ˈplænɪt"
+  },
+  {
+   "id": "e222-v03",
+   "en": "space",
+   "vi": "vũ trụ",
+   "emoji": "🌌",
+   "ipa": "speɪs"
+  },
+  {
+   "id": "e222-v04",
+   "en": "rocket",
+   "vi": "tên lửa",
+   "emoji": "🚀",
+   "ipa": "ˈrɑːkɪt"
+  },
+  {
+   "id": "e222-v05",
+   "en": "astronaut",
+   "vi": "phi hành gia",
+   "emoji": "🧑‍🚀",
+   "ipa": "ˈæstrəˌnɔːt"
+  },
+  {
+   "id": "e222-v06",
+   "en": "satellite",
+   "vi": "vệ tinh",
+   "emoji": "🛰️",
+   "ipa": "ˈsætəˌlaɪt"
+  },
+  {
+   "id": "e222-v07",
+   "en": "telescope",
+   "vi": "kính thiên văn",
+   "emoji": "🔭",
+   "ipa": "ˈtɛlɪˌskoʊp"
+  },
+  {
+   "id": "e222-v08",
+   "en": "continent",
+   "vi": "châu lục",
+   "emoji": "🗺️",
+   "ipa": "ˈkɑːntɪnənt"
+  },
+  {
+   "id": "e222-v09",
+   "en": "desert",
+   "vi": "sa mạc",
+   "emoji": "🏜️",
+   "ipa": "ˈdɛzərt"
+  },
+  {
+   "id": "e222-v10",
+   "en": "jungle",
+   "vi": "rừng rậm",
+   "emoji": "🌴",
+   "ipa": "ˈdʒʌŋɡəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e221-p03",
+   "en": "She asked you to pick her up at six.",
+   "vi": "Cô ấy nhờ bạn đón lúc sáu giờ.",
+   "reply_en": "From where?"
+  },
+  {
+   "id": "e218-p01",
+   "en": "She told me she was moving.",
+   "vi": "Cô ấy bảo tôi là sắp chuyển nhà.",
+   "reply_en": "Where to?"
+  },
+  {
+   "id": "e218-p04",
+   "en": "I told you so!",
+   "vi": "Tôi đã bảo rồi mà!",
+   "reply_en": "Yes, you did."
+  },
+  {
+   "id": "e221-p01",
+   "en": "Your sister called while you were out.",
+   "vi": "Chị bạn gọi lúc bạn đi vắng.",
+   "reply_en": "What did she want?"
+  },
+  {
+   "id": "e219-p03",
+   "en": "They asked when I could start.",
+   "vi": "Họ hỏi khi nào tôi đi làm được.",
+   "reply_en": "That's a good sign!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Lùi thì khi thuật lại • say không kèm người nghe, tell có • Câu hỏi thuật lại • ask, tell + người + to • Chuyển lời gọn và đủ",
+  "examples": [
+   "She said she liked it.",
+   "She told us the news.",
+   "He asked if I was ready.",
+   "She asked him to sit down.",
+   "He says he's outside."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e222-v04",
+   "say": "rocket",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🗺️",
+    "🏜️",
+    "🚀",
+    "🌍"
+   ],
+   "answer": "🚀",
+   "show": "rocket: tên lửa"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e222-v07",
+   "say": "telescope",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🚀",
+    "🌴",
+    "🌌",
+    "🔭"
+   ],
+   "answer": "🔭",
+   "show": "telescope: kính thiên văn"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e222-v09",
+   "say": "desert",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🔭",
+    "🌴",
+    "🗺️",
+    "🏜️"
+   ],
+   "answer": "🏜️",
+   "show": "desert: sa mạc"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hành tinh",
+   "options": [
+    "planet",
+    "Earth",
+    "telescope"
+   ],
+   "answer": "planet"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "space",
+     "vũ trụ"
+    ],
+    [
+     "Earth",
+     "Trái Đất"
+    ],
+    [
+     "jungle",
+     "rừng rậm"
+    ],
+    [
+     "astronaut",
+     "phi hành gia"
+    ],
+    [
+     "satellite",
+     "vệ tinh"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e220-v08",
+   "say": "beg",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cửa hàng hoa",
+    "sự vắng mặt",
+    "năn nỉ"
+   ],
+   "answer": "năn nỉ",
+   "show": "beg: năn nỉ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e220-v07",
+   "say": "instruct",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cửa hàng hoa",
+    "chỉ thị",
+    "sự vắng mặt"
+   ],
+   "answer": "chỉ thị",
+   "show": "instruct: chỉ thị"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e221-v09",
+   "say": "flower shop",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "interview",
+    "flower shop",
+    "order someone to"
+   ],
+   "answer": "flower shop",
+   "show": "flower shop: cửa hàng hoa"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "remind me later",
+     "nhắc tôi sau"
+    ],
+    [
+     "engaged",
+     "đã đính hôn"
+    ],
+    [
+     "forbid",
+     "cấm đoán"
+    ],
+    [
+     "order someone to",
+     "ra lệnh cho ai"
+    ],
+    [
+     "mention",
+     "nhắc tới"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ra lệnh cho ai",
+   "options": [
+    "start date",
+    "order someone to",
+    "remind me later"
+   ],
+   "answer": "order someone to"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cấm đoán",
+   "options": [
+    "forbid",
+    "start date",
+    "order someone to"
+   ],
+   "answer": "forbid"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The electrician said he ___ come tomorrow.",
+   "options": [
+    "will to",
+    "would",
+    "would to"
+   ],
+   "answer": "would",
+   "show": "The electrician said he would come tomorrow."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She told the children ___ noisy.",
+   "options": [
+    "not to be",
+    "don't be",
+    "to not being"
+   ],
+   "answer": "not to be",
+   "show": "She told the children not to be noisy."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "They ___ goodbye and left.",
+   "options": [
+    "said",
+    "spoke",
+    "told"
+   ],
+   "answer": "said",
+   "show": "They said goodbye and left."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She asked me where ___.",
+   "options": [
+    "did I work",
+    "worked I",
+    "I worked"
+   ],
+   "answer": "I worked",
+   "show": "She asked me where I worked."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "\"I am hungry.\" He said he ___ hungry.",
+   "options": [
+    "is being",
+    "were",
+    "was"
+   ],
+   "answer": "was",
+   "show": "\"I am hungry.\" He said he was hungry."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy bảo tôi là sắp chuyển nhà.",
+   "words": [
+    "me",
+    "moving",
+    "told",
+    "she",
+    "she",
+    "was"
+   ],
+   "answer": "she told me she was moving",
+   "show": "She told me she was moving."
+  },
+  {
+   "type": "arrange",
+   "vi": "Họ hỏi khi nào tôi đi làm được.",
+   "words": [
+    "they",
+    "when",
+    "could",
+    "I",
+    "start",
+    "asked"
+   ],
+   "answer": "they asked when I could start",
+   "show": "They asked when I could start."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chị bạn gọi lúc bạn đi vắng.",
+   "words": [
+    "sister",
+    "called",
+    "you",
+    "were",
+    "out",
+    "Your",
+    "while"
+   ],
+   "answer": "Your sister called while you were out",
+   "show": "Your sister called while you were out."
+  },
+  {
+   "type": "type",
+   "audio_id": "e219-p03",
+   "say": "They asked when I could start.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "They asked when I could start."
+  }
+ ],
+ "review_from": [
+  217,
+  218,
+  219,
+  220,
+  221
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e217-d01",
+     "who": "A",
+     "en": "What did the doctor say?",
+     "vi": ""
+    },
+    {
+     "id": "e217-d02",
+     "who": "B",
+     "en": "She said it wasn't serious.",
+     "vi": ""
+    },
+    {
+     "id": "e217-d03",
+     "who": "A",
+     "en": "Thank goodness. Anything else?",
+     "vi": ""
+    },
+    {
+     "id": "e217-d04",
+     "who": "B",
+     "en": "She explained that my blood pressure was a bit high.",
+     "vi": ""
+    },
+    {
+     "id": "e217-d05",
+     "who": "A",
+     "en": "Did she give you any medicine?",
+     "vi": ""
+    },
+    {
+     "id": "e217-d06",
+     "who": "B",
+     "en": "No. She said I should walk more and eat less salt.",
+     "vi": ""
+    },
+    {
+     "id": "e217-d07",
+     "who": "A",
+     "en": "And what about fish sauce?",
+     "vi": ""
+    },
+    {
+     "id": "e217-d08",
+     "who": "B",
+     "en": "She didn't mention it, so I'm not going to ask.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What did the doctor say about the problem?",
+     "options": [
+      "It was very bad",
+      "She didn't know",
+      "It wasn't serious"
+     ],
+     "answer": "It wasn't serious"
+    },
+    {
+     "q": "What did the doctor advise?",
+     "options": [
+      "Taking medicine",
+      "Walking more and eating less salt",
+      "Staying in bed"
+     ],
+     "answer": "Walking more and eating less salt"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r222",
+   "text": "The news began with my grandmother, who told my aunt that she was feeling tired. My aunt told the neighbor that Grandma wasn't well. The neighbor told the woman who sells soup that the old lady had stayed in bed. The soup seller informed the whole market that she was very ill. By evening, my cousin in another province called to ask whether it was true that the family had been called home. He said he had already bought a bus ticket. When we arrived, Grandma was in the yard, cutting a pineapple. Twelve people stood at the gate with fruit. She asked us what they wanted. Nobody dared to explain. \"Tell them,\" she said at last, \"that I am alive, and that they may leave the fruit.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How did the news change?",
+     "options": [
+      "It stayed the same",
+      "\"Tired\" became \"very ill\"",
+      "\"Ill\" became \"fine\""
+     ],
+     "answer": "\"Tired\" became \"very ill\""
+    },
+    {
+     "q": "Why had the cousin bought a ticket?",
+     "options": [
+      "He had a day off",
+      "He thought Grandma was very ill",
+      "He wanted pineapple"
+     ],
+     "answer": "He thought Grandma was very ill"
+    },
+    {
+     "q": "What did Grandma say about the fruit?",
+     "options": [
+      "They could leave it",
+      "She didn't eat fruit",
+      "They should take it home"
+     ],
+     "answer": "They could leave it"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Họ nói họ sẽ đến vào hôm sau.",
+    "answers": [
+     "They said they would come the next day.",
+     "They said that they would come the next day.",
+     "They said they would come the following day."
+    ]
+   },
+   {
+    "vi": "Cô ấy nhờ tôi đóng cửa.",
+    "answers": [
+     "She asked me to close the door.",
+     "She asked me to shut the door."
+    ]
+   },
+   {
+    "vi": "Cô ấy nói cô ấy đang bận.",
+    "answers": [
+     "She said she was busy.",
+     "She said that she was busy."
+    ]
+   },
+   {
+    "vi": "Cô ấy hỏi tôi có mệt không.",
+    "answers": [
+     "She asked me if I was tired.",
+     "She asked if I was tired.",
+     "She asked me whether I was tired."
+    ]
+   },
+   {
+    "audio_id": "e217-d01",
+    "answers": [
+     "What did the doctor say?"
+    ]
+   },
+   {
+    "audio_id": "e217-d05",
+    "answers": [
+     "Did she give you any medicine?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Thuật lại lời người khác, said hay told, Thuật lại câu hỏi, Thuật lại lời nhờ, lời dặn, Nhận và chuyển lời nhắn",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Trái Đất và vũ trụ",
+ "pron": {
+  "title": "said và says",
+  "explain": "said đọc /sɛd/, says đọc /sɛz/, không đọc theo mặt chữ. asked phải đọc đủ cả cụm phụ âm cuối.",
+  "words": [
+   {
+    "id": "w37-01",
+    "en": "said",
+    "ipa": "sɛd"
+   },
+   {
+    "id": "w37-02",
+    "en": "says",
+    "ipa": "sɛz"
+   },
+   {
+    "id": "w37-03",
+    "en": "asked",
+    "ipa": "æskt"
+   },
+   {
+    "id": "w37-04",
+    "en": "told",
+    "ipa": "toʊld"
+   },
+   {
+    "id": "w37-05",
+    "en": "answered",
+    "ipa": "ˈænsərd"
+   },
+   {
+    "id": "w37-06",
+    "en": "explained",
+    "ipa": "ɪkˈspleɪnd"
+   }
+  ]
+ }
+}

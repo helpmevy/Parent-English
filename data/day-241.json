@@ -1,0 +1,447 @@
+{
+ "day": 241,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Chen thêm thông tin: who, which",
+ "hero": "🖼️",
+ "goal": "Bổ sung thông tin về người và vật bằng mệnh đề có dấu phẩy.",
+ "vocab": [
+  {
+   "id": "e241-v01",
+   "en": "great-grandfather",
+   "vi": "cụ ông",
+   "emoji": "👴",
+   "ipa": "ɡreɪt ˈɡrændfɑːðər"
+  },
+  {
+   "id": "e241-v02",
+   "en": "villager",
+   "vi": "dân làng",
+   "emoji": "🧑‍🌾",
+   "ipa": "ˈvɪlɪdʒər"
+  },
+  {
+   "id": "e241-v03",
+   "en": "veteran",
+   "vi": "cựu chiến binh",
+   "emoji": "🎖️",
+   "ipa": "ˈvɛtərən"
+  },
+  {
+   "id": "e241-v04",
+   "en": "midwife",
+   "vi": "bà đỡ",
+   "emoji": "👶",
+   "ipa": "ˈmɪdwaɪf"
+  },
+  {
+   "id": "e241-v05",
+   "en": "reunion",
+   "vi": "buổi họp mặt",
+   "emoji": "🎉",
+   "ipa": "ˌriːˈjuːniən"
+  },
+  {
+   "id": "e241-v06",
+   "en": "nickname",
+   "vi": "biệt danh",
+   "emoji": "🏷️",
+   "ipa": "ˈnɪkneɪm"
+  },
+  {
+   "id": "e241-v07",
+   "en": "twin",
+   "vi": "anh em sinh đôi",
+   "emoji": "👯",
+   "ipa": "twɪn"
+  },
+  {
+   "id": "e241-v08",
+   "en": "orphan",
+   "vi": "trẻ mồ côi",
+   "emoji": "🧒",
+   "ipa": "ˈɔːrfən"
+  },
+  {
+   "id": "e241-v09",
+   "en": "remarkable",
+   "vi": "đáng nể",
+   "emoji": "🌟",
+   "ipa": "rɪˈmɑːrkəbəl"
+  },
+  {
+   "id": "e241-v10",
+   "en": "settle",
+   "vi": "định cư",
+   "emoji": "🏡",
+   "ipa": "ˈsɛtəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e241-p01",
+   "en": "My uncle Nam, who lives in Hue, is a veteran.",
+   "vi": "Bác Nam tôi, người đang sống ở Huế, là cựu chiến binh.",
+   "reply_en": "Does he talk about it?"
+  },
+  {
+   "id": "e241-p02",
+   "en": "This is our old house, which my grandfather built.",
+   "vi": "Đây là ngôi nhà cũ do chính ông tôi xây.",
+   "reply_en": "It's beautiful."
+  },
+  {
+   "id": "e241-p03",
+   "en": "My sister, who is a nurse, works nights.",
+   "vi": "Chị tôi, làm y tá, thường trực đêm.",
+   "reply_en": "That must be hard."
+  },
+  {
+   "id": "e241-p04",
+   "en": "We meet at the reunion, which is held every Tet.",
+   "vi": "Cả họ gặp nhau ở buổi họp mặt tổ chức mỗi dịp Tết.",
+   "reply_en": "Where is it held?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Mệnh đề quan hệ có dấu phẩy",
+  "explain_vi": "Thêm thông tin phụ, đặt giữa hai dấu phẩy: who cho người, which cho vật. Không dùng that. Bỏ mệnh đề đi, câu vẫn đủ nghĩa.",
+  "examples": [
+   "My father, who is seventy, still cycles.",
+   "The museum, which is free, opens at eight."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e241-v10",
+   "say": "settle",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "định cư",
+    "cụ ông",
+    "trẻ mồ côi"
+   ],
+   "answer": "định cư",
+   "show": "settle: định cư"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e241-v08",
+   "say": "orphan",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trẻ mồ côi",
+    "đáng nể",
+    "bà đỡ"
+   ],
+   "answer": "trẻ mồ côi",
+   "show": "orphan: trẻ mồ côi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e241-v04",
+   "say": "midwife",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "twin",
+    "nickname",
+    "midwife"
+   ],
+   "answer": "midwife",
+   "show": "midwife: bà đỡ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e241-v03",
+   "say": "veteran",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "orphan",
+    "great-grandfather",
+    "veteran"
+   ],
+   "answer": "veteran",
+   "show": "veteran: cựu chiến binh"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "villager",
+     "dân làng"
+    ],
+    [
+     "remarkable",
+     "đáng nể"
+    ],
+    [
+     "orphan",
+     "trẻ mồ côi"
+    ],
+    [
+     "midwife",
+     "bà đỡ"
+    ],
+    [
+     "reunion",
+     "buổi họp mặt"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "anh em sinh đôi",
+   "options": [
+    "orphan",
+    "twin",
+    "villager"
+   ],
+   "answer": "twin"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dân làng",
+   "options": [
+    "villager",
+    "twin",
+    "remarkable"
+   ],
+   "answer": "villager"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We visited Hoi An, ___ is famous for its lanterns.",
+   "options": [
+    "what",
+    "who",
+    "which"
+   ],
+   "answer": "which",
+   "show": "We visited Hoi An, which is famous for its lanterns."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The old bridge, which ___ built in 1910, is closed.",
+   "options": [
+    "were",
+    "was",
+    "has"
+   ],
+   "answer": "was",
+   "show": "The old bridge, which was built in 1910, is closed."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My brother, ___ lives in Canada, is a cook.",
+   "options": [
+    "who",
+    "which",
+    "that"
+   ],
+   "answer": "who",
+   "show": "My brother, who lives in Canada, is a cook."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Mrs. Lan, ___ taught me to sew, is ninety now.",
+   "options": [
+    "whom",
+    "who",
+    "which"
+   ],
+   "answer": "who",
+   "show": "Mrs. Lan, who taught me to sew, is ninety now."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chị tôi, làm y tá, thường trực đêm.",
+   "words": [
+    "a",
+    "nights",
+    "sister",
+    "my",
+    "nurse",
+    "who",
+    "is",
+    "works"
+   ],
+   "answer": "my sister who is a nurse works nights",
+   "show": "My sister, who is a nurse, works nights."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e241-d01",
+     "who": "A",
+     "en": "Who are all these people in the photo?",
+     "vi": ""
+    },
+    {
+     "id": "e241-d02",
+     "who": "B",
+     "en": "That's my grandmother, who was a midwife for forty years.",
+     "vi": ""
+    },
+    {
+     "id": "e241-d03",
+     "who": "A",
+     "en": "And the man with the medals?",
+     "vi": ""
+    },
+    {
+     "id": "e241-d04",
+     "who": "B",
+     "en": "My great-uncle, who never talks about them.",
+     "vi": ""
+    },
+    {
+     "id": "e241-d05",
+     "who": "A",
+     "en": "The two boys look exactly the same.",
+     "vi": ""
+    },
+    {
+     "id": "e241-d06",
+     "who": "B",
+     "en": "They're my nephews, who are twins. Even their father mixes them up.",
+     "vi": ""
+    },
+    {
+     "id": "e241-d07",
+     "who": "A",
+     "en": "Where was this taken?",
+     "vi": ""
+    },
+    {
+     "id": "e241-d08",
+     "who": "B",
+     "en": "In front of the old house, which is a coffee shop now.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What was the grandmother's job?",
+     "options": [
+      "Midwife",
+      "Soldier",
+      "Teacher"
+     ],
+     "answer": "Midwife"
+    },
+    {
+     "q": "What is the old house now?",
+     "options": [
+      "A coffee shop",
+      "A museum",
+      "A school"
+     ],
+     "answer": "A coffee shop"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r241",
+   "text": "Every family has one person who keeps the stories. In ours it is Aunt Sau, who is eighty-three and forgets where she puts her glasses, but never forgets a date. She can tell you who married whom, who borrowed a pig in 1979 and who never gave it back. At the last reunion, which lasted two days, my cousin recorded her on his phone. Aunt Sau, who did not know she was being recorded, said some very interesting things about his father. We have agreed to delete that part, which is a pity, because it was the best one.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Who keeps the family stories?",
+     "options": [
+      "The cousin",
+      "The writer's father",
+      "Aunt Sau"
+     ],
+     "answer": "Aunt Sau"
+    },
+    {
+     "q": "What did the family agree to do?",
+     "options": [
+      "Delete one part of the recording",
+      "Sell the house",
+      "Stop having reunions"
+     ],
+     "answer": "Delete one part of the recording"
+    },
+    {
+     "q": "What did Aunt Sau not know?",
+     "options": [
+      "The date of the reunion",
+      "The name of her nephew",
+      "She was being recorded"
+     ],
+     "answer": "She was being recorded"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Anh tôi, người sống ở Huế, là bác sĩ.",
+    "answers": [
+     "My brother, who lives in Hue, is a doctor.",
+     "My older brother, who lives in Hue, is a doctor."
+    ]
+   },
+   {
+    "vi": "Đây là ngôi nhà cũ, giờ là quán cà phê.",
+    "answers": [
+     "This is the old house, which is now a coffee shop.",
+     "This is the old house, which is a coffee shop now."
+    ]
+   },
+   {
+    "audio_id": "e241-d05",
+    "answers": [
+     "The two boys look exactly the same."
+    ]
+   },
+   {
+    "audio_id": "e241-d01",
+    "answers": [
+     "Who are all these people in the photo?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Giới thiệu bốn người trong gia đình. Dùng \"who\" để thêm thông tin.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Giới thiệu những người trong ảnh gia đình",
+  "role": "một người khách tò mò về các tấm ảnh"
+ },
+ "pron": {
+  "title": "Ngắt nghỉ ở dấu phẩy",
+  "explain": "Khi liệt kê, lên giọng nhẹ ở mỗi món và xuống giọng ở món cuối để người nghe biết bạn đã nói xong. Phần thêm vào giữa hai dấu phẩy thì nghỉ ngắn trước và sau, đọc thấp giọng hơn.",
+  "words": [
+   {
+    "id": "w41-01",
+    "en": "rice, fish, and soup",
+    "ipa": "raɪs fɪʃ ænd suːp"
+   },
+   {
+    "id": "w41-02",
+    "en": "Monday, Tuesday, and Friday",
+    "ipa": "ˈmʌndeɪ ˈtuːzdeɪ ænd ˈfraɪdeɪ"
+   },
+   {
+    "id": "w41-03",
+    "en": "read, write, and speak",
+    "ipa": "riːd raɪt ænd spiːk"
+   },
+   {
+    "id": "w41-04",
+    "en": "my uncle, who is eighty, still drives",
+    "ipa": "maɪ ˈʌŋkəl huː ɪz ˈeɪti stɪl draɪvz"
+   }
+  ]
+ }
+}

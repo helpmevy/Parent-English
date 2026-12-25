@@ -1,269 +1,455 @@
 {
-  "day": 37,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Dọn dẹp, giặt giũ",
-  "hero": "🧹",
-  "goal": "Cuối ngày bạn có thể: nói về việc nhà và phân chia ai làm gì.",
-  "vocab": [
-    {
-      "id": "d037-v01",
-      "en": "sweep",
-      "vi": "quét",
-      "pron_vi": "xuýp",
-      "emoji": "🧹"
-    },
-    {
-      "id": "d037-v02",
-      "en": "mop",
-      "vi": "lau nhà",
-      "pron_vi": "móp",
-      "emoji": "🧽"
-    },
-    {
-      "id": "d037-v03",
-      "en": "wash the dishes",
-      "vi": "rửa bát",
-      "pron_vi": "guốs đờ đí-sịz",
-      "emoji": "🍽️"
-    },
-    {
-      "id": "d037-v04",
-      "en": "do the laundry",
-      "vi": "giặt đồ",
-      "pron_vi": "đu đờ lon-đri",
-      "emoji": "🧺"
-    },
-    {
-      "id": "d037-v05",
-      "en": "iron",
-      "vi": "ủi đồ",
-      "pron_vi": "ai-ần",
-      "emoji": "👔"
-    },
-    {
-      "id": "d037-v06",
-      "en": "vacuum",
-      "vi": "hút bụi",
-      "pron_vi": "vác-kiu-ầm",
-      "emoji": "🧹"
-    },
-    {
-      "id": "d037-v07",
-      "en": "take out the trash",
-      "vi": "đổ rác",
-      "pron_vi": "têik aot đờ trát",
-      "emoji": "🗑️"
-    },
-    {
-      "id": "d037-v08",
-      "en": "clean",
-      "vi": "dọn sạch",
-      "pron_vi": "clin",
-      "emoji": "✨"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d037-p01",
-      "en": "I do the laundry on Sunday.",
-      "vi": "Tôi giặt đồ vào Chủ nhật.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d037-p02",
-      "en": "Who washes the dishes?",
-      "vi": "Ai rửa bát?",
-      "reply_en": "My husband does."
-    },
-    {
-      "id": "d037-p03",
-      "en": "I have to clean the house today.",
-      "vi": "Hôm nay tôi phải dọn nhà.",
-      "reply_en": "Can I help?"
-    },
-    {
-      "id": "d037-p04",
-      "en": "You need to take out the trash.",
-      "vi": "Bạn cần đổ rác.",
-      "reply_en": "OK, I will."
-    }
-  ],
-  "grammar_tip": {
-    "title": "have to / need to",
-    "explain_vi": "Have to và need to đều diễn tả điều cần phải làm. Với he/she/it: has to, needs to.",
-    "examples": [
-      "I have to cook.",
-      "She needs to rest."
-    ]
+ "day": 37,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Tôi có thể: can và can't",
+ "hero": "💪",
+ "goal": "Nói và hỏi về khả năng.",
+ "vocab": [
+  {
+   "id": "e037-v01",
+   "en": "can",
+   "vi": "có thể, biết",
+   "emoji": "💪",
+   "ipa": "kæn"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d037-v08",
-      "options": [
-        "clean",
-        "take out the trash",
-        "wash the dishes"
-      ],
-      "answer": "clean"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d037-v07",
-      "options": [
-        "take out the trash",
-        "sweep",
-        "iron"
-      ],
-      "answer": "take out the trash"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d037-v02",
-      "options": [
-        "vacuum",
-        "clean",
-        "mop"
-      ],
-      "answer": "mop"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d037-v04",
-      "options": [
-        "take out the trash",
-        "do the laundry",
-        "mop"
-      ],
-      "answer": "do the laundry"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "clean",
-          "dọn sạch"
-        ],
-        [
-          "take out the trash",
-          "đổ rác"
-        ],
-        [
-          "sweep",
-          "quét"
-        ],
-        [
-          "do the laundry",
-          "giặt đồ"
-        ],
-        [
-          "iron",
-          "ủi đồ"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "ủi đồ",
-      "options": [
-        "iron",
-        "sweep",
-        "take out the trash"
-      ],
-      "answer": "iron"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "quét",
-      "options": [
-        "sweep",
-        "do the laundry",
-        "take out the trash"
-      ],
-      "answer": "sweep"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi giặt đồ vào Chủ nhật.",
-      "words": [
-        "laundry",
-        "I",
-        "the",
-        "on",
-        "do",
-        "Sunday."
-      ],
-      "answer": "I do the laundry on Sunday."
-    },
-    {
-      "type": "arrange",
-      "vi": "Ai rửa bát?",
-      "words": [
-        "washes",
-        "Who",
-        "the",
-        "dishes?"
-      ],
-      "answer": "Who washes the dishes?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Hôm nay tôi phải dọn nhà.",
-      "words": [
-        "today.",
-        "the",
-        "to",
-        "have",
-        "house",
-        "clean",
-        "I"
-      ],
-      "answer": "I have to clean the house today."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn cần đổ rác.",
-      "words": [
-        "take",
-        "the",
-        "to",
-        "need",
-        "trash.",
-        "out",
-        "You"
-      ],
-      "answer": "You need to take out the trash."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I do the ____ on Sunday.",
-      "options": [
-        "laundry",
-        "iron",
-        "clean"
-      ],
-      "answer": "laundry"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Who washes ____ dishes?",
-      "options": [
-        "iron",
-        "the",
-        "vacuum"
-      ],
-      "answer": "the"
-    }
-  ],
-  "review_from": [
-    34,
-    35
-  ],
-  "speaking": {
-    "scenario_vi": "Nói về việc nhà và phân chia ai làm gì",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 37/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nói về việc nhà và phân chia ai làm gì\nTÌNH HUỐNG: Nói về việc nhà và phân chia ai làm gì. Bạn đóng vai người bạn cùng nhà; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I do the laundry on Sunday.; Who washes the dishes?; I have to clean the house today.; You need to take out the trash.; sweep; mop; wash the dishes; do the laundry\nCỤM CŨ CẦN GÀI LẠI: I come home at six.; I usually relax after dinner.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e037-v02",
+   "en": "can't",
+   "vi": "không thể",
+   "emoji": "🚫",
+   "ipa": "kænt"
+  },
+  {
+   "id": "e037-v03",
+   "en": "swim",
+   "vi": "bơi (động từ)",
+   "emoji": "🏊",
+   "ipa": "swɪm"
+  },
+  {
+   "id": "e037-v04",
+   "en": "drive",
+   "vi": "lái xe",
+   "emoji": "🚗",
+   "ipa": "draɪv"
+  },
+  {
+   "id": "e037-v05",
+   "en": "ride a bike",
+   "vi": "đi xe đạp",
+   "emoji": "🚴",
+   "ipa": "raɪd ə baɪk"
+  },
+  {
+   "id": "e037-v06",
+   "en": "sing",
+   "vi": "hát",
+   "emoji": "🎤",
+   "ipa": "sɪŋ"
+  },
+  {
+   "id": "e037-v07",
+   "en": "draw",
+   "vi": "vẽ",
+   "emoji": "🎨",
+   "ipa": "drɔː"
+  },
+  {
+   "id": "e037-v08",
+   "en": "fix",
+   "vi": "sửa chữa",
+   "emoji": "🔧",
+   "ipa": "fɪks"
+  },
+  {
+   "id": "e037-v09",
+   "en": "use a computer",
+   "vi": "dùng máy tính",
+   "emoji": "💻",
+   "ipa": "juːz ə kəmˈpjuːtər"
+  },
+  {
+   "id": "e037-v10",
+   "en": "very well",
+   "vi": "rất giỏi",
+   "emoji": "🌟",
+   "ipa": "ˈvɛri wɛl"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e037-p01",
+   "en": "Can you drive?",
+   "vi": "Bạn biết lái xe không?",
+   "reply_en": "Yes, I can, but not very well."
+  },
+  {
+   "id": "e037-p02",
+   "en": "I can't swim.",
+   "vi": "Tôi không biết bơi.",
+   "reply_en": "I can teach you."
+  },
+  {
+   "id": "e037-p03",
+   "en": "My husband can fix things.",
+   "vi": "Chồng tôi biết sửa đồ.",
+   "reply_en": "That's very useful."
+  },
+  {
+   "id": "e037-p04",
+   "en": "What can you cook?",
+   "vi": "Bạn nấu được món gì?",
+   "reply_en": "I can cook pho and spring rolls."
+  }
+ ],
+ "grammar_tip": {
+  "title": "can + động từ nguyên mẫu",
+  "explain_vi": "can dùng cho mọi ngôi, không thêm -s, không thêm to. Phủ định: can't. Câu hỏi: đưa can lên đầu.",
+  "examples": [
+   "She can sing.",
+   "He can't drive.",
+   "Can you help me?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e037-v02",
+   "say": "can't",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lái xe",
+    "không thể",
+    "có thể, biết"
+   ],
+   "answer": "không thể",
+   "show": "can't: không thể"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e037-v08",
+   "say": "fix",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đi xe đạp",
+    "sửa chữa",
+    "có thể, biết"
+   ],
+   "answer": "sửa chữa",
+   "show": "fix: sửa chữa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e037-v09",
+   "say": "use a computer",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "can't",
+    "use a computer",
+    "swim"
+   ],
+   "answer": "use a computer",
+   "show": "use a computer: dùng máy tính"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e037-v06",
+   "say": "sing",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "can",
+    "fix",
+    "sing"
+   ],
+   "answer": "sing",
+   "show": "sing: hát"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "draw",
+     "vẽ"
+    ],
+    [
+     "drive",
+     "lái xe"
+    ],
+    [
+     "swim",
+     "bơi (động từ)"
+    ],
+    [
+     "very well",
+     "rất giỏi"
+    ],
+    [
+     "use a computer",
+     "dùng máy tính"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "có thể, biết",
+   "options": [
+    "can",
+    "fix",
+    "ride a bike"
+   ],
+   "answer": "can"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "vẽ",
+   "options": [
+    "use a computer",
+    "very well",
+    "draw"
+   ],
+   "answer": "draw"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He can ___ a bike.",
+   "options": [
+    "ride",
+    "rides",
+    "to ride"
+   ],
+   "answer": "ride",
+   "show": "He can ride a bike."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ you use a computer?",
+   "options": [
+    "Are",
+    "Can",
+    "Is"
+   ],
+   "answer": "Can",
+   "show": "Can you use a computer?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ speak French. I only speak Vietnamese and English.",
+   "options": [
+    "don't can",
+    "can't",
+    "am not"
+   ],
+   "answer": "can't",
+   "show": "I can't speak French. I only speak Vietnamese and English."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ swim very well.",
+   "options": [
+    "cans",
+    "can to",
+    "can"
+   ],
+   "answer": "can",
+   "show": "She can swim very well."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn nấu được món gì?",
+   "words": [
+    "what",
+    "you",
+    "can",
+    "cook"
+   ],
+   "answer": "what can you cook",
+   "show": "What can you cook?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn biết lái xe không?",
+   "words": [
+    "you",
+    "Can",
+    "drive"
+   ],
+   "answer": "Can you drive",
+   "show": "Can you drive?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e037-p01",
+   "say": "Can you drive?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Can you drive?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e037-d01",
+     "who": "A",
+     "en": "We're having a party on Sunday. Can you cook?",
+     "vi": "Chủ nhật tụi mình làm tiệc. Bạn nấu ăn được không?"
+    },
+    {
+     "id": "e037-d02",
+     "who": "B",
+     "en": "Yes, I can make spring rolls.",
+     "vi": "Được, mình làm được nem."
+    },
+    {
+     "id": "e037-d03",
+     "who": "A",
+     "en": "Great. Can your brother sing?",
+     "vi": "Tuyệt. Anh bạn hát được không?"
+    },
+    {
+     "id": "e037-d04",
+     "who": "B",
+     "en": "No, he can't, but he can play the guitar.",
+     "vi": "Không, nhưng anh ấy chơi được đàn."
+    },
+    {
+     "id": "e037-d05",
+     "who": "A",
+     "en": "Perfect. I can't cook, so I'll clean.",
+     "vi": "Hoàn hảo. Mình không biết nấu nên mình dọn."
+    },
+    {
+     "id": "e037-d06",
+     "who": "B",
+     "en": "That's fair!",
+     "vi": "Vậy là công bằng!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người thứ hai làm được món gì?",
+     "options": [
+      "bánh",
+      "phở",
+      "nem"
+     ],
+     "answer": "nem"
+    },
+    {
+     "q": "Anh của người đó làm được gì?",
+     "options": [
+      "nấu ăn",
+      "hát",
+      "chơi đàn"
+     ],
+     "answer": "chơi đàn"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r037",
+   "text": "My children are very different. Nam can swim very well, but he can't ride a bike. Ha can ride a bike and draw beautiful pictures. She can't swim. Who can cook? Only their father!",
+   "vi": "Hai con tôi rất khác nhau. Nam bơi giỏi nhưng không biết đi xe đạp. Hà biết đi xe đạp và vẽ đẹp, nhưng không biết bơi. Ai nấu được ăn? Chỉ có bố!",
+   "questions": [
+    {
+     "q": "Nam không làm được gì?",
+     "options": [
+      "vẽ",
+      "bơi",
+      "đi xe đạp"
+     ],
+     "answer": "đi xe đạp"
+    },
+    {
+     "q": "Ai biết nấu ăn?",
+     "options": [
+      "bố",
+      "Nam",
+      "Hà"
+     ],
+     "answer": "bố"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn biết bơi không?",
+    "answers": [
+     "Can you swim?",
+     "Do you know how to swim?"
+    ]
+   },
+   {
+    "vi": "Tôi không biết lái xe.",
+    "answers": [
+     "I cannot drive.",
+     "I do not know how to drive."
+    ]
+   },
+   {
+    "audio_id": "e037-d01",
+    "answers": [
+     "We're having a party on Sunday. Can you cook?"
+    ]
+   },
+   {
+    "audio_id": "e037-d03",
+    "answers": [
+     "Great. Can your brother sing?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I can't swim.",
+    "My husband can fix things."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi nhau biết làm gì, chuẩn bị tổ chức bữa tiệc",
+  "role": "một người bạn đang phân công việc"
+ },
+ "pron": {
+  "title": "can và can't",
+  "explain": "Can trong câu khẳng định đọc nhẹ /kən/, nhấn vào động từ. Can't đọc rõ và dài /kænt/. Nghe nhầm hai từ này là nghĩa ngược hẳn.",
+  "words": [
+   {
+    "id": "w07-01",
+    "en": "can",
+    "ipa": "kæn"
+   },
+   {
+    "id": "w07-02",
+    "en": "can't",
+    "ipa": "kænt"
+   },
+   {
+    "id": "w07-03",
+    "en": "swim",
+    "ipa": "swɪm"
+   },
+   {
+    "id": "w07-04",
+    "en": "drive",
+    "ipa": "draɪv"
+   },
+   {
+    "id": "w07-05",
+    "en": "left",
+    "ipa": "lɛft"
+   },
+   {
+    "id": "w07-06",
+    "en": "right",
+    "ipa": "raɪt"
+   }
+  ]
+ }
 }

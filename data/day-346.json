@@ -1,0 +1,470 @@
+{
+ "day": 346,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Xem phim bằng tiếng Anh",
+ "hero": "🎬",
+ "goal": "Bàn về phim: diễn xuất, thể loại, điều hay và điều dở.",
+ "vocab": [
+  {
+   "id": "e346-v01",
+   "en": "subtitle",
+   "vi": "phụ đề",
+   "emoji": "💬",
+   "ipa": "ˈsʌbtaɪtəl"
+  },
+  {
+   "id": "e346-v02",
+   "en": "dubbed",
+   "vi": "được lồng tiếng",
+   "emoji": "🎙️",
+   "ipa": "dʌbd"
+  },
+  {
+   "id": "e346-v03",
+   "en": "cast",
+   "vi": "dàn diễn viên",
+   "emoji": "🎭",
+   "ipa": "kæst"
+  },
+  {
+   "id": "e346-v04",
+   "en": "director",
+   "vi": "đạo diễn",
+   "emoji": "🎬",
+   "ipa": "dɪˈrɛktər"
+  },
+  {
+   "id": "e346-v05",
+   "en": "genre",
+   "vi": "thể loại",
+   "emoji": "🗂️",
+   "ipa": "ˈʒɑːnrə"
+  },
+  {
+   "id": "e346-v06",
+   "en": "sequel",
+   "vi": "phần phim tiếp theo",
+   "emoji": "2️⃣",
+   "ipa": "ˈsiːkwəl"
+  },
+  {
+   "id": "e346-v07",
+   "en": "soundtrack",
+   "vi": "nhạc phim",
+   "emoji": "🎼",
+   "ipa": "ˈsaʊndtræk"
+  },
+  {
+   "id": "e346-v08",
+   "en": "acting",
+   "vi": "lối diễn xuất",
+   "emoji": "🤹",
+   "ipa": "ˈæktɪŋ"
+  },
+  {
+   "id": "e346-v09",
+   "en": "plot twist",
+   "vi": "cú bẻ lái bất ngờ",
+   "emoji": "🔀",
+   "ipa": "plɑːt twɪst"
+  },
+  {
+   "id": "e346-v10",
+   "en": "binge-watch",
+   "vi": "xem một lèo nhiều tập",
+   "emoji": "🛋️",
+   "ipa": "bɪndʒ wɑːtʃ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e346-p01",
+   "en": "I watch with English subtitles.",
+   "vi": "Tôi xem có phụ đề tiếng Anh.",
+   "reply_en": "Not Vietnamese ones?"
+  },
+  {
+   "id": "e346-p02",
+   "en": "The acting was brilliant, but the ending dragged.",
+   "vi": "Diễn xuất tuyệt nhưng đoạn cuối lê thê.",
+   "reply_en": "I heard that."
+  },
+  {
+   "id": "e346-p03",
+   "en": "I didn't see that twist coming.",
+   "vi": "Tôi không ngờ tới cú bẻ lái đó.",
+   "reply_en": "Don't tell me!"
+  },
+  {
+   "id": "e346-p04",
+   "en": "It's not my kind of movie.",
+   "vi": "Đó không phải kiểu phim của tôi.",
+   "reply_en": "What do you like?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Đánh giá cân bằng",
+  "explain_vi": "Khen, chê rồi khuyên: The story was slow; nevertheless, it's worth seeing. Nhấn bằng What really worked was...",
+  "examples": [
+   "What really worked was the music.",
+   "I'd give it seven out of ten."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e346-v05",
+   "say": "genre",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thể loại",
+    "xem một lèo nhiều tập",
+    "cú bẻ lái bất ngờ"
+   ],
+   "answer": "thể loại",
+   "show": "genre: thể loại"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e346-v03",
+   "say": "cast",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "dàn diễn viên",
+    "thể loại",
+    "phụ đề"
+   ],
+   "answer": "dàn diễn viên",
+   "show": "cast: dàn diễn viên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e346-v02",
+   "say": "dubbed",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "dubbed",
+    "subtitle",
+    "director"
+   ],
+   "answer": "dubbed",
+   "show": "dubbed: được lồng tiếng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e346-v01",
+   "say": "subtitle",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "dubbed",
+    "subtitle",
+    "soundtrack"
+   ],
+   "answer": "subtitle",
+   "show": "subtitle: phụ đề"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "plot twist",
+     "cú bẻ lái bất ngờ"
+    ],
+    [
+     "director",
+     "đạo diễn"
+    ],
+    [
+     "sequel",
+     "phần phim tiếp theo"
+    ],
+    [
+     "dubbed",
+     "được lồng tiếng"
+    ],
+    [
+     "genre",
+     "thể loại"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cú bẻ lái bất ngờ",
+   "options": [
+    "genre",
+    "cast",
+    "plot twist"
+   ],
+   "answer": "plot twist"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đạo diễn",
+   "options": [
+    "sequel",
+    "plot twist",
+    "director"
+   ],
+   "answer": "director"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What really worked ___ the music.",
+   "options": [
+    "was",
+    "did",
+    "were"
+   ],
+   "answer": "was",
+   "show": "What really worked was the music."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The movie was ___ by a young woman.",
+   "options": [
+    "directing",
+    "directed",
+    "direct"
+   ],
+   "answer": "directed",
+   "show": "The movie was directed by a young woman."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's worth ___ twice.",
+   "options": [
+    "watching",
+    "watch",
+    "to watch"
+   ],
+   "answer": "watching",
+   "show": "It's worth watching twice."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I didn't see the twist ___.",
+   "options": [
+    "to come",
+    "coming",
+    "came"
+   ],
+   "answer": "coming",
+   "show": "I didn't see the twist coming."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đó không phải kiểu phim của tôi.",
+   "words": [
+    "my",
+    "movie",
+    "not",
+    "it's",
+    "of",
+    "kind"
+   ],
+   "answer": "it's not my kind of movie",
+   "show": "It's not my kind of movie."
+  },
+  {
+   "type": "arrange",
+   "vi": "Diễn xuất tuyệt nhưng đoạn cuối lê thê.",
+   "words": [
+    "was",
+    "but",
+    "the",
+    "acting",
+    "brilliant",
+    "the",
+    "dragged",
+    "ending"
+   ],
+   "answer": "the acting was brilliant but the ending dragged",
+   "show": "The acting was brilliant, but the ending dragged."
+  },
+  {
+   "type": "type",
+   "audio_id": "e346-p01",
+   "say": "I watch with English subtitles.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I watch with English subtitles."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e346-d01",
+     "who": "A",
+     "en": "You've seen that movie. Should I go?",
+     "vi": ""
+    },
+    {
+     "id": "e346-d02",
+     "who": "B",
+     "en": "It depends. Do you like people staring at rice fields?",
+     "vi": ""
+    },
+    {
+     "id": "e346-d03",
+     "who": "A",
+     "en": "For how long?",
+     "vi": ""
+    },
+    {
+     "id": "e346-d04",
+     "who": "B",
+     "en": "There's one stare I'd put at four minutes.",
+     "vi": ""
+    },
+    {
+     "id": "e346-d05",
+     "who": "A",
+     "en": "So you hated it.",
+     "vi": ""
+    },
+    {
+     "id": "e346-d06",
+     "who": "B",
+     "en": "No. By the end I was crying into my popcorn.",
+     "vi": ""
+    },
+    {
+     "id": "e346-d07",
+     "who": "A",
+     "en": "What happened?",
+     "vi": ""
+    },
+    {
+     "id": "e346-d08",
+     "who": "B",
+     "en": "The father finally says one sentence. I'd waited two hours for it.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is a weakness of the movie?",
+     "options": [
+      "Very long, slow shots",
+      "Loud music",
+      "Bad acting"
+     ],
+     "answer": "Very long, slow shots"
+    },
+    {
+     "q": "How did the speaker feel at the end?",
+     "options": [
+      "Angry",
+      "Bored",
+      "Moved to tears"
+     ],
+     "answer": "Moved to tears"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r346",
+   "text": "I learned a good part of my English from one movie, which I saw twenty-six times. It was not a great movie. A woman inherits a failing bakery in a snowy town and is rude to a man in a plaid shirt, whom she later marries. I chose it because they spoke slowly and nothing surprising happened. The first time I watched with Vietnamese subtitles, the next few times with English ones, and after that with none. Somewhere around the twelfth viewing I stopped translating. By the twentieth I could say the lines before the actors did, in their voices, which my family found very hard to bear. I have never seen snow or run a bakery. But when a foreign customer complained at our shop, I heard myself say, \"I hear you, and I want to make this right,\" exactly as she says it to the man in the shirt.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did the writer choose this movie?",
+     "options": [
+      "The speech was slow and predictable",
+      "It had won many prizes",
+      "It was about Vietnam"
+     ],
+     "answer": "The speech was slow and predictable"
+    },
+    {
+     "q": "What happened with a foreign customer?",
+     "options": [
+      "A line from the movie came out naturally",
+      "The customer sang a song",
+      "The writer forgot everything"
+     ],
+     "answer": "A line from the movie came out naturally"
+    },
+    {
+     "q": "How many times did the writer see the movie?",
+     "options": [
+      "Twelve",
+      "Twenty-six",
+      "Twenty"
+     ],
+     "answer": "Twenty-six"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bộ phim này đáng xem.",
+    "answers": [
+     "This movie is worth watching.",
+     "This film is worth watching.",
+     "This movie is worth seeing.",
+     "This film is worth seeing."
+    ]
+   },
+   {
+    "vi": "Tôi xem phim có phụ đề tiếng Anh.",
+    "answers": [
+     "I watch movies with English subtitles.",
+     "I watch films with English subtitles."
+    ]
+   },
+   {
+    "audio_id": "e346-d01",
+    "answers": [
+     "You've seen that movie. Should I go?"
+    ]
+   },
+   {
+    "audio_id": "e346-d03",
+    "answers": [
+     "For how long?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Đánh giá một bộ phim: điều hay, điều dở, có nên xem không.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bàn một bộ phim vừa xem với người chưa xem",
+  "role": "một người bạn đang phân vân mua vé"
+ },
+ "pron": {
+  "title": "Ngữ điệu khi trình bày",
+  "explain": "Xuống giọng dứt khoát khi hết ý, giữ giọng hơi cao khi còn nói tiếp. Đều đều một giọng khiến người nghe lơ đãng dù câu cú đúng hết.",
+  "words": [
+   {
+    "id": "w58-01",
+    "en": "first, the price",
+    "ipa": "fɜːrst ðə praɪs"
+   },
+   {
+    "id": "w58-02",
+    "en": "second, the time",
+    "ipa": "ˈsɛkənd ðə taɪm"
+   },
+   {
+    "id": "w58-03",
+    "en": "thank you for listening",
+    "ipa": "θæŋk juː fɔːr ˈlɪsənɪŋ"
+   },
+   {
+    "id": "w58-04",
+    "en": "are there any questions",
+    "ipa": "ɑːr ðɛr ˈɛni ˈkwɛstʃənz"
+   }
+  ]
+ }
+}

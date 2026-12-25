@@ -1,258 +1,461 @@
 {
-  "day": 112,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Nhờ vả và cảm ơn",
-  "hero": "🙏",
-  "goal": "Cuối ngày bạn có thể: nhờ giúp đỡ và cảm ơn đúng cách.",
-  "vocab": [
-    {
-      "id": "d112-v01",
-      "en": "favor",
-      "vi": "việc nhờ giúp",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d112-v02",
-      "en": "help",
-      "vi": "giúp",
-      "emoji": "🆘"
-    },
-    {
-      "id": "d112-v03",
-      "en": "borrow",
-      "vi": "mượn",
-      "emoji": "📥"
-    },
-    {
-      "id": "d112-v04",
-      "en": "lend",
-      "vi": "cho mượn",
-      "emoji": "📤"
-    },
-    {
-      "id": "d112-v05",
-      "en": "appreciate",
-      "vi": "biết ơn",
-      "emoji": "💗"
-    },
-    {
-      "id": "d112-v06",
-      "en": "no problem",
-      "vi": "không sao",
-      "emoji": "👍"
-    },
-    {
-      "id": "d112-v07",
-      "en": "mind",
-      "vi": "phiền",
-      "emoji": "🙏"
-    },
-    {
-      "id": "d112-v08",
-      "en": "thanks a lot",
-      "vi": "cảm ơn nhiều",
-      "emoji": "🙇"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d112-p01",
-      "en": "Could you do me a favor?",
-      "vi": "Bạn giúp tôi một việc được không?",
-      "reply_en": "Sure, what is it?"
-    },
-    {
-      "id": "d112-p02",
-      "en": "Could I borrow your pen?",
-      "vi": "Tôi mượn bút của bạn được không?",
-      "reply_en": "Of course."
-    },
-    {
-      "id": "d112-p03",
-      "en": "Would you mind opening the window?",
-      "vi": "Bạn mở giúp cửa sổ được không?",
-      "reply_en": "Not at all."
-    },
-    {
-      "id": "d112-p04",
-      "en": "I really appreciate your help.",
-      "vi": "Tôi thật sự biết ơn sự giúp đỡ của bạn.",
-      "reply_en": "No problem."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Would you mind...?",
-    "explain_vi": "Would you mind + V-ing? lịch sự. Trả lời Not at all / Of course not nghĩa là đồng ý (không phiền). Từ chối: I'm sorry, but...",
-    "examples": [
-      "Would you mind waiting?"
-    ]
+ "day": 112,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Đi tham quan",
+ "hero": "🏯",
+ "goal": "Hỏi giờ mở cửa, giá vé và nghe hướng dẫn.",
+ "vocab": [
+  {
+   "id": "e112-v01",
+   "en": "entrance fee",
+   "vi": "phí vào cửa",
+   "emoji": "🎟️",
+   "ipa": "ˈɛntrəns fiː"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d112-v04",
-      "options": [
-        "lend",
-        "borrow",
-        "no problem"
-      ],
-      "answer": "lend"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d112-v02",
-      "options": [
-        "mind",
-        "borrow",
-        "help"
-      ],
-      "answer": "help"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d112-v03",
-      "options": [
-        "mind",
-        "lend",
-        "borrow"
-      ],
-      "answer": "borrow"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d112-v07",
-      "options": [
-        "mind",
-        "thanks a lot",
-        "appreciate"
-      ],
-      "answer": "mind"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "lend",
-          "cho mượn"
-        ],
-        [
-          "borrow",
-          "mượn"
-        ],
-        [
-          "thanks a lot",
-          "cảm ơn nhiều"
-        ],
-        [
-          "appreciate",
-          "biết ơn"
-        ],
-        [
-          "help",
-          "giúp"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "mượn",
-      "options": [
-        "favor",
-        "borrow",
-        "thanks a lot"
-      ],
-      "answer": "borrow"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "phiền",
-      "options": [
-        "appreciate",
-        "mind",
-        "thanks a lot"
-      ],
-      "answer": "mind"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn giúp tôi một việc được không?",
-      "words": [
-        "you",
-        "do",
-        "a",
-        "Could",
-        "me",
-        "favor?"
-      ],
-      "answer": "Could you do me a favor?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi mượn bút của bạn được không?",
-      "words": [
-        "I",
-        "borrow",
-        "pen?",
-        "your",
-        "Could"
-      ],
-      "answer": "Could I borrow your pen?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn mở giúp cửa sổ được không?",
-      "words": [
-        "Would",
-        "you",
-        "opening",
-        "the",
-        "window?",
-        "mind"
-      ],
-      "answer": "Would you mind opening the window?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thật sự biết ơn sự giúp đỡ của bạn.",
-      "words": [
-        "really",
-        "your",
-        "appreciate",
-        "I",
-        "help."
-      ],
-      "answer": "I really appreciate your help."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Could you do me a ____?",
-      "options": [
-        "favor",
-        "appreciate",
-        "borrow"
-      ],
-      "answer": "favor"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Could I borrow ____ pen?",
-      "options": [
-        "borrow",
-        "favor",
-        "your"
-      ],
-      "answer": "your"
-    }
-  ],
-  "review_from": [
-    110,
-    111
-  ],
-  "speaking": {
-    "scenario_vi": "Nhờ giúp đỡ và cảm ơn đúng cách",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 112/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Nhờ giúp đỡ và cảm ơn đúng cách\nTÌNH HUỐNG: Nhờ giúp đỡ và cảm ơn đúng cách. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Could you do me a favor?; Could I borrow your pen?; Would you mind opening the window?; I really appreciate your help.; favor; help; borrow; lend\nCỤM CŨ CẦN GÀI LẠI: Happy birthday!; Congratulations on your new job!\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e112-v02",
+   "en": "opening hours",
+   "vi": "giờ mở cửa",
+   "emoji": "🕘",
+   "ipa": "ˈoʊpənɪŋ aʊərz"
+  },
+  {
+   "id": "e112-v03",
+   "en": "guide",
+   "vi": "hướng dẫn viên",
+   "emoji": "🚩",
+   "ipa": "ɡaɪd"
+  },
+  {
+   "id": "e112-v04",
+   "en": "tour",
+   "vi": "chuyến tham quan",
+   "emoji": "🚶",
+   "ipa": "tʊr"
+  },
+  {
+   "id": "e112-v05",
+   "en": "palace",
+   "vi": "cung điện",
+   "emoji": "🏯",
+   "ipa": "ˈpælɪs"
+  },
+  {
+   "id": "e112-v06",
+   "en": "century",
+   "vi": "thế kỷ",
+   "emoji": "📜",
+   "ipa": "ˈsɛntʃəri"
+  },
+  {
+   "id": "e112-v07",
+   "en": "king",
+   "vi": "vua",
+   "emoji": "🤴",
+   "ipa": "kɪŋ"
+  },
+  {
+   "id": "e112-v08",
+   "en": "queen",
+   "vi": "hoàng hậu",
+   "emoji": "👸",
+   "ipa": "kwiːn"
+  },
+  {
+   "id": "e112-v09",
+   "en": "gift shop",
+   "vi": "quầy lưu niệm",
+   "emoji": "🎁",
+   "ipa": "ɡɪft ʃɑːp"
+  },
+  {
+   "id": "e112-v10",
+   "en": "exit",
+   "vi": "lối ra",
+   "emoji": "🚪",
+   "ipa": "ˈɛɡzɪt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e112-p01",
+   "en": "How much is the entrance fee?",
+   "vi": "Vé vào cửa bao nhiêu?",
+   "reply_en": "Eight dollars for adults."
+  },
+  {
+   "id": "e112-p02",
+   "en": "What time does it close?",
+   "vi": "Mấy giờ đóng cửa?",
+   "reply_en": "At half past five."
+  },
+  {
+   "id": "e112-p03",
+   "en": "This palace was built in the nineteenth century.",
+   "vi": "Cung điện này xây từ thế kỷ 19.",
+   "reply_en": "It's amazing."
+  },
+  {
+   "id": "e112-p04",
+   "en": "Please don't touch anything.",
+   "vi": "Xin đừng chạm vào hiện vật.",
+   "reply_en": "Of course."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Nghe hiểu lời thuyết minh",
+  "explain_vi": "Câu was built, was used là bị động quá khứ: cái gì đã được xây, được dùng. Sẽ học kỹ sau, nay tập nghe hiểu.",
+  "examples": [
+   "It was built in 1833.",
+   "This room was used by the king."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e112-v05",
+   "say": "palace",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "vua",
+    "cung điện",
+    "giờ mở cửa"
+   ],
+   "answer": "cung điện",
+   "show": "palace: cung điện"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e112-v02",
+   "say": "opening hours",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chuyến tham quan",
+    "giờ mở cửa",
+    "phí vào cửa"
+   ],
+   "answer": "giờ mở cửa",
+   "show": "opening hours: giờ mở cửa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e112-v10",
+   "say": "exit",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "gift shop",
+    "century",
+    "exit"
+   ],
+   "answer": "exit",
+   "show": "exit: lối ra"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e112-v07",
+   "say": "king",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "king",
+    "queen",
+    "exit"
+   ],
+   "answer": "king",
+   "show": "king: vua"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "guide",
+     "hướng dẫn viên"
+    ],
+    [
+     "exit",
+     "lối ra"
+    ],
+    [
+     "tour",
+     "chuyến tham quan"
+    ],
+    [
+     "entrance fee",
+     "phí vào cửa"
+    ],
+    [
+     "century",
+     "thế kỷ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hoàng hậu",
+   "options": [
+    "queen",
+    "gift shop",
+    "opening hours"
+   ],
+   "answer": "queen"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phí vào cửa",
+   "options": [
+    "entrance fee",
+    "queen",
+    "king"
+   ],
+   "answer": "entrance fee"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How much ___ the tickets?",
+   "options": [
+    "is",
+    "does",
+    "are"
+   ],
+   "answer": "are",
+   "show": "How much are the tickets?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Children under six get in ___ free.",
+   "options": [
+    "at",
+    "for",
+    "with"
+   ],
+   "answer": "for",
+   "show": "Children under six get in for free."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The museum is open ___ eight to five.",
+   "options": [
+    "at",
+    "in",
+    "from"
+   ],
+   "answer": "from",
+   "show": "The museum is open from eight to five."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The guide showed us ___ the palace.",
+   "options": [
+    "around",
+    "with",
+    "at"
+   ],
+   "answer": "around",
+   "show": "The guide showed us around the palace."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cung điện này xây từ thế kỷ 19.",
+   "words": [
+    "the",
+    "nineteenth",
+    "was",
+    "This",
+    "in",
+    "century",
+    "palace",
+    "built"
+   ],
+   "answer": "This palace was built in the nineteenth century",
+   "show": "This palace was built in the nineteenth century."
+  },
+  {
+   "type": "arrange",
+   "vi": "Xin đừng chạm vào hiện vật.",
+   "words": [
+    "don't",
+    "Please",
+    "anything",
+    "touch"
+   ],
+   "answer": "Please don't touch anything",
+   "show": "Please don't touch anything.",
+   "also": [
+    "don't touch anything please"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e112-p04",
+   "say": "Please don't touch anything.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Please don't touch anything."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e112-d01",
+     "who": "A",
+     "en": "Good morning. Two adults and one child, please.",
+     "vi": "Chào chị. Cho hai vé người lớn, một trẻ em."
+    },
+    {
+     "id": "e112-d02",
+     "who": "B",
+     "en": "That's twenty dollars. The next English tour is at ten.",
+     "vi": "Hai mươi đô. Tour tiếng Anh kế tiếp lúc mười giờ."
+    },
+    {
+     "id": "e112-d03",
+     "who": "A",
+     "en": "How long does the tour take?",
+     "vi": "Tour kéo dài bao lâu?"
+    },
+    {
+     "id": "e112-d04",
+     "who": "B",
+     "en": "About an hour and a half.",
+     "vi": "Khoảng một tiếng rưỡi."
+    },
+    {
+     "id": "e112-d05",
+     "who": "A",
+     "en": "Can we take photos inside?",
+     "vi": "Bên trong chụp ảnh được không?"
+    },
+    {
+     "id": "e112-d06",
+     "who": "B",
+     "en": "Outside, yes. Inside the main hall, no.",
+     "vi": "Bên ngoài thì được. Trong đại điện thì không."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "When does the English tour start?",
+     "options": [
+      "At half past one",
+      "At two",
+      "At ten"
+     ],
+     "answer": "At ten"
+    },
+    {
+     "q": "Where can't they take photos?",
+     "options": [
+      "Inside the main hall",
+      "In the garden",
+      "At the gate"
+     ],
+     "answer": "Inside the main hall"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r112",
+   "text": "Welcome to the Imperial City of Hue. It was built in the early nineteenth century. Kings of the Nguyen family lived here for many years. Today, workers are still repairing parts of the city. Please follow your guide, stay on the paths, and drink enough water, because it can be very hot. If you want to learn more, you can rent an audio guide in English for three dollars. Near the exit, there is a small garden where you can sit and have a cup of lotus tea. The best time to take photos is late in the afternoon, when the walls turn gold.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Where is this Imperial City?",
+     "options": [
+      "In Hue",
+      "In Hanoi",
+      "In Hoi An"
+     ],
+     "answer": "In Hue"
+    },
+    {
+     "q": "What should visitors do?",
+     "options": [
+      "Stay on the paths",
+      "Touch the walls",
+      "Go alone"
+     ],
+     "answer": "Stay on the paths"
+    },
+    {
+     "q": "What can visitors rent?",
+     "options": [
+      "A bike",
+      "An audio guide",
+      "A costume"
+     ],
+     "answer": "An audio guide"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Vé vào cửa bao nhiêu tiền?",
+    "answers": [
+     "How much is the entrance fee?",
+     "How much is a ticket?",
+     "How much is the ticket?",
+     "How much are the tickets?",
+     "How much does a ticket cost?"
+    ]
+   },
+   {
+    "vi": "Mấy giờ thì đóng cửa?",
+    "answers": [
+     "What time does it close?",
+     "When does it close?",
+     "What time do you close?"
+    ]
+   },
+   {
+    "audio_id": "e112-d05",
+    "answers": [
+     "Can we take photos inside?"
+    ]
+   },
+   {
+    "audio_id": "e112-d06",
+    "answers": [
+     "Outside, yes. Inside the main hall, no."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể về một nơi bạn từng tham quan: ở đâu, có gì, bạn thấy thế nào.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Mua vé và tham gia tour ở một di tích",
+  "role": "hướng dẫn viên du lịch"
+ },
+ "pron": {
+  "title": "Ngữ điệu câu hỏi",
+  "explain": "Câu hỏi có/không thường lên giọng ở cuối. Câu hỏi có từ để hỏi (what, where) thường xuống giọng.",
+  "words": [
+   {
+    "id": "w19-01",
+    "en": "Are you ready",
+    "ipa": "ɑːr juː ˈrɛdi"
+   },
+   {
+    "id": "w19-02",
+    "en": "Is it far",
+    "ipa": "ɪz ɪt fɑːr"
+   },
+   {
+    "id": "w19-03",
+    "en": "Where is it",
+    "ipa": "wɛr ɪz ɪt"
+   },
+   {
+    "id": "w19-04",
+    "en": "What time is it",
+    "ipa": "wʌt taɪm ɪz ɪt"
+   }
+  ]
+ }
 }

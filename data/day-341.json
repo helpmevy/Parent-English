@@ -1,0 +1,477 @@
+{
+ "day": 341,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Việc làm ngày mai",
+ "hero": "🔭",
+ "goal": "Dự đoán có lý lẽ về nghề nghiệp và học thêm.",
+ "vocab": [
+  {
+   "id": "e341-v01",
+   "en": "automation",
+   "vi": "sự tự động hóa",
+   "emoji": "🤖",
+   "ipa": "ˌɔːtəˈmeɪʃən"
+  },
+  {
+   "id": "e341-v02",
+   "en": "remote work",
+   "vi": "làm việc từ xa",
+   "emoji": "🏝️",
+   "ipa": "rɪˈmoʊt wɜːrk"
+  },
+  {
+   "id": "e341-v03",
+   "en": "freelance",
+   "vi": "làm nghề tự do",
+   "emoji": "🎒",
+   "ipa": "ˈfriːlæns"
+  },
+  {
+   "id": "e341-v04",
+   "en": "upskill",
+   "vi": "nâng cao tay nghề",
+   "emoji": "📈",
+   "ipa": "ˈʌpskɪl"
+  },
+  {
+   "id": "e341-v05",
+   "en": "lifelong learning",
+   "vi": "học suốt đời",
+   "emoji": "♾️",
+   "ipa": "ˈlaɪflɔːŋ ˈlɜːrnɪŋ"
+  },
+  {
+   "id": "e341-v06",
+   "en": "job market",
+   "vi": "thị trường việc làm",
+   "emoji": "🛒",
+   "ipa": "dʒɑːb ˈmɑːrkɪt"
+  },
+  {
+   "id": "e341-v07",
+   "en": "outdated",
+   "vi": "đã lỗi thời",
+   "emoji": "📼",
+   "ipa": "aʊtˈdeɪtɪd"
+  },
+  {
+   "id": "e341-v08",
+   "en": "digital",
+   "vi": "thuộc về kỹ thuật số",
+   "emoji": "💻",
+   "ipa": "ˈdɪdʒɪtəl"
+  },
+  {
+   "id": "e341-v09",
+   "en": "human touch",
+   "vi": "hơi ấm của con người",
+   "emoji": "🤲",
+   "ipa": "ˈhjuːmən tʌtʃ"
+  },
+  {
+   "id": "e341-v10",
+   "en": "in demand",
+   "vi": "đang được săn đón",
+   "emoji": "🔥",
+   "ipa": "ɪn dɪˈmænd"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e341-p01",
+   "en": "Some skills will soon be outdated.",
+   "vi": "Vài kỹ năng rồi sẽ sớm lỗi thời.",
+   "reply_en": "Which ones?"
+  },
+  {
+   "id": "e341-p02",
+   "en": "Caregivers will still be in demand.",
+   "vi": "Người làm nghề chăm sóc vẫn sẽ đắt giá.",
+   "reply_en": "Machines can't hug."
+  },
+  {
+   "id": "e341-p03",
+   "en": "I'm taking a course to upskill.",
+   "vi": "Tôi đang theo một khóa nâng tay nghề.",
+   "reply_en": "Good timing."
+  },
+  {
+   "id": "e341-p04",
+   "en": "Nothing replaces the human touch.",
+   "vi": "Không gì thay được hơi ấm con người.",
+   "reply_en": "I hope you're right."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Dự đoán có lý lẽ",
+  "explain_vi": "I expect..., It's likely that..., Chances are..., There's no guarantee that... Thêm because thì lời đoán đáng nghe hơn.",
+  "examples": [
+   "Chances are prices will rise.",
+   "It's unlikely to vanish."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e341-v08",
+   "say": "digital",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thuộc về kỹ thuật số",
+    "nâng cao tay nghề",
+    "đã lỗi thời"
+   ],
+   "answer": "thuộc về kỹ thuật số",
+   "show": "digital: thuộc về kỹ thuật số"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e341-v06",
+   "say": "job market",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "làm việc từ xa",
+    "đã lỗi thời",
+    "thị trường việc làm"
+   ],
+   "answer": "thị trường việc làm",
+   "show": "job market: thị trường việc làm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e341-v05",
+   "say": "lifelong learning",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "lifelong learning",
+    "automation",
+    "remote work"
+   ],
+   "answer": "lifelong learning",
+   "show": "lifelong learning: học suốt đời"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e341-v03",
+   "say": "freelance",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "lifelong learning",
+    "human touch",
+    "freelance"
+   ],
+   "answer": "freelance",
+   "show": "freelance: làm nghề tự do"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "outdated",
+     "đã lỗi thời"
+    ],
+    [
+     "remote work",
+     "làm việc từ xa"
+    ],
+    [
+     "human touch",
+     "hơi ấm của con người"
+    ],
+    [
+     "lifelong learning",
+     "học suốt đời"
+    ],
+    [
+     "automation",
+     "sự tự động hóa"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sự tự động hóa",
+   "options": [
+    "in demand",
+    "automation",
+    "job market"
+   ],
+   "answer": "automation"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "làm việc từ xa",
+   "options": [
+    "digital",
+    "remote work",
+    "in demand"
+   ],
+   "answer": "remote work"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There's no guarantee ___ it will last.",
+   "options": [
+    "that",
+    "of",
+    "what"
+   ],
+   "answer": "that",
+   "show": "There's no guarantee that it will last."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I expect ___ more people will work from home.",
+   "options": [
+    "to",
+    "that",
+    "of"
+   ],
+   "answer": "that",
+   "show": "I expect that more people will work from home."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Chances ___ that many jobs will change.",
+   "options": [
+    "is",
+    "are",
+    "be"
+   ],
+   "answer": "are",
+   "show": "Chances are that many jobs will change."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "These skills are very much ___ demand.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "in",
+   "show": "These skills are very much in demand."
+  },
+  {
+   "type": "arrange",
+   "vi": "Vài kỹ năng rồi sẽ sớm lỗi thời.",
+   "words": [
+    "skills",
+    "some",
+    "soon",
+    "be",
+    "will",
+    "outdated"
+   ],
+   "answer": "some skills will soon be outdated",
+   "show": "Some skills will soon be outdated."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi đang theo một khóa nâng tay nghề.",
+   "words": [
+    "taking",
+    "course",
+    "I'm",
+    "upskill",
+    "to",
+    "a"
+   ],
+   "answer": "I'm taking a course to upskill",
+   "show": "I'm taking a course to upskill."
+  },
+  {
+   "type": "type",
+   "audio_id": "e341-p02",
+   "say": "Caregivers will still be in demand.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Caregivers will still be in demand."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e341-d01",
+     "who": "A",
+     "en": "My son wants to drive trucks. Will there still be any drivers?",
+     "vi": ""
+    },
+    {
+     "id": "e341-d02",
+     "who": "B",
+     "en": "For a good while, I'd think. Our roads are full of surprises.",
+     "vi": ""
+    },
+    {
+     "id": "e341-d03",
+     "who": "A",
+     "en": "And in thirty years?",
+     "vi": ""
+    },
+    {
+     "id": "e341-d04",
+     "who": "B",
+     "en": "Nobody knows. I was told that typing would always be needed.",
+     "vi": ""
+    },
+    {
+     "id": "e341-d05",
+     "who": "A",
+     "en": "So what should I tell him?",
+     "vi": ""
+    },
+    {
+     "id": "e341-d06",
+     "who": "B",
+     "en": "To learn how to learn something else.",
+     "vi": ""
+    },
+    {
+     "id": "e341-d07",
+     "who": "A",
+     "en": "That's not a job.",
+     "vi": ""
+    },
+    {
+     "id": "e341-d08",
+     "who": "B",
+     "en": "No. It's what gets you the second one.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the parent worried about?",
+     "options": [
+      "The son's health",
+      "Whether driving jobs will last",
+      "The cost of school"
+     ],
+     "answer": "Whether driving jobs will last"
+    },
+    {
+     "q": "What advice is given?",
+     "options": [
+      "To study typing",
+      "To stay at home",
+      "To learn how to learn new things"
+     ],
+     "answer": "To learn how to learn new things"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r341",
+   "text": "My grandfather was a town crier. He walked about with a metal cone and announced meetings, vaccinations and lost buffaloes. Then loudspeakers arrived. My mother was a typist, and typed other people's letters until other people began to type their own. I entered figures into computers for six years, and last spring a program started doing in a morning what had taken our office a week. At dinner I said that our family had a gift for choosing work that was about to disappear. My grandmother disagreed. Your grandfather, she said, was never paid for the shouting. He was paid because when a buffalo was lost, he knew whose it was, whose field it liked and who would lie about it. I have thought about this often. The program is very quick with numbers. It has no idea which of our customers is lying.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was the grandfather really paid for?",
+     "options": [
+      "Having a loud voice",
+      "Knowing the people and their habits",
+      "Owning buffaloes"
+     ],
+     "answer": "Knowing the people and their habits"
+    },
+    {
+     "q": "What can the program not do?",
+     "options": [
+      "Know which customers are lying",
+      "Replace the typist",
+      "Work quickly with numbers"
+     ],
+     "answer": "Know which customers are lying"
+    },
+    {
+     "q": "What was the mother's old job?",
+     "options": [
+      "Making announcements",
+      "Selling buffaloes",
+      "Typing letters"
+     ],
+     "answer": "Typing letters"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi đang học để nâng cao tay nghề.",
+    "answers": [
+     "I am studying to improve my skills.",
+     "I am learning to improve my skills.",
+     "I am taking a course to upskill.",
+     "I am taking a course to improve my skills."
+    ]
+   },
+   {
+    "vi": "Nhiều công việc sẽ thay đổi trong tương lai.",
+    "answers": [
+     "Many jobs will change in the future."
+    ]
+   },
+   {
+    "audio_id": "e341-d05",
+    "answers": [
+     "So what should I tell him?"
+    ]
+   },
+   {
+    "audio_id": "e341-d07",
+    "answers": [
+     "That's not a job."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Nghề nào sẽ còn, nghề nào sẽ mất trong hai mươi năm tới? Vì sao?",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bàn xem con cái nên học nghề gì cho chắc",
+  "role": "một phụ huynh lo lắng"
+ },
+ "pron": {
+  "title": "Giữ âm cuối khi nói nhanh",
+  "explain": "Nói nhanh vẫn phải giữ âm cuối vì đó là thứ phân biệt nghĩa. Người bản ngữ có thể lướt /t/ kẹp giữa hai phụ âm như last night, nhưng -s, -ed và âm cuối đứng trước nguyên âm thì luôn giữ.",
+  "words": [
+   {
+    "id": "w57-01",
+    "en": "last night",
+    "ipa": "læst naɪt"
+   },
+   {
+    "id": "w57-02",
+    "en": "next week",
+    "ipa": "nɛkst wiːk"
+   },
+   {
+    "id": "w57-03",
+    "en": "cold drink",
+    "ipa": "koʊld drɪŋk"
+   },
+   {
+    "id": "w57-04",
+    "en": "asked for",
+    "ipa": "æskt fɔːr"
+   },
+   {
+    "id": "w57-05",
+    "en": "hold the door",
+    "ipa": "hoʊld ðə dɔːr"
+   },
+   {
+    "id": "w57-06",
+    "en": "helped me",
+    "ipa": "hɛlpt miː"
+   }
+  ]
+ }
+}

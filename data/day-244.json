@@ -1,0 +1,470 @@
+{
+ "day": 244,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Món đồ đáng đồng tiền",
+ "hero": "🎒",
+ "goal": "Giới thiệu một món đồ hay dịch vụ và lý do đáng mua.",
+ "vocab": [
+  {
+   "id": "e244-v01",
+   "en": "brand",
+   "vi": "nhãn hiệu",
+   "emoji": "🏷️",
+   "ipa": "brænd"
+  },
+  {
+   "id": "e244-v02",
+   "en": "durable",
+   "vi": "bền bỉ",
+   "emoji": "🪨",
+   "ipa": "ˈdʊrəbəl"
+  },
+  {
+   "id": "e244-v03",
+   "en": "user-friendly",
+   "vi": "dễ dùng",
+   "emoji": "👌",
+   "ipa": "ˈjuːzər ˈfrɛndli"
+  },
+  {
+   "id": "e244-v04",
+   "en": "reliable",
+   "vi": "đáng tin cậy",
+   "emoji": "🤝",
+   "ipa": "rɪˈlaɪəbəl"
+  },
+  {
+   "id": "e244-v05",
+   "en": "good value",
+   "vi": "đáng đồng tiền",
+   "emoji": "💯",
+   "ipa": "ɡʊd ˈvæljuː"
+  },
+  {
+   "id": "e244-v06",
+   "en": "outlast",
+   "vi": "trụ được lâu hơn",
+   "emoji": "🏆",
+   "ipa": "aʊtˈlæst"
+  },
+  {
+   "id": "e244-v07",
+   "en": "lightweight",
+   "vi": "nhẹ cân",
+   "emoji": "🪶",
+   "ipa": "ˈlaɪtweɪt"
+  },
+  {
+   "id": "e244-v08",
+   "en": "waterproof",
+   "vi": "chống thấm nước",
+   "emoji": "☔",
+   "ipa": "ˈwɔːtərˌpruːf"
+  },
+  {
+   "id": "e244-v09",
+   "en": "feature",
+   "vi": "tính năng",
+   "emoji": "⚙️",
+   "ipa": "ˈfiːtʃər"
+  },
+  {
+   "id": "e244-v10",
+   "en": "rechargeable",
+   "vi": "sạc lại được",
+   "emoji": "🔋",
+   "ipa": "rɪˈtʃɑːrdʒəbəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e244-p01",
+   "en": "I've had it for five years and it still works.",
+   "vi": "Tôi dùng năm năm rồi mà nó vẫn chạy tốt.",
+   "reply_en": "That's impressive."
+  },
+  {
+   "id": "e244-p02",
+   "en": "It's a good value.",
+   "vi": "Món này rất đáng đồng tiền.",
+   "reply_en": "How much was it?"
+  },
+  {
+   "id": "e244-p03",
+   "en": "The thing I like best is the battery.",
+   "vi": "Thứ tôi ưng nhất là cục pin.",
+   "reply_en": "How long does it last?"
+  },
+  {
+   "id": "e244-p04",
+   "en": "I'd recommend it to anyone.",
+   "vi": "Ai tôi cũng khuyên nên dùng.",
+   "reply_en": "I'll take a look."
+  }
+ ],
+ "grammar_tip": {
+  "title": "so... that, too... to, enough to",
+  "explain_vi": "so + tính từ + that: đến mức. too + tính từ + to: quá nên không thể. tính từ + enough to: đủ để.",
+  "examples": [
+   "It's so light that I forget it.",
+   "It's small enough to carry."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e244-v05",
+   "say": "good value",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trụ được lâu hơn",
+    "đáng đồng tiền",
+    "nhẹ cân"
+   ],
+   "answer": "đáng đồng tiền",
+   "show": "good value: đáng đồng tiền"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e244-v09",
+   "say": "feature",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chống thấm nước",
+    "tính năng",
+    "bền bỉ"
+   ],
+   "answer": "tính năng",
+   "show": "feature: tính năng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e244-v02",
+   "say": "durable",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "feature",
+    "durable",
+    "reliable"
+   ],
+   "answer": "durable",
+   "show": "durable: bền bỉ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e244-v04",
+   "say": "reliable",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "lightweight",
+    "reliable",
+    "rechargeable"
+   ],
+   "answer": "reliable",
+   "show": "reliable: đáng tin cậy"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "feature",
+     "tính năng"
+    ],
+    [
+     "good value",
+     "đáng đồng tiền"
+    ],
+    [
+     "waterproof",
+     "chống thấm nước"
+    ],
+    [
+     "rechargeable",
+     "sạc lại được"
+    ],
+    [
+     "user-friendly",
+     "dễ dùng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sạc lại được",
+   "options": [
+    "outlast",
+    "reliable",
+    "rechargeable"
+   ],
+   "answer": "rechargeable"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhẹ cân",
+   "options": [
+    "user-friendly",
+    "lightweight",
+    "waterproof"
+   ],
+   "answer": "lightweight"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The box is ___ heavy to lift.",
+   "options": [
+    "such",
+    "too",
+    "enough"
+   ],
+   "answer": "too",
+   "show": "The box is too heavy to lift."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Is it cheap ___ for a student?",
+   "options": [
+    "enough",
+    "so",
+    "too"
+   ],
+   "answer": "enough",
+   "show": "Is it cheap enough for a student?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've ___ it for three years.",
+   "options": [
+    "had",
+    "been having",
+    "have"
+   ],
+   "answer": "had",
+   "show": "I've had it for three years."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's so light ___ I forget it's in my bag.",
+   "options": [
+    "than",
+    "that",
+    "which"
+   ],
+   "answer": "that",
+   "show": "It's so light that I forget it's in my bag."
+  },
+  {
+   "type": "arrange",
+   "vi": "Thứ tôi ưng nhất là cục pin.",
+   "words": [
+    "is",
+    "like",
+    "the",
+    "battery",
+    "best",
+    "the",
+    "thing",
+    "I"
+   ],
+   "answer": "the thing I like best is the battery",
+   "show": "The thing I like best is the battery."
+  },
+  {
+   "type": "arrange",
+   "vi": "Món này rất đáng đồng tiền.",
+   "words": [
+    "it's",
+    "good",
+    "value",
+    "a"
+   ],
+   "answer": "it's a good value",
+   "show": "It's a good value."
+  },
+  {
+   "type": "type",
+   "audio_id": "e244-p02",
+   "say": "It's a good value.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It's a good value."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e244-d01",
+     "who": "A",
+     "en": "Is there one thing you couldn't live without?",
+     "vi": ""
+    },
+    {
+     "id": "e244-d02",
+     "who": "B",
+     "en": "My rice cooker.",
+     "vi": ""
+    },
+    {
+     "id": "e244-d03",
+     "who": "A",
+     "en": "A rice cooker? What's so good about it?",
+     "vi": ""
+    },
+    {
+     "id": "e244-d04",
+     "who": "B",
+     "en": "It's cheap, it's reliable and it never burns anything.",
+     "vi": ""
+    },
+    {
+     "id": "e244-d05",
+     "who": "A",
+     "en": "How long have you had it?",
+     "vi": ""
+    },
+    {
+     "id": "e244-d06",
+     "who": "B",
+     "en": "Eight years. It's already outlasted two phones and a fan.",
+     "vi": ""
+    },
+    {
+     "id": "e244-d07",
+     "who": "A",
+     "en": "Can it do anything else?",
+     "vi": ""
+    },
+    {
+     "id": "e244-d08",
+     "who": "B",
+     "en": "It makes cake. Not good cake, but cake.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What can't the speaker live without?",
+     "options": [
+      "A phone",
+      "A fan",
+      "A rice cooker"
+     ],
+     "answer": "A rice cooker"
+    },
+    {
+     "q": "How long has the speaker had it?",
+     "options": [
+      "Two years",
+      "Eight years",
+      "Eight months"
+     ],
+     "answer": "Eight years"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r244",
+   "text": "My favorite service is a woman called Thu, who mends clothes under the stairs of our building. She has no website and no rating. You drop off a torn shirt in the morning and pick it up at six. Her work is so neat that you cannot find the repair. She also tells you honestly when something is not worth saving, which no shop has ever done for me. Once I brought her an old jacket. She looked at it, looked at me and suggested a funeral.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Where does Thu work?",
+     "options": [
+      "Under the stairs of a building",
+      "In a large shop",
+      "Online"
+     ],
+     "answer": "Under the stairs of a building"
+    },
+    {
+     "q": "What did she mean about the old jacket?",
+     "options": [
+      "It was beyond saving",
+      "It needed a new color",
+      "It needed washing"
+     ],
+     "answer": "It was beyond saving"
+    },
+    {
+     "q": "When can you pick up your shirt?",
+     "options": [
+      "The next morning",
+      "After a week",
+      "At six the same day"
+     ],
+     "answer": "At six the same day"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cái quạt này rất đáng tiền.",
+    "answers": [
+     "This fan is a good value.",
+     "This fan is a great value.",
+     "This fan is good value for money.",
+     "This fan is worth the money.",
+     "This fan is worth it."
+    ]
+   },
+   {
+    "vi": "Tôi dùng nó ba năm rồi.",
+    "answers": [
+     "I have had it for three years.",
+     "I have been using it for three years.",
+     "I have used it for three years."
+    ]
+   },
+   {
+    "audio_id": "e244-d03",
+    "answers": [
+     "A rice cooker? What's so good about it?"
+    ]
+   },
+   {
+    "audio_id": "e244-d07",
+    "answers": [
+     "Can it do anything else?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Khuyên một người bạn có nên mua một món đồ đắt tiền hay không.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Khuyên bạn chọn một món đồ đáng tiền",
+  "role": "một người bạn rất kỹ tính khi mua sắm"
+ },
+ "pron": {
+  "title": "Ngắt nghỉ ở dấu phẩy",
+  "explain": "Khi liệt kê, lên giọng nhẹ ở mỗi món và xuống giọng ở món cuối để người nghe biết bạn đã nói xong. Phần thêm vào giữa hai dấu phẩy thì nghỉ ngắn trước và sau, đọc thấp giọng hơn.",
+  "words": [
+   {
+    "id": "w41-01",
+    "en": "rice, fish, and soup",
+    "ipa": "raɪs fɪʃ ænd suːp"
+   },
+   {
+    "id": "w41-02",
+    "en": "Monday, Tuesday, and Friday",
+    "ipa": "ˈmʌndeɪ ˈtuːzdeɪ ænd ˈfraɪdeɪ"
+   },
+   {
+    "id": "w41-03",
+    "en": "read, write, and speak",
+    "ipa": "riːd raɪt ænd spiːk"
+   },
+   {
+    "id": "w41-04",
+    "en": "my uncle, who is eighty, still drives",
+    "ipa": "maɪ ˈʌŋkəl huː ɪz ˈeɪti stɪl draɪvz"
+   }
+  ]
+ }
+}

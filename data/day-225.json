@@ -1,0 +1,479 @@
+{
+ "day": 225,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Tả và đoán từ một bức ảnh",
+ "hero": "🖼️",
+ "goal": "Tả cái nhìn thấy rồi suy đoán ai, ở đâu, làm gì.",
+ "vocab": [
+  {
+   "id": "e225-v01",
+   "en": "foreground",
+   "vi": "tiền cảnh",
+   "emoji": "⬇️",
+   "ipa": "ˈfɔːrɡraʊnd"
+  },
+  {
+   "id": "e225-v02",
+   "en": "horizon",
+   "vi": "đường chân trời",
+   "emoji": "🌅",
+   "ipa": "həˈraɪzən"
+  },
+  {
+   "id": "e225-v03",
+   "en": "as if",
+   "vi": "cứ như thể",
+   "emoji": "👀",
+   "ipa": "æz ɪf"
+  },
+  {
+   "id": "e225-v04",
+   "en": "seem",
+   "vi": "có vẻ như",
+   "emoji": "🌫️",
+   "ipa": "siːm"
+  },
+  {
+   "id": "e225-v05",
+   "en": "lean",
+   "vi": "nghiêng người",
+   "emoji": "↗️",
+   "ipa": "liːn"
+  },
+  {
+   "id": "e225-v06",
+   "en": "expression",
+   "vi": "nét mặt",
+   "emoji": "😯",
+   "ipa": "ɪkˈsprɛʃən"
+  },
+  {
+   "id": "e225-v07",
+   "en": "mood",
+   "vi": "không khí chung",
+   "emoji": "🎭",
+   "ipa": "muːd"
+  },
+  {
+   "id": "e225-v08",
+   "en": "photo studio",
+   "vi": "hiệu ảnh",
+   "emoji": "📸",
+   "ipa": "ˈfoʊtoʊ ˈstuːdɪˌoʊ"
+  },
+  {
+   "id": "e225-v09",
+   "en": "enormous",
+   "vi": "to khổng lồ",
+   "emoji": "🐘",
+   "ipa": "ɪˈnɔːrməs"
+  },
+  {
+   "id": "e225-v10",
+   "en": "indoors",
+   "vi": "ở trong nhà",
+   "emoji": "🏠",
+   "ipa": "ɪnˈdɔːrz"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e225-p01",
+   "en": "In the foreground, there's a woman selling flowers.",
+   "vi": "Ở tiền cảnh có một phụ nữ bán hoa.",
+   "reply_en": "What does she look like?"
+  },
+  {
+   "id": "e225-p02",
+   "en": "It looks as if it's early morning.",
+   "vi": "Trông cứ như đang sáng sớm.",
+   "reply_en": "Why do you think so?"
+  },
+  {
+   "id": "e225-p03",
+   "en": "They seem to be waiting for something.",
+   "vi": "Họ có vẻ đang chờ điều gì đó.",
+   "reply_en": "Maybe a bus."
+  },
+  {
+   "id": "e225-p04",
+   "en": "The photo was probably taken at Tet.",
+   "vi": "Ảnh này chắc chụp dịp Tết.",
+   "reply_en": "There's peach blossom."
+  }
+ ],
+ "grammar_tip": {
+  "title": "look, look like, look as if, seem",
+  "explain_vi": "look + tính từ: He looks tired. look like + danh từ: It looks like a market. look as if + mệnh đề. seem to + động từ.",
+  "examples": [
+   "She seems happy.",
+   "It looks as if it's going to rain."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e225-v07",
+   "say": "mood",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "không khí chung",
+    "to khổng lồ",
+    "hiệu ảnh"
+   ],
+   "answer": "không khí chung",
+   "show": "mood: không khí chung"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e225-v06",
+   "say": "expression",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đường chân trời",
+    "hiệu ảnh",
+    "nét mặt"
+   ],
+   "answer": "nét mặt",
+   "show": "expression: nét mặt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e225-v08",
+   "say": "photo studio",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "photo studio",
+    "expression",
+    "horizon"
+   ],
+   "answer": "photo studio",
+   "show": "photo studio: hiệu ảnh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e225-v03",
+   "say": "as if",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "as if",
+    "lean",
+    "expression"
+   ],
+   "answer": "as if",
+   "show": "as if: cứ như thể"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "as if",
+     "cứ như thể"
+    ],
+    [
+     "foreground",
+     "tiền cảnh"
+    ],
+    [
+     "lean",
+     "nghiêng người"
+    ],
+    [
+     "seem",
+     "có vẻ như"
+    ],
+    [
+     "mood",
+     "không khí chung"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tiền cảnh",
+   "options": [
+    "foreground",
+    "expression",
+    "lean"
+   ],
+   "answer": "foreground"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "to khổng lồ",
+   "options": [
+    "enormous",
+    "photo studio",
+    "foreground"
+   ],
+   "answer": "enormous"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He ___ to be enjoying himself.",
+   "options": [
+    "thinks",
+    "looks like",
+    "seems"
+   ],
+   "answer": "seems",
+   "show": "He seems to be enjoying himself."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It looks as ___ they are celebrating.",
+   "options": [
+    "if",
+    "like",
+    "that"
+   ],
+   "answer": "if",
+   "show": "It looks as if they are celebrating."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The woman looks ___.",
+   "options": [
+    "happy",
+    "happiness",
+    "happily"
+   ],
+   "answer": "happy",
+   "show": "The woman looks happy."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It looks ___ a village market.",
+   "options": [
+    "as if",
+    "like",
+    "as"
+   ],
+   "answer": "like",
+   "show": "It looks like a village market."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ở tiền cảnh có một phụ nữ bán hoa.",
+   "words": [
+    "selling",
+    "foreground",
+    "flowers",
+    "the",
+    "there's",
+    "woman",
+    "In",
+    "a"
+   ],
+   "answer": "In the foreground there's a woman selling flowers",
+   "show": "In the foreground, there's a woman selling flowers."
+  },
+  {
+   "type": "arrange",
+   "vi": "Trông cứ như đang sáng sớm.",
+   "words": [
+    "morning",
+    "looks",
+    "as",
+    "it",
+    "early",
+    "if",
+    "it's"
+   ],
+   "answer": "it looks as if it's early morning",
+   "show": "It looks as if it's early morning."
+  },
+  {
+   "type": "type",
+   "audio_id": "e225-p04",
+   "say": "The photo was probably taken at Tet.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The photo was probably taken at Tet."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e225-d01",
+     "who": "A",
+     "en": "I'm holding an old photo. Find out what's in it by asking me.",
+     "vi": ""
+    },
+    {
+     "id": "e225-d02",
+     "who": "B",
+     "en": "Is it indoors or outdoors?",
+     "vi": ""
+    },
+    {
+     "id": "e225-d03",
+     "who": "A",
+     "en": "Outdoors. There's a long table under a tree.",
+     "vi": ""
+    },
+    {
+     "id": "e225-d04",
+     "who": "B",
+     "en": "Are people eating?",
+     "vi": ""
+    },
+    {
+     "id": "e225-d05",
+     "who": "A",
+     "en": "They seem to be. But everyone is leaning toward one end.",
+     "vi": ""
+    },
+    {
+     "id": "e225-d06",
+     "who": "B",
+     "en": "What are they looking at?",
+     "vi": ""
+    },
+    {
+     "id": "e225-d07",
+     "who": "A",
+     "en": "A man is standing up. He looks as if he's about to cry.",
+     "vi": ""
+    },
+    {
+     "id": "e225-d08",
+     "who": "B",
+     "en": "It must be a wedding. That's the bride's father.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Where is the table?",
+     "options": [
+      "Under a tree",
+      "On a boat",
+      "In a hall"
+     ],
+     "answer": "Under a tree"
+    },
+    {
+     "q": "Who is the standing man probably?",
+     "options": [
+      "The groom",
+      "A waiter",
+      "The bride's father"
+     ],
+     "answer": "The bride's father"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r225",
+   "text": "In the only photo of my great-grandmother, she is standing very straight beside a chair. She doesn't seem pleased. Her hands look enormous, as if she had carried heavy things all her life. The chair is probably not hers, because it appears in other families' photos from the same studio. My mother says I have her expression. I usually see it in the mirror on Monday mornings. Last year a man wrote to my mother. He had the same chair in his living room. His grandfather was the photographer, and under the seat he had written the name of every person who had ever stood beside it. We visited him in April. My daughter found the right name, number forty-six. Then she stood next to the chair, very straight, and didn't smile. I took the photo myself.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What do her hands suggest?",
+     "options": [
+      "She was sick",
+      "She had done heavy work",
+      "She was very rich"
+     ],
+     "answer": "She had done heavy work"
+    },
+    {
+     "q": "Why is the chair probably not hers?",
+     "options": [
+      "She isn't sitting on it",
+      "It is broken",
+      "It is in other families' photos"
+     ],
+     "answer": "It is in other families' photos"
+    },
+    {
+     "q": "What was under the seat of the chair?",
+     "options": [
+      "An old photo",
+      "The names of the people in the photos",
+      "Some money"
+     ],
+     "answer": "The names of the people in the photos"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Trông cô ấy có vẻ mệt.",
+    "answers": [
+     "She looks tired.",
+     "She seems tired.",
+     "She seems to be tired."
+    ]
+   },
+   {
+    "vi": "Nó trông giống một cái chợ.",
+    "answers": [
+     "It looks like a market."
+    ]
+   },
+   {
+    "audio_id": "e225-d02",
+    "answers": [
+     "Is it indoors or outdoors?"
+    ]
+   },
+   {
+    "audio_id": "e225-d06",
+    "answers": [
+     "What are they looking at?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Tả một bức ảnh cũ của gia đình: ai, ở đâu, trông thế nào.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tả một bức ảnh cũ để người kia đoán",
+  "role": "một người không nhìn thấy bức ảnh"
+ },
+ "pron": {
+  "title": "Nối âm bằng /w/ và /j/",
+  "explain": "Giữa hai nguyên âm, người bản ngữ lướt thêm một âm: go out nghe như go-wout, I am nghe như I-yam.",
+  "words": [
+   {
+    "id": "w38-01",
+    "en": "go out",
+    "ipa": "ɡoʊ aʊt"
+   },
+   {
+    "id": "w38-02",
+    "en": "do it",
+    "ipa": "duː ɪt"
+   },
+   {
+    "id": "w38-03",
+    "en": "I am",
+    "ipa": "aɪ æm"
+   },
+   {
+    "id": "w38-04",
+    "en": "see us",
+    "ipa": "siː ʌs"
+   },
+   {
+    "id": "w38-05",
+    "en": "who is",
+    "ipa": "huː ɪz"
+   },
+   {
+    "id": "w38-06",
+    "en": "the end",
+    "ipa": "ðə ɛnd"
+   }
+  ]
+ }
+}

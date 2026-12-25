@@ -1,283 +1,578 @@
 {
-  "day": 114,
-  "month": 4,
-  "type": "review",
-  "level": "A2+",
-  "title": "Ôn tập ngày 109-113",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d109-v01",
-      "en": "introduce",
-      "vi": "giới thiệu",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d109-v02",
-      "en": "small talk",
-      "vi": "chuyện xã giao",
-      "emoji": "💬"
-    },
-    {
-      "id": "d110-v01",
-      "en": "how's it going",
-      "vi": "dạo này thế nào",
-      "emoji": "👋"
-    },
-    {
-      "id": "d110-v02",
-      "en": "doing well",
-      "vi": "khỏe, ổn",
-      "emoji": "😊"
-    },
-    {
-      "id": "d111-v01",
-      "en": "birthday",
-      "vi": "sinh nhật",
-      "emoji": "🎂"
-    },
-    {
-      "id": "d111-v02",
-      "en": "wedding",
-      "vi": "đám cưới",
-      "emoji": "💒"
-    },
-    {
-      "id": "d112-v01",
-      "en": "favor",
-      "vi": "việc nhờ giúp",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d112-v02",
-      "en": "help",
-      "vi": "giúp",
-      "emoji": "🆘"
-    },
-    {
-      "id": "d113-v01",
-      "en": "permission",
-      "vi": "sự cho phép",
-      "emoji": "✋"
-    },
-    {
-      "id": "d113-v02",
-      "en": "allowed",
-      "vi": "được phép",
-      "emoji": "✅"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d109-p01",
-      "en": "Nice to meet you. I'm Linh.",
-      "vi": "Rất vui được gặp bạn. Tôi là Linh.",
-      "reply_en": "Nice to meet you, too."
-    },
-    {
-      "id": "d110-p01",
-      "en": "How's it going?",
-      "vi": "Dạo này thế nào?",
-      "reply_en": "Pretty good, thanks."
-    },
-    {
-      "id": "d111-p01",
-      "en": "Happy birthday!",
-      "vi": "Chúc mừng sinh nhật!",
-      "reply_en": "Thank you!"
-    },
-    {
-      "id": "d112-p01",
-      "en": "Could you do me a favor?",
-      "vi": "Bạn giúp tôi một việc được không?",
-      "reply_en": "Sure, what is it?"
-    },
-    {
-      "id": "d113-p01",
-      "en": "May I sit here?",
-      "vi": "Tôi ngồi đây được không?",
-      "reply_en": "Sure, go ahead."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 114,
+ "month": 4,
+ "type": "review",
+ "level": "A2",
+ "title": "Ôn tuần 4: Ăn uống và tham quan",
+ "hero": "🙏",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: động từ hay dùng.",
+ "vocab": [
+  {
+   "id": "e114-v01",
+   "en": "believe",
+   "vi": "tin",
+   "emoji": "🙏",
+   "ipa": "bɪˈliːv"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d113-v02",
-      "options": [
-        "small talk",
-        "birthday",
-        "allowed"
-      ],
-      "answer": "allowed"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d109-v02",
-      "options": [
-        "help",
-        "small talk",
-        "doing well"
-      ],
-      "answer": "small talk"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d110-v01",
-      "options": [
-        "allowed",
-        "introduce",
-        "how's it going"
-      ],
-      "answer": "how's it going"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d109-v01",
-      "options": [
-        "introduce",
-        "wedding",
-        "doing well"
-      ],
-      "answer": "introduce"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "wedding",
-          "đám cưới"
-        ],
-        [
-          "help",
-          "giúp"
-        ],
-        [
-          "permission",
-          "sự cho phép"
-        ],
-        [
-          "birthday",
-          "sinh nhật"
-        ],
-        [
-          "favor",
-          "việc nhờ giúp"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "sinh nhật",
-      "options": [
-        "help",
-        "birthday",
-        "allowed"
-      ],
-      "answer": "birthday"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chuyện xã giao",
-      "options": [
-        "small talk",
-        "allowed",
-        "permission"
-      ],
-      "answer": "small talk"
-    },
-    {
-      "type": "arrange",
-      "vi": "Rất vui được gặp bạn. Tôi là Linh.",
-      "words": [
-        "you.",
-        "meet",
-        "I'm",
-        "Nice",
-        "Linh.",
-        "to"
-      ],
-      "answer": "Nice to meet you. I'm Linh."
-    },
-    {
-      "type": "arrange",
-      "vi": "Dạo này thế nào?",
-      "words": [
-        "going?",
-        "it",
-        "How's"
-      ],
-      "answer": "How's it going?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúc mừng sinh nhật!",
-      "words": [
-        "birthday!",
-        "Happy"
-      ],
-      "answer": "Happy birthday!"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn giúp tôi một việc được không?",
-      "words": [
-        "favor?",
-        "Could",
-        "you",
-        "me",
-        "do",
-        "a"
-      ],
-      "answer": "Could you do me a favor?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi ngồi đây được không?",
-      "words": [
-        "here?",
-        "sit",
-        "I",
-        "May"
-      ],
-      "answer": "May I sit here?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Nice to ____ you. I'm Linh.",
-      "options": [
-        "introduce",
-        "meet",
-        "wedding"
-      ],
-      "answer": "meet"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How's it ____?",
-      "options": [
-        "introduce",
-        "going",
-        "wedding"
-      ],
-      "answer": "going"
-    }
-  ],
-  "review_from": [
-    109,
-    110,
-    111,
-    112,
-    113
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Làm quen, small talk; Hỏi thăm, khen ngợi; Tiệc tùng, chúc mừng; Nhờ vả và cảm ơn; Xin phép",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 114/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Làm quen, small talk; Hỏi thăm, khen ngợi; Tiệc tùng, chúc mừng; Nhờ vả và cảm ơn; Xin phép. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Nice to meet you. I'm Linh.; How's it going?; Happy birthday!; Could you do me a favor?; May I sit here?\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Làm quen, small talk, Hỏi thăm, khen ngợi, Tiệc tùng, chúc mừng, Nhờ vả và cảm ơn, Xin phép\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e114-v02",
+   "en": "hate",
+   "vi": "ghét",
+   "emoji": "😤",
+   "ipa": "heɪt"
+  },
+  {
+   "id": "e114-v03",
+   "en": "show",
+   "vi": "cho xem, chỉ cho",
+   "emoji": "👉",
+   "ipa": "ʃoʊ"
+  },
+  {
+   "id": "e114-v04",
+   "en": "build",
+   "vi": "xây dựng",
+   "emoji": "🏗️",
+   "ipa": "bɪld"
+  },
+  {
+   "id": "e114-v05",
+   "en": "smell",
+   "vi": "ngửi, có mùi",
+   "emoji": "👃",
+   "ipa": "smɛl"
+  },
+  {
+   "id": "e114-v06",
+   "en": "taste",
+   "vi": "nếm, có vị",
+   "emoji": "😋",
+   "ipa": "teɪst"
+  },
+  {
+   "id": "e114-v07",
+   "en": "add",
+   "vi": "thêm vào",
+   "emoji": "➕",
+   "ipa": "æd"
+  },
+  {
+   "id": "e114-v08",
+   "en": "measure",
+   "vi": "đo",
+   "emoji": "📏",
+   "ipa": "ˈmɛʒər"
+  },
+  {
+   "id": "e114-v09",
+   "en": "steal",
+   "vi": "ăn trộm",
+   "emoji": "🥷",
+   "ipa": "stiːl"
+  },
+  {
+   "id": "e114-v10",
+   "en": "die",
+   "vi": "chết, mất",
+   "emoji": "🥀",
+   "ipa": "daɪ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e109-p04",
+   "en": "Could we have a high chair?",
+   "vi": "Cho chúng tôi một ghế em bé.",
+   "reply_en": "No problem at all."
+  },
+  {
+   "id": "e109-p01",
+   "en": "I'd like to reserve a table for six.",
+   "vi": "Tôi muốn đặt bàn sáu người.",
+   "reply_en": "For what time?"
+  },
+  {
+   "id": "e113-p03",
+   "en": "Could you take one more, please?",
+   "vi": "Chụp thêm một tấm nữa được không?",
+   "reply_en": "Sure. Move a bit to the left."
+  },
+  {
+   "id": "e109-p02",
+   "en": "Do you have a private room?",
+   "vi": "Nhà hàng có phòng riêng không?",
+   "reply_en": "Yes, for up to twelve people."
+  },
+  {
+   "id": "e111-p03",
+   "en": "What should I try here?",
+   "vi": "Ở đây nên thử món gì?",
+   "reply_en": "You have to try the crab noodle soup."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "for + số người, at + giờ • Nói bớt gay gắt • worth + V-ing, recommend + V-ing • Nghe hiểu lời thuyết minh • Would you mind + V-ing",
+  "examples": [
+   "So that's a table for two at eight.",
+   "I'm afraid it's a bit too sweet.",
+   "The museum is worth visiting.",
+   "It was built in 1833.",
+   "Would you mind helping me?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e114-v07",
+   "say": "add",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "👃",
+    "🥷",
+    "➕",
+    "📏"
+   ],
+   "answer": "➕",
+   "show": "add: thêm vào"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e114-v10",
+   "say": "die",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "👉",
+    "🙏",
+    "🥀",
+    "🥷"
+   ],
+   "answer": "🥀",
+   "show": "die: chết, mất"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e114-v06",
+   "say": "taste",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "😋",
+    "📏",
+    "👉",
+    "🥀"
+   ],
+   "answer": "😋",
+   "show": "taste: nếm, có vị"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cho xem, chỉ cho",
+   "options": [
+    "smell",
+    "show",
+    "steal"
+   ],
+   "answer": "show"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "build",
+     "xây dựng"
+    ],
+    [
+     "smell",
+     "ngửi, có mùi"
+    ],
+    [
+     "measure",
+     "đo"
+    ],
+    [
+     "believe",
+     "tin"
+    ],
+    [
+     "taste",
+     "nếm, có vị"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e112-v09",
+   "say": "gift shop",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "quầy lưu niệm",
+    "đậm đà, ngon",
+    "chụp ảnh"
+   ],
+   "answer": "quầy lưu niệm",
+   "show": "gift shop: quầy lưu niệm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e109-v02",
+   "say": "a party of",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đậm đà, ngon",
+    "hợp lý",
+    "nhóm... người"
+   ],
+   "answer": "nhóm... người",
+   "show": "a party of: nhóm... người"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e110-v06",
+   "say": "cold food",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "reasonable",
+    "cold food",
+    "one more"
+   ],
+   "answer": "cold food",
+   "show": "cold food: đồ ăn nguội"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "a party of",
+     "nhóm... người"
+    ],
+    [
+     "gift shop",
+     "quầy lưu niệm"
+    ],
+    [
+     "rooftop",
+     "sân thượng"
+    ],
+    [
+     "guide",
+     "hướng dẫn viên"
+    ],
+    [
+     "reasonable",
+     "hợp lý"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thêm một cái",
+   "options": [
+    "tour",
+    "one more",
+    "battery"
+   ],
+   "answer": "one more"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hướng dẫn viên",
+   "options": [
+    "guide",
+    "cold food",
+    "rooftop"
+   ],
+   "answer": "guide"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd like a table ___ five people.",
+   "options": [
+    "of",
+    "to",
+    "for"
+   ],
+   "answer": "for",
+   "show": "I'd like a table for five people."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The guide showed us ___ the palace.",
+   "options": [
+    "at",
+    "with",
+    "around"
+   ],
+   "answer": "around",
+   "show": "The guide showed us around the palace."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "So ___ a table for six at seven o'clock.",
+   "options": [
+    "that's",
+    "there",
+    "those"
+   ],
+   "answer": "that's",
+   "show": "So that's a table for six at seven o'clock."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could we sit ___ the window?",
+   "options": [
+    "in",
+    "by",
+    "to"
+   ],
+   "answer": "by",
+   "show": "Could we sit by the window?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She is allergic ___ seafood.",
+   "options": [
+    "to",
+    "of",
+    "with"
+   ],
+   "answer": "to",
+   "show": "She is allergic to seafood."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ở đây nên thử món gì?",
+   "words": [
+    "I",
+    "try",
+    "here",
+    "what",
+    "should"
+   ],
+   "answer": "what should I try here",
+   "show": "What should I try here?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Nhà hàng có phòng riêng không?",
+   "words": [
+    "do",
+    "you",
+    "room",
+    "private",
+    "a",
+    "have"
+   ],
+   "answer": "do you have a private room",
+   "show": "Do you have a private room?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Chụp thêm một tấm nữa được không?",
+   "words": [
+    "one",
+    "you",
+    "please",
+    "take",
+    "Could",
+    "more"
+   ],
+   "answer": "Could you take one more please",
+   "show": "Could you take one more, please?",
+   "also": [
+    "please could you take one more"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e109-p02",
+   "say": "Do you have a private room?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Do you have a private room?"
+  }
+ ],
+ "review_from": [
+  109,
+  110,
+  111,
+  112,
+  113
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e111-d01",
+     "who": "A",
+     "en": "Excuse me, can you recommend a place for dinner?",
+     "vi": "Anh giới thiệu giúp chỗ ăn tối được không?"
+    },
+    {
+     "id": "e111-d02",
+     "who": "B",
+     "en": "Sure. Do you want local food?",
+     "vi": "Được. Chị muốn ăn món địa phương không?"
+    },
+    {
+     "id": "e111-d03",
+     "who": "A",
+     "en": "Yes, somewhere not too expensive.",
+     "vi": "Vâng, chỗ nào đừng đắt quá."
+    },
+    {
+     "id": "e111-d04",
+     "who": "B",
+     "en": "Try Ba Tu's place. It's small but very popular.",
+     "vi": "Thử quán Bà Tư. Nhỏ mà đông lắm."
+    },
+    {
+     "id": "e111-d05",
+     "who": "A",
+     "en": "Is it far from here?",
+     "vi": "Có xa không?"
+    },
+    {
+     "id": "e111-d06",
+     "who": "B",
+     "en": "Ten minutes on foot. It's worth the walk.",
+     "vi": "Đi bộ mười phút. Đáng đi."
+    },
+    {
+     "id": "e111-d07",
+     "who": "A",
+     "en": "What should I order?",
+     "vi": "Nên gọi gì ạ?"
+    },
+    {
+     "id": "e111-d08",
+     "who": "B",
+     "en": "The crab noodle soup. You won't be sorry.",
+     "vi": "Bún riêu cua. Không hối hận đâu."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What kind of place does she want?",
+     "options": [
+      "Not too expensive",
+      "Open all night",
+      "Very fancy"
+     ],
+     "answer": "Not too expensive"
+    },
+    {
+     "q": "What does he recommend eating?",
+     "options": [
+      "Grilled beef",
+      "Crab noodle soup",
+      "Spring rolls"
+     ],
+     "answer": "Crab noodle soup"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r114",
+   "text": "My uncle Sau is sixty-five, and he is not a quiet traveler. Last month he joined a tour to Da Lat. In the morning the guide said, \"Please don't pick the flowers.\" Uncle Sau didn't hear, because he was busy picking one for my aunt. At lunch he asked to see the chef. Everyone was worried. \"This soup,\" he said slowly, \"is exactly like my mother's.\" The chef was so happy that she gave the whole table a free dessert. At the night market, he asked a stranger to take a photo, then another, then ten more. The stranger was very patient. Now they send each other messages every week.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the guide ask people not to do?",
+     "options": [
+      "Pick the flowers",
+      "Take photos",
+      "Eat outside"
+     ],
+     "answer": "Pick the flowers"
+    },
+    {
+     "q": "Why did the chef give free dessert?",
+     "options": [
+      "He complained",
+      "It was his birthday",
+      "He praised the soup"
+     ],
+     "answer": "He praised the soup"
+    },
+    {
+     "q": "Who does he now send messages to?",
+     "options": [
+      "The stranger from the night market",
+      "The guide",
+      "The chef"
+     ],
+     "answer": "The stranger from the night market"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Món này hơi mặn.",
+    "answers": [
+     "This is a bit salty.",
+     "This is a little salty."
+    ]
+   },
+   {
+    "vi": "Tôi không gọi món này.",
+    "answers": [
+     "I did not order this."
+    ]
+   },
+   {
+    "vi": "Tôi bị dị ứng đậu phộng.",
+    "answers": [
+     "I am allergic to peanuts."
+    ]
+   },
+   {
+    "vi": "Chỉ cần bấm nút này.",
+    "answers": [
+     "Just press this button."
+    ]
+   },
+   {
+    "audio_id": "e111-d06",
+    "answers": [
+     "Ten minutes on foot. It's worth the walk."
+    ]
+   },
+   {
+    "audio_id": "e111-d04",
+    "answers": [
+     "Try Ba Tu's place. It's small but very popular."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Đặt bàn qua điện thoại, Khen và phàn nàn lịch sự, Xin gợi ý, Đi tham quan, Nhờ người lạ giúp",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Động từ hay dùng",
+ "pron": {
+  "title": "Ngữ điệu câu hỏi",
+  "explain": "Câu hỏi có/không thường lên giọng ở cuối. Câu hỏi có từ để hỏi (what, where) thường xuống giọng.",
+  "words": [
+   {
+    "id": "w19-01",
+    "en": "Are you ready",
+    "ipa": "ɑːr juː ˈrɛdi"
+   },
+   {
+    "id": "w19-02",
+    "en": "Is it far",
+    "ipa": "ɪz ɪt fɑːr"
+   },
+   {
+    "id": "w19-03",
+    "en": "Where is it",
+    "ipa": "wɛr ɪz ɪt"
+   },
+   {
+    "id": "w19-04",
+    "en": "What time is it",
+    "ipa": "wʌt taɪm ɪz ɪt"
+   }
+  ]
+ }
 }

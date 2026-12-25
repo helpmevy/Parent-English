@@ -1,261 +1,468 @@
 {
-  "day": 47,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Trẻ ốm, triệu chứng",
-  "hero": "🤒",
-  "goal": "Cuối ngày bạn có thể: nói về triệu chứng khi con bị ốm.",
-  "vocab": [
-    {
-      "id": "d047-v01",
-      "en": "fever",
-      "vi": "sốt",
-      "pron_vi": "phi-vơ",
-      "emoji": "🤒"
-    },
-    {
-      "id": "d047-v02",
-      "en": "cough",
-      "vi": "ho",
-      "pron_vi": "cóf",
-      "emoji": "😷"
-    },
-    {
-      "id": "d047-v03",
-      "en": "cold",
-      "vi": "cảm lạnh",
-      "pron_vi": "cổuld",
-      "emoji": "🤧"
-    },
-    {
-      "id": "d047-v04",
-      "en": "headache",
-      "vi": "đau đầu",
-      "pron_vi": "hét-êik",
-      "emoji": "🤕"
-    },
-    {
-      "id": "d047-v05",
-      "en": "stomachache",
-      "vi": "đau bụng",
-      "pron_vi": "xtắ-mạc-êik",
-      "emoji": "🤢"
-    },
-    {
-      "id": "d047-v06",
-      "en": "sick",
-      "vi": "ốm",
-      "pron_vi": "xíc",
-      "emoji": "🤒"
-    },
-    {
-      "id": "d047-v07",
-      "en": "medicine",
-      "vi": "thuốc",
-      "pron_vi": "mét-xần",
-      "emoji": "💊"
-    },
-    {
-      "id": "d047-v08",
-      "en": "rest",
-      "vi": "nghỉ ngơi",
-      "pron_vi": "rét-xt",
-      "emoji": "🛌"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d047-p01",
-      "en": "He has a fever.",
-      "vi": "Cháu bị sốt.",
-      "reply_en": "Since when?"
-    },
-    {
-      "id": "d047-p02",
-      "en": "She has a cough.",
-      "vi": "Cháu bị ho.",
-      "reply_en": "How long?"
-    },
-    {
-      "id": "d047-p03",
-      "en": "My child is sick.",
-      "vi": "Con tôi bị ốm.",
-      "reply_en": "I'm sorry to hear that."
-    },
-    {
-      "id": "d047-p04",
-      "en": "He needs to rest.",
-      "vi": "Cháu cần nghỉ ngơi.",
-      "reply_en": "Yes, he does."
-    }
-  ],
-  "grammar_tip": {
-    "title": "have + bệnh",
-    "explain_vi": "Nói bị bệnh: have a fever, have a cold, have a headache. Dùng has với he/she: She has a cold.",
-    "examples": [
-      "I have a cold.",
-      "He has a headache."
-    ]
+ "day": 47,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Gọi điện thoại",
+ "hero": "📞",
+ "goal": "Gọi và nghe một cuộc điện thoại ngắn.",
+ "vocab": [
+  {
+   "id": "e047-v01",
+   "en": "speaking",
+   "vi": "chính tôi nghe đây",
+   "emoji": "🗣️",
+   "ipa": "ˈspiːkɪŋ"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d047-v01",
-      "options": [
-        "cold",
-        "fever",
-        "cough"
-      ],
-      "answer": "fever"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d047-v07",
-      "options": [
-        "cough",
-        "medicine",
-        "headache"
-      ],
-      "answer": "medicine"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d047-v03",
-      "options": [
-        "cough",
-        "cold",
-        "headache"
-      ],
-      "answer": "cold"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d047-v08",
-      "options": [
-        "cold",
-        "rest",
-        "cough"
-      ],
-      "answer": "rest"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "headache",
-          "đau đầu"
-        ],
-        [
-          "rest",
-          "nghỉ ngơi"
-        ],
-        [
-          "cough",
-          "ho"
-        ],
-        [
-          "cold",
-          "cảm lạnh"
-        ],
-        [
-          "stomachache",
-          "đau bụng"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "ho",
-      "options": [
-        "medicine",
-        "stomachache",
-        "cough"
-      ],
-      "answer": "cough"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "cảm lạnh",
-      "options": [
-        "cold",
-        "sick",
-        "medicine"
-      ],
-      "answer": "cold"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cháu bị sốt.",
-      "words": [
-        "has",
-        "He",
-        "fever.",
-        "a"
-      ],
-      "answer": "He has a fever."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cháu bị ho.",
-      "words": [
-        "She",
-        "cough.",
-        "a",
-        "has"
-      ],
-      "answer": "She has a cough."
-    },
-    {
-      "type": "arrange",
-      "vi": "Con tôi bị ốm.",
-      "words": [
-        "sick.",
-        "child",
-        "My",
-        "is"
-      ],
-      "answer": "My child is sick."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cháu cần nghỉ ngơi.",
-      "words": [
-        "to",
-        "rest.",
-        "needs",
-        "He"
-      ],
-      "answer": "He needs to rest."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "He ____ a fever.",
-      "options": [
-        "fever",
-        "has",
-        "cough"
-      ],
-      "answer": "has"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "She ____ a cough.",
-      "options": [
-        "has",
-        "cough",
-        "medicine"
-      ],
-      "answer": "has"
-    }
-  ],
-  "review_from": [
-    45,
-    46
-  ],
-  "speaking": {
-    "scenario_vi": "Nói về triệu chứng khi con bị ốm",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 47/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nói về triệu chứng khi con bị ốm\nTÌNH HUỐNG: Nói về triệu chứng khi con bị ốm. Bạn đóng vai bác sĩ nhi; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): He has a fever.; She has a cough.; My child is sick.; He needs to rest.; fever; cough; cold; headache\nCỤM CŨ CẦN GÀI LẠI: You must wash your hands.; You mustn't run in the house.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e047-v02",
+   "en": "hold on",
+   "vi": "chờ máy",
+   "emoji": "✋",
+   "ipa": "hoʊld ɔːn"
+  },
+  {
+   "id": "e047-v03",
+   "en": "call back",
+   "vi": "gọi lại",
+   "emoji": "🔁",
+   "ipa": "kɔːl bæk"
+  },
+  {
+   "id": "e047-v04",
+   "en": "message",
+   "vi": "lời nhắn",
+   "emoji": "✉️",
+   "ipa": "ˈmɛsɪdʒ"
+  },
+  {
+   "id": "e047-v05",
+   "en": "wrong number",
+   "vi": "nhầm số",
+   "emoji": "❌",
+   "ipa": "rɔːŋ ˈnʌmbər"
+  },
+  {
+   "id": "e047-v06",
+   "en": "text",
+   "vi": "nhắn tin",
+   "emoji": "💬",
+   "ipa": "tɛkst"
+  },
+  {
+   "id": "e047-v07",
+   "en": "later",
+   "vi": "lát nữa",
+   "emoji": "⏭️",
+   "ipa": "ˈleɪtər"
+  },
+  {
+   "id": "e047-v08",
+   "en": "at home",
+   "vi": "ở nhà",
+   "emoji": "🏠",
+   "ipa": "æt hoʊm"
+  },
+  {
+   "id": "e047-v09",
+   "en": "answer",
+   "vi": "trả lời, nghe máy",
+   "emoji": "📲",
+   "ipa": "ˈænsər"
+  },
+  {
+   "id": "e047-v10",
+   "en": "line",
+   "vi": "đường dây",
+   "emoji": "📡",
+   "ipa": "laɪn"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e047-p01",
+   "en": "Hello, this is Lan. Is Minh there?",
+   "vi": "Alô, Lan đây. Minh có đó không?",
+   "reply_en": "Hold on, please."
+  },
+  {
+   "id": "e047-p02",
+   "en": "Can I take a message?",
+   "vi": "Tôi chuyển lời được không?",
+   "reply_en": "Yes, please tell him to call me."
+  },
+  {
+   "id": "e047-p03",
+   "en": "I'll call back later.",
+   "vi": "Lát nữa tôi gọi lại.",
+   "reply_en": "Okay. Goodbye."
+  },
+  {
+   "id": "e047-p04",
+   "en": "Sorry, you have the wrong number.",
+   "vi": "Xin lỗi, bạn nhầm số rồi.",
+   "reply_en": "Oh, I'm sorry."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Câu dùng khi gọi điện",
+  "explain_vi": "Xưng tên bằng This is..., không nói I am. Hỏi người cần gặp: Is ... there? hoặc Can I speak to ...?",
+  "examples": [
+   "This is Nam.",
+   "Can I speak to Mrs. Hoa, please?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e047-v02",
+   "say": "hold on",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lời nhắn",
+    "gọi lại",
+    "chờ máy"
+   ],
+   "answer": "chờ máy",
+   "show": "hold on: chờ máy"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e047-v05",
+   "say": "wrong number",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhầm số",
+    "đường dây",
+    "chờ máy"
+   ],
+   "answer": "nhầm số",
+   "show": "wrong number: nhầm số"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e047-v07",
+   "say": "later",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "later",
+    "line",
+    "text"
+   ],
+   "answer": "later",
+   "show": "later: lát nữa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e047-v03",
+   "say": "call back",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "hold on",
+    "call back",
+    "at home"
+   ],
+   "answer": "call back",
+   "show": "call back: gọi lại"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "call back",
+     "gọi lại"
+    ],
+    [
+     "at home",
+     "ở nhà"
+    ],
+    [
+     "wrong number",
+     "nhầm số"
+    ],
+    [
+     "line",
+     "đường dây"
+    ],
+    [
+     "message",
+     "lời nhắn"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lời nhắn",
+   "options": [
+    "answer",
+    "text",
+    "message"
+   ],
+   "answer": "message"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhắn tin",
+   "options": [
+    "text",
+    "speaking",
+    "line"
+   ],
+   "answer": "text"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Hello, ___ is Mai.",
+   "options": [
+    "I",
+    "he",
+    "this"
+   ],
+   "answer": "this",
+   "show": "Hello, this is Mai."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Sorry, he isn't here. Can I take a ___?",
+   "options": [
+    "message",
+    "line",
+    "letter"
+   ],
+   "answer": "message",
+   "show": "Sorry, he isn't here. Can I take a message?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I will call ___ later.",
+   "options": [
+    "back",
+    "return",
+    "answer"
+   ],
+   "answer": "back",
+   "show": "I will call back later."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can I speak ___ Tom?",
+   "options": [
+    "at",
+    "to",
+    "for"
+   ],
+   "answer": "to",
+   "show": "Can I speak to Tom?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Alô, Lan đây. Minh có đó không?",
+   "words": [
+    "Lan.",
+    "is",
+    "hello",
+    "there",
+    "Minh",
+    "this",
+    "Is"
+   ],
+   "answer": "hello this is Lan. Is Minh there",
+   "show": "Hello, this is Lan. Is Minh there?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Lát nữa tôi gọi lại.",
+   "words": [
+    "back",
+    "I'll",
+    "call",
+    "later"
+   ],
+   "answer": "I'll call back later",
+   "show": "I'll call back later."
+  },
+  {
+   "type": "type",
+   "audio_id": "e047-p04",
+   "say": "Sorry, you have the wrong number.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Sorry, you have the wrong number."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e047-d01",
+     "who": "A",
+     "en": "Hello?",
+     "vi": "Alô?"
+    },
+    {
+     "id": "e047-d02",
+     "who": "B",
+     "en": "Hello, this is David. Can I speak to Nam?",
+     "vi": "Alô, David đây. Tôi gặp Nam được không?"
+    },
+    {
+     "id": "e047-d03",
+     "who": "A",
+     "en": "Sorry, he's not at home. He's working late.",
+     "vi": "Xin lỗi, Nam không ở nhà. Nó làm muộn."
+    },
+    {
+     "id": "e047-d04",
+     "who": "B",
+     "en": "Can I leave a message?",
+     "vi": "Tôi nhắn lại được không?"
+    },
+    {
+     "id": "e047-d05",
+     "who": "A",
+     "en": "Of course.",
+     "vi": "Được chứ."
+    },
+    {
+     "id": "e047-d06",
+     "who": "B",
+     "en": "Please tell him to text me. Thank you.",
+     "vi": "Nhờ bác bảo anh ấy nhắn tin cho tôi. Cảm ơn bác."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "David muốn gặp ai?",
+     "options": [
+      "Lan",
+      "Minh",
+      "Nam"
+     ],
+     "answer": "Nam"
+    },
+    {
+     "q": "David nhắn Nam làm gì?",
+     "options": [
+      "nhắn tin cho David",
+      "đến nhà",
+      "gọi lúc sáng"
+     ],
+     "answer": "nhắn tin cho David"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r047",
+   "text": "My phone rings. \"Hello, is this the pizza shop?\" a man asks. \"No, sorry, you have the wrong number,\" I say. Five minutes later, it rings again. It is the same man. He is very hungry!",
+   "vi": "Điện thoại reo. Một người đàn ông hỏi: \"Alô, tiệm pizza phải không?\" Tôi nói: \"Không, xin lỗi, anh nhầm số.\" Năm phút sau lại reo. Vẫn ông đó. Chắc ông đói lắm!",
+   "questions": [
+    {
+     "q": "Người đàn ông muốn gọi ai?",
+     "options": [
+      "bác sĩ",
+      "hàng xóm",
+      "tiệm pizza"
+     ],
+     "answer": "tiệm pizza"
+    },
+    {
+     "q": "Ông ấy gọi mấy lần?",
+     "options": [
+      "hai",
+      "năm",
+      "một"
+     ],
+     "answer": "hai"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi có thể nói chuyện với Lan không?",
+    "answers": [
+     "Can I speak to Lan?",
+     "Can I talk to Lan?",
+     "Could I speak to Lan?"
+    ]
+   },
+   {
+    "vi": "Lát nữa tôi gọi lại.",
+    "answers": [
+     "I will call back later."
+    ]
+   },
+   {
+    "audio_id": "e047-d02",
+    "answers": [
+     "Hello, this is David. Can I speak to Nam?"
+    ]
+   },
+   {
+    "audio_id": "e047-d03",
+    "answers": [
+     "Sorry, he's not at home. He's working late."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I'll call back later.",
+    "Sorry, you have the wrong number."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Gọi đến nhà bạn nhưng bạn đi vắng, để lại lời nhắn",
+  "role": "người nhà của bạn tôi nghe máy"
+ },
+ "pron": {
+  "title": "Âm /p/ và /b/ đầu từ",
+  "explain": "Tiếng Việt ít có /p/ đứng đầu nên hay đọc pen thành ben. /p/: mím môi rồi bật hơi mạnh, để tay trước miệng thấy có gió. /b/: rung cổ, không có gió.",
+  "words": [
+   {
+    "id": "w08-01",
+    "en": "pen",
+    "ipa": "pɛn"
+   },
+   {
+    "id": "w08-02",
+    "en": "Ben",
+    "ipa": "bɛn"
+   },
+   {
+    "id": "w08-03",
+    "en": "pay",
+    "ipa": "peɪ"
+   },
+   {
+    "id": "w08-04",
+    "en": "bay",
+    "ipa": "beɪ"
+   },
+   {
+    "id": "w08-05",
+    "en": "park",
+    "ipa": "pɑːrk"
+   },
+   {
+    "id": "w08-06",
+    "en": "bark",
+    "ipa": "bɑːrk"
+   },
+   {
+    "id": "w08-07",
+    "en": "pack",
+    "ipa": "pæk"
+   },
+   {
+    "id": "w08-08",
+    "en": "back",
+    "ipa": "bæk"
+   }
+  ]
+ }
 }

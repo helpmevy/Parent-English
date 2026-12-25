@@ -1,260 +1,472 @@
 {
-  "day": 128,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "For và since",
-  "hero": "⏳",
-  "goal": "Cuối ngày bạn có thể: nói việc đã kéo dài bao lâu.",
-  "vocab": [
-    {
-      "id": "d128-v01",
-      "en": "for + khoảng thời gian",
-      "vi": "trong (bao lâu)",
-      "emoji": "⏳"
-    },
-    {
-      "id": "d128-v02",
-      "en": "since + mốc thời gian",
-      "vi": "từ khi",
-      "emoji": "⏳"
-    },
-    {
-      "id": "d128-v03",
-      "en": "how long",
-      "vi": "bao lâu",
-      "emoji": "⏳"
-    },
-    {
-      "id": "d128-v04",
-      "en": "for two years",
-      "vi": "trong hai năm",
-      "emoji": "⏳"
-    },
-    {
-      "id": "d128-v05",
-      "en": "since 2020",
-      "vi": "từ năm 2020",
-      "emoji": "⏳"
-    },
-    {
-      "id": "d128-v06",
-      "en": "since Monday",
-      "vi": "từ thứ Hai",
-      "emoji": "⏳"
-    },
-    {
-      "id": "d128-v07",
-      "en": "already",
-      "vi": "đã rồi",
-      "emoji": "⏳"
-    },
-    {
-      "id": "d128-v08",
-      "en": "yet",
-      "vi": "chưa",
-      "emoji": "⏳"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d128-p01",
-      "en": "How long have you lived here?",
-      "vi": "Bạn sống ở đây bao lâu rồi?",
-      "reply_en": "For five years."
-    },
-    {
-      "id": "d128-p02",
-      "en": "I have worked here since 2020.",
-      "vi": "Tôi làm việc ở đây từ năm 2020.",
-      "reply_en": "That's a long time."
-    },
-    {
-      "id": "d128-p03",
-      "en": "I have known her for ten years.",
-      "vi": "Tôi quen cô ấy mười năm rồi.",
-      "reply_en": "Good friends."
-    },
-    {
-      "id": "d128-p04",
-      "en": "Have you finished yet?",
-      "vi": "Bạn xong chưa?",
-      "reply_en": "Not yet."
-    }
-  ],
-  "grammar_tip": {
-    "title": "for và since",
-    "explain_vi": "for + khoảng thời gian (for two years). since + mốc thời gian (since 2020). Dùng với have/has + V3 để nói việc kéo dài đến hiện tại.",
-    "examples": [
-      "for three days",
-      "since last week"
-    ]
+ "day": 128,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Vừa mới: just",
+ "hero": "⚡",
+ "goal": "Báo tin vừa xảy ra và chúc mừng.",
+ "vocab": [
+  {
+   "id": "e128-v01",
+   "en": "just now",
+   "vi": "vừa mới đây",
+   "emoji": "⚡",
+   "ipa": "dʒʌst naʊ"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d128-v01",
-      "options": [
-        "for + khoảng thời gian",
-        "for two years",
-        "already"
-      ],
-      "answer": "for + khoảng thời gian"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d128-v03",
-      "options": [
-        "yet",
-        "since + mốc thời gian",
-        "how long"
-      ],
-      "answer": "how long"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d128-v02",
-      "options": [
-        "since 2020",
-        "since + mốc thời gian",
-        "how long"
-      ],
-      "answer": "since + mốc thời gian"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d128-v05",
-      "options": [
-        "already",
-        "how long",
-        "since 2020"
-      ],
-      "answer": "since 2020"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "for + khoảng thời gian",
-          "trong (bao lâu)"
-        ],
-        [
-          "how long",
-          "bao lâu"
-        ],
-        [
-          "since Monday",
-          "từ thứ Hai"
-        ],
-        [
-          "already",
-          "đã rồi"
-        ],
-        [
-          "since + mốc thời gian",
-          "từ khi"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "trong hai năm",
-      "options": [
-        "for two years",
-        "since + mốc thời gian",
-        "yet"
-      ],
-      "answer": "for two years"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "từ năm 2020",
-      "options": [
-        "already",
-        "since + mốc thời gian",
-        "since 2020"
-      ],
-      "answer": "since 2020"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn sống ở đây bao lâu rồi?",
-      "words": [
-        "long",
-        "here?",
-        "How",
-        "lived",
-        "you",
-        "have"
-      ],
-      "answer": "How long have you lived here?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi làm việc ở đây từ năm 2020.",
-      "words": [
-        "since",
-        "2020.",
-        "I",
-        "here",
-        "worked",
-        "have"
-      ],
-      "answer": "I have worked here since 2020."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi quen cô ấy mười năm rồi.",
-      "words": [
-        "years.",
-        "have",
-        "her",
-        "ten",
-        "I",
-        "for",
-        "known"
-      ],
-      "answer": "I have known her for ten years."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn xong chưa?",
-      "words": [
-        "yet?",
-        "Have",
-        "you",
-        "finished"
-      ],
-      "answer": "Have you finished yet?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How ____ have you lived here?",
-      "options": [
-        "already",
-        "yet",
-        "long"
-      ],
-      "answer": "long"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I have worked here ____ 2020.",
-      "options": [
-        "since",
-        "already",
-        "yet"
-      ],
-      "answer": "since"
-    }
-  ],
-  "review_from": [
-    125,
-    127
-  ],
-  "speaking": {
-    "scenario_vi": "Nói việc đã kéo dài bao lâu",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 128/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nói việc đã kéo dài bao lâu\nTÌNH HUỐNG: Nói việc đã kéo dài bao lâu. Bạn đóng vai một người bạn tò mò; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How long have you lived here?; I have worked here since 2020.; I have known her for ten years.; Have you finished yet?; for + khoảng thời gian; since + mốc thời gian; how long; for two years\nCỤM CŨ CẦN GÀI LẠI: Have you ever been to Japan?; I have never eaten sushi.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e128-v02",
+   "en": "brand new",
+   "vi": "mới toanh",
+   "emoji": "✨",
+   "ipa": "brænd nuː"
+  },
+  {
+   "id": "e128-v03",
+   "en": "win",
+   "vi": "thắng, giành được",
+   "emoji": "🏆",
+   "ipa": "wɪn"
+  },
+  {
+   "id": "e128-v04",
+   "en": "scholarship",
+   "vi": "học bổng",
+   "emoji": "🎓",
+   "ipa": "ˈskɑːlərˌʃɪp"
+  },
+  {
+   "id": "e128-v05",
+   "en": "promotion",
+   "vi": "sự thăng chức",
+   "emoji": "📈",
+   "ipa": "prəˈmoʊʃən"
+  },
+  {
+   "id": "e128-v06",
+   "en": "get engaged",
+   "vi": "đính hôn",
+   "emoji": "💍",
+   "ipa": "ɡɛt ɪnˈɡeɪdʒd"
+  },
+  {
+   "id": "e128-v07",
+   "en": "expecting a baby",
+   "vi": "sắp có em bé",
+   "emoji": "🤰",
+   "ipa": "ɪkˈspɛktɪŋ ə ˈbeɪbi"
+  },
+  {
+   "id": "e128-v08",
+   "en": "graduate",
+   "vi": "tốt nghiệp",
+   "emoji": "🧑‍🎓",
+   "ipa": "ˈɡrædʒuːˌeɪt"
+  },
+  {
+   "id": "e128-v09",
+   "en": "congratulations",
+   "vi": "xin chúc mừng",
+   "emoji": "🎉",
+   "ipa": "kəŋˈɡrætʃʊˈleɪʃənz"
+  },
+  {
+   "id": "e128-v10",
+   "en": "guess what",
+   "vi": "đoán xem nào",
+   "emoji": "🤔",
+   "ipa": "ɡɛs wʌt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e128-p01",
+   "en": "Guess what! I just got a promotion.",
+   "vi": "Đoán xem! Tôi vừa được thăng chức.",
+   "reply_en": "Congratulations!"
+  },
+  {
+   "id": "e128-p02",
+   "en": "She has just graduated.",
+   "vi": "Cô ấy vừa tốt nghiệp.",
+   "reply_en": "What will she do now?"
+  },
+  {
+   "id": "e128-p03",
+   "en": "They've just gotten engaged.",
+   "vi": "Họ vừa đính hôn.",
+   "reply_en": "That's great news!"
+  },
+  {
+   "id": "e128-p04",
+   "en": "I've just heard. I'm so happy for you.",
+   "vi": "Tôi vừa nghe tin. Mừng cho bạn quá.",
+   "reply_en": "Thank you so much."
+  }
+ ],
+ "grammar_tip": {
+  "title": "just: vừa mới",
+  "explain_vi": "have just + phân từ nói việc vừa xong, just đứng giữa have và phân từ. Người Mỹ nói hằng ngày cũng hay dùng quá khứ đơn: I just ate. Cả hai đều đúng. Phân từ của get kiểu Mỹ là gotten.",
+  "examples": [
+   "I've just eaten.",
+   "I just got home.",
+   "The train has just left."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e128-v02",
+   "say": "brand new",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sắp có em bé",
+    "mới toanh",
+    "đính hôn"
+   ],
+   "answer": "mới toanh",
+   "show": "brand new: mới toanh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e128-v09",
+   "say": "congratulations",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "xin chúc mừng",
+    "vừa mới đây",
+    "sự thăng chức"
+   ],
+   "answer": "xin chúc mừng",
+   "show": "congratulations: xin chúc mừng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e128-v03",
+   "say": "win",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "expecting a baby",
+    "just now",
+    "win"
+   ],
+   "answer": "win",
+   "show": "win: thắng, giành được"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e128-v04",
+   "say": "scholarship",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "guess what",
+    "just now",
+    "scholarship"
+   ],
+   "answer": "scholarship",
+   "show": "scholarship: học bổng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "just now",
+     "vừa mới đây"
+    ],
+    [
+     "congratulations",
+     "xin chúc mừng"
+    ],
+    [
+     "get engaged",
+     "đính hôn"
+    ],
+    [
+     "brand new",
+     "mới toanh"
+    ],
+    [
+     "guess what",
+     "đoán xem nào"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "vừa mới đây",
+   "options": [
+    "congratulations",
+    "just now",
+    "guess what"
+   ],
+   "answer": "just now"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sự thăng chức",
+   "options": [
+    "promotion",
+    "get engaged",
+    "scholarship"
+   ],
+   "answer": "promotion"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She has just ___ a baby girl.",
+   "options": [
+    "have",
+    "having",
+    "had"
+   ],
+   "answer": "had",
+   "show": "She has just had a baby girl."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've ___ finished work. Can I call you back?",
+   "options": [
+    "ago",
+    "yet",
+    "just"
+   ],
+   "answer": "just",
+   "show": "I've just finished work. Can I call you back?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The bus has just ___. We'll wait for the next one.",
+   "options": [
+    "leave",
+    "leaving",
+    "left"
+   ],
+   "answer": "left",
+   "show": "The bus has just left. We'll wait for the next one."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Congratulations! You've just ___ first prize.",
+   "options": [
+    "win",
+    "winning",
+    "won"
+   ],
+   "answer": "won",
+   "show": "Congratulations! You've just won first prize."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy vừa tốt nghiệp.",
+   "words": [
+    "just",
+    "has",
+    "she",
+    "graduated"
+   ],
+   "answer": "she has just graduated",
+   "show": "She has just graduated."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi vừa nghe tin. Mừng cho bạn quá.",
+   "words": [
+    "I'm",
+    "heard.",
+    "you",
+    "just",
+    "so",
+    "I've",
+    "happy",
+    "for"
+   ],
+   "answer": "I've just heard. I'm so happy for you",
+   "show": "I've just heard. I'm so happy for you."
+  },
+  {
+   "type": "type",
+   "audio_id": "e128-p02",
+   "say": "She has just graduated.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She has just graduated."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e128-d01",
+     "who": "A",
+     "en": "Hi, Thu! Are you busy? I just got the best news.",
+     "vi": "Thu ơi! Bận không? Mình vừa có tin cực vui."
+    },
+    {
+     "id": "e128-d02",
+     "who": "B",
+     "en": "Tell me! I've just put the baby to bed.",
+     "vi": "Kể đi! Mình vừa ru con ngủ xong."
+    },
+    {
+     "id": "e128-d03",
+     "who": "A",
+     "en": "My daughter has won a scholarship to Australia.",
+     "vi": "Con gái mình vừa giành học bổng đi Úc."
+    },
+    {
+     "id": "e128-d04",
+     "who": "B",
+     "en": "Wow! Congratulations! When did she hear?",
+     "vi": "Trời! Chúc mừng! Cháu biết tin khi nào?"
+    },
+    {
+     "id": "e128-d05",
+     "who": "A",
+     "en": "Ten minutes ago. I haven't told my husband yet.",
+     "vi": "Mười phút trước. Mình còn chưa kể chồng."
+    },
+    {
+     "id": "e128-d06",
+     "who": "B",
+     "en": "You called me first? I'm honored.",
+     "vi": "Gọi mình đầu tiên à? Vinh dự quá."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What has the daughter won?",
+     "options": [
+      "A scholarship",
+      "A cooking prize",
+      "A car"
+     ],
+     "answer": "A scholarship"
+    },
+    {
+     "q": "Who doesn't know yet?",
+     "options": [
+      "The friend",
+      "The daughter",
+      "The husband"
+     ],
+     "answer": "The husband"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r128",
+   "text": "Message: \"Dad, I've just landed in Sydney! The flight was long, but I'm fine. I haven't found my suitcase yet. Aunt Lan has just texted me. She's waiting outside. Tell Mom I've already put on my warm coat, so she can stop worrying. I met a nice woman on the plane. She has lived here for twenty years, and she has a noodle shop near my school! She has already given me her phone number and a bag of dried mango. My battery is almost dead, so I'll call you tonight. I miss you already!\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What hasn't the writer found yet?",
+     "options": [
+      "The suitcase",
+      "The aunt",
+      "The coat"
+     ],
+     "answer": "The suitcase"
+    },
+    {
+     "q": "Where is Aunt Lan?",
+     "options": [
+      "On the plane",
+      "At home in Vietnam",
+      "Waiting outside"
+     ],
+     "answer": "Waiting outside"
+    },
+    {
+     "q": "Who did the writer meet on the plane?",
+     "options": [
+      "A teacher",
+      "A woman who has a noodle shop",
+      "Aunt Lan"
+     ],
+     "answer": "A woman who has a noodle shop"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi vừa mới về đến nhà.",
+    "answers": [
+     "I just got home.",
+     "I have just gotten home.",
+     "I have just got home.",
+     "I have just arrived home.",
+     "I just arrived home.",
+     "I have just come home.",
+     "I just came home."
+    ]
+   },
+   {
+    "vi": "Tôi vừa nghe tin.",
+    "answers": [
+     "I have just heard the news.",
+     "I just heard the news.",
+     "I have just heard.",
+     "I just heard."
+    ]
+   },
+   {
+    "audio_id": "e128-d03",
+    "answers": [
+     "My daughter has won a scholarship to Australia."
+    ]
+   },
+   {
+    "audio_id": "e128-d02",
+    "answers": [
+     "Tell me! I've just put the baby to bed."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Nhắn cho bạn thân một tin vui vừa xảy ra. Dùng \"just\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Gọi cho bạn thân ngay sau khi có tin vui",
+  "role": "một người bạn thân vừa nhấc máy"
+ },
+ "pron": {
+  "title": "Âm /æ/ và /ɛ/",
+  "explain": "/æ/ trong bad: há miệng rộng, kéo khóe môi sang hai bên, đọc hơi dài. /ɛ/ trong bed: miệng mở vừa, đọc gọn như e tiếng Việt. Đừng đọc hai từ giống nhau.",
+  "words": [
+   {
+    "id": "w22-01",
+    "en": "bad",
+    "ipa": "bæd"
+   },
+   {
+    "id": "w22-02",
+    "en": "bed",
+    "ipa": "bɛd"
+   },
+   {
+    "id": "w22-03",
+    "en": "man",
+    "ipa": "mæn"
+   },
+   {
+    "id": "w22-04",
+    "en": "men",
+    "ipa": "mɛn"
+   },
+   {
+    "id": "w22-05",
+    "en": "had",
+    "ipa": "hæd"
+   },
+   {
+    "id": "w22-06",
+    "en": "head",
+    "ipa": "hɛd"
+   }
+  ]
+ }
 }

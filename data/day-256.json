@@ -1,0 +1,489 @@
+{
+ "day": 256,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Mua món lớn, trả góp",
+ "hero": "🏍️",
+ "goal": "Hỏi giá trọn gói, tiền lãi và cân nhắc trước khi ký.",
+ "vocab": [
+  {
+   "id": "e256-v01",
+   "en": "installment",
+   "vi": "khoản trả góp",
+   "emoji": "🗓️",
+   "ipa": "ɪnˈstɔːlmənt"
+  },
+  {
+   "id": "e256-v02",
+   "en": "down payment",
+   "vi": "tiền trả trước",
+   "emoji": "💵",
+   "ipa": "daʊn ˈpeɪmənt"
+  },
+  {
+   "id": "e256-v03",
+   "en": "interest rate",
+   "vi": "lãi suất",
+   "emoji": "📊",
+   "ipa": "ˈɪntrɛst reɪt"
+  },
+  {
+   "id": "e256-v04",
+   "en": "total price",
+   "vi": "tổng số tiền",
+   "emoji": "🧮",
+   "ipa": "ˈtoʊtəl praɪs"
+  },
+  {
+   "id": "e256-v05",
+   "en": "monthly payment",
+   "vi": "tiền góp mỗi tháng",
+   "emoji": "📆",
+   "ipa": "ˈmʌnθli ˈpeɪmənt"
+  },
+  {
+   "id": "e256-v06",
+   "en": "contract",
+   "vi": "hợp đồng",
+   "emoji": "✍️",
+   "ipa": "ˈkɑːntrækt"
+  },
+  {
+   "id": "e256-v07",
+   "en": "secondhand",
+   "vi": "đã qua sử dụng",
+   "emoji": "♻️",
+   "ipa": "ˈsɛkəndˌhænd"
+  },
+  {
+   "id": "e256-v08",
+   "en": "brand-new",
+   "vi": "mới tinh",
+   "emoji": "✨",
+   "ipa": "brænd nuː"
+  },
+  {
+   "id": "e256-v09",
+   "en": "loan",
+   "vi": "khoản vay",
+   "emoji": "🏦",
+   "ipa": "loʊn"
+  },
+  {
+   "id": "e256-v10",
+   "en": "pay off",
+   "vi": "trả dứt nợ",
+   "emoji": "🏁",
+   "ipa": "peɪ ɔːf"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e256-p01",
+   "en": "Can I pay in installments?",
+   "vi": "Tôi trả góp được không?",
+   "reply_en": "Yes, over twelve months."
+  },
+  {
+   "id": "e256-p02",
+   "en": "How much is the down payment?",
+   "vi": "Phải trả trước bao nhiêu?",
+   "reply_en": "Thirty percent."
+  },
+  {
+   "id": "e256-p03",
+   "en": "What's the total price with interest?",
+   "vi": "Tính cả lãi thì hết bao nhiêu?",
+   "reply_en": "Let me calculate it."
+  },
+  {
+   "id": "e256-p04",
+   "en": "I'd rather save up and pay in full.",
+   "vi": "Tôi thà dành đủ rồi trả một lần.",
+   "reply_en": "That is cheaper."
+  }
+ ],
+ "grammar_tip": {
+  "title": "would rather",
+  "explain_vi": "would rather + nguyên mẫu: thà, thích hơn. would rather not: không muốn. Thêm than để so sánh: I'd rather wait than borrow.",
+  "examples": [
+   "I'd rather walk.",
+   "I'd rather not say."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e256-v09",
+   "say": "loan",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tiền trả trước",
+    "khoản vay",
+    "tiền góp mỗi tháng"
+   ],
+   "answer": "khoản vay",
+   "show": "loan: khoản vay"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e256-v02",
+   "say": "down payment",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đã qua sử dụng",
+    "lãi suất",
+    "tiền trả trước"
+   ],
+   "answer": "tiền trả trước",
+   "show": "down payment: tiền trả trước"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e256-v10",
+   "say": "pay off",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "monthly payment",
+    "loan",
+    "pay off"
+   ],
+   "answer": "pay off",
+   "show": "pay off: trả dứt nợ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e256-v05",
+   "say": "monthly payment",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "contract",
+    "down payment",
+    "monthly payment"
+   ],
+   "answer": "monthly payment",
+   "show": "monthly payment: tiền góp mỗi tháng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "brand-new",
+     "mới tinh"
+    ],
+    [
+     "down payment",
+     "tiền trả trước"
+    ],
+    [
+     "interest rate",
+     "lãi suất"
+    ],
+    [
+     "secondhand",
+     "đã qua sử dụng"
+    ],
+    [
+     "loan",
+     "khoản vay"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tổng số tiền",
+   "options": [
+    "pay off",
+    "total price",
+    "interest rate"
+   ],
+   "answer": "total price"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hợp đồng",
+   "options": [
+    "contract",
+    "monthly payment",
+    "installment"
+   ],
+   "answer": "contract"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The interest ___ is two percent a month.",
+   "options": [
+    "speed",
+    "rate",
+    "rank"
+   ],
+   "answer": "rate",
+   "show": "The interest rate is two percent a month."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd ___ sign anything today.",
+   "options": [
+    "not rather",
+    "rather don't",
+    "rather not"
+   ],
+   "answer": "rather not",
+   "show": "I'd rather not sign anything today."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We'll pay it ___ in two years.",
+   "options": [
+    "off",
+    "on",
+    "away"
+   ],
+   "answer": "off",
+   "show": "We'll pay it off in two years."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd rather ___ than borrow money.",
+   "options": [
+    "wait",
+    "to wait",
+    "waiting"
+   ],
+   "answer": "wait",
+   "show": "I'd rather wait than borrow money."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi thà dành đủ rồi trả một lần.",
+   "words": [
+    "save",
+    "in",
+    "pay",
+    "and",
+    "up",
+    "rather",
+    "full",
+    "I'd"
+   ],
+   "answer": "I'd rather save up and pay in full",
+   "show": "I'd rather save up and pay in full."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tính cả lãi thì hết bao nhiêu?",
+   "words": [
+    "with",
+    "the",
+    "interest",
+    "price",
+    "total",
+    "what's"
+   ],
+   "answer": "what's the total price with interest",
+   "show": "What's the total price with interest?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e256-p02",
+   "say": "How much is the down payment?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "How much is the down payment?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e256-d01",
+     "who": "A",
+     "en": "I'm interested in this one. Can I pay monthly?",
+     "vi": ""
+    },
+    {
+     "id": "e256-d02",
+     "who": "B",
+     "en": "Of course. You pay thirty percent now and the rest over a year.",
+     "vi": ""
+    },
+    {
+     "id": "e256-d03",
+     "who": "A",
+     "en": "Is there any interest?",
+     "vi": ""
+    },
+    {
+     "id": "e256-d04",
+     "who": "B",
+     "en": "There's a small fee of one and a half percent a month.",
+     "vi": ""
+    },
+    {
+     "id": "e256-d05",
+     "who": "A",
+     "en": "On the whole price or on what's left to pay?",
+     "vi": ""
+    },
+    {
+     "id": "e256-d06",
+     "who": "B",
+     "en": "On the whole amount, I'm afraid.",
+     "vi": ""
+    },
+    {
+     "id": "e256-d07",
+     "who": "A",
+     "en": "Then it isn't so small. What if I paid it all now?",
+     "vi": ""
+    },
+    {
+     "id": "e256-d08",
+     "who": "B",
+     "en": "In that case, I could take five hundred thousand off.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How much is paid at the start?",
+     "options": [
+      "Thirty percent",
+      "Half",
+      "Nothing"
+     ],
+     "answer": "Thirty percent"
+    },
+    {
+     "q": "What happens if the buyer pays everything now?",
+     "options": [
+      "The price is lower",
+      "There is a free helmet",
+      "The interest is higher"
+     ],
+     "answer": "The price is lower"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r256",
+   "text": "The advertisement said, \"A new phone for only ten thousand dong a day!\" My nephew was delighted. Ten thousand is less than a bowl of noodles. I asked him to do one calculation. Ten thousand a day for three years is almost eleven million. The same phone costs seven million in the shop next door. He was quiet for a long time. Then he said that he would rather eat the noodles, keep his old phone and pretend that this had been his idea. He tells the story to all his friends now. He always mentions the noodles, but he never mentions me.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How much would the phone cost over three years?",
+     "options": [
+      "Ten thousand",
+      "Almost eleven million",
+      "Seven million"
+     ],
+     "answer": "Almost eleven million"
+    },
+    {
+     "q": "What did the nephew decide?",
+     "options": [
+      "To borrow from the writer",
+      "To buy two phones",
+      "To keep his old phone"
+     ],
+     "answer": "To keep his old phone"
+    },
+    {
+     "q": "Whose idea was it to do the calculation?",
+     "options": [
+      "The shop owner's",
+      "The nephew's",
+      "The writer's"
+     ],
+     "answer": "The writer's"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi trả góp được không?",
+    "answers": [
+     "Can I pay in installments?",
+     "Could I pay in installments?",
+     "May I pay in installments?"
+    ]
+   },
+   {
+    "vi": "Tôi thà đợi còn hơn vay tiền.",
+    "answers": [
+     "I would rather wait than borrow money.",
+     "I would rather wait than borrow."
+    ]
+   },
+   {
+    "audio_id": "e256-d06",
+    "answers": [
+     "On the whole amount, I'm afraid."
+    ]
+   },
+   {
+    "audio_id": "e256-d03",
+    "answers": [
+     "Is there any interest?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Bạn định mua một món lớn. Trả góp hay để dành? Giải thích.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi mua xe máy trả góp ở cửa hàng",
+  "role": "nhân viên bán xe"
+ },
+ "pron": {
+  "title": "Âm /f/ và /v/",
+  "explain": "Cả hai đều chạm răng trên vào môi dưới. /f/ chỉ có hơi, còn /v/ rung dây thanh. Đặt tay lên cổ để cảm nhận sự khác nhau.",
+  "words": [
+   {
+    "id": "w43-01",
+    "en": "fan",
+    "ipa": "fæn"
+   },
+   {
+    "id": "w43-02",
+    "en": "van",
+    "ipa": "væn"
+   },
+   {
+    "id": "w43-03",
+    "en": "fine",
+    "ipa": "faɪn"
+   },
+   {
+    "id": "w43-04",
+    "en": "vine",
+    "ipa": "vaɪn"
+   },
+   {
+    "id": "w43-05",
+    "en": "safe",
+    "ipa": "seɪf"
+   },
+   {
+    "id": "w43-06",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w43-07",
+    "en": "leaf",
+    "ipa": "liːf"
+   },
+   {
+    "id": "w43-08",
+    "en": "leave",
+    "ipa": "liːv"
+   }
+  ]
+ }
+}

@@ -1,0 +1,580 @@
+{
+ "day": 294,
+ "month": 10,
+ "type": "review",
+ "level": "B1",
+ "title": "Ôn tuần 4: Thế giới đang đổi thay",
+ "hero": "🧪",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: khoa học.",
+ "vocab": [
+  {
+   "id": "e294-v01",
+   "en": "laboratory",
+   "vi": "phòng thí nghiệm",
+   "emoji": "🧪",
+   "ipa": "ˈlæbrəˌtɔːri"
+  },
+  {
+   "id": "e294-v02",
+   "en": "microscope",
+   "vi": "kính hiển vi",
+   "emoji": "🔬",
+   "ipa": "ˈmaɪkrəˌskoʊp"
+  },
+  {
+   "id": "e294-v03",
+   "en": "robot",
+   "vi": "rô-bốt",
+   "emoji": "🤖",
+   "ipa": "ˈroʊbɑːt"
+  },
+  {
+   "id": "e294-v04",
+   "en": "magnet",
+   "vi": "nam châm",
+   "emoji": "🧲",
+   "ipa": "ˈmæɡnɪt"
+  },
+  {
+   "id": "e294-v05",
+   "en": "atom",
+   "vi": "nguyên tử",
+   "emoji": "⚛️",
+   "ipa": "ˈætəm"
+  },
+  {
+   "id": "e294-v06",
+   "en": "DNA",
+   "vi": "vật chất di truyền",
+   "emoji": "🧬",
+   "ipa": "ˌdiːˌɛˈneɪ"
+  },
+  {
+   "id": "e294-v07",
+   "en": "solar power",
+   "vi": "điện mặt trời",
+   "emoji": "🌞",
+   "ipa": "ˈsoʊlər paʊər"
+  },
+  {
+   "id": "e294-v08",
+   "en": "invention",
+   "vi": "phát minh",
+   "emoji": "💡",
+   "ipa": "ɪnˈvɛnʃən"
+  },
+  {
+   "id": "e294-v09",
+   "en": "dinosaur",
+   "vi": "khủng long",
+   "emoji": "🦖",
+   "ipa": "ˈdaɪnəˌsɔːr"
+  },
+  {
+   "id": "e294-v10",
+   "en": "fossil",
+   "vi": "hóa thạch",
+   "emoji": "🦴",
+   "ipa": "ˈfɑːsəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e292-p04",
+   "en": "All right, I'll give you that.",
+   "vi": "Được, điểm đó tôi chịu bạn.",
+   "reply_en": "Thank you."
+  },
+  {
+   "id": "e289-p03",
+   "en": "Some jobs may be automated.",
+   "vi": "Một số công việc có thể bị tự động hóa.",
+   "reply_en": "Is yours one of them?"
+  },
+  {
+   "id": "e291-p02",
+   "en": "They haven't found a cure yet.",
+   "vi": "Người ta chưa tìm ra cách chữa khỏi.",
+   "reply_en": "One day, perhaps."
+  },
+  {
+   "id": "e289-p01",
+   "en": "I use it to practice speaking.",
+   "vi": "Tôi dùng nó để luyện nói.",
+   "reply_en": "Does it correct you?"
+  },
+  {
+   "id": "e290-p02",
+   "en": "The video went viral overnight.",
+   "vi": "Đoạn phim lan khắp nơi chỉ sau một đêm.",
+   "reply_en": "What was in it?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "may, might, could khi bàn tương lai • spend time + V-ing • Nói về bằng chứng cho chừng mực • Phản bác mà không gắt • Khung tóm tắt",
+  "examples": [
+   "It could save time.",
+   "I wasted the morning watching videos.",
+   "Studies suggest it may help.",
+   "You may be right, but...",
+   "It argues that..."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e294-v09",
+   "say": "dinosaur",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🧪",
+    "🧲",
+    "🦴",
+    "🦖"
+   ],
+   "answer": "🦖",
+   "show": "dinosaur: khủng long"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e294-v01",
+   "say": "laboratory",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🧪",
+    "💡",
+    "🦖",
+    "🧬"
+   ],
+   "answer": "🧪",
+   "show": "laboratory: phòng thí nghiệm"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e294-v06",
+   "say": "DNA",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🔬",
+    "⚛️",
+    "🦖",
+    "🧬"
+   ],
+   "answer": "🧬",
+   "show": "DNA: vật chất di truyền"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "điện mặt trời",
+   "options": [
+    "microscope",
+    "solar power",
+    "robot"
+   ],
+   "answer": "solar power"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "atom",
+     "nguyên tử"
+    ],
+    [
+     "laboratory",
+     "phòng thí nghiệm"
+    ],
+    [
+     "invention",
+     "phát minh"
+    ],
+    [
+     "magnet",
+     "nam châm"
+    ],
+    [
+     "microscope",
+     "kính hiển vi"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e289-v05",
+   "say": "accurate",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chính xác",
+    "tự động hóa",
+    "sự kèm cặp, trông chừng"
+   ],
+   "answer": "chính xác",
+   "show": "accurate: chính xác"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e289-v03",
+   "say": "voice command",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tự động hóa",
+    "lướt màn hình",
+    "lệnh bằng giọng nói"
+   ],
+   "answer": "lệnh bằng giọng nói",
+   "show": "voice command: lệnh bằng giọng nói"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e291-v04",
+   "say": "experiment",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "experiment",
+    "point of view",
+    "overview"
+   ],
+   "answer": "experiment",
+   "show": "experiment: thí nghiệm"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "automate",
+     "tự động hóa"
+    ],
+    [
+     "voice command",
+     "lệnh bằng giọng nói"
+    ],
+    [
+     "news feed",
+     "bảng tin"
+    ],
+    [
+     "extreme",
+     "cực đoan"
+    ],
+    [
+     "experiment",
+     "thí nghiệm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "người có sức ảnh hưởng trên mạng",
+   "options": [
+    "automate",
+    "influencer",
+    "experiment"
+   ],
+   "answer": "influencer"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tự động hóa",
+   "options": [
+    "point of view",
+    "automate",
+    "voice command"
+   ],
+   "answer": "automate"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I rely ___ it for translations.",
+   "options": [
+    "in",
+    "of",
+    "on"
+   ],
+   "answer": "on",
+   "show": "I rely on it for translations."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She has over a thousand ___.",
+   "options": [
+    "followers",
+    "following",
+    "follow"
+   ],
+   "answer": "followers",
+   "show": "She has over a thousand followers."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The article is ___ healthy eating.",
+   "options": [
+    "of",
+    "at",
+    "about"
+   ],
+   "answer": "about",
+   "show": "The article is about healthy eating."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That's true up to a ___.",
+   "options": [
+    "line",
+    "point",
+    "place"
+   ],
+   "answer": "point",
+   "show": "That's true up to a point."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Think ___ before you share it.",
+   "options": [
+    "double",
+    "second",
+    "twice"
+   ],
+   "answer": "twice",
+   "show": "Think twice before you share it."
+  },
+  {
+   "type": "arrange",
+   "vi": "Người ta chưa tìm ra cách chữa khỏi.",
+   "words": [
+    "haven't",
+    "they",
+    "yet",
+    "cure",
+    "found",
+    "a"
+   ],
+   "answer": "they haven't found a cure yet",
+   "show": "They haven't found a cure yet."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đoạn phim lan khắp nơi chỉ sau một đêm.",
+   "words": [
+    "viral",
+    "the",
+    "went",
+    "overnight",
+    "video"
+   ],
+   "answer": "the video went viral overnight",
+   "show": "The video went viral overnight."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi dùng nó để luyện nói.",
+   "words": [
+    "it",
+    "practice",
+    "to",
+    "use",
+    "I",
+    "speaking"
+   ],
+   "answer": "I use it to practice speaking",
+   "show": "I use it to practice speaking."
+  },
+  {
+   "type": "type",
+   "audio_id": "e292-p04",
+   "say": "All right, I'll give you that.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "All right, I'll give you that."
+  }
+ ],
+ "review_from": [
+  289,
+  290,
+  291,
+  292,
+  293
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e293-d01",
+     "who": "A",
+     "en": "Did you read that article I sent?",
+     "vi": ""
+    },
+    {
+     "id": "e293-d02",
+     "who": "B",
+     "en": "I skimmed it. It was long.",
+     "vi": ""
+    },
+    {
+     "id": "e293-d03",
+     "who": "A",
+     "en": "So what's it about? Tell me in three sentences.",
+     "vi": ""
+    },
+    {
+     "id": "e293-d04",
+     "who": "B",
+     "en": "All right. It says small markets are disappearing in many towns.",
+     "vi": ""
+    },
+    {
+     "id": "e293-d05",
+     "who": "A",
+     "en": "Why?",
+     "vi": ""
+    },
+    {
+     "id": "e293-d06",
+     "who": "B",
+     "en": "The main reason is that young people prefer shopping online.",
+     "vi": ""
+    },
+    {
+     "id": "e293-d07",
+     "who": "A",
+     "en": "Does the author offer a solution?",
+     "vi": ""
+    },
+    {
+     "id": "e293-d08",
+     "who": "B",
+     "en": "She suggests markets should open in the evening, when people are free.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the article about?",
+     "options": [
+      "Small markets disappearing",
+      "Online games",
+      "Evening classes"
+     ],
+     "answer": "Small markets disappearing"
+    },
+    {
+     "q": "What does the author suggest?",
+     "options": [
+      "Opening markets in the evening",
+      "Building supermarkets",
+      "Banning online shops"
+     ],
+     "answer": "Opening markets in the evening"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r294",
+   "text": "The village library had one computer, six hundred books and, since January, a problem. The committee had been offered money to buy tablets, but only if the books were given away to make room. The meeting was long. The young teacher argued that a tablet holds more than any shelf. The old mail carrier replied that a tablet does not work when the power goes out, which is often. Both, said the chairwoman, had a valid point. Then a boy of about eight, who was not supposed to be there, raised his hand. He said that on the computer he could only find things that he already knew the name of. In the books he found things by accident. Last week, while looking for dinosaurs, he had found a man who crossed an ocean on a raft. Nobody had a reply to this. In the end they bought three tablets and kept every book. The computer was moved into the hallway.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was the condition for the money?",
+     "options": [
+      "The library had to close early",
+      "The computer had to be sold",
+      "The books had to be given away"
+     ],
+     "answer": "The books had to be given away"
+    },
+    {
+     "q": "What did the boy say about books?",
+     "options": [
+      "They are cheaper than tablets",
+      "They are easier to carry",
+      "They let him find things by chance"
+     ],
+     "answer": "They let him find things by chance"
+    },
+    {
+     "q": "What was finally decided?",
+     "options": [
+      "Refuse the money",
+      "Give away every book",
+      "Buy tablets and keep all the books"
+     ],
+     "answer": "Buy tablets and keep all the books"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi cần ngủ nhiều hơn.",
+    "answers": [
+     "I need more sleep.",
+     "I need to sleep more."
+    ]
+   },
+   {
+    "vi": "Tôi dùng AI để luyện tiếng Anh.",
+    "answers": [
+     "I use AI to practice English.",
+     "I use AI to practice my English.",
+     "I am using AI to practice English."
+    ]
+   },
+   {
+    "vi": "Bạn không nên tin hết mọi điều nó nói.",
+    "answers": [
+     "You should not believe everything it says.",
+     "You should not trust everything it says."
+    ]
+   },
+   {
+    "vi": "Tôi lướt điện thoại suốt một tiếng.",
+    "answers": [
+     "I spent an hour scrolling on my phone.",
+     "I spent one hour scrolling on my phone.",
+     "I scrolled on my phone for an hour."
+    ]
+   },
+   {
+    "audio_id": "e293-d01",
+    "answers": [
+     "Did you read that article I sent?"
+    ]
+   },
+   {
+    "audio_id": "e293-d07",
+    "answers": [
+     "Does the author offer a solution?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Trí tuệ nhân tạo quanh ta, Mạng xã hội, Sức khỏe và khoa học, Tranh luận: trẻ em và điện thoại, Tóm tắt một bài đọc",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Khoa học",
+ "pron": {
+  "title": "Ngữ điệu khi không đồng tình",
+  "explain": "Nói chậm và mềm ở phần công nhận, nghỉ một nhịp rồi mới tới but. Nói cụt ngủn dễ nghe như gắt, dù chữ nghĩa rất lịch sự.",
+  "words": [
+   {
+    "id": "w49-01",
+    "en": "I see your point, but",
+    "ipa": "aɪ siː jʊr pɔɪnt bʌt"
+   },
+   {
+    "id": "w49-02",
+    "en": "that's true, but",
+    "ipa": "ðæts truː bʌt"
+   },
+   {
+    "id": "w49-03",
+    "en": "I'm not so sure",
+    "ipa": "aɪm nɑːt soʊ ʃʊr"
+   },
+   {
+    "id": "w49-04",
+    "en": "do you really think so",
+    "ipa": "duː juː ˈriəli θɪŋk soʊ"
+   }
+  ]
+ }
+}

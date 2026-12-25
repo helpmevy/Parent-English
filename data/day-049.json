@@ -1,263 +1,461 @@
 {
-  "day": 49,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Rau củ, trái cây",
-  "hero": "🥕",
-  "goal": "Cuối ngày bạn có thể: nói thích gì và mua rau củ, trái cây.",
-  "vocab": [
-    {
-      "id": "d049-v01",
-      "en": "tomato",
-      "vi": "cà chua",
-      "pron_vi": "tơ-mây-tô",
-      "emoji": "🍅"
-    },
-    {
-      "id": "d049-v02",
-      "en": "potato",
-      "vi": "khoai tây",
-      "pron_vi": "pờ-têi-tô",
-      "emoji": "🥔"
-    },
-    {
-      "id": "d049-v03",
-      "en": "carrot",
-      "vi": "cà rốt",
-      "pron_vi": "ca-rờt",
-      "emoji": "🥕"
-    },
-    {
-      "id": "d049-v04",
-      "en": "onion",
-      "vi": "hành tây",
-      "pron_vi": "ăn-niần",
-      "emoji": "🧅"
-    },
-    {
-      "id": "d049-v05",
-      "en": "apple",
-      "vi": "quả táo",
-      "pron_vi": "áp-pồ",
-      "emoji": "🍎"
-    },
-    {
-      "id": "d049-v06",
-      "en": "banana",
-      "vi": "quả chuối",
-      "pron_vi": "bờ-na-nờ",
-      "emoji": "🍌"
-    },
-    {
-      "id": "d049-v07",
-      "en": "orange",
-      "vi": "quả cam",
-      "pron_vi": "o-rịnj",
-      "emoji": "🍊"
-    },
-    {
-      "id": "d049-v08",
-      "en": "mango",
-      "vi": "quả xoài",
-      "pron_vi": "măng-gô",
-      "emoji": "🥭"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d049-p01",
-      "en": "I like fresh fruit.",
-      "vi": "Tôi thích trái cây tươi.",
-      "reply_en": "Me too."
-    },
-    {
-      "id": "d049-p02",
-      "en": "Do you eat vegetables every day?",
-      "vi": "Bạn có ăn rau mỗi ngày không?",
-      "reply_en": "Yes, I do."
-    },
-    {
-      "id": "d049-p03",
-      "en": "These bananas are sweet.",
-      "vi": "Chuối này ngọt.",
-      "reply_en": "They look good."
-    },
-    {
-      "id": "d049-p04",
-      "en": "I don't like onions.",
-      "vi": "Tôi không thích hành tây.",
-      "reply_en": "Why not?"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Danh từ số nhiều",
-    "explain_vi": "Thêm s: banana thành bananas. Tận cùng o, s, ch, sh thêm es: tomato thành tomatoes. Hỏi số lượng: How many bananas?",
-    "examples": [
-      "two tomatoes",
-      "three potatoes"
-    ]
+ "day": 49,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "a, an và the",
+ "hero": "🔎",
+ "goal": "Biết khi nào nói a, an, khi nào nói the.",
+ "vocab": [
+  {
+   "id": "e049-v01",
+   "en": "knife",
+   "vi": "con dao",
+   "emoji": "🔪",
+   "ipa": "naɪf"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d049-v07",
-      "options": [
-        "orange",
-        "banana",
-        "mango"
-      ],
-      "answer": "orange"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d049-v03",
-      "options": [
-        "orange",
-        "carrot",
-        "onion"
-      ],
-      "answer": "carrot"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d049-v06",
-      "options": [
-        "onion",
-        "orange",
-        "banana"
-      ],
-      "answer": "banana"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d049-v05",
-      "options": [
-        "carrot",
-        "onion",
-        "apple"
-      ],
-      "answer": "apple"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "potato",
-          "khoai tây"
-        ],
-        [
-          "banana",
-          "quả chuối"
-        ],
-        [
-          "orange",
-          "quả cam"
-        ],
-        [
-          "onion",
-          "hành tây"
-        ],
-        [
-          "mango",
-          "quả xoài"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "quả chuối",
-      "options": [
-        "orange",
-        "banana",
-        "onion"
-      ],
-      "answer": "banana"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "cà chua",
-      "options": [
-        "orange",
-        "tomato",
-        "carrot"
-      ],
-      "answer": "tomato"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thích trái cây tươi.",
-      "words": [
-        "fresh",
-        "I",
-        "like",
-        "fruit."
-      ],
-      "answer": "I like fresh fruit."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn có ăn rau mỗi ngày không?",
-      "words": [
-        "eat",
-        "day?",
-        "vegetables",
-        "Do",
-        "every",
-        "you"
-      ],
-      "answer": "Do you eat vegetables every day?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chuối này ngọt.",
-      "words": [
-        "bananas",
-        "sweet.",
-        "These",
-        "are"
-      ],
-      "answer": "These bananas are sweet."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi không thích hành tây.",
-      "words": [
-        "like",
-        "I",
-        "don't",
-        "onions."
-      ],
-      "answer": "I don't like onions."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I like ____ fruit.",
-      "options": [
-        "fresh",
-        "orange",
-        "onion"
-      ],
-      "answer": "fresh"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Do you eat vegetables ____ day?",
-      "options": [
-        "orange",
-        "tomato",
-        "every"
-      ],
-      "answer": "every"
-    }
-  ],
-  "review_from": [
-    46,
-    47
-  ],
-  "speaking": {
-    "scenario_vi": "Nói thích gì và mua rau củ, trái cây",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 49/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nói thích gì và mua rau củ, trái cây\nTÌNH HUỐNG: Nói thích gì và mua rau củ, trái cây. Bạn đóng vai người bán rau củ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I like fresh fruit.; Do you eat vegetables every day?; These bananas are sweet.; I don't like onions.; tomato; potato; carrot; onion\nCỤM CŨ CẦN GÀI LẠI: He has a fever.; She has a cough.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e049-v02",
+   "en": "spoon",
+   "vi": "cái thìa",
+   "emoji": "🥄",
+   "ipa": "spuːn"
+  },
+  {
+   "id": "e049-v03",
+   "en": "fork",
+   "vi": "cái nĩa",
+   "emoji": "🍴",
+   "ipa": "fɔːrk"
+  },
+  {
+   "id": "e049-v04",
+   "en": "plate",
+   "vi": "cái đĩa",
+   "emoji": "🍽️",
+   "ipa": "pleɪt"
+  },
+  {
+   "id": "e049-v05",
+   "en": "bowl",
+   "vi": "cái bát",
+   "emoji": "🥣",
+   "ipa": "boʊl"
+  },
+  {
+   "id": "e049-v06",
+   "en": "bottle",
+   "vi": "cái chai",
+   "emoji": "🍾",
+   "ipa": "ˈbɑːtəl"
+  },
+  {
+   "id": "e049-v07",
+   "en": "fridge",
+   "vi": "tủ lạnh",
+   "emoji": "🧊",
+   "ipa": "frɪdʒ"
+  },
+  {
+   "id": "e049-v08",
+   "en": "stove",
+   "vi": "bếp nấu",
+   "emoji": "🔥",
+   "ipa": "stoʊv"
+  },
+  {
+   "id": "e049-v09",
+   "en": "pan",
+   "vi": "cái chảo",
+   "emoji": "🍳",
+   "ipa": "pæn"
+  },
+  {
+   "id": "e049-v10",
+   "en": "drawer",
+   "vi": "ngăn kéo",
+   "emoji": "🗄️",
+   "ipa": "drɔːr"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e049-p01",
+   "en": "I need a knife.",
+   "vi": "Tôi cần một con dao.",
+   "reply_en": "The knives are in the drawer."
+  },
+  {
+   "id": "e049-p02",
+   "en": "There's a bottle in the fridge. The bottle is empty.",
+   "vi": "Có một cái chai trong tủ lạnh. Cái chai đó rỗng.",
+   "reply_en": "I'll buy more milk."
+  },
+  {
+   "id": "e049-p03",
+   "en": "Can you pass me the salt, please?",
+   "vi": "Đưa giúp tôi lọ muối.",
+   "reply_en": "Here you are."
+  },
+  {
+   "id": "e049-p04",
+   "en": "The sun is very hot today.",
+   "vi": "Hôm nay mặt trời nóng lắm.",
+   "reply_en": "Yes, stay inside."
+  }
+ ],
+ "grammar_tip": {
+  "title": "a, an, the",
+  "explain_vi": "a, an: nói lần đầu, một cái bất kỳ. the: cái mà cả hai đã biết, hoặc chỉ có một. Nói chung chung về đồ ăn, số nhiều thì không dùng gì: I like eggs.",
+  "examples": [
+   "I have a dog. The dog is small.",
+   "Open the door.",
+   "I like coffee."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e049-v10",
+   "say": "drawer",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cái thìa",
+    "con dao",
+    "ngăn kéo"
+   ],
+   "answer": "ngăn kéo",
+   "show": "drawer: ngăn kéo"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e049-v08",
+   "say": "stove",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cái thìa",
+    "cái đĩa",
+    "bếp nấu"
+   ],
+   "answer": "bếp nấu",
+   "show": "stove: bếp nấu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e049-v01",
+   "say": "knife",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "knife",
+    "fork",
+    "spoon"
+   ],
+   "answer": "knife",
+   "show": "knife: con dao"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e049-v02",
+   "say": "spoon",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "pan",
+    "spoon",
+    "stove"
+   ],
+   "answer": "spoon",
+   "show": "spoon: cái thìa"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "pan",
+     "cái chảo"
+    ],
+    [
+     "stove",
+     "bếp nấu"
+    ],
+    [
+     "plate",
+     "cái đĩa"
+    ],
+    [
+     "knife",
+     "con dao"
+    ],
+    [
+     "bottle",
+     "cái chai"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cái đĩa",
+   "options": [
+    "knife",
+    "spoon",
+    "plate"
+   ],
+   "answer": "plate"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cái nĩa",
+   "options": [
+    "fork",
+    "fridge",
+    "stove"
+   ],
+   "answer": "fork"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She eats ___ orange every day.",
+   "options": [
+    "two",
+    "a",
+    "an"
+   ],
+   "answer": "an",
+   "show": "She eats an orange every day."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ are good for you.",
+   "options": [
+    "An egg",
+    "A eggs",
+    "Eggs"
+   ],
+   "answer": "Eggs",
+   "show": "Eggs are good for you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I have a cat. ___ cat is black.",
+   "options": [
+    "An",
+    "The",
+    "A"
+   ],
+   "answer": "The",
+   "show": "I have a cat. The cat is black."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please close ___ window next to you.",
+   "options": [
+    "an",
+    "the",
+    "a"
+   ],
+   "answer": "the",
+   "show": "Please close the window next to you."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đưa giúp tôi lọ muối.",
+   "words": [
+    "the",
+    "please",
+    "pass",
+    "me",
+    "you",
+    "Can",
+    "salt"
+   ],
+   "answer": "Can you pass me the salt please",
+   "show": "Can you pass me the salt, please?",
+   "also": [
+    "please can you pass me the salt"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi cần một con dao.",
+   "words": [
+    "I",
+    "a",
+    "knife",
+    "need"
+   ],
+   "answer": "I need a knife",
+   "show": "I need a knife."
+  },
+  {
+   "type": "type",
+   "audio_id": "e049-p03",
+   "say": "Can you pass me the salt, please?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Can you pass me the salt, please?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e049-d01",
+     "who": "A",
+     "en": "What are you looking for?",
+     "vi": "Anh đang tìm gì vậy?"
+    },
+    {
+     "id": "e049-d02",
+     "who": "B",
+     "en": "A spoon. No, two spoons.",
+     "vi": "Một cái thìa. À không, hai cái."
+    },
+    {
+     "id": "e049-d03",
+     "who": "A",
+     "en": "The spoons are in the drawer next to the stove.",
+     "vi": "Thìa ở trong ngăn kéo cạnh bếp."
+    },
+    {
+     "id": "e049-d04",
+     "who": "B",
+     "en": "Thanks. And where's the big pan?",
+     "vi": "Cảm ơn. Cái chảo to đâu?"
+    },
+    {
+     "id": "e049-d05",
+     "who": "A",
+     "en": "It's on the wall. Can you take a plate, too?",
+     "vi": "Treo trên tường. Anh lấy luôn cái đĩa nhé?"
+    },
+    {
+     "id": "e049-d06",
+     "who": "B",
+     "en": "Sure. The blue one?",
+     "vi": "Được. Cái màu xanh à?"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Thìa để ở đâu?",
+     "options": [
+      "trong tủ lạnh",
+      "trong ngăn kéo cạnh bếp",
+      "trên tường"
+     ],
+     "answer": "trong ngăn kéo cạnh bếp"
+    },
+    {
+     "q": "Cái chảo to ở đâu?",
+     "options": [
+      "trong ngăn kéo",
+      "dưới bồn rửa",
+      "trên tường"
+     ],
+     "answer": "trên tường"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r049",
+   "text": "I have a small kitchen. There is a fridge and a stove. The fridge is old, but it works well. On the table, there is a bowl of fruit. My son likes the apples, but he never eats the bananas.",
+   "vi": "Tôi có căn bếp nhỏ. Có tủ lạnh và bếp nấu. Tủ lạnh cũ nhưng chạy tốt. Trên bàn có một bát trái cây. Con trai thích táo trong đó nhưng không bao giờ ăn chuối.",
+   "questions": [
+    {
+     "q": "Tủ lạnh thế nào?",
+     "options": [
+      "bị hỏng",
+      "mới",
+      "cũ nhưng tốt"
+     ],
+     "answer": "cũ nhưng tốt"
+    },
+    {
+     "q": "Con trai không ăn gì?",
+     "options": [
+      "táo",
+      "chuối",
+      "cam"
+     ],
+     "answer": "chuối"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi cần một cái bát.",
+    "answers": [
+     "I need a bowl."
+    ]
+   },
+   {
+    "vi": "Đóng tủ lạnh lại giúp tôi.",
+    "answers": [
+     "Close the fridge, please.",
+     "Can you close the fridge, please?"
+    ]
+   },
+   {
+    "audio_id": "e049-d06",
+    "answers": [
+     "Sure. The blue one?"
+    ]
+   },
+   {
+    "audio_id": "e049-d02",
+    "answers": [
+     "A spoon. No, two spoons."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I need a knife.",
+    "The sun is very hot today."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể về đồ vật trong nhà bếp và hỏi mượn",
+  "role": "người nhà đang dọn bếp cùng tôi"
+ },
+ "pron": {
+  "title": "Âm /ʃ/, /tʃ/, /dʒ/",
+  "explain": "she đọc /ʃ/ (chu môi, hơi kéo dài), cheap đọc /tʃ/ (bật hơi), juice đọc /dʒ/ (bật, có rung). Đừng đọc cả ba thành một âm.",
+  "words": [
+   {
+    "id": "w09-01",
+    "en": "she",
+    "ipa": "ʃiː"
+   },
+   {
+    "id": "w09-02",
+    "en": "shop",
+    "ipa": "ʃɑːp"
+   },
+   {
+    "id": "w09-03",
+    "en": "cheap",
+    "ipa": "tʃiːp"
+   },
+   {
+    "id": "w09-04",
+    "en": "chicken",
+    "ipa": "ˈtʃɪkɪn"
+   },
+   {
+    "id": "w09-05",
+    "en": "juice",
+    "ipa": "dʒuːs"
+   },
+   {
+    "id": "w09-06",
+    "en": "orange",
+    "ipa": "ˈɔːrɪndʒ"
+   }
+  ]
+ }
 }

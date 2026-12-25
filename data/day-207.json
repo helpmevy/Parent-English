@@ -1,0 +1,478 @@
+{
+ "day": 207,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Nghe và kể lại tin tức",
+ "hero": "📰",
+ "goal": "Tóm tắt một tin và nói rõ nguồn.",
+ "vocab": [
+  {
+   "id": "e207-v01",
+   "en": "headline",
+   "vi": "tít báo",
+   "emoji": "🗞️",
+   "ipa": "ˈhɛdlaɪn"
+  },
+  {
+   "id": "e207-v02",
+   "en": "news report",
+   "vi": "bản tin",
+   "emoji": "📺",
+   "ipa": "nuːz rɪˈpɔːrt"
+  },
+  {
+   "id": "e207-v03",
+   "en": "according to",
+   "vi": "theo như",
+   "emoji": "👉",
+   "ipa": "əˈkɔːrdɪŋ tuː"
+  },
+  {
+   "id": "e207-v04",
+   "en": "announce",
+   "vi": "công bố",
+   "emoji": "📢",
+   "ipa": "əˈnaʊns"
+  },
+  {
+   "id": "e207-v05",
+   "en": "authorities",
+   "vi": "nhà chức trách",
+   "emoji": "🏛️",
+   "ipa": "əˈθɔːrɪtiz"
+  },
+  {
+   "id": "e207-v06",
+   "en": "flooding",
+   "vi": "tình trạng ngập lụt",
+   "emoji": "🌊",
+   "ipa": "ˈflʌdɪŋ"
+  },
+  {
+   "id": "e207-v07",
+   "en": "donate",
+   "vi": "quyên góp",
+   "emoji": "🎁",
+   "ipa": "doʊˈneɪt"
+  },
+  {
+   "id": "e207-v08",
+   "en": "city council",
+   "vi": "hội đồng thành phố",
+   "emoji": "🏢",
+   "ipa": "ˈsɪti ˈkaʊnsəl"
+  },
+  {
+   "id": "e207-v09",
+   "en": "source",
+   "vi": "nguồn tin",
+   "emoji": "🔍",
+   "ipa": "sɔːrs"
+  },
+  {
+   "id": "e207-v10",
+   "en": "fake news",
+   "vi": "tin vịt",
+   "emoji": "🤥",
+   "ipa": "feɪk nuːz"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e207-p01",
+   "en": "According to the news, the bridge will close.",
+   "vi": "Theo tin tức, cây cầu sắp đóng.",
+   "reply_en": "For how long?"
+  },
+  {
+   "id": "e207-p02",
+   "en": "Have you heard about the new market?",
+   "vi": "Bạn nghe vụ chợ mới chưa?",
+   "reply_en": "What about it?"
+  },
+  {
+   "id": "e207-p03",
+   "en": "They've announced a new bus route.",
+   "vi": "Người ta vừa công bố tuyến xe buýt mới.",
+   "reply_en": "About time!"
+  },
+  {
+   "id": "e207-p04",
+   "en": "I'm not sure that's true. What's the source?",
+   "vi": "Tôi không chắc đúng đâu, nguồn ở đâu?",
+   "reply_en": "Good point."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Tường thuật tin",
+  "explain_vi": "According to + nguồn. Apparently..., I heard that... Tin vừa xảy ra dùng hiện tại hoàn thành, chi tiết dùng quá khứ đơn.",
+  "examples": [
+   "A fire has broken out. It started last night."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e207-v01",
+   "say": "headline",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bản tin",
+    "tít báo",
+    "công bố"
+   ],
+   "answer": "tít báo",
+   "show": "headline: tít báo"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e207-v10",
+   "say": "fake news",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tin vịt",
+    "tít báo",
+    "bản tin"
+   ],
+   "answer": "tin vịt",
+   "show": "fake news: tin vịt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e207-v05",
+   "say": "authorities",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "donate",
+    "source",
+    "authorities"
+   ],
+   "answer": "authorities",
+   "show": "authorities: nhà chức trách"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e207-v07",
+   "say": "donate",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "donate",
+    "source",
+    "announce"
+   ],
+   "answer": "donate",
+   "show": "donate: quyên góp"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "fake news",
+     "tin vịt"
+    ],
+    [
+     "according to",
+     "theo như"
+    ],
+    [
+     "announce",
+     "công bố"
+    ],
+    [
+     "headline",
+     "tít báo"
+    ],
+    [
+     "authorities",
+     "nhà chức trách"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bản tin",
+   "options": [
+    "news report",
+    "according to",
+    "source"
+   ],
+   "answer": "news report"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nguồn tin",
+   "options": [
+    "headline",
+    "news report",
+    "source"
+   ],
+   "answer": "source"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "People have ___ rice and clothes to the families.",
+   "options": [
+    "donated",
+    "donating",
+    "donate"
+   ],
+   "answer": "donated",
+   "show": "People have donated rice and clothes to the families."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The city has ___ a new plan.",
+   "options": [
+    "announcing",
+    "announced",
+    "announce"
+   ],
+   "answer": "announced",
+   "show": "The city has announced a new plan."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "A fire ___ broken out in the market.",
+   "options": [
+    "is",
+    "has",
+    "have"
+   ],
+   "answer": "has",
+   "show": "A fire has broken out in the market."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "According ___ the radio, it will rain all week.",
+   "options": [
+    "with",
+    "on",
+    "to"
+   ],
+   "answer": "to",
+   "show": "According to the radio, it will rain all week."
+  },
+  {
+   "type": "arrange",
+   "vi": "Người ta vừa công bố tuyến xe buýt mới.",
+   "words": [
+    "route",
+    "new",
+    "they've",
+    "announced",
+    "bus",
+    "a"
+   ],
+   "answer": "they've announced a new bus route",
+   "show": "They've announced a new bus route."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn nghe vụ chợ mới chưa?",
+   "words": [
+    "about",
+    "market",
+    "new",
+    "heard",
+    "the",
+    "Have",
+    "you"
+   ],
+   "answer": "Have you heard about the new market",
+   "show": "Have you heard about the new market?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e207-p03",
+   "say": "They've announced a new bus route.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "They've announced a new bus route."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e207-d01",
+     "who": "A",
+     "en": "Did you see the news this morning?",
+     "vi": ""
+    },
+    {
+     "id": "e207-d02",
+     "who": "B",
+     "en": "Not yet. What's happened?",
+     "vi": ""
+    },
+    {
+     "id": "e207-d03",
+     "who": "A",
+     "en": "They're going to turn the old rice market into a parking lot.",
+     "vi": ""
+    },
+    {
+     "id": "e207-d04",
+     "who": "B",
+     "en": "Really? Who says?",
+     "vi": ""
+    },
+    {
+     "id": "e207-d05",
+     "who": "A",
+     "en": "It was in a report from the city council.",
+     "vi": ""
+    },
+    {
+     "id": "e207-d06",
+     "who": "B",
+     "en": "What about the people who sell there?",
+     "vi": ""
+    },
+    {
+     "id": "e207-d07",
+     "who": "A",
+     "en": "According to the report, they'll be moved next to the river.",
+     "vi": ""
+    },
+    {
+     "id": "e207-d08",
+     "who": "B",
+     "en": "My aunt is one of them. I'd better tell her.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What will the old market become?",
+     "options": [
+      "A garden",
+      "A parking lot",
+      "A school"
+     ],
+     "answer": "A parking lot"
+    },
+    {
+     "q": "Where will the sellers go?",
+     "options": [
+      "Behind the temple",
+      "Next to the river",
+      "To another town"
+     ],
+     "answer": "Next to the river"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r207",
+   "text": "Local news. Heavy rain has caused flooding in three districts since Monday. According to the authorities, nobody has been injured, but more than two hundred homes have water inside. Schools in the area are closed until Friday. Volunteers have been delivering food by boat, and residents are asked not to use electricity in flooded rooms. More rain is expected tonight. The two bridges in the north of the city will stay closed until engineers have checked them. You can get clean drinking water at the stadium from six in the morning. A group of restaurant owners has offered free hot meals to anyone who cannot cook at home. If you have a boat and some free time, please call the city office.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Has anyone been injured?",
+     "options": [
+      "Yes, some children",
+      "No",
+      "Yes, two hundred people"
+     ],
+     "answer": "No"
+    },
+    {
+     "q": "What should residents avoid doing?",
+     "options": [
+      "Using electricity in flooded rooms",
+      "Using boats",
+      "Eating the food"
+     ],
+     "answer": "Using electricity in flooded rooms"
+    },
+    {
+     "q": "What are the restaurant owners offering?",
+     "options": [
+      "Boats",
+      "Free hot meals",
+      "Rooms for the night"
+     ],
+     "answer": "Free hot meals"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Theo báo, cây cầu sẽ đóng cửa.",
+    "answers": [
+     "According to the newspaper, the bridge will close.",
+     "According to the newspaper, the bridge will be closed.",
+     "According to the news, the bridge will close.",
+     "According to the news, the bridge will be closed."
+    ]
+   },
+   {
+    "vi": "Bạn đã nghe tin chưa?",
+    "answers": [
+     "Have you heard the news?",
+     "Did you hear the news?"
+    ]
+   },
+   {
+    "audio_id": "e207-d02",
+    "answers": [
+     "Not yet. What's happened?"
+    ]
+   },
+   {
+    "audio_id": "e207-d04",
+    "answers": [
+     "Really? Who says?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể lại một tin địa phương bạn vừa nghe: chuyện gì, ở đâu, ai bị ảnh hưởng.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bàn một tin địa phương vừa nghe",
+  "role": "một người hàng xóm thích thời sự"
+ },
+ "pron": {
+  "title": "Âm /ŋ/ cuối",
+  "explain": "sing, long, going: cuống lưỡi chạm ngạc mềm, không bật thêm g hay k và đừng đọc thành n.",
+  "words": [
+   {
+    "id": "w35-01",
+    "en": "sing",
+    "ipa": "sɪŋ"
+   },
+   {
+    "id": "w35-02",
+    "en": "long",
+    "ipa": "lɔːŋ"
+   },
+   {
+    "id": "w35-03",
+    "en": "going",
+    "ipa": "ɡoʊɪŋ"
+   },
+   {
+    "id": "w35-04",
+    "en": "morning",
+    "ipa": "ˈmɔːrnɪŋ"
+   },
+   {
+    "id": "w35-05",
+    "en": "thing",
+    "ipa": "θɪŋ"
+   },
+   {
+    "id": "w35-06",
+    "en": "wrong",
+    "ipa": "rɔːŋ"
+   }
+  ]
+ }
+}

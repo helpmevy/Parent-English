@@ -1,0 +1,480 @@
+{
+ "day": 187,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Email công việc",
+ "hero": "📧",
+ "goal": "Viết và hiểu email công việc rõ ràng, lịch sự.",
+ "vocab": [
+  {
+   "id": "e187-v01",
+   "en": "inquiry",
+   "vi": "thư hỏi thông tin",
+   "emoji": "❓",
+   "ipa": "ˈɪŋkwəri"
+  },
+  {
+   "id": "e187-v02",
+   "en": "quote",
+   "vi": "bảng báo giá",
+   "emoji": "💲",
+   "ipa": "kwoʊt"
+  },
+  {
+   "id": "e187-v03",
+   "en": "order number",
+   "vi": "mã đơn hàng",
+   "emoji": "🧾",
+   "ipa": "ˈɔːrdər ˈnʌmbər"
+  },
+  {
+   "id": "e187-v04",
+   "en": "shipment",
+   "vi": "lô hàng",
+   "emoji": "🚢",
+   "ipa": "ˈʃɪpmənt"
+  },
+  {
+   "id": "e187-v05",
+   "en": "delay",
+   "vi": "sự chậm trễ",
+   "emoji": "⏳",
+   "ipa": "dɪˈleɪ"
+  },
+  {
+   "id": "e187-v06",
+   "en": "regarding",
+   "vi": "liên quan đến",
+   "emoji": "📌",
+   "ipa": "rɪˈɡɑːrdɪŋ"
+  },
+  {
+   "id": "e187-v07",
+   "en": "sincerely",
+   "vi": "trân trọng (cuối thư)",
+   "emoji": "🙇",
+   "ipa": "sɪnˈsɪrli"
+  },
+  {
+   "id": "e187-v08",
+   "en": "recipient",
+   "vi": "người nhận thư",
+   "emoji": "📥",
+   "ipa": "rɪˈsɪpiənt"
+  },
+  {
+   "id": "e187-v09",
+   "en": "follow up",
+   "vi": "nhắc lại, theo sát",
+   "emoji": "🔔",
+   "ipa": "ˈfɑːloʊ ʌp"
+  },
+  {
+   "id": "e187-v10",
+   "en": "bounce back",
+   "vi": "thư bị gửi trả",
+   "emoji": "↩️",
+   "ipa": "baʊns bæk"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e187-p01",
+   "en": "I'm writing regarding your order of May 5th.",
+   "vi": "Tôi viết về đơn hàng ngày 5 tháng 5 của quý khách.",
+   "reply_en": "Is there a problem?"
+  },
+  {
+   "id": "e187-p02",
+   "en": "I'm afraid there will be a short delay.",
+   "vi": "Rất tiếc sẽ có chút chậm trễ.",
+   "reply_en": "How long?"
+  },
+  {
+   "id": "e187-p03",
+   "en": "Could you send us a quote?",
+   "vi": "Quý công ty gửi giúp bảng báo giá được không?",
+   "reply_en": "You'll have it today."
+  },
+  {
+   "id": "e187-p04",
+   "en": "I'm just following up on my last email.",
+   "vi": "Tôi xin nhắc lại email trước.",
+   "reply_en": "Sorry, I missed it."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Giọng văn email công việc",
+  "explain_vi": "Trang trọng hơn văn nói: I'm writing regarding..., I would be grateful if you could... Cuối thư người Mỹ thường viết Sincerely. Báo tin xấu: I'm afraid..., kèm cách khắc phục.",
+  "examples": [
+   "I would be grateful for your reply.",
+   "We apologize for the delay."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e187-v06",
+   "say": "regarding",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lô hàng",
+    "nhắc lại, theo sát",
+    "liên quan đến"
+   ],
+   "answer": "liên quan đến",
+   "show": "regarding: liên quan đến"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e187-v04",
+   "say": "shipment",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trân trọng (cuối thư)",
+    "lô hàng",
+    "sự chậm trễ"
+   ],
+   "answer": "lô hàng",
+   "show": "shipment: lô hàng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e187-v05",
+   "say": "delay",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "quote",
+    "sincerely",
+    "delay"
+   ],
+   "answer": "delay",
+   "show": "delay: sự chậm trễ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e187-v03",
+   "say": "order number",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "order number",
+    "regarding",
+    "recipient"
+   ],
+   "answer": "order number",
+   "show": "order number: mã đơn hàng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "bounce back",
+     "thư bị gửi trả"
+    ],
+    [
+     "quote",
+     "bảng báo giá"
+    ],
+    [
+     "sincerely",
+     "trân trọng (cuối thư)"
+    ],
+    [
+     "order number",
+     "mã đơn hàng"
+    ],
+    [
+     "delay",
+     "sự chậm trễ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thư hỏi thông tin",
+   "options": [
+    "inquiry",
+    "shipment",
+    "regarding"
+   ],
+   "answer": "inquiry"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "người nhận thư",
+   "options": [
+    "bounce back",
+    "recipient",
+    "shipment"
+   ],
+   "answer": "recipient"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I am writing ___ your recent inquiry.",
+   "options": [
+    "regard",
+    "regarding",
+    "regards"
+   ],
+   "answer": "regarding",
+   "show": "I am writing regarding your recent inquiry."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We apologize ___ any inconvenience.",
+   "options": [
+    "to",
+    "of",
+    "for"
+   ],
+   "answer": "for",
+   "show": "We apologize for any inconvenience."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please find the quote ___.",
+   "options": [
+    "attached",
+    "to attach",
+    "attaching"
+   ],
+   "answer": "attached",
+   "show": "Please find the quote attached."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I would be grateful if you ___ reply by Friday.",
+   "options": [
+    "are",
+    "could",
+    "to"
+   ],
+   "answer": "could",
+   "show": "I would be grateful if you could reply by Friday."
+  },
+  {
+   "type": "arrange",
+   "vi": "Rất tiếc sẽ có chút chậm trễ.",
+   "words": [
+    "I'm",
+    "short",
+    "a",
+    "delay",
+    "there",
+    "afraid",
+    "will",
+    "be"
+   ],
+   "answer": "I'm afraid there will be a short delay",
+   "show": "I'm afraid there will be a short delay."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi xin nhắc lại email trước.",
+   "words": [
+    "I'm",
+    "on",
+    "email",
+    "up",
+    "last",
+    "following",
+    "just",
+    "my"
+   ],
+   "answer": "I'm just following up on my last email",
+   "show": "I'm just following up on my last email."
+  },
+  {
+   "type": "type",
+   "audio_id": "e187-p03",
+   "say": "Could you send us a quote?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Could you send us a quote?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e187-d01",
+     "who": "A",
+     "en": "I have to tell a customer that the shipment will be late. Can you help?",
+     "vi": ""
+    },
+    {
+     "id": "e187-d02",
+     "who": "B",
+     "en": "Sure. Start with why you're writing.",
+     "vi": ""
+    },
+    {
+     "id": "e187-d03",
+     "who": "A",
+     "en": "\"I am writing regarding your order of two hundred chairs.\"",
+     "vi": ""
+    },
+    {
+     "id": "e187-d04",
+     "who": "B",
+     "en": "Good. Now the bad news, gently.",
+     "vi": ""
+    },
+    {
+     "id": "e187-d05",
+     "who": "A",
+     "en": "\"I'm afraid there will be a delay of one week.\"",
+     "vi": ""
+    },
+    {
+     "id": "e187-d06",
+     "who": "B",
+     "en": "Add the reason and what you'll do about it.",
+     "vi": ""
+    },
+    {
+     "id": "e187-d07",
+     "who": "A",
+     "en": "\"Our supplier had a fire. We will pay the delivery cost.\"",
+     "vi": ""
+    },
+    {
+     "id": "e187-d08",
+     "who": "B",
+     "en": "Excellent. Finish by thanking them for their patience.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is going to be late?",
+     "options": [
+      "A shipment of chairs",
+      "A payment",
+      "A meeting"
+     ],
+     "answer": "A shipment of chairs"
+    },
+    {
+     "q": "What will the company do?",
+     "options": [
+      "Cancel the order",
+      "Send free chairs",
+      "Pay the delivery cost"
+     ],
+     "answer": "Pay the delivery cost"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r187",
+   "text": "Subject: Your order number 4471. Dear Ms. Ahmed, thank you for your order. I'm afraid the blue fabric you chose will not arrive until the 20th. We could send you a dark green one this week at the same price, or we can wait for the blue one and deliver it free of charge. Which would you prefer? I would be grateful for your answer by Tuesday. Sincerely, Pham Thu Ha P.S. Our workers recommend the green one. It is a little darker than the picture on our website, but it doesn't show dirt, and many schools have chosen it this year. I have attached two photos, one from the morning and one under a lamp.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What is the problem?",
+     "options": [
+      "The order is lost",
+      "The blue fabric is late",
+      "The price has risen"
+     ],
+     "answer": "The blue fabric is late"
+    },
+    {
+     "q": "What should Ms. Ahmed do?",
+     "options": [
+      "Pay again",
+      "Choose an option by Tuesday",
+      "Visit the shop"
+     ],
+     "answer": "Choose an option by Tuesday"
+    },
+    {
+     "q": "Why do the workers recommend the green fabric?",
+     "options": [
+      "It is cheaper",
+      "It doesn't show dirt",
+      "It is lighter"
+     ],
+     "answer": "It doesn't show dirt"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi viết thư để hỏi về đơn hàng của tôi.",
+    "answers": [
+     "I am writing to ask about my order.",
+     "I am writing regarding my order."
+    ]
+   },
+   {
+    "vi": "Chúng tôi xin lỗi vì sự chậm trễ.",
+    "answers": [
+     "We apologize for the delay.",
+     "We are sorry for the delay."
+    ]
+   },
+   {
+    "audio_id": "e187-d04",
+    "answers": [
+     "Good. Now the bad news, gently."
+    ]
+   },
+   {
+    "audio_id": "e187-d02",
+    "answers": [
+     "Sure. Start with why you're writing."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết email báo khách hàng đơn giao trễ: xin lỗi, lý do, ngày giao mới.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bàn cách viết email báo khách giao hàng trễ",
+  "role": "một đồng nghiệp giỏi viết thư"
+ },
+ "pron": {
+  "title": "Đuôi -tion và -sion",
+  "explain": "-tion đọc /ʃən/. -sion đọc /ʒən/ khi đứng sau nguyên âm (decision), đọc /ʃən/ khi đứng sau phụ âm (extension). Riêng question đọc /tʃən/. Trọng âm rơi ngay trước đuôi: inforMAtion, deCIsion.",
+  "words": [
+   {
+    "id": "w32-01",
+    "en": "information",
+    "ipa": "ˌɪnfərˈmeɪʃən"
+   },
+   {
+    "id": "w32-02",
+    "en": "decision",
+    "ipa": "dɪˈsɪʒən"
+   },
+   {
+    "id": "w32-03",
+    "en": "position",
+    "ipa": "pəˈzɪʃən"
+   },
+   {
+    "id": "w32-04",
+    "en": "extension",
+    "ipa": "ɪkˈstɛnʃən"
+   },
+   {
+    "id": "w32-05",
+    "en": "question",
+    "ipa": "ˈkwɛstʃən"
+   },
+   {
+    "id": "w32-06",
+    "en": "attention",
+    "ipa": "əˈtɛnʃən"
+   }
+  ]
+ }
+}

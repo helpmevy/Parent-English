@@ -1,0 +1,836 @@
+{
+ "day": 360,
+ "month": 12,
+ "type": "test",
+ "level": "B1+",
+ "title": "Kiểm tra cuối năm (B1)",
+ "hero": "🎯",
+ "goal": "Kiểm tra từ, ngữ pháp, nghe, đọc, viết và nói của cả tháng.",
+ "vocab": [
+  {
+   "id": "e336-v05",
+   "en": "trust",
+   "vi": "lòng tin",
+   "emoji": "🤝",
+   "ipa": "trʌst"
+  },
+  {
+   "id": "e338-v07",
+   "en": "exhaustion",
+   "vi": "sự kiệt quệ",
+   "emoji": "🫠",
+   "ipa": "ɪɡˈzɔːstʃən"
+  },
+  {
+   "id": "e349-v02",
+   "en": "buffet",
+   "vi": "tiệc đứng tự chọn",
+   "emoji": "🍱",
+   "ipa": "bəˈfeɪ"
+  },
+  {
+   "id": "e351-v10",
+   "en": "bruise",
+   "vi": "vết bầm",
+   "emoji": "🟣",
+   "ipa": "bruːz"
+  },
+  {
+   "id": "e353-v07",
+   "en": "eye-opening",
+   "vi": "mở mang tầm mắt",
+   "emoji": "👁️",
+   "ipa": "aɪ ˈoʊpənɪŋ"
+  },
+  {
+   "id": "e343-v10",
+   "en": "reportedly",
+   "vi": "nghe đâu là vậy",
+   "emoji": "👂",
+   "ipa": "rɪˈpɔːrtɪdli"
+  },
+  {
+   "id": "e354-v09",
+   "en": "smoking area",
+   "vi": "khu vực hút thuốc",
+   "emoji": "🚬",
+   "ipa": "ˈsmoʊkɪŋ ˈɛriə"
+  },
+  {
+   "id": "e341-v01",
+   "en": "automation",
+   "vi": "sự tự động hóa",
+   "emoji": "🤖",
+   "ipa": "ˌɔːtəˈmeɪʃən"
+  },
+  {
+   "id": "e342-v05",
+   "en": "path",
+   "vi": "lối mòn",
+   "emoji": "👣",
+   "ipa": "pæθ"
+  },
+  {
+   "id": "e348-v08",
+   "en": "alien",
+   "vi": "người ngoài hành tinh",
+   "emoji": "👽",
+   "ipa": "ˈeɪliən"
+  },
+  {
+   "id": "e341-v06",
+   "en": "job market",
+   "vi": "thị trường việc làm",
+   "emoji": "🛒",
+   "ipa": "dʒɑːb ˈmɑːrkɪt"
+  },
+  {
+   "id": "e342-v04",
+   "en": "log",
+   "vi": "khúc gỗ",
+   "emoji": "🪵",
+   "ipa": "lɔːɡ"
+  },
+  {
+   "id": "e359-v04",
+   "en": "accuracy",
+   "vi": "độ chính xác",
+   "emoji": "🎯",
+   "ipa": "ˈækjʊrəsi"
+  },
+  {
+   "id": "e342-v07",
+   "en": "hill",
+   "vi": "ngọn đồi",
+   "emoji": "⛰️",
+   "ipa": "hɪl"
+  },
+  {
+   "id": "e352-v06",
+   "en": "sip",
+   "vi": "nhấp từng ngụm",
+   "emoji": "🍵",
+   "ipa": "sɪp"
+  },
+  {
+   "id": "e332-v05",
+   "en": "switch careers",
+   "vi": "đổi sang nghề khác",
+   "emoji": "🔀",
+   "ipa": "swɪtʃ kəˈrɪrz"
+  },
+  {
+   "id": "e351-v07",
+   "en": "drowsy",
+   "vi": "lơ mơ buồn ngủ",
+   "emoji": "😪",
+   "ipa": "ˈdraʊsi"
+  },
+  {
+   "id": "e332-v07",
+   "en": "move up",
+   "vi": "lên chức cao hơn",
+   "emoji": "🪜",
+   "ipa": "muːv ʌp"
+  },
+  {
+   "id": "e352-v09",
+   "en": "icebreaker",
+   "vi": "câu mở lời cho đỡ ngại",
+   "emoji": "🧊",
+   "ipa": "ˈaɪsbreɪkər"
+  },
+  {
+   "id": "e339-v09",
+   "en": "hustle and bustle",
+   "vi": "cảnh ồn ào tất bật",
+   "emoji": "🚦",
+   "ipa": "ˈhʌsəl ænd ˈbʌsəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e358-p04",
+   "en": "Let's agree to disagree.",
+   "vi": "Thôi ta ai giữ ý nấy.",
+   "reply_en": "Fine by me."
+  },
+  {
+   "id": "e339-p01",
+   "en": "The pace of life is much slower here.",
+   "vi": "Nhịp sống ở đây chậm hơn hẳn.",
+   "reply_en": "Do you like that?"
+  },
+  {
+   "id": "e349-p02",
+   "en": "What time is breakfast served?",
+   "vi": "Bữa sáng phục vụ lúc mấy giờ?",
+   "reply_en": "From six to ten."
+  },
+  {
+   "id": "e337-p04",
+   "en": "The main thing is to keep active.",
+   "vi": "Cốt nhất là chịu khó vận động.",
+   "reply_en": "I couldn't agree more."
+  },
+  {
+   "id": "e353-p02",
+   "en": "My most vivid memory is the smell of the sea.",
+   "vi": "Tôi nhớ rõ nhất là mùi biển.",
+   "reply_en": "Tell me about it."
+  },
+  {
+   "id": "e350-p01",
+   "en": "Which line goes to the museum?",
+   "vi": "Tuyến nào đi tới bảo tàng?",
+   "reply_en": "Take the blue one."
+  },
+  {
+   "id": "e349-p03",
+   "en": "My key card isn't working.",
+   "vi": "Thẻ phòng của tôi không mở được.",
+   "reply_en": "I'll fix it for you."
+  },
+  {
+   "id": "e343-p04",
+   "en": "Check it with a second source.",
+   "vi": "Hãy đối chiếu thêm một nguồn nữa.",
+   "reply_en": "Good habit."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Những điểm đã học tháng này",
+  "explain_vi": "Nhờ vả ở khách sạn • Hỏi đường và xe cộ • Tả triệu chứng • Rủ và đáp lời mời • Kể lại một chuyến đi • Ôn: thói quen ở ba thì • Ôn: báo tiến độ • Ôn: câu hỏi ở sân bay • Ôn: một ý kiến trọn vẹn • Mục tiêu cụ thể",
+  "examples": [
+   "I used to sleep till ten.",
+   "We've finished the first half.",
+   "Has boarding started?",
+   "Admittedly, it is expensive.",
+   "By June I'll be able to order by phone."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e342-v04",
+   "say": "log",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "👣",
+    "🤝",
+    "⛰️",
+    "🪵"
+   ],
+   "answer": "🪵",
+   "show": "log: khúc gỗ"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e354-v09",
+   "say": "smoking area",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🚬",
+    "👣",
+    "👽",
+    "🤝"
+   ],
+   "answer": "🚬",
+   "show": "smoking area: khu vực hút thuốc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e349-v02",
+   "say": "buffet",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sự tự động hóa",
+    "tiệc đứng tự chọn",
+    "lối mòn"
+   ],
+   "answer": "tiệc đứng tự chọn",
+   "show": "buffet: tiệc đứng tự chọn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e342-v04",
+   "say": "log",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khúc gỗ",
+    "nhấp từng ngụm",
+    "khu vực hút thuốc"
+   ],
+   "answer": "khúc gỗ",
+   "show": "log: khúc gỗ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e342-v05",
+   "say": "path",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "vết bầm",
+    "lối mòn",
+    "lơ mơ buồn ngủ"
+   ],
+   "answer": "lối mòn",
+   "show": "path: lối mòn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e332-v05",
+   "say": "switch careers",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "switch careers",
+    "job market",
+    "hustle and bustle"
+   ],
+   "answer": "switch careers",
+   "show": "switch careers: đổi sang nghề khác"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e353-v07",
+   "say": "eye-opening",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "exhaustion",
+    "eye-opening",
+    "smoking area"
+   ],
+   "answer": "eye-opening",
+   "show": "eye-opening: mở mang tầm mắt"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "trust",
+     "lòng tin"
+    ],
+    [
+     "automation",
+     "sự tự động hóa"
+    ],
+    [
+     "alien",
+     "người ngoài hành tinh"
+    ],
+    [
+     "icebreaker",
+     "câu mở lời cho đỡ ngại"
+    ],
+    [
+     "hustle and bustle",
+     "cảnh ồn ào tất bật"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "automation",
+     "sự tự động hóa"
+    ],
+    [
+     "reportedly",
+     "nghe đâu là vậy"
+    ],
+    [
+     "eye-opening",
+     "mở mang tầm mắt"
+    ],
+    [
+     "path",
+     "lối mòn"
+    ],
+    [
+     "bruise",
+     "vết bầm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cảnh ồn ào tất bật",
+   "options": [
+    "hustle and bustle",
+    "trust",
+    "eye-opening"
+   ],
+   "answer": "hustle and bustle"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "khu vực hút thuốc",
+   "options": [
+    "reportedly",
+    "alien",
+    "smoking area"
+   ],
+   "answer": "smoking area"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lòng tin",
+   "options": [
+    "trust",
+    "bruise",
+    "eye-opening"
+   ],
+   "answer": "trust"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would you like to join us ___ dinner?",
+   "options": [
+    "on",
+    "for",
+    "to"
+   ],
+   "answer": "for",
+   "show": "Would you like to join us for dinner?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The air is much ___ in the hills.",
+   "options": [
+    "cleaner",
+    "more clean",
+    "cleanest"
+   ],
+   "answer": "cleaner",
+   "show": "The air is much cleaner in the hills."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It takes time to get used to ___ fast speech.",
+   "options": [
+    "heard",
+    "hearing",
+    "hear"
+   ],
+   "answer": "hearing",
+   "show": "It takes time to get used to hearing fast speech."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm here ___ a business trip.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": "on",
+   "show": "I'm here on a business trip."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It was nice ___ to you.",
+   "options": [
+    "talk",
+    "to talking",
+    "talking"
+   ],
+   "answer": "talking",
+   "show": "It was nice talking to you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Is the flight ___ time?",
+   "options": [
+    "on",
+    "of",
+    "at"
+   ],
+   "answer": "on",
+   "show": "Is the flight on time?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What was it ___ to live through the war?",
+   "options": [
+    "like",
+    "as",
+    "similar"
+   ],
+   "answer": "like",
+   "show": "What was it like to live through the war?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ be done by Friday.",
+   "options": [
+    "will",
+    "have",
+    "am"
+   ],
+   "answer": "will",
+   "show": "I will be done by Friday."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I couldn't help ___.",
+   "options": [
+    "laughing",
+    "laugh",
+    "to laugh"
+   ],
+   "answer": "laughing",
+   "show": "I couldn't help laughing."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We're still waiting ___ the client's reply.",
+   "options": [
+    "to",
+    "at",
+    "for"
+   ],
+   "answer": "for",
+   "show": "We're still waiting for the client's reply."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tuyến nào đi tới bảo tàng?",
+   "words": [
+    "goes",
+    "the",
+    "line",
+    "to",
+    "museum",
+    "which"
+   ],
+   "answer": "which line goes to the museum",
+   "show": "Which line goes to the museum?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Hãy đối chiếu thêm một nguồn nữa.",
+   "words": [
+    "source",
+    "it",
+    "check",
+    "second",
+    "a",
+    "with"
+   ],
+   "answer": "check it with a second source",
+   "show": "Check it with a second source."
+  },
+  {
+   "type": "arrange",
+   "vi": "Thôi ta ai giữ ý nấy.",
+   "words": [
+    "agree",
+    "to",
+    "let's",
+    "disagree"
+   ],
+   "answer": "let's agree to disagree",
+   "show": "Let's agree to disagree."
+  },
+  {
+   "type": "type",
+   "audio_id": "e343-p04",
+   "say": "Check it with a second source.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Check it with a second source."
+  }
+ ],
+ "review_from": [
+  355,
+  356,
+  357,
+  358,
+  359
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e350-d01",
+     "who": "A",
+     "en": "Excuse me, does this tram go to the harbor?",
+     "vi": ""
+    },
+    {
+     "id": "e350-d02",
+     "who": "B",
+     "en": "No, you want the number sixteen, across the street.",
+     "vi": ""
+    },
+    {
+     "id": "e350-d03",
+     "who": "A",
+     "en": "How often does it come?",
+     "vi": ""
+    },
+    {
+     "id": "e350-d04",
+     "who": "B",
+     "en": "Every ten minutes, in theory.",
+     "vi": ""
+    },
+    {
+     "id": "e350-d05",
+     "who": "A",
+     "en": "Can I pay the driver?",
+     "vi": ""
+    },
+    {
+     "id": "e350-d06",
+     "who": "B",
+     "en": "Not with cash. Tap your card by the door.",
+     "vi": ""
+    },
+    {
+     "id": "e350-d07",
+     "who": "A",
+     "en": "And how will I know where to get off?",
+     "vi": ""
+    },
+    {
+     "id": "e350-d08",
+     "who": "B",
+     "en": "When you smell fish and everybody stands up.",
+     "vi": ""
+    },
+    {
+     "id": "e332-d01",
+     "who": "A",
+     "en": "You've been at the market longer than anyone. What's changed?",
+     "vi": ""
+    },
+    {
+     "id": "e332-d02",
+     "who": "B",
+     "en": "Everything except the smell.",
+     "vi": ""
+    },
+    {
+     "id": "e332-d03",
+     "who": "A",
+     "en": "Have you ever thought of doing something else?",
+     "vi": ""
+    },
+    {
+     "id": "e332-d04",
+     "who": "B",
+     "en": "Every January, when it's cold and nobody buys.",
+     "vi": ""
+    },
+    {
+     "id": "e332-d05",
+     "who": "A",
+     "en": "And why don't you?",
+     "vi": ""
+    },
+    {
+     "id": "e332-d06",
+     "who": "B",
+     "en": "My customers. One of them has bought fish from me for twenty years.",
+     "vi": ""
+    },
+    {
+     "id": "e332-d07",
+     "who": "A",
+     "en": "Always the same fish?",
+     "vi": ""
+    },
+    {
+     "id": "e332-d08",
+     "who": "B",
+     "en": "No, thank goodness. Only the same order.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which tram goes to the harbor?",
+     "options": [
+      "The blue line",
+      "The one they are on",
+      "Number sixteen"
+     ],
+     "answer": "Number sixteen"
+    },
+    {
+     "q": "How should the visitor pay?",
+     "options": [
+      "With cash to the driver",
+      "By tapping a card",
+      "With coins in a box"
+     ],
+     "answer": "By tapping a card"
+    },
+    {
+     "q": "When does the speaker think of giving up?",
+     "options": [
+      "When the boss shouts",
+      "In January, when it is cold",
+      "At Tet"
+     ],
+     "answer": "In January, when it is cold"
+    },
+    {
+     "q": "What keeps the speaker going?",
+     "options": [
+      "The customers",
+      "The money",
+      "The smell"
+     ],
+     "answer": "The customers"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r360",
+   "text": "On the morning of her last lesson, Mrs. Thu got up at five, as usual, and found that she could not make herself pick up the phone. She made tea. She wiped a table that was clean. A year before, she had started because her daughter had married a man from Scotland, and she had sat through the wedding smiling at his mother like a wooden doll. This June the two young people were coming again, with a baby, and the other grandmother was coming too. What if a year was not enough? It was certainly not enough for Scotland, which has a way of speaking all its own. At last she opened the lesson. It asked her to say what she had done that year. She began with the market, moved on to her knees, the flood and the price of pork, and was explaining why her sister was wrong about the land when the battery died. She had been talking for twenty-five minutes. Outside, it was broad daylight.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why had Mrs. Thu started learning?",
+     "options": [
+      "To get a better job",
+      "To pass an exam",
+      "To talk with her daughter's new family"
+     ],
+     "answer": "To talk with her daughter's new family"
+    },
+    {
+     "q": "Why did she put off the last lesson?",
+     "options": [
+      "She felt ill",
+      "She feared that a year was not enough",
+      "Her phone was broken"
+     ],
+     "answer": "She feared that a year was not enough"
+    },
+    {
+     "q": "What showed how far she had come?",
+     "options": [
+      "She passed a written test",
+      "She spoke like a Scot",
+      "She talked for twenty-five minutes"
+     ],
+     "answer": "She talked for twenty-five minutes"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi không nhịn được cười.",
+    "answers": [
+     "I could not help laughing.",
+     "I could not stop laughing."
+    ]
+   },
+   {
+    "vi": "Nếu đi lần nữa, tôi sẽ mang ít đồ hơn.",
+    "answers": [
+     "If I went again, I would take less.",
+     "If I went again, I would pack less.",
+     "If I went again, I would bring fewer things.",
+     "If I went again, I would take fewer things."
+    ]
+   },
+   {
+    "vi": "Khi về hưu, tôi sẽ đi du lịch.",
+    "answers": [
+     "When I retire, I will travel.",
+     "After I retire, I will travel.",
+     "When I retire, I am going to travel."
+    ]
+   },
+   {
+    "vi": "Bố tôi vẫn còn rất khỏe.",
+    "answers": [
+     "My father is still very healthy.",
+     "My father is still in very good health.",
+     "My dad is still very healthy."
+    ]
+   },
+   {
+    "vi": "Không hẳn là vì lương mà là vì đồng nghiệp.",
+    "answers": [
+     "It is not so much the salary as the colleagues.",
+     "It is not so much the pay as the people.",
+     "It is not so much the salary as the people."
+    ]
+   },
+   {
+    "vi": "Thành phố không yên tĩnh bằng làng tôi.",
+    "answers": [
+     "The city is not as quiet as my village.",
+     "The city is not as quiet as my hometown."
+    ]
+   },
+   {
+    "audio_id": "e350-d03",
+    "answers": [
+     "How often does it come?"
+    ]
+   },
+   {
+    "audio_id": "e350-d08",
+    "answers": [
+     "When you smell fish and everybody stands up."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Một năm học tiếng Anh của bạn: lúc bắt đầu, lúc khó nhất, giờ bạn làm được gì, bước tiếp theo.",
+   "size": "100–120 từ",
+   "words": 95
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phỏng vấn kiểm tra tháng 12: Buổi chiều gặp sự cố, Buổi tối giao lưu, Về nhà kể lại, Ôn: chuyện hằng ngày, Ôn: công việc, Ôn: đi lại đường xa, Ôn: nêu ý kiến, Kế hoạch sau một năm",
+  "role": "giám khảo thân thiện"
+ },
+ "pron": {
+  "title": "Ôn lại những âm khó",
+  "explain": "Đọc lại những thứ đã luyện: âm cuối, /θ/ và /ð/, /ɪ/ và /iː/, /ʃ/ và /ʒ/. Chậm mà rõ vẫn hơn nhanh mà rơi âm.",
+  "words": [
+   {
+    "id": "w60-01",
+    "en": "think",
+    "ipa": "θɪŋk"
+   },
+   {
+    "id": "w60-02",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w60-03",
+    "en": "ship",
+    "ipa": "ʃɪp"
+   },
+   {
+    "id": "w60-04",
+    "en": "sheep",
+    "ipa": "ʃiːp"
+   },
+   {
+    "id": "w60-05",
+    "en": "last night",
+    "ipa": "læst naɪt"
+   },
+   {
+    "id": "w60-06",
+    "en": "usually",
+    "ipa": "ˈjuːʒuːəli"
+   },
+   {
+    "id": "w60-07",
+    "en": "walked",
+    "ipa": "wɔːkt"
+   }
+  ]
+ }
+}

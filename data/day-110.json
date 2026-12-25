@@ -1,249 +1,458 @@
 {
-  "day": 110,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Hỏi thăm, khen ngợi",
-  "hero": "🌟",
-  "goal": "Cuối ngày bạn có thể: hỏi thăm và khen ngợi lịch sự.",
-  "vocab": [
-    {
-      "id": "d110-v01",
-      "en": "how's it going",
-      "vi": "dạo này thế nào",
-      "emoji": "👋"
-    },
-    {
-      "id": "d110-v02",
-      "en": "doing well",
-      "vi": "khỏe, ổn",
-      "emoji": "😊"
-    },
-    {
-      "id": "d110-v03",
-      "en": "great job",
-      "vi": "làm tốt lắm",
-      "emoji": "👏"
-    },
-    {
-      "id": "d110-v04",
-      "en": "beautiful",
-      "vi": "đẹp",
-      "emoji": "🌸"
-    },
-    {
-      "id": "d110-v05",
-      "en": "delicious",
-      "vi": "ngon",
-      "emoji": "😋"
-    },
-    {
-      "id": "d110-v06",
-      "en": "thank you so much",
-      "vi": "cảm ơn rất nhiều",
-      "emoji": "🙏"
-    },
-    {
-      "id": "d110-v07",
-      "en": "look good",
-      "vi": "trông đẹp",
-      "emoji": "✨"
-    },
-    {
-      "id": "d110-v08",
-      "en": "proud",
-      "vi": "tự hào",
-      "emoji": "🥹"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d110-p01",
-      "en": "How's it going?",
-      "vi": "Dạo này thế nào?",
-      "reply_en": "Pretty good, thanks."
-    },
-    {
-      "id": "d110-p02",
-      "en": "You look great today.",
-      "vi": "Hôm nay bạn trông thật đẹp.",
-      "reply_en": "Thank you so much."
-    },
-    {
-      "id": "d110-p03",
-      "en": "This food is delicious.",
-      "vi": "Món này ngon quá.",
-      "reply_en": "I'm glad you like it."
-    },
-    {
-      "id": "d110-p04",
-      "en": "Great job!",
-      "vi": "Làm tốt lắm!",
-      "reply_en": "Thanks!"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Nhận lời khen",
-    "explain_vi": "Khi được khen: Thank you! That's very kind of you. Đừng chối quá. Khen: Your... is beautiful/great.",
-    "examples": [
-      "Thank you, that's kind of you."
-    ]
+ "day": 110,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Khen và phàn nàn lịch sự",
+ "hero": "👨‍🍳",
+ "goal": "Khen món ăn, báo món sai và yêu cầu sửa.",
+ "vocab": [
+  {
+   "id": "e110-v01",
+   "en": "salty",
+   "vi": "mặn",
+   "emoji": "🧂",
+   "ipa": "ˈsɔːlti"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d110-v01",
-      "options": [
-        "look good",
-        "proud",
-        "how's it going"
-      ],
-      "answer": "how's it going"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d110-v04",
-      "options": [
-        "beautiful",
-        "how's it going",
-        "look good"
-      ],
-      "answer": "beautiful"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d110-v02",
-      "options": [
-        "how's it going",
-        "doing well",
-        "thank you so much"
-      ],
-      "answer": "doing well"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d110-v08",
-      "options": [
-        "proud",
-        "how's it going",
-        "doing well"
-      ],
-      "answer": "proud"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "thank you so much",
-          "cảm ơn rất nhiều"
-        ],
-        [
-          "beautiful",
-          "đẹp"
-        ],
-        [
-          "great job",
-          "làm tốt lắm"
-        ],
-        [
-          "look good",
-          "trông đẹp"
-        ],
-        [
-          "doing well",
-          "khỏe, ổn"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tự hào",
-      "options": [
-        "look good",
-        "proud",
-        "delicious"
-      ],
-      "answer": "proud"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "ngon",
-      "options": [
-        "delicious",
-        "great job",
-        "doing well"
-      ],
-      "answer": "delicious"
-    },
-    {
-      "type": "arrange",
-      "vi": "Dạo này thế nào?",
-      "words": [
-        "it",
-        "going?",
-        "How's"
-      ],
-      "answer": "How's it going?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Hôm nay bạn trông thật đẹp.",
-      "words": [
-        "great",
-        "look",
-        "You",
-        "today."
-      ],
-      "answer": "You look great today."
-    },
-    {
-      "type": "arrange",
-      "vi": "Món này ngon quá.",
-      "words": [
-        "food",
-        "is",
-        "delicious.",
-        "This"
-      ],
-      "answer": "This food is delicious."
-    },
-    {
-      "type": "arrange",
-      "vi": "Làm tốt lắm!",
-      "words": [
-        "job!",
-        "Great"
-      ],
-      "answer": "Great job!"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How's it ____?",
-      "options": [
-        "beautiful",
-        "going",
-        "delicious"
-      ],
-      "answer": "going"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "You look ____ today.",
-      "options": [
-        "great",
-        "proud",
-        "delicious"
-      ],
-      "answer": "great"
-    }
-  ],
-  "review_from": [
-    107,
-    109
-  ],
-  "speaking": {
-    "scenario_vi": "Hỏi thăm và khen ngợi lịch sự",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 110/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Hỏi thăm và khen ngợi lịch sự\nTÌNH HUỐNG: Hỏi thăm và khen ngợi lịch sự. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How's it going?; You look great today.; This food is delicious.; Great job!; how's it going; doing well; great job; beautiful\nCỤM CŨ CẦN GÀI LẠI: Nice to meet you. I'm Linh.; What do you do for fun?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e110-v02",
+   "en": "sweet",
+   "vi": "ngọt",
+   "emoji": "🍭",
+   "ipa": "swiːt"
+  },
+  {
+   "id": "e110-v03",
+   "en": "sour",
+   "vi": "chua",
+   "emoji": "🍋",
+   "ipa": "saʊər"
+  },
+  {
+   "id": "e110-v04",
+   "en": "bitter",
+   "vi": "đắng",
+   "emoji": "☕",
+   "ipa": "ˈbɪtər"
+  },
+  {
+   "id": "e110-v05",
+   "en": "raw",
+   "vi": "còn sống",
+   "emoji": "🥩",
+   "ipa": "rɔː"
+  },
+  {
+   "id": "e110-v06",
+   "en": "cold food",
+   "vi": "đồ ăn nguội",
+   "emoji": "🧊",
+   "ipa": "koʊld fuːd"
+  },
+  {
+   "id": "e110-v07",
+   "en": "tasty",
+   "vi": "đậm đà, ngon",
+   "emoji": "😋",
+   "ipa": "ˈteɪsti"
+  },
+  {
+   "id": "e110-v08",
+   "en": "by mistake",
+   "vi": "nhầm",
+   "emoji": "❌",
+   "ipa": "baɪ mɪˈsteɪk"
+  },
+  {
+   "id": "e110-v09",
+   "en": "chef",
+   "vi": "bếp trưởng",
+   "emoji": "👨‍🍳",
+   "ipa": "ʃɛf"
+  },
+  {
+   "id": "e110-v10",
+   "en": "compliment",
+   "vi": "lời khen",
+   "emoji": "👏",
+   "ipa": "ˈkɑːmplɪmənt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e110-p01",
+   "en": "This soup is delicious. My compliments to the chef.",
+   "vi": "Canh ngon quá. Khen đầu bếp giúp tôi.",
+   "reply_en": "Thank you, I'll tell her."
+  },
+  {
+   "id": "e110-p02",
+   "en": "Excuse me, I didn't order this.",
+   "vi": "Xin lỗi, tôi không gọi món này.",
+   "reply_en": "I'm so sorry. I'll change it."
+  },
+  {
+   "id": "e110-p03",
+   "en": "I'm afraid this is a little cold.",
+   "vi": "Món này hơi nguội.",
+   "reply_en": "Let me heat it up for you."
+  },
+  {
+   "id": "e110-p04",
+   "en": "It's too salty for me.",
+   "vi": "Với tôi thì mặn quá.",
+   "reply_en": "Would you like something else?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Nói bớt gay gắt",
+  "explain_vi": "Thêm a little, a bit, I'm afraid để lời phàn nàn mềm hơn. Khen dùng It's so..., I love...",
+  "examples": [
+   "I'm afraid it's a bit too sweet."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e110-v08",
+   "say": "by mistake",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhầm",
+    "bếp trưởng",
+    "lời khen"
+   ],
+   "answer": "nhầm",
+   "show": "by mistake: nhầm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e110-v04",
+   "say": "bitter",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bếp trưởng",
+    "đắng",
+    "ngọt"
+   ],
+   "answer": "đắng",
+   "show": "bitter: đắng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e110-v02",
+   "say": "sweet",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sweet",
+    "compliment",
+    "by mistake"
+   ],
+   "answer": "sweet",
+   "show": "sweet: ngọt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e110-v01",
+   "say": "salty",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sweet",
+    "salty",
+    "tasty"
+   ],
+   "answer": "salty",
+   "show": "salty: mặn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "by mistake",
+     "nhầm"
+    ],
+    [
+     "salty",
+     "mặn"
+    ],
+    [
+     "chef",
+     "bếp trưởng"
+    ],
+    [
+     "sour",
+     "chua"
+    ],
+    [
+     "tasty",
+     "đậm đà, ngon"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đồ ăn nguội",
+   "options": [
+    "cold food",
+    "compliment",
+    "tasty"
+   ],
+   "answer": "cold food"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bếp trưởng",
+   "options": [
+    "chef",
+    "salty",
+    "sweet"
+   ],
+   "answer": "chef"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The fish tastes ___.",
+   "options": [
+    "great",
+    "greatly",
+    "a great"
+   ],
+   "answer": "great",
+   "show": "The fish tastes great."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This coffee is ___ bitter for me.",
+   "options": [
+    "too much",
+    "a bit too",
+    "enough"
+   ],
+   "answer": "a bit too",
+   "show": "This coffee is a bit too bitter for me."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm ___ this isn't what I ordered.",
+   "options": [
+    "scary",
+    "fear",
+    "afraid"
+   ],
+   "answer": "afraid",
+   "show": "I'm afraid this isn't what I ordered."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "They brought me the wrong dish ___ mistake.",
+   "options": [
+    "by",
+    "with",
+    "for"
+   ],
+   "answer": "by",
+   "show": "They brought me the wrong dish by mistake."
+  },
+  {
+   "type": "arrange",
+   "vi": "Món này hơi nguội.",
+   "words": [
+    "a",
+    "this",
+    "cold",
+    "little",
+    "afraid",
+    "is",
+    "I'm"
+   ],
+   "answer": "I'm afraid this is a little cold",
+   "show": "I'm afraid this is a little cold."
+  },
+  {
+   "type": "arrange",
+   "vi": "Với tôi thì mặn quá.",
+   "words": [
+    "salty",
+    "too",
+    "me",
+    "it's",
+    "for"
+   ],
+   "answer": "it's too salty for me",
+   "show": "It's too salty for me."
+  },
+  {
+   "type": "type",
+   "audio_id": "e110-p02",
+   "say": "Excuse me, I didn't order this.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Excuse me, I didn't order this."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e110-d01",
+     "who": "A",
+     "en": "Is everything all right with your meal?",
+     "vi": "Anh chị dùng bữa ổn chứ ạ?"
+    },
+    {
+     "id": "e110-d02",
+     "who": "B",
+     "en": "The beef is very tasty, but the rice is cold.",
+     "vi": "Bò ngon lắm, nhưng cơm nguội."
+    },
+    {
+     "id": "e110-d03",
+     "who": "A",
+     "en": "I'm very sorry. I'll bring a hot bowl.",
+     "vi": "Thành thật xin lỗi. Tôi đổi bát nóng."
+    },
+    {
+     "id": "e110-d04",
+     "who": "B",
+     "en": "Thank you. And I think this soup isn't ours.",
+     "vi": "Cảm ơn. Hình như canh này không phải của chúng tôi."
+    },
+    {
+     "id": "e110-d05",
+     "who": "A",
+     "en": "Oh, you ordered the fish soup, didn't you?",
+     "vi": "Ôi, anh chị gọi canh cá phải không ạ?"
+    },
+    {
+     "id": "e110-d06",
+     "who": "B",
+     "en": "Yes. No rush, though.",
+     "vi": "Đúng. Mà không cần vội đâu."
+    },
+    {
+     "id": "e110-d07",
+     "who": "A",
+     "en": "It's on the way. Dessert is on us.",
+     "vi": "Sắp ra ngay. Tráng miệng chúng tôi xin mời."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What was wrong with the rice?",
+     "options": [
+      "It was raw",
+      "It was salty",
+      "It was cold"
+     ],
+     "answer": "It was cold"
+    },
+    {
+     "q": "What does the manager offer?",
+     "options": [
+      "A discount card",
+      "A free dessert",
+      "A new table"
+     ],
+     "answer": "A free dessert"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r110",
+   "text": "Review: We had dinner here last night. The staff was kind, and the spring rolls were crispy and tasty. However, we waited fifty minutes for the fish, and it was too salty. When we told the waiter, he apologized and didn't charge us for it. I might go back. Update: I went back last weekend. The same waiter remembered us. This time the fish came in fifteen minutes, and it wasn't too salty. The mango dessert was a little too sweet for me, but my kids loved it. My only complaint is the parking. There is space for only three cars, so you should take a taxi.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How long did they wait for the fish?",
+     "options": [
+      "Five minutes",
+      "Fifty minutes",
+      "Fifteen minutes"
+     ],
+     "answer": "Fifty minutes"
+    },
+    {
+     "q": "What did the waiter do?",
+     "options": [
+      "Argued with them",
+      "Brought a new cake",
+      "Apologized and didn't charge for it"
+     ],
+     "answer": "Apologized and didn't charge for it"
+    },
+    {
+     "q": "What is the writer's only complaint on the second visit?",
+     "options": [
+      "The waiter",
+      "The parking",
+      "The fish"
+     ],
+     "answer": "The parking"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Món này hơi mặn.",
+    "answers": [
+     "This is a bit salty.",
+     "This is a little salty."
+    ]
+   },
+   {
+    "vi": "Tôi không gọi món này.",
+    "answers": [
+     "I did not order this."
+    ]
+   },
+   {
+    "audio_id": "e110-d01",
+    "answers": [
+     "Is everything all right with your meal?"
+    ]
+   },
+   {
+    "audio_id": "e110-d07",
+    "answers": [
+     "It's on the way. Dessert is on us."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết nhận xét về một quán ăn: món nào ngon, điều gì chưa tốt.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Món ăn mang ra bị sai và còn nguội",
+  "role": "người quản lý nhà hàng"
+ },
+ "pron": {
+  "title": "Ngữ điệu câu hỏi",
+  "explain": "Câu hỏi có/không thường lên giọng ở cuối. Câu hỏi có từ để hỏi (what, where) thường xuống giọng.",
+  "words": [
+   {
+    "id": "w19-01",
+    "en": "Are you ready",
+    "ipa": "ɑːr juː ˈrɛdi"
+   },
+   {
+    "id": "w19-02",
+    "en": "Is it far",
+    "ipa": "ɪz ɪt fɑːr"
+   },
+   {
+    "id": "w19-03",
+    "en": "Where is it",
+    "ipa": "wɛr ɪz ɪt"
+   },
+   {
+    "id": "w19-04",
+    "en": "What time is it",
+    "ipa": "wʌt taɪm ɪz ɪt"
+   }
+  ]
+ }
 }

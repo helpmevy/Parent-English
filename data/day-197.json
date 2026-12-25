@@ -1,0 +1,467 @@
+{
+ "day": 197,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Mua hàng trên mạng",
+ "hero": "🛒",
+ "goal": "Hỏi người bán, đọc đánh giá và khiếu nại.",
+ "vocab": [
+  {
+   "id": "e197-v01",
+   "en": "customer review",
+   "vi": "đánh giá của khách",
+   "emoji": "⭐",
+   "ipa": "ˈkʌstəmər rɪˈvjuː"
+  },
+  {
+   "id": "e197-v02",
+   "en": "rating",
+   "vi": "số sao",
+   "emoji": "🌟",
+   "ipa": "ˈreɪtɪŋ"
+  },
+  {
+   "id": "e197-v03",
+   "en": "seller",
+   "vi": "người bán",
+   "emoji": "🧑‍💼",
+   "ipa": "ˈsɛlər"
+  },
+  {
+   "id": "e197-v04",
+   "en": "shopping cart",
+   "vi": "giỏ hàng",
+   "emoji": "🛒",
+   "ipa": "ˈʃɑːpɪŋ kɑːrt"
+  },
+  {
+   "id": "e197-v05",
+   "en": "checkout page",
+   "vi": "trang thanh toán",
+   "emoji": "💳",
+   "ipa": "ˈtʃɛkaʊt peɪdʒ"
+  },
+  {
+   "id": "e197-v06",
+   "en": "delivery fee",
+   "vi": "phí giao hàng",
+   "emoji": "🚚",
+   "ipa": "dɪˈlɪvəri fiː"
+  },
+  {
+   "id": "e197-v07",
+   "en": "cash on delivery",
+   "vi": "trả tiền khi nhận hàng",
+   "emoji": "💵",
+   "ipa": "kæʃ ɔːn dɪˈlɪvəri"
+  },
+  {
+   "id": "e197-v08",
+   "en": "out of stock",
+   "vi": "đã hết hàng",
+   "emoji": "📭",
+   "ipa": "aʊt ʌv stɑːk"
+  },
+  {
+   "id": "e197-v09",
+   "en": "track a package",
+   "vi": "theo dõi gói hàng",
+   "emoji": "📍",
+   "ipa": "træk ə ˈpækɪdʒ"
+  },
+  {
+   "id": "e197-v10",
+   "en": "as described",
+   "vi": "đúng như mô tả",
+   "emoji": "✅",
+   "ipa": "æz dɪˈskraɪbd"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e197-p01",
+   "en": "Is this item still in stock?",
+   "vi": "Món này còn hàng không?",
+   "reply_en": "Yes, we have five left."
+  },
+  {
+   "id": "e197-p02",
+   "en": "Can I pay cash on delivery?",
+   "vi": "Tôi trả tiền khi nhận hàng được không?",
+   "reply_en": "Of course."
+  },
+  {
+   "id": "e197-p03",
+   "en": "The color isn't as described.",
+   "vi": "Màu không đúng như mô tả.",
+   "reply_en": "We're sorry. We can exchange it."
+  },
+  {
+   "id": "e197-p04",
+   "en": "I always read the reviews first.",
+   "vi": "Tôi luôn đọc đánh giá trước.",
+   "reply_en": "Very smart."
+  }
+ ],
+ "grammar_tip": {
+  "title": "as + phân từ",
+  "explain_vi": "as described: đúng như mô tả; as promised: như đã hứa; as usual: như mọi khi. not as... as: không bằng.",
+  "examples": [
+   "as promised",
+   "not as big as I thought"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e197-v04",
+   "say": "shopping cart",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đã hết hàng",
+    "giỏ hàng",
+    "phí giao hàng"
+   ],
+   "answer": "giỏ hàng",
+   "show": "shopping cart: giỏ hàng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e197-v09",
+   "say": "track a package",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trả tiền khi nhận hàng",
+    "phí giao hàng",
+    "theo dõi gói hàng"
+   ],
+   "answer": "theo dõi gói hàng",
+   "show": "track a package: theo dõi gói hàng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e197-v07",
+   "say": "cash on delivery",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "as described",
+    "cash on delivery",
+    "seller"
+   ],
+   "answer": "cash on delivery",
+   "show": "cash on delivery: trả tiền khi nhận hàng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e197-v01",
+   "say": "customer review",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "cash on delivery",
+    "customer review",
+    "delivery fee"
+   ],
+   "answer": "customer review",
+   "show": "customer review: đánh giá của khách"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "checkout page",
+     "trang thanh toán"
+    ],
+    [
+     "track a package",
+     "theo dõi gói hàng"
+    ],
+    [
+     "delivery fee",
+     "phí giao hàng"
+    ],
+    [
+     "cash on delivery",
+     "trả tiền khi nhận hàng"
+    ],
+    [
+     "shopping cart",
+     "giỏ hàng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "số sao",
+   "options": [
+    "track a package",
+    "shopping cart",
+    "rating"
+   ],
+   "answer": "rating"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đúng như mô tả",
+   "options": [
+    "track a package",
+    "as described",
+    "rating"
+   ],
+   "answer": "as described"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Is it still ___ stock?",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": "in",
+   "show": "Is it still in stock?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You can ___ your package online.",
+   "options": [
+    "track",
+    "trail",
+    "trick"
+   ],
+   "answer": "track",
+   "show": "You can track your package online."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The delivery was faster ___ I expected.",
+   "options": [
+    "from",
+    "as",
+    "than"
+   ],
+   "answer": "than",
+   "show": "The delivery was faster than I expected."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The shoes are not ___ described.",
+   "options": [
+    "like",
+    "same",
+    "as"
+   ],
+   "answer": "as",
+   "show": "The shoes are not as described."
+  },
+  {
+   "type": "arrange",
+   "vi": "Món này còn hàng không?",
+   "words": [
+    "in",
+    "stock",
+    "this",
+    "still",
+    "is",
+    "item"
+   ],
+   "answer": "is this item still in stock",
+   "show": "Is this item still in stock?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi luôn đọc đánh giá trước.",
+   "words": [
+    "always",
+    "reviews",
+    "I",
+    "read",
+    "first",
+    "the"
+   ],
+   "answer": "I always read the reviews first",
+   "show": "I always read the reviews first."
+  },
+  {
+   "type": "type",
+   "audio_id": "e197-p01",
+   "say": "Is this item still in stock?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Is this item still in stock?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e197-d01",
+     "who": "A",
+     "en": "Hello, I'm interested in the rice cooker. Is it still available?",
+     "vi": ""
+    },
+    {
+     "id": "e197-d02",
+     "who": "B",
+     "en": "Yes, it is. We've sold more than two hundred this month.",
+     "vi": ""
+    },
+    {
+     "id": "e197-d03",
+     "who": "A",
+     "en": "Some reviews say the lid is weak.",
+     "vi": ""
+    },
+    {
+     "id": "e197-d04",
+     "who": "B",
+     "en": "That was the old model. This one has a metal joint.",
+     "vi": ""
+    },
+    {
+     "id": "e197-d05",
+     "who": "A",
+     "en": "What's the delivery fee to Can Tho?",
+     "vi": ""
+    },
+    {
+     "id": "e197-d06",
+     "who": "B",
+     "en": "It's free for orders over three hundred thousand dong.",
+     "vi": ""
+    },
+    {
+     "id": "e197-d07",
+     "who": "A",
+     "en": "And if it arrives broken?",
+     "vi": ""
+    },
+    {
+     "id": "e197-d08",
+     "who": "B",
+     "en": "Send us a photo within three days and we'll replace it.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the buyer worried about?",
+     "options": [
+      "The color",
+      "The size",
+      "A weak lid"
+     ],
+     "answer": "A weak lid"
+    },
+    {
+     "q": "When should a photo be sent if it arrives broken?",
+     "options": [
+      "Within three days",
+      "Never",
+      "After a week"
+     ],
+     "answer": "Within three days"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r197",
+   "text": "I bought a \"large wooden dining table\" at a very good price. The rating was five stars, and there were three reviews. The package arrived in a box not much bigger than my hand. The table was beautiful, made of real wood and exactly ten centimeters long. I checked the description again. The size was there, in very small letters. My daughter says her doll is delighted. I wasn't angry for long. We invited the doll, two bears, and a plastic fish to dinner, and my husband cooked some very small pancakes. Then I wrote a review of my own: \"Five stars. Perfect for guests who don't eat much.\" The next day the seller sent me a smile and a voucher. Now I always take out my ruler before I click.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was wrong with the table?",
+     "options": [
+      "It was very late",
+      "It was tiny",
+      "It was broken"
+     ],
+     "answer": "It was tiny"
+    },
+    {
+     "q": "Where was the size written?",
+     "options": [
+      "Nowhere at all",
+      "In small letters in the description",
+      "Only on the box"
+     ],
+     "answer": "In small letters in the description"
+    },
+    {
+     "q": "What did the writer do in the end?",
+     "options": [
+      "Used the table and wrote a funny review",
+      "Sold the table online",
+      "Sent the table back"
+     ],
+     "answer": "Used the table and wrote a funny review"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Món này còn hàng không?",
+    "answers": [
+     "Is this still in stock?",
+     "Is this item still available?",
+     "Is this in stock?"
+    ]
+   },
+   {
+    "vi": "Hàng không đúng như mô tả.",
+    "answers": [
+     "The item is not as described.",
+     "It is not as described."
+    ]
+   },
+   {
+    "audio_id": "e197-d06",
+    "answers": [
+     "It's free for orders over three hundred thousand dong."
+    ]
+   },
+   {
+    "audio_id": "e197-d07",
+    "answers": [
+     "And if it arrives broken?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết nhận xét cho một món bạn mua trên mạng: đúng mô tả không, có nên mua không.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nhắn hỏi người bán trước khi đặt mua",
+  "role": "người bán hàng trên mạng"
+ },
+ "pron": {
+  "title": "Âm yếu của of, to, for, and",
+  "explain": "of /əv/, to /tə/, for /fər/, and /ən/ đọc rất nhẹ và dính vào từ bên cạnh. Nghe quen thì mới theo kịp người bản ngữ.",
+  "words": [
+   {
+    "id": "w33-01",
+    "en": "a cup of tea",
+    "ipa": "ə kʌp ʌv tiː"
+   },
+   {
+    "id": "w33-02",
+    "en": "go to bed",
+    "ipa": "ɡoʊ tuː bɛd"
+   },
+   {
+    "id": "w33-03",
+    "en": "for a while",
+    "ipa": "fɔːr ə waɪl"
+   },
+   {
+    "id": "w33-04",
+    "en": "bread and butter",
+    "ipa": "brɛd ænd ˈbʌtər"
+   }
+  ]
+ }
+}

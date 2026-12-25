@@ -1,260 +1,470 @@
 {
-  "day": 97,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Đặt phòng khách sạn",
-  "hero": "🏨",
-  "goal": "Cuối ngày bạn có thể: đặt phòng khách sạn bằng điện thoại.",
-  "vocab": [
-    {
-      "id": "d097-v01",
-      "en": "book",
-      "vi": "đặt chỗ",
-      "emoji": "📅"
-    },
-    {
-      "id": "d097-v02",
-      "en": "single room",
-      "vi": "phòng đơn",
-      "emoji": "🛏️"
-    },
-    {
-      "id": "d097-v03",
-      "en": "double room",
-      "vi": "phòng đôi",
-      "emoji": "🛌"
-    },
-    {
-      "id": "d097-v04",
-      "en": "per night",
-      "vi": "mỗi đêm",
-      "emoji": "🌙"
-    },
-    {
-      "id": "d097-v05",
-      "en": "breakfast included",
-      "vi": "đã gồm bữa sáng",
-      "emoji": "🍳"
-    },
-    {
-      "id": "d097-v06",
-      "en": "available",
-      "vi": "còn trống",
-      "emoji": "✅"
-    },
-    {
-      "id": "d097-v07",
-      "en": "check-in",
-      "vi": "nhận phòng",
-      "emoji": "🔑"
-    },
-    {
-      "id": "d097-v08",
-      "en": "check-out",
-      "vi": "trả phòng",
-      "emoji": "🧳"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d097-p01",
-      "en": "I'd like to book a room for two nights.",
-      "vi": "Tôi muốn đặt một phòng hai đêm.",
-      "reply_en": "For which dates?"
-    },
-    {
-      "id": "d097-p02",
-      "en": "Do you have any rooms available?",
-      "vi": "Còn phòng trống không?",
-      "reply_en": "Yes, we do."
-    },
-    {
-      "id": "d097-p03",
-      "en": "How much is it per night?",
-      "vi": "Một đêm giá bao nhiêu?",
-      "reply_en": "Eight hundred thousand."
-    },
-    {
-      "id": "d097-p04",
-      "en": "Is breakfast included?",
-      "vi": "Có gồm bữa sáng không?",
-      "reply_en": "Yes, it is."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Hỏi về điều kiện",
-    "explain_vi": "Is... included? Is there...? Does it have...? Does the room have air conditioning? Is there free wifi?",
-    "examples": [
-      "Is there a pool?"
-    ]
+ "day": 97,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Ở sân bay",
+ "hero": "✈️",
+ "goal": "Làm thủ tục và hỏi về chuyến bay.",
+ "vocab": [
+  {
+   "id": "e097-v01",
+   "en": "check in",
+   "vi": "làm thủ tục",
+   "emoji": "🛂",
+   "ipa": "tʃɛk ɪn"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d097-v06",
-      "options": [
-        "book",
-        "per night",
-        "available"
-      ],
-      "answer": "available"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d097-v04",
-      "options": [
-        "check-out",
-        "breakfast included",
-        "per night"
-      ],
-      "answer": "per night"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d097-v05",
-      "options": [
-        "available",
-        "double room",
-        "breakfast included"
-      ],
-      "answer": "breakfast included"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d097-v07",
-      "options": [
-        "check-in",
-        "book",
-        "per night"
-      ],
-      "answer": "check-in"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "breakfast included",
-          "đã gồm bữa sáng"
-        ],
-        [
-          "check-in",
-          "nhận phòng"
-        ],
-        [
-          "book",
-          "đặt chỗ"
-        ],
-        [
-          "per night",
-          "mỗi đêm"
-        ],
-        [
-          "single room",
-          "phòng đơn"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "mỗi đêm",
-      "options": [
-        "per night",
-        "available",
-        "check-out"
-      ],
-      "answer": "per night"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nhận phòng",
-      "options": [
-        "book",
-        "check-in",
-        "check-out"
-      ],
-      "answer": "check-in"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn đặt một phòng hai đêm.",
-      "words": [
-        "for",
-        "to",
-        "a",
-        "I'd",
-        "book",
-        "room",
-        "like",
-        "two",
-        "nights."
-      ],
-      "answer": "I'd like to book a room for two nights."
-    },
-    {
-      "type": "arrange",
-      "vi": "Còn phòng trống không?",
-      "words": [
-        "any",
-        "Do",
-        "rooms",
-        "available?",
-        "have",
-        "you"
-      ],
-      "answer": "Do you have any rooms available?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Một đêm giá bao nhiêu?",
-      "words": [
-        "How",
-        "is",
-        "night?",
-        "much",
-        "per",
-        "it"
-      ],
-      "answer": "How much is it per night?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Có gồm bữa sáng không?",
-      "words": [
-        "included?",
-        "Is",
-        "breakfast"
-      ],
-      "answer": "Is breakfast included?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'd like to book a room for two ____.",
-      "options": [
-        "nights",
-        "book",
-        "check-in"
-      ],
-      "answer": "nights"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Do you have any ____ available?",
-      "options": [
-        "book",
-        "rooms",
-        "check-out"
-      ],
-      "answer": "rooms"
-    }
-  ],
-  "review_from": [
-    94,
-    95
-  ],
-  "speaking": {
-    "scenario_vi": "Đặt phòng khách sạn bằng điện thoại",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 97/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Đặt phòng khách sạn bằng điện thoại\nTÌNH HUỐNG: Đặt phòng khách sạn bằng điện thoại. Bạn đóng vai lễ tân khách sạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like to book a room for two nights.; Do you have any rooms available?; How much is it per night?; Is breakfast included?; book; single room; double room; per night\nCỤM CŨ CẦN GÀI LẠI: I'd like to check in, please.; Do you have any luggage?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e097-v02",
+   "en": "boarding pass",
+   "vi": "thẻ lên máy bay",
+   "emoji": "🎫",
+   "ipa": "ˈbɔːrdɪŋ pæs"
+  },
+  {
+   "id": "e097-v03",
+   "en": "gate",
+   "vi": "cửa ra máy bay",
+   "emoji": "🚪",
+   "ipa": "ɡeɪt"
+  },
+  {
+   "id": "e097-v04",
+   "en": "flight number",
+   "vi": "số hiệu chuyến bay",
+   "emoji": "🔢",
+   "ipa": "flaɪt ˈnʌmbər"
+  },
+  {
+   "id": "e097-v05",
+   "en": "departure",
+   "vi": "giờ khởi hành",
+   "emoji": "🛫",
+   "ipa": "dɪˈpɑːrtʃər"
+  },
+  {
+   "id": "e097-v06",
+   "en": "arrival",
+   "vi": "giờ đến",
+   "emoji": "🛬",
+   "ipa": "əˈraɪvəl"
+  },
+  {
+   "id": "e097-v07",
+   "en": "delayed",
+   "vi": "bị hoãn",
+   "emoji": "⏳",
+   "ipa": "dɪˈleɪd"
+  },
+  {
+   "id": "e097-v08",
+   "en": "window seat",
+   "vi": "ghế cạnh cửa sổ",
+   "emoji": "🪟",
+   "ipa": "ˈwɪndoʊ siːt"
+  },
+  {
+   "id": "e097-v09",
+   "en": "carry-on",
+   "vi": "hành lý xách tay",
+   "emoji": "🎒",
+   "ipa": "ˈkæri ɔːn"
+  },
+  {
+   "id": "e097-v10",
+   "en": "liquid",
+   "vi": "chất lỏng",
+   "emoji": "🧴",
+   "ipa": "ˈlɪkwɪd"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e097-p01",
+   "en": "Can I see your passport, please?",
+   "vi": "Cho tôi xem hộ chiếu.",
+   "reply_en": "Here you are."
+  },
+  {
+   "id": "e097-p02",
+   "en": "Could I have a window seat?",
+   "vi": "Cho tôi ghế cạnh cửa sổ được không?",
+   "reply_en": "Let me see. Yes, you can."
+  },
+  {
+   "id": "e097-p03",
+   "en": "Which gate is it?",
+   "vi": "Cửa số mấy ạ?",
+   "reply_en": "Gate twelve. Boarding starts at nine."
+  },
+  {
+   "id": "e097-p04",
+   "en": "How long is the delay?",
+   "vi": "Hoãn bao lâu?",
+   "reply_en": "About forty minutes."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Câu hỏi ở sân bay",
+  "explain_vi": "Could I...? để xin. How many bags are you checking? Is this your carry-on? Giờ bay dùng hiện tại đơn: The flight leaves at ten.",
+  "examples": [
+   "The plane lands at two.",
+   "My flight is delayed."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e097-v09",
+   "say": "carry-on",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hành lý xách tay",
+    "giờ khởi hành",
+    "ghế cạnh cửa sổ"
+   ],
+   "answer": "hành lý xách tay",
+   "show": "carry-on: hành lý xách tay"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e097-v02",
+   "say": "boarding pass",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giờ khởi hành",
+    "số hiệu chuyến bay",
+    "thẻ lên máy bay"
+   ],
+   "answer": "thẻ lên máy bay",
+   "show": "boarding pass: thẻ lên máy bay"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e097-v01",
+   "say": "check in",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "boarding pass",
+    "check in",
+    "carry-on"
+   ],
+   "answer": "check in",
+   "show": "check in: làm thủ tục"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e097-v07",
+   "say": "delayed",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "boarding pass",
+    "departure",
+    "delayed"
+   ],
+   "answer": "delayed",
+   "show": "delayed: bị hoãn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "arrival",
+     "giờ đến"
+    ],
+    [
+     "boarding pass",
+     "thẻ lên máy bay"
+    ],
+    [
+     "liquid",
+     "chất lỏng"
+    ],
+    [
+     "flight number",
+     "số hiệu chuyến bay"
+    ],
+    [
+     "delayed",
+     "bị hoãn"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "số hiệu chuyến bay",
+   "options": [
+    "flight number",
+    "check in",
+    "liquid"
+   ],
+   "answer": "flight number"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giờ khởi hành",
+   "options": [
+    "window seat",
+    "departure",
+    "flight number"
+   ],
+   "answer": "departure"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Your flight is ___ because of the weather.",
+   "options": [
+    "delaying",
+    "delay",
+    "delayed"
+   ],
+   "answer": "delayed",
+   "show": "Your flight is delayed because of the weather."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The flight ___ at 6:45 tomorrow.",
+   "options": [
+    "leaving",
+    "leave",
+    "leaves"
+   ],
+   "answer": "leaves",
+   "show": "The flight leaves at 6:45 tomorrow."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please go to ___ five.",
+   "options": [
+    "gate",
+    "ticket",
+    "plane"
+   ],
+   "answer": "gate",
+   "show": "Please go to gate five."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could I ___ an aisle seat?",
+   "options": [
+    "give",
+    "have",
+    "go"
+   ],
+   "answer": "have",
+   "show": "Could I have an aisle seat?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Cửa số mấy ạ?",
+   "words": [
+    "which",
+    "is",
+    "gate",
+    "it"
+   ],
+   "answer": "which gate is it",
+   "show": "Which gate is it?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Cho tôi xem hộ chiếu.",
+   "words": [
+    "Can",
+    "I",
+    "your",
+    "please",
+    "see",
+    "passport"
+   ],
+   "answer": "Can I see your passport please",
+   "show": "Can I see your passport, please?",
+   "also": [
+    "please can i see your passport"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e097-p04",
+   "say": "How long is the delay?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "How long is the delay?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e097-d01",
+     "who": "A",
+     "en": "Good morning. May I have your passport and ticket?",
+     "vi": "Chào chị. Cho tôi xin hộ chiếu và vé."
+    },
+    {
+     "id": "e097-d02",
+     "who": "B",
+     "en": "Here they are. Could I have a window seat?",
+     "vi": "Đây ạ. Cho tôi ghế cạnh cửa sổ được không?"
+    },
+    {
+     "id": "e097-d03",
+     "who": "A",
+     "en": "Certainly. How many bags are you checking?",
+     "vi": "Được ạ. Chị ký gửi mấy kiện?"
+    },
+    {
+     "id": "e097-d04",
+     "who": "B",
+     "en": "Just one. And this small one is my carry-on.",
+     "vi": "Một thôi. Cái nhỏ này tôi xách tay."
+    },
+    {
+     "id": "e097-d05",
+     "who": "A",
+     "en": "Here's your boarding pass. Gate eight, boarding at ten fifteen.",
+     "vi": "Thẻ lên máy bay đây. Cửa tám, lên máy bay lúc mười giờ mười lăm."
+    },
+    {
+     "id": "e097-d06",
+     "who": "B",
+     "en": "Is the flight on time?",
+     "vi": "Chuyến bay đúng giờ chứ?"
+    },
+    {
+     "id": "e097-d07",
+     "who": "A",
+     "en": "Yes, it is.",
+     "vi": "Đúng ạ."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How many bags does the passenger check?",
+     "options": [
+      "None",
+      "Two",
+      "One"
+     ],
+     "answer": "One"
+    },
+    {
+     "q": "What time does boarding start?",
+     "options": [
+      "10:15",
+      "10:50",
+      "8:10"
+     ],
+     "answer": "10:15"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r097",
+   "text": "Attention, please. Vietnam flight 372 to Singapore is delayed by one hour. The new departure time is 3:30 p.m. Passengers should wait near gate 4. Free water is available at the information desk. We are sorry for the delay. Attention, please. This is the last call for Mr. Tran Van Long on flight 372 to Singapore. Mr. Long, please go to gate 4 right now. The gate closes in five minutes. All passengers, please have your passport and boarding pass ready. Large bags cannot go under the seat. Our staff will help you with them. Have a nice flight.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How long is the delay?",
+     "options": [
+      "Thirty minutes",
+      "Three hours",
+      "One hour"
+     ],
+     "answer": "One hour"
+    },
+    {
+     "q": "Where can passengers get water?",
+     "options": [
+      "At gate 7",
+      "On the plane only",
+      "At the information desk"
+     ],
+     "answer": "At the information desk"
+    },
+    {
+     "q": "What is Mr. Long's problem?",
+     "options": [
+      "He has too many bags",
+      "He is late for his flight",
+      "He lost his passport"
+     ],
+     "answer": "He is late for his flight"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cho tôi ghế cạnh cửa sổ được không?",
+    "answers": [
+     "Can I have a window seat?",
+     "Could I have a window seat?"
+    ]
+   },
+   {
+    "vi": "Chuyến bay của tôi bị hoãn.",
+    "answers": [
+     "My flight is delayed."
+    ]
+   },
+   {
+    "audio_id": "e097-d04",
+    "answers": [
+     "Just one. And this small one is my carry-on."
+    ]
+   },
+   {
+    "audio_id": "e097-d07",
+    "answers": [
+     "Yes, it is."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể các bước bạn làm ở sân bay, từ lúc đến tới lúc lên máy bay.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Làm thủ tục ở quầy check-in",
+  "role": "nhân viên hàng không"
+ },
+ "pron": {
+  "title": "Âm /l/ cuối",
+  "explain": "call, well, hotel: đầu lưỡi chạm lợi trên và giữ. Đừng bỏ âm l hoặc đọc thành n.",
+  "words": [
+   {
+    "id": "w17-01",
+    "en": "call",
+    "ipa": "kɔːl"
+   },
+   {
+    "id": "w17-02",
+    "en": "well",
+    "ipa": "wɛl"
+   },
+   {
+    "id": "w17-03",
+    "en": "hotel",
+    "ipa": "hoʊˈtɛl"
+   },
+   {
+    "id": "w17-04",
+    "en": "bill",
+    "ipa": "bɪl"
+   },
+   {
+    "id": "w17-05",
+    "en": "small",
+    "ipa": "smɔːl"
+   },
+   {
+    "id": "w17-06",
+    "en": "people",
+    "ipa": "ˈpiːpəl"
+   }
+  ]
+ }
 }

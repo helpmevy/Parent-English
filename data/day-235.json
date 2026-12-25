@@ -1,0 +1,478 @@
+{
+ "day": 235,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Trường học của con",
+ "hero": "🏫",
+ "goal": "Nói về việc học, điểm số và lịch học của con.",
+ "vocab": [
+  {
+   "id": "e235-v01",
+   "en": "semester",
+   "vi": "học kỳ",
+   "emoji": "🗓️",
+   "ipa": "səˈmɛstər"
+  },
+  {
+   "id": "e235-v02",
+   "en": "tuition fee",
+   "vi": "học phí",
+   "emoji": "💳",
+   "ipa": "tuːˈɪʃən fiː"
+  },
+  {
+   "id": "e235-v03",
+   "en": "extra classes",
+   "vi": "lớp học thêm",
+   "emoji": "➕",
+   "ipa": "ˈɛkstrə ˈklæsɪz"
+  },
+  {
+   "id": "e235-v04",
+   "en": "report card",
+   "vi": "phiếu liên lạc",
+   "emoji": "📄",
+   "ipa": "rɪˈpɔːrt kɑːrd"
+  },
+  {
+   "id": "e235-v05",
+   "en": "grade",
+   "vi": "điểm số",
+   "emoji": "💯",
+   "ipa": "ɡreɪd"
+  },
+  {
+   "id": "e235-v06",
+   "en": "pay attention",
+   "vi": "chú tâm nghe giảng",
+   "emoji": "👂",
+   "ipa": "peɪ əˈtɛnʃən"
+  },
+  {
+   "id": "e235-v07",
+   "en": "behave",
+   "vi": "cư xử",
+   "emoji": "😇",
+   "ipa": "bɪˈheɪv"
+  },
+  {
+   "id": "e235-v08",
+   "en": "pressure",
+   "vi": "sức ép",
+   "emoji": "🏋️",
+   "ipa": "ˈprɛʃər"
+  },
+  {
+   "id": "e235-v09",
+   "en": "gifted",
+   "vi": "có năng khiếu",
+   "emoji": "🌟",
+   "ipa": "ˈɡɪftɪd"
+  },
+  {
+   "id": "e235-v10",
+   "en": "handwriting",
+   "vi": "chữ viết tay",
+   "emoji": "✍️",
+   "ipa": "ˈhændraɪtɪŋ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e235-p01",
+   "en": "How is your daughter doing in school?",
+   "vi": "Con gái bạn học hành thế nào?",
+   "reply_en": "Very well, thanks."
+  },
+  {
+   "id": "e235-p02",
+   "en": "She's good at math, but she doesn't pay attention.",
+   "vi": "Cháu giỏi toán nhưng hay lơ đãng.",
+   "reply_en": "Mine's the same."
+  },
+  {
+   "id": "e235-p03",
+   "en": "He has extra classes three evenings a week.",
+   "vi": "Nó học thêm ba tối một tuần.",
+   "reply_en": "When does he play?"
+  },
+  {
+   "id": "e235-p04",
+   "en": "I don't want to put too much pressure on her.",
+   "vi": "Tôi không muốn gây sức ép cho con.",
+   "reply_en": "That's wise."
+  }
+ ],
+ "grammar_tip": {
+  "title": "do well, be good at",
+  "explain_vi": "How is he doing in school? hỏi tình hình học tập. do well, do badly in school. be good at, be bad at + môn hoặc V-ing.",
+  "examples": [
+   "She's doing well.",
+   "He's not very good at spelling."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e235-v07",
+   "say": "behave",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cư xử",
+    "có năng khiếu",
+    "điểm số"
+   ],
+   "answer": "cư xử",
+   "show": "behave: cư xử"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e235-v09",
+   "say": "gifted",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "học kỳ",
+    "có năng khiếu",
+    "chú tâm nghe giảng"
+   ],
+   "answer": "có năng khiếu",
+   "show": "gifted: có năng khiếu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e235-v08",
+   "say": "pressure",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "grade",
+    "pressure",
+    "report card"
+   ],
+   "answer": "pressure",
+   "show": "pressure: sức ép"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e235-v04",
+   "say": "report card",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "extra classes",
+    "report card",
+    "grade"
+   ],
+   "answer": "report card",
+   "show": "report card: phiếu liên lạc"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "tuition fee",
+     "học phí"
+    ],
+    [
+     "behave",
+     "cư xử"
+    ],
+    [
+     "extra classes",
+     "lớp học thêm"
+    ],
+    [
+     "report card",
+     "phiếu liên lạc"
+    ],
+    [
+     "grade",
+     "điểm số"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "học phí",
+   "options": [
+    "tuition fee",
+    "pressure",
+    "report card"
+   ],
+   "answer": "tuition fee"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lớp học thêm",
+   "options": [
+    "extra classes",
+    "handwriting",
+    "gifted"
+   ],
+   "answer": "extra classes"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "They did really well ___ their exams.",
+   "options": [
+    "for",
+    "on",
+    "to"
+   ],
+   "answer": "on",
+   "show": "They did really well on their exams."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She's very good ___ drawing.",
+   "options": [
+    "at",
+    "for",
+    "in"
+   ],
+   "answer": "at",
+   "show": "She's very good at drawing."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How is your son ___ in school?",
+   "options": [
+    "taking",
+    "doing",
+    "making"
+   ],
+   "answer": "doing",
+   "show": "How is your son doing in school?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He needs to ___ more attention in class.",
+   "options": [
+    "give",
+    "make",
+    "pay"
+   ],
+   "answer": "pay",
+   "show": "He needs to pay more attention in class."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nó học thêm ba tối một tuần.",
+   "words": [
+    "a",
+    "classes",
+    "he",
+    "three",
+    "extra",
+    "has",
+    "week",
+    "evenings"
+   ],
+   "answer": "he has extra classes three evenings a week",
+   "show": "He has extra classes three evenings a week."
+  },
+  {
+   "type": "arrange",
+   "vi": "Con gái bạn học hành thế nào?",
+   "words": [
+    "school",
+    "your",
+    "daughter",
+    "how",
+    "is",
+    "doing",
+    "in"
+   ],
+   "answer": "how is your daughter doing in school",
+   "show": "How is your daughter doing in school?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e235-p01",
+   "say": "How is your daughter doing in school?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "How is your daughter doing in school?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e235-d01",
+     "who": "A",
+     "en": "How does Khoa like the new school?",
+     "vi": ""
+    },
+    {
+     "id": "e235-d02",
+     "who": "B",
+     "en": "He likes the soccer. The rest, not so much.",
+     "vi": ""
+    },
+    {
+     "id": "e235-d03",
+     "who": "A",
+     "en": "What about his grades?",
+     "vi": ""
+    },
+    {
+     "id": "e235-d04",
+     "who": "B",
+     "en": "Good in science, terrible in handwriting.",
+     "vi": ""
+    },
+    {
+     "id": "e235-d05",
+     "who": "A",
+     "en": "Is he taking any extra classes?",
+     "vi": ""
+    },
+    {
+     "id": "e235-d06",
+     "who": "B",
+     "en": "Two evenings. His friends do five.",
+     "vi": ""
+    },
+    {
+     "id": "e235-d07",
+     "who": "A",
+     "en": "Aren't you worried that he'll fall behind?",
+     "vi": ""
+    },
+    {
+     "id": "e235-d08",
+     "who": "B",
+     "en": "A little. But he still has time to build things out of boxes, and I think that matters.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does Khoa enjoy?",
+     "options": [
+      "Extra classes",
+      "Soccer",
+      "Handwriting"
+     ],
+     "answer": "Soccer"
+    },
+    {
+     "q": "What does the parent think matters?",
+     "options": [
+      "Time to build things",
+      "Perfect grades",
+      "Five classes a week"
+     ],
+     "answer": "Time to build things"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r235",
+   "text": "My daughter's report card arrived today. She got nine out of ten for math and science, eight for English and five for \"sitting quietly\". Her teacher wrote that she asks a great many questions, some of them about the lesson. My husband wants to talk to her about it. I have asked him to wait, because at her age he was sent out of class twice a week. I have his mother's word for it. My daughter has already made a report card for us, too. My husband got ten for soup, eight for bedtime stories, and two for finding things. I got nine for driving and six for patience. At the bottom she wrote a comment, just like her teacher: \"They are kind parents, but they use their phones too much at dinner.\" We signed it and put it on the fridge.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did she get five out of ten for?",
+     "options": [
+      "English",
+      "Science",
+      "Sitting quietly"
+     ],
+     "answer": "Sitting quietly"
+    },
+    {
+     "q": "What do we learn about the husband?",
+     "options": [
+      "He was often sent out of class",
+      "He was the best student",
+      "He is a teacher"
+     ],
+     "answer": "He was often sent out of class"
+    },
+    {
+     "q": "What did the daughter write about her parents?",
+     "options": [
+      "They cook badly",
+      "They use their phones too much",
+      "They are too strict"
+     ],
+     "answer": "They use their phones too much"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Con trai tôi học giỏi toán.",
+    "answers": [
+     "My son is good at math.",
+     "My son is good at maths."
+    ]
+   },
+   {
+    "vi": "Cháu đi học thế nào rồi?",
+    "answers": [
+     "How is he doing in school?",
+     "How is he doing at school?",
+     "How is she doing in school?",
+     "How is she doing at school?",
+     "How is your child doing in school?",
+     "How is your child doing at school?"
+    ]
+   },
+   {
+    "audio_id": "e235-d03",
+    "answers": [
+     "What about his grades?"
+    ]
+   },
+   {
+    "audio_id": "e235-d06",
+    "answers": [
+     "Two evenings. His friends do five."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết về việc học của con bạn, cháu bạn hoặc của chính bạn ngày trước.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chia sẻ chuyện con cái với một phụ huynh khác",
+  "role": "một phụ huynh có con cùng lớp"
+ },
+ "pron": {
+  "title": "Nhịp điệu câu tiếng Anh",
+  "explain": "Âm nhấn cách nhau khá đều, âm không nhấn bị dồn nhanh vào giữa. Đừng đọc mọi âm tiết dài bằng nhau.",
+  "words": [
+   {
+    "id": "w40-01",
+    "en": "cats chase mice",
+    "ipa": "kæts tʃeɪs maɪs"
+   },
+   {
+    "id": "w40-02",
+    "en": "the cats are chasing the mice",
+    "ipa": "ðə kæts ɑːr ˈtʃeɪsɪŋ ðə maɪs"
+   },
+   {
+    "id": "w40-03",
+    "en": "I want to go",
+    "ipa": "aɪ wɑːnt tuː ɡoʊ"
+   },
+   {
+    "id": "w40-04",
+    "en": "tell me what you think",
+    "ipa": "tɛl miː wʌt juː θɪŋk"
+   },
+   {
+    "id": "w40-05",
+    "en": "what do you do",
+    "ipa": "wʌt duː juː duː"
+   }
+  ]
+ }
+}

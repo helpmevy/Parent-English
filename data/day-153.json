@@ -1,260 +1,469 @@
 {
-  "day": 153,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Mô tả một nơi",
-  "hero": "🏞️",
-  "goal": "Cuối ngày bạn có thể: mô tả một nơi bạn thích bằng nhiều chi tiết.",
-  "vocab": [
-    {
-      "id": "d153-v01",
-      "en": "surrounded by",
-      "vi": "được bao quanh bởi",
-      "emoji": "🏞️"
-    },
-    {
-      "id": "d153-v02",
-      "en": "view",
-      "vi": "cảnh quan",
-      "emoji": "🏞️"
-    },
-    {
-      "id": "d153-v03",
-      "en": "peaceful",
-      "vi": "yên bình",
-      "emoji": "🏞️"
-    },
-    {
-      "id": "d153-v04",
-      "en": "lively",
-      "vi": "sôi động",
-      "emoji": "🏞️"
-    },
-    {
-      "id": "d153-v05",
-      "en": "atmosphere",
-      "vi": "bầu không khí",
-      "emoji": "🏞️"
-    },
-    {
-      "id": "d153-v06",
-      "en": "located",
-      "vi": "nằm ở",
-      "emoji": "🏞️"
-    },
-    {
-      "id": "d153-v07",
-      "en": "cozy",
-      "vi": "ấm cúng",
-      "emoji": "🏞️"
-    },
-    {
-      "id": "d153-v08",
-      "en": "is famous for",
-      "vi": "nổi tiếng về",
-      "emoji": "🏞️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d153-p01",
-      "en": "My hometown is surrounded by mountains.",
-      "vi": "Quê tôi được bao quanh bởi núi.",
-      "reply_en": "It sounds beautiful."
-    },
-    {
-      "id": "d153-p02",
-      "en": "The atmosphere is peaceful and friendly.",
-      "vi": "Bầu không khí yên bình và thân thiện.",
-      "reply_en": "I'd love to visit."
-    },
-    {
-      "id": "d153-p03",
-      "en": "It's located near the river.",
-      "vi": "Nó nằm gần dòng sông.",
-      "reply_en": "Is it far?"
-    },
-    {
-      "id": "d153-p04",
-      "en": "The café is small but very cozy.",
-      "vi": "Quán cà phê nhỏ nhưng rất ấm cúng.",
-      "reply_en": "I like cozy places."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Mô tả có tầng lớp",
-    "explain_vi": "Cấu trúc: vị trí, điểm nổi bật, không khí, cảm nhận cá nhân. Dùng tính từ giàu hình ảnh (peaceful, lively, cozy) thay vì chỉ good/nice.",
-    "examples": [
-      "It's peaceful and green."
-    ]
+ "day": 153,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Thất lạc hành lý",
+ "hero": "🧳",
+ "goal": "Báo hành lý không đến và tả chiếc vali.",
+ "vocab": [
+  {
+   "id": "e153-v01",
+   "en": "baggage claim",
+   "vi": "khu nhận hành lý",
+   "emoji": "🛄",
+   "ipa": "ˈbæɡɪdʒ kleɪm"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d153-v07",
-      "options": [
-        "cozy",
-        "atmosphere",
-        "view"
-      ],
-      "answer": "cozy"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d153-v02",
-      "options": [
-        "cozy",
-        "view",
-        "located"
-      ],
-      "answer": "view"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d153-v03",
-      "options": [
-        "surrounded by",
-        "peaceful",
-        "atmosphere"
-      ],
-      "answer": "peaceful"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d153-v08",
-      "options": [
-        "atmosphere",
-        "view",
-        "is famous for"
-      ],
-      "answer": "is famous for"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "view",
-          "cảnh quan"
-        ],
-        [
-          "is famous for",
-          "nổi tiếng về"
-        ],
-        [
-          "peaceful",
-          "yên bình"
-        ],
-        [
-          "surrounded by",
-          "được bao quanh bởi"
-        ],
-        [
-          "atmosphere",
-          "bầu không khí"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "ấm cúng",
-      "options": [
-        "peaceful",
-        "surrounded by",
-        "cozy"
-      ],
-      "answer": "cozy"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "được bao quanh bởi",
-      "options": [
-        "view",
-        "peaceful",
-        "surrounded by"
-      ],
-      "answer": "surrounded by"
-    },
-    {
-      "type": "arrange",
-      "vi": "Quê tôi được bao quanh bởi núi.",
-      "words": [
-        "My",
-        "by",
-        "surrounded",
-        "hometown",
-        "mountains.",
-        "is"
-      ],
-      "answer": "My hometown is surrounded by mountains."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bầu không khí yên bình và thân thiện.",
-      "words": [
-        "The",
-        "friendly.",
-        "is",
-        "and",
-        "peaceful",
-        "atmosphere"
-      ],
-      "answer": "The atmosphere is peaceful and friendly."
-    },
-    {
-      "type": "arrange",
-      "vi": "Nó nằm gần dòng sông.",
-      "words": [
-        "It's",
-        "located",
-        "river.",
-        "near",
-        "the"
-      ],
-      "answer": "It's located near the river."
-    },
-    {
-      "type": "arrange",
-      "vi": "Quán cà phê nhỏ nhưng rất ấm cúng.",
-      "words": [
-        "café",
-        "very",
-        "is",
-        "small",
-        "but",
-        "cozy.",
-        "The"
-      ],
-      "answer": "The café is small but very cozy."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "My hometown is ____ by mountains.",
-      "options": [
-        "lively",
-        "located",
-        "surrounded"
-      ],
-      "answer": "surrounded"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "The ____ is peaceful and friendly.",
-      "options": [
-        "atmosphere",
-        "cozy",
-        "lively"
-      ],
-      "answer": "atmosphere"
-    }
-  ],
-  "review_from": [
-    151,
-    152
-  ],
-  "speaking": {
-    "scenario_vi": "Mô tả một nơi bạn thích bằng nhiều chi tiết",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 153/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Mô tả một nơi bạn thích bằng nhiều chi tiết\nTÌNH HUỐNG: Mô tả một nơi bạn thích bằng nhiều chi tiết. Bạn đóng vai người bạn muốn biết; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): My hometown is surrounded by mountains.; The atmosphere is peaceful and friendly.; It's located near the river.; The café is small but very cozy.; surrounded by; view; peaceful; lively\nCỤM CŨ CẦN GÀI LẠI: It all started when I missed my flight.; While I was waiting, I met an old friend.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e153-v02",
+   "en": "conveyor belt",
+   "vi": "băng chuyền",
+   "emoji": "➰",
+   "ipa": "kənˈveɪər bɛlt"
+  },
+  {
+   "id": "e153-v03",
+   "en": "name tag",
+   "vi": "thẻ ghi tên",
+   "emoji": "🏷️",
+   "ipa": "neɪm tæɡ"
+  },
+  {
+   "id": "e153-v04",
+   "en": "handle",
+   "vi": "tay cầm",
+   "emoji": "✊",
+   "ipa": "ˈhændəl"
+  },
+  {
+   "id": "e153-v05",
+   "en": "wheels",
+   "vi": "mấy bánh xe",
+   "emoji": "🛞",
+   "ipa": "wiːlz"
+  },
+  {
+   "id": "e153-v06",
+   "en": "ribbon",
+   "vi": "dải ruy băng",
+   "emoji": "🎀",
+   "ipa": "ˈrɪbən"
+  },
+  {
+   "id": "e153-v07",
+   "en": "deliver",
+   "vi": "giao tận nơi",
+   "emoji": "🚚",
+   "ipa": "dɪˈlɪvər"
+  },
+  {
+   "id": "e153-v08",
+   "en": "compensation",
+   "vi": "tiền bồi thường",
+   "emoji": "💰",
+   "ipa": "ˌkɑːmpənˈseɪʃən"
+  },
+  {
+   "id": "e153-v09",
+   "en": "within",
+   "vi": "trong vòng",
+   "emoji": "⏱️",
+   "ipa": "wɪˈðɪn"
+  },
+  {
+   "id": "e153-v10",
+   "en": "inconvenience",
+   "vi": "sự phiền toái",
+   "emoji": "😓",
+   "ipa": "ˌɪnkənˈviːniəns"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e153-p01",
+   "en": "My suitcase didn't arrive.",
+   "vi": "Vali của tôi không đến.",
+   "reply_en": "Can I see your baggage tag?"
+  },
+  {
+   "id": "e153-p02",
+   "en": "It's a large red suitcase with four wheels.",
+   "vi": "Vali đỏ cỡ lớn, bốn bánh.",
+   "reply_en": "Is there a name tag?"
+  },
+  {
+   "id": "e153-p03",
+   "en": "Where will you deliver it?",
+   "vi": "Các anh sẽ giao đến đâu?",
+   "reply_en": "To your hotel, within two days."
+  },
+  {
+   "id": "e153-p04",
+   "en": "Is there any compensation?",
+   "vi": "Có bồi thường không?",
+   "reply_en": "Yes, for basic items."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Thứ tự tính từ",
+  "explain_vi": "Kích cỡ đứng trước màu, màu đứng trước chất liệu: a big blue plastic box. Thường chỉ cần hai, ba tính từ là đủ.",
+  "examples": [
+   "a large black suitcase",
+   "a small old leather bag"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e153-v02",
+   "say": "conveyor belt",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giao tận nơi",
+    "khu nhận hành lý",
+    "băng chuyền"
+   ],
+   "answer": "băng chuyền",
+   "show": "conveyor belt: băng chuyền"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e153-v07",
+   "say": "deliver",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tay cầm",
+    "dải ruy băng",
+    "giao tận nơi"
+   ],
+   "answer": "giao tận nơi",
+   "show": "deliver: giao tận nơi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e153-v09",
+   "say": "within",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "within",
+    "ribbon",
+    "compensation"
+   ],
+   "answer": "within",
+   "show": "within: trong vòng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e153-v08",
+   "say": "compensation",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "ribbon",
+    "inconvenience",
+    "compensation"
+   ],
+   "answer": "compensation",
+   "show": "compensation: tiền bồi thường"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "deliver",
+     "giao tận nơi"
+    ],
+    [
+     "wheels",
+     "mấy bánh xe"
+    ],
+    [
+     "within",
+     "trong vòng"
+    ],
+    [
+     "ribbon",
+     "dải ruy băng"
+    ],
+    [
+     "inconvenience",
+     "sự phiền toái"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dải ruy băng",
+   "options": [
+    "within",
+    "compensation",
+    "ribbon"
+   ],
+   "answer": "ribbon"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sự phiền toái",
+   "options": [
+    "ribbon",
+    "inconvenience",
+    "compensation"
+   ],
+   "answer": "inconvenience"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My bag didn't come ___ on the belt.",
+   "options": [
+    "of",
+    "out",
+    "from"
+   ],
+   "answer": "out",
+   "show": "My bag didn't come out on the belt."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We're sorry ___ the inconvenience.",
+   "options": [
+    "for",
+    "of",
+    "to"
+   ],
+   "answer": "for",
+   "show": "We're sorry for the inconvenience."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We'll deliver it ___ two days.",
+   "options": [
+    "within",
+    "since",
+    "until"
+   ],
+   "answer": "within",
+   "show": "We'll deliver it within two days."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's a ___ bag.",
+   "options": [
+    "leather black small",
+    "small black leather",
+    "black small leather"
+   ],
+   "answer": "small black leather",
+   "show": "It's a small black leather bag."
+  },
+  {
+   "type": "arrange",
+   "vi": "Vali đỏ cỡ lớn, bốn bánh.",
+   "words": [
+    "suitcase",
+    "a",
+    "four",
+    "large",
+    "it's",
+    "with",
+    "red",
+    "wheels"
+   ],
+   "answer": "it's a large red suitcase with four wheels",
+   "show": "It's a large red suitcase with four wheels."
+  },
+  {
+   "type": "arrange",
+   "vi": "Các anh sẽ giao đến đâu?",
+   "words": [
+    "deliver",
+    "it",
+    "will",
+    "Where",
+    "you"
+   ],
+   "answer": "Where will you deliver it",
+   "show": "Where will you deliver it?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e153-p04",
+   "say": "Is there any compensation?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Is there any compensation?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e153-d01",
+     "who": "A",
+     "en": "Excuse me. I've waited for an hour, and my suitcase isn't here.",
+     "vi": "Xin lỗi. Tôi đợi cả tiếng mà vali không thấy."
+    },
+    {
+     "id": "e153-d02",
+     "who": "B",
+     "en": "I'm very sorry. May I see your baggage tag?",
+     "vi": "Rất xin lỗi. Cho tôi xem cuống thẻ hành lý."
+    },
+    {
+     "id": "e153-d03",
+     "who": "A",
+     "en": "Here it is. I flew from Seoul.",
+     "vi": "Đây. Tôi bay từ Seoul."
+    },
+    {
+     "id": "e153-d04",
+     "who": "B",
+     "en": "Can you describe the suitcase?",
+     "vi": "Chị tả giúp cái vali."
+    },
+    {
+     "id": "e153-d05",
+     "who": "A",
+     "en": "It's medium-sized and dark blue, with a yellow ribbon on the handle.",
+     "vi": "Cỡ vừa, xanh đậm, buộc ruy băng vàng ở tay cầm."
+    },
+    {
+     "id": "e153-d06",
+     "who": "B",
+     "en": "It's still in Seoul. We'll deliver it tomorrow.",
+     "vi": "Nó còn ở Seoul. Mai chúng tôi giao đến."
+    },
+    {
+     "id": "e153-d07",
+     "who": "A",
+     "en": "Could you send it to this hotel?",
+     "vi": "Gửi đến khách sạn này được không?"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Where is the suitcase now?",
+     "options": [
+      "In Seoul",
+      "On the belt",
+      "At the hotel"
+     ],
+     "answer": "In Seoul"
+    },
+    {
+     "q": "What is on the handle?",
+     "options": [
+      "A red sticker",
+      "A name tag",
+      "A yellow ribbon"
+     ],
+     "answer": "A yellow ribbon"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r153",
+   "text": "Dear Ms. Nguyen, we are sorry for the delay with your baggage. It arrived on flight KE482 this morning. Our driver will deliver it to Sunrise Hotel between 2 p.m. and 5 p.m. Please have your passport ready. If you bought basic items, send us the receipts and we will pay you back. We know that this was a difficult start to your trip. For this reason, we would like to give you a voucher for fifty dollars. You can use it on your next flight with us within one year. If you have any questions, please call our baggage office at any time, day or night. We hope you enjoy the rest of your stay. Best regards, Baggage Services.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "When will the driver come?",
+     "options": [
+      "In the afternoon",
+      "Tomorrow morning",
+      "At night"
+     ],
+     "answer": "In the afternoon"
+    },
+    {
+     "q": "What should she send to get money back?",
+     "options": [
+      "Her passport",
+      "The receipts",
+      "The suitcase"
+     ],
+     "answer": "The receipts"
+    },
+    {
+     "q": "What can she use the voucher for?",
+     "options": [
+      "A new suitcase",
+      "Her next flight",
+      "Dinner at the hotel"
+     ],
+     "answer": "Her next flight"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Hành lý của tôi bị thất lạc.",
+    "answers": [
+     "My luggage is lost.",
+     "My baggage is lost.",
+     "My luggage was lost.",
+     "My luggage is missing.",
+     "I have lost my luggage.",
+     "I lost my luggage."
+    ]
+   },
+   {
+    "vi": "Bạn giao đến khách sạn được không?",
+    "answers": [
+     "Can you deliver it to my hotel?",
+     "Can you deliver it to the hotel?",
+     "Could you deliver it to my hotel?",
+     "Could you deliver it to the hotel?",
+     "Can you send it to the hotel?",
+     "Can you send it to my hotel?"
+    ]
+   },
+   {
+    "audio_id": "e153-d04",
+    "answers": [
+     "Can you describe the suitcase?"
+    ]
+   },
+   {
+    "audio_id": "e153-d06",
+    "answers": [
+     "It's still in Seoul. We'll deliver it tomorrow."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết cho hãng bay: tả vali bị thất lạc và nơi giao lại.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Đến quầy hành lý thất lạc ở sân bay",
+  "role": "nhân viên quầy hành lý thất lạc"
+ },
+ "pron": {
+  "title": "going to nói nhanh: gonna",
+  "explain": "Khi nói nhanh, going to + động từ thường thành gonna. Cần nghe ra; khi viết vẫn viết going to.",
+  "words": [
+   {
+    "id": "w26-01",
+    "en": "I'm going to",
+    "ipa": "aɪm ɡoʊɪŋ tuː"
+   },
+   {
+    "id": "w26-02",
+    "en": "it's going to",
+    "ipa": "ɪts ɡoʊɪŋ tuː"
+   },
+   {
+    "id": "w26-03",
+    "en": "are you going to",
+    "ipa": "ɑːr juː ɡoʊɪŋ tuː"
+   },
+   {
+    "id": "w26-04",
+    "en": "we're going to",
+    "ipa": "wɪr ɡoʊɪŋ tuː"
+   }
+  ]
+ }
 }

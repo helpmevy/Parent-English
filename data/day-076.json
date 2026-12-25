@@ -1,265 +1,463 @@
 {
-  "day": 76,
-  "month": 3,
-  "type": "learn",
-  "level": "A2",
-  "title": "Kể sự cố",
-  "hero": "🚨",
-  "goal": "Cuối ngày bạn có thể: kể một sự cố đã xảy ra.",
-  "vocab": [
-    {
-      "id": "d076-v01",
-      "en": "get lost",
-      "vi": "bị lạc",
-      "pron_vi": "get lóst",
-      "emoji": "🧭"
-    },
-    {
-      "id": "d076-v02",
-      "en": "lose",
-      "vi": "làm mất",
-      "pron_vi": "luz",
-      "emoji": "😟"
-    },
-    {
-      "id": "d076-v03",
-      "en": "late",
-      "vi": "trễ",
-      "pron_vi": "lây-t",
-      "emoji": "⏰"
-    },
-    {
-      "id": "d076-v04",
-      "en": "miss the bus",
-      "vi": "lỡ chuyến xe",
-      "pron_vi": "mít đờ bắs",
-      "emoji": "🚌"
-    },
-    {
-      "id": "d076-v05",
-      "en": "break",
-      "vi": "làm vỡ, làm hỏng",
-      "pron_vi": "brêik",
-      "emoji": "💥"
-    },
-    {
-      "id": "d076-v06",
-      "en": "fall",
-      "vi": "ngã, rơi",
-      "pron_vi": "phôl",
-      "emoji": "🤕"
-    },
-    {
-      "id": "d076-v07",
-      "en": "luckily",
-      "vi": "may mắn là",
-      "pron_vi": "lắ-ki-li",
-      "emoji": "🍀"
-    },
-    {
-      "id": "d076-v08",
-      "en": "problem",
-      "vi": "vấn đề",
-      "pron_vi": "pró-blầm",
-      "emoji": "⚠️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d076-p01",
-      "en": "I got lost yesterday.",
-      "vi": "Hôm qua tôi bị lạc đường.",
-      "reply_en": "What happened?"
-    },
-    {
-      "id": "d076-p02",
-      "en": "I lost my phone.",
-      "vi": "Tôi đã làm mất điện thoại.",
-      "reply_en": "Did you find it?"
-    },
-    {
-      "id": "d076-p03",
-      "en": "I missed the bus, so I was late.",
-      "vi": "Tôi lỡ xe buýt nên đến trễ.",
-      "reply_en": "That's too bad."
-    },
-    {
-      "id": "d076-p04",
-      "en": "Luckily, a man helped me.",
-      "vi": "May mắn là có một người đàn ông giúp tôi.",
-      "reply_en": "That was kind."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Kể sự cố",
-    "explain_vi": "Mở đầu: Something happened. Diễn biến: quá khứ đơn. Kết quả: so (nên), luckily (may là), unfortunately (tiếc là).",
-    "examples": [
-      "Luckily, nobody was hurt."
-    ]
+ "day": 76,
+ "month": 3,
+ "type": "learn",
+ "level": "A1+",
+ "title": "So sánh nhất",
+ "hero": "🏆",
+ "goal": "Nói cái nhất trong một nhóm.",
+ "vocab": [
+  {
+   "id": "e076-v01",
+   "en": "the biggest",
+   "vi": "to nhất",
+   "emoji": "🐳",
+   "ipa": "ðə ˈbɪɡɪst"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d076-v07",
-      "options": [
-        "get lost",
-        "luckily",
-        "late"
-      ],
-      "answer": "luckily"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d076-v06",
-      "options": [
-        "break",
-        "fall",
-        "lose"
-      ],
-      "answer": "fall"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d076-v03",
-      "options": [
-        "miss the bus",
-        "break",
-        "late"
-      ],
-      "answer": "late"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d076-v04",
-      "options": [
-        "miss the bus",
-        "break",
-        "fall"
-      ],
-      "answer": "miss the bus"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "break",
-          "làm vỡ, làm hỏng"
-        ],
-        [
-          "fall",
-          "ngã, rơi"
-        ],
-        [
-          "lose",
-          "làm mất"
-        ],
-        [
-          "luckily",
-          "may mắn là"
-        ],
-        [
-          "miss the bus",
-          "lỡ chuyến xe"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "bị lạc",
-      "options": [
-        "late",
-        "lose",
-        "get lost"
-      ],
-      "answer": "get lost"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "lỡ chuyến xe",
-      "options": [
-        "miss the bus",
-        "luckily",
-        "late"
-      ],
-      "answer": "miss the bus"
-    },
-    {
-      "type": "arrange",
-      "vi": "Hôm qua tôi bị lạc đường.",
-      "words": [
-        "lost",
-        "I",
-        "yesterday.",
-        "got"
-      ],
-      "answer": "I got lost yesterday."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đã làm mất điện thoại.",
-      "words": [
-        "lost",
-        "my",
-        "I",
-        "phone."
-      ],
-      "answer": "I lost my phone."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi lỡ xe buýt nên đến trễ.",
-      "words": [
-        "so",
-        "missed",
-        "the",
-        "bus,",
-        "late.",
-        "I",
-        "I",
-        "was"
-      ],
-      "answer": "I missed the bus, so I was late."
-    },
-    {
-      "type": "arrange",
-      "vi": "May mắn là có một người đàn ông giúp tôi.",
-      "words": [
-        "a",
-        "man",
-        "helped",
-        "me.",
-        "Luckily,"
-      ],
-      "answer": "Luckily, a man helped me."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I got ____ yesterday.",
-      "options": [
-        "lost",
-        "fall",
-        "problem"
-      ],
-      "answer": "lost"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I lost my ____.",
-      "options": [
-        "fall",
-        "phone",
-        "late"
-      ],
-      "answer": "phone"
-    }
-  ],
-  "review_from": [
-    74,
-    75
-  ],
-  "speaking": {
-    "scenario_vi": "Kể một sự cố đã xảy ra",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 76/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Kể một sự cố đã xảy ra\nTÌNH HUỐNG: Kể một sự cố đã xảy ra. Bạn đóng vai người bạn nghe chuyện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I got lost yesterday.; I lost my phone.; I missed the bus, so I was late.; Luckily, a man helped me.; get lost; lose; late; miss the bus\nCỤM CŨ CẦN GÀI LẠI: I used to live in a village.; We used to play outside every day.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e076-v02",
+   "en": "the best",
+   "vi": "tốt nhất",
+   "emoji": "🥇",
+   "ipa": "ðə bɛst"
+  },
+  {
+   "id": "e076-v03",
+   "en": "the worst",
+   "vi": "tệ nhất",
+   "emoji": "😫",
+   "ipa": "ðə wɜːrst"
+  },
+  {
+   "id": "e076-v04",
+   "en": "the cheapest",
+   "vi": "rẻ nhất",
+   "emoji": "🏷️",
+   "ipa": "ðə ˈtʃiːpɪst"
+  },
+  {
+   "id": "e076-v05",
+   "en": "the oldest",
+   "vi": "lâu đời nhất",
+   "emoji": "🏯",
+   "ipa": "ðə ˈoʊldɪst"
+  },
+  {
+   "id": "e076-v06",
+   "en": "the tallest",
+   "vi": "cao nhất",
+   "emoji": "🗼",
+   "ipa": "ðə ˈtɔːlɪst"
+  },
+  {
+   "id": "e076-v07",
+   "en": "the most famous",
+   "vi": "nổi tiếng nhất",
+   "emoji": "⭐",
+   "ipa": "ðə moʊst ˈfeɪməs"
+  },
+  {
+   "id": "e076-v08",
+   "en": "the most delicious",
+   "vi": "ngon nhất",
+   "emoji": "😋",
+   "ipa": "ðə moʊst dɪˈlɪʃəs"
+  },
+  {
+   "id": "e076-v09",
+   "en": "in the world",
+   "vi": "trên thế giới",
+   "emoji": "🌍",
+   "ipa": "ɪn ðə wɜːrld"
+  },
+  {
+   "id": "e076-v10",
+   "en": "in my family",
+   "vi": "trong nhà tôi",
+   "emoji": "👨‍👩‍👧‍👦",
+   "ipa": "ɪn maɪ ˈfæmɪli"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e076-p01",
+   "en": "What is the best food in your city?",
+   "vi": "Món ngon nhất ở thành phố bạn là gì?",
+   "reply_en": "Bun bo, of course!"
+  },
+  {
+   "id": "e076-p02",
+   "en": "My father is the oldest in my family.",
+   "vi": "Bố tôi lớn tuổi nhất nhà.",
+   "reply_en": "How old is he?"
+  },
+  {
+   "id": "e076-p03",
+   "en": "That's the most famous temple here.",
+   "vi": "Đó là ngôi chùa nổi tiếng nhất ở đây.",
+   "reply_en": "Can we go there?"
+  },
+  {
+   "id": "e076-p04",
+   "en": "It was the worst day of my life.",
+   "vi": "Đó là ngày tệ nhất đời tôi.",
+   "reply_en": "What happened?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "the -est và the most",
+  "explain_vi": "Tính từ ngắn: the + -est. Tính từ dài: the most + tính từ. good → the best, bad → the worst. Phạm vi dùng in: in my family, in the city.",
+  "examples": [
+   "the smallest room",
+   "the most important day"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e076-v06",
+   "say": "the tallest",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cao nhất",
+    "tốt nhất",
+    "rẻ nhất"
+   ],
+   "answer": "cao nhất",
+   "show": "the tallest: cao nhất"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e076-v03",
+   "say": "the worst",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lâu đời nhất",
+    "nổi tiếng nhất",
+    "tệ nhất"
+   ],
+   "answer": "tệ nhất",
+   "show": "the worst: tệ nhất"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e076-v01",
+   "say": "the biggest",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "the best",
+    "the cheapest",
+    "the biggest"
+   ],
+   "answer": "the biggest",
+   "show": "the biggest: to nhất"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e076-v04",
+   "say": "the cheapest",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "the oldest",
+    "the biggest",
+    "the cheapest"
+   ],
+   "answer": "the cheapest",
+   "show": "the cheapest: rẻ nhất"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "the oldest",
+     "lâu đời nhất"
+    ],
+    [
+     "the biggest",
+     "to nhất"
+    ],
+    [
+     "the best",
+     "tốt nhất"
+    ],
+    [
+     "the cheapest",
+     "rẻ nhất"
+    ],
+    [
+     "the worst",
+     "tệ nhất"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trong nhà tôi",
+   "options": [
+    "the biggest",
+    "in my family",
+    "in the world"
+   ],
+   "answer": "in my family"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lâu đời nhất",
+   "options": [
+    "in my family",
+    "the oldest",
+    "the cheapest"
+   ],
+   "answer": "the oldest"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's the ___ expensive hotel here.",
+   "options": [
+    "more",
+    "most",
+    "much"
+   ],
+   "answer": "most",
+   "show": "It's the most expensive hotel here."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She is ___ tallest in the class.",
+   "options": [
+    "a",
+    "the",
+    "most"
+   ],
+   "answer": "the",
+   "show": "She is the tallest in the class."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This is the ___ restaurant in town.",
+   "options": [
+    "good",
+    "best",
+    "better"
+   ],
+   "answer": "best",
+   "show": "This is the best restaurant in town."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He is the youngest ___ my family.",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "in",
+   "show": "He is the youngest in my family."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bố tôi lớn tuổi nhất nhà.",
+   "words": [
+    "oldest",
+    "is",
+    "father",
+    "the",
+    "my",
+    "family",
+    "my",
+    "in"
+   ],
+   "answer": "my father is the oldest in my family",
+   "show": "My father is the oldest in my family."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đó là ngày tệ nhất đời tôi.",
+   "words": [
+    "of",
+    "worst",
+    "was",
+    "my",
+    "day",
+    "it",
+    "life",
+    "the"
+   ],
+   "answer": "it was the worst day of my life",
+   "show": "It was the worst day of my life."
+  },
+  {
+   "type": "type",
+   "audio_id": "e076-p03",
+   "say": "That's the most famous temple here.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "That's the most famous temple here."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e076-d01",
+     "who": "A",
+     "en": "What's the most famous food here?",
+     "vi": "Món nổi tiếng nhất ở đây là gì?"
+    },
+    {
+     "id": "e076-d02",
+     "who": "B",
+     "en": "Cao lau. You can only get the best one in Hoi An.",
+     "vi": "Cao lầu. Ngon nhất chỉ có ở Hội An."
+    },
+    {
+     "id": "e076-d03",
+     "who": "A",
+     "en": "And the cheapest place to eat?",
+     "vi": "Còn chỗ ăn rẻ nhất?"
+    },
+    {
+     "id": "e076-d04",
+     "who": "B",
+     "en": "The market. It's also the busiest.",
+     "vi": "Ngoài chợ. Cũng là chỗ đông nhất."
+    },
+    {
+     "id": "e076-d05",
+     "who": "A",
+     "en": "What's the oldest thing to see?",
+     "vi": "Thứ lâu đời nhất để xem là gì?"
+    },
+    {
+     "id": "e076-d06",
+     "who": "B",
+     "en": "The Japanese Bridge. It's the most beautiful at night.",
+     "vi": "Chùa Cầu. Đẹp nhất là về đêm."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Ăn ở đâu rẻ nhất?",
+     "options": [
+      "ngoài chợ",
+      "nhà hàng",
+      "khách sạn"
+     ],
+     "answer": "ngoài chợ"
+    },
+    {
+     "q": "Cái gì đẹp nhất về đêm?",
+     "options": [
+      "chợ",
+      "Chùa Cầu",
+      "bãi biển"
+     ],
+     "answer": "Chùa Cầu"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r076",
+   "text": "In my family, my brother is the tallest and my sister is the funniest. My grandmother is the oldest, but she is also the strongest: she works in the garden every day. Who is the laziest? I don't want to say.",
+   "vi": "Nhà tôi, anh cao nhất, em gái vui tính nhất. Bà lớn tuổi nhất nhưng cũng khỏe nhất: ngày nào bà cũng làm vườn. Ai lười nhất? Tôi không muốn nói.",
+   "questions": [
+    {
+     "q": "Ai khỏe nhất?",
+     "options": [
+      "bà",
+      "em gái",
+      "anh trai"
+     ],
+     "answer": "bà"
+    },
+    {
+     "q": "Ai vui tính nhất?",
+     "options": [
+      "người viết",
+      "anh trai",
+      "em gái"
+     ],
+     "answer": "em gái"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đó là quán ngon nhất.",
+    "answers": [
+     "That is the best restaurant.",
+     "It is the best restaurant."
+    ]
+   },
+   {
+    "vi": "Bố tôi cao nhất nhà.",
+    "answers": [
+     "My father is the tallest in my family.",
+     "My dad is the tallest in my family."
+    ]
+   },
+   {
+    "audio_id": "e076-d03",
+    "answers": [
+     "And the cheapest place to eat?"
+    ]
+   },
+   {
+    "audio_id": "e076-d06",
+    "answers": [
+     "The Japanese Bridge. It's the most beautiful at night."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "My father is the oldest in my family.",
+    "That's the most famous temple here."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Giới thiệu những thứ nhất ở quê mình",
+  "role": "một du khách muốn biết chỗ nào nhất"
+ },
+ "pron": {
+  "title": "Âm /ʊ/ và /uː/",
+  "explain": "look, good đọc ngắn, môi hơi tròn; food, two đọc dài, môi tròn và đưa ra trước.",
+  "words": [
+   {
+    "id": "w13-01",
+    "en": "look",
+    "ipa": "lʊk"
+   },
+   {
+    "id": "w13-02",
+    "en": "good",
+    "ipa": "ɡʊd"
+   },
+   {
+    "id": "w13-03",
+    "en": "book",
+    "ipa": "bʊk"
+   },
+   {
+    "id": "w13-04",
+    "en": "food",
+    "ipa": "fuːd"
+   },
+   {
+    "id": "w13-05",
+    "en": "two",
+    "ipa": "tuː"
+   },
+   {
+    "id": "w13-06",
+    "en": "school",
+    "ipa": "skuːl"
+   }
+  ]
+ }
 }

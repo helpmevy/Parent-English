@@ -1,0 +1,478 @@
+{
+ "day": 227,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Khả năng cao hay thấp",
+ "hero": "📊",
+ "goal": "Nói mức độ chắc chắn về điều sắp tới.",
+ "vocab": [
+  {
+   "id": "e227-v01",
+   "en": "likely",
+   "vi": "nhiều khả năng",
+   "emoji": "👍",
+   "ipa": "ˈlaɪkli"
+  },
+  {
+   "id": "e227-v02",
+   "en": "unlikely",
+   "vi": "ít khả năng",
+   "emoji": "👎",
+   "ipa": "ʌnˈlaɪkli"
+  },
+  {
+   "id": "e227-v03",
+   "en": "definitely",
+   "vi": "nhất định",
+   "emoji": "💯",
+   "ipa": "ˈdɛfɪnətli"
+  },
+  {
+   "id": "e227-v04",
+   "en": "predict",
+   "vi": "tiên đoán",
+   "emoji": "🔭",
+   "ipa": "prɪˈdɪkt"
+  },
+  {
+   "id": "e227-v05",
+   "en": "bet",
+   "vi": "cá cược vui",
+   "emoji": "🎲",
+   "ipa": "bɛt"
+  },
+  {
+   "id": "e227-v06",
+   "en": "injured player",
+   "vi": "cầu thủ chấn thương",
+   "emoji": "🤕",
+   "ipa": "ˈɪndʒərd pleɪər"
+  },
+  {
+   "id": "e227-v07",
+   "en": "champion",
+   "vi": "nhà vô địch",
+   "emoji": "🏆",
+   "ipa": "ˈtʃæmpiən"
+  },
+  {
+   "id": "e227-v08",
+   "en": "tie",
+   "vi": "trận hòa",
+   "emoji": "🟰",
+   "ipa": "taɪ"
+  },
+  {
+   "id": "e227-v09",
+   "en": "weather service",
+   "vi": "đài khí tượng",
+   "emoji": "📡",
+   "ipa": "ˈwɛðər ˈsɜːrvɪs"
+  },
+  {
+   "id": "e227-v10",
+   "en": "percent",
+   "vi": "phần trăm",
+   "emoji": "🔢",
+   "ipa": "pərˈsɛnt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e227-p01",
+   "en": "Our team is likely to win.",
+   "vi": "Đội mình nhiều khả năng thắng.",
+   "reply_en": "Don't be so sure."
+  },
+  {
+   "id": "e227-p02",
+   "en": "It'll probably be a tie.",
+   "vi": "Chắc là hòa thôi.",
+   "reply_en": "That's what you said last time."
+  },
+  {
+   "id": "e227-p03",
+   "en": "She's unlikely to come tonight.",
+   "vi": "Tối nay cô ấy khó mà đến.",
+   "reply_en": "Why's that?"
+  },
+  {
+   "id": "e227-p04",
+   "en": "There's a good chance of rain.",
+   "vi": "Khả năng mưa khá cao.",
+   "reply_en": "Take an umbrella."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Mức độ chắc chắn",
+  "explain_vi": "Từ cao xuống thấp: will definitely, will probably, is likely to, might, probably won't, definitely won't. Chú ý vị trí: will probably nhưng probably won't.",
+  "examples": [
+   "He's likely to be late.",
+   "They definitely won't sell it."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e227-v10",
+   "say": "percent",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phần trăm",
+    "nhà vô địch",
+    "cầu thủ chấn thương"
+   ],
+   "answer": "phần trăm",
+   "show": "percent: phần trăm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e227-v01",
+   "say": "likely",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tiên đoán",
+    "nhiều khả năng",
+    "trận hòa"
+   ],
+   "answer": "nhiều khả năng",
+   "show": "likely: nhiều khả năng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e227-v04",
+   "say": "predict",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "predict",
+    "percent",
+    "bet"
+   ],
+   "answer": "predict",
+   "show": "predict: tiên đoán"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e227-v06",
+   "say": "injured player",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "predict",
+    "likely",
+    "injured player"
+   ],
+   "answer": "injured player",
+   "show": "injured player: cầu thủ chấn thương"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "tie",
+     "trận hòa"
+    ],
+    [
+     "percent",
+     "phần trăm"
+    ],
+    [
+     "predict",
+     "tiên đoán"
+    ],
+    [
+     "injured player",
+     "cầu thủ chấn thương"
+    ],
+    [
+     "weather service",
+     "đài khí tượng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ít khả năng",
+   "options": [
+    "predict",
+    "weather service",
+    "unlikely"
+   ],
+   "answer": "unlikely"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhất định",
+   "options": [
+    "likely",
+    "definitely",
+    "bet"
+   ],
+   "answer": "definitely"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There's a good ___ they'll win.",
+   "options": [
+    "chance",
+    "change",
+    "chancing"
+   ],
+   "answer": "chance",
+   "show": "There's a good chance they'll win."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It ___ won't rain today.",
+   "options": [
+    "possible",
+    "unlikely",
+    "probably"
+   ],
+   "answer": "probably",
+   "show": "It probably won't rain today."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ definitely be there.",
+   "options": [
+    "am",
+    "will",
+    "do"
+   ],
+   "answer": "will",
+   "show": "I will definitely be there."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She is likely ___ the job.",
+   "options": [
+    "get",
+    "getting",
+    "to get"
+   ],
+   "answer": "to get",
+   "show": "She is likely to get the job."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tối nay cô ấy khó mà đến.",
+   "words": [
+    "to",
+    "she's",
+    "tonight",
+    "come",
+    "unlikely"
+   ],
+   "answer": "she's unlikely to come tonight",
+   "show": "She's unlikely to come tonight.",
+   "also": [
+    "tonight she's unlikely to come"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Đội mình nhiều khả năng thắng.",
+   "words": [
+    "is",
+    "team",
+    "to",
+    "win",
+    "likely",
+    "Our"
+   ],
+   "answer": "Our team is likely to win",
+   "show": "Our team is likely to win."
+  },
+  {
+   "type": "type",
+   "audio_id": "e227-p01",
+   "say": "Our team is likely to win.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Our team is likely to win."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e227-d01",
+     "who": "A",
+     "en": "Who's going to win on Saturday?",
+     "vi": ""
+    },
+    {
+     "id": "e227-d02",
+     "who": "B",
+     "en": "Our boys are likely to lose. Two players are injured.",
+     "vi": ""
+    },
+    {
+     "id": "e227-d03",
+     "who": "A",
+     "en": "I'd say it'll probably be a tie.",
+     "vi": ""
+    },
+    {
+     "id": "e227-d04",
+     "who": "B",
+     "en": "Against that team? It's very unlikely.",
+     "vi": ""
+    },
+    {
+     "id": "e227-d05",
+     "who": "A",
+     "en": "Do you want to bet a bowl of noodles?",
+     "vi": ""
+    },
+    {
+     "id": "e227-d06",
+     "who": "B",
+     "en": "Done. Are you going to watch?",
+     "vi": ""
+    },
+    {
+     "id": "e227-d07",
+     "who": "A",
+     "en": "I'll definitely watch. I might close my eyes for some of it.",
+     "vi": ""
+    },
+    {
+     "id": "e227-d08",
+     "who": "B",
+     "en": "You always do.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why might the team lose?",
+     "options": [
+      "Two players are injured",
+      "It will rain",
+      "The coach has left"
+     ],
+     "answer": "Two players are injured"
+    },
+    {
+     "q": "What do they bet?",
+     "options": [
+      "A bowl of noodles",
+      "A shirt",
+      "Some money"
+     ],
+     "answer": "A bowl of noodles"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r227",
+   "text": "Yesterday the weather service said there was a seventy percent chance of a storm overnight. \"Farmers are likely to pick their fruit early,\" said the radio, \"and fishing boats will probably stay in the harbor. Schools are unlikely to close unless the river rises quickly.\" My neighbor says his left knee predicts these things better than any computer. His knee said ninety percent. So the whole lane got ready. My father tied down the roof of the chicken house, my mother filled every pot with clean water, and I brought the bicycles inside. At nine in the evening the sky was full of stars. The neighbor came out, stood on one leg, and looked up for a long time. \"Wrong knee,\" he said, and went back to bed.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the radio say about fishing boats?",
+     "options": [
+      "They would go out early",
+      "They would move up the river",
+      "They would probably stay in the harbor"
+     ],
+     "answer": "They would probably stay in the harbor"
+    },
+    {
+     "q": "What does the neighbor trust?",
+     "options": [
+      "The radio",
+      "His knee",
+      "The farmers"
+     ],
+     "answer": "His knee"
+    },
+    {
+     "q": "What happened that night?",
+     "options": [
+      "There was no storm",
+      "The river rose",
+      "The roof blew away"
+     ],
+     "answer": "There was no storm"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Nhiều khả năng họ sẽ đến muộn.",
+    "answers": [
+     "They are likely to be late.",
+     "They will probably be late."
+    ]
+   },
+   {
+    "vi": "Tôi chắc chắn sẽ không quên.",
+    "answers": [
+     "I definitely will not forget.",
+     "I will definitely not forget."
+    ]
+   },
+   {
+    "audio_id": "e227-d03",
+    "answers": [
+     "I'd say it'll probably be a tie."
+    ]
+   },
+   {
+    "audio_id": "e227-d01",
+    "answers": [
+     "Who's going to win on Saturday?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Mười năm nữa khu bạn ở sẽ ra sao? Viết điều chắc chắn và điều khó xảy ra.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Dự đoán kết quả trận bóng cuối tuần",
+  "role": "một người bạn mê dự đoán"
+ },
+ "pron": {
+  "title": "Nối âm bằng /w/ và /j/",
+  "explain": "Giữa hai nguyên âm, người bản ngữ lướt thêm một âm: go out nghe như go-wout, I am nghe như I-yam.",
+  "words": [
+   {
+    "id": "w38-01",
+    "en": "go out",
+    "ipa": "ɡoʊ aʊt"
+   },
+   {
+    "id": "w38-02",
+    "en": "do it",
+    "ipa": "duː ɪt"
+   },
+   {
+    "id": "w38-03",
+    "en": "I am",
+    "ipa": "aɪ æm"
+   },
+   {
+    "id": "w38-04",
+    "en": "see us",
+    "ipa": "siː ʌs"
+   },
+   {
+    "id": "w38-05",
+    "en": "who is",
+    "ipa": "huː ɪz"
+   },
+   {
+    "id": "w38-06",
+    "en": "the end",
+    "ipa": "ðə ɛnd"
+   }
+  ]
+ }
+}

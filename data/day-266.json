@@ -1,0 +1,491 @@
+{
+ "day": 266,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Khác biệt văn hóa",
+ "hero": "🌐",
+ "goal": "So sánh phong tục hai nơi mà không phán xét.",
+ "vocab": [
+  {
+   "id": "e266-v01",
+   "en": "custom",
+   "vi": "phong tục",
+   "emoji": "🎎",
+   "ipa": "ˈkʌstəm"
+  },
+  {
+   "id": "e266-v02",
+   "en": "culture shock",
+   "vi": "cú sốc văn hóa",
+   "emoji": "😵",
+   "ipa": "ˈkʌltʃər ʃɑːk"
+  },
+  {
+   "id": "e266-v03",
+   "en": "greet",
+   "vi": "chào hỏi",
+   "emoji": "🙇",
+   "ipa": "ɡriːt"
+  },
+  {
+   "id": "e266-v04",
+   "en": "shake hands",
+   "vi": "bắt tay",
+   "emoji": "🤝",
+   "ipa": "ʃeɪk hændz"
+  },
+  {
+   "id": "e266-v05",
+   "en": "leave a tip",
+   "vi": "để lại tiền boa",
+   "emoji": "🪙",
+   "ipa": "liːv ə tɪp"
+  },
+  {
+   "id": "e266-v06",
+   "en": "punctual",
+   "vi": "đúng giờ",
+   "emoji": "⏰",
+   "ipa": "ˈpʌŋktʃuːəl"
+  },
+  {
+   "id": "e266-v07",
+   "en": "take off shoes",
+   "vi": "cởi giày dép",
+   "emoji": "👞",
+   "ipa": "teɪk ɔːf ʃuːz"
+  },
+  {
+   "id": "e266-v08",
+   "en": "personal question",
+   "vi": "câu hỏi riêng tư",
+   "emoji": "🤫",
+   "ipa": "ˈpɜːrsənəl ˈkwɛstʃən"
+  },
+  {
+   "id": "e266-v09",
+   "en": "generalize",
+   "vi": "vơ đũa cả nắm",
+   "emoji": "🥢",
+   "ipa": "ˈdʒɛnərəˌlaɪz"
+  },
+  {
+   "id": "e266-v10",
+   "en": "adapt",
+   "vi": "thích nghi",
+   "emoji": "🦎",
+   "ipa": "əˈdæpt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e266-p01",
+   "en": "In Japan, people often bow instead of shaking hands.",
+   "vi": "Ở Nhật, người ta hay cúi chào thay vì bắt tay.",
+   "reply_en": "How low?"
+  },
+  {
+   "id": "e266-p02",
+   "en": "It's common here to ask someone's age.",
+   "vi": "Ở đây hỏi tuổi là chuyện thường.",
+   "reply_en": "Isn't that rude?"
+  },
+  {
+   "id": "e266-p03",
+   "en": "Do you leave a tip in your country?",
+   "vi": "Ở nước bạn có cho tiền boa không?",
+   "reply_en": "Not usually."
+  },
+  {
+   "id": "e266-p04",
+   "en": "I'm still getting used to the food here.",
+   "vi": "Tôi vẫn đang tập quen với đồ ăn ở đây.",
+   "reply_en": "What do you miss most?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "get used to, be used to, used to",
+  "explain_vi": "get used to + V-ing: dần quen. be used to: đã quen. used to + nguyên mẫu: trước đây từng hay làm.",
+  "examples": [
+   "I'm getting used to the food.",
+   "I used to live there."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e266-v04",
+   "say": "shake hands",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chào hỏi",
+    "để lại tiền boa",
+    "bắt tay"
+   ],
+   "answer": "bắt tay",
+   "show": "shake hands: bắt tay"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e266-v05",
+   "say": "leave a tip",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "để lại tiền boa",
+    "vơ đũa cả nắm",
+    "câu hỏi riêng tư"
+   ],
+   "answer": "để lại tiền boa",
+   "show": "leave a tip: để lại tiền boa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e266-v03",
+   "say": "greet",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "culture shock",
+    "greet",
+    "personal question"
+   ],
+   "answer": "greet",
+   "show": "greet: chào hỏi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e266-v07",
+   "say": "take off shoes",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "take off shoes",
+    "personal question",
+    "shake hands"
+   ],
+   "answer": "take off shoes",
+   "show": "take off shoes: cởi giày dép"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "punctual",
+     "đúng giờ"
+    ],
+    [
+     "leave a tip",
+     "để lại tiền boa"
+    ],
+    [
+     "culture shock",
+     "cú sốc văn hóa"
+    ],
+    [
+     "take off shoes",
+     "cởi giày dép"
+    ],
+    [
+     "personal question",
+     "câu hỏi riêng tư"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cú sốc văn hóa",
+   "options": [
+    "greet",
+    "culture shock",
+    "take off shoes"
+   ],
+   "answer": "culture shock"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phong tục",
+   "options": [
+    "punctual",
+    "custom",
+    "culture shock"
+   ],
+   "answer": "custom"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's polite to take ___ your shoes.",
+   "options": [
+    "off",
+    "away",
+    "out"
+   ],
+   "answer": "off",
+   "show": "It's polite to take off your shoes."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She soon got used ___ the heat.",
+   "options": [
+    "with",
+    "of",
+    "to"
+   ],
+   "answer": "to",
+   "show": "She soon got used to the heat."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm not used to ___ with chopsticks.",
+   "options": [
+    "eat",
+    "ate",
+    "eating"
+   ],
+   "answer": "eating",
+   "show": "I'm not used to eating with chopsticks."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He ___ to live in Paris, but he doesn't now.",
+   "options": [
+    "used",
+    "gets used",
+    "is used"
+   ],
+   "answer": "used",
+   "show": "He used to live in Paris, but he doesn't now."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi vẫn đang tập quen với đồ ăn ở đây.",
+   "words": [
+    "I'm",
+    "getting",
+    "still",
+    "to",
+    "used",
+    "here",
+    "food",
+    "the"
+   ],
+   "answer": "I'm still getting used to the food here",
+   "show": "I'm still getting used to the food here."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ở nước bạn có cho tiền boa không?",
+   "words": [
+    "do",
+    "tip",
+    "in",
+    "you",
+    "leave",
+    "a",
+    "your",
+    "country"
+   ],
+   "answer": "do you leave a tip in your country",
+   "show": "Do you leave a tip in your country?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e266-p02",
+   "say": "It's common here to ask someone's age.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It's common here to ask someone's age."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e266-d01",
+     "who": "A",
+     "en": "Can I ask you something? A woman asked me how much I earn.",
+     "vi": ""
+    },
+    {
+     "id": "e266-d02",
+     "who": "B",
+     "en": "What did you say?",
+     "vi": ""
+    },
+    {
+     "id": "e266-d03",
+     "who": "A",
+     "en": "Nothing. I was too shocked.",
+     "vi": ""
+    },
+    {
+     "id": "e266-d04",
+     "who": "B",
+     "en": "Here it's often just a way of showing interest.",
+     "vi": ""
+    },
+    {
+     "id": "e266-d05",
+     "who": "A",
+     "en": "In my country it's one of the most personal questions there is.",
+     "vi": ""
+    },
+    {
+     "id": "e266-d06",
+     "who": "B",
+     "en": "So what's a normal question?",
+     "vi": ""
+    },
+    {
+     "id": "e266-d07",
+     "who": "A",
+     "en": "The weather. Your weekend.",
+     "vi": ""
+    },
+    {
+     "id": "e266-d08",
+     "who": "B",
+     "en": "You ask strangers what they do on weekends? That's very nosy.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What shocked the first speaker?",
+     "options": [
+      "A question about their pay",
+      "A very loud noise",
+      "A question about the weather"
+     ],
+     "answer": "A question about their pay"
+    },
+    {
+     "q": "How does the second speaker see questions about weekends?",
+     "options": [
+      "As nosy",
+      "As very polite",
+      "As boring"
+     ],
+     "answer": "As nosy"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r266",
+   "text": "When I first worked abroad, I arrived for dinner forty minutes late, which at home is simply good manners, because it gives the host time to get ready. My hosts had been sitting at the table for thirty-nine of those minutes. I also refused food three times, politely expecting them to insist. They did not insist. They put the dish away. I went home starving. Since then I have adapted: I arrive on time and say yes immediately. Last month I invited those same friends to my house. They came forty minutes late, holding flowers, and refused the soup three times. \"We read a book about your culture,\" they told me proudly. The soup was cold, but I have never felt more at home.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did the writer arrive late?",
+     "options": [
+      "At home it is considered polite",
+      "The writer forgot the time",
+      "The bus broke down"
+     ],
+     "answer": "At home it is considered polite"
+    },
+    {
+     "q": "What happened when the writer refused food?",
+     "options": [
+      "The hosts put it away",
+      "The hosts insisted",
+      "The hosts were angry"
+     ],
+     "answer": "The hosts put it away"
+    },
+    {
+     "q": "Why did the friends come forty minutes late?",
+     "options": [
+      "They didn't want to come",
+      "They had read about the writer's culture",
+      "They had lost the address"
+     ],
+     "answer": "They had read about the writer's culture"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi đang dần quen với thời tiết ở đây.",
+    "answers": [
+     "I am getting used to the weather here."
+    ]
+   },
+   {
+    "vi": "Ở nước tôi, người ta thường cởi giày khi vào nhà.",
+    "answers": [
+     "In my country, people usually take off their shoes when they enter a house.",
+     "In my country, people usually take their shoes off before entering a house.",
+     "In my country, people usually take off their shoes before going into the house.",
+     "In my country, people usually take off their shoes when they go inside."
+    ]
+   },
+   {
+    "audio_id": "e266-d04",
+    "answers": [
+     "Here it's often just a way of showing interest."
+    ]
+   },
+   {
+    "audio_id": "e266-d02",
+    "answers": [
+     "What did you say?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Giải thích ba thói quen của người Việt cho một người nước ngoài.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Giải đáp thắc mắc cho người mới sang Việt Nam",
+  "role": "một người bạn ngoại quốc đang bỡ ngỡ"
+ },
+ "pron": {
+  "title": "Âm cuối làm nguyên âm dài hay ngắn",
+  "explain": "Trước âm cuối rung như /b/, /d/, /g/, /v/, /z/, nguyên âm đọc dài hơn: bag dài, back ngắn. Người nghe phân biệt hai từ nhờ độ dài đó, và âm cuối vẫn phải đọc.",
+  "words": [
+   {
+    "id": "w45-01",
+    "en": "bag",
+    "ipa": "bæɡ"
+   },
+   {
+    "id": "w45-02",
+    "en": "back",
+    "ipa": "bæk"
+   },
+   {
+    "id": "w45-03",
+    "en": "bad",
+    "ipa": "bæd"
+   },
+   {
+    "id": "w45-04",
+    "en": "bat",
+    "ipa": "bæt"
+   },
+   {
+    "id": "w45-05",
+    "en": "eyes",
+    "ipa": "aɪz"
+   },
+   {
+    "id": "w45-06",
+    "en": "ice",
+    "ipa": "aɪs"
+   },
+   {
+    "id": "w45-07",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w45-08",
+    "en": "safe",
+    "ipa": "seɪf"
+   }
+  ]
+ }
+}

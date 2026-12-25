@@ -1,0 +1,470 @@
+{
+ "day": 271,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Câu đệm khi đang nghĩ",
+ "hero": "🤔",
+ "goal": "Kéo thời gian suy nghĩ một cách tự nhiên thay vì im lặng.",
+ "vocab": [
+  {
+   "id": "e271-v01",
+   "en": "let me see",
+   "vi": "để xem nào",
+   "emoji": "👀",
+   "ipa": "lɛt miː siː"
+  },
+  {
+   "id": "e271-v02",
+   "en": "I mean",
+   "vi": "ý tôi là",
+   "emoji": "👉",
+   "ipa": "aɪ miːn"
+  },
+  {
+   "id": "e271-v03",
+   "en": "to be honest",
+   "vi": "thật lòng mà nói",
+   "emoji": "🫶",
+   "ipa": "tuː biː ˈɑːnɪst"
+  },
+  {
+   "id": "e271-v04",
+   "en": "sort of",
+   "vi": "kiểu như",
+   "emoji": "🌫️",
+   "ipa": "sɔːrt ʌv"
+  },
+  {
+   "id": "e271-v05",
+   "en": "basically",
+   "vi": "về cơ bản",
+   "emoji": "🧱",
+   "ipa": "ˈbeɪsɪkli"
+  },
+  {
+   "id": "e271-v06",
+   "en": "the thing is",
+   "vi": "chuyện là thế này",
+   "emoji": "📌",
+   "ipa": "ðə θɪŋ ɪz"
+  },
+  {
+   "id": "e271-v07",
+   "en": "how can I put it",
+   "vi": "nói sao nhỉ",
+   "emoji": "🗯️",
+   "ipa": "haʊ kæn aɪ pʊt ɪt"
+  },
+  {
+   "id": "e271-v08",
+   "en": "that's a good question",
+   "vi": "câu hỏi hay đấy",
+   "emoji": "❓",
+   "ipa": "ðæts ə ɡʊd ˈkwɛstʃən"
+  },
+  {
+   "id": "e271-v09",
+   "en": "as a matter of fact",
+   "vi": "thực ra thì",
+   "emoji": "💡",
+   "ipa": "æz ə ˈmætər ʌv fækt"
+  },
+  {
+   "id": "e271-v10",
+   "en": "you know what",
+   "vi": "biết gì không",
+   "emoji": "📣",
+   "ipa": "juː noʊ wʌt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e271-p01",
+   "en": "Let me see. I think it was in April.",
+   "vi": "Để xem nào. Tôi nghĩ là hồi tháng Tư.",
+   "reply_en": "Are you sure?"
+  },
+  {
+   "id": "e271-p02",
+   "en": "To be honest, I didn't enjoy it much.",
+   "vi": "Thật lòng thì tôi không thích lắm.",
+   "reply_en": "Oh, why not?"
+  },
+  {
+   "id": "e271-p03",
+   "en": "The thing is, I've already promised.",
+   "vi": "Chuyện là tôi đã lỡ hứa rồi.",
+   "reply_en": "I understand."
+  },
+  {
+   "id": "e271-p04",
+   "en": "How can I put it? It's unusual.",
+   "vi": "Nói sao nhỉ? Nó hơi khác thường.",
+   "reply_en": "Good or bad?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Câu đệm để có thời giờ nghĩ",
+  "explain_vi": "Đang tìm từ thì đừng im: Well..., Let me see..., That's a good question. Dùng vừa phải, đừng chèn vào câu nào cũng có.",
+  "examples": [
+   "Well, it depends.",
+   "Let me think for a second."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e271-v06",
+   "say": "the thing is",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thật lòng mà nói",
+    "để xem nào",
+    "chuyện là thế này"
+   ],
+   "answer": "chuyện là thế này",
+   "show": "the thing is: chuyện là thế này"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e271-v02",
+   "say": "I mean",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nói sao nhỉ",
+    "để xem nào",
+    "ý tôi là"
+   ],
+   "answer": "ý tôi là",
+   "show": "I mean: ý tôi là"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e271-v09",
+   "say": "as a matter of fact",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "let me see",
+    "as a matter of fact",
+    "sort of"
+   ],
+   "answer": "as a matter of fact",
+   "show": "as a matter of fact: thực ra thì"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e271-v05",
+   "say": "basically",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "that's a good question",
+    "basically",
+    "to be honest"
+   ],
+   "answer": "basically",
+   "show": "basically: về cơ bản"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "basically",
+     "về cơ bản"
+    ],
+    [
+     "you know what",
+     "biết gì không"
+    ],
+    [
+     "as a matter of fact",
+     "thực ra thì"
+    ],
+    [
+     "to be honest",
+     "thật lòng mà nói"
+    ],
+    [
+     "the thing is",
+     "chuyện là thế này"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "để xem nào",
+   "options": [
+    "how can I put it",
+    "let me see",
+    "basically"
+   ],
+   "answer": "let me see"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thật lòng mà nói",
+   "options": [
+    "that's a good question",
+    "to be honest",
+    "the thing is"
+   ],
+   "answer": "to be honest"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "To ___ honest, I'd rather stay home.",
+   "options": [
+    "being",
+    "say",
+    "be"
+   ],
+   "answer": "be",
+   "show": "To be honest, I'd rather stay home."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How can I ___ it?",
+   "options": [
+    "talk",
+    "put",
+    "speak"
+   ],
+   "answer": "put",
+   "show": "How can I put it?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The thing ___, I can't swim.",
+   "options": [
+    "says",
+    "is",
+    "has"
+   ],
+   "answer": "is",
+   "show": "The thing is, I can't swim."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ me see. Where did I leave it?",
+   "options": [
+    "Leave",
+    "Allow",
+    "Let"
+   ],
+   "answer": "Let",
+   "show": "Let me see. Where did I leave it?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Nói sao nhỉ? Nó hơi khác thường.",
+   "words": [
+    "can",
+    "I",
+    "put",
+    "it?",
+    "how",
+    "It's",
+    "unusual"
+   ],
+   "answer": "how can I put it? It's unusual",
+   "show": "How can I put it? It's unusual."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chuyện là tôi đã lỡ hứa rồi.",
+   "words": [
+    "thing",
+    "already",
+    "the",
+    "promised",
+    "is",
+    "I've"
+   ],
+   "answer": "the thing is I've already promised",
+   "show": "The thing is, I've already promised."
+  },
+  {
+   "type": "type",
+   "audio_id": "e271-p03",
+   "say": "The thing is, I've already promised.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The thing is, I've already promised."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e271-d01",
+     "who": "A",
+     "en": "So why did you start learning English?",
+     "vi": ""
+    },
+    {
+     "id": "e271-d02",
+     "who": "B",
+     "en": "Hmm, that's a good question. Let me see.",
+     "vi": ""
+    },
+    {
+     "id": "e271-d03",
+     "who": "A",
+     "en": "Take your time.",
+     "vi": ""
+    },
+    {
+     "id": "e271-d04",
+     "who": "B",
+     "en": "Well, to be honest, it was because of a wrong number.",
+     "vi": ""
+    },
+    {
+     "id": "e271-d05",
+     "who": "A",
+     "en": "A wrong number?",
+     "vi": ""
+    },
+    {
+     "id": "e271-d06",
+     "who": "B",
+     "en": "A man called me, speaking English. I could only say \"hello\", sort of loudly.",
+     "vi": ""
+    },
+    {
+     "id": "e271-d07",
+     "who": "A",
+     "en": "And what happened?",
+     "vi": ""
+    },
+    {
+     "id": "e271-d08",
+     "who": "B",
+     "en": "I mean, nothing happened. That's the point. I wanted to say more.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What first made the speaker want to learn?",
+     "options": [
+      "A school exam",
+      "A job offer",
+      "A phone call in English"
+     ],
+     "answer": "A phone call in English"
+    },
+    {
+     "q": "Why does the speaker say \"Let me see\"?",
+     "options": [
+      "To look at something",
+      "To get time to think",
+      "To end the talk"
+     ],
+     "answer": "To get time to think"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r271",
+   "text": "Silence frightens new speakers. They search for the perfect word while the listener waits, and the longer the wait, the harder the word is to find. Fluent speakers are not always quick. Many of them are simply good at filling the gap. They say \"well\", \"let me think\" or \"how can I put it\", and while their mouth is busy with something easy, their mind is busy with something difficult. Listeners do not mind at all, because these sounds tell them that an answer is coming. There is one danger. A person who discovers fillers sometimes falls in love with them. My cousin learned \"basically\" last month and now uses it in every sentence. Basically, he basically needs to stop. Use one filler, take a breath and then say what you mean, even if the words are simple ones.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why do fillers help a speaker?",
+     "options": [
+      "They stop others talking",
+      "They give time to think",
+      "They make words longer"
+     ],
+     "answer": "They give time to think"
+    },
+    {
+     "q": "What is the cousin's problem?",
+     "options": [
+      "Using one filler far too much",
+      "Speaking too quietly",
+      "Never speaking"
+     ],
+     "answer": "Using one filler far too much"
+    },
+    {
+     "q": "What does the writer suggest?",
+     "options": [
+      "Learn difficult words",
+      "Never use fillers",
+      "Use one filler, then speak simply"
+     ],
+     "answer": "Use one filler, then speak simply"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Thật lòng mà nói, tôi hơi mệt.",
+    "answers": [
+     "To be honest, I am a bit tired.",
+     "To be honest, I am a little tired.",
+     "Honestly, I am a bit tired.",
+     "Honestly, I am a little tired."
+    ]
+   },
+   {
+    "vi": "Để tôi nghĩ xem.",
+    "answers": [
+     "Let me think.",
+     "Let me see.",
+     "Let me think about it."
+    ]
+   },
+   {
+    "audio_id": "e271-d01",
+    "answers": [
+     "So why did you start learning English?"
+    ]
+   },
+   {
+    "audio_id": "e271-d07",
+    "answers": [
+     "And what happened?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Trả lời câu hỏi bất ngờ: nếu được đổi nghề một tuần, bạn chọn nghề gì, vì sao?",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trả lời những câu hỏi bất ngờ về bản thân",
+  "role": "một người phỏng vấn thân thiện hỏi toàn câu khó đoán"
+ },
+ "pron": {
+  "title": "Nói theo cụm ý",
+  "explain": "Chia câu dài thành từng cụm ngắn và ngắt rất nhẹ giữa các cụm. Người nghe dễ theo hơn, còn bạn kịp thở và kịp nghĩ.",
+  "words": [
+   {
+    "id": "w46-01",
+    "en": "to be honest, I'm not sure",
+    "ipa": "tuː biː ˈɑːnɪst aɪm nɑːt ʃʊr"
+   },
+   {
+    "id": "w46-02",
+    "en": "if you ask me, it's fine",
+    "ipa": "ɪf juː æsk miː ɪts faɪn"
+   },
+   {
+    "id": "w46-03",
+    "en": "after lunch, we went home",
+    "ipa": "ˈæftər lʌntʃ wiː wɛnt hoʊm"
+   },
+   {
+    "id": "w46-04",
+    "en": "the man in the hat is my uncle",
+    "ipa": "ðə mæn ɪn ðə hæt ɪz maɪ ˈʌŋkəl"
+   }
+  ]
+ }
+}

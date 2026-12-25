@@ -1,262 +1,452 @@
 {
-  "day": 15,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Bếp và nhà tắm",
-  "hero": "🍳",
-  "goal": "Cuối ngày bạn có thể: Hỏi và chỉ chỗ để đồ trong bếp, nhà tắm.",
-  "vocab": [
-    {
-      "id": "d015-v01",
-      "en": "stove",
-      "vi": "bếp nấu",
-      "pron_vi": "xtôv",
-      "emoji": "🔥"
-    },
-    {
-      "id": "d015-v02",
-      "en": "fridge",
-      "vi": "tủ lạnh",
-      "pron_vi": "phrịt-j",
-      "emoji": "🧊"
-    },
-    {
-      "id": "d015-v03",
-      "en": "sink",
-      "vi": "bồn rửa",
-      "pron_vi": "xinh-k",
-      "emoji": "🚰"
-    },
-    {
-      "id": "d015-v04",
-      "en": "pot",
-      "vi": "cái nồi",
-      "pron_vi": "pót",
-      "emoji": "🍲"
-    },
-    {
-      "id": "d015-v05",
-      "en": "towel",
-      "vi": "khăn tắm",
-      "pron_vi": "tao-ồ",
-      "emoji": "🧺"
-    },
-    {
-      "id": "d015-v06",
-      "en": "soap",
-      "vi": "xà phòng",
-      "pron_vi": "xốp",
-      "emoji": "🧼"
-    },
-    {
-      "id": "d015-v07",
-      "en": "shower",
-      "vi": "vòi sen",
-      "pron_vi": "sao-ơ",
-      "emoji": "🚿"
-    },
-    {
-      "id": "d015-v08",
-      "en": "toilet",
-      "vi": "nhà vệ sinh",
-      "pron_vi": "toi-lịt",
-      "emoji": "🚽"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d015-p01",
-      "en": "Where is the fridge?",
-      "vi": "Tủ lạnh ở đâu?",
-      "reply_en": "It's in the kitchen."
-    },
-    {
-      "id": "d015-p02",
-      "en": "Where is the soap?",
-      "vi": "Xà phòng ở đâu?",
-      "reply_en": "It's in the bathroom."
-    },
-    {
-      "id": "d015-p03",
-      "en": "Can I use the bathroom?",
-      "vi": "Tôi dùng nhà vệ sinh được không?",
-      "reply_en": "Sure!"
-    },
-    {
-      "id": "d015-p04",
-      "en": "The sink is dirty.",
-      "vi": "Bồn rửa bị bẩn.",
-      "reply_en": "I'll clean it."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Where is...? / Where are...?",
-    "explain_vi": "Hỏi vị trí: Where is + số ít, Where are + số nhiều. Trả lời bằng It's... / They're...",
-    "examples": [
-      "Where is the towel? - It's here.",
-      "Where are the pots? - They're there."
-    ]
+ "day": 15,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Ở đâu? in, on, under, next to",
+ "hero": "🔍",
+ "goal": "Hỏi và nói vị trí đồ vật.",
+ "vocab": [
+  {
+   "id": "e015-v01",
+   "en": "where",
+   "vi": "ở đâu",
+   "emoji": "📍",
+   "ipa": "wɛr"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d015-v05",
-      "options": [
-        "stove",
-        "toilet",
-        "towel"
-      ],
-      "answer": "towel"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d015-v08",
-      "options": [
-        "toilet",
-        "fridge",
-        "soap"
-      ],
-      "answer": "toilet"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d015-v03",
-      "options": [
-        "sink",
-        "stove",
-        "pot"
-      ],
-      "answer": "sink"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d015-v06",
-      "options": [
-        "soap",
-        "stove",
-        "towel"
-      ],
-      "answer": "soap"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "fridge",
-          "tủ lạnh"
-        ],
-        [
-          "shower",
-          "vòi sen"
-        ],
-        [
-          "toilet",
-          "nhà vệ sinh"
-        ],
-        [
-          "pot",
-          "cái nồi"
-        ],
-        [
-          "towel",
-          "khăn tắm"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "khăn tắm",
-      "options": [
-        "fridge",
-        "towel",
-        "stove"
-      ],
-      "answer": "towel"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "vòi sen",
-      "options": [
-        "soap",
-        "shower",
-        "toilet"
-      ],
-      "answer": "shower"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tủ lạnh ở đâu?",
-      "words": [
-        "fridge?",
-        "Where",
-        "the",
-        "is"
-      ],
-      "answer": "Where is the fridge?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Xà phòng ở đâu?",
-      "words": [
-        "soap?",
-        "is",
-        "the",
-        "Where"
-      ],
-      "answer": "Where is the soap?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi dùng nhà vệ sinh được không?",
-      "words": [
-        "I",
-        "use",
-        "bathroom?",
-        "Can",
-        "the"
-      ],
-      "answer": "Can I use the bathroom?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bồn rửa bị bẩn.",
-      "words": [
-        "sink",
-        "The",
-        "dirty.",
-        "is"
-      ],
-      "answer": "The sink is dirty."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Where is ____ fridge?",
-      "options": [
-        "pot",
-        "soap",
-        "the"
-      ],
-      "answer": "the"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Where is the ____?",
-      "options": [
-        "soap",
-        "towel",
-        "sink"
-      ],
-      "answer": "soap"
-    }
-  ],
-  "review_from": [
-    13,
-    14
-  ],
-  "speaking": {
-    "scenario_vi": "Khách ở nhờ hỏi chỗ để đồ trong bếp và nhà tắm",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 15/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Hỏi và chỉ chỗ để đồ trong bếp, nhà tắm.\nTÌNH HUỐNG: Khách ở nhờ hỏi chỗ để đồ trong bếp và nhà tắm. Bạn đóng vai khách ở nhờ nhà học viên; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Where is the fridge?; Where is the soap?; Can I use the bathroom?; The sink is dirty.; stove; fridge; sink; pot\nCỤM CŨ CẦN GÀI LẠI: This is my bed.; That is a big TV.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e015-v02",
+   "en": "in",
+   "vi": "ở trong",
+   "emoji": "~prep:in",
+   "ipa": "ɪn"
+  },
+  {
+   "id": "e015-v03",
+   "en": "on",
+   "vi": "ở trên mặt",
+   "emoji": "~prep:on",
+   "ipa": "ɔːn"
+  },
+  {
+   "id": "e015-v04",
+   "en": "under",
+   "vi": "ở dưới",
+   "emoji": "~prep:under",
+   "ipa": "ˈʌndər"
+  },
+  {
+   "id": "e015-v05",
+   "en": "next to",
+   "vi": "bên cạnh",
+   "emoji": "~prep:next",
+   "ipa": "nɛkst tuː"
+  },
+  {
+   "id": "e015-v06",
+   "en": "behind",
+   "vi": "phía sau",
+   "emoji": "~prep:behind",
+   "ipa": "bɪˈhaɪnd"
+  },
+  {
+   "id": "e015-v07",
+   "en": "sofa",
+   "vi": "ghế sô-pha",
+   "emoji": "🛋️",
+   "ipa": "ˈsoʊfə"
+  },
+  {
+   "id": "e015-v08",
+   "en": "box",
+   "vi": "cái hộp",
+   "emoji": "📦",
+   "ipa": "bɑːks"
+  },
+  {
+   "id": "e015-v09",
+   "en": "desk",
+   "vi": "bàn làm việc",
+   "emoji": "🖥️",
+   "ipa": "dɛsk"
+  },
+  {
+   "id": "e015-v10",
+   "en": "remote",
+   "vi": "điều khiển ti vi",
+   "emoji": "📺",
+   "ipa": "rɪˈmoʊt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e015-p01",
+   "en": "Where is my phone?",
+   "vi": "Điện thoại của tôi đâu?",
+   "reply_en": "It's on the sofa."
+  },
+  {
+   "id": "e015-p02",
+   "en": "Where are my glasses?",
+   "vi": "Kính của tôi đâu?",
+   "reply_en": "They're next to your book."
+  },
+  {
+   "id": "e015-p03",
+   "en": "Is it under the bed?",
+   "vi": "Nó ở dưới giường à?",
+   "reply_en": "No, it isn't."
+  },
+  {
+   "id": "e015-p04",
+   "en": "Who has the remote?",
+   "vi": "Ai cầm điều khiển?",
+   "reply_en": "I think Dad has it."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Từ để hỏi và giới từ chỉ chỗ",
+  "explain_vi": "What: cái gì. Where: ở đâu. Who: ai. How: thế nào. Vị trí: in, on, under, next to, behind.",
+  "examples": [
+   "Where's the cat? It's under the chair.",
+   "The keys are in the bag."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e015-v02",
+   "say": "in",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ở trong",
+    "ở trên mặt",
+    "ở đâu"
+   ],
+   "answer": "ở trong",
+   "show": "in: ở trong"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e015-v05",
+   "say": "next to",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cái hộp",
+    "bên cạnh",
+    "ghế sô-pha"
+   ],
+   "answer": "bên cạnh",
+   "show": "next to: bên cạnh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e015-v08",
+   "say": "box",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sofa",
+    "remote",
+    "box"
+   ],
+   "answer": "box",
+   "show": "box: cái hộp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e015-v09",
+   "say": "desk",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "behind",
+    "where",
+    "desk"
+   ],
+   "answer": "desk",
+   "show": "desk: bàn làm việc"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "next to",
+     "bên cạnh"
+    ],
+    [
+     "sofa",
+     "ghế sô-pha"
+    ],
+    [
+     "remote",
+     "điều khiển ti vi"
+    ],
+    [
+     "box",
+     "cái hộp"
+    ],
+    [
+     "under",
+     "ở dưới"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phía sau",
+   "options": [
+    "on",
+    "in",
+    "behind"
+   ],
+   "answer": "behind"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ở dưới",
+   "options": [
+    "under",
+    "where",
+    "remote"
+   ],
+   "answer": "under"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ is my bag? It's on the chair.",
+   "options": [
+    "Who",
+    "How",
+    "Where"
+   ],
+   "answer": "Where",
+   "show": "Where is my bag? It's on the chair."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The phone is next ___ the TV.",
+   "options": [
+    "at",
+    "to",
+    "of"
+   ],
+   "answer": "to",
+   "show": "The phone is next to the TV."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ is that man? He's my uncle.",
+   "options": [
+    "How",
+    "Where",
+    "Who"
+   ],
+   "answer": "Who",
+   "show": "Who is that man? He's my uncle."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The shoes are ___ the bed.",
+   "options": [
+    "where",
+    "how",
+    "under"
+   ],
+   "answer": "under",
+   "show": "The shoes are under the bed."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ai cầm điều khiển?",
+   "words": [
+    "remote",
+    "has",
+    "who",
+    "the"
+   ],
+   "answer": "who has the remote",
+   "show": "Who has the remote?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Kính của tôi đâu?",
+   "words": [
+    "glasses",
+    "are",
+    "my",
+    "Where"
+   ],
+   "answer": "Where are my glasses",
+   "show": "Where are my glasses?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e015-p03",
+   "say": "Is it under the bed?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Is it under the bed?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e015-d01",
+     "who": "A",
+     "en": "Where are my glasses?",
+     "vi": "Kính của anh đâu rồi?"
+    },
+    {
+     "id": "e015-d02",
+     "who": "B",
+     "en": "Are they on the desk?",
+     "vi": "Có ở trên bàn không?"
+    },
+    {
+     "id": "e015-d03",
+     "who": "A",
+     "en": "No, they aren't.",
+     "vi": "Không có."
+    },
+    {
+     "id": "e015-d04",
+     "who": "B",
+     "en": "Look! They're under the sofa.",
+     "vi": "Nhìn kìa! Ở dưới ghế sô-pha."
+    },
+    {
+     "id": "e015-d05",
+     "who": "A",
+     "en": "And the remote?",
+     "vi": "Còn cái điều khiển?"
+    },
+    {
+     "id": "e015-d06",
+     "who": "B",
+     "en": "It's in the box next to the TV.",
+     "vi": "Trong cái hộp cạnh ti vi."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Kính ở đâu?",
+     "options": [
+      "dưới ghế sô-pha",
+      "trên bàn",
+      "trong hộp"
+     ],
+     "answer": "dưới ghế sô-pha"
+    },
+    {
+     "q": "Điều khiển ở đâu?",
+     "options": [
+      "trên ghế",
+      "trong hộp cạnh ti vi",
+      "dưới giường"
+     ],
+     "answer": "trong hộp cạnh ti vi"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r015",
+   "text": "Tom's room is not tidy. His shoes are on the bed. His books are under the chair. His phone is in his school bag. Where is his cat? It is behind the door, sleeping!",
+   "vi": "Phòng của Tom không gọn. Giày ở trên giường. Sách ở dưới ghế. Điện thoại trong cặp. Con mèo đâu? Nó ở sau cửa, đang ngủ!",
+   "questions": [
+    {
+     "q": "Sách của Tom ở đâu?",
+     "options": [
+      "trên giường",
+      "trong cặp",
+      "dưới ghế"
+     ],
+     "answer": "dưới ghế"
+    },
+    {
+     "q": "Con mèo ở đâu?",
+     "options": [
+      "trên giường",
+      "trong hộp",
+      "sau cánh cửa"
+     ],
+     "answer": "sau cánh cửa"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Điện thoại của tôi ở đâu?",
+    "answers": [
+     "Where is my phone?"
+    ]
+   },
+   {
+    "vi": "Nó ở dưới ghế.",
+    "answers": [
+     "It is under the chair."
+    ]
+   },
+   {
+    "audio_id": "e015-d03",
+    "answers": [
+     "No, they aren't."
+    ]
+   },
+   {
+    "audio_id": "e015-d06",
+    "answers": [
+     "It's in the box next to the TV."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "Where is my phone?"
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tìm đồ bị thất lạc trong nhà",
+  "role": "người nhà đang giúp tôi tìm đồ"
+ },
+ "pron": {
+  "title": "Đuôi số nhiều /s/, /z/, /ɪz/",
+  "explain": "Sau p, t, k đọc /s/: cups. Sau nguyên âm và âm rung đọc /z/: chairs. Sau s, ch, sh thêm hẳn một âm /ɪz/: glasses.",
+  "words": [
+   {
+    "id": "w03-01",
+    "en": "books",
+    "ipa": "bʊks"
+   },
+   {
+    "id": "w03-02",
+    "en": "cups",
+    "ipa": "kʌps"
+   },
+   {
+    "id": "w03-03",
+    "en": "chairs",
+    "ipa": "tʃɛrz"
+   },
+   {
+    "id": "w03-04",
+    "en": "keys",
+    "ipa": "kiːz"
+   },
+   {
+    "id": "w03-05",
+    "en": "boxes",
+    "ipa": "ˈbɑːksɪz"
+   },
+   {
+    "id": "w03-06",
+    "en": "houses",
+    "ipa": "ˈhaʊzɪz"
+   }
+  ]
+ }
 }

@@ -1,0 +1,468 @@
+{
+ "day": 353,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Về nhà kể lại",
+ "hero": "🧳",
+ "goal": "Chọn vài chuyện đáng kể và nói điều mình rút ra.",
+ "vocab": [
+  {
+   "id": "e353-v01",
+   "en": "anecdote",
+   "vi": "mẩu chuyện nhỏ",
+   "emoji": "🗣️",
+   "ipa": "ˈænɪkˌdoʊt"
+  },
+  {
+   "id": "e353-v02",
+   "en": "vivid",
+   "vi": "sống động, rõ mồn một",
+   "emoji": "🌈",
+   "ipa": "ˈvɪvɪd"
+  },
+  {
+   "id": "e353-v03",
+   "en": "a blur",
+   "vi": "một mảng nhòe nhoẹt",
+   "emoji": "🌫️",
+   "ipa": "ə blɜːr"
+  },
+  {
+   "id": "e353-v04",
+   "en": "exaggerate",
+   "vi": "nói quá lên",
+   "emoji": "🎈",
+   "ipa": "ɪɡˈzædʒəˌreɪt"
+  },
+  {
+   "id": "e353-v05",
+   "en": "keepsake",
+   "vi": "kỷ vật",
+   "emoji": "🧸",
+   "ipa": "ˈkiːpseɪk"
+  },
+  {
+   "id": "e353-v06",
+   "en": "homesick",
+   "vi": "nhớ nhà",
+   "emoji": "🏠",
+   "ipa": "ˈhoʊmsɪk"
+  },
+  {
+   "id": "e353-v07",
+   "en": "eye-opening",
+   "vi": "mở mang tầm mắt",
+   "emoji": "👁️",
+   "ipa": "aɪ ˈoʊpənɪŋ"
+  },
+  {
+   "id": "e353-v08",
+   "en": "come flooding back",
+   "vi": "bỗng ùa về",
+   "emoji": "🌊",
+   "ipa": "kʌm ˈflʌdɪŋ bæk"
+  },
+  {
+   "id": "e353-v09",
+   "en": "jot down",
+   "vi": "ghi vội",
+   "emoji": "✏️",
+   "ipa": "dʒɑːt daʊn"
+  },
+  {
+   "id": "e353-v10",
+   "en": "pass around",
+   "vi": "chuyền tay nhau xem",
+   "emoji": "🔄",
+   "ipa": "pæs əˈraʊnd"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e353-p01",
+   "en": "It all seems like a blur now.",
+   "vi": "Giờ mọi thứ cứ nhòe cả đi.",
+   "reply_en": "Start with one thing."
+  },
+  {
+   "id": "e353-p02",
+   "en": "My most vivid memory is the smell of the sea.",
+   "vi": "Tôi nhớ rõ nhất là mùi biển.",
+   "reply_en": "Tell me about it."
+  },
+  {
+   "id": "e353-p03",
+   "en": "I'm not exaggerating. It was enormous!",
+   "vi": "Tôi không nói quá đâu, nó to khủng khiếp!",
+   "reply_en": "If you say so."
+  },
+  {
+   "id": "e353-p04",
+   "en": "By the third day I was homesick.",
+   "vi": "Đến ngày thứ ba thì tôi nhớ nhà.",
+   "reply_en": "Already?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Kể lại một chuyến đi",
+  "explain_vi": "Mở bằng ấn tượng chung, chọn hai ba chuyện, tả cảm giác, kết bằng điều mình học được. Đừng kể theo từng giờ.",
+  "examples": [
+   "What stayed with me was the people.",
+   "If I went again, I'd pack less."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e353-v04",
+   "say": "exaggerate",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bỗng ùa về",
+    "nói quá lên",
+    "một mảng nhòe nhoẹt"
+   ],
+   "answer": "nói quá lên",
+   "show": "exaggerate: nói quá lên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e353-v08",
+   "say": "come flooding back",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhớ nhà",
+    "một mảng nhòe nhoẹt",
+    "bỗng ùa về"
+   ],
+   "answer": "bỗng ùa về",
+   "show": "come flooding back: bỗng ùa về"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e353-v10",
+   "say": "pass around",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "jot down",
+    "anecdote",
+    "pass around"
+   ],
+   "answer": "pass around",
+   "show": "pass around: chuyền tay nhau xem"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e353-v09",
+   "say": "jot down",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "jot down",
+    "pass around",
+    "come flooding back"
+   ],
+   "answer": "jot down",
+   "show": "jot down: ghi vội"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "a blur",
+     "một mảng nhòe nhoẹt"
+    ],
+    [
+     "vivid",
+     "sống động, rõ mồn một"
+    ],
+    [
+     "keepsake",
+     "kỷ vật"
+    ],
+    [
+     "anecdote",
+     "mẩu chuyện nhỏ"
+    ],
+    [
+     "exaggerate",
+     "nói quá lên"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mở mang tầm mắt",
+   "options": [
+    "keepsake",
+    "eye-opening",
+    "anecdote"
+   ],
+   "answer": "eye-opening"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mẩu chuyện nhỏ",
+   "options": [
+    "vivid",
+    "come flooding back",
+    "anecdote"
+   ],
+   "answer": "anecdote"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The thing that ___ with me was their kindness.",
+   "options": [
+    "stayed",
+    "stay",
+    "staying"
+   ],
+   "answer": "stayed",
+   "show": "The thing that stayed with me was their kindness."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If I went again, I ___ pack less.",
+   "options": [
+    "would",
+    "will",
+    "had"
+   ],
+   "answer": "would",
+   "show": "If I went again, I would pack less."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This photo reminds me ___ home.",
+   "options": [
+    "to",
+    "for",
+    "of"
+   ],
+   "answer": "of",
+   "show": "This photo reminds me of home."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm looking back ___ the photos now.",
+   "options": [
+    "with",
+    "of",
+    "at"
+   ],
+   "answer": "at",
+   "show": "I'm looking back at the photos now."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi không nói quá đâu, nó to khủng khiếp!",
+   "words": [
+    "enormous",
+    "I'm",
+    "It",
+    "exaggerating.",
+    "was",
+    "not"
+   ],
+   "answer": "I'm not exaggerating. It was enormous",
+   "show": "I'm not exaggerating. It was enormous!"
+  },
+  {
+   "type": "arrange",
+   "vi": "Giờ mọi thứ cứ nhòe cả đi.",
+   "words": [
+    "like",
+    "all",
+    "a",
+    "it",
+    "blur",
+    "now",
+    "seems"
+   ],
+   "answer": "it all seems like a blur now",
+   "show": "It all seems like a blur now.",
+   "also": [
+    "now it all seems like a blur"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e353-p03",
+   "say": "I'm not exaggerating. It was enormous!",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'm not exaggerating. It was enormous!"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e353-d01",
+     "who": "A",
+     "en": "You're back! Tell me everything.",
+     "vi": ""
+    },
+    {
+     "id": "e353-d02",
+     "who": "B",
+     "en": "It's mostly a blur of doors that opened by themselves.",
+     "vi": ""
+    },
+    {
+     "id": "e353-d03",
+     "who": "A",
+     "en": "What was the best moment?",
+     "vi": ""
+    },
+    {
+     "id": "e353-d04",
+     "who": "B",
+     "en": "An old woman singing a song from a children's program, badly.",
+     "vi": ""
+    },
+    {
+     "id": "e353-d05",
+     "who": "A",
+     "en": "You flew nine thousand kilometers for that?",
+     "vi": ""
+    },
+    {
+     "id": "e353-d06",
+     "who": "B",
+     "en": "And the worst was lunch for four.",
+     "vi": ""
+    },
+    {
+     "id": "e353-d07",
+     "who": "A",
+     "en": "What did you bring me?",
+     "vi": ""
+    },
+    {
+     "id": "e353-d08",
+     "who": "B",
+     "en": "A story about a violinist and a very nice paper bag.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What was the best moment?",
+     "options": [
+      "A big lunch",
+      "Seeing the sea",
+      "An old woman singing badly"
+     ],
+     "answer": "An old woman singing badly"
+    },
+    {
+     "q": "What did the traveler bring the friend?",
+     "options": [
+      "A story and a paper bag",
+      "A violin",
+      "Nothing at all"
+     ],
+     "answer": "A story and a paper bag"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r353",
+   "text": "I had been home for two hours when I noticed that I was improving my own journey. In the version for my mother, I understood the man at passport control the first time. In the version for the neighbors, the ankle was hurt doing something braver than walking down museum steps. By the weekend the line for lunch had grown all the way around the block. My daughter, who had received a message from me on the day, pointed this out. She has it saved. I explained that a story is not a police report, and that the purpose of the line is to show how hungry and brave I was. She considered this. Then she asked whether, in that case, I had really talked to an old woman in English. That one, I said, was exactly true. If anything, I had made it shorter.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the writer do when retelling the trip?",
+     "options": [
+      "Forgot everything",
+      "Told only the bad news",
+      "Made parts of it more exciting"
+     ],
+     "answer": "Made parts of it more exciting"
+    },
+    {
+     "q": "Which part was completely true?",
+     "options": [
+      "The talk with the old woman",
+      "The brave way the ankle was hurt",
+      "The very long line"
+     ],
+     "answer": "The talk with the old woman"
+    },
+    {
+     "q": "What did the daughter still have?",
+     "options": [
+      "A photo of the ankle",
+      "A message from that day",
+      "The paper bag"
+     ],
+     "answer": "A message from that day"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi nhớ rõ nhất là mùi biển.",
+    "answers": [
+     "My most vivid memory is the smell of the sea.",
+     "The most vivid memory is the smell of the sea.",
+     "What I remember most is the smell of the sea."
+    ]
+   },
+   {
+    "vi": "Nếu đi lần nữa, tôi sẽ mang ít đồ hơn.",
+    "answers": [
+     "If I went again, I would take less.",
+     "If I went again, I would pack less.",
+     "If I went again, I would bring fewer things.",
+     "If I went again, I would take fewer things."
+    ]
+   },
+   {
+    "audio_id": "e353-d05",
+    "answers": [
+     "You flew nine thousand kilometers for that?"
+    ]
+   },
+   {
+    "audio_id": "e353-d06",
+    "answers": [
+     "And the worst was lunch for four."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết thư kể lại chuyến đi cho người ở nhà.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể lại chuyến đi cho người ở nhà",
+  "role": "một người thân hóng chuyện"
+ },
+ "pron": {
+  "title": "Tự ghi âm để chữa lỗi",
+  "explain": "Đọc một đoạn, ghi âm, nghe lại rồi so với giọng mẫu. Mỗi lần chỉ sửa một điều, ví dụ âm cuối. Tai mình sẽ thính dần lên.",
+  "words": [
+   {
+    "id": "w59-01",
+    "en": "I booked a room online",
+    "ipa": "aɪ bʊkt ə ruːm ˈɑːnlaɪn"
+   },
+   {
+    "id": "w59-02",
+    "en": "could you tell me where it is",
+    "ipa": "kʊd juː tɛl miː wɛr ɪt ɪz"
+   },
+   {
+    "id": "w59-03",
+    "en": "I'd like to change my seat",
+    "ipa": "aɪd laɪk tuː tʃeɪndʒ maɪ siːt"
+   }
+  ]
+ }
+}

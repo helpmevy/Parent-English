@@ -1,289 +1,589 @@
 {
-  "day": 108,
-  "month": 4,
-  "type": "review",
-  "level": "A2+",
-  "title": "Ôn tập ngày 103-107",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d103-v01",
-      "en": "plan",
-      "vi": "kế hoạch",
-      "emoji": "📌"
-    },
-    {
-      "id": "d103-v02",
-      "en": "going to",
-      "vi": "sẽ (đã định)",
-      "emoji": "🎯"
-    },
-    {
-      "id": "d104-v01",
-      "en": "will",
-      "vi": "sẽ",
-      "emoji": "🔮"
-    },
-    {
-      "id": "d104-v02",
-      "en": "probably",
-      "vi": "có lẽ",
-      "emoji": "🤔"
-    },
-    {
-      "id": "d105-v01",
-      "en": "invite",
-      "vi": "mời",
-      "emoji": "💌"
-    },
-    {
-      "id": "d105-v02",
-      "en": "join",
-      "vi": "tham gia",
-      "emoji": "🙌"
-    },
-    {
-      "id": "d106-v01",
-      "en": "accept",
-      "vi": "nhận lời",
-      "emoji": "✅"
-    },
-    {
-      "id": "d106-v02",
-      "en": "refuse",
-      "vi": "từ chối",
-      "emoji": "❌"
-    },
-    {
-      "id": "d107-v02",
-      "en": "decide",
-      "vi": "quyết định",
-      "emoji": "✅"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d103-p01",
-      "en": "I'm going to visit my parents next week.",
-      "vi": "Tuần sau tôi định thăm bố mẹ.",
-      "reply_en": "That's nice."
-    },
-    {
-      "id": "d104-p01",
-      "en": "I'll help you with that.",
-      "vi": "Tôi sẽ giúp bạn việc đó.",
-      "reply_en": "Thank you."
-    },
-    {
-      "id": "d105-p01",
-      "en": "Would you like to have dinner with me?",
-      "vi": "Bạn muốn ăn tối cùng tôi không?",
-      "reply_en": "I'd love to."
-    },
-    {
-      "id": "d106-p01",
-      "en": "I'd love to, but I'm busy.",
-      "vi": "Tôi rất muốn nhưng tôi bận.",
-      "reply_en": "Maybe another time."
-    },
-    {
-      "id": "d107-p01",
-      "en": "What shall we do this weekend?",
-      "vi": "Cuối tuần này chúng ta làm gì?",
-      "reply_en": "Let's go to the beach."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 108,
+ "month": 4,
+ "type": "review",
+ "level": "A2",
+ "title": "Ôn tuần 3: Quy định và lời khuyên",
+ "hero": "🎁",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 12 từ có hình: từ nhỏ hay gặp.",
+ "vocab": [
+  {
+   "id": "e108-v01",
+   "en": "something",
+   "vi": "một cái gì đó",
+   "emoji": "🎁",
+   "ipa": "ˈsʌmθɪŋ"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d105-v01",
-      "options": [
-        "probably",
-        "plan",
-        "invite"
-      ],
-      "answer": "invite"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d104-v01",
-      "options": [
-        "accept",
-        "will",
-        "going to"
-      ],
-      "answer": "will"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d104-v02",
-      "options": [
-        "plan",
-        "will",
-        "probably"
-      ],
-      "answer": "probably"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d106-v02",
-      "options": [
-        "plan",
-        "accept",
-        "refuse"
-      ],
-      "answer": "refuse"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "accept",
-          "nhận lời"
-        ],
-        [
-          "plan",
-          "lên kế hoạch"
-        ],
-        [
-          "join",
-          "tham gia"
-        ],
-        [
-          "refuse",
-          "từ chối"
-        ],
-        [
-          "invite",
-          "mời"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "mời",
-      "options": [
-        "will",
-        "invite",
-        "accept"
-      ],
-      "answer": "invite"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "quyết định",
-      "options": [
-        "plan",
-        "probably",
-        "decide"
-      ],
-      "answer": "decide"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tuần sau tôi định thăm bố mẹ.",
-      "words": [
-        "going",
-        "parents",
-        "my",
-        "visit",
-        "week.",
-        "next",
-        "to",
-        "I'm"
-      ],
-      "answer": "I'm going to visit my parents next week."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi sẽ giúp bạn việc đó.",
-      "words": [
-        "you",
-        "with",
-        "that.",
-        "I'll",
-        "help"
-      ],
-      "answer": "I'll help you with that."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn muốn ăn tối cùng tôi không?",
-      "words": [
-        "have",
-        "me?",
-        "with",
-        "dinner",
-        "to",
-        "Would",
-        "like",
-        "you"
-      ],
-      "answer": "Would you like to have dinner with me?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi rất muốn nhưng tôi bận.",
-      "words": [
-        "but",
-        "love",
-        "I'd",
-        "to,",
-        "I'm",
-        "busy."
-      ],
-      "answer": "I'd love to, but I'm busy."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cuối tuần này chúng ta làm gì?",
-      "words": [
-        "shall",
-        "this",
-        "weekend?",
-        "do",
-        "we",
-        "What"
-      ],
-      "answer": "What shall we do this weekend?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'm going to ____ my parents next week.",
-      "options": [
-        "visit",
-        "accept",
-        "probably"
-      ],
-      "answer": "visit"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'll ____ you with that.",
-      "options": [
-        "probably",
-        "help",
-        "plan"
-      ],
-      "answer": "help"
-    }
-  ],
-  "review_from": [
-    103,
-    104,
-    105,
-    106,
-    107
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Kế hoạch (going to); Quyết định, dự đoán (will); Mời và hẹn gặp; Nhận lời, từ chối lịch sự; Lên kế hoạch cuối tuần, kỳ nghỉ",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 108/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Kế hoạch (going to); Quyết định, dự đoán (will); Mời và hẹn gặp; Nhận lời, từ chối lịch sự; Lên kế hoạch cuối tuần, kỳ nghỉ. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'm going to visit my parents next week.; I'll help you with that.; Would you like to have dinner with me?; I'd love to, but I'm busy.; What shall we do this weekend?\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Kế hoạch (going to), Quyết định, dự đoán (will), Mời và hẹn gặp, Nhận lời, từ chối lịch sự, Lên kế hoạch cuối tuần, kỳ nghỉ\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e108-v02",
+   "en": "nothing",
+   "vi": "không có gì",
+   "emoji": "~num:0",
+   "ipa": "ˈnʌθɪŋ"
+  },
+  {
+   "id": "e108-v03",
+   "en": "someone",
+   "vi": "một ai đó",
+   "emoji": "👤",
+   "ipa": "ˈsʌmwʌn"
+  },
+  {
+   "id": "e108-v04",
+   "en": "nobody",
+   "vi": "không một ai",
+   "emoji": "🚷",
+   "ipa": "ˈnoʊbɑːdi"
+  },
+  {
+   "id": "e108-v05",
+   "en": "alone",
+   "vi": "một mình",
+   "emoji": "🧍",
+   "ipa": "əˈloʊn"
+  },
+  {
+   "id": "e108-v06",
+   "en": "only",
+   "vi": "chỉ, duy nhất",
+   "emoji": "☝️",
+   "ipa": "ˈoʊnli"
+  },
+  {
+   "id": "e108-v07",
+   "en": "another",
+   "vi": "thêm một cái nữa",
+   "emoji": "~num:+1",
+   "ipa": "əˈnʌðər"
+  },
+  {
+   "id": "e108-v08",
+   "en": "each",
+   "vi": "mỗi một",
+   "emoji": "~num:1·1·1",
+   "ipa": "iːtʃ"
+  },
+  {
+   "id": "e108-v09",
+   "en": "almost",
+   "vi": "gần như, suýt",
+   "emoji": "~num:99%",
+   "ipa": "ˈɔːlmoʊst"
+  },
+  {
+   "id": "e108-v10",
+   "en": "really",
+   "vi": "thật sự, rất",
+   "emoji": "❗",
+   "ipa": "ˈriəli"
+  },
+  {
+   "id": "e108-v11",
+   "en": "more",
+   "vi": "nhiều hơn",
+   "emoji": "➕",
+   "ipa": "mɔːr"
+  },
+  {
+   "id": "e108-v12",
+   "en": "less",
+   "vi": "ít hơn",
+   "emoji": "➖",
+   "ipa": "lɛs"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e107-p04",
+   "en": "Take a jacket, just in case.",
+   "vi": "Mang áo khoác phòng khi cần.",
+   "reply_en": "Good idea."
+  },
+  {
+   "id": "e107-p03",
+   "en": "It depends on the weather.",
+   "vi": "Còn tùy thời tiết.",
+   "reply_en": "The forecast says it's fine."
+  },
+  {
+   "id": "e105-p01",
+   "en": "What's the purpose of your visit?",
+   "vi": "Mục đích chuyến đi của bạn là gì?",
+   "reply_en": "I'm here to visit my daughter."
+  },
+  {
+   "id": "e107-p02",
+   "en": "I'm not sure. I may stay home.",
+   "vi": "Tôi chưa chắc. Có thể tôi ở nhà.",
+   "reply_en": "Tell me later, then."
+  },
+  {
+   "id": "e106-p04",
+   "en": "Is it safe if I'm careful?",
+   "vi": "Nếu cẩn thận thì có an toàn không?",
+   "reply_en": "Yes. Just watch your bag."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "have to, has to, had to • must, mustn't, don't have to • to chỉ mục đích • Các cách khuyên • may, might + nguyên mẫu",
+  "examples": [
+   "She has to go.",
+   "You mustn't smoke here.",
+   "I'm here to study.",
+   "It's a good idea to take insurance.",
+   "He might be late."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e108-v10",
+   "say": "really",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "❗",
+    "~num:1·1·1",
+    "~num:+1",
+    "☝️"
+   ],
+   "answer": "❗",
+   "show": "really: thật sự, rất"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e108-v12",
+   "say": "less",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~num:99%",
+    "🚷",
+    "➖",
+    "➕"
+   ],
+   "answer": "➖",
+   "show": "less: ít hơn"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e108-v03",
+   "say": "someone",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🎁",
+    "🧍",
+    "~num:99%",
+    "👤"
+   ],
+   "answer": "👤",
+   "show": "someone: một ai đó"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "không có gì",
+   "options": [
+    "nothing",
+    "almost",
+    "really"
+   ],
+   "answer": "nothing"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "less",
+     "ít hơn"
+    ],
+    [
+     "really",
+     "thật sự, rất"
+    ],
+    [
+     "only",
+     "chỉ, duy nhất"
+    ],
+    [
+     "nothing",
+     "không có gì"
+    ],
+    [
+     "almost",
+     "gần như, suýt"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e107-v08",
+   "say": "depend on",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chăm sóc",
+    "tùy vào",
+    "cấm vào"
+   ],
+   "answer": "tùy vào",
+   "show": "depend on: tùy vào"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e104-v01",
+   "say": "must",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tùy vào",
+    "bắt buộc phải",
+    "họ hàng"
+   ],
+   "answer": "bắt buộc phải",
+   "show": "must: bắt buộc phải"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e105-v04",
+   "say": "tourism",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "tourism",
+    "tip",
+    "cancel the trip"
+   ],
+   "answer": "tourism",
+   "show": "tourism: du lịch"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "must",
+     "bắt buộc phải"
+    ],
+    [
+     "depend on",
+     "tùy vào"
+    ],
+    [
+     "forecast",
+     "dự báo"
+    ],
+    [
+     "advice",
+     "lời khuyên"
+    ],
+    [
+     "fine",
+     "tiền phạt"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hủy chuyến đi",
+   "options": [
+    "relative",
+    "cancel the trip",
+    "tip"
+   ],
+   "answer": "cancel the trip"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lời khuyên",
+   "options": [
+    "advice",
+    "forecast",
+    "fine"
+   ],
+   "answer": "advice"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's a good idea ___ sunscreen.",
+   "options": [
+    "wear",
+    "to wear",
+    "wears"
+   ],
+   "answer": "to wear",
+   "show": "It's a good idea to wear sunscreen."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Take an umbrella. It ___ rain.",
+   "options": [
+    "is",
+    "might to",
+    "might"
+   ],
+   "answer": "might",
+   "show": "Take an umbrella. It might rain."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Don't forget ___ your passport.",
+   "options": [
+    "to bring",
+    "bring",
+    "bringing"
+   ],
+   "answer": "to bring",
+   "show": "Don't forget to bring your passport."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We'll stay ___ three weeks.",
+   "options": [
+    "during",
+    "for",
+    "since"
+   ],
+   "answer": "for",
+   "show": "We'll stay for three weeks."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ you have to pay for parking?",
+   "options": [
+    "Have",
+    "Do",
+    "Are"
+   ],
+   "answer": "Do",
+   "show": "Do you have to pay for parking?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Nếu cẩn thận thì có an toàn không?",
+   "words": [
+    "it",
+    "safe",
+    "is",
+    "careful",
+    "I'm",
+    "if"
+   ],
+   "answer": "is it safe if I'm careful",
+   "show": "Is it safe if I'm careful?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Còn tùy thời tiết.",
+   "words": [
+    "weather",
+    "on",
+    "the",
+    "it",
+    "depends"
+   ],
+   "answer": "it depends on the weather",
+   "show": "It depends on the weather."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mục đích chuyến đi của bạn là gì?",
+   "words": [
+    "the",
+    "purpose",
+    "of",
+    "visit",
+    "your",
+    "what's"
+   ],
+   "answer": "what's the purpose of your visit",
+   "show": "What's the purpose of your visit?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e106-p04",
+   "say": "Is it safe if I'm careful?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Is it safe if I'm careful?"
+  }
+ ],
+ "review_from": [
+  103,
+  104,
+  105,
+  106,
+  107
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e106-d01",
+     "who": "A",
+     "en": "I'm going to Vietnam in July. What should I pack?",
+     "vi": "Tháng 7 tôi sang Việt Nam. Nên mang gì?"
+    },
+    {
+     "id": "e106-d02",
+     "who": "B",
+     "en": "It's hot and rainy. You should bring a raincoat.",
+     "vi": "Trời nóng và mưa. Bạn nên mang áo mưa."
+    },
+    {
+     "id": "e106-d03",
+     "who": "A",
+     "en": "Should I change money at the airport?",
+     "vi": "Có nên đổi tiền ở sân bay không?"
+    },
+    {
+     "id": "e106-d04",
+     "who": "B",
+     "en": "Change a little. Banks in town are often better.",
+     "vi": "Đổi ít thôi. Ngân hàng trong phố thường tốt hơn."
+    },
+    {
+     "id": "e106-d05",
+     "who": "A",
+     "en": "Is it okay to eat street food?",
+     "vi": "Ăn đồ đường phố được chứ?"
+    },
+    {
+     "id": "e106-d06",
+     "who": "B",
+     "en": "Sure! Go where many locals are eating.",
+     "vi": "Được! Cứ vào chỗ nhiều người bản địa ăn."
+    }
+   ],
+   "questions": [
+    {
+     "q": "When is the trip?",
+     "options": [
+      "In July",
+      "In May",
+      "In January"
+     ],
+     "answer": "In July"
+    },
+    {
+     "q": "Where should the visitor eat?",
+     "options": [
+      "Only in hotels",
+      "At the airport",
+      "Where many locals eat"
+     ],
+     "answer": "Where many locals eat"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r108",
+   "text": "At the entrance of the old city, a big sign says: \"No motorbikes from 8 a.m. to 9 p.m.\" My friend Jenny, a visitor from Canada, didn't see it. A police officer stopped us. \"You mustn't ride here,\" he said. Jenny was worried. \"Do I have to pay a fine?\" The officer looked at her for a long time. \"Where are you from? How long are you staying?\" I explained that she was here to visit me. \"All right,\" he said. \"This time you don't have to pay. But you have to walk.\" So we walked. It might rain, I thought. Ten minutes later, it did. We ran into a small café and had the best coffee of the week.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What does the sign forbid?",
+     "options": [
+      "Riding motorbikes in the daytime",
+      "Walking at night",
+      "Taking photos"
+     ],
+     "answer": "Riding motorbikes in the daytime"
+    },
+    {
+     "q": "Did Jenny have to pay a fine?",
+     "options": [
+      "No, not this time",
+      "Yes, a big one",
+      "Yes, a small one"
+     ],
+     "answer": "No, not this time"
+    },
+    {
+     "q": "Where did they go when it rained?",
+     "options": [
+      "Into a café",
+      "Back home",
+      "To the police station"
+     ],
+     "answer": "Into a café"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi phải đi làm sớm.",
+    "answers": [
+     "I have to go to work early."
+    ]
+   },
+   {
+    "vi": "Tôi sẽ ở lại một tuần.",
+    "answers": [
+     "I will stay for one week.",
+     "I am going to stay for one week.",
+     "I will stay for a week."
+    ]
+   },
+   {
+    "vi": "Bạn phải đội mũ bảo hiểm.",
+    "answers": [
+     "You must wear a helmet."
+    ]
+   },
+   {
+    "vi": "Bạn không được đỗ xe ở đây.",
+    "answers": [
+     "You must not park here.",
+     "You cannot park here."
+    ]
+   },
+   {
+    "audio_id": "e106-d04",
+    "answers": [
+     "Change a little. Banks in town are often better."
+    ]
+   },
+   {
+    "audio_id": "e106-d03",
+    "answers": [
+     "Should I change money at the airport?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Phải và không cần: have to, Bắt buộc và cấm: must, mustn't, Nhập cảnh và hải quan, Lời khuyên cho chuyến đi, Có thể xảy ra: may, might",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Từ nhỏ hay gặp",
+ "pron": {
+  "title": "Âm /r/ kiểu Mỹ",
+  "explain": "right, around, car: lưỡi cong lên nhưng không chạm, môi hơi tròn. Không rung lưỡi như r tiếng Việt miền Nam.",
+  "words": [
+   {
+    "id": "w18-01",
+    "en": "right",
+    "ipa": "raɪt"
+   },
+   {
+    "id": "w18-02",
+    "en": "around",
+    "ipa": "əˈraʊnd"
+   },
+   {
+    "id": "w18-03",
+    "en": "car",
+    "ipa": "kɑːr"
+   },
+   {
+    "id": "w18-04",
+    "en": "very",
+    "ipa": "ˈvɛri"
+   },
+   {
+    "id": "w18-05",
+    "en": "three",
+    "ipa": "θriː"
+   },
+   {
+    "id": "w18-06",
+    "en": "morning",
+    "ipa": "ˈmɔːrnɪŋ"
+   }
+  ]
+ }
 }

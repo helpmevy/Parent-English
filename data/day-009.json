@@ -1,263 +1,447 @@
 {
-  "day": 9,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Nghề nghiệp",
-  "hero": "👩‍⚕️",
-  "goal": "Cuối ngày bạn có thể: Nói và hỏi nghề nghiệp, nơi làm việc.",
-  "vocab": [
-    {
-      "id": "d009-v01",
-      "en": "teacher",
-      "vi": "giáo viên",
-      "pron_vi": "ti-chơ",
-      "emoji": "👩‍🏫"
-    },
-    {
-      "id": "d009-v02",
-      "en": "doctor",
-      "vi": "bác sĩ",
-      "pron_vi": "đóc-tơ",
-      "emoji": "👨‍⚕️"
-    },
-    {
-      "id": "d009-v03",
-      "en": "nurse",
-      "vi": "y tá",
-      "pron_vi": "nớt-xờ",
-      "emoji": "👩‍⚕️"
-    },
-    {
-      "id": "d009-v04",
-      "en": "driver",
-      "vi": "tài xế",
-      "pron_vi": "drai-vơ",
-      "emoji": "🚗"
-    },
-    {
-      "id": "d009-v05",
-      "en": "engineer",
-      "vi": "kỹ sư",
-      "pron_vi": "en-gi-ni-ơ",
-      "emoji": "👷"
-    },
-    {
-      "id": "d009-v06",
-      "en": "shop owner",
-      "vi": "chủ cửa hàng",
-      "pron_vi": "xóp ô-nơ",
-      "emoji": "🏪"
-    },
-    {
-      "id": "d009-v07",
-      "en": "student",
-      "vi": "học sinh, sinh viên",
-      "pron_vi": "xtiu-đần",
-      "emoji": "🎓"
-    },
-    {
-      "id": "d009-v08",
-      "en": "housewife",
-      "vi": "nội trợ",
-      "pron_vi": "hao-xờ-goai-ph",
-      "emoji": "🏡"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d009-p01",
-      "en": "What do you do?",
-      "vi": "Bạn làm nghề gì?",
-      "reply_en": "I'm a driver."
-    },
-    {
-      "id": "d009-p02",
-      "en": "I'm a teacher.",
-      "vi": "Tôi là giáo viên.",
-      "reply_en": "That's great!"
-    },
-    {
-      "id": "d009-p03",
-      "en": "I work at a company.",
-      "vi": "Tôi làm ở một công ty.",
-      "reply_en": "What kind of company?"
-    },
-    {
-      "id": "d009-p04",
-      "en": "My husband works in a hospital.",
-      "vi": "Chồng tôi làm ở bệnh viện.",
-      "reply_en": "Is he a doctor?"
-    }
-  ],
-  "grammar_tip": {
-    "title": "a / an",
-    "explain_vi": "Dùng a trước từ bắt đầu bằng phụ âm (a teacher), dùng an trước từ bắt đầu bằng nguyên âm (an engineer, an hour).",
-    "examples": [
-      "a doctor",
-      "an engineer"
-    ]
+ "day": 9,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Nghề nghiệp và a, an",
+ "hero": "👩‍⚕️",
+ "goal": "Hỏi và nói nghề nghiệp.",
+ "vocab": [
+  {
+   "id": "e009-v01",
+   "en": "teacher",
+   "vi": "giáo viên",
+   "emoji": "👩‍🏫",
+   "ipa": "ˈtiːtʃər"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d009-v07",
-      "options": [
-        "engineer",
-        "student",
-        "nurse"
-      ],
-      "answer": "student"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d009-v08",
-      "options": [
-        "housewife",
-        "driver",
-        "doctor"
-      ],
-      "answer": "housewife"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d009-v01",
-      "options": [
-        "engineer",
-        "teacher",
-        "shop owner"
-      ],
-      "answer": "teacher"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d009-v02",
-      "options": [
-        "doctor",
-        "nurse",
-        "housewife"
-      ],
-      "answer": "doctor"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "nurse",
-          "y tá"
-        ],
-        [
-          "engineer",
-          "kỹ sư"
-        ],
-        [
-          "student",
-          "học sinh, sinh viên"
-        ],
-        [
-          "shop owner",
-          "chủ cửa hàng"
-        ],
-        [
-          "housewife",
-          "nội trợ"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "kỹ sư",
-      "options": [
-        "shop owner",
-        "driver",
-        "engineer"
-      ],
-      "answer": "engineer"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chủ cửa hàng",
-      "options": [
-        "shop owner",
-        "housewife",
-        "doctor"
-      ],
-      "answer": "shop owner"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn làm nghề gì?",
-      "words": [
-        "you",
-        "do",
-        "What",
-        "do?"
-      ],
-      "answer": "What do you do?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi là giáo viên.",
-      "words": [
-        "a",
-        "I'm",
-        "teacher."
-      ],
-      "answer": "I'm a teacher."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi làm ở một công ty.",
-      "words": [
-        "a",
-        "work",
-        "at",
-        "I",
-        "company."
-      ],
-      "answer": "I work at a company."
-    },
-    {
-      "type": "arrange",
-      "vi": "Chồng tôi làm ở bệnh viện.",
-      "words": [
-        "in",
-        "husband",
-        "works",
-        "hospital.",
-        "a",
-        "My"
-      ],
-      "answer": "My husband works in a hospital."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What do ____ do?",
-      "options": [
-        "driver",
-        "you",
-        "teacher"
-      ],
-      "answer": "you"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'm a ____.",
-      "options": [
-        "teacher",
-        "engineer",
-        "student"
-      ],
-      "answer": "teacher"
-    }
-  ],
-  "review_from": [
-    7,
-    8
-  ],
-  "speaking": {
-    "scenario_vi": "Tiệc làm quen: hỏi đáp nghề nghiệp của mình và người nhà",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 9/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Nói và hỏi nghề nghiệp, nơi làm việc.\nTÌNH HUỐNG: Tiệc làm quen: hỏi đáp nghề nghiệp của mình và người nhà. Bạn đóng vai người bạn mới quen trong buổi tiệc; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What do you do?; I'm a teacher.; I work at a company.; My husband works in a hospital.; teacher; doctor; nurse; driver\nCỤM CŨ CẦN GÀI LẠI: He is my brother.; She is my sister.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e009-v02",
+   "en": "doctor",
+   "vi": "bác sĩ",
+   "emoji": "👨‍⚕️",
+   "ipa": "ˈdɑːktər"
+  },
+  {
+   "id": "e009-v03",
+   "en": "nurse",
+   "vi": "y tá",
+   "emoji": "👩‍⚕️",
+   "ipa": "nɜːrs"
+  },
+  {
+   "id": "e009-v04",
+   "en": "farmer",
+   "vi": "nông dân",
+   "emoji": "👨‍🌾",
+   "ipa": "ˈfɑːrmər"
+  },
+  {
+   "id": "e009-v05",
+   "en": "driver",
+   "vi": "tài xế",
+   "emoji": "🚗",
+   "ipa": "ˈdraɪvər"
+  },
+  {
+   "id": "e009-v06",
+   "en": "cook",
+   "vi": "đầu bếp",
+   "emoji": "👨‍🍳",
+   "ipa": "kʊk"
+  },
+  {
+   "id": "e009-v07",
+   "en": "engineer",
+   "vi": "kỹ sư",
+   "emoji": "👷",
+   "ipa": "ˌɛndʒɪˈnɪr"
+  },
+  {
+   "id": "e009-v08",
+   "en": "office worker",
+   "vi": "nhân viên văn phòng",
+   "emoji": "👨‍💼",
+   "ipa": "ˈɑːfɪs ˈwɜːrkər"
+  },
+  {
+   "id": "e009-v09",
+   "en": "shop owner",
+   "vi": "chủ cửa hàng",
+   "emoji": "🏪",
+   "ipa": "ʃɑːp ˈoʊnər"
+  },
+  {
+   "id": "e009-v10",
+   "en": "retired",
+   "vi": "đã nghỉ hưu",
+   "emoji": "🧓",
+   "ipa": "rɪˈtaɪərd"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e009-p01",
+   "en": "What do you do?",
+   "vi": "Bạn làm nghề gì?",
+   "reply_en": "I'm a teacher."
+  },
+  {
+   "id": "e009-p02",
+   "en": "Are you a doctor?",
+   "vi": "Bạn là bác sĩ à?",
+   "reply_en": "No, I'm a nurse."
+  },
+  {
+   "id": "e009-p03",
+   "en": "He is an engineer.",
+   "vi": "Anh ấy là kỹ sư.",
+   "reply_en": "That's a good job."
+  },
+  {
+   "id": "e009-p04",
+   "en": "Where do you work?",
+   "vi": "Bạn làm việc ở đâu?",
+   "reply_en": "I work in a hospital."
+  }
+ ],
+ "grammar_tip": {
+  "title": "a và an",
+  "explain_vi": "Dùng a trước phụ âm, an trước nguyên âm a, e, i, o, u. Nghề số ít luôn có a hoặc an. Retired là tính từ nên không có a.",
+  "examples": [
+   "a teacher",
+   "an engineer",
+   "I'm retired."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e009-v03",
+   "say": "nurse",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đầu bếp",
+    "bác sĩ",
+    "y tá"
+   ],
+   "answer": "y tá",
+   "show": "nurse: y tá"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e009-v01",
+   "say": "teacher",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giáo viên",
+    "tài xế",
+    "y tá"
+   ],
+   "answer": "giáo viên",
+   "show": "teacher: giáo viên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e009-v08",
+   "say": "office worker",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "doctor",
+    "office worker",
+    "farmer"
+   ],
+   "answer": "office worker",
+   "show": "office worker: nhân viên văn phòng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e009-v09",
+   "say": "shop owner",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "teacher",
+    "doctor",
+    "shop owner"
+   ],
+   "answer": "shop owner",
+   "show": "shop owner: chủ cửa hàng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "retired",
+     "đã nghỉ hưu"
+    ],
+    [
+     "cook",
+     "đầu bếp"
+    ],
+    [
+     "nurse",
+     "y tá"
+    ],
+    [
+     "doctor",
+     "bác sĩ"
+    ],
+    [
+     "shop owner",
+     "chủ cửa hàng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đầu bếp",
+   "options": [
+    "cook",
+    "retired",
+    "shop owner"
+   ],
+   "answer": "cook"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tài xế",
+   "options": [
+    "driver",
+    "farmer",
+    "cook"
+   ],
+   "answer": "driver"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What ___ you do?",
+   "options": [
+    "do",
+    "are",
+    "is"
+   ],
+   "answer": "do",
+   "show": "What do you do?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She is ___ nurse.",
+   "options": [
+    "is",
+    "a",
+    "an"
+   ],
+   "answer": "a",
+   "show": "She is a nurse."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm ___ engineer.",
+   "options": [
+    "a",
+    "an",
+    "the"
+   ],
+   "answer": "an",
+   "show": "I'm an engineer."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He is ___ office worker.",
+   "options": [
+    "are",
+    "a",
+    "an"
+   ],
+   "answer": "an",
+   "show": "He is an office worker."
+  },
+  {
+   "type": "arrange",
+   "vi": "Anh ấy là kỹ sư.",
+   "words": [
+    "is",
+    "an",
+    "engineer",
+    "he"
+   ],
+   "answer": "he is an engineer",
+   "show": "He is an engineer."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn làm việc ở đâu?",
+   "words": [
+    "Where",
+    "you",
+    "do",
+    "work"
+   ],
+   "answer": "Where do you work",
+   "show": "Where do you work?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e009-p01",
+   "say": "What do you do?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "What do you do?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e009-d01",
+     "who": "A",
+     "en": "What do you do, Minh?",
+     "vi": "Anh Minh làm nghề gì vậy?"
+    },
+    {
+     "id": "e009-d02",
+     "who": "B",
+     "en": "I'm an engineer. And you?",
+     "vi": "Tôi là kỹ sư. Còn chị?"
+    },
+    {
+     "id": "e009-d03",
+     "who": "A",
+     "en": "I'm a nurse. I work in a hospital.",
+     "vi": "Tôi là y tá. Tôi làm ở bệnh viện."
+    },
+    {
+     "id": "e009-d04",
+     "who": "B",
+     "en": "Is your husband a nurse, too?",
+     "vi": "Chồng chị cũng là y tá à?"
+    },
+    {
+     "id": "e009-d05",
+     "who": "A",
+     "en": "No, he isn't. He's a driver.",
+     "vi": "Không. Anh ấy là tài xế."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Minh làm nghề gì?",
+     "options": [
+      "kỹ sư",
+      "y tá",
+      "tài xế"
+     ],
+     "answer": "kỹ sư"
+    },
+    {
+     "q": "Chồng người phụ nữ làm gì?",
+     "options": [
+      "đầu bếp",
+      "tài xế",
+      "y tá"
+     ],
+     "answer": "tài xế"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r009",
+   "text": "We are a busy family. We all have different jobs. My father is a farmer. My mother is a cook. My sister is an office worker. My uncle is a driver. My grandparents are retired.",
+   "vi": "Nhà tôi ai cũng bận. Mỗi người một nghề. Bố là nông dân. Mẹ là đầu bếp. Chị là nhân viên văn phòng. Chú là tài xế. Ông bà đã nghỉ hưu.",
+   "questions": [
+    {
+     "q": "Mẹ làm nghề gì?",
+     "options": [
+      "giáo viên",
+      "đầu bếp",
+      "nông dân"
+     ],
+     "answer": "đầu bếp"
+    },
+    {
+     "q": "Ông bà thế nào?",
+     "options": [
+      "đã nghỉ hưu",
+      "là tài xế",
+      "là nông dân"
+     ],
+     "answer": "đã nghỉ hưu"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn làm nghề gì?",
+    "answers": [
+     "What do you do?"
+    ]
+   },
+   {
+    "vi": "Tôi là giáo viên.",
+    "answers": [
+     "I am a teacher."
+    ]
+   },
+   {
+    "audio_id": "e009-d03",
+    "answers": [
+     "I'm a nurse. I work in a hospital."
+    ]
+   },
+   {
+    "audio_id": "e009-d04",
+    "answers": [
+     "Is your husband a nurse, too?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "He is an engineer."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Làm quen trong một buổi họp phụ huynh",
+  "role": "một phụ huynh khác"
+ },
+ "pron": {
+  "title": "Âm /s/ và /z/ cuối từ",
+  "explain": "Is, his đọc /z/ (rung cổ); nice, yes đọc /s/ (chỉ có hơi). Đừng bỏ âm này.",
+  "words": [
+   {
+    "id": "w02-01",
+    "en": "is",
+    "ipa": "ɪz"
+   },
+   {
+    "id": "w02-02",
+    "en": "his",
+    "ipa": "hɪz"
+   },
+   {
+    "id": "w02-03",
+    "en": "yes",
+    "ipa": "jɛs"
+   },
+   {
+    "id": "w02-04",
+    "en": "nice",
+    "ipa": "naɪs"
+   },
+   {
+    "id": "w02-05",
+    "en": "nurse",
+    "ipa": "nɜːrs"
+   },
+   {
+    "id": "w02-06",
+    "en": "glasses",
+    "ipa": "ˈɡlæsɪz"
+   }
+  ]
+ }
 }

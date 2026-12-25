@@ -1,261 +1,470 @@
 {
-  "day": 145,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Tin tức, chuyện xã hội",
-  "hero": "📰",
-  "goal": "Cuối ngày bạn có thể: nói về tin tức đơn giản.",
-  "vocab": [
-    {
-      "id": "d145-v01",
-      "en": "news",
-      "vi": "tin tức",
-      "emoji": "📰"
-    },
-    {
-      "id": "d145-v02",
-      "en": "according to",
-      "vi": "theo",
-      "emoji": "📰"
-    },
-    {
-      "id": "d145-v03",
-      "en": "report",
-      "vi": "đưa tin, báo cáo",
-      "emoji": "📰"
-    },
-    {
-      "id": "d145-v04",
-      "en": "happen",
-      "vi": "xảy ra",
-      "emoji": "📰"
-    },
-    {
-      "id": "d145-v05",
-      "en": "accident",
-      "vi": "tai nạn",
-      "emoji": "📰"
-    },
-    {
-      "id": "d145-v06",
-      "en": "election",
-      "vi": "bầu cử",
-      "emoji": "📰"
-    },
-    {
-      "id": "d145-v07",
-      "en": "economy",
-      "vi": "kinh tế",
-      "emoji": "📰"
-    },
-    {
-      "id": "d145-v08",
-      "en": "I heard that",
-      "vi": "tôi nghe nói rằng",
-      "emoji": "📰"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d145-p01",
-      "en": "Did you hear the news?",
-      "vi": "Bạn nghe tin chưa?",
-      "reply_en": "No, what happened?"
-    },
-    {
-      "id": "d145-p02",
-      "en": "I heard that prices are going up.",
-      "vi": "Tôi nghe nói giá cả đang tăng.",
-      "reply_en": "It's true."
-    },
-    {
-      "id": "d145-p03",
-      "en": "According to the news, it will rain tomorrow.",
-      "vi": "Theo bản tin, ngày mai sẽ mưa.",
-      "reply_en": "Thanks for telling me."
-    },
-    {
-      "id": "d145-p04",
-      "en": "It was reported on TV.",
-      "vi": "Điều đó được đưa tin trên ti vi.",
-      "reply_en": "I didn't see it."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Nói về tin tức",
-    "explain_vi": "I heard that... According to + nguồn, ... It was reported that... Luôn nói rõ nguồn tin khi kể lại.",
-    "examples": [
-      "According to my friend, ..."
-    ]
+ "day": 145,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Đi khám bác sĩ",
+ "hero": "🩺",
+ "goal": "Kể triệu chứng kéo dài bao lâu và nghe chỉ dẫn.",
+ "vocab": [
+  {
+   "id": "e145-v01",
+   "en": "symptom",
+   "vi": "triệu chứng",
+   "emoji": "🤒",
+   "ipa": "ˈsɪmptəm"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d145-v05",
-      "options": [
-        "report",
-        "I heard that",
-        "accident"
-      ],
-      "answer": "accident"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d145-v03",
-      "options": [
-        "happen",
-        "I heard that",
-        "report"
-      ],
-      "answer": "report"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d145-v04",
-      "options": [
-        "happen",
-        "election",
-        "according to"
-      ],
-      "answer": "happen"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d145-v06",
-      "options": [
-        "election",
-        "news",
-        "economy"
-      ],
-      "answer": "election"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "happen",
-          "xảy ra"
-        ],
-        [
-          "according to",
-          "theo"
-        ],
-        [
-          "economy",
-          "kinh tế"
-        ],
-        [
-          "I heard that",
-          "tôi nghe nói rằng"
-        ],
-        [
-          "report",
-          "đưa tin, báo cáo"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "kinh tế",
-      "options": [
-        "economy",
-        "happen",
-        "according to"
-      ],
-      "answer": "economy"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tôi nghe nói rằng",
-      "options": [
-        "economy",
-        "happen",
-        "I heard that"
-      ],
-      "answer": "I heard that"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn nghe tin chưa?",
-      "words": [
-        "you",
-        "news?",
-        "Did",
-        "hear",
-        "the"
-      ],
-      "answer": "Did you hear the news?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi nghe nói giá cả đang tăng.",
-      "words": [
-        "heard",
-        "are",
-        "that",
-        "I",
-        "going",
-        "up.",
-        "prices"
-      ],
-      "answer": "I heard that prices are going up."
-    },
-    {
-      "type": "arrange",
-      "vi": "Theo bản tin, ngày mai sẽ mưa.",
-      "words": [
-        "the",
-        "rain",
-        "news,",
-        "tomorrow.",
-        "to",
-        "According",
-        "it",
-        "will"
-      ],
-      "answer": "According to the news, it will rain tomorrow."
-    },
-    {
-      "type": "arrange",
-      "vi": "Điều đó được đưa tin trên ti vi.",
-      "words": [
-        "was",
-        "It",
-        "TV.",
-        "reported",
-        "on"
-      ],
-      "answer": "It was reported on TV."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Did you hear the ____?",
-      "options": [
-        "accident",
-        "economy",
-        "news"
-      ],
-      "answer": "news"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I heard ____ prices are going up.",
-      "options": [
-        "election",
-        "report",
-        "that"
-      ],
-      "answer": "that"
-    }
-  ],
-  "review_from": [
-    142,
-    143
-  ],
-  "speaking": {
-    "scenario_vi": "Nói về tin tức đơn giản",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 145/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nói về tin tức đơn giản\nTÌNH HUỐNG: Nói về tin tức đơn giản. Bạn đóng vai một người bạn đọc tin; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Did you hear the news?; I heard that prices are going up.; According to the news, it will rain tomorrow.; It was reported on TV.; news; according to; report; happen\nCỤM CŨ CẦN GÀI LẠI: I understand how you feel.; That's not what I meant.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e145-v02",
+   "en": "dizzy",
+   "vi": "chóng mặt",
+   "emoji": "😵‍💫",
+   "ipa": "ˈdɪzi"
+  },
+  {
+   "id": "e145-v03",
+   "en": "blood pressure",
+   "vi": "huyết áp",
+   "emoji": "🩸",
+   "ipa": "blʌd ˈprɛʃər"
+  },
+  {
+   "id": "e145-v04",
+   "en": "blood test",
+   "vi": "xét nghiệm máu",
+   "emoji": "🧪",
+   "ipa": "blʌd tɛst"
+  },
+  {
+   "id": "e145-v05",
+   "en": "prescription",
+   "vi": "đơn thuốc",
+   "emoji": "🧾",
+   "ipa": "prɪˈskrɪpʃən"
+  },
+  {
+   "id": "e145-v06",
+   "en": "X-ray",
+   "vi": "phim X quang",
+   "emoji": "🩻",
+   "ipa": "ɛks reɪ"
+  },
+  {
+   "id": "e145-v07",
+   "en": "swollen",
+   "vi": "bị sưng",
+   "emoji": "🫧",
+   "ipa": "ˈswoʊlən"
+  },
+  {
+   "id": "e145-v08",
+   "en": "rash",
+   "vi": "nốt phát ban",
+   "emoji": "🔴",
+   "ipa": "ræʃ"
+  },
+  {
+   "id": "e145-v09",
+   "en": "painkiller",
+   "vi": "thuốc giảm đau",
+   "emoji": "💊",
+   "ipa": "ˈpeɪŋkɪlər"
+  },
+  {
+   "id": "e145-v10",
+   "en": "swallow",
+   "vi": "nuốt",
+   "emoji": "😮",
+   "ipa": "ˈswɑːloʊ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e145-p01",
+   "en": "I've had this cough for two weeks.",
+   "vi": "Tôi bị ho hai tuần rồi.",
+   "reply_en": "Have you had a fever?"
+  },
+  {
+   "id": "e145-p02",
+   "en": "I've felt dizzy since yesterday.",
+   "vi": "Tôi thấy chóng mặt từ hôm qua.",
+   "reply_en": "Please sit down."
+  },
+  {
+   "id": "e145-p03",
+   "en": "Where does it hurt?",
+   "vi": "Đau ở chỗ nào?",
+   "reply_en": "Here, in my lower back."
+  },
+  {
+   "id": "e145-p04",
+   "en": "Take one tablet twice a day after meals.",
+   "vi": "Uống mỗi lần một viên, ngày hai lần sau ăn.",
+   "reply_en": "For how long?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Kể triệu chứng",
+  "explain_vi": "I've had + bệnh + for hoặc since. It hurts when I + động từ. Bác sĩ hỏi: How long have you had it?",
+  "examples": [
+   "I've had a headache since Monday.",
+   "It hurts when I walk."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e145-v04",
+   "say": "blood test",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "xét nghiệm máu",
+    "triệu chứng",
+    "nuốt"
+   ],
+   "answer": "xét nghiệm máu",
+   "show": "blood test: xét nghiệm máu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e145-v05",
+   "say": "prescription",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thuốc giảm đau",
+    "xét nghiệm máu",
+    "đơn thuốc"
+   ],
+   "answer": "đơn thuốc",
+   "show": "prescription: đơn thuốc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e145-v06",
+   "say": "X-ray",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "X-ray",
+    "dizzy",
+    "rash"
+   ],
+   "answer": "X-ray",
+   "show": "X-ray: phim X quang"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e145-v02",
+   "say": "dizzy",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "dizzy",
+    "X-ray",
+    "blood test"
+   ],
+   "answer": "dizzy",
+   "show": "dizzy: chóng mặt"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "X-ray",
+     "phim X quang"
+    ],
+    [
+     "dizzy",
+     "chóng mặt"
+    ],
+    [
+     "painkiller",
+     "thuốc giảm đau"
+    ],
+    [
+     "rash",
+     "nốt phát ban"
+    ],
+    [
+     "swollen",
+     "bị sưng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nốt phát ban",
+   "options": [
+    "rash",
+    "painkiller",
+    "X-ray"
+   ],
+   "answer": "rash"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "huyết áp",
+   "options": [
+    "symptom",
+    "blood pressure",
+    "X-ray"
+   ],
+   "answer": "blood pressure"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It hurts when I ___.",
+   "options": [
+    "swallow",
+    "swallowing",
+    "to swallow"
+   ],
+   "answer": "swallow",
+   "show": "It hurts when I swallow."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Take this medicine three times ___ day.",
+   "options": [
+    "a",
+    "in",
+    "on"
+   ],
+   "answer": "a",
+   "show": "Take this medicine three times a day."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've had a sore back ___ Monday.",
+   "options": [
+    "from",
+    "since",
+    "for"
+   ],
+   "answer": "since",
+   "show": "I've had a sore back since Monday."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Have you ___ any medicine yet?",
+   "options": [
+    "take",
+    "took",
+    "taken"
+   ],
+   "answer": "taken",
+   "show": "Have you taken any medicine yet?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Uống mỗi lần một viên, ngày hai lần sau ăn.",
+   "words": [
+    "day",
+    "after",
+    "one",
+    "tablet",
+    "meals",
+    "twice",
+    "a",
+    "Take"
+   ],
+   "answer": "Take one tablet twice a day after meals",
+   "show": "Take one tablet twice a day after meals."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi thấy chóng mặt từ hôm qua.",
+   "words": [
+    "felt",
+    "I've",
+    "yesterday",
+    "dizzy",
+    "since"
+   ],
+   "answer": "I've felt dizzy since yesterday",
+   "show": "I've felt dizzy since yesterday.",
+   "also": [
+    "yesterday i've felt dizzy since"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e145-p02",
+   "say": "I've felt dizzy since yesterday.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I've felt dizzy since yesterday."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e145-d01",
+     "who": "A",
+     "en": "Good morning. What seems to be the problem?",
+     "vi": "Chào chị. Chị thấy trong người thế nào?"
+    },
+    {
+     "id": "e145-d02",
+     "who": "B",
+     "en": "I've had a headache for three days.",
+     "vi": "Tôi đau đầu ba ngày nay."
+    },
+    {
+     "id": "e145-d03",
+     "who": "A",
+     "en": "Have you felt dizzy?",
+     "vi": "Có chóng mặt không?"
+    },
+    {
+     "id": "e145-d04",
+     "who": "B",
+     "en": "Yes, especially in the morning.",
+     "vi": "Có, nhất là buổi sáng."
+    },
+    {
+     "id": "e145-d05",
+     "who": "A",
+     "en": "Let me check your blood pressure. Hmm, it's high.",
+     "vi": "Để tôi đo huyết áp. Ừm, cao đấy."
+    },
+    {
+     "id": "e145-d06",
+     "who": "B",
+     "en": "Is it serious?",
+     "vi": "Có nghiêm trọng không ạ?"
+    },
+    {
+     "id": "e145-d07",
+     "who": "A",
+     "en": "Not yet. Eat less salt and come back next week.",
+     "vi": "Chưa. Chị ăn bớt mặn và tuần sau tái khám."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How long has the patient had a headache?",
+     "options": [
+      "Three days",
+      "Since this morning",
+      "Three weeks"
+     ],
+     "answer": "Three days"
+    },
+    {
+     "q": "What does the doctor advise?",
+     "options": [
+      "Eat less salt",
+      "Sleep less",
+      "Stay in the hospital"
+     ],
+     "answer": "Eat less salt"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r145",
+   "text": "Patient information: Take one tablet in the morning and one at night, after food. Do not drive if you feel sleepy. Do not drink alcohol with this medicine. If you get a rash or have trouble breathing, stop taking it and call a doctor immediately. Keep the medicine in a cool, dry place, away from children. If you miss a tablet, take it as soon as you remember. But if it is almost time for the next one, do not take two. Finish all the tablets, even if you feel better after a few days. If you have questions, ask your doctor. Do not give your medicine to other people.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "When should you take the tablets?",
+     "options": [
+      "Before breakfast only",
+      "Once a week",
+      "After food"
+     ],
+     "answer": "After food"
+    },
+    {
+     "q": "What should you do if you get a rash?",
+     "options": [
+      "Drink more water",
+      "Stop and call a doctor",
+      "Take two tablets"
+     ],
+     "answer": "Stop and call a doctor"
+    },
+    {
+     "q": "What should you do if you feel better after three days?",
+     "options": [
+      "Stop taking them",
+      "Finish all the tablets",
+      "Give them to a friend"
+     ],
+     "answer": "Finish all the tablets"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi bị ho từ tuần trước.",
+    "answers": [
+     "I have had a cough since last week.",
+     "I have been coughing since last week."
+    ]
+   },
+   {
+    "vi": "Uống ngày ba lần sau bữa ăn.",
+    "answers": [
+     "Take it three times a day after meals.",
+     "Take this three times a day after meals.",
+     "Take them three times a day after meals."
+    ]
+   },
+   {
+    "audio_id": "e145-d05",
+    "answers": [
+     "Let me check your blood pressure. Hmm, it's high."
+    ]
+   },
+   {
+    "audio_id": "e145-d01",
+    "answers": [
+     "Good morning. What seems to be the problem?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết cho bác sĩ: bạn đau ở đâu, từ khi nào, lúc nào nặng hơn.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Đi khám vì đau đầu kéo dài",
+  "role": "bác sĩ gia đình"
+ },
+ "pron": {
+  "title": "Nhấn từ quan trọng trong câu",
+  "explain": "Danh từ, động từ, tính từ đọc to và dài hơn; a, the, to, of, and lướt nhanh và nhỏ.",
+  "words": [
+   {
+    "id": "w25-01",
+    "en": "call a doctor",
+    "ipa": "kɔːl ə ˈdɑːktər"
+   },
+   {
+    "id": "w25-02",
+    "en": "take a break",
+    "ipa": "teɪk ə breɪk"
+   },
+   {
+    "id": "w25-03",
+    "en": "a cup of tea",
+    "ipa": "ə kʌp ʌv tiː"
+   },
+   {
+    "id": "w25-04",
+    "en": "I need to rest",
+    "ipa": "aɪ niːd tuː rɛst"
+   },
+   {
+    "id": "w25-05",
+    "en": "go to the hospital",
+    "ipa": "ɡoʊ tuː ðə ˈhɑːspɪtəl"
+   }
+  ]
+ }
 }

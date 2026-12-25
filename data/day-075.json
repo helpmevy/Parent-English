@@ -1,270 +1,465 @@
 {
-  "day": 75,
-  "month": 3,
-  "type": "learn",
-  "level": "A2",
-  "title": "Thời thơ ấu (used to)",
-  "hero": "🧒",
-  "goal": "Cuối ngày bạn có thể: kể về thời thơ ấu.",
-  "vocab": [
-    {
-      "id": "d075-v01",
-      "en": "childhood",
-      "vi": "thời thơ ấu",
-      "pron_vi": "chai-lđ-hút",
-      "emoji": "🧒"
-    },
-    {
-      "id": "d075-v02",
-      "en": "used to",
-      "vi": "đã từng (thói quen cũ)",
-      "pron_vi": "iu-xt tu",
-      "emoji": "⏮️"
-    },
-    {
-      "id": "d075-v03",
-      "en": "village",
-      "vi": "làng quê",
-      "pron_vi": "vi-lịj",
-      "emoji": "🌾"
-    },
-    {
-      "id": "d075-v04",
-      "en": "grandparents",
-      "vi": "ông bà",
-      "pron_vi": "grăn-pe-rần-ts",
-      "emoji": "👴"
-    },
-    {
-      "id": "d075-v05",
-      "en": "neighbor",
-      "vi": "hàng xóm",
-      "pron_vi": "nây-bơ",
-      "emoji": "🏘️"
-    },
-    {
-      "id": "d075-v06",
-      "en": "play outside",
-      "vi": "chơi ngoài trời",
-      "pron_vi": "plây aot-xai-đ",
-      "emoji": "⚽"
-    },
-    {
-      "id": "d075-v07",
-      "en": "rice field",
-      "vi": "ruộng lúa",
-      "pron_vi": "rai-x phi-lđ",
-      "emoji": "🌾"
-    },
-    {
-      "id": "d075-v08",
-      "en": "ride a buffalo",
-      "vi": "cưỡi trâu",
-      "pron_vi": "rai-đ ờ băng-phờ-lô",
-      "emoji": "🐃"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d075-p01",
-      "en": "I used to live in a village.",
-      "vi": "Hồi nhỏ tôi sống ở làng quê.",
-      "reply_en": "Did you like it?"
-    },
-    {
-      "id": "d075-p02",
-      "en": "We used to play outside every day.",
-      "vi": "Chúng tôi từng chơi ngoài trời mỗi ngày.",
-      "reply_en": "Fun!"
-    },
-    {
-      "id": "d075-p03",
-      "en": "I didn't use to watch TV.",
-      "vi": "Hồi đó tôi không xem ti vi.",
-      "reply_en": "There was no TV."
-    },
-    {
-      "id": "d075-p04",
-      "en": "What did you use to do?",
-      "vi": "Hồi nhỏ bạn hay làm gì?",
-      "reply_en": "I used to swim in the river."
-    }
-  ],
-  "grammar_tip": {
-    "title": "used to + động từ",
-    "explain_vi": "used to + động từ nguyên mẫu: thói quen trong quá khứ, bây giờ không còn. Hỏi và phủ định: Did you use to...? I didn't use to...",
-    "examples": [
-      "I used to walk to school."
-    ]
+ "day": 75,
+ "month": 3,
+ "type": "learn",
+ "level": "A1+",
+ "title": "So sánh hơn",
+ "hero": "⚖️",
+ "goal": "So sánh hai người, hai vật, hai nơi.",
+ "vocab": [
+  {
+   "id": "e075-v01",
+   "en": "bigger",
+   "vi": "to hơn",
+   "emoji": "🐘",
+   "ipa": "ˈbɪɡər"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d075-v06",
-      "options": [
-        "used to",
-        "play outside",
-        "childhood"
-      ],
-      "answer": "play outside"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d075-v02",
-      "options": [
-        "grandparents",
-        "used to",
-        "rice field"
-      ],
-      "answer": "used to"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d075-v04",
-      "options": [
-        "grandparents",
-        "rice field",
-        "childhood"
-      ],
-      "answer": "grandparents"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d075-v03",
-      "options": [
-        "village",
-        "play outside",
-        "rice field"
-      ],
-      "answer": "village"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "grandparents",
-          "ông bà"
-        ],
-        [
-          "used to",
-          "đã từng (thói quen cũ)"
-        ],
-        [
-          "rice field",
-          "ruộng lúa"
-        ],
-        [
-          "neighbor",
-          "hàng xóm"
-        ],
-        [
-          "play outside",
-          "chơi ngoài trời"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "hàng xóm",
-      "options": [
-        "childhood",
-        "play outside",
-        "neighbor"
-      ],
-      "answer": "neighbor"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "làng quê",
-      "options": [
-        "village",
-        "used to",
-        "grandparents"
-      ],
-      "answer": "village"
-    },
-    {
-      "type": "arrange",
-      "vi": "Hồi nhỏ tôi sống ở làng quê.",
-      "words": [
-        "I",
-        "a",
-        "to",
-        "live",
-        "in",
-        "used",
-        "village."
-      ],
-      "answer": "I used to live in a village."
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúng tôi từng chơi ngoài trời mỗi ngày.",
-      "words": [
-        "We",
-        "every",
-        "day.",
-        "outside",
-        "to",
-        "used",
-        "play"
-      ],
-      "answer": "We used to play outside every day."
-    },
-    {
-      "type": "arrange",
-      "vi": "Hồi đó tôi không xem ti vi.",
-      "words": [
-        "to",
-        "watch",
-        "TV.",
-        "didn't",
-        "I",
-        "use"
-      ],
-      "answer": "I didn't use to watch TV."
-    },
-    {
-      "type": "arrange",
-      "vi": "Hồi nhỏ bạn hay làm gì?",
-      "words": [
-        "to",
-        "you",
-        "did",
-        "use",
-        "What",
-        "do?"
-      ],
-      "answer": "What did you use to do?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I ____ to live in a village.",
-      "options": [
-        "childhood",
-        "used",
-        "grandparents"
-      ],
-      "answer": "used"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "We used to play outside ____ day.",
-      "options": [
-        "grandparents",
-        "every",
-        "neighbor"
-      ],
-      "answer": "every"
-    }
-  ],
-  "review_from": [
-    73,
-    74
-  ],
-  "speaking": {
-    "scenario_vi": "Kể về thời thơ ấu",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 75/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Kể về thời thơ ấu\nTÌNH HUỐNG: Kể về thời thơ ấu. Bạn đóng vai một người bạn cũ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I used to live in a village.; We used to play outside every day.; I didn't use to watch TV.; What did you use to do?; childhood; used to; village; grandparents\nCỤM CŨ CẦN GÀI LẠI: Where did you go on holiday?; We stayed in a small hotel.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e075-v02",
+   "en": "smaller",
+   "vi": "nhỏ hơn",
+   "emoji": "🐭",
+   "ipa": "ˈsmɔːlər"
+  },
+  {
+   "id": "e075-v03",
+   "en": "cheaper",
+   "vi": "rẻ hơn",
+   "emoji": "🪙",
+   "ipa": "ˈtʃiːpər"
+  },
+  {
+   "id": "e075-v04",
+   "en": "older",
+   "vi": "già hơn, cũ hơn",
+   "emoji": "🧓",
+   "ipa": "ˈoʊldər"
+  },
+  {
+   "id": "e075-v05",
+   "en": "faster",
+   "vi": "nhanh hơn",
+   "emoji": "🚄",
+   "ipa": "ˈfæstər"
+  },
+  {
+   "id": "e075-v06",
+   "en": "hotter",
+   "vi": "nóng hơn",
+   "emoji": "🥵",
+   "ipa": "ˈhɑːtər"
+  },
+  {
+   "id": "e075-v07",
+   "en": "more beautiful",
+   "vi": "đẹp hơn",
+   "emoji": "🌺",
+   "ipa": "mɔːr ˈbjuːtifəl"
+  },
+  {
+   "id": "e075-v08",
+   "en": "more expensive",
+   "vi": "đắt hơn",
+   "emoji": "💎",
+   "ipa": "mɔːr ɪkˈspɛnsɪv"
+  },
+  {
+   "id": "e075-v09",
+   "en": "better",
+   "vi": "tốt hơn",
+   "emoji": "👍",
+   "ipa": "ˈbɛtər"
+  },
+  {
+   "id": "e075-v10",
+   "en": "worse",
+   "vi": "tệ hơn",
+   "emoji": "👎",
+   "ipa": "wɜːrs"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e075-p01",
+   "en": "Hanoi is bigger than Hue.",
+   "vi": "Hà Nội lớn hơn Huế.",
+   "reply_en": "Yes, and busier too."
+  },
+  {
+   "id": "e075-p02",
+   "en": "The countryside is quieter than the city.",
+   "vi": "Ở quê yên tĩnh hơn thành phố.",
+   "reply_en": "But the city has more jobs."
+  },
+  {
+   "id": "e075-p03",
+   "en": "This one is more expensive than that one.",
+   "vi": "Cái này đắt hơn cái kia.",
+   "reply_en": "Then I'll take that one."
+  },
+  {
+   "id": "e075-p04",
+   "en": "My English is better than last month.",
+   "vi": "Tiếng Anh của tôi khá hơn tháng trước.",
+   "reply_en": "Well done!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "-er than và more ... than",
+  "explain_vi": "Tính từ ngắn thêm -er: cheaper. Tính từ dài dùng more: more beautiful. good → better, bad → worse. Sau đó là than.",
+  "examples": [
+   "taller than me",
+   "more interesting than TV",
+   "better than before"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e075-v07",
+   "say": "more beautiful",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "to hơn",
+    "tốt hơn",
+    "đẹp hơn"
+   ],
+   "answer": "đẹp hơn",
+   "show": "more beautiful: đẹp hơn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e075-v01",
+   "say": "bigger",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nóng hơn",
+    "to hơn",
+    "tốt hơn"
+   ],
+   "answer": "to hơn",
+   "show": "bigger: to hơn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e075-v04",
+   "say": "older",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "older",
+    "smaller",
+    "hotter"
+   ],
+   "answer": "older",
+   "show": "older: già hơn, cũ hơn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e075-v09",
+   "say": "better",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "bigger",
+    "better",
+    "cheaper"
+   ],
+   "answer": "better",
+   "show": "better: tốt hơn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "more beautiful",
+     "đẹp hơn"
+    ],
+    [
+     "better",
+     "tốt hơn"
+    ],
+    [
+     "hotter",
+     "nóng hơn"
+    ],
+    [
+     "smaller",
+     "nhỏ hơn"
+    ],
+    [
+     "more expensive",
+     "đắt hơn"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhanh hơn",
+   "options": [
+    "older",
+    "better",
+    "faster"
+   ],
+   "answer": "faster"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "rẻ hơn",
+   "options": [
+    "cheaper",
+    "more beautiful",
+    "hotter"
+   ],
+   "answer": "cheaper"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My house is ___ than yours.",
+   "options": [
+    "smaller",
+    "small",
+    "more small"
+   ],
+   "answer": "smaller",
+   "show": "My house is smaller than yours."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Today is ___ than yesterday.",
+   "options": [
+    "better",
+    "best",
+    "good"
+   ],
+   "answer": "better",
+   "show": "Today is better than yesterday."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This movie is ___ than that one.",
+   "options": [
+    "more interesting",
+    "most interesting",
+    "interesting"
+   ],
+   "answer": "more interesting",
+   "show": "This movie is more interesting than that one."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The train is ___ than the plane.",
+   "options": [
+    "cheapest",
+    "more cheap",
+    "cheaper"
+   ],
+   "answer": "cheaper",
+   "show": "The train is cheaper than the plane."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cái này đắt hơn cái kia.",
+   "words": [
+    "more",
+    "is",
+    "than",
+    "expensive",
+    "that",
+    "This",
+    "one",
+    "one"
+   ],
+   "answer": "This one is more expensive than that one",
+   "show": "This one is more expensive than that one."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tiếng Anh của tôi khá hơn tháng trước.",
+   "words": [
+    "last",
+    "English",
+    "is",
+    "than",
+    "my",
+    "month",
+    "better"
+   ],
+   "answer": "my English is better than last month",
+   "show": "My English is better than last month.",
+   "also": [
+    "last month my english is better than"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e075-p04",
+   "say": "My English is better than last month.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "My English is better than last month."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e075-d01",
+     "who": "A",
+     "en": "Do you like living in the city?",
+     "vi": "Bạn thích sống ở thành phố không?"
+    },
+    {
+     "id": "e075-d02",
+     "who": "B",
+     "en": "Yes, but life in my village is easier.",
+     "vi": "Thích, nhưng ở làng sống dễ hơn."
+    },
+    {
+     "id": "e075-d03",
+     "who": "A",
+     "en": "Easier? Why?",
+     "vi": "Dễ hơn? Sao thế?"
+    },
+    {
+     "id": "e075-d04",
+     "who": "B",
+     "en": "Food is cheaper and the air is cleaner.",
+     "vi": "Đồ ăn rẻ hơn, không khí sạch hơn."
+    },
+    {
+     "id": "e075-d05",
+     "who": "A",
+     "en": "But the city is more interesting.",
+     "vi": "Nhưng thành phố thú vị hơn."
+    },
+    {
+     "id": "e075-d06",
+     "who": "B",
+     "en": "True. And the salaries are better.",
+     "vi": "Đúng. Lương cũng cao hơn."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Ở làng cái gì rẻ hơn?",
+     "options": [
+      "nhà",
+      "xăng",
+      "đồ ăn"
+     ],
+     "answer": "đồ ăn"
+    },
+    {
+     "q": "Thành phố hơn ở điểm nào?",
+     "options": [
+      "yên tĩnh hơn",
+      "không khí sạch hơn",
+      "thú vị hơn, lương cao hơn"
+     ],
+     "answer": "thú vị hơn, lương cao hơn"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r075",
+   "text": "I have two phones. My old phone is smaller and lighter than my new one. The new phone is faster and takes better photos, but it is also more expensive. My daughter says the new one is much better. I still like the old one.",
+   "vi": "Tôi có hai điện thoại. Cái cũ nhỏ và nhẹ hơn. Cái mới nhanh hơn, chụp ảnh đẹp hơn, nhưng cũng đắt hơn. Con gái bảo cái mới hơn hẳn. Tôi vẫn thích cái cũ.",
+   "questions": [
+    {
+     "q": "Điện thoại mới thế nào?",
+     "options": [
+      "nhanh hơn và đắt hơn",
+      "nhẹ hơn",
+      "nhỏ hơn"
+     ],
+     "answer": "nhanh hơn và đắt hơn"
+    },
+    {
+     "q": "Người viết thích cái nào?",
+     "options": [
+      "cái cũ",
+      "cái mới",
+      "cả hai như nhau"
+     ],
+     "answer": "cái cũ"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Anh ấy cao hơn tôi.",
+    "answers": [
+     "He is taller than me.",
+     "He is taller than I am."
+    ]
+   },
+   {
+    "vi": "Cái túi này đắt hơn cái kia.",
+    "answers": [
+     "This bag is more expensive than that one."
+    ]
+   },
+   {
+    "audio_id": "e075-d05",
+    "answers": [
+     "But the city is more interesting."
+    ]
+   },
+   {
+    "audio_id": "e075-d06",
+    "answers": [
+     "True. And the salaries are better."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "Hanoi is bigger than Hue.",
+    "The countryside is quieter than the city."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "So sánh quê và thành phố",
+  "role": "một người đang phân vân nên sống ở đâu"
+ },
+ "pron": {
+  "title": "Âm /ʊ/ và /uː/",
+  "explain": "look, good đọc ngắn, môi hơi tròn; food, two đọc dài, môi tròn và đưa ra trước.",
+  "words": [
+   {
+    "id": "w13-01",
+    "en": "look",
+    "ipa": "lʊk"
+   },
+   {
+    "id": "w13-02",
+    "en": "good",
+    "ipa": "ɡʊd"
+   },
+   {
+    "id": "w13-03",
+    "en": "book",
+    "ipa": "bʊk"
+   },
+   {
+    "id": "w13-04",
+    "en": "food",
+    "ipa": "fuːd"
+   },
+   {
+    "id": "w13-05",
+    "en": "two",
+    "ipa": "tuː"
+   },
+   {
+    "id": "w13-06",
+    "en": "school",
+    "ipa": "skuːl"
+   }
+  ]
+ }
 }

@@ -1,0 +1,477 @@
+{
+ "day": 190,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Hỏi lại cho rõ",
+ "hero": "🔦",
+ "goal": "Nhờ nói lại, xác nhận và diễn đạt lại ý người khác.",
+ "vocab": [
+  {
+   "id": "e190-v01",
+   "en": "catch a word",
+   "vi": "nghe kịp một từ",
+   "emoji": "👂",
+   "ipa": "kætʃ ə wɜːrd"
+  },
+  {
+   "id": "e190-v02",
+   "en": "go over",
+   "vi": "rà lại một lượt",
+   "emoji": "🔍",
+   "ipa": "ɡoʊ ˈoʊvər"
+  },
+  {
+   "id": "e190-v03",
+   "en": "clarify",
+   "vi": "làm cho rõ",
+   "emoji": "🔦",
+   "ipa": "ˈklærɪˌfaɪ"
+  },
+  {
+   "id": "e190-v04",
+   "en": "in other words",
+   "vi": "nói theo cách khác",
+   "emoji": "🔄",
+   "ipa": "ɪn ˈʌðər wɜːrdz"
+  },
+  {
+   "id": "e190-v05",
+   "en": "spell out",
+   "vi": "nói rõ từng ý",
+   "emoji": "🔤",
+   "ipa": "spɛl aʊt"
+  },
+  {
+   "id": "e190-v06",
+   "en": "mumble",
+   "vi": "nói lí nhí",
+   "emoji": "🤐",
+   "ipa": "ˈmʌmbəl"
+  },
+  {
+   "id": "e190-v07",
+   "en": "misunderstand",
+   "vi": "hiểu nhầm ý",
+   "emoji": "😵",
+   "ipa": "mɪˌsʌndərˈstænd"
+  },
+  {
+   "id": "e190-v08",
+   "en": "double-check",
+   "vi": "kiểm tra thêm lần nữa",
+   "emoji": "✔️",
+   "ipa": "ˈdʌbəl tʃɛk"
+  },
+  {
+   "id": "e190-v09",
+   "en": "make sense",
+   "vi": "nghe có lý",
+   "emoji": "💡",
+   "ipa": "meɪk sɛns"
+  },
+  {
+   "id": "e190-v10",
+   "en": "price list",
+   "vi": "bảng giá",
+   "emoji": "🏷️",
+   "ipa": "praɪs lɪst"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e190-p01",
+   "en": "Sorry, I didn't catch that.",
+   "vi": "Xin lỗi, tôi không nghe kịp.",
+   "reply_en": "I said the thirteenth."
+  },
+  {
+   "id": "e190-p02",
+   "en": "Do you mean thirteen or thirty?",
+   "vi": "Ý bạn là mười ba hay ba mươi?",
+   "reply_en": "Thirteen. One, three."
+  },
+  {
+   "id": "e190-p03",
+   "en": "So, in other words, we start on Monday?",
+   "vi": "Tức là thứ Hai ta bắt đầu?",
+   "reply_en": "Exactly."
+  },
+  {
+   "id": "e190-p04",
+   "en": "Let me just double-check the address.",
+   "vi": "Để tôi kiểm tra lại địa chỉ.",
+   "reply_en": "Go ahead."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ba cách hỏi lại",
+  "explain_vi": "Nhờ nói lại: Could you say that again? Kiểm tra: Do you mean...? Diễn đạt lại: So what you're saying is... Hỏi lại là dấu hiệu của người nghe tốt.",
+  "examples": [
+   "So you want it in blue?",
+   "What do you mean by \"soon\"?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e190-v08",
+   "say": "double-check",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "làm cho rõ",
+    "kiểm tra thêm lần nữa",
+    "nghe kịp một từ"
+   ],
+   "answer": "kiểm tra thêm lần nữa",
+   "show": "double-check: kiểm tra thêm lần nữa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e190-v09",
+   "say": "make sense",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "làm cho rõ",
+    "nghe có lý",
+    "hiểu nhầm ý"
+   ],
+   "answer": "nghe có lý",
+   "show": "make sense: nghe có lý"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e190-v01",
+   "say": "catch a word",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "clarify",
+    "catch a word",
+    "in other words"
+   ],
+   "answer": "catch a word",
+   "show": "catch a word: nghe kịp một từ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e190-v10",
+   "say": "price list",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "make sense",
+    "in other words",
+    "price list"
+   ],
+   "answer": "price list",
+   "show": "price list: bảng giá"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "in other words",
+     "nói theo cách khác"
+    ],
+    [
+     "double-check",
+     "kiểm tra thêm lần nữa"
+    ],
+    [
+     "go over",
+     "rà lại một lượt"
+    ],
+    [
+     "mumble",
+     "nói lí nhí"
+    ],
+    [
+     "spell out",
+     "nói rõ từng ý"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "làm cho rõ",
+   "options": [
+    "misunderstand",
+    "in other words",
+    "clarify"
+   ],
+   "answer": "clarify"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nói rõ từng ý",
+   "options": [
+    "spell out",
+    "in other words",
+    "clarify"
+   ],
+   "answer": "spell out"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Sorry, I didn't ___ your name.",
+   "options": [
+    "hold",
+    "keep",
+    "catch"
+   ],
+   "answer": "catch",
+   "show": "Sorry, I didn't catch your name."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That ___ sense. Thank you.",
+   "options": [
+    "takes",
+    "does",
+    "makes"
+   ],
+   "answer": "makes",
+   "show": "That makes sense. Thank you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "So what you're ___ is that it's canceled?",
+   "options": [
+    "saying",
+    "telling",
+    "speaking"
+   ],
+   "answer": "saying",
+   "show": "So what you're saying is that it's canceled?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What do you mean ___ \"later\"?",
+   "options": [
+    "with",
+    "by",
+    "of"
+   ],
+   "answer": "by",
+   "show": "What do you mean by \"later\"?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Ý bạn là mười ba hay ba mươi?",
+   "words": [
+    "do",
+    "mean",
+    "thirteen",
+    "thirty",
+    "you",
+    "or"
+   ],
+   "answer": "do you mean thirteen or thirty",
+   "show": "Do you mean thirteen or thirty?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tức là thứ Hai ta bắt đầu?",
+   "words": [
+    "in",
+    "words",
+    "on",
+    "Monday",
+    "start",
+    "we",
+    "other",
+    "So"
+   ],
+   "answer": "So in other words we start on Monday",
+   "show": "So, in other words, we start on Monday?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e190-p02",
+   "say": "Do you mean thirteen or thirty?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Do you mean thirteen or thirty?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e190-d01",
+     "who": "A",
+     "en": "I need the thing for the Korean visitors before they come.",
+     "vi": ""
+    },
+    {
+     "id": "e190-d02",
+     "who": "B",
+     "en": "Sorry, which thing do you mean?",
+     "vi": ""
+    },
+    {
+     "id": "e190-d03",
+     "who": "A",
+     "en": "The price list. The new one.",
+     "vi": ""
+    },
+    {
+     "id": "e190-d04",
+     "who": "B",
+     "en": "Do you mean the list for the chairs or for the tables?",
+     "vi": ""
+    },
+    {
+     "id": "e190-d05",
+     "who": "A",
+     "en": "Both. Put them together.",
+     "vi": ""
+    },
+    {
+     "id": "e190-d06",
+     "who": "B",
+     "en": "So you want one document with all the new prices?",
+     "vi": ""
+    },
+    {
+     "id": "e190-d07",
+     "who": "A",
+     "en": "Exactly. And in English.",
+     "vi": ""
+    },
+    {
+     "id": "e190-d08",
+     "who": "B",
+     "en": "Got it. One English price list, chairs and tables, before the visit.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the boss want?",
+     "options": [
+      "A new table",
+      "A plane ticket",
+      "One English price list"
+     ],
+     "answer": "One English price list"
+    },
+    {
+     "q": "What does the worker do well?",
+     "options": [
+      "Refuses the job",
+      "Speaks very fast",
+      "Checks the meaning by repeating it"
+     ],
+     "answer": "Checks the meaning by repeating it"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r190",
+   "text": "A friend of mine used to say \"yes\" to everything in English because she didn't want to ask again. She said yes to extra cheese, yes to a second ticket and yes to a twenty-kilometer walk. Now she has a new habit. When she doesn't understand, she smiles and says, \"Could you say that another way?\" Nobody has ever been angry about it. Last month her new boss explained a long plan to the team in less than two minutes. When he finished, the room was silent. My friend raised her hand. \"So, in other words, we have to call every customer by Friday?\" The boss looked at his notes. \"No, by Thursday. Did I say Friday?\" After the meeting, three coworkers thanked her. They didn't understand the plan either.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did she always say yes?",
+     "options": [
+      "She didn't want to ask again",
+      "She agreed with everything",
+      "She loved cheese"
+     ],
+     "answer": "She didn't want to ask again"
+    },
+    {
+     "q": "What does she say now?",
+     "options": [
+      "I don't speak English",
+      "Could you say that another way?",
+      "Yes, of course"
+     ],
+     "answer": "Could you say that another way?"
+    },
+    {
+     "q": "Why did three coworkers thank her?",
+     "options": [
+      "She finished their work",
+      "She asked the question they needed",
+      "She gave them extra cheese"
+     ],
+     "answer": "She asked the question they needed"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Xin lỗi, tôi nghe không kịp.",
+    "answers": [
+     "Sorry, I did not catch that.",
+     "Sorry, I did not catch what you said."
+    ]
+   },
+   {
+    "vi": "Ý bạn là gì?",
+    "answers": [
+     "What do you mean?"
+    ]
+   },
+   {
+    "audio_id": "e190-d05",
+    "answers": [
+     "Both. Put them together."
+    ]
+   },
+   {
+    "audio_id": "e190-d07",
+    "answers": [
+     "Exactly. And in English."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Sếp dặn việc chưa rõ. Viết tin hỏi lại ba điểm.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nghe dặn việc qua điện thoại và hỏi lại cho chắc",
+  "role": "một người sếp nói rất nhanh và vắn tắt"
+ },
+ "pron": {
+  "title": "Đuôi -tion và -sion",
+  "explain": "-tion đọc /ʃən/. -sion đọc /ʒən/ khi đứng sau nguyên âm (decision), đọc /ʃən/ khi đứng sau phụ âm (extension). Riêng question đọc /tʃən/. Trọng âm rơi ngay trước đuôi: inforMAtion, deCIsion.",
+  "words": [
+   {
+    "id": "w32-01",
+    "en": "information",
+    "ipa": "ˌɪnfərˈmeɪʃən"
+   },
+   {
+    "id": "w32-02",
+    "en": "decision",
+    "ipa": "dɪˈsɪʒən"
+   },
+   {
+    "id": "w32-03",
+    "en": "position",
+    "ipa": "pəˈzɪʃən"
+   },
+   {
+    "id": "w32-04",
+    "en": "extension",
+    "ipa": "ɪkˈstɛnʃən"
+   },
+   {
+    "id": "w32-05",
+    "en": "question",
+    "ipa": "ˈkwɛstʃən"
+   },
+   {
+    "id": "w32-06",
+    "en": "attention",
+    "ipa": "əˈtɛnʃən"
+   }
+  ]
+ }
+}

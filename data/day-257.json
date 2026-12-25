@@ -1,0 +1,486 @@
+{
+ "day": 257,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Bảo hiểm",
+ "hero": "🛡️",
+ "goal": "Hỏi quyền lợi và trình bày yêu cầu bồi thường.",
+ "vocab": [
+  {
+   "id": "e257-v01",
+   "en": "policyholder",
+   "vi": "người mua bảo hiểm",
+   "emoji": "🙋",
+   "ipa": "ˈpɑːləsiˌhoʊldər"
+  },
+  {
+   "id": "e257-v02",
+   "en": "policy",
+   "vi": "gói hợp đồng bảo hiểm",
+   "emoji": "📘",
+   "ipa": "ˈpɑːlɪsi"
+  },
+  {
+   "id": "e257-v03",
+   "en": "premium",
+   "vi": "phí bảo hiểm",
+   "emoji": "💳",
+   "ipa": "ˈpriːmiəm"
+  },
+  {
+   "id": "e257-v04",
+   "en": "coverage",
+   "vi": "phạm vi chi trả",
+   "emoji": "☂️",
+   "ipa": "ˈkʌvərɪdʒ"
+  },
+  {
+   "id": "e257-v05",
+   "en": "make a claim",
+   "vi": "yêu cầu bồi thường",
+   "emoji": "📮",
+   "ipa": "meɪk ə kleɪm"
+  },
+  {
+   "id": "e257-v06",
+   "en": "payout",
+   "vi": "tiền bảo hiểm chi trả",
+   "emoji": "💶",
+   "ipa": "peɪaʊt"
+  },
+  {
+   "id": "e257-v07",
+   "en": "illness",
+   "vi": "bệnh tật",
+   "emoji": "🤒",
+   "ipa": "ˈɪlnəs"
+  },
+  {
+   "id": "e257-v08",
+   "en": "fine print",
+   "vi": "dòng chữ nhỏ",
+   "emoji": "🔎",
+   "ipa": "faɪn prɪnt"
+  },
+  {
+   "id": "e257-v09",
+   "en": "exclude",
+   "vi": "loại trừ ra",
+   "emoji": "🚫",
+   "ipa": "ɪkˈskluːd"
+  },
+  {
+   "id": "e257-v10",
+   "en": "reimburse",
+   "vi": "hoàn lại chi phí",
+   "emoji": "↩️",
+   "ipa": "ˌriːɪmˈbɜːrs"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e257-p01",
+   "en": "What does this policy cover?",
+   "vi": "Gói này chi trả những gì?",
+   "reply_en": "Hospital fees and surgery."
+  },
+  {
+   "id": "e257-p02",
+   "en": "How much is the yearly premium?",
+   "vi": "Phí mỗi năm là bao nhiêu?",
+   "reply_en": "It depends on your age."
+  },
+  {
+   "id": "e257-p03",
+   "en": "I'd like to make a claim.",
+   "vi": "Tôi muốn yêu cầu bồi thường.",
+   "reply_en": "Do you have the receipts?"
+  },
+  {
+   "id": "e257-p04",
+   "en": "Dental care isn't covered.",
+   "vi": "Chữa răng không được chi trả.",
+   "reply_en": "Why not?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "unless, as long as, provided that",
+  "explain_vi": "unless: trừ khi. as long as, provided (that): miễn là. Sau các từ này dùng thì hiện tại dù nói về tương lai.",
+  "examples": [
+   "We'll pay, provided you have a receipt.",
+   "It's fine as long as you tell us."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e257-v09",
+   "say": "exclude",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "dòng chữ nhỏ",
+    "loại trừ ra",
+    "gói hợp đồng bảo hiểm"
+   ],
+   "answer": "loại trừ ra",
+   "show": "exclude: loại trừ ra"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e257-v07",
+   "say": "illness",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phạm vi chi trả",
+    "hoàn lại chi phí",
+    "bệnh tật"
+   ],
+   "answer": "bệnh tật",
+   "show": "illness: bệnh tật"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e257-v04",
+   "say": "coverage",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "policyholder",
+    "coverage",
+    "exclude"
+   ],
+   "answer": "coverage",
+   "show": "coverage: phạm vi chi trả"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e257-v03",
+   "say": "premium",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "policy",
+    "premium",
+    "payout"
+   ],
+   "answer": "premium",
+   "show": "premium: phí bảo hiểm"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "exclude",
+     "loại trừ ra"
+    ],
+    [
+     "payout",
+     "tiền bảo hiểm chi trả"
+    ],
+    [
+     "policyholder",
+     "người mua bảo hiểm"
+    ],
+    [
+     "fine print",
+     "dòng chữ nhỏ"
+    ],
+    [
+     "premium",
+     "phí bảo hiểm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "gói hợp đồng bảo hiểm",
+   "options": [
+    "exclude",
+    "payout",
+    "policy"
+   ],
+   "answer": "policy"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dòng chữ nhỏ",
+   "options": [
+    "illness",
+    "policyholder",
+    "fine print"
+   ],
+   "answer": "fine print"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You're covered as long ___ you pay on time.",
+   "options": [
+    "like",
+    "than",
+    "as"
+   ],
+   "answer": "as",
+   "show": "You're covered as long as you pay on time."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We can't pay ___ you keep the receipts.",
+   "options": [
+    "if",
+    "unless",
+    "provided"
+   ],
+   "answer": "unless",
+   "show": "We can't pay unless you keep the receipts."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd like to make a ___.",
+   "options": [
+    "claim",
+    "climb",
+    "clam"
+   ],
+   "answer": "claim",
+   "show": "I'd like to make a claim."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ that you tell us within a week, it's fine.",
+   "options": [
+    "Provided",
+    "Unless",
+    "Despite"
+   ],
+   "answer": "Provided",
+   "show": "Provided that you tell us within a week, it's fine."
+  },
+  {
+   "type": "arrange",
+   "vi": "Gói này chi trả những gì?",
+   "words": [
+    "this",
+    "what",
+    "cover",
+    "policy",
+    "does"
+   ],
+   "answer": "what does this policy cover",
+   "show": "What does this policy cover?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi muốn yêu cầu bồi thường.",
+   "words": [
+    "claim",
+    "make",
+    "like",
+    "a",
+    "I'd",
+    "to"
+   ],
+   "answer": "I'd like to make a claim",
+   "show": "I'd like to make a claim."
+  },
+  {
+   "type": "type",
+   "audio_id": "e257-p02",
+   "say": "How much is the yearly premium?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "How much is the yearly premium?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e257-d01",
+     "who": "A",
+     "en": "I'm thinking about health insurance for my mother. She's sixty-five.",
+     "vi": ""
+    },
+    {
+     "id": "e257-d02",
+     "who": "B",
+     "en": "We have two plans for her age. The basic one covers hospital stays.",
+     "vi": ""
+    },
+    {
+     "id": "e257-d03",
+     "who": "A",
+     "en": "What about medicine after she goes home?",
+     "vi": ""
+    },
+    {
+     "id": "e257-d04",
+     "who": "B",
+     "en": "That's only in the second plan.",
+     "vi": ""
+    },
+    {
+     "id": "e257-d05",
+     "who": "A",
+     "en": "Is there anything it doesn't cover?",
+     "vi": ""
+    },
+    {
+     "id": "e257-d06",
+     "who": "B",
+     "en": "Illnesses she already has are excluded for the first year.",
+     "vi": ""
+    },
+    {
+     "id": "e257-d07",
+     "who": "A",
+     "en": "But that's exactly what I'm worried about.",
+     "vi": ""
+    },
+    {
+     "id": "e257-d08",
+     "who": "B",
+     "en": "Then please read page seven before you decide.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Who is the insurance for?",
+     "options": [
+      "The adviser",
+      "The speaker's mother",
+      "The speaker's child"
+     ],
+     "answer": "The speaker's mother"
+    },
+    {
+     "q": "What is excluded in the first year?",
+     "options": [
+      "All accidents",
+      "Illnesses she already has",
+      "Hospital stays"
+     ],
+     "answer": "Illnesses she already has"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r257",
+   "text": "When the water came into our shop, I was calm, because I had insurance. I had paid the premium for eight years without reading the policy. The company sent a polite young man with a camera. He explained that we were covered for fire, theft and water from above. Our water had come from below. I asked whether it helped that some of it had splashed upward and then fallen. He said that he admired the argument and wrote it down.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What kind of water damage was not covered?",
+     "options": [
+      "Water from below",
+      "Rain through the roof",
+      "Water from above"
+     ],
+     "answer": "Water from below"
+    },
+    {
+     "q": "What had the writer failed to do for eight years?",
+     "options": [
+      "Pay the premium",
+      "Open the shop",
+      "Read the policy"
+     ],
+     "answer": "Read the policy"
+    },
+    {
+     "q": "What did the young man do with the writer's argument?",
+     "options": [
+      "He refused to listen",
+      "He wrote it down",
+      "He laughed at it"
+     ],
+     "answer": "He wrote it down"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Gói bảo hiểm này chi trả những gì?",
+    "answers": [
+     "What does this policy cover?",
+     "What does this insurance cover?",
+     "What does this insurance policy cover?"
+    ]
+   },
+   {
+    "vi": "Tôi muốn yêu cầu bồi thường.",
+    "answers": [
+     "I would like to make a claim.",
+     "I want to make a claim."
+    ]
+   },
+   {
+    "audio_id": "e257-d04",
+    "answers": [
+     "That's only in the second plan."
+    ]
+   },
+   {
+    "audio_id": "e257-d05",
+    "answers": [
+     "Is there anything it doesn't cover?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Giải thích cho người thân vì sao nên hoặc không nên mua bảo hiểm sức khỏe.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi tư vấn bảo hiểm sức khỏe cho mẹ",
+  "role": "một nhân viên tư vấn bảo hiểm"
+ },
+ "pron": {
+  "title": "Âm /f/ và /v/",
+  "explain": "Cả hai đều chạm răng trên vào môi dưới. /f/ chỉ có hơi, còn /v/ rung dây thanh. Đặt tay lên cổ để cảm nhận sự khác nhau.",
+  "words": [
+   {
+    "id": "w43-01",
+    "en": "fan",
+    "ipa": "fæn"
+   },
+   {
+    "id": "w43-02",
+    "en": "van",
+    "ipa": "væn"
+   },
+   {
+    "id": "w43-03",
+    "en": "fine",
+    "ipa": "faɪn"
+   },
+   {
+    "id": "w43-04",
+    "en": "vine",
+    "ipa": "vaɪn"
+   },
+   {
+    "id": "w43-05",
+    "en": "safe",
+    "ipa": "seɪf"
+   },
+   {
+    "id": "w43-06",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w43-07",
+    "en": "leaf",
+    "ipa": "liːf"
+   },
+   {
+    "id": "w43-08",
+    "en": "leave",
+    "ipa": "liːv"
+   }
+  ]
+ }
+}

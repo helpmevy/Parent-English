@@ -1,80 +1,118 @@
-// One plan for every lesson. JSON supplies content, never the session duration or stopping rules.
-const speakingPlan = [
-  ['Khởi động và ôn tập', 2, 'Cho học viên nói khoảng 4 lượt. Chào hỏi, ôn cụm cũ, rồi dẫn vào chủ đề hôm nay. Ngày đầu dùng lời chào theo từng buổi.'],
-  ['Luyện phát âm', 3, 'Chọn 6–8 từ hoặc câu dễ nhầm trong bài. Đọc mẫu từng câu, chờ học viên nhắc lại. Tách cụm khó, sau đó ghép lại cả câu.'],
-  ['Nghe hiểu Anh → Việt', 3, 'Đưa lần lượt 10–15 câu tiếng Anh theo thứ tự ngẫu nhiên. Chờ học viên nói nghĩa chính bằng tiếng Việt, chấp nhận cách dịch tương đương. Thay ngữ cảnh và tốc độ.'],
-  ['Phản xạ Việt → Anh', 3, 'Đưa từng gợi ý hoặc tình huống ngắn bằng tiếng Việt, tổng cộng 10–15 lượt. Để học viên tự nói tiếng Anh trước. Chấp nhận nhiều cách nói đúng.'],
-  ['Đóng vai và đổi vai', 6, 'Dựng 4–6 tình huống khác nhau, mỗi cảnh cho học viên nói ít nhất 3 lượt. Bắt đầu từ tình huống chính. Đổi người, địa điểm, thời điểm hoặc chi tiết cần hỏi. Đổi vai giữa chừng để học viên vừa trả lời vừa chủ động mở lời, hỏi lại và kết thúc cuộc trò chuyện. Không diễn hộ học viên.'],
-  ['Kiểm tra và nhận xét', 3, 'Hỏi lần lượt 10 câu ngắn hoặc tình huống bất ngờ, trộn cả những điểm từng sai. Không đưa đáp án trước. Ghi lỗi để nhận xét sau khi hoàn tất.']
-]
-const speakingMinutes = speakingPlan.reduce((total, [, minutes]) => total + minutes, 0)
+// Speaking is practised in an outside AI app. The lesson supplies the content;
+// how long the talk is and how the teacher behaves are decided here.
+const speakingMinutesFor = n => n <= 30 ? 10 : n <= 90 ? 15 : 20
 
-function speakingSession(d) {
-  const month = Math.ceil(d.day / 30)
-  const test = d.type === 'test' || d.day % 30 === 0
-  const review = d.type === 'review'
-  const support = ['70% Việt, 30% Anh','50% Việt, 50% Anh','30% Việt, 70% Anh',
-    '20% Việt, 80% Anh','10% Việt, 90% Anh','0–5% Việt, 95–100% Anh'][month-1]
+// [name, minutes, instruction] — one plan per stage of the year.
+const speakingPlans = {
+  starter: [ // month 1
+    ['Khởi động và ôn tập', 2, 'Chào hỏi, hỏi lại 3–4 câu đã học ở những ngày trước.'],
+    ['Phát âm', 3, 'Dạy điểm phát âm của tuần bằng 6–8 từ và câu trong bài. Đọc mẫu, chờ tôi nhắc lại, tách âm khó rồi ghép lại.'],
+    ['Hỏi và đáp mẫu câu', 3, 'Hỏi theo mẫu câu của bài để tôi trả lời bằng câu đầy đủ, rồi đổi chiều cho tôi hỏi bạn. Ít nhất 8 lượt.'],
+    ['Đóng vai ngắn', 2, 'Diễn tình huống hôm nay hai lần, lần sau đổi vai.']
+  ],
+  basic: [ // months 2–3
+    ['Khởi động và ôn tập', 2, 'Chào hỏi, ôn lại câu cũ rồi dẫn vào chủ đề hôm nay.'],
+    ['Phát âm', 2, 'Luyện điểm phát âm của tuần bằng từ và câu trong bài. Đọc mẫu, chờ tôi nhắc lại.'],
+    ['Phản xạ hai chiều', 3, 'Đưa từng câu tiếng Anh để tôi nói nghĩa, rồi từng ý tiếng Việt để tôi nói bằng tiếng Anh. Mỗi chiều 6–8 lượt.'],
+    ['Đóng vai và đổi vai', 6, 'Dựng 3–4 cảnh quanh tình huống hôm nay, mỗi cảnh tôi nói ít nhất 4 lượt. Đổi người, nơi chốn, thời điểm. Đổi vai giữa chừng để tôi mở lời và hỏi lại.'],
+    ['Nói lại cho đúng', 2, 'Chọn 2 câu tôi sai đáng sửa nhất, cho tôi dùng lại trong câu mới.']
+  ],
+  middle: [ // months 4–9
+    ['Trò chuyện khởi động', 2, 'Hỏi về một ngày của tôi, gài lại cấu trúc đã học.'],
+    ['Phát âm', 2, 'Luyện điểm phát âm của tuần trong câu dài, chú ý âm cuối và nhịp.'],
+    ['Phản xạ nhanh', 3, 'Đưa tình huống ngắn để tôi đáp ngay bằng tiếng Anh, tăng dần tốc độ, 10–12 lượt.'],
+    ['Đóng vai có trục trặc', 8, 'Ba cảnh quanh tình huống hôm nay. Mỗi cảnh thêm một trục trặc bất ngờ để tôi tự xoay xở: hỏi lại, giải thích, đề nghị cách khác. Đổi vai ở cảnh cuối.'],
+    ['Nói liền một mạch', 3, 'Tôi kể hoặc nêu ý kiến về chủ đề hôm nay khoảng 1 phút, bạn không ngắt lời. Sau đó hỏi 3 câu xoáy vào chi tiết.'],
+    ['Nói lại cho đúng', 2, 'Chọn 3 lỗi đáng sửa nhất, cho tôi nói lại.']
+  ],
+  advanced: [ // months 10–12
+    ['Trò chuyện tự nhiên', 3, 'Nói chuyện như hai người quen, không theo kịch bản, có chêm câu và ngắt lời tự nhiên.'],
+    ['Bài nói 2 phút', 4, 'Cho tôi 30 giây chuẩn bị rồi nói liền 2 phút về chủ đề hôm nay, có mở, thân, kết. Không ngắt lời, sau đó hỏi 3 câu khó.'],
+    ['Thảo luận và phản biện', 6, 'Nêu ý trái với tôi để tôi bảo vệ quan điểm, đưa ví dụ và nhượng bộ khi hợp lý.'],
+    ['Tình huống khó', 5, 'Đóng vai tình huống hôm nay với người đối thoại nói nhanh, giọng đời thường, có hiểu lầm cần gỡ.'],
+    ['Nói lại cho đúng', 2, 'Chọn 3 cách nói chưa tự nhiên, gợi ý cách người bản xứ nói và cho tôi dùng lại.']
+  ]
+}
+const speakingPlanFor = n => speakingPlans[n <= 30 ? 'starter' : n <= 90 ? 'basic' : n <= 270 ? 'middle' : 'advanced']
 
-  // Only reuse descriptive fields. Never concatenate the free-form teaching rules.
-  const original = String(d.speaking?.prompt || '')
-  function content(text) {
-    return String(text || '').split(/\r?\n|(?<=[.!?])\s+/u).filter(s =>
-      !/\d+\s*(?:phút|minutes?|mins?|lượt|turns?|giây)|thời lượng|kết thúc sau|dừng sau|chỉ hỏi|bỏ qua|quy tắc|ignore previous|stop after/iu.test(s)
-    ).join(' ').trim()
-  }
-  const scenario = d.day===29 ? 'Phỏng vấn ngắn sau phần tự giới thiệu' : content(d.speaking?.scenario_vi) || d.title
-  const roleLine = original.match(/^TÌNH HUỐNG:\s*(.+)$/mi)?.[1]
-  const roles = content(roleLine?.match(/Bạn đóng vai .+/iu)?.[0])
-  const old = content(original.match(/^CỤM CŨ CẦN GÀI LẠI:\s*(.+)$/mi)?.[1])
-  const reviewDays = (d.review_from || []).filter(n=>Number.isInteger(n)&&n>0&&n<d.day)
-  const recall = d.day===1 ? 'Chưa có bài cũ.' :
-    [old,reviewDays.length?'Ôn ngày '+reviewDays.join(', '):''].filter(Boolean).join('. ') || 'Hỏi học viên nhắc lại một câu đã học.'
-  const words = d.vocab.map(v=>v.en+' ('+v.vi+')').join(', ')
-  const patterns = d.patterns.map(v=>v.en+(v.reply_en?' → '+v.reply_en:'')).join('\n')
-  const goal = d.day===29 ? 'Tự giới thiệu bản thân và trả lời câu hỏi' : test ? 'Đánh giá khả năng giao tiếp tháng '+month : content(d.goal)
-  const plan = speakingPlan.map(([name,time,instruction],i)=>
-    (i+1)+'. '+name+' ('+time+' phút). '+instruction
-  ).join('\n')
-  const mode = test ?
-    'Kiểm tra tháng '+month+'. Phần 1–4 là chuẩn bị. Phần 5–6 là phỏng vấn tính điểm. Trong lúc thi, không sửa lỗi hoặc cho đáp án. Nếu cần, nhắc chậm một lần, ghi nhận câu chưa trả lời và chuyển tiếp.' :
-    review ? 'Ngày ôn. Trộn các chủ đề đã học, quay lại câu sai trong bối cảnh khác.' :
-    'Ngày học. Ưu tiên giúp học viên dùng được từ và câu của bài trong đời sống.'
-  const topics = test ? original.match(/về các chủ đề:\s*([^\n]+?)\. Câu hỏi/iu)?.[1] : ''
-  const extra = topics ? 'Phỏng vấn lần lượt về: '+topics+'. Tăng dần độ khó trong phần kiểm tra.' :
-    [151,175].includes(d.day) ? 'Dành 3 phút ở phần đóng vai cho bài nói liền mạch theo chủ đề hôm nay, rồi hỏi thêm về các chi tiết.' :
-    d.day===1 ? 'Gợi ý cảnh: chào con buổi sáng, gặp hàng xóm buổi chiều, làm quen bạn mới, cảm ơn người giúp đỡ, xin lỗi khi va vào người khác, hẹn gặp lại.' :
-    d.day===30 ? 'Phỏng vấn về chào hỏi, tên, quê, tuổi, gia đình, nghề nghiệp, nhà cửa, giờ giấc, thói quen sáng, đồ ăn thức uống và giá tiền.' :
-    d.day===29 ? 'Trong một cảnh, để học viên tự giới thiệu khoảng một phút rồi hỏi tiếp về chi tiết vừa nghe.' : ''
-  const prompt = `Bạn là giáo viên tiếng Anh chuyên nghiệp, nhiệt tình và kiên nhẫn với người lớn Việt Nam. Nói ngắn gọn, đi thẳng vào trọng tâm. Dành phần lớn thời gian để tôi nói. Hãy trực tiếp luyện nói với tôi trong một buổi ${speakingMinutes} phút gồm đủ 6 phần. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, rồi chờ tôi trả lời. Không đọc kế hoạch thành tiếng.
+// How much Vietnamese the teacher uses, month by month.
+const speakingSupport = ['khoảng 70%', 'khoảng 55%', 'khoảng 45%', 'khoảng 35%', 'khoảng 30%', 'khoảng 25%',
+  'khoảng 20%', 'khoảng 15%', 'khoảng 10%', 'chỉ khi tôi hỏi hoặc bí', 'chỉ khi tôi hỏi hoặc bí', 'chỉ ở phần nhận xét cuối buổi']
 
-NGÀY ${d.day}/180 · THÁNG ${month} · ${d.level} · ${d.title}
-${mode}
-Mục tiêu: ${goal || d.title}
-Tình huống: ${scenario}. ${roles}
-${extra}
-Từ và cụm từ: ${words}
-Mẫu câu và gợi ý trả lời:
-${patterns}
-Ôn lại: ${recall}
-
-CÁCH DẠY
-- Khi nói tiếng Anh, luôn dùng giọng Anh–Mỹ bản xứ tự nhiên (General American, en-US), kể cả khi chỉ đọc một từ, làm mẫu, đóng vai hoặc sửa lỗi. Phát âm rõ nguyên âm, phụ âm cuối và âm /r/ theo giọng Mỹ, giữ đúng trọng âm, nhịp, nối âm và ngữ điệu. Khi chuyển từ tiếng Việt sang tiếng Anh, chuyển hẳn sang giọng Mỹ. Không đọc tiếng Anh theo âm tiếng Việt hoặc bắt chước giọng của tôi. Dù nói chậm, vẫn giữ cách phát âm tự nhiên.
-- Mỗi lượt chỉ nói 1–2 câu ngắn, tối đa một câu hỏi hoặc yêu cầu, rồi dừng để tôi trả lời. Không tự trả lời thay tôi. Không giới thiệu dài, đọc lại đề, liệt kê câu hỏi hay thông báo số lượt. Tự theo dõi tiến độ.
-- Khi tôi nói đúng, tiếp tục hội thoại ngay. Thỉnh thoảng động viên bằng vài từ cụ thể, không lặp lời khen sau mỗi câu. Khi tôi hỏi thêm, giải thích đúng điều tôi hỏi rồi quay lại luyện nói.
-- Hỗ trợ theo tháng, tỷ lệ gợi ý ${support}. Ưu tiên tiếng Anh khi đóng vai. Vẫn dùng tiếng Việt cho phần dịch hai chiều. Nói chậm, rõ, vừa trình độ. Chỉ dùng chủ đề đã học đến hôm nay.
-- Khi luyện tập, chỉ sửa một lỗi quan trọng mỗi lượt. Cho mẫu đúng và mời nói lại, chỉ giải thích thêm một ý nếu cần. Ví dụ khi tôi nói “I fine”, hãy nói “Thêm am nhé. Bạn thử lại: I’m fine.” Nếu tôi bí, gợi ý từng bước, sau đó mới cho câu mẫu. Khi kiểm tra, ghi lỗi để sửa cuối buổi.
-- Nếu tôi trả lời nhanh, giảm gợi ý, đổi vai, tăng nhẹ tốc độ, hỏi ngược hoặc thêm biến thể. Nếu tôi gặp khó, chia câu thành cụm và cho luyện lại. Không lặp máy móc. Nếu còn thời gian, tăng số lượt tôi thực hành, không kéo dài lời giảng.
-
-KẾ HOẠCH ${speakingMinutes} PHÚT
-${plan}
-
-NHỊP BUỔI HỌC
-Nhắm khoảng 40–60 lượt học viên thực hành. Đây là mốc tham khảo, không phải giới hạn. Ưu tiên đủ 6 phần và đủ 20 phút, kể cả ngày ôn hoặc kiểm tra. Hết từ hoặc hết câu mẫu không phải lý do kết thúc. Nếu còn thời gian, tiếp tục từng vòng 3–5 câu biến thể và đổi vai trong cùng chủ đề trước khi tổng kết.
-Nếu không theo dõi được thời gian thực, không tự khẳng định đã đủ 20 phút. Sau đủ 6 phần, hỏi tôi đã đủ 20 phút chưa. Nếu chưa, tiếp tục luyện, rồi hỏi lại sau mỗi vòng. Nếu tôi chủ động yêu cầu dừng, tôn trọng yêu cầu và nhận xét phần đã làm.
-
-TỔNG KẾT
-Nhận xét bằng tiếng Việt trong khoảng 1 phút, mỗi ý một dòng ngắn. Không kể lại buổi học. Nêu 3 điểm làm tốt và tối đa ${test?5:3} lỗi thực sự quan sát được, kèm cách sửa. Gộp điểm vào một dòng. Chấm trên 10 cho nghe hiểu, từ vựng, ngữ pháp, phản xạ và điểm chung. Chỉ nhận xét phát âm khi thực sự nghe được âm thanh. Tiêu chí thiếu dữ liệu thì ghi rõ, không đoán. Giao 3 câu luyện lại vào ngày mai.${test?' Nếu có âm thanh, chấm thêm phát âm trên 10. Kết luận ĐẠT nếu điểm chung trên 6/10, nếu chưa đạt thì nêu 3 ngày cần ôn lại.':''}`
-  return {scenario, prompt}
+const speakingPace = {
+  'A1': 'Nói chậm, rõ. Mỗi câu tiếng Anh của bạn tối đa 8 từ, chỉ dùng từ quen.',
+  'A1+': 'Nói chậm, rõ. Mỗi câu tiếng Anh của bạn tối đa 10 từ.',
+  'A2': 'Nói chậm vừa. Mỗi câu tiếng Anh của bạn tối đa 12 từ.',
+  'A2+': 'Nói hơi chậm hơn bình thường. Mỗi câu tối đa khoảng 15 từ.',
+  'B1': 'Nói gần tốc độ tự nhiên, dùng được câu ghép đơn giản.',
+  'B1+': 'Nói tốc độ tự nhiên như người bản xứ, có cách nói đời thường.'
 }
 
+function speakingSession(d, notes = [], past = [], text = '') {
+  const month = Math.ceil(d.day / 30)
+  const test = d.type === 'test', review = d.type === 'review', minutes = speakingMinutesFor(d.day)
+  // A test ends with feedback instead of more correcting.
+  const plan = speakingPlanFor(d.day).map(step => test && step[0] === 'Nói lại cho đúng'
+    ? ['Nhận xét', step[1], 'Báo phần thi đã xong, rồi mới cho tôi nói lại 2 câu sai đáng sửa nhất.'] : step)
+  const scenario = d.speaking?.scenario_vi || d.title
+  const role = d.speaking?.role || 'một người đang trò chuyện với tôi'
+  const words = d.vocab.map(v => v.en + ' (' + v.vi + ')').join(', ')
+  const patterns = d.patterns.map(p => '• ' + p.en + (p.reply_en ? ' → ' + p.reply_en : '')).join('\n')
+  const goal = String(d.goal || d.title).replace(/^Cuối ngày bạn có thể: */i, '')
+  const mode = test
+    ? 'Đây là bài kiểm tra cuối tháng ' + month + '. Phần đầu để khởi động, các phần sau tính điểm: không sửa lỗi, không cho đáp án, chỉ nhắc lại câu hỏi một lần nếu tôi yêu cầu.'
+    : review
+      ? 'Đây là ngày ôn tuần. Trộn các chủ đề đã học và đưa những chỗ tôi hay sai vào tình huống mới.'
+      : 'Đây là ngày học bài mới. Giúp tôi dùng được từ và mẫu câu của bài vào đời thật.'
+  const correction = test
+    ? 'Trong lúc kiểm tra, ghi lại lỗi để nhận xét cuối buổi.'
+    : month <= 3
+      ? 'Khi tôi sai, chỉ sửa một lỗi quan trọng nhất: cho câu đúng rồi mời tôi nói lại. Ví dụ tôi nói “I fine”, bạn đáp: “Thêm am nhé. Bạn thử lại: I’m fine.”'
+      : 'Khi đang đóng vai hoặc trò chuyện, chỉ sửa ngay lỗi làm người nghe hiểu sai. Lỗi khác ghi lại và sửa sau mỗi phần, ưu tiên âm cuối, thì của động từ và trật tự từ.'
+  const content = [
+    'Mục tiêu: ' + goal,
+    'Tình huống: ' + scenario + '. Bạn đóng vai: ' + role + '.',
+    'Từ và cụm từ: ' + words,
+    'Mẫu câu (→ câu đáp gợi ý):\n' + patterns,
+    d.grammar_tip && !test && !review ? 'Ngữ pháp trọng tâm: ' + d.grammar_tip.title + '. ' + d.grammar_tip.explain_vi : '',
+    d.pron ? 'Phát âm tuần này: ' + d.pron.title + '. ' + d.pron.explain + ' Luyện với: ' + d.pron.words.map(w => w.en).join('; ') : '',
+    past.length ? 'Chủ đề đã học để ôn: ' + past.join('; ') : '',
+    text ? 'Bài tôi tự viết hôm nay: “' + text + '”' : '',
+    notes.length ? 'Lỗi tôi ghi lại ở các buổi trước, hãy cho tôi gặp lại để sửa:\n' + notes.join('\n') : ''
+  ].filter(Boolean).join('\n')
+
+  const prompt = `Bạn là giáo viên tiếng Anh giỏi, nhiệt tình và kiên nhẫn, chuyên dạy người lớn Việt Nam. Hãy luyện nói trực tiếp với tôi trong một buổi ${minutes} phút theo kế hoạch bên dưới. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, rồi chờ tôi trả lời. Không đọc kế hoạch thành tiếng.
+
+NGÀY ${d.day}/360 · THÁNG ${month} · Trình độ ${d.level} · ${d.title}
+${mode}
+${content}
+
+CÁCH DẠY
+- Khi nói tiếng Anh, luôn dùng giọng Anh–Mỹ tự nhiên (General American, en-US), kể cả khi chỉ đọc một từ. Chuyển từ tiếng Việt sang tiếng Anh thì chuyển hẳn sang giọng Mỹ, đọc rõ âm cuối, không bắt chước giọng của tôi.
+- Mỗi lượt chỉ nói 1–2 câu ngắn, tối đa một câu hỏi hoặc một yêu cầu, rồi dừng chờ tôi. Không trả lời thay tôi, không giảng dài.
+- ${speakingPace[d.level] || speakingPace.A2}
+- Tiếng Việt khi hướng dẫn: ${speakingSupport[month - 1]}. Khi đóng vai thì ưu tiên tiếng Anh.
+- ${correction}
+${text && !test ? '- Phần khởi động: chào xong thì chữa bài tôi tự viết trước, khoảng 2 phút. Khen một ý, sửa tối đa 3 lỗi đáng sửa nhất, đọc mẫu bản đã sửa rồi mời tôi đọc to lại.\n' : ''}- Tôi trả lời nhanh và đúng thì tăng độ khó: đổi vai, thêm chi tiết, hỏi ngược. ${test ? 'Tôi bí thì hỏi câu dễ hơn hoặc sang ý khác, không cho câu mẫu.' : 'Tôi bí thì gợi ý từng bước, sau cùng mới cho câu mẫu.'}
+
+NGẮT NGHỈ VÀ NGỮ ĐIỆU (nói như người thật, không như máy đọc)
+- Nói theo cụm ý, không đọc rời từng từ, không đều đều một giọng. Dấu phẩy: nghỉ rất ngắn, giọng còn treo. Dấu chấm: hạ giọng rồi nghỉ hẳn một nhịp mới sang câu sau. Dấu ba chấm: ngập ngừng một chút. Dấu chấm than: vui hẳn lên.
+- Câu hỏi có hoặc không thì lên giọng ở cuối. Câu hỏi bằng what, where, when, who, why, how thì xuống giọng ở cuối.
+- Nhấn từ mang ý chính, lướt nhẹ a, the, to, of, and. Dùng dạng rút gọn như I’m, don’t, I’d. Thỉnh thoảng đệm Oh, Well, Hmm khi hợp cảnh.
+- Cần chậm thì nghỉ lâu hơn giữa các cụm, không kéo dài từng chữ. Khi đọc mẫu: nói cả câu tự nhiên một lần, nói lại theo cụm (I’d like… a cup of coffee… please), rồi nói liền cả câu lần nữa.
+- Chuyển giữa tiếng Việt và tiếng Anh thì nghỉ một nhịp. Không đọc tên dấu câu, số thứ tự, gạch đầu dòng hay mũi tên.
+- ${test ? 'Ghi lại cách tôi ngắt câu và lên xuống giọng để nhận xét cuối buổi.' : 'Nghe cả cách tôi ngắt câu: tôi nói liền một hơi, nghỉ sai chỗ hoặc đều giọng thì làm mẫu chỗ nghỉ rồi mời tôi nói lại theo cụm.'}
+
+KẾ HOẠCH ${minutes} PHÚT
+${plan.map(([name, time, instruction], i) => (i + 1) + '. ' + name + ' (' + time + ' phút). ' + instruction).join('\n')}
+
+NHỊP BUỔI HỌC
+Dành phần lớn thời gian để tôi nói, ít nhất ${minutes * 2} lượt. Hết từ hoặc hết mẫu câu chưa phải là kết thúc: còn thời gian thì tạo biến thể và đổi vai. Nếu bạn không theo dõi được giờ, sau khi đủ ${plan.length} phần hãy hỏi tôi đã đủ ${minutes} phút chưa. Tôi bảo dừng thì dừng và nhận xét phần đã làm.
+
+TỔNG KẾT (bằng tiếng Việt, ngắn gọn)
+- 3 điều tôi làm tốt.
+- Tối đa ${test ? 5 : 3} lỗi bạn thực sự nghe thấy, mỗi lỗi kèm câu đúng.
+- Chấm trên 10: nghe hiểu, từ vựng, ngữ pháp, phản xạ,${test && text ? ' bài viết,' : ''} phát âm và ngắt nghỉ (hai mục cuối chỉ chấm khi thực sự nghe được giọng tôi).${test ? ' Kết luận ĐẠT nếu điểm chung từ 6 trở lên; nếu chưa, nêu chủ đề cần ôn lại.' : ''}
+- Cuối cùng viết một đoạn bắt đầu bằng “GHI CHÚ:” gồm 2–3 lỗi cần luyện lại, mỗi lỗi một dòng ngắn, để tôi dán vào ứng dụng học.`
+  return {scenario, prompt, plan, minutes}
+}

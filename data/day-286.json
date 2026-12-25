@@ -1,0 +1,474 @@
+{
+ "day": 286,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Kinh tế trong nhà",
+ "hero": "🏠",
+ "goal": "Nói giá cả, lời lỗ và chuyện làm thêm.",
+ "vocab": [
+  {
+   "id": "e286-v01",
+   "en": "inflation",
+   "vi": "lạm phát",
+   "emoji": "🎈",
+   "ipa": "ɪnˈfleɪʃən"
+  },
+  {
+   "id": "e286-v02",
+   "en": "savings",
+   "vi": "tiền tích góp",
+   "emoji": "🐖",
+   "ipa": "ˈseɪvɪŋz"
+  },
+  {
+   "id": "e286-v03",
+   "en": "debt",
+   "vi": "khoản nợ",
+   "emoji": "⛓️",
+   "ipa": "dɛt"
+  },
+  {
+   "id": "e286-v04",
+   "en": "breadwinner",
+   "vi": "trụ cột kinh tế",
+   "emoji": "🍞",
+   "ipa": "ˈbrɛdwɪnər"
+  },
+  {
+   "id": "e286-v05",
+   "en": "side job",
+   "vi": "việc làm thêm",
+   "emoji": "🌙",
+   "ipa": "saɪd dʒɑːb"
+  },
+  {
+   "id": "e286-v06",
+   "en": "pay off a loan",
+   "vi": "trả dứt khoản vay",
+   "emoji": "🏦",
+   "ipa": "peɪ ɔːf ə loʊn"
+  },
+  {
+   "id": "e286-v07",
+   "en": "profit",
+   "vi": "lợi nhuận",
+   "emoji": "📈",
+   "ipa": "ˈprɑːfɪt"
+  },
+  {
+   "id": "e286-v08",
+   "en": "loss",
+   "vi": "khoản lỗ",
+   "emoji": "📉",
+   "ipa": "lɔːs"
+  },
+  {
+   "id": "e286-v09",
+   "en": "running costs",
+   "vi": "chi phí vận hành",
+   "emoji": "🔁",
+   "ipa": "ˈrʌnɪŋ kɔːsts"
+  },
+  {
+   "id": "e286-v10",
+   "en": "break even",
+   "vi": "hòa vốn",
+   "emoji": "⚖️",
+   "ipa": "breɪk ˈiːvən"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e286-p01",
+   "en": "Everything is getting more expensive.",
+   "vi": "Thứ gì cũng đắt lên.",
+   "reply_en": "Even rice."
+  },
+  {
+   "id": "e286-p02",
+   "en": "She's the main breadwinner in the family.",
+   "vi": "Cô ấy là trụ cột kinh tế của cả nhà.",
+   "reply_en": "What does she do?"
+  },
+  {
+   "id": "e286-p03",
+   "en": "We're only breaking even at the moment.",
+   "vi": "Hiện giờ chúng tôi mới chỉ hòa vốn.",
+   "reply_en": "These things take time."
+  },
+  {
+   "id": "e286-p04",
+   "en": "I've taken a side job to pay off the debt.",
+   "vi": "Tôi nhận việc làm thêm để trả hết nợ.",
+   "reply_en": "Don't overdo it."
+  }
+ ],
+ "grammar_tip": {
+  "title": "the more..., the more...",
+  "explain_vi": "Hai vế cùng tăng giảm: The more you earn, the more you spend. Gọn hơn: The sooner, the better.",
+  "examples": [
+   "The higher the price, the fewer the buyers.",
+   "The less I sleep, the worse I feel."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e286-v06",
+   "say": "pay off a loan",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trả dứt khoản vay",
+    "hòa vốn",
+    "trụ cột kinh tế"
+   ],
+   "answer": "trả dứt khoản vay",
+   "show": "pay off a loan: trả dứt khoản vay"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e286-v01",
+   "say": "inflation",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lạm phát",
+    "khoản lỗ",
+    "tiền tích góp"
+   ],
+   "answer": "lạm phát",
+   "show": "inflation: lạm phát"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e286-v09",
+   "say": "running costs",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "loss",
+    "running costs",
+    "side job"
+   ],
+   "answer": "running costs",
+   "show": "running costs: chi phí vận hành"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e286-v05",
+   "say": "side job",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "debt",
+    "side job",
+    "savings"
+   ],
+   "answer": "side job",
+   "show": "side job: việc làm thêm"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "running costs",
+     "chi phí vận hành"
+    ],
+    [
+     "debt",
+     "khoản nợ"
+    ],
+    [
+     "side job",
+     "việc làm thêm"
+    ],
+    [
+     "inflation",
+     "lạm phát"
+    ],
+    [
+     "pay off a loan",
+     "trả dứt khoản vay"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tiền tích góp",
+   "options": [
+    "breadwinner",
+    "savings",
+    "profit"
+   ],
+   "answer": "savings"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "khoản nợ",
+   "options": [
+    "inflation",
+    "breadwinner",
+    "debt"
+   ],
+   "answer": "debt"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We made a small ___: more money came in than went out.",
+   "options": [
+    "debt",
+    "loss",
+    "profit"
+   ],
+   "answer": "profit",
+   "show": "We made a small profit: more money came in than went out."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He's been out ___ work since March.",
+   "options": [
+    "of",
+    "off",
+    "from"
+   ],
+   "answer": "of",
+   "show": "He's been out of work since March."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The ___ you save, the sooner you can buy it.",
+   "options": [
+    "much",
+    "most",
+    "more"
+   ],
+   "answer": "more",
+   "show": "The more you save, the sooner you can buy it."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The longer we wait, the ___ it gets.",
+   "options": [
+    "expensive",
+    "more expensive",
+    "most expensive"
+   ],
+   "answer": "more expensive",
+   "show": "The longer we wait, the more expensive it gets."
+  },
+  {
+   "type": "arrange",
+   "vi": "Hiện giờ chúng tôi mới chỉ hòa vốn.",
+   "words": [
+    "even",
+    "breaking",
+    "we're",
+    "at",
+    "only",
+    "the",
+    "moment"
+   ],
+   "answer": "we're only breaking even at the moment",
+   "show": "We're only breaking even at the moment."
+  },
+  {
+   "type": "arrange",
+   "vi": "Thứ gì cũng đắt lên.",
+   "words": [
+    "everything",
+    "is",
+    "getting",
+    "expensive",
+    "more"
+   ],
+   "answer": "everything is getting more expensive",
+   "show": "Everything is getting more expensive."
+  },
+  {
+   "type": "type",
+   "audio_id": "e286-p03",
+   "say": "We're only breaking even at the moment.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We're only breaking even at the moment."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e286-d01",
+     "who": "A",
+     "en": "I'm thinking of selling breakfast outside the house.",
+     "vi": ""
+    },
+    {
+     "id": "e286-d02",
+     "who": "B",
+     "en": "What would it cost to start?",
+     "vi": ""
+    },
+    {
+     "id": "e286-d03",
+     "who": "A",
+     "en": "A cart, pots and tables. About eight million.",
+     "vi": ""
+    },
+    {
+     "id": "e286-d04",
+     "who": "B",
+     "en": "And every day after that?",
+     "vi": ""
+    },
+    {
+     "id": "e286-d05",
+     "who": "A",
+     "en": "Rice, meat and gas. Perhaps four hundred thousand.",
+     "vi": ""
+    },
+    {
+     "id": "e286-d06",
+     "who": "B",
+     "en": "So how many bowls do you need to sell to break even?",
+     "vi": ""
+    },
+    {
+     "id": "e286-d07",
+     "who": "A",
+     "en": "Twenty. More than that is profit.",
+     "vi": ""
+    },
+    {
+     "id": "e286-d08",
+     "who": "B",
+     "en": "And who gets up at four?",
+     "vi": ""
+    },
+    {
+     "id": "e286-d09",
+     "who": "A",
+     "en": "That's the part of the plan I wanted to discuss with you.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How much is needed to start?",
+     "options": [
+      "Four hundred thousand",
+      "Twenty million",
+      "About eight million"
+     ],
+     "answer": "About eight million"
+    },
+    {
+     "q": "What problem is still open?",
+     "options": [
+      "Where to buy a cart",
+      "What to cook",
+      "Who will get up at four"
+     ],
+     "answer": "Who will get up at four"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r286",
+   "text": "When prices began to rise, my parents did not read about inflation. They noticed it in the soup. First the pork became thinner. Then the pieces became smaller. By June pork was only a rumor. My father, who drives a delivery van, took on night work. My mother began raising chickens behind the house, an investment which for five months cost more in feed than the eggs were worth. In the sixth month they broke even, and she was unbearable. My contribution was to make a list of our spending. I found that we were paying for two internet connections, one of which led to a house where nobody had lived since 2021. We have canceled it. My mother says that the chickens saved the family. I say it was the list. The chickens have not expressed an opinion.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How did the family first notice rising prices?",
+     "options": [
+      "From a bank letter",
+      "From the radio news",
+      "In the soup they ate"
+     ],
+     "answer": "In the soup they ate"
+    },
+    {
+     "q": "What did the writer discover?",
+     "options": [
+      "The van was broken",
+      "The chickens were sick",
+      "They paid for an unused connection"
+     ],
+     "answer": "They paid for an unused connection"
+    },
+    {
+     "q": "What did the father do when prices rose?",
+     "options": [
+      "Took on night work",
+      "Raised chickens",
+      "Sold the van"
+     ],
+     "answer": "Took on night work"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cuộc sống ngày càng đắt đỏ.",
+    "answers": [
+     "Life is getting more and more expensive.",
+     "Life is becoming more and more expensive.",
+     "Life is getting more expensive.",
+     "The cost of living is rising."
+    ]
+   },
+   {
+    "vi": "Càng tiết kiệm nhiều, chúng ta càng sớm mua được nhà.",
+    "answers": [
+     "The more we save, the sooner we can buy a house.",
+     "The more money we save, the sooner we can buy a house."
+    ]
+   },
+   {
+    "audio_id": "e286-d02",
+    "answers": [
+     "What would it cost to start?"
+    ]
+   },
+   {
+    "audio_id": "e286-d03",
+    "answers": [
+     "A cart, pots and tables. About eight million."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Bạn có ý tưởng kiếm thêm tiền. Viết kế hoạch: vốn, giá, rủi ro.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tính chuyện mở hàng ăn sáng để tăng thu nhập",
+  "role": "người thân đang ấp ủ kế hoạch"
+ },
+ "pron": {
+  "title": "Nhấn để đính chính",
+  "explain": "Muốn sửa thông tin sai, hãy nhấn đúng từ cần sửa: I said fifTEEN, not FIFty. Từ được nhấn đọc to hơn, cao hơn và dài hơn.",
+  "words": [
+   {
+    "id": "w48-01",
+    "en": "thirteen, thirty",
+    "ipa": "θɜːrˈtiːn ˈθɜːrti"
+   },
+   {
+    "id": "w48-02",
+    "en": "fifteen, fifty",
+    "ipa": "fɪfˈtiːn ˈfɪfti"
+   },
+   {
+    "id": "w48-03",
+    "en": "I said Tuesday, not Thursday",
+    "ipa": "aɪ sɛd ˈtuːzdeɪ nɑːt ˈθɜːrzdeɪ"
+   },
+   {
+    "id": "w48-04",
+    "en": "the red one, not the green one",
+    "ipa": "ðə rɛd wʌn nɑːt ðə ɡriːn wʌn"
+   }
+  ]
+ }
+}

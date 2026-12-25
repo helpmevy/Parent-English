@@ -1,0 +1,491 @@
+{
+ "day": 254,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Ngân sách gia đình",
+ "hero": "📊",
+ "goal": "Bàn các khoản chi trong nhà và cách cắt bớt.",
+ "vocab": [
+  {
+   "id": "e254-v01",
+   "en": "bookkeeping",
+   "vi": "việc ghi sổ thu chi",
+   "emoji": "📒",
+   "ipa": "ˈbʊkkiːpɪŋ"
+  },
+  {
+   "id": "e254-v02",
+   "en": "expenses",
+   "vi": "các khoản chi",
+   "emoji": "🧾",
+   "ipa": "ɪkˈspɛnsɪz"
+  },
+  {
+   "id": "e254-v03",
+   "en": "income",
+   "vi": "thu nhập",
+   "emoji": "💰",
+   "ipa": "ˈɪŋkʌm"
+  },
+  {
+   "id": "e254-v04",
+   "en": "utility bills",
+   "vi": "tiền điện nước",
+   "emoji": "💡",
+   "ipa": "juːˈtɪlɪti bɪlz"
+  },
+  {
+   "id": "e254-v05",
+   "en": "groceries",
+   "vi": "thực phẩm mua về",
+   "emoji": "🛒",
+   "ipa": "ˈɡroʊsəriz"
+  },
+  {
+   "id": "e254-v06",
+   "en": "cut back on",
+   "vi": "cắt bớt",
+   "emoji": "✂️",
+   "ipa": "kʌt bæk ɔːn"
+  },
+  {
+   "id": "e254-v07",
+   "en": "overspend",
+   "vi": "tiêu quá tay",
+   "emoji": "🕳️",
+   "ipa": "ˌoʊvərˈspɛnd"
+  },
+  {
+   "id": "e254-v08",
+   "en": "surplus",
+   "vi": "phần dư ra",
+   "emoji": "➕",
+   "ipa": "ˈsɜːrplʌs"
+  },
+  {
+   "id": "e254-v09",
+   "en": "subscription",
+   "vi": "gói thuê bao",
+   "emoji": "🔁",
+   "ipa": "sʌbˈskrɪpʃən"
+  },
+  {
+   "id": "e254-v10",
+   "en": "fixed costs",
+   "vi": "chi phí cố định",
+   "emoji": "📌",
+   "ipa": "fɪkst kɔːsts"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e254-p01",
+   "en": "Our biggest expense is the children's classes.",
+   "vi": "Khoản lớn nhất nhà tôi là tiền học thêm cho con.",
+   "reply_en": "Can you reduce it?"
+  },
+  {
+   "id": "e254-p02",
+   "en": "We need to cut back on eating out.",
+   "vi": "Mình phải bớt ăn ngoài.",
+   "reply_en": "Agreed."
+  },
+  {
+   "id": "e254-p03",
+   "en": "How much is left after the bills?",
+   "vi": "Trả hóa đơn xong còn lại bao nhiêu?",
+   "reply_en": "Not very much."
+  },
+  {
+   "id": "e254-p04",
+   "en": "Why don't we cancel that subscription?",
+   "vi": "Hay mình hủy gói thuê bao đó đi?",
+   "reply_en": "I forgot we had it."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Đề nghị khi bàn chuyện tiền",
+  "explain_vi": "Why don't we + động từ? What if we + quá khứ? We could... Let's... instead of + V-ing: thay vì.",
+  "examples": [
+   "Let's cook instead of ordering.",
+   "We could share it."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e254-v07",
+   "say": "overspend",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thu nhập",
+    "phần dư ra",
+    "tiêu quá tay"
+   ],
+   "answer": "tiêu quá tay",
+   "show": "overspend: tiêu quá tay"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e254-v04",
+   "say": "utility bills",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tiền điện nước",
+    "cắt bớt",
+    "chi phí cố định"
+   ],
+   "answer": "tiền điện nước",
+   "show": "utility bills: tiền điện nước"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e254-v05",
+   "say": "groceries",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "subscription",
+    "groceries",
+    "income"
+   ],
+   "answer": "groceries",
+   "show": "groceries: thực phẩm mua về"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e254-v08",
+   "say": "surplus",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "surplus",
+    "fixed costs",
+    "expenses"
+   ],
+   "answer": "surplus",
+   "show": "surplus: phần dư ra"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "utility bills",
+     "tiền điện nước"
+    ],
+    [
+     "bookkeeping",
+     "việc ghi sổ thu chi"
+    ],
+    [
+     "subscription",
+     "gói thuê bao"
+    ],
+    [
+     "cut back on",
+     "cắt bớt"
+    ],
+    [
+     "surplus",
+     "phần dư ra"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cắt bớt",
+   "options": [
+    "cut back on",
+    "subscription",
+    "expenses"
+   ],
+   "answer": "cut back on"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "gói thuê bao",
+   "options": [
+    "expenses",
+    "groceries",
+    "subscription"
+   ],
+   "answer": "subscription"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let's walk instead ___ taking a taxi.",
+   "options": [
+    "from",
+    "to",
+    "of"
+   ],
+   "answer": "of",
+   "show": "Let's walk instead of taking a taxi."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We spend too much ___ food delivery.",
+   "options": [
+    "for",
+    "on",
+    "in"
+   ],
+   "answer": "on",
+   "show": "We spend too much on food delivery."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We have to cut ___ on coffee.",
+   "options": [
+    "away",
+    "off",
+    "back"
+   ],
+   "answer": "back",
+   "show": "We have to cut back on coffee."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Why ___ we cancel it?",
+   "options": [
+    "not",
+    "don't",
+    "aren't"
+   ],
+   "answer": "don't",
+   "show": "Why don't we cancel it?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Mình phải bớt ăn ngoài.",
+   "words": [
+    "eating",
+    "out",
+    "to",
+    "back",
+    "need",
+    "we",
+    "cut",
+    "on"
+   ],
+   "answer": "we need to cut back on eating out",
+   "show": "We need to cut back on eating out."
+  },
+  {
+   "type": "arrange",
+   "vi": "Khoản lớn nhất nhà tôi là tiền học thêm cho con.",
+   "words": [
+    "the",
+    "Our",
+    "children's",
+    "classes",
+    "expense",
+    "is",
+    "biggest"
+   ],
+   "answer": "Our biggest expense is the children's classes",
+   "show": "Our biggest expense is the children's classes."
+  },
+  {
+   "type": "type",
+   "audio_id": "e254-p03",
+   "say": "How much is left after the bills?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "How much is left after the bills?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e254-d01",
+     "who": "A",
+     "en": "Let's look at last month. Where did it all go?",
+     "vi": ""
+    },
+    {
+     "id": "e254-d02",
+     "who": "B",
+     "en": "Rent, electricity and water. We can't change those.",
+     "vi": ""
+    },
+    {
+     "id": "e254-d03",
+     "who": "A",
+     "en": "The groceries were higher than usual.",
+     "vi": ""
+    },
+    {
+     "id": "e254-d04",
+     "who": "B",
+     "en": "Your cousins stayed with us for a week.",
+     "vi": ""
+    },
+    {
+     "id": "e254-d05",
+     "who": "A",
+     "en": "True. What's this one that's paid every month?",
+     "vi": ""
+    },
+    {
+     "id": "e254-d06",
+     "who": "B",
+     "en": "A movie channel. When did we last watch it?",
+     "vi": ""
+    },
+    {
+     "id": "e254-d07",
+     "who": "A",
+     "en": "I don't think we ever have.",
+     "vi": ""
+    },
+    {
+     "id": "e254-d08",
+     "who": "B",
+     "en": "Then we've found our first saving.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why were the grocery costs high?",
+     "options": [
+      "Cousins stayed for a week",
+      "There was a party every day",
+      "Prices doubled"
+     ],
+     "answer": "Cousins stayed for a week"
+    },
+    {
+     "q": "What will they probably cancel?",
+     "options": [
+      "The electricity",
+      "A movie channel",
+      "The rent"
+     ],
+     "answer": "A movie channel"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r254",
+   "text": "The Nguyen family holds a money meeting on the first Sunday of every month. Everyone, even the seven-year-old, may speak. The parents put the income on the table, in cash, and take away one pile after another: rent, school, power, food. The children watch the heap get smaller. Since the meetings began, nobody has asked for expensive shoes without looking slightly guilty. The youngest has also proposed cutting back on vegetables. This proposal has been rejected three times. Last month the children asked for something new: one evening a week with no cooking and no screens. It costs nothing, so everyone voted for it. Now on Thursdays they eat bread and fruit on the roof and look at the lights. Nobody has asked how much it saves.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What do the parents put on the table?",
+     "options": [
+      "A list on paper",
+      "A bank card",
+      "The income in cash"
+     ],
+     "answer": "The income in cash"
+    },
+    {
+     "q": "What did the youngest propose?",
+     "options": [
+      "Buying new shoes",
+      "Spending less on vegetables",
+      "Ending the meetings"
+     ],
+     "answer": "Spending less on vegetables"
+    },
+    {
+     "q": "What did the children ask for last month?",
+     "options": [
+      "A bigger house",
+      "More money for snacks",
+      "An evening with no cooking and no screens"
+     ],
+     "answer": "An evening with no cooking and no screens"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chúng ta cần bớt ăn ngoài.",
+    "answers": [
+     "We need to cut back on eating out.",
+     "We need to eat out less.",
+     "We should cut back on eating out.",
+     "We should eat out less."
+    ]
+   },
+   {
+    "vi": "Tiền điện tháng này cao quá.",
+    "answers": [
+     "The electricity bill is very high this month.",
+     "The electricity bill is too high this month."
+    ]
+   },
+   {
+    "audio_id": "e254-d05",
+    "answers": [
+     "True. What's this one that's paid every month?"
+    ]
+   },
+   {
+    "audio_id": "e254-d06",
+    "answers": [
+     "A movie channel. When did we last watch it?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết kế hoạch chi tiêu tháng tới cho gia đình bạn và lý do.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Cùng người thân xem lại chi tiêu trong tháng",
+  "role": "người thân hay tiêu quá tay"
+ },
+ "pron": {
+  "title": "Âm /f/ và /v/",
+  "explain": "Cả hai đều chạm răng trên vào môi dưới. /f/ chỉ có hơi, còn /v/ rung dây thanh. Đặt tay lên cổ để cảm nhận sự khác nhau.",
+  "words": [
+   {
+    "id": "w43-01",
+    "en": "fan",
+    "ipa": "fæn"
+   },
+   {
+    "id": "w43-02",
+    "en": "van",
+    "ipa": "væn"
+   },
+   {
+    "id": "w43-03",
+    "en": "fine",
+    "ipa": "faɪn"
+   },
+   {
+    "id": "w43-04",
+    "en": "vine",
+    "ipa": "vaɪn"
+   },
+   {
+    "id": "w43-05",
+    "en": "safe",
+    "ipa": "seɪf"
+   },
+   {
+    "id": "w43-06",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w43-07",
+    "en": "leaf",
+    "ipa": "liːf"
+   },
+   {
+    "id": "w43-08",
+    "en": "leave",
+    "ipa": "liːv"
+   }
+  ]
+ }
+}

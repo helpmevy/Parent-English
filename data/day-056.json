@@ -1,265 +1,459 @@
 {
-  "day": 56,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Mua quần áo, hỏi size",
-  "hero": "🛍️",
-  "goal": "Cuối ngày bạn có thể: thử đồ, hỏi size, hỏi giảm giá.",
-  "vocab": [
-    {
-      "id": "d056-v01",
-      "en": "size",
-      "vi": "cỡ",
-      "pron_vi": "xai-z",
-      "emoji": "📏"
-    },
-    {
-      "id": "d056-v02",
-      "en": "try on",
-      "vi": "thử (đồ)",
-      "pron_vi": "trai ôn",
-      "emoji": "👗"
-    },
-    {
-      "id": "d056-v03",
-      "en": "fitting room",
-      "vi": "phòng thử đồ",
-      "pron_vi": "phi-tinh rum",
-      "emoji": "🚪"
-    },
-    {
-      "id": "d056-v04",
-      "en": "too big",
-      "vi": "quá rộng",
-      "pron_vi": "tu big",
-      "emoji": "⬆️"
-    },
-    {
-      "id": "d056-v05",
-      "en": "too tight",
-      "vi": "quá chật",
-      "pron_vi": "tu tai-t",
-      "emoji": "⬇️"
-    },
-    {
-      "id": "d056-v06",
-      "en": "a bigger size",
-      "vi": "cỡ lớn hơn",
-      "pron_vi": "ờ bí-gơ xai-z",
-      "emoji": "📏"
-    },
-    {
-      "id": "d056-v07",
-      "en": "discount",
-      "vi": "giảm giá",
-      "pron_vi": "đíx-caot",
-      "emoji": "🏷️"
-    },
-    {
-      "id": "d056-v08",
-      "en": "return",
-      "vi": "trả lại",
-      "pron_vi": "ri-tớn",
-      "emoji": "↩️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d056-p01",
-      "en": "Can I try this on?",
-      "vi": "Tôi thử cái này được không?",
-      "reply_en": "Of course."
-    },
-    {
-      "id": "d056-p02",
-      "en": "Do you have this in a larger size?",
-      "vi": "Có cỡ lớn hơn không?",
-      "reply_en": "Let me check."
-    },
-    {
-      "id": "d056-p03",
-      "en": "It doesn't fit.",
-      "vi": "Nó không vừa.",
-      "reply_en": "Try this one."
-    },
-    {
-      "id": "d056-p04",
-      "en": "Is there a discount?",
-      "vi": "Có giảm giá không?",
-      "reply_en": "Yes, ten percent."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Do you have this in...?",
-    "explain_vi": "Hỏi cỡ, màu: Do you have this in blue? Do you have this in size M? Trả lời: Yes, we do. / Sorry, we don't.",
-    "examples": [
-      "Do you have this in red?",
-      "Do you have this in a smaller size?"
-    ]
+ "day": 56,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Ở hiệu thuốc và lời khuyên",
+ "hero": "💊",
+ "goal": "Mua thuốc và khuyên người khác bằng should.",
+ "vocab": [
+  {
+   "id": "e056-v01",
+   "en": "medicine",
+   "vi": "thuốc",
+   "emoji": "💊",
+   "ipa": "ˈmɛdəsən"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d056-v05",
-      "options": [
-        "too tight",
-        "a bigger size",
-        "fitting room"
-      ],
-      "answer": "too tight"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d056-v02",
-      "options": [
-        "discount",
-        "try on",
-        "a bigger size"
-      ],
-      "answer": "try on"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d056-v08",
-      "options": [
-        "size",
-        "fitting room",
-        "return"
-      ],
-      "answer": "return"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d056-v07",
-      "options": [
-        "discount",
-        "try on",
-        "too tight"
-      ],
-      "answer": "discount"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "size",
-          "cỡ"
-        ],
-        [
-          "too big",
-          "quá rộng"
-        ],
-        [
-          "try on",
-          "thử (đồ)"
-        ],
-        [
-          "return",
-          "trả lại"
-        ],
-        [
-          "fitting room",
-          "phòng thử đồ"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "thử (đồ)",
-      "options": [
-        "try on",
-        "discount",
-        "too tight"
-      ],
-      "answer": "try on"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "phòng thử đồ",
-      "options": [
-        "fitting room",
-        "discount",
-        "a bigger size"
-      ],
-      "answer": "fitting room"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thử cái này được không?",
-      "words": [
-        "this",
-        "Can",
-        "I",
-        "on?",
-        "try"
-      ],
-      "answer": "Can I try this on?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Có cỡ lớn hơn không?",
-      "words": [
-        "size?",
-        "Do",
-        "this",
-        "a",
-        "larger",
-        "you",
-        "in",
-        "have"
-      ],
-      "answer": "Do you have this in a larger size?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Nó không vừa.",
-      "words": [
-        "fit.",
-        "It",
-        "doesn't"
-      ],
-      "answer": "It doesn't fit."
-    },
-    {
-      "type": "arrange",
-      "vi": "Có giảm giá không?",
-      "words": [
-        "discount?",
-        "a",
-        "Is",
-        "there"
-      ],
-      "answer": "Is there a discount?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Can I ____ this on?",
-      "options": [
-        "try",
-        "discount",
-        "size"
-      ],
-      "answer": "try"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Do you have ____ in a larger size?",
-      "options": [
-        "size",
-        "this",
-        "return"
-      ],
-      "answer": "this"
-    }
-  ],
-  "review_from": [
-    53,
-    55
-  ],
-  "speaking": {
-    "scenario_vi": "Thử đồ, hỏi size, hỏi giảm giá",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 56/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Thử đồ, hỏi size, hỏi giảm giá\nTÌNH HUỐNG: Thử đồ, hỏi size, hỏi giảm giá. Bạn đóng vai nhân viên cửa hàng quần áo; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Can I try this on?; Do you have this in a larger size?; It doesn't fit.; Is there a discount?; size; try on; fitting room; too big\nCỤM CŨ CẦN GÀI LẠI: I'm wearing a blue shirt.; She wears a dress to work.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e056-v02",
+   "en": "pill",
+   "vi": "viên thuốc",
+   "emoji": "⚪",
+   "ipa": "pɪl"
+  },
+  {
+   "id": "e056-v03",
+   "en": "syrup",
+   "vi": "si-rô",
+   "emoji": "🧴",
+   "ipa": "ˈsɪrʌp"
+  },
+  {
+   "id": "e056-v04",
+   "en": "pharmacist",
+   "vi": "dược sĩ",
+   "emoji": "🧑‍⚕️",
+   "ipa": "ˈfɑːrməˌsɪst"
+  },
+  {
+   "id": "e056-v05",
+   "en": "should",
+   "vi": "nên",
+   "emoji": "☝️",
+   "ipa": "ʃʊd"
+  },
+  {
+   "id": "e056-v06",
+   "en": "shouldn't",
+   "vi": "không nên",
+   "emoji": "🙅",
+   "ipa": "ˈʃʊdənt"
+  },
+  {
+   "id": "e056-v07",
+   "en": "cough drop",
+   "vi": "viên ngậm ho",
+   "emoji": "🍬",
+   "ipa": "kɔːf drɑːp"
+  },
+  {
+   "id": "e056-v08",
+   "en": "drink",
+   "vi": "uống",
+   "emoji": "🥤",
+   "ipa": "drɪŋk"
+  },
+  {
+   "id": "e056-v09",
+   "en": "after meals",
+   "vi": "sau bữa ăn",
+   "emoji": "🍽️",
+   "ipa": "ˈæftər miːlz"
+  },
+  {
+   "id": "e056-v10",
+   "en": "twice a day",
+   "vi": "ngày hai lần",
+   "emoji": "2️⃣",
+   "ipa": "twaɪs ə deɪ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e056-p01",
+   "en": "Can I have something for a cough?",
+   "vi": "Cho tôi thuốc ho.",
+   "reply_en": "Try this syrup."
+  },
+  {
+   "id": "e056-p02",
+   "en": "How often should I take it?",
+   "vi": "Tôi nên uống bao lâu một lần?",
+   "reply_en": "Twice a day, after meals."
+  },
+  {
+   "id": "e056-p03",
+   "en": "You should drink more water.",
+   "vi": "Bạn nên uống thêm nước.",
+   "reply_en": "Okay, I will."
+  },
+  {
+   "id": "e056-p04",
+   "en": "You shouldn't go out in the rain.",
+   "vi": "Bạn không nên ra ngoài khi mưa.",
+   "reply_en": "You're right."
+  }
+ ],
+ "grammar_tip": {
+  "title": "should + động từ nguyên mẫu",
+  "explain_vi": "Khuyên nên làm: should. Khuyên không nên: shouldn't. Uống thuốc dùng take, không dùng drink.",
+  "examples": [
+   "You should rest.",
+   "He shouldn't smoke.",
+   "Take one pill."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e056-v02",
+   "say": "pill",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ngày hai lần",
+    "viên thuốc",
+    "si-rô"
+   ],
+   "answer": "viên thuốc",
+   "show": "pill: viên thuốc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e056-v03",
+   "say": "syrup",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "si-rô",
+    "uống",
+    "sau bữa ăn"
+   ],
+   "answer": "si-rô",
+   "show": "syrup: si-rô"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e056-v06",
+   "say": "shouldn't",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "medicine",
+    "shouldn't",
+    "cough drop"
+   ],
+   "answer": "shouldn't",
+   "show": "shouldn't: không nên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e056-v10",
+   "say": "twice a day",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "cough drop",
+    "after meals",
+    "twice a day"
+   ],
+   "answer": "twice a day",
+   "show": "twice a day: ngày hai lần"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "cough drop",
+     "viên ngậm ho"
+    ],
+    [
+     "syrup",
+     "si-rô"
+    ],
+    [
+     "after meals",
+     "sau bữa ăn"
+    ],
+    [
+     "pill",
+     "viên thuốc"
+    ],
+    [
+     "pharmacist",
+     "dược sĩ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sau bữa ăn",
+   "options": [
+    "shouldn't",
+    "pill",
+    "after meals"
+   ],
+   "answer": "after meals"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dược sĩ",
+   "options": [
+    "syrup",
+    "pharmacist",
+    "shouldn't"
+   ],
+   "answer": "pharmacist"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She shouldn't ___ so late.",
+   "options": [
+    "works",
+    "to work",
+    "work"
+   ],
+   "answer": "work",
+   "show": "She shouldn't work so late."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How often should I ___ this?",
+   "options": [
+    "take",
+    "to take",
+    "taking"
+   ],
+   "answer": "take",
+   "show": "How often should I take this?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You ___ see a doctor.",
+   "options": [
+    "should",
+    "should to",
+    "are"
+   ],
+   "answer": "should",
+   "show": "You should see a doctor."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ one pill after lunch.",
+   "options": [
+    "Eat",
+    "Take",
+    "Drink"
+   ],
+   "answer": "Take",
+   "show": "Take one pill after lunch."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cho tôi thuốc ho.",
+   "words": [
+    "have",
+    "Can",
+    "for",
+    "something",
+    "cough",
+    "a",
+    "I"
+   ],
+   "answer": "Can I have something for a cough",
+   "show": "Can I have something for a cough?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn nên uống thêm nước.",
+   "words": [
+    "water",
+    "drink",
+    "should",
+    "more",
+    "you"
+   ],
+   "answer": "you should drink more water",
+   "show": "You should drink more water."
+  },
+  {
+   "type": "type",
+   "audio_id": "e056-p02",
+   "say": "How often should I take it?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "How often should I take it?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e056-d01",
+     "who": "A",
+     "en": "Hello. Can I help you?",
+     "vi": "Chào chị. Chị cần gì ạ?"
+    },
+    {
+     "id": "e056-d02",
+     "who": "B",
+     "en": "I have a bad cold. Can I have some medicine?",
+     "vi": "Tôi bị cảm nặng. Bán cho tôi ít thuốc."
+    },
+    {
+     "id": "e056-d03",
+     "who": "A",
+     "en": "Do you have a fever?",
+     "vi": "Chị có sốt không?"
+    },
+    {
+     "id": "e056-d04",
+     "who": "B",
+     "en": "A little.",
+     "vi": "Hơi sốt."
+    },
+    {
+     "id": "e056-d05",
+     "who": "A",
+     "en": "Take one pill twice a day. You should rest and drink a lot of water.",
+     "vi": "Uống ngày hai lần, mỗi lần một viên. Chị nên nghỉ và uống nhiều nước."
+    },
+    {
+     "id": "e056-d06",
+     "who": "B",
+     "en": "Thank you. How much is it?",
+     "vi": "Cảm ơn. Bao nhiêu tiền?"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Chị khách bị gì?",
+     "options": [
+      "cảm và hơi sốt",
+      "đau răng",
+      "đau bụng"
+     ],
+     "answer": "cảm và hơi sốt"
+    },
+    {
+     "q": "Uống thuốc thế nào?",
+     "options": [
+      "3 lần trước ăn",
+      "ngày 2 lần, mỗi lần 1 viên",
+      "ngày 1 lần 2 viên"
+     ],
+     "answer": "ngày 2 lần, mỗi lần 1 viên"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r056",
+   "text": "My grandmother always gives advice. \"You should eat more vegetables. You shouldn't drink cold water at night. You should sleep before eleven.\" I don't always listen, but she is usually right.",
+   "vi": "Bà tôi hay khuyên: \"Cháu nên ăn nhiều rau. Đừng uống nước đá buổi tối. Nên ngủ trước 11 giờ.\" Không phải lúc nào tôi cũng nghe, nhưng bà thường đúng.",
+   "questions": [
+    {
+     "q": "Bà khuyên đừng làm gì buổi tối?",
+     "options": [
+      "ăn rau",
+      "uống nước lạnh",
+      "đi ngủ sớm"
+     ],
+     "answer": "uống nước lạnh"
+    },
+    {
+     "q": "Người viết nghĩ gì về bà?",
+     "options": [
+      "thường nói đúng",
+      "nói quá ít",
+      "hay nói sai"
+     ],
+     "answer": "thường nói đúng"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn nên nghỉ ngơi.",
+    "answers": [
+     "You should rest.",
+     "You should take a rest."
+    ]
+   },
+   {
+    "vi": "Tôi không nên uống cà phê.",
+    "answers": [
+     "I should not drink coffee."
+    ]
+   },
+   {
+    "audio_id": "e056-d01",
+    "answers": [
+     "Hello. Can I help you?"
+    ]
+   },
+   {
+    "audio_id": "e056-d06",
+    "answers": [
+     "Thank you. How much is it?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "You should drink more water.",
+    "You shouldn't go out in the rain."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Mua thuốc cảm và hỏi cách uống",
+  "role": "dược sĩ ở hiệu thuốc"
+ },
+ "pron": {
+  "title": "Âm dài /iː/ và âm ngắn /ɪ/",
+  "explain": "sheep đọc dài, miệng cười; ship đọc ngắn, miệng thả lỏng. Nhầm là đổi nghĩa: leave và live, feel và fill.",
+  "words": [
+   {
+    "id": "w10-01",
+    "en": "leave",
+    "ipa": "liːv"
+   },
+   {
+    "id": "w10-02",
+    "en": "live",
+    "ipa": "lɪv"
+   },
+   {
+    "id": "w10-03",
+    "en": "sheep",
+    "ipa": "ʃiːp"
+   },
+   {
+    "id": "w10-04",
+    "en": "ship",
+    "ipa": "ʃɪp"
+   },
+   {
+    "id": "w10-05",
+    "en": "feel",
+    "ipa": "fiːl"
+   },
+   {
+    "id": "w10-06",
+    "en": "fill",
+    "ipa": "fɪl"
+   }
+  ]
+ }
 }

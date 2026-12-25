@@ -1,0 +1,478 @@
+{
+ "day": 229,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Môi trường quanh ta",
+ "hero": "🌍",
+ "goal": "Nói vấn đề môi trường ở nơi mình sống.",
+ "vocab": [
+  {
+   "id": "e229-v01",
+   "en": "environment",
+   "vi": "môi trường",
+   "emoji": "🌍",
+   "ipa": "ɪnˈvaɪrənmənt"
+  },
+  {
+   "id": "e229-v02",
+   "en": "plastic waste",
+   "vi": "rác thải nhựa",
+   "emoji": "🧴",
+   "ipa": "ˈplæstɪk weɪst"
+  },
+  {
+   "id": "e229-v03",
+   "en": "recycle",
+   "vi": "tái chế",
+   "emoji": "♻️",
+   "ipa": "rɪˈsaɪkəl"
+  },
+  {
+   "id": "e229-v04",
+   "en": "litter",
+   "vi": "rác vứt bừa",
+   "emoji": "🚯",
+   "ipa": "ˈlɪtər"
+  },
+  {
+   "id": "e229-v05",
+   "en": "landfill",
+   "vi": "bãi chôn lấp",
+   "emoji": "🗑️",
+   "ipa": "ˈlændfɪl"
+  },
+  {
+   "id": "e229-v06",
+   "en": "air quality",
+   "vi": "chất lượng không khí",
+   "emoji": "🌫️",
+   "ipa": "ɛr ˈkwɑːləti"
+  },
+  {
+   "id": "e229-v07",
+   "en": "canal",
+   "vi": "con kênh",
+   "emoji": "🛶",
+   "ipa": "kəˈnæl"
+  },
+  {
+   "id": "e229-v08",
+   "en": "drought",
+   "vi": "hạn hán",
+   "emoji": "🏜️",
+   "ipa": "draʊt"
+  },
+  {
+   "id": "e229-v09",
+   "en": "single-use",
+   "vi": "dùng một lần rồi bỏ",
+   "emoji": "🥤",
+   "ipa": "ˈsɪŋɡəl juːs"
+  },
+  {
+   "id": "e229-v10",
+   "en": "container",
+   "vi": "hộp đựng",
+   "emoji": "🍱",
+   "ipa": "kənˈteɪnər"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e229-p01",
+   "en": "There's too much plastic in the river.",
+   "vi": "Dưới sông nhiều nhựa quá.",
+   "reply_en": "Where does it come from?"
+  },
+  {
+   "id": "e229-p02",
+   "en": "We should stop using single-use bags.",
+   "vi": "Ta nên ngừng dùng túi một lần.",
+   "reply_en": "Easier said than done."
+  },
+  {
+   "id": "e229-p03",
+   "en": "The air quality is getting worse.",
+   "vi": "Không khí ngày càng tệ.",
+   "reply_en": "I've noticed."
+  },
+  {
+   "id": "e229-p04",
+   "en": "If everyone sorted their trash, it would help.",
+   "vi": "Nếu ai cũng phân loại rác thì đỡ hẳn.",
+   "reply_en": "True."
+  }
+ ],
+ "grammar_tip": {
+  "title": "get, become + so sánh hơn",
+  "explain_vi": "It's getting worse, the days are becoming hotter: đang ngày một... Lặp lại để nhấn mạnh: hotter and hotter.",
+  "examples": [
+   "The city is getting bigger and bigger.",
+   "Water is becoming more expensive."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e229-v03",
+   "say": "recycle",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "môi trường",
+    "tái chế",
+    "hạn hán"
+   ],
+   "answer": "tái chế",
+   "show": "recycle: tái chế"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e229-v07",
+   "say": "canal",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bãi chôn lấp",
+    "con kênh",
+    "hộp đựng"
+   ],
+   "answer": "con kênh",
+   "show": "canal: con kênh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e229-v02",
+   "say": "plastic waste",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "plastic waste",
+    "landfill",
+    "single-use"
+   ],
+   "answer": "plastic waste",
+   "show": "plastic waste: rác thải nhựa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e229-v10",
+   "say": "container",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "canal",
+    "environment",
+    "container"
+   ],
+   "answer": "container",
+   "show": "container: hộp đựng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "canal",
+     "con kênh"
+    ],
+    [
+     "environment",
+     "môi trường"
+    ],
+    [
+     "recycle",
+     "tái chế"
+    ],
+    [
+     "litter",
+     "rác vứt bừa"
+    ],
+    [
+     "drought",
+     "hạn hán"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dùng một lần rồi bỏ",
+   "options": [
+    "recycle",
+    "canal",
+    "single-use"
+   ],
+   "answer": "single-use"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hạn hán",
+   "options": [
+    "plastic waste",
+    "drought",
+    "environment"
+   ],
+   "answer": "drought"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The air is becoming more and more ___.",
+   "options": [
+    "polluted",
+    "pollute",
+    "pollutes"
+   ],
+   "answer": "polluted",
+   "show": "The air is becoming more and more polluted."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The summers are getting ___.",
+   "options": [
+    "hotter",
+    "hot",
+    "hottest"
+   ],
+   "answer": "hotter",
+   "show": "The summers are getting hotter."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We throw away too ___ plastic.",
+   "options": [
+    "lots",
+    "many",
+    "much"
+   ],
+   "answer": "much",
+   "show": "We throw away too much plastic."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Glass can be ___.",
+   "options": [
+    "recycle",
+    "recycling",
+    "recycled"
+   ],
+   "answer": "recycled",
+   "show": "Glass can be recycled."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nếu ai cũng phân loại rác thì đỡ hẳn.",
+   "words": [
+    "would",
+    "everyone",
+    "If",
+    "help",
+    "it",
+    "their",
+    "trash",
+    "sorted"
+   ],
+   "answer": "If everyone sorted their trash it would help",
+   "show": "If everyone sorted their trash, it would help."
+  },
+  {
+   "type": "arrange",
+   "vi": "Không khí ngày càng tệ.",
+   "words": [
+    "quality",
+    "getting",
+    "is",
+    "worse",
+    "air",
+    "the"
+   ],
+   "answer": "the air quality is getting worse",
+   "show": "The air quality is getting worse."
+  },
+  {
+   "type": "type",
+   "audio_id": "e229-p02",
+   "say": "We should stop using single-use bags.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We should stop using single-use bags."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e229-d01",
+     "who": "A",
+     "en": "We're cleaning the canal on Sunday. Will you come?",
+     "vi": ""
+    },
+    {
+     "id": "e229-d02",
+     "who": "B",
+     "en": "Again? You cleaned it last month.",
+     "vi": ""
+    },
+    {
+     "id": "e229-d03",
+     "who": "A",
+     "en": "And it's already full of bottles.",
+     "vi": ""
+    },
+    {
+     "id": "e229-d04",
+     "who": "B",
+     "en": "Then what's the point?",
+     "vi": ""
+    },
+    {
+     "id": "e229-d05",
+     "who": "A",
+     "en": "If we stop, it'll be even worse. We're also asking shops to use fewer bags.",
+     "vi": ""
+    },
+    {
+     "id": "e229-d06",
+     "who": "B",
+     "en": "Are they listening?",
+     "vi": ""
+    },
+    {
+     "id": "e229-d07",
+     "who": "A",
+     "en": "Some are. The noodle stall gives a discount if you bring your own container.",
+     "vi": ""
+    },
+    {
+     "id": "e229-d08",
+     "who": "B",
+     "en": "A discount? Now I'm interested. What time on Sunday?",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What are they going to clean?",
+     "options": [
+      "The park",
+      "The school yard",
+      "The canal"
+     ],
+     "answer": "The canal"
+    },
+    {
+     "q": "What does the noodle stall offer?",
+     "options": [
+      "Free noodles",
+      "A discount for bringing a container",
+      "Free bags"
+     ],
+     "answer": "A discount for bringing a container"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r229",
+   "text": "When my mother was young, she took a basket to the market, and food came wrapped in banana leaves. Nothing needed a garbage truck. Today a single breakfast arrives with a plastic box, a plastic spoon, a bag for the box and a smaller bag for the sauce. My daughter's school has started asking children to bring their own containers. My mother finds this very funny. \"At last,\" she says, \"they have invented the basket.\" Last week she gave my daughter the same basket she had carried as a girl. My daughter took it to school with her lunch wrapped in a leaf. By Friday, five of her friends wanted one too, and their parents called to ask where we had bought it. My mother now has a small business. She is seventy-four, and she is selling the future at the gate of an elementary school.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was food wrapped in before?",
+     "options": [
+      "Plastic film",
+      "Banana leaves",
+      "Newspaper"
+     ],
+     "answer": "Banana leaves"
+    },
+    {
+     "q": "What does the school ask children to bring?",
+     "options": [
+      "Plastic spoons",
+      "Their own containers",
+      "Trash bags"
+     ],
+     "answer": "Their own containers"
+    },
+    {
+     "q": "What does the writer's mother do now?",
+     "options": [
+      "Cooks for children",
+      "Teaches at a school",
+      "Sells baskets"
+     ],
+     "answer": "Sells baskets"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chúng ta nên bảo vệ môi trường.",
+    "answers": [
+     "We should protect the environment."
+    ]
+   },
+   {
+    "vi": "Không khí đang ngày càng ô nhiễm.",
+    "answers": [
+     "The air is getting more and more polluted.",
+     "The air is becoming more polluted.",
+     "The air is getting more polluted."
+    ]
+   },
+   {
+    "audio_id": "e229-d04",
+    "answers": [
+     "Then what's the point?"
+    ]
+   },
+   {
+    "audio_id": "e229-d06",
+    "answers": [
+     "Are they listening?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Môi trường quanh nhà bạn đang tốt lên hay xấu đi? Nêu ví dụ.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trò chuyện với tình nguyện viên dọn kênh",
+  "role": "một tình nguyện viên môi trường"
+ },
+ "pron": {
+  "title": "Trọng âm từ ghép",
+  "explain": "Danh từ ghép thường nhấn vào từ đầu: BUS stop, TOOTHbrush, PARKing lot. Còn tính từ đi với danh từ thì nhấn từ sau.",
+  "words": [
+   {
+    "id": "w39-01",
+    "en": "bus stop",
+    "ipa": "bʌs stɑːp"
+   },
+   {
+    "id": "w39-02",
+    "en": "toothbrush",
+    "ipa": "ˈtuːθbrʌʃ"
+   },
+   {
+    "id": "w39-03",
+    "en": "greenhouse",
+    "ipa": "ˈɡriːnhaʊs"
+   },
+   {
+    "id": "w39-04",
+    "en": "trash can",
+    "ipa": "træʃ kæn"
+   },
+   {
+    "id": "w39-05",
+    "en": "parking lot",
+    "ipa": "ˈpɑːrkɪŋ lɑːt"
+   },
+   {
+    "id": "w39-06",
+    "en": "traffic light",
+    "ipa": "ˈtræfɪk laɪt"
+   }
+  ]
+ }
+}

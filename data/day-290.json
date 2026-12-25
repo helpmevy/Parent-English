@@ -1,0 +1,473 @@
+{
+ "day": 290,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Mạng xã hội",
+ "hero": "📲",
+ "goal": "Nói thói quen lên mạng và tác động của nó.",
+ "vocab": [
+  {
+   "id": "e290-v01",
+   "en": "post",
+   "vi": "đăng bài",
+   "emoji": "📝",
+   "ipa": "poʊst"
+  },
+  {
+   "id": "e290-v02",
+   "en": "follower",
+   "vi": "người theo dõi",
+   "emoji": "👥",
+   "ipa": "ˈfɑːloʊər"
+  },
+  {
+   "id": "e290-v03",
+   "en": "go viral",
+   "vi": "lan truyền chóng mặt",
+   "emoji": "🔥",
+   "ipa": "ɡoʊ ˈvaɪərəl"
+  },
+  {
+   "id": "e290-v04",
+   "en": "influencer",
+   "vi": "người có sức ảnh hưởng trên mạng",
+   "emoji": "🤳",
+   "ipa": "ˈɪnfluːənsər"
+  },
+  {
+   "id": "e290-v05",
+   "en": "scroll",
+   "vi": "lướt màn hình",
+   "emoji": "👆",
+   "ipa": "skroʊl"
+  },
+  {
+   "id": "e290-v06",
+   "en": "addicted",
+   "vi": "bị nghiện",
+   "emoji": "🧲",
+   "ipa": "əˈdɪktɪd"
+  },
+  {
+   "id": "e290-v07",
+   "en": "cyberbullying",
+   "vi": "bắt nạt trên mạng",
+   "emoji": "😢",
+   "ipa": "ˈsaɪbərˌbʊlɪɪŋ"
+  },
+  {
+   "id": "e290-v08",
+   "en": "upload",
+   "vi": "tải lên mạng",
+   "emoji": "⬆️",
+   "ipa": "ˈʌploʊd"
+  },
+  {
+   "id": "e290-v09",
+   "en": "caption",
+   "vi": "dòng chú thích",
+   "emoji": "💬",
+   "ipa": "ˈkæpʃən"
+  },
+  {
+   "id": "e290-v10",
+   "en": "news feed",
+   "vi": "bảng tin",
+   "emoji": "📰",
+   "ipa": "nuːz fiːd"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e290-p01",
+   "en": "I spend too much time scrolling at night.",
+   "vi": "Ban đêm tôi lướt mạng lâu quá.",
+   "reply_en": "How much?"
+  },
+  {
+   "id": "e290-p02",
+   "en": "The video went viral overnight.",
+   "vi": "Đoạn phim lan khắp nơi chỉ sau một đêm.",
+   "reply_en": "What was in it?"
+  },
+  {
+   "id": "e290-p03",
+   "en": "I've deleted the app from my phone.",
+   "vi": "Tôi đã xóa ứng dụng đó khỏi máy.",
+   "reply_en": "Do you miss it?"
+  },
+  {
+   "id": "e290-p04",
+   "en": "Think twice before you post.",
+   "vi": "Nghĩ cho kỹ trước khi đăng.",
+   "reply_en": "Good rule."
+  }
+ ],
+ "grammar_tip": {
+  "title": "spend time + V-ing",
+  "explain_vi": "spend + thời gian + V-ing: spend an hour scrolling. waste time + V-ing. It takes me + thời gian + to + động từ.",
+  "examples": [
+   "I wasted the morning watching videos.",
+   "It took me ten minutes to find it."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e290-v06",
+   "say": "addicted",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bị nghiện",
+    "bảng tin",
+    "tải lên mạng"
+   ],
+   "answer": "bị nghiện",
+   "show": "addicted: bị nghiện"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e290-v05",
+   "say": "scroll",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lướt màn hình",
+    "bảng tin",
+    "tải lên mạng"
+   ],
+   "answer": "lướt màn hình",
+   "show": "scroll: lướt màn hình"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e290-v04",
+   "say": "influencer",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "caption",
+    "go viral",
+    "influencer"
+   ],
+   "answer": "influencer",
+   "show": "influencer: người có sức ảnh hưởng trên mạng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e290-v08",
+   "say": "upload",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "follower",
+    "upload",
+    "caption"
+   ],
+   "answer": "upload",
+   "show": "upload: tải lên mạng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "addicted",
+     "bị nghiện"
+    ],
+    [
+     "post",
+     "đăng bài"
+    ],
+    [
+     "go viral",
+     "lan truyền chóng mặt"
+    ],
+    [
+     "upload",
+     "tải lên mạng"
+    ],
+    [
+     "influencer",
+     "người có sức ảnh hưởng trên mạng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lan truyền chóng mặt",
+   "options": [
+    "go viral",
+    "post",
+    "news feed"
+   ],
+   "answer": "go viral"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dòng chú thích",
+   "options": [
+    "caption",
+    "influencer",
+    "addicted"
+   ],
+   "answer": "caption"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's easy to get addicted ___ your phone.",
+   "options": [
+    "to",
+    "on",
+    "with"
+   ],
+   "answer": "to",
+   "show": "It's easy to get addicted to your phone."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I spend two hours a day ___ videos.",
+   "options": [
+    "watch",
+    "to watch",
+    "watching"
+   ],
+   "answer": "watching",
+   "show": "I spend two hours a day watching videos."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She has over a thousand ___.",
+   "options": [
+    "follow",
+    "followers",
+    "following"
+   ],
+   "answer": "followers",
+   "show": "She has over a thousand followers."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Think ___ before you share it.",
+   "options": [
+    "double",
+    "twice",
+    "second"
+   ],
+   "answer": "twice",
+   "show": "Think twice before you share it."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ban đêm tôi lướt mạng lâu quá.",
+   "words": [
+    "scrolling",
+    "night",
+    "time",
+    "I",
+    "at",
+    "too",
+    "much",
+    "spend"
+   ],
+   "answer": "I spend too much time scrolling at night",
+   "show": "I spend too much time scrolling at night.",
+   "also": [
+    "at night i spend too much time scrolling"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Đoạn phim lan khắp nơi chỉ sau một đêm.",
+   "words": [
+    "viral",
+    "the",
+    "video",
+    "overnight",
+    "went"
+   ],
+   "answer": "the video went viral overnight",
+   "show": "The video went viral overnight."
+  },
+  {
+   "type": "type",
+   "audio_id": "e290-p03",
+   "say": "I've deleted the app from my phone.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I've deleted the app from my phone."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e290-d01",
+     "who": "A",
+     "en": "You look half asleep.",
+     "vi": ""
+    },
+    {
+     "id": "e290-d02",
+     "who": "B",
+     "en": "I was scrolling until one.",
+     "vi": ""
+    },
+    {
+     "id": "e290-d03",
+     "who": "A",
+     "en": "Looking at what?",
+     "vi": ""
+    },
+    {
+     "id": "e290-d04",
+     "who": "B",
+     "en": "A man who restores old knives.",
+     "vi": ""
+    },
+    {
+     "id": "e290-d05",
+     "who": "A",
+     "en": "Is that useful to you?",
+     "vi": ""
+    },
+    {
+     "id": "e290-d06",
+     "who": "B",
+     "en": "Not at all. I don't own an old knife.",
+     "vi": ""
+    },
+    {
+     "id": "e290-d07",
+     "who": "A",
+     "en": "Why don't you charge your phone in the kitchen?",
+     "vi": ""
+    },
+    {
+     "id": "e290-d08",
+     "who": "B",
+     "en": "Then I'd just end up sleeping in the kitchen.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why is the second speaker tired?",
+     "options": [
+      "A crying baby",
+      "Working late",
+      "Scrolling until one o'clock"
+     ],
+     "answer": "Scrolling until one o'clock"
+    },
+    {
+     "q": "What was the video about?",
+     "options": [
+      "Soccer",
+      "Cooking",
+      "Restoring old knives"
+     ],
+     "answer": "Restoring old knives"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r290",
+   "text": "Last spring a video of my grandfather went viral. He was shouting at a goose. The goose had taken his hat, and he was explaining to it, in great detail, what kind of goose steals from an old soldier. My cousin uploaded it with a caption and went to bed. By morning two million people had watched it. Strangers recognized Grandpa at the market. A company offered him money to wear their hat. Some comments were kind, and some said cruel things about his teeth. He cannot see well enough to read the comments, so my cousin reads them to him, leaving out the cruel ones. Grandpa enjoys this very much. He has asked for only one thing: that nobody film him again without asking first. He has also asked whether the goose is being paid.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What made the video popular?",
+     "options": [
+      "Grandpa arguing with a goose",
+      "A company's advertisement",
+      "Grandpa singing a song"
+     ],
+     "answer": "Grandpa arguing with a goose"
+    },
+    {
+     "q": "What did the grandfather ask for?",
+     "options": [
+      "To be asked before being filmed",
+      "More comments",
+      "A new hat"
+     ],
+     "answer": "To be asked before being filmed"
+    },
+    {
+     "q": "What did the company want Grandpa to do?",
+     "options": [
+      "Wear their hat",
+      "Sell his goose",
+      "Make more videos"
+     ],
+     "answer": "Wear their hat"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi lướt điện thoại suốt một tiếng.",
+    "answers": [
+     "I spent an hour scrolling on my phone.",
+     "I spent one hour scrolling on my phone.",
+     "I scrolled on my phone for an hour."
+    ]
+   },
+   {
+    "vi": "Đừng đăng ảnh người khác khi chưa hỏi.",
+    "answers": [
+     "Do not post photos of other people without asking.",
+     "Do not post other people's photos without asking.",
+     "Do not post photos of others without asking.",
+     "Do not post photos of others without permission."
+    ]
+   },
+   {
+    "audio_id": "e290-d08",
+    "answers": [
+     "Then I'd just end up sleeping in the kitchen."
+    ]
+   },
+   {
+    "audio_id": "e290-d05",
+    "answers": [
+     "Is that useful to you?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết về thói quen dùng mạng xã hội của bạn và một thay đổi bạn muốn.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bàn chuyện bớt lướt mạng ban đêm",
+  "role": "một người bạn hay thức khuya ôm điện thoại"
+ },
+ "pron": {
+  "title": "Ngữ điệu khi không đồng tình",
+  "explain": "Nói chậm và mềm ở phần công nhận, nghỉ một nhịp rồi mới tới but. Nói cụt ngủn dễ nghe như gắt, dù chữ nghĩa rất lịch sự.",
+  "words": [
+   {
+    "id": "w49-01",
+    "en": "I see your point, but",
+    "ipa": "aɪ siː jʊr pɔɪnt bʌt"
+   },
+   {
+    "id": "w49-02",
+    "en": "that's true, but",
+    "ipa": "ðæts truː bʌt"
+   },
+   {
+    "id": "w49-03",
+    "en": "I'm not so sure",
+    "ipa": "aɪm nɑːt soʊ ʃʊr"
+   },
+   {
+    "id": "w49-04",
+    "en": "do you really think so",
+    "ipa": "duː juː ˈriəli θɪŋk soʊ"
+   }
+  ]
+ }
+}

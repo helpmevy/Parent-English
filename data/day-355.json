@@ -1,0 +1,484 @@
+{
+ "day": 355,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Ôn: chuyện hằng ngày",
+ "hero": "🌤️",
+ "goal": "Nói trôi chảy về một ngày của mình ở ba thì.",
+ "vocab": [
+  {
+   "id": "e355-v01",
+   "en": "household chores",
+   "vi": "việc nhà",
+   "emoji": "🧹",
+   "ipa": "ˈhaʊshoʊld tʃɔːrz"
+  },
+  {
+   "id": "e355-v02",
+   "en": "run errands",
+   "vi": "đi lo việc vặt",
+   "emoji": "🛵",
+   "ipa": "rʌn ˈɛrəndz"
+  },
+  {
+   "id": "e355-v03",
+   "en": "wind down",
+   "vi": "nghỉ cho thư thái",
+   "emoji": "🛌",
+   "ipa": "waɪnd daʊn"
+  },
+  {
+   "id": "e355-v04",
+   "en": "bedtime",
+   "vi": "giờ lên giường",
+   "emoji": "🌜",
+   "ipa": "ˈbɛdtaɪm"
+  },
+  {
+   "id": "e355-v05",
+   "en": "get-together",
+   "vi": "buổi tụ họp",
+   "emoji": "🍻",
+   "ipa": "ɡɛt təˈɡɛðər"
+  },
+  {
+   "id": "e355-v06",
+   "en": "day-to-day",
+   "vi": "chuyện thường ngày",
+   "emoji": "🔁",
+   "ipa": "deɪ tuː deɪ"
+  },
+  {
+   "id": "e355-v07",
+   "en": "ups and downs",
+   "vi": "lúc lên lúc xuống",
+   "emoji": "🎢",
+   "ipa": "ʌps ænd daʊnz"
+  },
+  {
+   "id": "e355-v08",
+   "en": "putter around",
+   "vi": "làm lặt vặt quanh nhà",
+   "emoji": "🪴",
+   "ipa": "ˈpʊtər əˈraʊnd"
+  },
+  {
+   "id": "e355-v09",
+   "en": "juggle",
+   "vi": "xoay xở nhiều việc",
+   "emoji": "🤹",
+   "ipa": "ˈdʒʌɡəl"
+  },
+  {
+   "id": "e355-v10",
+   "en": "rain or shine",
+   "vi": "dù nắng hay mưa",
+   "emoji": "🌦️",
+   "ipa": "reɪn ɔːr ʃaɪn"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e355-p01",
+   "en": "I usually run errands on Saturday morning.",
+   "vi": "Sáng thứ Bảy tôi thường đi lo việc vặt.",
+   "reply_en": "What kind?"
+  },
+  {
+   "id": "e355-p02",
+   "en": "We share the household chores.",
+   "vi": "Nhà tôi chia nhau việc nhà.",
+   "reply_en": "Fairly?"
+  },
+  {
+   "id": "e355-p03",
+   "en": "Rain or shine, she walks the dog.",
+   "vi": "Nắng hay mưa cô ấy cũng dắt chó đi dạo.",
+   "reply_en": "That's devotion."
+  },
+  {
+   "id": "e355-p04",
+   "en": "I'm juggling two jobs at the moment.",
+   "vi": "Dạo này tôi đang xoay hai việc một lúc.",
+   "reply_en": "Don't wear yourself out."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn: thói quen ở ba thì",
+  "explain_vi": "Hiện tại đơn (I usually get up), hiện tại tiếp diễn cho giai đoạn này (I'm working nights this week), used to cho thói quen xưa.",
+  "examples": [
+   "I used to sleep till ten.",
+   "Now I'm up at five."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e355-v06",
+   "say": "day-to-day",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "làm lặt vặt quanh nhà",
+    "lúc lên lúc xuống",
+    "chuyện thường ngày"
+   ],
+   "answer": "chuyện thường ngày",
+   "show": "day-to-day: chuyện thường ngày"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e355-v03",
+   "say": "wind down",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nghỉ cho thư thái",
+    "làm lặt vặt quanh nhà",
+    "giờ lên giường"
+   ],
+   "answer": "nghỉ cho thư thái",
+   "show": "wind down: nghỉ cho thư thái"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e355-v04",
+   "say": "bedtime",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "run errands",
+    "get-together",
+    "bedtime"
+   ],
+   "answer": "bedtime",
+   "show": "bedtime: giờ lên giường"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e355-v05",
+   "say": "get-together",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "bedtime",
+    "get-together",
+    "juggle"
+   ],
+   "answer": "get-together",
+   "show": "get-together: buổi tụ họp"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "putter around",
+     "làm lặt vặt quanh nhà"
+    ],
+    [
+     "household chores",
+     "việc nhà"
+    ],
+    [
+     "run errands",
+     "đi lo việc vặt"
+    ],
+    [
+     "ups and downs",
+     "lúc lên lúc xuống"
+    ],
+    [
+     "get-together",
+     "buổi tụ họp"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "việc nhà",
+   "options": [
+    "ups and downs",
+    "get-together",
+    "household chores"
+   ],
+   "answer": "household chores"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lúc lên lúc xuống",
+   "options": [
+    "household chores",
+    "ups and downs",
+    "wind down"
+   ],
+   "answer": "ups and downs"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ up at six most days.",
+   "options": [
+    "gets",
+    "getting",
+    "get"
+   ],
+   "answer": "get",
+   "show": "I get up at six most days."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This month I ___ working the late shift.",
+   "options": [
+    "have",
+    "am",
+    "do"
+   ],
+   "answer": "am",
+   "show": "This month I am working the late shift."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She's the one who ___ the errands.",
+   "options": [
+    "runs",
+    "running",
+    "run"
+   ],
+   "answer": "runs",
+   "show": "She's the one who runs the errands."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ to hate mornings, but I don't mind them now.",
+   "options": [
+    "used",
+    "was used",
+    "use"
+   ],
+   "answer": "used",
+   "show": "I used to hate mornings, but I don't mind them now."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nhà tôi chia nhau việc nhà.",
+   "words": [
+    "we",
+    "household",
+    "the",
+    "share",
+    "chores"
+   ],
+   "answer": "we share the household chores",
+   "show": "We share the household chores."
+  },
+  {
+   "type": "arrange",
+   "vi": "Dạo này tôi đang xoay hai việc một lúc.",
+   "words": [
+    "two",
+    "the",
+    "I'm",
+    "juggling",
+    "at",
+    "moment",
+    "jobs"
+   ],
+   "answer": "I'm juggling two jobs at the moment",
+   "show": "I'm juggling two jobs at the moment."
+  },
+  {
+   "type": "type",
+   "audio_id": "e355-p01",
+   "say": "I usually run errands on Saturday morning.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I usually run errands on Saturday morning."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e355-d01",
+     "who": "A",
+     "en": "What's a normal day for you now?",
+     "vi": ""
+    },
+    {
+     "id": "e355-d02",
+     "who": "B",
+     "en": "Up at five, English for half an hour, then breakfast.",
+     "vi": ""
+    },
+    {
+     "id": "e355-d03",
+     "who": "A",
+     "en": "English before breakfast? Since when?",
+     "vi": ""
+    },
+    {
+     "id": "e355-d04",
+     "who": "B",
+     "en": "For about a year now.",
+     "vi": ""
+    },
+    {
+     "id": "e355-d05",
+     "who": "A",
+     "en": "And you haven't stopped?",
+     "vi": ""
+    },
+    {
+     "id": "e355-d06",
+     "who": "B",
+     "en": "I've missed some days. I had a fever once, and there was my cousin's wedding.",
+     "vi": ""
+    },
+    {
+     "id": "e355-d07",
+     "who": "A",
+     "en": "What did you do after that?",
+     "vi": ""
+    },
+    {
+     "id": "e355-d08",
+     "who": "B",
+     "en": "Started again the next day. That's the whole secret.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "When does the speaker study?",
+     "options": [
+      "At five, before breakfast",
+      "Late at night",
+      "At lunchtime"
+     ],
+     "answer": "At five, before breakfast"
+    },
+    {
+     "q": "What is the secret, according to the speaker?",
+     "options": [
+      "Studying for hours",
+      "Never missing a day",
+      "Starting again the next day"
+     ],
+     "answer": "Starting again the next day"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r355",
+   "text": "A year ago, if you had asked me to describe my day, I would have said \"I am busy\" and smiled until you went away. This morning the new neighbor, who has come from Manila, asked the same thing over the wall, and I was still answering when the rice boiled over. I told her that I get up before the birds, that my son is easier to wake with the smell of fried eggs than with shouting and that the man who sells ice comes at ten except when he doesn't. I warned her about the dog at number six. I explained which of the two markets cheats. None of this was difficult, and that is the strange part. I did not notice that it was English until she had gone inside, and I stood there holding the burned pot and feeling enormously pleased.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What would the writer have said a year ago?",
+     "options": [
+      "Very little",
+      "Something about the dog",
+      "A long story"
+     ],
+     "answer": "Very little"
+    },
+    {
+     "q": "What made the writer so pleased?",
+     "options": [
+      "Cooking perfect rice",
+      "Meeting the ice seller",
+      "Speaking English without noticing"
+     ],
+     "answer": "Speaking English without noticing"
+    },
+    {
+     "q": "What did the writer warn the neighbor about?",
+     "options": [
+      "The weather",
+      "The dog at number six",
+      "The ice seller"
+     ],
+     "answer": "The dog at number six"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi thường đi chợ vào sáng sớm.",
+    "answers": [
+     "I usually go to the market early in the morning.",
+     "I often go to the market early in the morning.",
+     "I usually go to market early in the morning."
+    ]
+   },
+   {
+    "vi": "Trước đây tôi hay ngủ dậy muộn.",
+    "answers": [
+     "I used to get up late.",
+     "I used to wake up late.",
+     "I used to sleep in.",
+     "I used to sleep late."
+    ]
+   },
+   {
+    "audio_id": "e355-d01",
+    "answers": [
+     "What's a normal day for you now?"
+    ]
+   },
+   {
+    "audio_id": "e355-d08",
+    "answers": [
+     "Started again the next day. That's the whole secret."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết về thói quen của bạn trước đây, hiện tại và năm tới.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tả một ngày của mình cho hàng xóm mới",
+  "role": "một người nước ngoài mới dọn đến"
+ },
+ "pron": {
+  "title": "Ôn lại những âm khó",
+  "explain": "Đọc lại những thứ đã luyện: âm cuối, /θ/ và /ð/, /ɪ/ và /iː/, /ʃ/ và /ʒ/. Chậm mà rõ vẫn hơn nhanh mà rơi âm.",
+  "words": [
+   {
+    "id": "w60-01",
+    "en": "think",
+    "ipa": "θɪŋk"
+   },
+   {
+    "id": "w60-02",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w60-03",
+    "en": "ship",
+    "ipa": "ʃɪp"
+   },
+   {
+    "id": "w60-04",
+    "en": "sheep",
+    "ipa": "ʃiːp"
+   },
+   {
+    "id": "w60-05",
+    "en": "last night",
+    "ipa": "læst naɪt"
+   },
+   {
+    "id": "w60-06",
+    "en": "usually",
+    "ipa": "ˈjuːʒuːəli"
+   },
+   {
+    "id": "w60-07",
+    "en": "walked",
+    "ipa": "wɔːkt"
+   }
+  ]
+ }
+}

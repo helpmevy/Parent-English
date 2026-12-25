@@ -1,0 +1,480 @@
+{
+ "day": 215,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Cuộc sống lý tưởng",
+ "hero": "🌈",
+ "goal": "Tả một cuộc sống mơ ước bằng would.",
+ "vocab": [
+  {
+   "id": "e215-v01",
+   "en": "ideal",
+   "vi": "lý tưởng",
+   "emoji": "🌟",
+   "ipa": "aɪˈdiəl"
+  },
+  {
+   "id": "e215-v02",
+   "en": "cottage",
+   "vi": "căn nhà gỗ nhỏ",
+   "emoji": "🛖",
+   "ipa": "ˈkɑːtɪdʒ"
+  },
+  {
+   "id": "e215-v03",
+   "en": "orchard",
+   "vi": "vườn cây ăn trái",
+   "emoji": "🍊",
+   "ipa": "ˈɔːrtʃərd"
+  },
+  {
+   "id": "e215-v04",
+   "en": "stream",
+   "vi": "con suối",
+   "emoji": "🏞️",
+   "ipa": "striːm"
+  },
+  {
+   "id": "e215-v05",
+   "en": "hammock",
+   "vi": "cái võng",
+   "emoji": "🛏️",
+   "ipa": "ˈhæmək"
+  },
+  {
+   "id": "e215-v06",
+   "en": "peace and quiet",
+   "vi": "sự yên tĩnh thanh bình",
+   "emoji": "🕊️",
+   "ipa": "piːs ænd kwaɪət"
+  },
+  {
+   "id": "e215-v07",
+   "en": "grow old",
+   "vi": "về già",
+   "emoji": "🧓",
+   "ipa": "ɡroʊ oʊld"
+  },
+  {
+   "id": "e215-v08",
+   "en": "guesthouse",
+   "vi": "nhà nghỉ nhỏ",
+   "emoji": "🏡",
+   "ipa": "ˈɡɛsthaʊs"
+  },
+  {
+   "id": "e215-v09",
+   "en": "come true",
+   "vi": "trở thành sự thật",
+   "emoji": "✨",
+   "ipa": "kʌm truː"
+  },
+  {
+   "id": "e215-v10",
+   "en": "pretend",
+   "vi": "giả vờ",
+   "emoji": "🎭",
+   "ipa": "prɪˈtɛnd"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e215-p01",
+   "en": "My ideal day would start without an alarm.",
+   "vi": "Ngày lý tưởng của tôi bắt đầu mà không có chuông báo thức.",
+   "reply_en": "What next?"
+  },
+  {
+   "id": "e215-p02",
+   "en": "I'd love to run a small guesthouse.",
+   "vi": "Tôi rất muốn mở một nhà nghỉ nhỏ.",
+   "reply_en": "Where would it be?"
+  },
+  {
+   "id": "e215-p03",
+   "en": "There'd be an orchard and a stream.",
+   "vi": "Ở đó sẽ có vườn cây và con suối.",
+   "reply_en": "It sounds like heaven."
+  },
+  {
+   "id": "e215-p04",
+   "en": "I hope your dream comes true.",
+   "vi": "Mong ước mơ của bạn thành hiện thực.",
+   "reply_en": "Thank you."
+  }
+ ],
+ "grammar_tip": {
+  "title": "would be, there'd be",
+  "explain_vi": "Kể điều tưởng tượng thì dùng would xuyên suốt: I'd get up, there'd be, we'd have. Không cần lặp if ở mỗi câu.",
+  "examples": [
+   "I'd have a dog.",
+   "It would be quiet."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e215-v08",
+   "say": "guesthouse",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhà nghỉ nhỏ",
+    "trở thành sự thật",
+    "vườn cây ăn trái"
+   ],
+   "answer": "nhà nghỉ nhỏ",
+   "show": "guesthouse: nhà nghỉ nhỏ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e215-v09",
+   "say": "come true",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "con suối",
+    "về già",
+    "trở thành sự thật"
+   ],
+   "answer": "trở thành sự thật",
+   "show": "come true: trở thành sự thật"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e215-v07",
+   "say": "grow old",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "guesthouse",
+    "grow old",
+    "pretend"
+   ],
+   "answer": "grow old",
+   "show": "grow old: về già"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e215-v01",
+   "say": "ideal",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "peace and quiet",
+    "ideal",
+    "orchard"
+   ],
+   "answer": "ideal",
+   "show": "ideal: lý tưởng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "stream",
+     "con suối"
+    ],
+    [
+     "ideal",
+     "lý tưởng"
+    ],
+    [
+     "peace and quiet",
+     "sự yên tĩnh thanh bình"
+    ],
+    [
+     "cottage",
+     "căn nhà gỗ nhỏ"
+    ],
+    [
+     "hammock",
+     "cái võng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "vườn cây ăn trái",
+   "options": [
+    "peace and quiet",
+    "cottage",
+    "orchard"
+   ],
+   "answer": "orchard"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giả vờ",
+   "options": [
+    "pretend",
+    "stream",
+    "come true"
+   ],
+   "answer": "pretend"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I want to grow ___ near the sea.",
+   "options": [
+    "age",
+    "old",
+    "olds"
+   ],
+   "answer": "old",
+   "show": "I want to grow old near the sea."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If I could live anywhere, I ___ in the hills.",
+   "options": [
+    "lived",
+    "lives",
+    "would live"
+   ],
+   "answer": "would live",
+   "show": "If I could live anywhere, I would live in the hills."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd love ___ a guesthouse one day.",
+   "options": [
+    "to run",
+    "run",
+    "running"
+   ],
+   "answer": "to run",
+   "show": "I'd love to run a guesthouse one day."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "In my ideal house, there ___ a big kitchen.",
+   "options": [
+    "will been",
+    "would have",
+    "would be"
+   ],
+   "answer": "would be",
+   "show": "In my ideal house, there would be a big kitchen."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ngày lý tưởng của tôi bắt đầu mà không có chuông báo thức.",
+   "words": [
+    "start",
+    "an",
+    "ideal",
+    "my",
+    "would",
+    "alarm",
+    "without",
+    "day"
+   ],
+   "answer": "my ideal day would start without an alarm",
+   "show": "My ideal day would start without an alarm."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ở đó sẽ có vườn cây và con suối.",
+   "words": [
+    "a",
+    "orchard",
+    "and",
+    "an",
+    "be",
+    "There'd",
+    "stream"
+   ],
+   "answer": "There'd be an orchard and a stream",
+   "show": "There'd be an orchard and a stream."
+  },
+  {
+   "type": "type",
+   "audio_id": "e215-p03",
+   "say": "There'd be an orchard and a stream.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "There'd be an orchard and a stream."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e215-d01",
+     "who": "A",
+     "en": "Describe your perfect life. No limits.",
+     "vi": ""
+    },
+    {
+     "id": "e215-d02",
+     "who": "B",
+     "en": "I'd live in a wooden house beside a stream.",
+     "vi": ""
+    },
+    {
+     "id": "e215-d03",
+     "who": "A",
+     "en": "What would you do all day?",
+     "vi": ""
+    },
+    {
+     "id": "e215-d04",
+     "who": "B",
+     "en": "In the morning I'd pick fruit. In the afternoon I'd lie in a hammock.",
+     "vi": ""
+    },
+    {
+     "id": "e215-d05",
+     "who": "A",
+     "en": "Wouldn't you get bored?",
+     "vi": ""
+    },
+    {
+     "id": "e215-d06",
+     "who": "B",
+     "en": "I'd run a tiny guesthouse with two rooms, so there'd be people to talk to.",
+     "vi": ""
+    },
+    {
+     "id": "e215-d07",
+     "who": "A",
+     "en": "Would there be internet?",
+     "vi": ""
+    },
+    {
+     "id": "e215-d08",
+     "who": "B",
+     "en": "For the guests, yes. I'd pretend I didn't know the password.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How many rooms would the guesthouse have?",
+     "options": [
+      "Ten",
+      "One",
+      "Two"
+     ],
+     "answer": "Two"
+    },
+    {
+     "q": "What would the speaker pretend?",
+     "options": [
+      "That the internet was broken",
+      "Not to know the password",
+      "That rooms were free"
+     ],
+     "answer": "Not to know the password"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r215",
+   "text": "Thirty years ago, my parents had a dream: a house with a yard, two children who finished school and a motorbike that started the first time. They have the house. We both finished school. The motorbike still has to be kicked five times. When I asked them about their new dream, my mother said, \"Grandchildren.\" My father said, \"A new motorbike.\" So last month, for their anniversary, my brother and I bought them one. It is dark red, it starts the first time, and it makes almost no sound. My father rode it around the yard twice and thanked us. The next morning I heard a familiar noise. Kick. Kick. Kick. Kick. Kick. He was on the old one. \"The new one is too quiet,\" he said. \"How would your mother know I'm coming home?\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was wrong with the old motorbike?",
+     "options": [
+      "It was hard to start",
+      "It was too quiet",
+      "It used too much gas"
+     ],
+     "answer": "It was hard to start"
+    },
+    {
+     "q": "What is the mother's new dream?",
+     "options": [
+      "A motorbike",
+      "A bigger yard",
+      "Grandchildren"
+     ],
+     "answer": "Grandchildren"
+    },
+    {
+     "q": "Why does the father still ride the old motorbike?",
+     "options": [
+      "The new one is too quiet",
+      "The new one has broken down",
+      "The new one is too big"
+     ],
+     "answer": "The new one is too quiet"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi rất muốn mở một quán ăn nhỏ.",
+    "answers": [
+     "I would love to run a small restaurant.",
+     "I would love to open a small restaurant."
+    ]
+   },
+   {
+    "vi": "Ở đó sẽ có nhiều cây.",
+    "answers": [
+     "There would be many trees.",
+     "There would be a lot of trees.",
+     "There would be lots of trees."
+    ]
+   },
+   {
+    "audio_id": "e215-d02",
+    "answers": [
+     "I'd live in a wooden house beside a stream."
+    ]
+   },
+   {
+    "audio_id": "e215-d01",
+    "answers": [
+     "Describe your perfect life. No limits."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Tả một ngày lý tưởng của bạn, từ sáng đến tối.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Vẽ ra một ngày lý tưởng và được hỏi kỹ",
+  "role": "một người bạn tò mò về ước mơ của tôi"
+ },
+ "pron": {
+  "title": "Rút gọn 'd",
+  "explain": "would rút thành 'd, chỉ còn một âm /d/ rất nhẹ sau đại từ. Nghe kỹ để không nhầm I like với I'd like.",
+  "words": [
+   {
+    "id": "w36-01",
+    "en": "I'd",
+    "ipa": "aɪd"
+   },
+   {
+    "id": "w36-02",
+    "en": "you'd",
+    "ipa": "juːd"
+   },
+   {
+    "id": "w36-03",
+    "en": "she'd",
+    "ipa": "ʃiːd"
+   },
+   {
+    "id": "w36-04",
+    "en": "we'd",
+    "ipa": "wiːd"
+   },
+   {
+    "id": "w36-05",
+    "en": "they'd",
+    "ipa": "ðeɪd"
+   },
+   {
+    "id": "w36-06",
+    "en": "I'd like",
+    "ipa": "aɪd laɪk"
+   }
+  ]
+ }
+}

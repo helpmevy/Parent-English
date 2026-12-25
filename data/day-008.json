@@ -1,266 +1,464 @@
 {
-  "day": 8,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Mô tả người thân",
-  "hero": "👵",
-  "goal": "Cuối ngày bạn có thể: Nói người thân là ai, bao nhiêu tuổi, gia đình có mấy người.",
-  "vocab": [
-    {
-      "id": "d008-v01",
-      "en": "grandfather",
-      "vi": "ông",
-      "pron_vi": "grăn-pha-đờ",
-      "emoji": "👴"
-    },
-    {
-      "id": "d008-v02",
-      "en": "grandmother",
-      "vi": "bà",
-      "pron_vi": "grăn-mắ-đờ",
-      "emoji": "👵"
-    },
-    {
-      "id": "d008-v03",
-      "en": "baby",
-      "vi": "em bé",
-      "pron_vi": "bây-bi",
-      "emoji": "👶"
-    },
-    {
-      "id": "d008-v04",
-      "en": "boy",
-      "vi": "bé trai",
-      "pron_vi": "boi",
-      "emoji": "👦"
-    },
-    {
-      "id": "d008-v05",
-      "en": "girl",
-      "vi": "bé gái",
-      "pron_vi": "gớl",
-      "emoji": "👧"
-    },
-    {
-      "id": "d008-v06",
-      "en": "man",
-      "vi": "đàn ông",
-      "pron_vi": "man",
-      "emoji": "👨"
-    },
-    {
-      "id": "d008-v07",
-      "en": "woman",
-      "vi": "phụ nữ",
-      "pron_vi": "gu-mần",
-      "emoji": "👩"
-    },
-    {
-      "id": "d008-v08",
-      "en": "family",
-      "vi": "gia đình",
-      "pron_vi": "phăm-mờ-li",
-      "emoji": "👨‍👩‍👧"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d008-p01",
-      "en": "He is my brother.",
-      "vi": "Anh ấy là anh trai tôi.",
-      "reply_en": "How old is he?"
-    },
-    {
-      "id": "d008-p02",
-      "en": "She is my sister.",
-      "vi": "Cô ấy là chị gái tôi.",
-      "reply_en": "Nice!"
-    },
-    {
-      "id": "d008-p03",
-      "en": "My mother is fifty-five years old.",
-      "vi": "Mẹ tôi 55 tuổi.",
-      "reply_en": "She looks young."
-    },
-    {
-      "id": "d008-p04",
-      "en": "How many people are in your family?",
-      "vi": "Gia đình bạn có mấy người?",
-      "reply_en": "There are four people."
-    }
-  ],
-  "grammar_tip": {
-    "title": "he / she / it + is",
-    "explain_vi": "He (anh ấy), she (cô ấy), it (nó) đi với is. Nói tắt: he's, she's. Hỏi: Is he...? Trả lời: Yes, he is.",
-    "examples": [
-      "He is tall. = He's tall.",
-      "Is she your sister? - Yes, she is."
-    ]
+ "day": 8,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Hỏi và phủ định với be",
+ "hero": "❓",
+ "goal": "Đặt câu hỏi Có/Không và trả lời ngắn.",
+ "vocab": [
+  {
+   "id": "e008-v01",
+   "en": "tall",
+   "vi": "cao",
+   "emoji": "🦒",
+   "ipa": "tɔːl"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d008-v02",
-      "options": [
-        "girl",
-        "grandmother",
-        "family"
-      ],
-      "answer": "grandmother"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d008-v06",
-      "options": [
-        "grandfather",
-        "man",
-        "woman"
-      ],
-      "answer": "man"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d008-v08",
-      "options": [
-        "family",
-        "woman",
-        "grandmother"
-      ],
-      "answer": "family"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d008-v07",
-      "options": [
-        "girl",
-        "woman",
-        "man"
-      ],
-      "answer": "woman"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "woman",
-          "phụ nữ"
-        ],
-        [
-          "family",
-          "gia đình"
-        ],
-        [
-          "man",
-          "đàn ông"
-        ],
-        [
-          "grandmother",
-          "bà"
-        ],
-        [
-          "grandfather",
-          "ông"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "phụ nữ",
-      "options": [
-        "woman",
-        "grandmother",
-        "boy"
-      ],
-      "answer": "woman"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đàn ông",
-      "options": [
-        "woman",
-        "grandmother",
-        "man"
-      ],
-      "answer": "man"
-    },
-    {
-      "type": "arrange",
-      "vi": "Anh ấy là anh trai tôi.",
-      "words": [
-        "He",
-        "brother.",
-        "is",
-        "my"
-      ],
-      "answer": "He is my brother."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cô ấy là chị gái tôi.",
-      "words": [
-        "sister.",
-        "my",
-        "She",
-        "is"
-      ],
-      "answer": "She is my sister."
-    },
-    {
-      "type": "arrange",
-      "vi": "Mẹ tôi 55 tuổi.",
-      "words": [
-        "is",
-        "years",
-        "My",
-        "fifty-five",
-        "old.",
-        "mother"
-      ],
-      "answer": "My mother is fifty-five years old."
-    },
-    {
-      "type": "arrange",
-      "vi": "Gia đình bạn có mấy người?",
-      "words": [
-        "family?",
-        "are",
-        "many",
-        "How",
-        "your",
-        "people",
-        "in"
-      ],
-      "answer": "How many people are in your family?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "He is my ____.",
-      "options": [
-        "brother",
-        "family",
-        "baby"
-      ],
-      "answer": "brother"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "She is my ____.",
-      "options": [
-        "family",
-        "grandfather",
-        "sister"
-      ],
-      "answer": "sister"
-    }
-  ],
-  "review_from": [
-    5,
-    7
-  ],
-  "speaking": {
-    "scenario_vi": "Mô tả người thân: là ai, bao nhiêu tuổi, trong gia đình có mấy người",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 8/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Nói người thân là ai, bao nhiêu tuổi, gia đình có mấy người.\nTÌNH HUỐNG: Mô tả người thân: là ai, bao nhiêu tuổi, trong gia đình có mấy người. Bạn đóng vai đồng nghiệp tò mò về gia đình học viên; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): He is my brother.; She is my sister.; My mother is fifty-five years old.; How many people are in your family?; grandfather; grandmother; baby; boy\nCỤM CŨ CẦN GÀI LẠI: This is my wife.; These are my children.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e008-v02",
+   "en": "short",
+   "vi": "thấp, ngắn",
+   "emoji": "📏",
+   "ipa": "ʃɔːrt"
+  },
+  {
+   "id": "e008-v03",
+   "en": "big",
+   "vi": "to, lớn",
+   "emoji": "🐘",
+   "ipa": "bɪɡ"
+  },
+  {
+   "id": "e008-v04",
+   "en": "small",
+   "vi": "nhỏ",
+   "emoji": "🐭",
+   "ipa": "smɔːl"
+  },
+  {
+   "id": "e008-v05",
+   "en": "new",
+   "vi": "mới",
+   "emoji": "🆕",
+   "ipa": "nuː"
+  },
+  {
+   "id": "e008-v06",
+   "en": "old",
+   "vi": "cũ, già",
+   "emoji": "🏚️",
+   "ipa": "oʊld"
+  },
+  {
+   "id": "e008-v07",
+   "en": "kind",
+   "vi": "tốt bụng",
+   "emoji": "💗",
+   "ipa": "kaɪnd"
+  },
+  {
+   "id": "e008-v08",
+   "en": "strong",
+   "vi": "khỏe mạnh",
+   "emoji": "💪",
+   "ipa": "strɔːŋ"
+  },
+  {
+   "id": "e008-v09",
+   "en": "easy",
+   "vi": "dễ",
+   "emoji": "🧩",
+   "ipa": "ˈiːzi"
+  },
+  {
+   "id": "e008-v10",
+   "en": "difficult",
+   "vi": "khó",
+   "emoji": "🧗",
+   "ipa": "ˈdɪfɪkəlt"
+  },
+  {
+   "id": "e008-v11",
+   "en": "good",
+   "vi": "tốt",
+   "emoji": "👍",
+   "ipa": "ɡʊd"
+  },
+  {
+   "id": "e008-v12",
+   "en": "bad",
+   "vi": "tệ, xấu",
+   "emoji": "👎",
+   "ipa": "bæd"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e008-p01",
+   "en": "Is he tall?",
+   "vi": "Anh ấy cao không?",
+   "reply_en": "Yes, he is."
+  },
+  {
+   "id": "e008-p02",
+   "en": "Are they new?",
+   "vi": "Họ là người mới à?",
+   "reply_en": "No, they aren't."
+  },
+  {
+   "id": "e008-p03",
+   "en": "Is it difficult?",
+   "vi": "Cái này khó không?",
+   "reply_en": "No, it isn't. It's easy."
+  },
+  {
+   "id": "e008-p04",
+   "en": "My house is not big.",
+   "vi": "Nhà tôi không to.",
+   "reply_en": "But it's nice!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Hỏi và phủ định với be",
+  "explain_vi": "Đưa am/is/are lên đầu để hỏi. Thêm not để phủ định: isn't, aren't, I'm not. Trả lời ngắn: Yes, he is. No, he isn't.",
+  "examples": [
+   "Is she kind? Yes, she is.",
+   "Are you busy? No, I'm not."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e008-v09",
+   "say": "easy",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cũ, già",
+    "dễ",
+    "khó"
+   ],
+   "answer": "dễ",
+   "show": "easy: dễ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e008-v08",
+   "say": "strong",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "dễ",
+    "khỏe mạnh",
+    "to, lớn"
+   ],
+   "answer": "khỏe mạnh",
+   "show": "strong: khỏe mạnh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e008-v06",
+   "say": "old",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "bad",
+    "old",
+    "good"
+   ],
+   "answer": "old",
+   "show": "old: cũ, già"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e008-v02",
+   "say": "short",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "easy",
+    "short",
+    "old"
+   ],
+   "answer": "short",
+   "show": "short: thấp, ngắn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "short",
+     "thấp, ngắn"
+    ],
+    [
+     "big",
+     "to, lớn"
+    ],
+    [
+     "small",
+     "nhỏ"
+    ],
+    [
+     "old",
+     "cũ, già"
+    ],
+    [
+     "difficult",
+     "khó"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tệ, xấu",
+   "options": [
+    "bad",
+    "old",
+    "strong"
+   ],
+   "answer": "bad"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cao",
+   "options": [
+    "tall",
+    "bad",
+    "strong"
+   ],
+   "answer": "tall"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Is it easy? Yes, it ___.",
+   "options": [
+    "are",
+    "is",
+    "does"
+   ],
+   "answer": "is",
+   "show": "Is it easy? Yes, it is."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "No, they ___.",
+   "options": [
+    "am not",
+    "aren't",
+    "isn't"
+   ],
+   "answer": "aren't",
+   "show": "No, they aren't."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm ___ old.",
+   "options": [
+    "don't",
+    "not",
+    "no"
+   ],
+   "answer": "not",
+   "show": "I'm not old."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ he strong?",
+   "options": [
+    "Am",
+    "Are",
+    "Is"
+   ],
+   "answer": "Is",
+   "show": "Is he strong?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Cái này khó không?",
+   "words": [
+    "is",
+    "difficult",
+    "it"
+   ],
+   "answer": "is it difficult",
+   "show": "Is it difficult?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Họ là người mới à?",
+   "words": [
+    "Are",
+    "new",
+    "they"
+   ],
+   "answer": "Are they new",
+   "show": "Are they new?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e008-p03",
+   "say": "Is it difficult?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Is it difficult?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e008-d01",
+     "who": "A",
+     "en": "Is your new boss nice?",
+     "vi": "Sếp mới của bạn dễ mến không?"
+    },
+    {
+     "id": "e008-d02",
+     "who": "B",
+     "en": "Yes, she is. She's very kind.",
+     "vi": "Có. Chị ấy rất tốt bụng."
+    },
+    {
+     "id": "e008-d03",
+     "who": "A",
+     "en": "Is she tall?",
+     "vi": "Chị ấy cao không?"
+    },
+    {
+     "id": "e008-d04",
+     "who": "B",
+     "en": "No, she isn't. She's short.",
+     "vi": "Không. Chị ấy thấp."
+    },
+    {
+     "id": "e008-d05",
+     "who": "A",
+     "en": "Is the job difficult?",
+     "vi": "Công việc khó không?"
+    },
+    {
+     "id": "e008-d06",
+     "who": "B",
+     "en": "No, it isn't. It's easy.",
+     "vi": "Không. Nó dễ."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Sếp mới là người thế nào?",
+     "options": [
+      "khó tính",
+      "lười",
+      "tốt bụng"
+     ],
+     "answer": "tốt bụng"
+    },
+    {
+     "q": "Công việc thế nào?",
+     "options": [
+      "dễ",
+      "khó",
+      "mệt"
+     ],
+     "answer": "dễ"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r008",
+   "text": "This is my house. It is not big, but it is nice. The kitchen is small. The bedroom is new. My neighbors are kind. They are not old.",
+   "vi": "Đây là nhà tôi. Nhà không to nhưng đẹp. Bếp nhỏ. Phòng ngủ mới. Hàng xóm tốt bụng. Họ không già.",
+   "questions": [
+    {
+     "q": "Ngôi nhà thế nào?",
+     "options": [
+      "mới và to",
+      "nhỏ nhưng đẹp",
+      "to và cũ"
+     ],
+     "answer": "nhỏ nhưng đẹp"
+    },
+    {
+     "q": "Hàng xóm thế nào?",
+     "options": [
+      "già",
+      "khó tính",
+      "tốt bụng"
+     ],
+     "answer": "tốt bụng"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Anh ấy có cao không?",
+    "answers": [
+     "Is he tall?"
+    ]
+   },
+   {
+    "vi": "Nó không khó.",
+    "answers": [
+     "It is not difficult."
+    ]
+   },
+   {
+    "audio_id": "e008-d01",
+    "answers": [
+     "Is your new boss nice?"
+    ]
+   },
+   {
+    "audio_id": "e008-d05",
+    "answers": [
+     "Is the job difficult?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "My house is not big."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi về sếp mới và công việc mới",
+  "role": "một người bạn tò mò về chỗ làm của tôi"
+ },
+ "pron": {
+  "title": "Âm /s/ và /z/ cuối từ",
+  "explain": "Is, his đọc /z/ (rung cổ); nice, yes đọc /s/ (chỉ có hơi). Đừng bỏ âm này.",
+  "words": [
+   {
+    "id": "w02-01",
+    "en": "is",
+    "ipa": "ɪz"
+   },
+   {
+    "id": "w02-02",
+    "en": "his",
+    "ipa": "hɪz"
+   },
+   {
+    "id": "w02-03",
+    "en": "yes",
+    "ipa": "jɛs"
+   },
+   {
+    "id": "w02-04",
+    "en": "nice",
+    "ipa": "naɪs"
+   },
+   {
+    "id": "w02-05",
+    "en": "nurse",
+    "ipa": "nɜːrs"
+   },
+   {
+    "id": "w02-06",
+    "en": "glasses",
+    "ipa": "ˈɡlæsɪz"
+   }
+  ]
+ }
 }

@@ -1,0 +1,462 @@
+{
+ "day": 351,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Buổi chiều gặp sự cố",
+ "hero": "🩹",
+ "goal": "Tả chỗ đau, hỏi mua thuốc và nghe dặn dùng.",
+ "vocab": [
+  {
+   "id": "e351-v01",
+   "en": "sprain",
+   "vi": "bong gân",
+   "emoji": "🦶",
+   "ipa": "spreɪn"
+  },
+  {
+   "id": "e351-v02",
+   "en": "blister",
+   "vi": "vết phồng rộp",
+   "emoji": "🫧",
+   "ipa": "ˈblɪstər"
+  },
+  {
+   "id": "e351-v03",
+   "en": "sunburn",
+   "vi": "cháy nắng",
+   "emoji": "🥵",
+   "ipa": "ˈsʌnbɜːrn"
+  },
+  {
+   "id": "e351-v04",
+   "en": "bandage",
+   "vi": "băng gạc",
+   "emoji": "🩹",
+   "ipa": "ˈbændɪdʒ"
+  },
+  {
+   "id": "e351-v05",
+   "en": "over the counter",
+   "vi": "mua không cần đơn",
+   "emoji": "🏪",
+   "ipa": "ˈoʊvər ðə ˈkaʊntər"
+  },
+  {
+   "id": "e351-v06",
+   "en": "dosage",
+   "vi": "liều lượng uống",
+   "emoji": "🥄",
+   "ipa": "ˈdoʊsɪdʒ"
+  },
+  {
+   "id": "e351-v07",
+   "en": "drowsy",
+   "vi": "lơ mơ buồn ngủ",
+   "emoji": "😪",
+   "ipa": "ˈdraʊsi"
+  },
+  {
+   "id": "e351-v08",
+   "en": "side effect",
+   "vi": "tác dụng phụ",
+   "emoji": "⚠️",
+   "ipa": "saɪd ɪˈfɛkt"
+  },
+  {
+   "id": "e351-v09",
+   "en": "feel faint",
+   "vi": "choáng muốn xỉu",
+   "emoji": "😵",
+   "ipa": "fiːl feɪnt"
+  },
+  {
+   "id": "e351-v10",
+   "en": "bruise",
+   "vi": "vết bầm",
+   "emoji": "🟣",
+   "ipa": "bruːz"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e351-p01",
+   "en": "I think I've sprained my ankle.",
+   "vi": "Tôi nghĩ mình bị bong gân mắt cá rồi.",
+   "reply_en": "Can you stand on it?"
+  },
+  {
+   "id": "e351-p02",
+   "en": "Is it available over the counter?",
+   "vi": "Thuốc này mua không cần đơn được chứ?",
+   "reply_en": "Yes, it is."
+  },
+  {
+   "id": "e351-p03",
+   "en": "Will it make me drowsy?",
+   "vi": "Uống vào có buồn ngủ không?",
+   "reply_en": "It might."
+  },
+  {
+   "id": "e351-p04",
+   "en": "How many should I take at a time?",
+   "vi": "Mỗi lần uống mấy viên?",
+   "reply_en": "Two tablets."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Tả triệu chứng",
+  "explain_vi": "I've + phân từ: vừa bị. I've been + V-ing: kéo dài. It hurts when I... I'm allergic to... Nói từ bao giờ bằng since hoặc for.",
+  "examples": [
+   "It hurts when I walk.",
+   "I've been feeling sick since noon."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e351-v03",
+   "say": "sunburn",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cháy nắng",
+    "bong gân",
+    "mua không cần đơn"
+   ],
+   "answer": "cháy nắng",
+   "show": "sunburn: cháy nắng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e351-v02",
+   "say": "blister",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "băng gạc",
+    "vết phồng rộp",
+    "tác dụng phụ"
+   ],
+   "answer": "vết phồng rộp",
+   "show": "blister: vết phồng rộp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e351-v09",
+   "say": "feel faint",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sprain",
+    "dosage",
+    "feel faint"
+   ],
+   "answer": "feel faint",
+   "show": "feel faint: choáng muốn xỉu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e351-v05",
+   "say": "over the counter",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "over the counter",
+    "feel faint",
+    "side effect"
+   ],
+   "answer": "over the counter",
+   "show": "over the counter: mua không cần đơn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "dosage",
+     "liều lượng uống"
+    ],
+    [
+     "over the counter",
+     "mua không cần đơn"
+    ],
+    [
+     "drowsy",
+     "lơ mơ buồn ngủ"
+    ],
+    [
+     "sprain",
+     "bong gân"
+    ],
+    [
+     "feel faint",
+     "choáng muốn xỉu"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "liều lượng uống",
+   "options": [
+    "over the counter",
+    "bandage",
+    "dosage"
+   ],
+   "answer": "dosage"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lơ mơ buồn ngủ",
+   "options": [
+    "side effect",
+    "dosage",
+    "drowsy"
+   ],
+   "answer": "drowsy"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My ankle hurts ___ I stand on it.",
+   "options": [
+    "during",
+    "with",
+    "when"
+   ],
+   "answer": "when",
+   "show": "My ankle hurts when I stand on it."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've had this headache ___ this morning.",
+   "options": [
+    "from",
+    "for",
+    "since"
+   ],
+   "answer": "since",
+   "show": "I've had this headache since this morning."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Are you allergic ___ any medicine?",
+   "options": [
+    "with",
+    "of",
+    "to"
+   ],
+   "answer": "to",
+   "show": "Are you allergic to any medicine?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Take two tablets every six ___.",
+   "options": [
+    "o'clock",
+    "hour",
+    "hours"
+   ],
+   "answer": "hours",
+   "show": "Take two tablets every six hours."
+  },
+  {
+   "type": "arrange",
+   "vi": "Thuốc này mua không cần đơn được chứ?",
+   "words": [
+    "counter",
+    "available",
+    "the",
+    "over",
+    "it",
+    "is"
+   ],
+   "answer": "is it available over the counter",
+   "show": "Is it available over the counter?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Uống vào có buồn ngủ không?",
+   "words": [
+    "drowsy",
+    "make",
+    "will",
+    "me",
+    "it"
+   ],
+   "answer": "will it make me drowsy",
+   "show": "Will it make me drowsy?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e351-p03",
+   "say": "Will it make me drowsy?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Will it make me drowsy?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e351-d01",
+     "who": "A",
+     "en": "I slipped on the museum steps. Can you look at this?",
+     "vi": ""
+    },
+    {
+     "id": "e351-d02",
+     "who": "B",
+     "en": "Oh, that's quite swollen. Can you move your toes?",
+     "vi": ""
+    },
+    {
+     "id": "e351-d03",
+     "who": "A",
+     "en": "Yes, but it hurts to stand.",
+     "vi": ""
+    },
+    {
+     "id": "e351-d04",
+     "who": "B",
+     "en": "It's probably a sprain. Ice it and keep it raised.",
+     "vi": ""
+    },
+    {
+     "id": "e351-d05",
+     "who": "A",
+     "en": "I'm supposed to walk around the old town tonight.",
+     "vi": ""
+    },
+    {
+     "id": "e351-d06",
+     "who": "B",
+     "en": "I'd advise against it.",
+     "vi": ""
+    },
+    {
+     "id": "e351-d07",
+     "who": "A",
+     "en": "Is there anything for the pain?",
+     "vi": ""
+    },
+    {
+     "id": "e351-d08",
+     "who": "B",
+     "en": "This one. Two now, and no more than six in a day.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What happened to the visitor?",
+     "options": [
+      "A crash with a tram",
+      "A bad meal",
+      "A slip on the museum steps"
+     ],
+     "answer": "A slip on the museum steps"
+    },
+    {
+     "q": "What advice is given?",
+     "options": [
+      "Walk on it as usual",
+      "Ice it and keep it raised",
+      "Go to work early"
+     ],
+     "answer": "Ice it and keep it raised"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r351",
+   "text": "In the afternoon my ankle swelled like a dumpling, and I limped into a pharmacy. I had never learned the English word for that part. I pointed and said, \"My foot neck is angry.\" The pharmacist did not laugh, for which I remain grateful. She asked me to show her where, gave me the word \"ankle\" and waited while I said it. She asked whether I had heard a crack, whether I could put weight on it and whether I was taking anything else. Each question came slowly, and when I did not understand, she acted it out with great seriousness, including the crack. In fifteen minutes I left with a bandage, some tablets and three new words. She also told me to see a doctor if it was no better in two days, and wrote the name of a clinic on the bag.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How did the writer first describe the ankle?",
+     "options": [
+      "As broken in two",
+      "As a headache",
+      "As an angry \"foot neck\""
+     ],
+     "answer": "As an angry \"foot neck\""
+    },
+    {
+     "q": "What did the pharmacist do when the writer didn't understand?",
+     "options": [
+      "Spoke much faster",
+      "Called for help",
+      "Acted it out"
+     ],
+     "answer": "Acted it out"
+    },
+    {
+     "q": "How many new words did the writer learn there?",
+     "options": [
+      "Two",
+      "Fifteen",
+      "Three"
+     ],
+     "answer": "Three"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi bị đau đầu từ sáng nay.",
+    "answers": [
+     "I have had a headache since this morning.",
+     "I have had a headache since the morning."
+    ]
+   },
+   {
+    "vi": "Thuốc này ngày uống mấy lần?",
+    "answers": [
+     "How many times a day should I take this?",
+     "How often should I take this?",
+     "How many times a day should I take this medicine?",
+     "How often should I take this medicine?"
+    ]
+   },
+   {
+    "audio_id": "e351-d06",
+    "answers": [
+     "I'd advise against it."
+    ]
+   },
+   {
+    "audio_id": "e351-d02",
+    "answers": [
+     "Oh, that's quite swollen. Can you move your toes?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Bạn bị trẹo chân khi đi chơi. Viết chuyện xảy ra và lời dặn của dược sĩ.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bị trẹo chân khi đi tham quan và vào hiệu thuốc",
+  "role": "dược sĩ hỏi kỹ"
+ },
+ "pron": {
+  "title": "Tự ghi âm để chữa lỗi",
+  "explain": "Đọc một đoạn, ghi âm, nghe lại rồi so với giọng mẫu. Mỗi lần chỉ sửa một điều, ví dụ âm cuối. Tai mình sẽ thính dần lên.",
+  "words": [
+   {
+    "id": "w59-01",
+    "en": "I booked a room online",
+    "ipa": "aɪ bʊkt ə ruːm ˈɑːnlaɪn"
+   },
+   {
+    "id": "w59-02",
+    "en": "could you tell me where it is",
+    "ipa": "kʊd juː tɛl miː wɛr ɪt ɪz"
+   },
+   {
+    "id": "w59-03",
+    "en": "I'd like to change my seat",
+    "ipa": "aɪd laɪk tuː tʃeɪndʒ maɪ siːt"
+   }
+  ]
+ }
+}

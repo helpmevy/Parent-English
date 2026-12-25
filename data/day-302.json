@@ -1,0 +1,493 @@
+{
+ "day": 302,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Dẫn ý trong bài nói",
+ "hero": "🧭",
+ "goal": "Chuyển ý rõ ràng để người nghe không lạc.",
+ "vocab": [
+  {
+   "id": "e302-v01",
+   "en": "section",
+   "vi": "phần mục",
+   "emoji": "📑",
+   "ipa": "ˈsɛkʃən"
+  },
+  {
+   "id": "e302-v02",
+   "en": "moving on",
+   "vi": "chuyển sang ý kế",
+   "emoji": "➡️",
+   "ipa": "ˈmuːvɪŋ ɔːn"
+  },
+  {
+   "id": "e302-v03",
+   "en": "turn to",
+   "vi": "quay sang bàn về",
+   "emoji": "🔄",
+   "ipa": "tɜːrn tuː"
+  },
+  {
+   "id": "e302-v04",
+   "en": "as I mentioned",
+   "vi": "như tôi đã nêu",
+   "emoji": "🔙",
+   "ipa": "æz aɪ ˈmɛnʃənd"
+  },
+  {
+   "id": "e302-v05",
+   "en": "in addition",
+   "vi": "thêm vào đó",
+   "emoji": "➕",
+   "ipa": "ɪn əˈdɪʃən"
+  },
+  {
+   "id": "e302-v06",
+   "en": "on top of that",
+   "vi": "chưa hết đâu",
+   "emoji": "📈",
+   "ipa": "ɔːn tɑːp ʌv ðæt"
+  },
+  {
+   "id": "e302-v07",
+   "en": "in particular",
+   "vi": "đặc biệt là",
+   "emoji": "🔦",
+   "ipa": "ɪn pərˈtɪkjʊlər"
+  },
+  {
+   "id": "e302-v08",
+   "en": "recap",
+   "vi": "điểm lại",
+   "emoji": "🔁",
+   "ipa": "ˈriːkæp"
+  },
+  {
+   "id": "e302-v09",
+   "en": "keep track",
+   "vi": "theo cho kịp",
+   "emoji": "👣",
+   "ipa": "kiːp træk"
+  },
+  {
+   "id": "e302-v10",
+   "en": "signpost",
+   "vi": "lời dẫn đường",
+   "emoji": "🪧",
+   "ipa": "ˈsaɪnpoʊst"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e302-p01",
+   "en": "Now let's move on to costs.",
+   "vi": "Giờ ta chuyển sang phần chi phí.",
+   "reply_en": "At last."
+  },
+  {
+   "id": "e302-p02",
+   "en": "As I mentioned earlier, demand is growing.",
+   "vi": "Như tôi đã nói lúc nãy, nhu cầu đang tăng.",
+   "reply_en": "By how much?"
+  },
+  {
+   "id": "e302-p03",
+   "en": "That brings me to my next point.",
+   "vi": "Điều đó dẫn tôi tới ý tiếp theo.",
+   "reply_en": "Which is?"
+  },
+  {
+   "id": "e302-p04",
+   "en": "Let me quickly recap.",
+   "vi": "Để tôi điểm lại thật nhanh.",
+   "reply_en": "Please do."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Lời dẫn đường",
+  "explain_vi": "Báo trước khi rẽ ý: Moving on..., Turning to..., This brings me to... Quay lại: As I said... Gom ý: To recap... Người nghe không lật lại được nên mình phải dẫn.",
+  "examples": [
+   "Now I'd like to turn to staffing.",
+   "So, to recap."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e302-v08",
+   "say": "recap",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "điểm lại",
+    "chuyển sang ý kế",
+    "như tôi đã nêu"
+   ],
+   "answer": "điểm lại",
+   "show": "recap: điểm lại"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e302-v02",
+   "say": "moving on",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "quay sang bàn về",
+    "chuyển sang ý kế",
+    "điểm lại"
+   ],
+   "answer": "chuyển sang ý kế",
+   "show": "moving on: chuyển sang ý kế"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e302-v10",
+   "say": "signpost",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "in particular",
+    "section",
+    "signpost"
+   ],
+   "answer": "signpost",
+   "show": "signpost: lời dẫn đường"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e302-v04",
+   "say": "as I mentioned",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "in addition",
+    "as I mentioned",
+    "section"
+   ],
+   "answer": "as I mentioned",
+   "show": "as I mentioned: như tôi đã nêu"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "signpost",
+     "lời dẫn đường"
+    ],
+    [
+     "in addition",
+     "thêm vào đó"
+    ],
+    [
+     "moving on",
+     "chuyển sang ý kế"
+    ],
+    [
+     "as I mentioned",
+     "như tôi đã nêu"
+    ],
+    [
+     "section",
+     "phần mục"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thêm vào đó",
+   "options": [
+    "moving on",
+    "in addition",
+    "as I mentioned"
+   ],
+   "answer": "in addition"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chưa hết đâu",
+   "options": [
+    "on top of that",
+    "recap",
+    "as I mentioned"
+   ],
+   "answer": "on top of that"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let's move ___ to the budget.",
+   "options": [
+    "on",
+    "in",
+    "up"
+   ],
+   "answer": "on",
+   "show": "Let's move on to the budget."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Turning ___ the next slide, you can see the figures.",
+   "options": [
+    "to",
+    "at",
+    "for"
+   ],
+   "answer": "to",
+   "show": "Turning to the next slide, you can see the figures."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That brings me ___ my second point.",
+   "options": [
+    "at",
+    "to",
+    "in"
+   ],
+   "answer": "to",
+   "show": "That brings me to my second point."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "As I ___ earlier, we need more space.",
+   "options": [
+    "mention",
+    "mentioning",
+    "mentioned"
+   ],
+   "answer": "mentioned",
+   "show": "As I mentioned earlier, we need more space."
+  },
+  {
+   "type": "arrange",
+   "vi": "Như tôi đã nói lúc nãy, nhu cầu đang tăng.",
+   "words": [
+    "as",
+    "I",
+    "earlier",
+    "is",
+    "mentioned",
+    "demand",
+    "growing"
+   ],
+   "answer": "as I mentioned earlier demand is growing",
+   "show": "As I mentioned earlier, demand is growing."
+  },
+  {
+   "type": "arrange",
+   "vi": "Điều đó dẫn tôi tới ý tiếp theo.",
+   "words": [
+    "brings",
+    "to",
+    "That",
+    "point",
+    "next",
+    "my",
+    "me"
+   ],
+   "answer": "That brings me to my next point",
+   "show": "That brings me to my next point."
+  },
+  {
+   "type": "type",
+   "audio_id": "e302-p01",
+   "say": "Now let's move on to costs.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Now let's move on to costs."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e302-d01",
+     "who": "A",
+     "en": "So that's our cloth, and also the team has twelve people and the orders are big.",
+     "vi": ""
+    },
+    {
+     "id": "e302-d02",
+     "who": "B",
+     "en": "Stop. Where did the cloth end?",
+     "vi": ""
+    },
+    {
+     "id": "e302-d03",
+     "who": "A",
+     "en": "Just there, I think.",
+     "vi": ""
+    },
+    {
+     "id": "e302-d04",
+     "who": "B",
+     "en": "I couldn't tell. Give me a bridge.",
+     "vi": ""
+    },
+    {
+     "id": "e302-d05",
+     "who": "A",
+     "en": "That's our cloth. Now let's turn to the people who sew it.",
+     "vi": ""
+    },
+    {
+     "id": "e302-d06",
+     "who": "B",
+     "en": "Good. And before the orders?",
+     "vi": ""
+    },
+    {
+     "id": "e302-d07",
+     "who": "A",
+     "en": "As you can see, we have a strong team, which brings me to our orders.",
+     "vi": ""
+    },
+    {
+     "id": "e302-d08",
+     "who": "B",
+     "en": "Now I can follow you. I might even buy something.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is wrong with the first attempt?",
+     "options": [
+      "It is too short",
+      "It is hard to tell when topics change",
+      "It has no numbers"
+     ],
+     "answer": "It is hard to tell when topics change"
+    },
+    {
+     "q": "What does the listener ask for?",
+     "options": [
+      "A louder voice",
+      "A bridge between ideas",
+      "More pictures"
+     ],
+     "answer": "A bridge between ideas"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r302",
+   "text": "A talk is not a document. When you read, you can see headings, go back a page or stop to think. When you listen, you have none of this. The words go past once, at the speaker's speed. If your mind wanders for a moment to your lunch, you may come back to find that the subject has changed and that you do not know when. This is why good speakers say things that look strangely repetitive on paper. \"There are three reasons. The first is cost.\" Later: \"That was cost. The second reason is time.\" On a page, a teacher would cross this out. In a room, it is a kindness. It gives the lost listener a place to climb back on. I now write my talks and then add these little steps afterwards. They feel clumsy when I practice alone, but nobody has yet complained about being able to follow me.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why do good speakers repeat their structure?",
+     "options": [
+      "To make the talk longer",
+      "Teachers require it",
+      "Listeners cannot go back a page"
+     ],
+     "answer": "Listeners cannot go back a page"
+    },
+    {
+     "q": "What does the writer do now?",
+     "options": [
+      "Removes all repetition",
+      "Reads every word aloud",
+      "Adds signposts after writing"
+     ],
+     "answer": "Adds signposts after writing"
+    },
+    {
+     "q": "Why can a listener get lost easily?",
+     "options": [
+      "The slides are too dark",
+      "The words go past only once",
+      "The speaker stands too far away"
+     ],
+     "answer": "The words go past only once"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bây giờ chúng ta chuyển sang phần tiếp theo.",
+    "answers": [
+     "Now let us move on to the next part.",
+     "Let us now move on to the next section.",
+     "Now let us move to the next part.",
+     "Now let us turn to the next section.",
+     "Let us move on to the next part now."
+    ]
+   },
+   {
+    "vi": "Như tôi đã nói lúc trước, chúng tôi cần thêm người.",
+    "answers": [
+     "As I mentioned earlier, we need more people.",
+     "As I said earlier, we need more people.",
+     "As I mentioned before, we need more staff.",
+     "As I mentioned earlier, we need more staff."
+    ]
+   },
+   {
+    "audio_id": "e302-d04",
+    "answers": [
+     "I couldn't tell. Give me a bridge."
+    ]
+   },
+   {
+    "audio_id": "e302-d02",
+    "answers": [
+     "Stop. Where did the cloth end?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết dàn ý ba phần cho một bài nói, có câu chuyển ý giữa các phần.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trình bày kế hoạch ba phần và được nhắc nối ý",
+  "role": "một người góp ý khó tính"
+ },
+ "pron": {
+  "title": "Ôn lại /θ/ và /ð/",
+  "explain": "Đầu lưỡi chạm nhẹ giữa hai hàm răng. /θ/ chỉ có hơi như trong think, /ð/ rung dây thanh như trong this. Đừng thay bằng t, s, d hay z.",
+  "words": [
+   {
+    "id": "w51-01",
+    "en": "think",
+    "ipa": "θɪŋk"
+   },
+   {
+    "id": "w51-02",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w51-03",
+    "en": "three",
+    "ipa": "θriː"
+   },
+   {
+    "id": "w51-04",
+    "en": "there",
+    "ipa": "ðɛr"
+   },
+   {
+    "id": "w51-05",
+    "en": "thank",
+    "ipa": "θæŋk"
+   },
+   {
+    "id": "w51-06",
+    "en": "mother",
+    "ipa": "ˈmʌðər"
+   },
+   {
+    "id": "w51-07",
+    "en": "months",
+    "ipa": "mʌnθs"
+   },
+   {
+    "id": "w51-08",
+    "en": "clothes",
+    "ipa": "kloʊðz"
+   }
+  ]
+ }
+}

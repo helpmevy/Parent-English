@@ -1,0 +1,478 @@
+{
+ "day": 295,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "make hay do",
+ "hero": "🛠️",
+ "goal": "Dùng đúng make và do trong các cụm quen thuộc.",
+ "vocab": [
+  {
+   "id": "e295-v01",
+   "en": "make a mistake",
+   "vi": "phạm lỗi",
+   "emoji": "❌",
+   "ipa": "meɪk ə mɪˈsteɪk"
+  },
+  {
+   "id": "e295-v02",
+   "en": "make a profit",
+   "vi": "sinh lời",
+   "emoji": "💰",
+   "ipa": "meɪk ə ˈprɑːfɪt"
+  },
+  {
+   "id": "e295-v03",
+   "en": "make an effort",
+   "vi": "bỏ công sức",
+   "emoji": "💪",
+   "ipa": "meɪk æn ˈɛfərt"
+  },
+  {
+   "id": "e295-v04",
+   "en": "do a favor",
+   "vi": "giúp giùm một việc",
+   "emoji": "🤝",
+   "ipa": "duː ə ˈfeɪvər"
+  },
+  {
+   "id": "e295-v05",
+   "en": "make progress",
+   "vi": "có tiến bộ",
+   "emoji": "📈",
+   "ipa": "meɪk ˈprɑːɡrɛs"
+  },
+  {
+   "id": "e295-v06",
+   "en": "do your best",
+   "vi": "cố hết sức mình",
+   "emoji": "🥇",
+   "ipa": "duː jʊr bɛst"
+  },
+  {
+   "id": "e295-v07",
+   "en": "make an appointment",
+   "vi": "đặt lịch hẹn",
+   "emoji": "📆",
+   "ipa": "meɪk æn əˈpɔɪntmənt"
+  },
+  {
+   "id": "e295-v08",
+   "en": "do harm",
+   "vi": "gây tổn hại",
+   "emoji": "🩹",
+   "ipa": "duː hɑːrm"
+  },
+  {
+   "id": "e295-v09",
+   "en": "make a noise",
+   "vi": "gây tiếng động",
+   "emoji": "🔊",
+   "ipa": "meɪk ə nɔɪz"
+  },
+  {
+   "id": "e295-v10",
+   "en": "do business",
+   "vi": "buôn bán làm ăn",
+   "emoji": "💼",
+   "ipa": "duː ˈbɪznəs"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e295-p01",
+   "en": "I owe you one. You did me a big favor.",
+   "vi": "Tôi nợ bạn đấy, bạn giúp tôi việc lớn.",
+   "reply_en": "Don't mention it."
+  },
+  {
+   "id": "e295-p02",
+   "en": "You've made a lot of progress.",
+   "vi": "Bạn tiến bộ nhiều lắm.",
+   "reply_en": "Thank you for saying so."
+  },
+  {
+   "id": "e295-p03",
+   "en": "Just do your best.",
+   "vi": "Cứ cố hết sức là được.",
+   "reply_en": "I will."
+  },
+  {
+   "id": "e295-p04",
+   "en": "I made an appointment for Thursday.",
+   "vi": "Tôi đã đặt hẹn vào thứ Năm.",
+   "reply_en": "What time?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "make hay do",
+  "explain_vi": "do: công việc, bổn phận, hoạt động chung (do homework, do the dishes). make: tạo ra cái mới hoặc gây ra kết quả (make a cake, make a decision). Nên học thành cụm.",
+  "examples": [
+   "do the cooking",
+   "make a phone call"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e295-v02",
+   "say": "make a profit",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sinh lời",
+    "gây tổn hại",
+    "buôn bán làm ăn"
+   ],
+   "answer": "sinh lời",
+   "show": "make a profit: sinh lời"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e295-v08",
+   "say": "do harm",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "gây tiếng động",
+    "bỏ công sức",
+    "gây tổn hại"
+   ],
+   "answer": "gây tổn hại",
+   "show": "do harm: gây tổn hại"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e295-v03",
+   "say": "make an effort",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "make a noise",
+    "make a mistake",
+    "make an effort"
+   ],
+   "answer": "make an effort",
+   "show": "make an effort: bỏ công sức"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e295-v04",
+   "say": "do a favor",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "do a favor",
+    "do your best",
+    "make an effort"
+   ],
+   "answer": "do a favor",
+   "show": "do a favor: giúp giùm một việc"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "make an appointment",
+     "đặt lịch hẹn"
+    ],
+    [
+     "do a favor",
+     "giúp giùm một việc"
+    ],
+    [
+     "make progress",
+     "có tiến bộ"
+    ],
+    [
+     "make a noise",
+     "gây tiếng động"
+    ],
+    [
+     "do your best",
+     "cố hết sức mình"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "buôn bán làm ăn",
+   "options": [
+    "do business",
+    "do your best",
+    "make a profit"
+   ],
+   "answer": "do business"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phạm lỗi",
+   "options": [
+    "make a mistake",
+    "do your best",
+    "do business"
+   ],
+   "answer": "make a mistake"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ a mistake on the form.",
+   "options": [
+    "took",
+    "made",
+    "did"
+   ],
+   "answer": "made",
+   "show": "I made a mistake on the form."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "A little rest won't ___ you any harm.",
+   "options": [
+    "make",
+    "take",
+    "do"
+   ],
+   "answer": "do",
+   "show": "A little rest won't do you any harm."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's your turn to ___ the dishes.",
+   "options": [
+    "take",
+    "make",
+    "do"
+   ],
+   "answer": "do",
+   "show": "It's your turn to do the dishes."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She's ___ a real effort this semester.",
+   "options": [
+    "doing",
+    "making",
+    "taking"
+   ],
+   "answer": "making",
+   "show": "She's making a real effort this semester."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi đã đặt hẹn vào thứ Năm.",
+   "words": [
+    "appointment",
+    "for",
+    "Thursday",
+    "an",
+    "I",
+    "made"
+   ],
+   "answer": "I made an appointment for Thursday",
+   "show": "I made an appointment for Thursday."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn tiến bộ nhiều lắm.",
+   "words": [
+    "lot",
+    "progress",
+    "you've",
+    "of",
+    "a",
+    "made"
+   ],
+   "answer": "you've made a lot of progress",
+   "show": "You've made a lot of progress."
+  },
+  {
+   "type": "type",
+   "audio_id": "e295-p02",
+   "say": "You've made a lot of progress.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "You've made a lot of progress."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e295-d01",
+     "who": "A",
+     "en": "How was your day off?",
+     "vi": ""
+    },
+    {
+     "id": "e295-d02",
+     "who": "B",
+     "en": "I did the laundry, did the shopping and did my mother's hair.",
+     "vi": ""
+    },
+    {
+     "id": "e295-d03",
+     "who": "A",
+     "en": "That's not a day off.",
+     "vi": ""
+    },
+    {
+     "id": "e295-d04",
+     "who": "B",
+     "en": "Then I made a cake, and a terrible mess.",
+     "vi": ""
+    },
+    {
+     "id": "e295-d05",
+     "who": "A",
+     "en": "Did you make that appointment with the dentist?",
+     "vi": ""
+    },
+    {
+     "id": "e295-d06",
+     "who": "B",
+     "en": "I made an excuse instead.",
+     "vi": ""
+    },
+    {
+     "id": "e295-d07",
+     "who": "A",
+     "en": "You should do something about that tooth.",
+     "vi": ""
+    },
+    {
+     "id": "e295-d08",
+     "who": "B",
+     "en": "I'm doing my best to forget it.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What did the speaker make?",
+     "options": [
+      "An appointment",
+      "A dress",
+      "A cake and a mess"
+     ],
+     "answer": "A cake and a mess"
+    },
+    {
+     "q": "What has the speaker not done?",
+     "options": [
+      "Washed the clothes",
+      "Bought the food",
+      "Arranged to see the dentist"
+     ],
+     "answer": "Arranged to see the dentist"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r295",
+   "text": "English has two verbs where Vietnamese often has one, and they have caused me much suffering. You do your homework but make a mistake in it. You do the cooking but make dinner. You do business, make money and do your taxes. For a long time I tried to find a perfect rule. The closest I found is this: \"make\" is often used when something new appears that was not there before, such as a cake, a plan or a noise, while \"do\" is used for work and duties. It helps, but it does not explain why you make a bed that already exists, or why a storm does damage, which certainly was not there before. Finally I stopped hunting for the reason and started collecting the pairs, the way a child does. I have made progress. I am doing well.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What rule does the writer suggest?",
+     "options": [
+      "\"Do\" is only for cooking",
+      "There is no difference",
+      "\"Make\" often means something new appears"
+     ],
+     "answer": "\"Make\" often means something new appears"
+    },
+    {
+     "q": "What did the writer finally do?",
+     "options": [
+      "Gave up English",
+      "Collected the pairs one by one",
+      "Found a perfect rule"
+     ],
+     "answer": "Collected the pairs one by one"
+    },
+    {
+     "q": "Which example does not fit the rule?",
+     "options": [
+      "You make a cake",
+      "You make a noise",
+      "A storm does damage"
+     ],
+     "answer": "A storm does damage"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn giúp tôi một việc được không?",
+    "answers": [
+     "Could you do me a favor?",
+     "Can you do me a favor?",
+     "Could you do me a favour?",
+     "Can you do me a favour?"
+    ]
+   },
+   {
+    "vi": "Tôi đã phạm một sai lầm.",
+    "answers": [
+     "I made a mistake.",
+     "I have made a mistake."
+    ]
+   },
+   {
+    "audio_id": "e295-d08",
+    "answers": [
+     "I'm doing my best to forget it."
+    ]
+   },
+   {
+    "audio_id": "e295-d06",
+    "answers": [
+     "I made an excuse instead."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một ngày nghỉ của bạn. Dùng ít nhất bốn cụm với \"make\" và \"do\".",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể một ngày nghỉ đầy việc lớn việc nhỏ",
+  "role": "người trong nhà hỏi hôm nay thế nào"
+ },
+ "pron": {
+  "title": "Những từ hay bị đọc sai",
+  "explain": "Nhiều từ quen bị lược âm: comfortable chỉ còn ba âm tiết, vegetable đọc /ˈvedʒtəbəl/, clothes chỉ có một âm tiết, nghe gần như close. Hãy nghe rồi bắt chước, đừng đọc theo mặt chữ.",
+  "words": [
+   {
+    "id": "w50-01",
+    "en": "comfortable",
+    "ipa": "ˈkʌmftəbəl"
+   },
+   {
+    "id": "w50-02",
+    "en": "vegetable",
+    "ipa": "ˈvɛdʒɪtəbəl"
+   },
+   {
+    "id": "w50-03",
+    "en": "clothes",
+    "ipa": "kloʊðz"
+   },
+   {
+    "id": "w50-04",
+    "en": "chocolate",
+    "ipa": "ˈtʃɑːklət"
+   },
+   {
+    "id": "w50-05",
+    "en": "interesting",
+    "ipa": "ˈɪntrɛstɪŋ"
+   },
+   {
+    "id": "w50-06",
+    "en": "every",
+    "ipa": "ˈɛvri"
+   }
+  ]
+ }
+}

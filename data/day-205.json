@@ -1,0 +1,480 @@
+{
+ "day": 205,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Việc xảy ra trước đó: had done",
+ "hero": "⏮️",
+ "goal": "Làm rõ việc nào xảy ra trước trong quá khứ.",
+ "vocab": [
+  {
+   "id": "e205-v01",
+   "en": "realize",
+   "vi": "chợt nhận ra",
+   "emoji": "💡",
+   "ipa": "ˈriːəlaɪz"
+  },
+  {
+   "id": "e205-v02",
+   "en": "previously",
+   "vi": "trước đó",
+   "emoji": "🔙",
+   "ipa": "ˈpriːviəsli"
+  },
+  {
+   "id": "e205-v03",
+   "en": "never before",
+   "vi": "chưa từng bao giờ",
+   "emoji": "🆕",
+   "ipa": "ˈnɛvər bɪˈfɔːr"
+  },
+  {
+   "id": "e205-v04",
+   "en": "by then",
+   "vi": "tính đến lúc đó",
+   "emoji": "⏱️",
+   "ipa": "baɪ ðɛn"
+  },
+  {
+   "id": "e205-v05",
+   "en": "close early",
+   "vi": "đóng cửa sớm",
+   "emoji": "🔒",
+   "ipa": "kloʊz ˈɜːrli"
+  },
+  {
+   "id": "e205-v06",
+   "en": "sell out",
+   "vi": "bán sạch",
+   "emoji": "🈵",
+   "ipa": "sɛl aʊt"
+  },
+  {
+   "id": "e205-v07",
+   "en": "turn up",
+   "vi": "xuất hiện",
+   "emoji": "🙋",
+   "ipa": "tɜːrn ʌp"
+  },
+  {
+   "id": "e205-v08",
+   "en": "miss out",
+   "vi": "bị lỡ phần",
+   "emoji": "😔",
+   "ipa": "mɪs aʊt"
+  },
+  {
+   "id": "e205-v09",
+   "en": "cancellation",
+   "vi": "việc hủy chuyến",
+   "emoji": "🚫",
+   "ipa": "ˌkænsɪˈleɪʃən"
+  },
+  {
+   "id": "e205-v10",
+   "en": "cleaner",
+   "vi": "người dọn vệ sinh",
+   "emoji": "🧹",
+   "ipa": "ˈkliːnər"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e205-p01",
+   "en": "When I arrived, the train had already left.",
+   "vi": "Khi tôi đến, tàu đã chạy mất.",
+   "reply_en": "What did you do?"
+  },
+  {
+   "id": "e205-p02",
+   "en": "I realized I had forgotten my keys.",
+   "vi": "Tôi nhận ra mình đã quên chìa khóa.",
+   "reply_en": "Were you locked out?"
+  },
+  {
+   "id": "e205-p03",
+   "en": "I had never seen snow before that trip.",
+   "vi": "Trước chuyến đó tôi chưa từng thấy tuyết.",
+   "reply_en": "Did you like it?"
+  },
+  {
+   "id": "e205-p04",
+   "en": "The tickets had sold out by then.",
+   "vi": "Đến lúc đó vé đã bán sạch.",
+   "reply_en": "What a pity."
+  }
+ ],
+ "grammar_tip": {
+  "title": "had + phân từ",
+  "explain_vi": "Quá khứ của quá khứ: việc đã xong trước một mốc quá khứ khác. Hay đi với when, by then, already, before.",
+  "examples": [
+   "She had eaten before I came.",
+   "I hadn't met him before."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e205-v07",
+   "say": "turn up",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chợt nhận ra",
+    "trước đó",
+    "xuất hiện"
+   ],
+   "answer": "xuất hiện",
+   "show": "turn up: xuất hiện"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e205-v10",
+   "say": "cleaner",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "người dọn vệ sinh",
+    "việc hủy chuyến",
+    "trước đó"
+   ],
+   "answer": "người dọn vệ sinh",
+   "show": "cleaner: người dọn vệ sinh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e205-v08",
+   "say": "miss out",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "by then",
+    "turn up",
+    "miss out"
+   ],
+   "answer": "miss out",
+   "show": "miss out: bị lỡ phần"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e205-v03",
+   "say": "never before",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "close early",
+    "never before",
+    "cleaner"
+   ],
+   "answer": "never before",
+   "show": "never before: chưa từng bao giờ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "cleaner",
+     "người dọn vệ sinh"
+    ],
+    [
+     "miss out",
+     "bị lỡ phần"
+    ],
+    [
+     "never before",
+     "chưa từng bao giờ"
+    ],
+    [
+     "sell out",
+     "bán sạch"
+    ],
+    [
+     "turn up",
+     "xuất hiện"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chợt nhận ra",
+   "options": [
+    "realize",
+    "never before",
+    "sell out"
+   ],
+   "answer": "realize"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tính đến lúc đó",
+   "options": [
+    "by then",
+    "previously",
+    "close early"
+   ],
+   "answer": "by then"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "By the time he called, I had ___ to bed.",
+   "options": [
+    "go",
+    "went",
+    "gone"
+   ],
+   "answer": "gone",
+   "show": "By the time he called, I had gone to bed."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ never flown before that day.",
+   "options": [
+    "have",
+    "had",
+    "was"
+   ],
+   "answer": "had",
+   "show": "I had never flown before that day."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She was upset because she ___ her purse.",
+   "options": [
+    "had lost",
+    "has lost",
+    "loses"
+   ],
+   "answer": "had lost",
+   "show": "She was upset because she had lost her purse."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "When we got to the theater, the movie had ___.",
+   "options": [
+    "started",
+    "starting",
+    "start"
+   ],
+   "answer": "started",
+   "show": "When we got to the theater, the movie had started."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi nhận ra mình đã quên chìa khóa.",
+   "words": [
+    "I",
+    "my",
+    "realized",
+    "forgotten",
+    "keys",
+    "I",
+    "had"
+   ],
+   "answer": "I realized I had forgotten my keys",
+   "show": "I realized I had forgotten my keys."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đến lúc đó vé đã bán sạch.",
+   "words": [
+    "sold",
+    "out",
+    "tickets",
+    "had",
+    "the",
+    "by",
+    "then"
+   ],
+   "answer": "the tickets had sold out by then",
+   "show": "The tickets had sold out by then."
+  },
+  {
+   "type": "type",
+   "audio_id": "e205-p04",
+   "say": "The tickets had sold out by then.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The tickets had sold out by then."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e205-d01",
+     "who": "A",
+     "en": "Did you get the cake for the party?",
+     "vi": ""
+    },
+    {
+     "id": "e205-d02",
+     "who": "B",
+     "en": "Don't ask. When I got to the bakery, it had closed.",
+     "vi": ""
+    },
+    {
+     "id": "e205-d03",
+     "who": "A",
+     "en": "At four o'clock?",
+     "vi": ""
+    },
+    {
+     "id": "e205-d04",
+     "who": "B",
+     "en": "The owner had gone to a wedding.",
+     "vi": ""
+    },
+    {
+     "id": "e205-d05",
+     "who": "A",
+     "en": "So what did you do?",
+     "vi": ""
+    },
+    {
+     "id": "e205-d06",
+     "who": "B",
+     "en": "I went to the supermarket to buy eggs, but they had sold out.",
+     "vi": ""
+    },
+    {
+     "id": "e205-d07",
+     "who": "A",
+     "en": "So you couldn't even make one.",
+     "vi": ""
+    },
+    {
+     "id": "e205-d08",
+     "who": "B",
+     "en": "Luckily, when I got home, my neighbor had already brought one.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why was the bakery closed?",
+     "options": [
+      "There was no power",
+      "The owner had gone to a wedding",
+      "It was Sunday"
+     ],
+     "answer": "The owner had gone to a wedding"
+    },
+    {
+     "q": "Who provided the cake in the end?",
+     "options": [
+      "The second speaker",
+      "A neighbor",
+      "The supermarket"
+     ],
+     "answer": "A neighbor"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r205",
+   "text": "I arrived at the station at exactly the right time, or so I believed. The platform was empty. I waited for twenty minutes before a cleaner asked what I was doing. The schedule had changed the week before, and my train had left an hour earlier. I had read the old one on my phone. The cleaner had seen this many times. He pointed to a bench and offered me half of his lunch. We sat together and ate rice with eggs. He told me about a man who had missed his own wedding that way, and a woman who had taken the wrong train and met her husband on it. By the time the next train came, I had almost forgotten where I was going. I have never been so happy to be late.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did the writer miss the train?",
+     "options": [
+      "The taxi was late",
+      "The writer overslept",
+      "The schedule had changed"
+     ],
+     "answer": "The schedule had changed"
+    },
+    {
+     "q": "What did the cleaner offer?",
+     "options": [
+      "A ride home",
+      "A new ticket",
+      "Half of his lunch"
+     ],
+     "answer": "Half of his lunch"
+    },
+    {
+     "q": "What happened to the woman in the cleaner's story?",
+     "options": [
+      "She met her husband on the wrong train",
+      "She missed her wedding",
+      "She lost her ticket"
+     ],
+     "answer": "She met her husband on the wrong train"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Khi tôi đến, họ đã về rồi.",
+    "answers": [
+     "When I arrived, they had already left.",
+     "When I got there, they had already gone home.",
+     "When I arrived, they had already gone."
+    ]
+   },
+   {
+    "vi": "Trước hôm đó, tôi chưa từng ăn món ấy.",
+    "answers": [
+     "Before that day, I had never eaten that.",
+     "Before that day, I had never tried that dish.",
+     "I had never eaten that before that day."
+    ]
+   },
+   {
+    "audio_id": "e205-d04",
+    "answers": [
+     "The owner had gone to a wedding."
+    ]
+   },
+   {
+    "audio_id": "e205-d07",
+    "answers": [
+     "So you couldn't even make one."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một lần bạn đến quá muộn: chuyện gì đã xảy ra trước đó? Dùng \"had\".",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể một ngày đến đâu cũng chậm chân",
+  "role": "một người bạn cần hiểu rõ thứ tự sự việc"
+ },
+ "pron": {
+  "title": "Âm /ŋ/ cuối",
+  "explain": "sing, long, going: cuống lưỡi chạm ngạc mềm, không bật thêm g hay k và đừng đọc thành n.",
+  "words": [
+   {
+    "id": "w35-01",
+    "en": "sing",
+    "ipa": "sɪŋ"
+   },
+   {
+    "id": "w35-02",
+    "en": "long",
+    "ipa": "lɔːŋ"
+   },
+   {
+    "id": "w35-03",
+    "en": "going",
+    "ipa": "ɡoʊɪŋ"
+   },
+   {
+    "id": "w35-04",
+    "en": "morning",
+    "ipa": "ˈmɔːrnɪŋ"
+   },
+   {
+    "id": "w35-05",
+    "en": "thing",
+    "ipa": "θɪŋ"
+   },
+   {
+    "id": "w35-06",
+    "en": "wrong",
+    "ipa": "rɔːŋ"
+   }
+  ]
+ }
+}

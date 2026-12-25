@@ -1,0 +1,486 @@
+{
+ "day": 261,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Bất chấp: despite",
+ "hero": "🧗",
+ "goal": "Nói sự trái ngược bằng despite cộng danh từ.",
+ "vocab": [
+  {
+   "id": "e261-v01",
+   "en": "despite",
+   "vi": "bất chấp",
+   "emoji": "🛡️",
+   "ipa": "dɪˈspaɪt"
+  },
+  {
+   "id": "e261-v02",
+   "en": "in spite of",
+   "vi": "mặc cho",
+   "emoji": "🌪️",
+   "ipa": "ɪn spaɪt ʌv"
+  },
+  {
+   "id": "e261-v03",
+   "en": "obstacle",
+   "vi": "chướng ngại",
+   "emoji": "🚧",
+   "ipa": "ˈɑːbstəkəl"
+  },
+  {
+   "id": "e261-v04",
+   "en": "disability",
+   "vi": "sự khuyết tật",
+   "emoji": "♿",
+   "ipa": "ˌdɪsəˈbɪləti"
+  },
+  {
+   "id": "e261-v05",
+   "en": "poverty",
+   "vi": "cảnh nghèo khó",
+   "emoji": "🥣",
+   "ipa": "ˈpɑːvərti"
+  },
+  {
+   "id": "e261-v06",
+   "en": "succeed",
+   "vi": "thành công",
+   "emoji": "🏆",
+   "ipa": "səkˈsiːd"
+  },
+  {
+   "id": "e261-v07",
+   "en": "make it through",
+   "vi": "trụ qua được",
+   "emoji": "🏁",
+   "ipa": "meɪk ɪt θruː"
+  },
+  {
+   "id": "e261-v08",
+   "en": "effort",
+   "vi": "sự nỗ lực",
+   "emoji": "💪",
+   "ipa": "ˈɛfərt"
+  },
+  {
+   "id": "e261-v09",
+   "en": "criticism",
+   "vi": "lời chê trách",
+   "emoji": "🗯️",
+   "ipa": "ˈkrɪtɪˌsɪzəm"
+  },
+  {
+   "id": "e261-v10",
+   "en": "barrier",
+   "vi": "rào cản",
+   "emoji": "🧱",
+   "ipa": "ˈbæriər"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e261-p01",
+   "en": "Despite the rain, thousands of people came.",
+   "vi": "Bất chấp mưa, hàng ngàn người vẫn đến.",
+   "reply_en": "Really?"
+  },
+  {
+   "id": "e261-p02",
+   "en": "In spite of his age, he still cycles to work.",
+   "vi": "Tuổi cao mà ông vẫn đạp xe đi làm.",
+   "reply_en": "Good for him."
+  },
+  {
+   "id": "e261-p03",
+   "en": "She managed to finish despite being sick.",
+   "vi": "Cô ấy vẫn làm xong dù đang ốm.",
+   "reply_en": "That's determination."
+  },
+  {
+   "id": "e261-p04",
+   "en": "They succeeded against all the odds.",
+   "vi": "Họ thành công ngoài mọi dự đoán.",
+   "reply_en": "Tell me how."
+  }
+ ],
+ "grammar_tip": {
+  "title": "despite + danh từ hoặc V-ing",
+  "explain_vi": "despite, in spite of + danh từ hoặc V-ing. Muốn theo sau bằng mệnh đề: despite the fact that. Không có \"despite of\".",
+  "examples": [
+   "Despite the noise, he slept.",
+   "In spite of losing, we were happy."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e261-v02",
+   "say": "in spite of",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mặc cho",
+    "rào cản",
+    "trụ qua được"
+   ],
+   "answer": "mặc cho",
+   "show": "in spite of: mặc cho"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e261-v06",
+   "say": "succeed",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bất chấp",
+    "thành công",
+    "sự khuyết tật"
+   ],
+   "answer": "thành công",
+   "show": "succeed: thành công"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e261-v10",
+   "say": "barrier",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "poverty",
+    "barrier",
+    "obstacle"
+   ],
+   "answer": "barrier",
+   "show": "barrier: rào cản"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e261-v01",
+   "say": "despite",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "despite",
+    "effort",
+    "in spite of"
+   ],
+   "answer": "despite",
+   "show": "despite: bất chấp"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "effort",
+     "sự nỗ lực"
+    ],
+    [
+     "poverty",
+     "cảnh nghèo khó"
+    ],
+    [
+     "obstacle",
+     "chướng ngại"
+    ],
+    [
+     "despite",
+     "bất chấp"
+    ],
+    [
+     "criticism",
+     "lời chê trách"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lời chê trách",
+   "options": [
+    "criticism",
+    "barrier",
+    "obstacle"
+   ],
+   "answer": "criticism"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trụ qua được",
+   "options": [
+    "make it through",
+    "despite",
+    "obstacle"
+   ],
+   "answer": "make it through"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Although ___, he went out.",
+   "options": [
+    "of being sick",
+    "he was sick",
+    "his illness"
+   ],
+   "answer": "he was sick",
+   "show": "Although he was sick, he went out."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ the heat, they worked all day.",
+   "options": [
+    "Despite of",
+    "Although",
+    "Despite"
+   ],
+   "answer": "Despite",
+   "show": "Despite the heat, they worked all day."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "In ___ of the cost, we bought it.",
+   "options": [
+    "despite",
+    "spite",
+    "spit"
+   ],
+   "answer": "spite",
+   "show": "In spite of the cost, we bought it."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Despite ___ tired, she helped us.",
+   "options": [
+    "she was",
+    "be",
+    "being"
+   ],
+   "answer": "being",
+   "show": "Despite being tired, she helped us."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy vẫn làm xong dù đang ốm.",
+   "words": [
+    "managed",
+    "finish",
+    "sick",
+    "despite",
+    "she",
+    "to",
+    "being"
+   ],
+   "answer": "she managed to finish despite being sick",
+   "show": "She managed to finish despite being sick."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bất chấp mưa, hàng ngàn người vẫn đến.",
+   "words": [
+    "the",
+    "despite",
+    "thousands",
+    "rain",
+    "of",
+    "came",
+    "people"
+   ],
+   "answer": "despite the rain thousands of people came",
+   "show": "Despite the rain, thousands of people came."
+  },
+  {
+   "type": "type",
+   "audio_id": "e261-p04",
+   "say": "They succeeded against all the odds.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "They succeeded against all the odds."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e261-d01",
+     "who": "A",
+     "en": "I'm writing about your daughter's scholarship. Was studying easy for her?",
+     "vi": ""
+    },
+    {
+     "id": "e261-d02",
+     "who": "B",
+     "en": "Not at all. We had no desk, and the neighbors sang every night.",
+     "vi": ""
+    },
+    {
+     "id": "e261-d03",
+     "who": "A",
+     "en": "And despite that, she came top of her class?",
+     "vi": ""
+    },
+    {
+     "id": "e261-d04",
+     "who": "B",
+     "en": "In spite of the singing, yes. She put cotton in her ears.",
+     "vi": ""
+    },
+    {
+     "id": "e261-d05",
+     "who": "A",
+     "en": "Did she take extra classes?",
+     "vi": ""
+    },
+    {
+     "id": "e261-d06",
+     "who": "B",
+     "en": "We couldn't afford them. A retired teacher helped for free.",
+     "vi": ""
+    },
+    {
+     "id": "e261-d07",
+     "who": "A",
+     "en": "What are you proudest of?",
+     "vi": ""
+    },
+    {
+     "id": "e261-d08",
+     "who": "B",
+     "en": "That she never complained, even though I often did.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What did the daughter use against the noise?",
+     "options": [
+      "A closed door",
+      "Cotton in her ears",
+      "Headphones"
+     ],
+     "answer": "Cotton in her ears"
+    },
+    {
+     "q": "Who helped her for free?",
+     "options": [
+      "A retired teacher",
+      "A singing neighbor",
+      "The reporter"
+     ],
+     "answer": "A retired teacher"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r261",
+   "text": "The village soccer team has won nothing for eleven years. Despite this, it has more supporters than any other team in the district. They come in spite of the mud, the distance and the score. The goalkeeper is fifty-one. The best player can only attend when the rice does not need him. Last month the team managed to tie with the champions. Nobody had expected it, least of all the goalkeeper. The celebration lasted two days, and a pig was involved. The mayor has promised new shirts if they win next year. The goalkeeper has asked for glasses instead. He has heard a lot about the ball, he says, and he would like to see it.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How long has it been since the team won anything?",
+     "options": [
+      "Fifty-one years",
+      "Eleven years",
+      "Two days"
+     ],
+     "answer": "Eleven years"
+    },
+    {
+     "q": "What did the team do last month?",
+     "options": [
+      "Lost badly",
+      "Tied with the champions",
+      "Won the cup"
+     ],
+     "answer": "Tied with the champions"
+    },
+    {
+     "q": "What does the goalkeeper want?",
+     "options": [
+      "Glasses",
+      "New shirts",
+      "A younger team"
+     ],
+     "answer": "Glasses"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bất chấp trời mưa, họ vẫn đến.",
+    "answers": [
+     "Despite the rain, they still came.",
+     "Despite the rain, they came.",
+     "In spite of the rain, they came.",
+     "In spite of the rain, they still came."
+    ]
+   },
+   {
+    "vi": "Dù mệt, cô ấy vẫn làm xong.",
+    "answers": [
+     "Although she was tired, she still finished.",
+     "Even though she was tired, she still finished.",
+     "Although she was tired, she finished it.",
+     "Even though she was tired, she finished it.",
+     "Despite being tired, she finished it.",
+     "Despite being tired, she still finished.",
+     "Despite being tired, she finished the work.",
+     "She still finished despite being tired."
+    ]
+   },
+   {
+    "audio_id": "e261-d05",
+    "answers": [
+     "Did she take extra classes?"
+    ]
+   },
+   {
+    "audio_id": "e261-d08",
+    "answers": [
+     "That she never complained, even though I often did."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một việc bạn làm được dù rất khó khăn. Dùng \"despite\".",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể một thành công đạt được giữa bộn bề khó khăn",
+  "role": "người viết bản tin của phường"
+ },
+ "pron": {
+  "title": "Trọng âm với đuôi -ic và -ity",
+  "explain": "Trọng âm thường rơi ngay trước -ic và -ity: ecoNOMic, elecTRIcity. Thêm đuôi vào là trọng âm có thể nhảy sang chỗ khác.",
+  "words": [
+   {
+    "id": "w44-01",
+    "en": "economy",
+    "ipa": "ɪˈkɑːnəmi"
+   },
+   {
+    "id": "w44-02",
+    "en": "economic",
+    "ipa": "ˌiːkəˈnɑːmɪk"
+   },
+   {
+    "id": "w44-03",
+    "en": "electric",
+    "ipa": "ɪˈlɛktrɪk"
+   },
+   {
+    "id": "w44-04",
+    "en": "electricity",
+    "ipa": "ɪlɛkˈtrɪsɪti"
+   },
+   {
+    "id": "w44-05",
+    "en": "possible",
+    "ipa": "ˈpɑːsɪbəl"
+   },
+   {
+    "id": "w44-06",
+    "en": "possibility",
+    "ipa": "ˌpɑːsəˈbɪlɪti"
+   }
+  ]
+ }
+}

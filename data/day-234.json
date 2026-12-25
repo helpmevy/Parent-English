@@ -1,0 +1,589 @@
+{
+ "day": 234,
+ "month": 8,
+ "type": "review",
+ "level": "B1",
+ "title": "Ôn tuần 4: Môi trường sống",
+ "hero": "🏡",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: quanh ngôi nhà.",
+ "vocab": [
+  {
+   "id": "e234-v01",
+   "en": "yard",
+   "vi": "cái sân",
+   "emoji": "🏡",
+   "ipa": "jɑːrd"
+  },
+  {
+   "id": "e234-v02",
+   "en": "garage",
+   "vi": "nhà để xe",
+   "emoji": "~garage",
+   "ipa": "ɡəˈrɑːʒ"
+  },
+  {
+   "id": "e234-v03",
+   "en": "fence",
+   "vi": "hàng rào",
+   "emoji": "~fence",
+   "ipa": "fɛns"
+  },
+  {
+   "id": "e234-v04",
+   "en": "mailbox",
+   "vi": "hòm thư",
+   "emoji": "📬",
+   "ipa": "ˈmeɪlbɑːks"
+  },
+  {
+   "id": "e234-v05",
+   "en": "doorbell",
+   "vi": "chuông cửa",
+   "emoji": "🔔",
+   "ipa": "ˈdɔːrbɛl"
+  },
+  {
+   "id": "e234-v06",
+   "en": "ceiling",
+   "vi": "trần nhà",
+   "emoji": "~ceiling",
+   "ipa": "ˈsiːlɪŋ"
+  },
+  {
+   "id": "e234-v07",
+   "en": "light bulb",
+   "vi": "bóng đèn",
+   "emoji": "💡",
+   "ipa": "laɪt bʌlb"
+  },
+  {
+   "id": "e234-v08",
+   "en": "outlet",
+   "vi": "ổ cắm điện",
+   "emoji": "🔌",
+   "ipa": "ˈaʊtlɛt"
+  },
+  {
+   "id": "e234-v09",
+   "en": "fire extinguisher",
+   "vi": "bình cứu hỏa",
+   "emoji": "🧯",
+   "ipa": "faɪər ɪkˈstɪŋɡwɪʃər"
+  },
+  {
+   "id": "e234-v10",
+   "en": "swimming pool",
+   "vi": "bể bơi",
+   "emoji": "🏊",
+   "ipa": "ˈswɪmɪŋ puːl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e230-p02",
+   "en": "There's nowhere to walk on the sidewalk.",
+   "vi": "Vỉa hè chẳng còn chỗ mà đi.",
+   "reply_en": "What's on it?"
+  },
+  {
+   "id": "e229-p02",
+   "en": "We should stop using single-use bags.",
+   "vi": "Ta nên ngừng dùng túi một lần.",
+   "reply_en": "Easier said than done."
+  },
+  {
+   "id": "e229-p03",
+   "en": "The air quality is getting worse.",
+   "vi": "Không khí ngày càng tệ.",
+   "reply_en": "I've noticed."
+  },
+  {
+   "id": "e232-p04",
+   "en": "We shouldn't wait until it floods.",
+   "vi": "Không nên đợi đến khi ngập.",
+   "reply_en": "Absolutely."
+  },
+  {
+   "id": "e233-p04",
+   "en": "The main drawback is the cost.",
+   "vi": "Trở ngại chính là chi phí.",
+   "reply_en": "Let's look at the numbers."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "get, become + so sánh hơn • Nguyên nhân và kết quả • a few, few, a little, little • should, ought to, had better • Khung trình bày giải pháp",
+  "examples": [
+   "The city is getting bigger and bigger.",
+   "The road is closed due to roadwork.",
+   "I have a few friends.",
+   "You ought to rest.",
+   "Another option would be to ban them."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e234-v01",
+   "say": "yard",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~fence",
+    "🧯",
+    "📬",
+    "🏡"
+   ],
+   "answer": "🏡",
+   "show": "yard: cái sân"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e234-v10",
+   "say": "swimming pool",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~ceiling",
+    "🧯",
+    "🏊",
+    "📬"
+   ],
+   "answer": "🏊",
+   "show": "swimming pool: bể bơi"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e234-v09",
+   "say": "fire extinguisher",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~fence",
+    "🔌",
+    "🏡",
+    "🧯"
+   ],
+   "answer": "🧯",
+   "show": "fire extinguisher: bình cứu hỏa"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hàng rào",
+   "options": [
+    "light bulb",
+    "fence",
+    "fire extinguisher"
+   ],
+   "answer": "fence"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "mailbox",
+     "hòm thư"
+    ],
+    [
+     "outlet",
+     "ổ cắm điện"
+    ],
+    [
+     "yard",
+     "cái sân"
+    ],
+    [
+     "doorbell",
+     "chuông cửa"
+    ],
+    [
+     "fire extinguisher",
+     "bình cứu hỏa"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e233-v06",
+   "say": "target",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phần thưởng",
+    "hạn hán",
+    "chỉ tiêu"
+   ],
+   "answer": "chỉ tiêu",
+   "show": "target: chỉ tiêu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e229-v08",
+   "say": "drought",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hạn hán",
+    "chỉ tiêu",
+    "tái chế"
+   ],
+   "answer": "hạn hán",
+   "show": "drought: hạn hán"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e229-v06",
+   "say": "air quality",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "evacuate",
+    "air quality",
+    "target"
+   ],
+   "answer": "air quality",
+   "show": "air quality: chất lượng không khí"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "reward",
+     "phần thưởng"
+    ],
+    [
+     "target",
+     "chỉ tiêu"
+    ],
+    [
+     "speed limit",
+     "giới hạn tốc độ"
+    ],
+    [
+     "air quality",
+     "chất lượng không khí"
+    ],
+    [
+     "shortage",
+     "sự thiếu hụt"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phần thưởng",
+   "options": [
+    "recycle",
+    "reward",
+    "air quality"
+   ],
+   "answer": "reward"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "xét về lâu dài",
+   "options": [
+    "recycle",
+    "in the long run",
+    "drought"
+   ],
+   "answer": "in the long run"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We could charge people ___ plastic bags.",
+   "options": [
+    "to",
+    "for",
+    "at"
+   ],
+   "answer": "for",
+   "show": "We could charge people for plastic bags."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We have ___ time. Let's have another coffee.",
+   "options": [
+    "few",
+    "little",
+    "a little"
+   ],
+   "answer": "a little",
+   "show": "We have a little time. Let's have another coffee."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I was late because ___ the roadwork.",
+   "options": [
+    "that",
+    "for",
+    "of"
+   ],
+   "answer": "of",
+   "show": "I was late because of the roadwork."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Hurry! There's very ___ time left.",
+   "options": [
+    "a few",
+    "little",
+    "few"
+   ],
+   "answer": "little",
+   "show": "Hurry! There's very little time left."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He had better ___ drive in this weather.",
+   "options": [
+    "don't",
+    "no",
+    "not"
+   ],
+   "answer": "not",
+   "show": "He had better not drive in this weather."
+  },
+  {
+   "type": "arrange",
+   "vi": "Không khí ngày càng tệ.",
+   "words": [
+    "is",
+    "air",
+    "worse",
+    "quality",
+    "getting",
+    "the"
+   ],
+   "answer": "the air quality is getting worse",
+   "show": "The air quality is getting worse."
+  },
+  {
+   "type": "arrange",
+   "vi": "Trở ngại chính là chi phí.",
+   "words": [
+    "drawback",
+    "cost",
+    "the",
+    "is",
+    "the",
+    "main"
+   ],
+   "answer": "the main drawback is the cost",
+   "show": "The main drawback is the cost."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ta nên ngừng dùng túi một lần.",
+   "words": [
+    "using",
+    "bags",
+    "we",
+    "stop",
+    "should",
+    "single-use"
+   ],
+   "answer": "we should stop using single-use bags",
+   "show": "We should stop using single-use bags."
+  },
+  {
+   "type": "type",
+   "audio_id": "e230-p02",
+   "say": "There's nowhere to walk on the sidewalk.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "There's nowhere to walk on the sidewalk."
+  }
+ ],
+ "review_from": [
+  229,
+  230,
+  231,
+  232,
+  233
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e229-d01",
+     "who": "A",
+     "en": "We're cleaning the canal on Sunday. Will you come?",
+     "vi": ""
+    },
+    {
+     "id": "e229-d02",
+     "who": "B",
+     "en": "Again? You cleaned it last month.",
+     "vi": ""
+    },
+    {
+     "id": "e229-d03",
+     "who": "A",
+     "en": "And it's already full of bottles.",
+     "vi": ""
+    },
+    {
+     "id": "e229-d04",
+     "who": "B",
+     "en": "Then what's the point?",
+     "vi": ""
+    },
+    {
+     "id": "e229-d05",
+     "who": "A",
+     "en": "If we stop, it'll be even worse. We're also asking shops to use fewer bags.",
+     "vi": ""
+    },
+    {
+     "id": "e229-d06",
+     "who": "B",
+     "en": "Are they listening?",
+     "vi": ""
+    },
+    {
+     "id": "e229-d07",
+     "who": "A",
+     "en": "Some are. The noodle stall gives a discount if you bring your own container.",
+     "vi": ""
+    },
+    {
+     "id": "e229-d08",
+     "who": "B",
+     "en": "A discount? Now I'm interested. What time on Sunday?",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What are they going to clean?",
+     "options": [
+      "The park",
+      "The school yard",
+      "The canal"
+     ],
+     "answer": "The canal"
+    },
+    {
+     "q": "What does the noodle stall offer?",
+     "options": [
+      "Free noodles",
+      "A discount for bringing a container",
+      "Free bags"
+     ],
+     "answer": "A discount for bringing a container"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r234",
+   "text": "For years the pond behind the temple was where everyone threw things they did not want to think about. There were bags, bottles, a television and one left boot. Thao, who was twelve, said that somebody ought to clean it. Her father said that somebody was very busy. So she went alone on Saturday with a long stick. An old man stopped and asked what she was doing. Then he went to get his fishing net. Two women came to tell them they would never finish, and stayed to prove it. By noon there were twenty people, three boats and a pot of soup. It took four weekends. Now there are lotus flowers. Thao's father likes to show visitors the pond and explain how the village did it.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Who started cleaning the pond?",
+     "options": [
+      "A twelve-year-old girl",
+      "The village leader",
+      "An old man"
+     ],
+     "answer": "A twelve-year-old girl"
+    },
+    {
+     "q": "What did the two women say at first?",
+     "options": [
+      "The pond was clean",
+      "They would never finish",
+      "They would bring boats"
+     ],
+     "answer": "They would never finish"
+    },
+    {
+     "q": "What does the father do now?",
+     "options": [
+      "Fishes there daily",
+      "Throws things in it",
+      "Tells visitors how the village did it"
+     ],
+     "answer": "Tells visitors how the village did it"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Một giải pháp là dùng túi vải.",
+    "answers": [
+     "One solution would be to use cloth bags.",
+     "One solution is to use cloth bags."
+    ]
+   },
+   {
+    "vi": "Thêm xe buýt sẽ giúp ích.",
+    "answers": [
+     "More buses would help."
+    ]
+   },
+   {
+    "vi": "Tôi đến muộn vì kẹt xe.",
+    "answers": [
+     "I was late because of the traffic.",
+     "I was late because of traffic.",
+     "I was late because of a traffic jam.",
+     "I am late because of the traffic."
+    ]
+   },
+   {
+    "vi": "Chúng ta nên bảo vệ môi trường.",
+    "answers": [
+     "We should protect the environment."
+    ]
+   },
+   {
+    "audio_id": "e229-d03",
+    "answers": [
+     "And it's already full of bottles."
+    ]
+   },
+   {
+    "audio_id": "e229-d01",
+    "answers": [
+     "We're cleaning the canal on Sunday. Will you come?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Môi trường quanh ta, Chuyện giao thông, Ít và gần như không: few, little, Nên làm: ought to, had better, Đề xuất giải pháp",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Quanh ngôi nhà",
+ "pron": {
+  "title": "Trọng âm từ ghép",
+  "explain": "Danh từ ghép thường nhấn vào từ đầu: BUS stop, TOOTHbrush, PARKing lot. Còn tính từ đi với danh từ thì nhấn từ sau.",
+  "words": [
+   {
+    "id": "w39-01",
+    "en": "bus stop",
+    "ipa": "bʌs stɑːp"
+   },
+   {
+    "id": "w39-02",
+    "en": "toothbrush",
+    "ipa": "ˈtuːθbrʌʃ"
+   },
+   {
+    "id": "w39-03",
+    "en": "greenhouse",
+    "ipa": "ˈɡriːnhaʊs"
+   },
+   {
+    "id": "w39-04",
+    "en": "trash can",
+    "ipa": "træʃ kæn"
+   },
+   {
+    "id": "w39-05",
+    "en": "parking lot",
+    "ipa": "ˈpɑːrkɪŋ lɑːt"
+   },
+   {
+    "id": "w39-06",
+    "en": "traffic light",
+    "ipa": "ˈtræfɪk laɪt"
+   }
+  ]
+ }
+}

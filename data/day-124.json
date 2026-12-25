@@ -1,245 +1,472 @@
 {
-  "day": 124,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "So sánh nhất",
-  "hero": "🏆",
-  "goal": "Cuối ngày bạn có thể: nói về cái nhất, người nhất.",
-  "vocab": [
-    {
-      "id": "d124-v01",
-      "en": "the biggest",
-      "vi": "lớn nhất",
-      "emoji": "🏆"
-    },
-    {
-      "id": "d124-v02",
-      "en": "the cheapest",
-      "vi": "rẻ nhất",
-      "emoji": "🏆"
-    },
-    {
-      "id": "d124-v03",
-      "en": "the best",
-      "vi": "tốt nhất",
-      "emoji": "🏆"
-    },
-    {
-      "id": "d124-v04",
-      "en": "the worst",
-      "vi": "tệ nhất",
-      "emoji": "🏆"
-    },
-    {
-      "id": "d124-v05",
-      "en": "the most popular",
-      "vi": "phổ biến nhất",
-      "emoji": "🏆"
-    },
-    {
-      "id": "d124-v06",
-      "en": "the most beautiful",
-      "vi": "đẹp nhất",
-      "emoji": "🏆"
-    },
-    {
-      "id": "d124-v07",
-      "en": "the oldest",
-      "vi": "lâu đời nhất",
-      "emoji": "🏆"
-    },
-    {
-      "id": "d124-v08",
-      "en": "one of the...",
-      "vi": "một trong những...",
-      "emoji": "🏆"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d124-p01",
-      "en": "This is the best restaurant in town.",
-      "vi": "Đây là nhà hàng ngon nhất thành phố.",
-      "reply_en": "Really?"
-    },
-    {
-      "id": "d124-p02",
-      "en": "Which is the most popular dish here?",
-      "vi": "Món nào được ưa chuộng nhất ở đây?",
-      "reply_en": "The grilled fish."
-    },
-    {
-      "id": "d124-p03",
-      "en": "It's the cheapest hotel I know.",
-      "vi": "Đó là khách sạn rẻ nhất tôi biết.",
-      "reply_en": "Is it clean?"
-    },
-    {
-      "id": "d124-p04",
-      "en": "He is one of the smartest people I know.",
-      "vi": "Anh ấy là một trong những người thông minh nhất tôi biết.",
-      "reply_en": "Wow."
-    }
-  ],
-  "grammar_tip": {
-    "title": "So sánh nhất",
-    "explain_vi": "the + tính từ ngắn + est (the biggest). the most + tính từ dài (the most popular). Bất quy tắc: the best, the worst. Thường kèm in/of: the best in town.",
-    "examples": [
-      "the oldest building"
-    ]
+ "day": 124,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Hỏi chi tiết: hoàn thành rồi quá khứ đơn",
+ "hero": "⚖️",
+ "goal": "Chuyển từ trải nghiệm sang chi tiết có thời gian.",
+ "vocab": [
+  {
+   "id": "e124-v01",
+   "en": "strange",
+   "vi": "lạ, kỳ lạ",
+   "emoji": "👽",
+   "ipa": "streɪndʒ"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d124-v05",
-      "options": [
-        "the worst",
-        "one of the...",
-        "the most popular"
-      ],
-      "answer": "the most popular"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d124-v07",
-      "options": [
-        "the oldest",
-        "the cheapest",
-        "the worst"
-      ],
-      "answer": "the oldest"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d124-v06",
-      "options": [
-        "the most beautiful",
-        "the cheapest",
-        "the worst"
-      ],
-      "answer": "the most beautiful"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d124-v08",
-      "options": [
-        "one of the...",
-        "the worst",
-        "the biggest"
-      ],
-      "answer": "one of the..."
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "the most beautiful",
-          "đẹp nhất"
-        ],
-        [
-          "the worst",
-          "tệ nhất"
-        ],
-        [
-          "the best",
-          "tốt nhất"
-        ],
-        [
-          "the most popular",
-          "phổ biến nhất"
-        ],
-        [
-          "the biggest",
-          "lớn nhất"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đẹp nhất",
-      "options": [
-        "the biggest",
-        "the best",
-        "the most beautiful"
-      ],
-      "answer": "the most beautiful"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tệ nhất",
-      "options": [
-        "one of the...",
-        "the worst",
-        "the most beautiful"
-      ],
-      "answer": "the worst"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đây là nhà hàng ngon nhất thành phố.",
-      "words": [
-        "the",
-        "restaurant",
-        "best",
-        "This",
-        "town.",
-        "is",
-        "in"
-      ],
-      "answer": "This is the best restaurant in town."
-    },
-    {
-      "type": "arrange",
-      "vi": "Món nào được ưa chuộng nhất ở đây?",
-      "words": [
-        "dish",
-        "here?",
-        "Which",
-        "the",
-        "is",
-        "most",
-        "popular"
-      ],
-      "answer": "Which is the most popular dish here?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đó là khách sạn rẻ nhất tôi biết.",
-      "words": [
-        "know.",
-        "cheapest",
-        "the",
-        "hotel",
-        "I",
-        "It's"
-      ],
-      "answer": "It's the cheapest hotel I know."
-    },
-    {
-      "type": "arrange",
-      "vi": "Anh ấy là một trong những người thông minh nhất tôi biết.",
-      "words": [
-        "I",
-        "people",
-        "of",
-        "He",
-        "know.",
-        "smartest",
-        "is",
-        "the",
-        "one"
-      ],
-      "answer": "He is one of the smartest people I know."
-    }
-  ],
-  "review_from": [
-    122,
-    123
-  ],
-  "speaking": {
-    "scenario_vi": "Nói về cái nhất, người nhất",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 124/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nói về cái nhất, người nhất\nTÌNH HUỐNG: Nói về cái nhất, người nhất. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): This is the best restaurant in town.; Which is the most popular dish here?; It's the cheapest hotel I know.; He is one of the smartest people I know.; the biggest; the cheapest; the best; the worst\nCỤM CŨ CẦN GÀI LẠI: This phone is cheaper than that one.; My house is bigger than his.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e124-v02",
+   "en": "recipe",
+   "vi": "công thức nấu ăn",
+   "emoji": "📖",
+   "ipa": "ˈrɛsɪˌpiː"
+  },
+  {
+   "id": "e124-v03",
+   "en": "during",
+   "vi": "trong suốt",
+   "emoji": "⏳",
+   "ipa": "ˈdʊrɪŋ"
+  },
+  {
+   "id": "e124-v04",
+   "en": "summer break",
+   "vi": "kỳ nghỉ hè",
+   "emoji": "⛱️",
+   "ipa": "ˈsʌmər breɪk"
+  },
+  {
+   "id": "e124-v05",
+   "en": "detail",
+   "vi": "chi tiết",
+   "emoji": "🔎",
+   "ipa": "diːˈteɪl"
+  },
+  {
+   "id": "e124-v06",
+   "en": "amazing",
+   "vi": "đáng kinh ngạc",
+   "emoji": "🤩",
+   "ipa": "əˈmeɪzɪŋ"
+  },
+  {
+   "id": "e124-v07",
+   "en": "zoo",
+   "vi": "sở thú",
+   "emoji": "🦁",
+   "ipa": "zuː"
+  },
+  {
+   "id": "e124-v08",
+   "en": "festival",
+   "vi": "lễ hội",
+   "emoji": "🎊",
+   "ipa": "ˈfɛstɪvəl"
+  },
+  {
+   "id": "e124-v09",
+   "en": "parade",
+   "vi": "đoàn diễu hành",
+   "emoji": "🎺",
+   "ipa": "pəˈreɪd"
+  },
+  {
+   "id": "e124-v10",
+   "en": "costume",
+   "vi": "trang phục",
+   "emoji": "👘",
+   "ipa": "ˈkɑːstuːm"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e124-p01",
+   "en": "I've been to Japan. I went in 2019.",
+   "vi": "Tôi đã đến Nhật. Tôi đi năm 2019.",
+   "reply_en": "What did you like best?"
+  },
+  {
+   "id": "e124-p02",
+   "en": "I saw that movie last week.",
+   "vi": "Tôi xem phim đó tuần trước.",
+   "reply_en": "Was it any good?"
+  },
+  {
+   "id": "e124-p03",
+   "en": "When did you first try pho?",
+   "vi": "Lần đầu bạn ăn phở là khi nào?",
+   "reply_en": "When I was about four."
+  },
+  {
+   "id": "e124-p04",
+   "en": "It was amazing. I've never forgotten it.",
+   "vi": "Tuyệt vời. Tôi chưa bao giờ quên.",
+   "reply_en": "I can imagine."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Khi nào dùng thì nào",
+  "explain_vi": "Không nêu thời điểm: dùng hoàn thành (I've seen it). Có thời điểm đã qua (yesterday, in 2019) hoặc hỏi When: dùng quá khứ đơn.",
+  "examples": [
+   "I've met her.",
+   "I met her in May.",
+   "When did you meet her?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e124-v01",
+   "say": "strange",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "công thức nấu ăn",
+    "lạ, kỳ lạ",
+    "kỳ nghỉ hè"
+   ],
+   "answer": "lạ, kỳ lạ",
+   "show": "strange: lạ, kỳ lạ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e124-v06",
+   "say": "amazing",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đáng kinh ngạc",
+    "lễ hội",
+    "kỳ nghỉ hè"
+   ],
+   "answer": "đáng kinh ngạc",
+   "show": "amazing: đáng kinh ngạc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e124-v07",
+   "say": "zoo",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "zoo",
+    "recipe",
+    "costume"
+   ],
+   "answer": "zoo",
+   "show": "zoo: sở thú"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e124-v02",
+   "say": "recipe",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "strange",
+    "recipe",
+    "detail"
+   ],
+   "answer": "recipe",
+   "show": "recipe: công thức nấu ăn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "festival",
+     "lễ hội"
+    ],
+    [
+     "recipe",
+     "công thức nấu ăn"
+    ],
+    [
+     "strange",
+     "lạ, kỳ lạ"
+    ],
+    [
+     "zoo",
+     "sở thú"
+    ],
+    [
+     "during",
+     "trong suốt"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đoàn diễu hành",
+   "options": [
+    "costume",
+    "festival",
+    "parade"
+   ],
+   "answer": "parade"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trang phục",
+   "options": [
+    "recipe",
+    "detail",
+    "costume"
+   ],
+   "answer": "costume"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "When ___ you visit Sa Pa?",
+   "options": [
+    "have",
+    "were",
+    "did"
+   ],
+   "answer": "did",
+   "show": "When did you visit Sa Pa?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We have never ___ that festival.",
+   "options": [
+    "see",
+    "seen",
+    "saw"
+   ],
+   "answer": "seen",
+   "show": "We have never seen that festival."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ you ever seen a real lion?",
+   "options": [
+    "Have",
+    "Were",
+    "Did"
+   ],
+   "answer": "Have",
+   "show": "Have you ever seen a real lion?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ to the zoo last Sunday.",
+   "options": [
+    "have gone",
+    "have been",
+    "went"
+   ],
+   "answer": "went",
+   "show": "I went to the zoo last Sunday."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi đã đến Nhật. Tôi đi năm 2019.",
+   "words": [
+    "I've",
+    "I",
+    "went",
+    "2019",
+    "to",
+    "Japan.",
+    "been",
+    "in"
+   ],
+   "answer": "I've been to Japan. I went in 2019",
+   "show": "I've been to Japan. I went in 2019."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi xem phim đó tuần trước.",
+   "words": [
+    "I",
+    "saw",
+    "week",
+    "movie",
+    "that",
+    "last"
+   ],
+   "answer": "I saw that movie last week",
+   "show": "I saw that movie last week.",
+   "also": [
+    "last week i saw that movie"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e124-p02",
+   "say": "I saw that movie last week.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I saw that movie last week."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e124-d01",
+     "who": "A",
+     "en": "Have you ever been to a big festival?",
+     "vi": "Bạn từng dự lễ hội lớn nào chưa?"
+    },
+    {
+     "id": "e124-d02",
+     "who": "B",
+     "en": "Yes, I've been to the Hue Festival.",
+     "vi": "Rồi, mình đã đi Festival Huế."
+    },
+    {
+     "id": "e124-d03",
+     "who": "A",
+     "en": "Really? When did you go?",
+     "vi": "Thật à? Đi hồi nào?"
+    },
+    {
+     "id": "e124-d04",
+     "who": "B",
+     "en": "I went in 2018, during the summer break.",
+     "vi": "Năm 2018, vào kỳ nghỉ hè."
+    },
+    {
+     "id": "e124-d05",
+     "who": "A",
+     "en": "What did you see?",
+     "vi": "Bạn xem gì ở đó?"
+    },
+    {
+     "id": "e124-d06",
+     "who": "B",
+     "en": "We saw a parade with beautiful costumes. It was amazing.",
+     "vi": "Xem diễu hành với trang phục rất đẹp. Tuyệt vời."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Which festival did the second speaker visit?",
+     "options": [
+      "The Hue Festival",
+      "A flower festival",
+      "A music festival"
+     ],
+     "answer": "The Hue Festival"
+    },
+    {
+     "q": "When did they go?",
+     "options": [
+      "In 2018",
+      "Last month",
+      "In 2019"
+     ],
+     "answer": "In 2018"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r124",
+   "text": "I have tried many strange foods, but I remember one clearly. In 2015, a friend in the mountains gave me a bowl of soup. It smelled terrible. I closed my eyes and ate it. It was delicious! I have asked for the recipe many times, but she has never told me. Last winter I went back to her village with a small notebook. She cooked the soup again, and I watched every step. But just before the end, she sent me outside to get some water. When I came back, the soup was ready. \"You missed the most important part,\" she said with a smile. I think she has done that before.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "When did the writer try the soup?",
+     "options": [
+      "In 2015",
+      "Last week",
+      "As a child"
+     ],
+     "answer": "In 2015"
+    },
+    {
+     "q": "What has the friend never done?",
+     "options": [
+      "Visited the writer",
+      "Shared the recipe",
+      "Cooked the soup again"
+     ],
+     "answer": "Shared the recipe"
+    },
+    {
+     "q": "Why did the writer miss the most important part?",
+     "options": [
+      "The friend sent the writer outside",
+      "The writer fell asleep",
+      "The kitchen was too dark"
+     ],
+     "answer": "The friend sent the writer outside"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi đã gặp cô ấy tuần trước.",
+    "answers": [
+     "I met her last week.",
+     "Last week I met her.",
+     "I saw her last week."
+    ]
+   },
+   {
+    "vi": "Bạn đến Việt Nam khi nào?",
+    "answers": [
+     "When did you come to Vietnam?",
+     "When did you arrive in Vietnam?",
+     "When did you get to Vietnam?"
+    ]
+   },
+   {
+    "audio_id": "e124-d01",
+    "answers": [
+     "Have you ever been to a big festival?"
+    ]
+   },
+   {
+    "audio_id": "e124-d02",
+    "answers": [
+     "Yes, I've been to the Hue Festival."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một trải nghiệm: bạn đã từng làm gì, khi nào, ở đâu, với ai.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể một trải nghiệm rồi trả lời khi nào, ở đâu",
+  "role": "một người bạn thích hỏi chi tiết"
+ },
+ "pron": {
+  "title": "Rút gọn 've và 's",
+  "explain": "I've, we've: thêm âm /v/ thật nhẹ sau đại từ. he's, she's: thêm âm /z/. Bỏ mất âm này là người nghe tưởng bạn nói thì khác.",
+  "words": [
+   {
+    "id": "w21-01",
+    "en": "I've",
+    "ipa": "aɪv"
+   },
+   {
+    "id": "w21-02",
+    "en": "you've",
+    "ipa": "juːv"
+   },
+   {
+    "id": "w21-03",
+    "en": "we've",
+    "ipa": "wiːv"
+   },
+   {
+    "id": "w21-04",
+    "en": "he's",
+    "ipa": "hiːz"
+   },
+   {
+    "id": "w21-05",
+    "en": "she's",
+    "ipa": "ʃiːz"
+   },
+   {
+    "id": "w21-06",
+    "en": "they've",
+    "ipa": "ðeɪv"
+   }
+  ]
+ }
 }

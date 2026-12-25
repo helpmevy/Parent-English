@@ -1,0 +1,467 @@
+{
+ "day": 243,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Người tôi ngưỡng mộ",
+ "hero": "🌟",
+ "goal": "Tả phẩm chất và lý do mình nể phục một người.",
+ "vocab": [
+  {
+   "id": "e243-v01",
+   "en": "admire",
+   "vi": "ngưỡng mộ",
+   "emoji": "🤩",
+   "ipa": "ədˈmaɪər"
+  },
+  {
+   "id": "e243-v02",
+   "en": "role model",
+   "vi": "tấm gương noi theo",
+   "emoji": "🌟",
+   "ipa": "roʊl ˈmɑːdəl"
+  },
+  {
+   "id": "e243-v03",
+   "en": "determined",
+   "vi": "kiên quyết",
+   "emoji": "💪",
+   "ipa": "dɪˈtɜːrmɪnd"
+  },
+  {
+   "id": "e243-v04",
+   "en": "dedicated",
+   "vi": "tận tụy",
+   "emoji": "🕯️",
+   "ipa": "ˈdɛdɪˌkeɪtɪd"
+  },
+  {
+   "id": "e243-v05",
+   "en": "courage",
+   "vi": "lòng can đảm",
+   "emoji": "🦁",
+   "ipa": "ˈkɜːrɪdʒ"
+  },
+  {
+   "id": "e243-v06",
+   "en": "sacrifice",
+   "vi": "sự hy sinh",
+   "emoji": "🤲",
+   "ipa": "ˈsækrɪˌfaɪs"
+  },
+  {
+   "id": "e243-v07",
+   "en": "overcome",
+   "vi": "vượt qua",
+   "emoji": "⛰️",
+   "ipa": "ˌoʊvərˈkʌm"
+  },
+  {
+   "id": "e243-v08",
+   "en": "inspire",
+   "vi": "truyền cảm hứng",
+   "emoji": "✨",
+   "ipa": "ɪnˈspaɪər"
+  },
+  {
+   "id": "e243-v09",
+   "en": "humble",
+   "vi": "khiêm nhường",
+   "emoji": "🙇",
+   "ipa": "ˈhʌmbəl"
+  },
+  {
+   "id": "e243-v10",
+   "en": "hardship",
+   "vi": "cảnh gian khó",
+   "emoji": "🌧️",
+   "ipa": "ˈhɑːrdʃɪp"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e243-p01",
+   "en": "The person I admire most is my mother.",
+   "vi": "Người tôi ngưỡng mộ nhất là mẹ.",
+   "reply_en": "What is she like?"
+  },
+  {
+   "id": "e243-p02",
+   "en": "What I admire about her is her patience.",
+   "vi": "Điều tôi phục ở cô ấy là sự kiên nhẫn.",
+   "reply_en": "That's rare."
+  },
+  {
+   "id": "e243-p03",
+   "en": "He has overcome a lot of hardship.",
+   "vi": "Anh ấy đã vượt qua nhiều gian khó.",
+   "reply_en": "How did he manage?"
+  },
+  {
+   "id": "e243-p04",
+   "en": "She taught me never to give up.",
+   "vi": "Cô ấy dạy tôi đừng bao giờ bỏ cuộc.",
+   "reply_en": "That's good advice."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Nhấn ý bằng What...",
+  "explain_vi": "What I admire about him is his courage. Mở câu bằng What, rồi tới is và điều muốn nhấn. Nghe tự nhiên và nổi ý hơn câu thường.",
+  "examples": [
+   "What I like about her is her honesty.",
+   "What surprised me was his age."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e243-v09",
+   "say": "humble",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khiêm nhường",
+    "cảnh gian khó",
+    "ngưỡng mộ"
+   ],
+   "answer": "khiêm nhường",
+   "show": "humble: khiêm nhường"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e243-v06",
+   "say": "sacrifice",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khiêm nhường",
+    "sự hy sinh",
+    "tấm gương noi theo"
+   ],
+   "answer": "sự hy sinh",
+   "show": "sacrifice: sự hy sinh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e243-v01",
+   "say": "admire",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "admire",
+    "determined",
+    "hardship"
+   ],
+   "answer": "admire",
+   "show": "admire: ngưỡng mộ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e243-v04",
+   "say": "dedicated",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "overcome",
+    "dedicated",
+    "admire"
+   ],
+   "answer": "dedicated",
+   "show": "dedicated: tận tụy"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "role model",
+     "tấm gương noi theo"
+    ],
+    [
+     "overcome",
+     "vượt qua"
+    ],
+    [
+     "hardship",
+     "cảnh gian khó"
+    ],
+    [
+     "determined",
+     "kiên quyết"
+    ],
+    [
+     "dedicated",
+     "tận tụy"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lòng can đảm",
+   "options": [
+    "admire",
+    "courage",
+    "overcome"
+   ],
+   "answer": "courage"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cảnh gian khó",
+   "options": [
+    "role model",
+    "courage",
+    "hardship"
+   ],
+   "answer": "hardship"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ I admire about him is his honesty.",
+   "options": [
+    "Which",
+    "That",
+    "What"
+   ],
+   "answer": "What",
+   "show": "What I admire about him is his honesty."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "His story ___ me to try again.",
+   "options": [
+    "inspire",
+    "inspired",
+    "inspiring"
+   ],
+   "answer": "inspired",
+   "show": "His story inspired me to try again."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The person ___ I admire most is my aunt.",
+   "options": [
+    "which",
+    "whose",
+    "who"
+   ],
+   "answer": "who",
+   "show": "The person who I admire most is my aunt."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She has overcome many ___.",
+   "options": [
+    "difficulties",
+    "difficulty",
+    "difficult"
+   ],
+   "answer": "difficulties",
+   "show": "She has overcome many difficulties."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy dạy tôi đừng bao giờ bỏ cuộc.",
+   "words": [
+    "to",
+    "up",
+    "me",
+    "she",
+    "taught",
+    "give",
+    "never"
+   ],
+   "answer": "she taught me never to give up",
+   "show": "She taught me never to give up."
+  },
+  {
+   "type": "arrange",
+   "vi": "Anh ấy đã vượt qua nhiều gian khó.",
+   "words": [
+    "overcome",
+    "he",
+    "lot",
+    "hardship",
+    "has",
+    "a",
+    "of"
+   ],
+   "answer": "he has overcome a lot of hardship",
+   "show": "He has overcome a lot of hardship."
+  },
+  {
+   "type": "type",
+   "audio_id": "e243-p04",
+   "say": "She taught me never to give up.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She taught me never to give up."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e243-d01",
+     "who": "A",
+     "en": "Is there anyone you really admire?",
+     "vi": ""
+    },
+    {
+     "id": "e243-d02",
+     "who": "B",
+     "en": "There is. Her name's Mrs. Ba, and she repairs bicycles.",
+     "vi": ""
+    },
+    {
+     "id": "e243-d03",
+     "who": "A",
+     "en": "What's so special about her?",
+     "vi": ""
+    },
+    {
+     "id": "e243-d04",
+     "who": "B",
+     "en": "She lost her left hand when she was young, but she never stopped working.",
+     "vi": ""
+    },
+    {
+     "id": "e243-d05",
+     "who": "A",
+     "en": "That takes real courage.",
+     "vi": ""
+    },
+    {
+     "id": "e243-d06",
+     "who": "B",
+     "en": "What I admire most is that she never makes a speech about it.",
+     "vi": ""
+    },
+    {
+     "id": "e243-d07",
+     "who": "A",
+     "en": "Has she taught you anything?",
+     "vi": ""
+    },
+    {
+     "id": "e243-d08",
+     "who": "B",
+     "en": "How to change a tire, and how to complain less.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does Mrs. Ba do?",
+     "options": [
+      "Sells flowers",
+      "Repairs bicycles",
+      "Teaches at a school"
+     ],
+     "answer": "Repairs bicycles"
+    },
+    {
+     "q": "What does the speaker admire most?",
+     "options": [
+      "She is very rich",
+      "She talks a lot",
+      "She never makes a speech about it"
+     ],
+     "answer": "She never makes a speech about it"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r243",
+   "text": "When people talk about heroes, I think of our school guard, Mr. Hung. He never went to high school, but he taught himself to read difficult books at night beside the gate. Children who could not get home used to wait in his little room, where there was always hot water and one spare raincoat. He never had much money, yet somehow there was always a pencil for a child who had lost one. When he retired, more than a hundred former students came back. He was so surprised that he asked who the party was for.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did Mr. Hung do at night?",
+     "options": [
+      "Sold pencils",
+      "Taught himself to read difficult books",
+      "Drove a taxi"
+     ],
+     "answer": "Taught himself to read difficult books"
+    },
+    {
+     "q": "How did he react to the party?",
+     "options": [
+      "He refused to come",
+      "He cried all day",
+      "He didn't realize it was for him"
+     ],
+     "answer": "He didn't realize it was for him"
+    },
+    {
+     "q": "What was always in his little room?",
+     "options": [
+      "Hot water and a spare raincoat",
+      "A bicycle",
+      "A television"
+     ],
+     "answer": "Hot water and a spare raincoat"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Người tôi ngưỡng mộ nhất là bố tôi.",
+    "answers": [
+     "The person I admire most is my father.",
+     "The person I admire the most is my father."
+    ]
+   },
+   {
+    "vi": "Điều tôi thích ở anh ấy là sự trung thực.",
+    "answers": [
+     "What I like about him is his honesty."
+    ]
+   },
+   {
+    "audio_id": "e243-d03",
+    "answers": [
+     "What's so special about her?"
+    ]
+   },
+   {
+    "audio_id": "e243-d01",
+    "answers": [
+     "Is there anyone you really admire?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết về người bạn ngưỡng mộ nhất và một việc họ làm.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể về người mình ngưỡng mộ nhất",
+  "role": "một người bạn mới đến từ nước khác"
+ },
+ "pron": {
+  "title": "Ngắt nghỉ ở dấu phẩy",
+  "explain": "Khi liệt kê, lên giọng nhẹ ở mỗi món và xuống giọng ở món cuối để người nghe biết bạn đã nói xong. Phần thêm vào giữa hai dấu phẩy thì nghỉ ngắn trước và sau, đọc thấp giọng hơn.",
+  "words": [
+   {
+    "id": "w41-01",
+    "en": "rice, fish, and soup",
+    "ipa": "raɪs fɪʃ ænd suːp"
+   },
+   {
+    "id": "w41-02",
+    "en": "Monday, Tuesday, and Friday",
+    "ipa": "ˈmʌndeɪ ˈtuːzdeɪ ænd ˈfraɪdeɪ"
+   },
+   {
+    "id": "w41-03",
+    "en": "read, write, and speak",
+    "ipa": "riːd raɪt ænd spiːk"
+   },
+   {
+    "id": "w41-04",
+    "en": "my uncle, who is eighty, still drives",
+    "ipa": "maɪ ˈʌŋkəl huː ɪz ˈeɪti stɪl draɪvz"
+   }
+  ]
+ }
+}

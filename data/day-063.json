@@ -1,262 +1,457 @@
 {
-  "day": 63,
-  "month": 3,
-  "type": "learn",
-  "level": "A2",
-  "title": "Video call với người thân",
-  "hero": "🎥",
-  "goal": "Cuối ngày bạn có thể: video call hỏi thăm gia đình ở xa.",
-  "vocab": [
-    {
-      "id": "d063-v01",
-      "en": "video call",
-      "vi": "cuộc gọi video",
-      "pron_vi": "vi-đi-ô côl",
-      "emoji": "🎥"
-    },
-    {
-      "id": "d063-v02",
-      "en": "screen",
-      "vi": "màn hình",
-      "pron_vi": "xcrin",
-      "emoji": "📱"
-    },
-    {
-      "id": "d063-v03",
-      "en": "camera",
-      "vi": "máy ảnh, camera",
-      "pron_vi": "ca-mờ-rờ",
-      "emoji": "📷"
-    },
-    {
-      "id": "d063-v04",
-      "en": "sound",
-      "vi": "âm thanh",
-      "pron_vi": "xao-n-đ",
-      "emoji": "🔊"
-    },
-    {
-      "id": "d063-v05",
-      "en": "signal",
-      "vi": "sóng, tín hiệu",
-      "pron_vi": "xíc-nồ",
-      "emoji": "📶"
-    },
-    {
-      "id": "d063-v06",
-      "en": "miss",
-      "vi": "nhớ",
-      "pron_vi": "mít-x",
-      "emoji": "💗"
-    },
-    {
-      "id": "d063-v07",
-      "en": "hear",
-      "vi": "nghe thấy",
-      "pron_vi": "hi-ơ",
-      "emoji": "👂"
-    },
-    {
-      "id": "d063-v08",
-      "en": "see",
-      "vi": "nhìn thấy",
-      "pron_vi": "xi",
-      "emoji": "👀"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d063-p01",
-      "en": "Can you hear me?",
-      "vi": "Bạn nghe thấy tôi không?",
-      "reply_en": "Yes, I can."
-    },
-    {
-      "id": "d063-p02",
-      "en": "I can't see you.",
-      "vi": "Tôi không nhìn thấy bạn.",
-      "reply_en": "Wait, let me turn on the camera."
-    },
-    {
-      "id": "d063-p03",
-      "en": "The signal is bad.",
-      "vi": "Sóng yếu quá.",
-      "reply_en": "Let me move."
-    },
-    {
-      "id": "d063-p04",
-      "en": "I miss you so much.",
-      "vi": "Tôi nhớ bạn rất nhiều.",
-      "reply_en": "Me too."
-    }
-  ],
-  "grammar_tip": {
-    "title": "can với can hear/see",
-    "explain_vi": "Với động từ cảm giác (hear, see), người Anh hay nói can hear, can see: I can hear you. I can't see you.",
-    "examples": [
-      "I can hear you.",
-      "She can't see me."
-    ]
+ "day": 63,
+ "month": 3,
+ "type": "learn",
+ "level": "A1+",
+ "title": "Sinh ở đâu, khi nào?",
+ "hero": "👶",
+ "goal": "Nói nơi sinh, năm sinh và đọc năm.",
+ "vocab": [
+  {
+   "id": "e063-v01",
+   "en": "born",
+   "vi": "được sinh ra",
+   "emoji": "👶",
+   "ipa": "bɔːrn"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d063-v04",
-      "options": [
-        "signal",
-        "sound",
-        "see"
-      ],
-      "answer": "sound"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d063-v02",
-      "options": [
-        "camera",
-        "miss",
-        "screen"
-      ],
-      "answer": "screen"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d063-v07",
-      "options": [
-        "signal",
-        "hear",
-        "video call"
-      ],
-      "answer": "hear"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d063-v03",
-      "options": [
-        "camera",
-        "screen",
-        "sound"
-      ],
-      "answer": "camera"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "signal",
-          "sóng, tín hiệu"
-        ],
-        [
-          "hear",
-          "nghe thấy"
-        ],
-        [
-          "miss",
-          "nhớ"
-        ],
-        [
-          "screen",
-          "màn hình"
-        ],
-        [
-          "video call",
-          "cuộc gọi video"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nghe thấy",
-      "options": [
-        "hear",
-        "signal",
-        "see"
-      ],
-      "answer": "hear"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "máy ảnh, camera",
-      "options": [
-        "camera",
-        "see",
-        "video call"
-      ],
-      "answer": "camera"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn nghe thấy tôi không?",
-      "words": [
-        "hear",
-        "Can",
-        "you",
-        "me?"
-      ],
-      "answer": "Can you hear me?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi không nhìn thấy bạn.",
-      "words": [
-        "see",
-        "can't",
-        "you.",
-        "I"
-      ],
-      "answer": "I can't see you."
-    },
-    {
-      "type": "arrange",
-      "vi": "Sóng yếu quá.",
-      "words": [
-        "bad.",
-        "signal",
-        "The",
-        "is"
-      ],
-      "answer": "The signal is bad."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi nhớ bạn rất nhiều.",
-      "words": [
-        "much.",
-        "you",
-        "miss",
-        "so",
-        "I"
-      ],
-      "answer": "I miss you so much."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Can ____ hear me?",
-      "options": [
-        "sound",
-        "screen",
-        "you"
-      ],
-      "answer": "you"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I can't see ____.",
-      "options": [
-        "signal",
-        "you",
-        "screen"
-      ],
-      "answer": "you"
-    }
-  ],
-  "review_from": [
-    61,
-    62
-  ],
-  "speaking": {
-    "scenario_vi": "Video call hỏi thăm gia đình ở xa",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 63/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Video call hỏi thăm gia đình ở xa\nTÌNH HUỐNG: Video call hỏi thăm gia đình ở xa. Bạn đóng vai người thân ở xa; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Can you hear me?; I can't see you.; The signal is bad.; I miss you so much.; video call; screen; camera; sound\nCỤM CŨ CẦN GÀI LẠI: Hello, this is Linh.; Can I speak to Mai, please?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e063-v02",
+   "en": "year",
+   "vi": "năm",
+   "emoji": "🎆",
+   "ipa": "jɪr"
+  },
+  {
+   "id": "e063-v03",
+   "en": "nineteen eighty",
+   "vi": "năm một nghìn chín trăm tám mươi",
+   "emoji": "~num:1980",
+   "ipa": "naɪnˈtiːn ˈeɪti"
+  },
+  {
+   "id": "e063-v04",
+   "en": "two thousand",
+   "vi": "hai nghìn",
+   "emoji": "~num:2000",
+   "ipa": "tuː ˈθaʊzənd"
+  },
+  {
+   "id": "e063-v05",
+   "en": "village",
+   "vi": "ngôi làng",
+   "emoji": "🏡",
+   "ipa": "ˈvɪlɪdʒ"
+  },
+  {
+   "id": "e063-v06",
+   "en": "city",
+   "vi": "thành phố",
+   "emoji": "🏙️",
+   "ipa": "ˈsɪti"
+  },
+  {
+   "id": "e063-v07",
+   "en": "countryside",
+   "vi": "vùng quê",
+   "emoji": "🌾",
+   "ipa": "ˈkʌntrɪˌsaɪd"
+  },
+  {
+   "id": "e063-v08",
+   "en": "grow up",
+   "vi": "lớn lên",
+   "emoji": "🌱",
+   "ipa": "ɡroʊ ʌp"
+  },
+  {
+   "id": "e063-v09",
+   "en": "childhood",
+   "vi": "tuổi thơ",
+   "emoji": "🧒",
+   "ipa": "ˈtʃaɪldhʊd"
+  },
+  {
+   "id": "e063-v10",
+   "en": "birthplace",
+   "vi": "nơi sinh",
+   "emoji": "📍",
+   "ipa": "ˈbɜːrθpleɪs"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e063-p01",
+   "en": "Where were you born?",
+   "vi": "Bạn sinh ở đâu?",
+   "reply_en": "I was born in Nghe An."
+  },
+  {
+   "id": "e063-p02",
+   "en": "When were you born?",
+   "vi": "Bạn sinh năm nào?",
+   "reply_en": "I was born in nineteen eighty."
+  },
+  {
+   "id": "e063-p03",
+   "en": "I grew up in the countryside.",
+   "vi": "Tôi lớn lên ở quê.",
+   "reply_en": "Was it beautiful there?"
+  },
+  {
+   "id": "e063-p04",
+   "en": "My daughter was born in two thousand and ten.",
+   "vi": "Con gái tôi sinh năm 2010.",
+   "reply_en": "She's a big girl now."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Đọc năm và was born",
+  "explain_vi": "Năm trước 2000 đọc tách hai số: 1985 là nineteen eighty-five. Từ 2000: two thousand and ten. Sinh ra luôn dùng was born hoặc were born.",
+  "examples": [
+   "in 1990",
+   "in 2005",
+   "I was born in May."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e063-v04",
+   "say": "two thousand",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lớn lên",
+    "hai nghìn",
+    "vùng quê"
+   ],
+   "answer": "hai nghìn",
+   "show": "two thousand: hai nghìn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e063-v03",
+   "say": "nineteen eighty",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nơi sinh",
+    "được sinh ra",
+    "năm một nghìn chín trăm tám mươi"
+   ],
+   "answer": "năm một nghìn chín trăm tám mươi",
+   "show": "nineteen eighty: năm một nghìn chín trăm tám mươi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e063-v07",
+   "say": "countryside",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "countryside",
+    "born",
+    "two thousand"
+   ],
+   "answer": "countryside",
+   "show": "countryside: vùng quê"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e063-v08",
+   "say": "grow up",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "year",
+    "grow up",
+    "two thousand"
+   ],
+   "answer": "grow up",
+   "show": "grow up: lớn lên"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "nineteen eighty",
+     "năm một nghìn chín trăm tám mươi"
+    ],
+    [
+     "village",
+     "ngôi làng"
+    ],
+    [
+     "two thousand",
+     "hai nghìn"
+    ],
+    [
+     "countryside",
+     "vùng quê"
+    ],
+    [
+     "born",
+     "được sinh ra"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ngôi làng",
+   "options": [
+    "year",
+    "village",
+    "birthplace"
+   ],
+   "answer": "village"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thành phố",
+   "options": [
+    "born",
+    "city",
+    "year"
+   ],
+   "answer": "city"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ born in Hanoi.",
+   "options": [
+    "was",
+    "am",
+    "did"
+   ],
+   "answer": "was",
+   "show": "I was born in Hanoi."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My parents ___ born in the same village.",
+   "options": [
+    "are",
+    "were",
+    "was"
+   ],
+   "answer": "were",
+   "show": "My parents were born in the same village."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "When ___ you born?",
+   "options": [
+    "was",
+    "were",
+    "did"
+   ],
+   "answer": "were",
+   "show": "When were you born?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She was born ___ 1998.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "in",
+   "show": "She was born in 1998."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn sinh ở đâu?",
+   "words": [
+    "were",
+    "born",
+    "you",
+    "Where"
+   ],
+   "answer": "Where were you born",
+   "show": "Where were you born?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi lớn lên ở quê.",
+   "words": [
+    "grew",
+    "in",
+    "up",
+    "countryside",
+    "I",
+    "the"
+   ],
+   "answer": "I grew up in the countryside",
+   "show": "I grew up in the countryside."
+  },
+  {
+   "type": "type",
+   "audio_id": "e063-p02",
+   "say": "When were you born?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "When were you born?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e063-d01",
+     "who": "A",
+     "en": "When were you born, Grandma?",
+     "vi": "Bà ơi, bà sinh năm nào?"
+    },
+    {
+     "id": "e063-d02",
+     "who": "B",
+     "en": "I was born in nineteen fifty.",
+     "vi": "Bà sinh năm 1950."
+    },
+    {
+     "id": "e063-d03",
+     "who": "A",
+     "en": "Were you born in this house?",
+     "vi": "Bà sinh ngay trong nhà này ạ?"
+    },
+    {
+     "id": "e063-d04",
+     "who": "B",
+     "en": "No, I was born in a small village.",
+     "vi": "Không, bà sinh ở một ngôi làng nhỏ."
+    },
+    {
+     "id": "e063-d05",
+     "who": "A",
+     "en": "What was it like?",
+     "vi": "Làng như thế nào ạ?"
+    },
+    {
+     "id": "e063-d06",
+     "who": "B",
+     "en": "It was poor, but the people were very kind.",
+     "vi": "Nghèo, nhưng người làng tốt bụng lắm."
+    }
+   ],
+   "cast": "MF",
+   "questions": [
+    {
+     "q": "Bà sinh năm nào?",
+     "options": [
+      "1915",
+      "1950",
+      "1960"
+     ],
+     "answer": "1950"
+    },
+    {
+     "q": "Ngôi làng thế nào?",
+     "options": [
+      "nghèo nhưng người tốt",
+      "đẹp và ồn",
+      "giàu và đông"
+     ],
+     "answer": "nghèo nhưng người tốt"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r063",
+   "text": "My name is Huong. I was born in 1985 in a village near the sea. My father was a fisherman and my mother was a seller at the market. We weren't rich, but my childhood was happy. Now I live in the city.",
+   "vi": "Tôi tên Hương, sinh năm 1985 ở làng gần biển. Bố là ngư dân, mẹ bán hàng ở chợ. Nhà không giàu nhưng tuổi thơ tôi vui. Giờ tôi sống ở thành phố.",
+   "questions": [
+    {
+     "q": "Hương sinh ở đâu?",
+     "options": [
+      "vùng núi",
+      "thành phố",
+      "làng gần biển"
+     ],
+     "answer": "làng gần biển"
+    },
+    {
+     "q": "Bố Hương làm gì?",
+     "options": [
+      "ngư dân",
+      "bác sĩ",
+      "nông dân"
+     ],
+     "answer": "ngư dân"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn sinh ra ở đâu?",
+    "answers": [
+     "Where were you born?"
+    ]
+   },
+   {
+    "vi": "Tôi sinh năm 1980.",
+    "answers": [
+     "I was born in 1980.",
+     "I was born in nineteen eighty."
+    ]
+   },
+   {
+    "audio_id": "e063-d01",
+    "answers": [
+     "When were you born, Grandma?"
+    ]
+   },
+   {
+    "audio_id": "e063-d06",
+    "answers": [
+     "It was poor, but the people were very kind."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I grew up in the countryside.",
+    "My daughter was born in two thousand and ten."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phỏng vấn để viết tiểu sử ngắn",
+  "role": "một người đang làm hồ sơ cho tôi"
+ },
+ "pron": {
+  "title": "was và were đọc nhẹ",
+  "explain": "Trong câu, was đọc /wəz/, were đọc /wər/, lướt nhanh. Chỉ đọc mạnh khi trả lời ngắn hoặc phủ định.",
+  "words": [
+   {
+    "id": "w11-01",
+    "en": "was",
+    "ipa": "wʌz"
+   },
+   {
+    "id": "w11-02",
+    "en": "were",
+    "ipa": "wɜːr"
+   },
+   {
+    "id": "w11-03",
+    "en": "wasn't",
+    "ipa": "wʌznt"
+   },
+   {
+    "id": "w11-04",
+    "en": "weren't",
+    "ipa": "wɜːrnt"
+   },
+   {
+    "id": "w11-05",
+    "en": "born",
+    "ipa": "bɔːrn"
+   },
+   {
+    "id": "w11-06",
+    "en": "before",
+    "ipa": "bɪˈfɔːr"
+   }
+  ]
+ }
 }

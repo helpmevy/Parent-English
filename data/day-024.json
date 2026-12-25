@@ -1,298 +1,578 @@
 {
-  "day": 24,
-  "month": 1,
-  "type": "review",
-  "level": "A1",
-  "title": "Ôn tập ngày 19-23",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học, nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d019-v01",
-      "en": "hour",
-      "vi": "giờ (đồng hồ)",
-      "pron_vi": "ao-ơ",
-      "emoji": "🕐"
-    },
-    {
-      "id": "d019-v02",
-      "en": "minute",
-      "vi": "phút",
-      "pron_vi": "mi-nịt",
-      "emoji": "⏱️"
-    },
-    {
-      "id": "d020-v01",
-      "en": "Monday",
-      "vi": "thứ Hai",
-      "pron_vi": "măn-đây",
-      "emoji": "📅"
-    },
-    {
-      "id": "d020-v02",
-      "en": "Friday",
-      "vi": "thứ Sáu",
-      "pron_vi": "phrai-đây",
-      "emoji": "📅"
-    },
-    {
-      "id": "d021-v01",
-      "en": "wake up",
-      "vi": "thức dậy",
-      "pron_vi": "guêy-cắp",
-      "emoji": "⏰"
-    },
-    {
-      "id": "d021-v02",
-      "en": "get up",
-      "vi": "ra khỏi giường",
-      "pron_vi": "get ắp",
-      "emoji": "🛏️"
-    },
-    {
-      "id": "d022-v01",
-      "en": "always",
-      "vi": "luôn luôn",
-      "pron_vi": "ôn-guêyz",
-      "emoji": "💯"
-    },
-    {
-      "id": "d022-v02",
-      "en": "usually",
-      "vi": "thường thường",
-      "pron_vi": "iu-giu-ờ-li",
-      "emoji": "🔂"
-    },
-    {
-      "id": "d023-v01",
-      "en": "start",
-      "vi": "bắt đầu",
-      "pron_vi": "xtát",
-      "emoji": "▶️"
-    },
-    {
-      "id": "d023-v02",
-      "en": "finish",
-      "vi": "kết thúc",
-      "pron_vi": "phi-nịs",
-      "emoji": "🏁"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d019-p01",
-      "en": "What time is it?",
-      "vi": "Mấy giờ rồi?",
-      "reply_en": "It's seven o'clock."
-    },
-    {
-      "id": "d020-p01",
-      "en": "What day is it today?",
-      "vi": "Hôm nay là thứ mấy?",
-      "reply_en": "It's Monday."
-    },
-    {
-      "id": "d021-p01",
-      "en": "I wake up at six.",
-      "vi": "Tôi thức dậy lúc sáu giờ.",
-      "reply_en": "That's early!"
-    },
-    {
-      "id": "d022-p01",
-      "en": "I always drink coffee in the morning.",
-      "vi": "Tôi luôn uống cà phê vào buổi sáng.",
-      "reply_en": "Me too!"
-    },
-    {
-      "id": "d023-p01",
-      "en": "When do you start work?",
-      "vi": "Khi nào bạn bắt đầu làm việc?",
-      "reply_en": "I start at eight."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 24,
+ "month": 1,
+ "type": "review",
+ "level": "A1",
+ "title": "Ôn tuần 4: Đồ đạc, ngày tháng và giờ giấc",
+ "hero": "🐾",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 11 từ có hình: con vật quanh nhà.",
+ "vocab": [
+  {
+   "id": "e024-v01",
+   "en": "animal",
+   "vi": "con vật",
+   "emoji": "🐾",
+   "ipa": "ˈænɪməl"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d023-v01",
-      "options": [
-        "usually",
-        "always",
-        "start"
-      ],
-      "answer": "start"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d023-v02",
-      "options": [
-        "usually",
-        "finish",
-        "wake up"
-      ],
-      "answer": "finish"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d021-v01",
-      "options": [
-        "usually",
-        "always",
-        "wake up"
-      ],
-      "answer": "wake up"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d020-v01",
-      "options": [
-        "always",
-        "Monday",
-        "get up"
-      ],
-      "answer": "Monday"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "Monday",
-          "thứ Hai"
-        ],
-        [
-          "hour",
-          "giờ (đồng hồ)"
-        ],
-        [
-          "start",
-          "bắt đầu"
-        ],
-        [
-          "get up",
-          "ra khỏi giường"
-        ],
-        [
-          "always",
-          "luôn luôn"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "thường thường",
-      "options": [
-        "minute",
-        "wake up",
-        "usually"
-      ],
-      "answer": "usually"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "giờ (đồng hồ)",
-      "options": [
-        "always",
-        "Monday",
-        "hour"
-      ],
-      "answer": "hour"
-    },
-    {
-      "type": "arrange",
-      "vi": "Mấy giờ rồi?",
-      "words": [
-        "is",
-        "it?",
-        "time",
-        "What"
-      ],
-      "answer": "What time is it?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Hôm nay là thứ mấy?",
-      "words": [
-        "is",
-        "day",
-        "What",
-        "today?",
-        "it"
-      ],
-      "answer": "What day is it today?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thức dậy lúc sáu giờ.",
-      "words": [
-        "I",
-        "six.",
-        "wake",
-        "up",
-        "at"
-      ],
-      "answer": "I wake up at six."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi luôn uống cà phê vào buổi sáng.",
-      "words": [
-        "morning.",
-        "I",
-        "coffee",
-        "in",
-        "always",
-        "drink",
-        "the"
-      ],
-      "answer": "I always drink coffee in the morning."
-    },
-    {
-      "type": "arrange",
-      "vi": "Khi nào bạn bắt đầu làm việc?",
-      "words": [
-        "you",
-        "When",
-        "work?",
-        "do",
-        "start"
-      ],
-      "answer": "When do you start work?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What ____ is it?",
-      "options": [
-        "Friday",
-        "usually",
-        "time"
-      ],
-      "answer": "time"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What day is it ____?",
-      "options": [
-        "usually",
-        "always",
-        "today"
-      ],
-      "answer": "today"
-    }
-  ],
-  "review_from": [
-    19,
-    20,
-    21,
-    22,
-    23
-  ],
-  "speaking": {
-    "scenario_vi": "Nói về một ngày của mình: giờ giấc, thói quen, lịch làm việc, hẹn gặp",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 24/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Nói về một ngày của mình: giờ giấc, thói quen, lịch làm việc, hẹn gặp. Bạn đóng vai một người bạn cùng phòng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What time is it?; What day is it today?; I wake up at six.; I always drink coffee in the morning.; When do you start work?\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Ôn tập ngày 19-23\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e024-v02",
+   "en": "bird",
+   "vi": "con chim",
+   "emoji": "🐦",
+   "ipa": "bɜːrd"
+  },
+  {
+   "id": "e024-v03",
+   "en": "duck",
+   "vi": "con vịt",
+   "emoji": "🦆",
+   "ipa": "dʌk"
+  },
+  {
+   "id": "e024-v04",
+   "en": "pig",
+   "vi": "con lợn",
+   "emoji": "🐷",
+   "ipa": "pɪɡ"
+  },
+  {
+   "id": "e024-v05",
+   "en": "cow",
+   "vi": "con bò",
+   "emoji": "🐮",
+   "ipa": "kaʊ"
+  },
+  {
+   "id": "e024-v06",
+   "en": "goat",
+   "vi": "con dê",
+   "emoji": "🐐",
+   "ipa": "ɡoʊt"
+  },
+  {
+   "id": "e024-v07",
+   "en": "rabbit",
+   "vi": "con thỏ",
+   "emoji": "🐰",
+   "ipa": "ˈræbɪt"
+  },
+  {
+   "id": "e024-v08",
+   "en": "mouse",
+   "vi": "con chuột",
+   "emoji": "🐭",
+   "ipa": "maʊs"
+  },
+  {
+   "id": "e024-v09",
+   "en": "frog",
+   "vi": "con ếch",
+   "emoji": "🐸",
+   "ipa": "frɑːɡ"
+  },
+  {
+   "id": "e024-v10",
+   "en": "bee",
+   "vi": "con ong",
+   "emoji": "🐝",
+   "ipa": "biː"
+  },
+  {
+   "id": "e024-v11",
+   "en": "butterfly",
+   "vi": "con bướm",
+   "emoji": "🦋",
+   "ipa": "ˈbʌtərˌflaɪ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e019-p03",
+   "en": "I don't have a dog.",
+   "vi": "Tôi không nuôi chó.",
+   "reply_en": "Do you like dogs?"
+  },
+  {
+   "id": "e022-p01",
+   "en": "What time is it?",
+   "vi": "Mấy giờ rồi?",
+   "reply_en": "It's half past seven."
+  },
+  {
+   "id": "e019-p04",
+   "en": "Does he have a computer?",
+   "vi": "Anh ấy có máy tính không?",
+   "reply_en": "Yes, he does."
+  },
+  {
+   "id": "e023-p03",
+   "en": "I go to work by motorbike.",
+   "vi": "Tôi đi làm bằng xe máy.",
+   "reply_en": "Me too."
+  },
+  {
+   "id": "e020-p02",
+   "en": "I'm free on Saturday.",
+   "vi": "Thứ Bảy tôi rảnh.",
+   "reply_en": "Great! See you then."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "have, has • on + thứ • Tháng và số thứ tự • at, in với thời gian • Hiện tại đơn cho thói quen",
+  "examples": [
+   "I have a bike.",
+   "on Monday",
+   "in June",
+   "at six o'clock",
+   "I wake up at five."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e024-v03",
+   "say": "duck",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🐭",
+    "🐦",
+    "🐰",
+    "🦆"
+   ],
+   "answer": "🦆",
+   "show": "duck: con vịt"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e024-v07",
+   "say": "rabbit",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🐷",
+    "🐐",
+    "🐰",
+    "🦆"
+   ],
+   "answer": "🐰",
+   "show": "rabbit: con thỏ"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e024-v02",
+   "say": "bird",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🐮",
+    "🐷",
+    "🐝",
+    "🐦"
+   ],
+   "answer": "🐦",
+   "show": "bird: con chim"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "con ong",
+   "options": [
+    "frog",
+    "mouse",
+    "bee"
+   ],
+   "answer": "bee"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "animal",
+     "con vật"
+    ],
+    [
+     "butterfly",
+     "con bướm"
+    ],
+    [
+     "pig",
+     "con lợn"
+    ],
+    [
+     "duck",
+     "con vịt"
+    ],
+    [
+     "mouse",
+     "con chuột"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e021-v04",
+   "say": "July, August",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giờ rưỡi",
+    "tháng Bảy, tháng Tám",
+    "sinh nhật"
+   ],
+   "answer": "tháng Bảy, tháng Tám",
+   "show": "July, August: tháng Bảy, tháng Tám"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e022-v01",
+   "say": "time",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ra khỏi giường",
+    "thời gian, giờ",
+    "mặc quần áo"
+   ],
+   "answer": "thời gian, giờ",
+   "show": "time: thời gian, giờ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e023-v02",
+   "say": "get up",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "get up",
+    "get dressed",
+    "quarter past"
+   ],
+   "answer": "get up",
+   "show": "get up: ra khỏi giường"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "have lunch",
+     "ăn trưa"
+    ],
+    [
+     "July, August",
+     "tháng Bảy, tháng Tám"
+    ],
+    [
+     "half past",
+     "giờ rưỡi"
+    ],
+    [
+     "September, October",
+     "tháng Chín, tháng Mười"
+    ],
+    [
+     "has",
+     "có (he, she, it)"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ti vi",
+   "options": [
+    "television",
+    "quarter past",
+    "birthday"
+   ],
+   "answer": "television"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ăn trưa",
+   "options": [
+    "television",
+    "has",
+    "have lunch"
+   ],
+   "answer": "have lunch"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "See you ___ Thursday.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "on",
+   "show": "See you on Thursday."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ day is it today?",
+   "options": [
+    "Who",
+    "Where",
+    "What"
+   ],
+   "answer": "What",
+   "show": "What day is it today?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "6:30 is half ___ six.",
+   "options": [
+    "past",
+    "to",
+    "of"
+   ],
+   "answer": "past",
+   "show": "6:30 is half past six."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Saturday and Sunday are the ___.",
+   "options": [
+    "weekend",
+    "today",
+    "week"
+   ],
+   "answer": "weekend",
+   "show": "Saturday and Sunday are the weekend."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Does she ___ a car?",
+   "options": [
+    "has",
+    "have",
+    "is"
+   ],
+   "answer": "have",
+   "show": "Does she have a car?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Mấy giờ rồi?",
+   "words": [
+    "time",
+    "it",
+    "is",
+    "what"
+   ],
+   "answer": "what time is it",
+   "show": "What time is it?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi đi làm bằng xe máy.",
+   "words": [
+    "I",
+    "go",
+    "by",
+    "to",
+    "work",
+    "motorbike"
+   ],
+   "answer": "I go to work by motorbike",
+   "show": "I go to work by motorbike."
+  },
+  {
+   "type": "arrange",
+   "vi": "Thứ Bảy tôi rảnh.",
+   "words": [
+    "I'm",
+    "on",
+    "free",
+    "Saturday"
+   ],
+   "answer": "I'm free on Saturday",
+   "show": "I'm free on Saturday.",
+   "also": [
+    "on saturday i'm free"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e020-p02",
+   "say": "I'm free on Saturday.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'm free on Saturday."
+  }
+ ],
+ "review_from": [
+  19,
+  20,
+  21,
+  22,
+  23
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e020-d01",
+     "who": "A",
+     "en": "Are you free on Tuesday?",
+     "vi": "Thứ Ba bạn rảnh không?"
+    },
+    {
+     "id": "e020-d02",
+     "who": "B",
+     "en": "No, sorry. I work on Tuesday and Thursday.",
+     "vi": "Không, xin lỗi. Thứ Ba và thứ Năm mình đi làm."
+    },
+    {
+     "id": "e020-d03",
+     "who": "A",
+     "en": "How about Saturday?",
+     "vi": "Thế thứ Bảy thì sao?"
+    },
+    {
+     "id": "e020-d04",
+     "who": "B",
+     "en": "Saturday morning is fine.",
+     "vi": "Sáng thứ Bảy được."
+    },
+    {
+     "id": "e020-d05",
+     "who": "A",
+     "en": "Great. See you on Saturday!",
+     "vi": "Tuyệt. Hẹn gặp thứ Bảy!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Người thứ hai đi làm ngày nào?",
+     "options": [
+      "thứ Bảy",
+      "thứ Hai và thứ Sáu",
+      "thứ Ba và thứ Năm"
+     ],
+     "answer": "thứ Ba và thứ Năm"
+    },
+    {
+     "q": "Họ hẹn gặp khi nào?",
+     "options": [
+      "tối Chủ nhật",
+      "sáng thứ Bảy",
+      "sáng thứ Ba"
+     ],
+     "answer": "sáng thứ Bảy"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r024",
+   "text": "Minh is a busy father. He has a job in a bank and two children at home. From Monday to Friday, he gets up at half past five. He cooks breakfast and takes the children to school at seven. His birthday is on Thursday this week. In the evening, there is a small cake on the table. His daughter has a card, and his son has a red pen for him. Minh is very happy.",
+   "vi": "Minh là một ông bố bận rộn. Anh làm ở ngân hàng và có hai con. Từ thứ Hai đến thứ Sáu anh dậy lúc 5 rưỡi. Anh nấu bữa sáng và đưa con đi học lúc 7 giờ. Sinh nhật anh vào thứ Năm tuần này. Buổi tối có bánh nhỏ trên bàn. Con gái có tấm thiệp, con trai có cây bút đỏ tặng anh. Minh rất vui.",
+   "questions": [
+    {
+     "q": "Minh làm ở đâu?",
+     "options": [
+      "trường học",
+      "ngân hàng",
+      "bệnh viện"
+     ],
+     "answer": "ngân hàng"
+    },
+    {
+     "q": "Sinh nhật Minh vào thứ mấy?",
+     "options": [
+      "thứ Năm",
+      "thứ Sáu",
+      "thứ Hai"
+     ],
+     "answer": "thứ Năm"
+    },
+    {
+     "q": "Con trai tặng gì?",
+     "options": [
+      "cây bút đỏ",
+      "bánh kem",
+      "tấm thiệp"
+     ],
+     "answer": "cây bút đỏ"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn có xe máy không?",
+    "answers": [
+     "Do you have a motorbike?"
+    ]
+   },
+   {
+    "vi": "Hôm nay là thứ mấy?",
+    "answers": [
+     "What day is it today?",
+     "What day is today?",
+     "What day is it?"
+    ]
+   },
+   {
+    "vi": "Sinh nhật tôi vào tháng Năm.",
+    "answers": [
+     "My birthday is in May."
+    ]
+   },
+   {
+    "vi": "Tôi dậy lúc sáu giờ.",
+    "answers": [
+     "I get up at six.",
+     "I get up at six o'clock.",
+     "I wake up at six.",
+     "I wake up at six o'clock."
+    ]
+   },
+   {
+    "audio_id": "e020-d04",
+    "answers": [
+     "Saturday morning is fine."
+    ]
+   },
+   {
+    "audio_id": "e020-d05",
+    "answers": [
+     "Great. See you on Saturday!"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Có gì: have và has, Bảy ngày trong tuần, Tháng, ngày và sinh nhật, Mấy giờ rồi?, Buổi sáng của tôi",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Con vật quanh nhà",
+ "pron": {
+  "title": "Âm /θ/ và /ð/",
+  "explain": "Đặt đầu lưỡi giữa hai hàm răng rồi đẩy hơi. three, thank đọc không rung cổ; this, mother có rung. Đừng đọc thành t, đ, s hay d.",
+  "words": [
+   {
+    "id": "w04-01",
+    "en": "three",
+    "ipa": "θriː"
+   },
+   {
+    "id": "w04-02",
+    "en": "thank",
+    "ipa": "θæŋk"
+   },
+   {
+    "id": "w04-03",
+    "en": "Thursday",
+    "ipa": "ˈθɜːrzdeɪ"
+   },
+   {
+    "id": "w04-04",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w04-05",
+    "en": "that",
+    "ipa": "ðæt"
+   },
+   {
+    "id": "w04-06",
+    "en": "mother",
+    "ipa": "ˈmʌðər"
+   }
+  ]
+ }
 }

@@ -1,0 +1,488 @@
+{
+ "day": 308,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Trả giá và giữ giá",
+ "hero": "⚖️",
+ "goal": "Mặc cả lịch sự, nêu lý do và đặt điều kiện.",
+ "vocab": [
+  {
+   "id": "e308-v01",
+   "en": "haggle",
+   "vi": "kỳ kèo từng đồng",
+   "emoji": "🗯️",
+   "ipa": "ˈhæɡəl"
+  },
+  {
+   "id": "e308-v02",
+   "en": "wholesale",
+   "vi": "bán sỉ",
+   "emoji": "🏭",
+   "ipa": "ˈhoʊlseɪl"
+  },
+  {
+   "id": "e308-v03",
+   "en": "retail",
+   "vi": "bán lẻ",
+   "emoji": "🏪",
+   "ipa": "ˈriːteɪl"
+  },
+  {
+   "id": "e308-v04",
+   "en": "asking price",
+   "vi": "giá chào bán",
+   "emoji": "🏷️",
+   "ipa": "ˈæskɪŋ praɪs"
+  },
+  {
+   "id": "e308-v05",
+   "en": "bottom price",
+   "vi": "giá chót",
+   "emoji": "⬇️",
+   "ipa": "ˈbɑːtəm praɪs"
+  },
+  {
+   "id": "e308-v06",
+   "en": "overpriced",
+   "vi": "bị hét giá",
+   "emoji": "🎈",
+   "ipa": "ˌoʊvərˈpraɪst"
+  },
+  {
+   "id": "e308-v07",
+   "en": "sample",
+   "vi": "hàng mẫu",
+   "emoji": "🧵",
+   "ipa": "ˈsæmpəl"
+  },
+  {
+   "id": "e308-v08",
+   "en": "walk away",
+   "vi": "bỏ đi không mua",
+   "emoji": "🚶",
+   "ipa": "wɔːk əˈweɪ"
+  },
+  {
+   "id": "e308-v09",
+   "en": "split the difference",
+   "vi": "cưa đôi phần chênh",
+   "emoji": "🪚",
+   "ipa": "splɪt ðə ˈdɪfrəns"
+  },
+  {
+   "id": "e308-v10",
+   "en": "roll of cloth",
+   "vi": "cây vải",
+   "emoji": "🧶",
+   "ipa": "roʊl ʌv klɔːθ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e308-p01",
+   "en": "That's more than I expected.",
+   "vi": "Cao hơn tôi tưởng.",
+   "reply_en": "Good cloth isn't cheap."
+  },
+  {
+   "id": "e308-p02",
+   "en": "Could you do any better on the price?",
+   "vi": "Giá còn bớt được chút nào không?",
+   "reply_en": "How many rolls?"
+  },
+  {
+   "id": "e308-p03",
+   "en": "If I take twenty, what's your bottom price?",
+   "vi": "Tôi lấy hai mươi cây thì giá chót bao nhiêu?",
+   "reply_en": "For twenty, we can talk."
+  },
+  {
+   "id": "e308-p04",
+   "en": "Let's split the difference.",
+   "vi": "Thôi ta cưa đôi phần chênh.",
+   "reply_en": "You drive a hard bargain."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Trả giá kèm điều kiện",
+  "explain_vi": "If + hiện tại, will hoặc can: If you give me ten percent, I'll take thirty. Cứng hơn: Only if..., Provided that... Mềm hơn: I was hoping for...",
+  "examples": [
+   "If you can deliver Monday, I'll pay today.",
+   "I was hoping for something lower."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e308-v08",
+   "say": "walk away",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giá chào bán",
+    "bỏ đi không mua",
+    "cưa đôi phần chênh"
+   ],
+   "answer": "bỏ đi không mua",
+   "show": "walk away: bỏ đi không mua"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e308-v03",
+   "say": "retail",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cây vải",
+    "bán lẻ",
+    "cưa đôi phần chênh"
+   ],
+   "answer": "bán lẻ",
+   "show": "retail: bán lẻ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e308-v09",
+   "say": "split the difference",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "asking price",
+    "bottom price",
+    "split the difference"
+   ],
+   "answer": "split the difference",
+   "show": "split the difference: cưa đôi phần chênh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e308-v06",
+   "say": "overpriced",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "wholesale",
+    "asking price",
+    "overpriced"
+   ],
+   "answer": "overpriced",
+   "show": "overpriced: bị hét giá"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "wholesale",
+     "bán sỉ"
+    ],
+    [
+     "roll of cloth",
+     "cây vải"
+    ],
+    [
+     "asking price",
+     "giá chào bán"
+    ],
+    [
+     "overpriced",
+     "bị hét giá"
+    ],
+    [
+     "split the difference",
+     "cưa đôi phần chênh"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hàng mẫu",
+   "options": [
+    "sample",
+    "bottom price",
+    "retail"
+   ],
+   "answer": "sample"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bán sỉ",
+   "options": [
+    "wholesale",
+    "sample",
+    "haggle"
+   ],
+   "answer": "wholesale"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I was hoping ___ a lower price.",
+   "options": [
+    "at",
+    "for",
+    "to"
+   ],
+   "answer": "for",
+   "show": "I was hoping for a lower price."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The price seems rather ___ to me.",
+   "options": [
+    "high",
+    "highly",
+    "height"
+   ],
+   "answer": "high",
+   "show": "The price seems rather high to me."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If you ___ thirty, I'll give you a discount.",
+   "options": [
+    "will take",
+    "would take",
+    "take"
+   ],
+   "answer": "take",
+   "show": "If you take thirty, I'll give you a discount."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let's split the ___.",
+   "options": [
+    "different",
+    "difference",
+    "differ"
+   ],
+   "answer": "difference",
+   "show": "Let's split the difference."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cao hơn tôi tưởng.",
+   "words": [
+    "than",
+    "That's",
+    "I",
+    "expected",
+    "more"
+   ],
+   "answer": "That's more than I expected",
+   "show": "That's more than I expected."
+  },
+  {
+   "type": "arrange",
+   "vi": "Thôi ta cưa đôi phần chênh.",
+   "words": [
+    "difference",
+    "the",
+    "split",
+    "let's"
+   ],
+   "answer": "let's split the difference",
+   "show": "Let's split the difference."
+  },
+  {
+   "type": "type",
+   "audio_id": "e308-p01",
+   "say": "That's more than I expected.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "That's more than I expected."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e308-d01",
+     "who": "A",
+     "en": "How much for this blue cotton?",
+     "vi": ""
+    },
+    {
+     "id": "e308-d02",
+     "who": "B",
+     "en": "Ninety thousand a meter.",
+     "vi": ""
+    },
+    {
+     "id": "e308-d03",
+     "who": "A",
+     "en": "Ninety! I could get silk for that.",
+     "vi": ""
+    },
+    {
+     "id": "e308-d04",
+     "who": "B",
+     "en": "Not from me, you couldn't. How much do you want?",
+     "vi": ""
+    },
+    {
+     "id": "e308-d05",
+     "who": "A",
+     "en": "Two hundred meters now, and more in June.",
+     "vi": ""
+    },
+    {
+     "id": "e308-d06",
+     "who": "B",
+     "en": "Eighty-five, since you mention June.",
+     "vi": ""
+    },
+    {
+     "id": "e308-d07",
+     "who": "A",
+     "en": "Eighty, and I'll pay cash today.",
+     "vi": ""
+    },
+    {
+     "id": "e308-d08",
+     "who": "B",
+     "en": "Eighty-two. And you carry it to the truck yourself.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the buyer promise to get a lower price?",
+     "options": [
+      "Cash today and more orders later",
+      "To buy silk instead",
+      "To tell some friends"
+     ],
+     "answer": "Cash today and more orders later"
+    },
+    {
+     "q": "What is the seller's last offer?",
+     "options": [
+      "Seventy thousand",
+      "Ninety thousand",
+      "Eighty-two thousand"
+     ],
+     "answer": "Eighty-two thousand"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r308",
+   "text": "Bargaining is often described as a fight, in which one side wins whatever the other loses. The cloth sellers in our wholesale market would find this childish. They expect to see the same faces every month for thirty years. A seller who squeezes a new tailor until there is no profit left will soon have one tailor fewer. A tailor who beats down every price will discover, in the week before the new school year, that the best cotton has mysteriously run out. So the argument is loud, but it has limits that both sides understand. Each lets the other keep some dignity and some money. Once I saw a young buyer get an extraordinary price from an old woman who was tired and wished to go home. He was delighted. My aunt watched him leave and shook her head. \"He has bought that cloth just once,\" she said.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why do both sides keep limits?",
+     "options": [
+      "The law fixes the prices",
+      "They expect to do business for years",
+      "They are all relatives"
+     ],
+     "answer": "They expect to do business for years"
+    },
+    {
+     "q": "What did the aunt mean about the young buyer?",
+     "options": [
+      "He won't get that chance again",
+      "The cloth was bad",
+      "He bought too much"
+     ],
+     "answer": "He won't get that chance again"
+    },
+    {
+     "q": "What may happen to a tailor who beats down every price?",
+     "options": [
+      "The best cotton won't be there for him",
+      "The market will close early",
+      "He will get free cloth"
+     ],
+     "answer": "The best cotton won't be there for him"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn bớt cho tôi được không?",
+    "answers": [
+     "Could you give me a discount?",
+     "Can you give me a discount?",
+     "Could you do any better on the price?",
+     "Can you lower the price?",
+     "Could you lower the price?"
+    ]
+   },
+   {
+    "vi": "Nếu tôi mua hai cái thì giá bao nhiêu?",
+    "answers": [
+     "If I buy two, how much will it be?",
+     "How much is it if I buy two?",
+     "What is the price if I buy two?",
+     "How much if I buy two?"
+    ]
+   },
+   {
+    "audio_id": "e308-d03",
+    "answers": [
+     "Ninety! I could get silk for that."
+    ]
+   },
+   {
+    "audio_id": "e308-d02",
+    "answers": [
+     "Ninety thousand a meter."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một lần trả giá bạn nhớ: hai bên nói gì, chốt giá nào.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Mua sỉ vải ở chợ đầu mối",
+  "role": "chủ sạp vải sành sỏi"
+ },
+ "pron": {
+  "title": "Nguyên âm trượt /eɪ/ và /oʊ/",
+  "explain": "Đừng đọc cụt như ê và ô. /eɪ/ bắt đầu gần ê rồi trượt lên i: late khác let. /oʊ/ bắt đầu gần ô rồi chụm môi về u: coat, home. Trượt hết rồi mới khép âm cuối.",
+  "words": [
+   {
+    "id": "w52-01",
+    "en": "late",
+    "ipa": "leɪt"
+   },
+   {
+    "id": "w52-02",
+    "en": "let",
+    "ipa": "lɛt"
+   },
+   {
+    "id": "w52-03",
+    "en": "wait",
+    "ipa": "weɪt"
+   },
+   {
+    "id": "w52-04",
+    "en": "wet",
+    "ipa": "wɛt"
+   },
+   {
+    "id": "w52-05",
+    "en": "home",
+    "ipa": "hoʊm"
+   },
+   {
+    "id": "w52-06",
+    "en": "coat",
+    "ipa": "koʊt"
+   },
+   {
+    "id": "w52-07",
+    "en": "paper",
+    "ipa": "ˈpeɪpər"
+   },
+   {
+    "id": "w52-08",
+    "en": "open",
+    "ipa": "ˈoʊpən"
+   }
+  ]
+ }
+}

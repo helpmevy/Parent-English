@@ -1,263 +1,450 @@
 {
-  "day": 19,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Giờ giấc",
-  "hero": "⏰",
-  "goal": "Cuối ngày bạn có thể: Hỏi và nói giờ, hẹn giờ gặp.",
-  "vocab": [
-    {
-      "id": "d019-v01",
-      "en": "hour",
-      "vi": "giờ (đồng hồ)",
-      "pron_vi": "ao-ơ",
-      "emoji": "🕐"
-    },
-    {
-      "id": "d019-v02",
-      "en": "minute",
-      "vi": "phút",
-      "pron_vi": "mi-nịt",
-      "emoji": "⏱️"
-    },
-    {
-      "id": "d019-v03",
-      "en": "o'clock",
-      "vi": "giờ đúng",
-      "pron_vi": "ơ-clóc",
-      "emoji": "🕒"
-    },
-    {
-      "id": "d019-v04",
-      "en": "half past",
-      "vi": "rưỡi",
-      "pron_vi": "ha-ph pát",
-      "emoji": "🕧"
-    },
-    {
-      "id": "d019-v05",
-      "en": "quarter past",
-      "vi": "giờ kém mười lăm... (hơn 15)",
-      "pron_vi": "quo-tơ pát",
-      "emoji": "🕓"
-    },
-    {
-      "id": "d019-v06",
-      "en": "in the morning",
-      "vi": "vào buổi sáng",
-      "pron_vi": "in đờ mó-ning",
-      "emoji": "🌅"
-    },
-    {
-      "id": "d019-v07",
-      "en": "in the afternoon",
-      "vi": "vào buổi chiều",
-      "pron_vi": "in đi áp-tơ-nun",
-      "emoji": "☀️"
-    },
-    {
-      "id": "d019-v08",
-      "en": "at night",
-      "vi": "vào ban đêm",
-      "pron_vi": "át nai-t",
-      "emoji": "🌙"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d019-p01",
-      "en": "What time is it?",
-      "vi": "Mấy giờ rồi?",
-      "reply_en": "It's seven o'clock."
-    },
-    {
-      "id": "d019-p02",
-      "en": "It's half past six.",
-      "vi": "Bây giờ là sáu giờ rưỡi.",
-      "reply_en": "Thank you."
-    },
-    {
-      "id": "d019-p03",
-      "en": "It's a quarter past eight.",
-      "vi": "Bây giờ là tám giờ mười lăm.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d019-p04",
-      "en": "See you at nine o'clock.",
-      "vi": "Hẹn gặp lúc chín giờ.",
-      "reply_en": "See you then!"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Nói giờ",
-    "explain_vi": "Giờ đúng: It's seven o'clock. Giờ rưỡi: half past. Hơn 15 phút: quarter past. Dùng at trước giờ cụ thể: at nine.",
-    "examples": [
-      "It's half past six.",
-      "at eight o'clock"
-    ]
+ "day": 19,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Có gì: have và has",
+ "hero": "🎒",
+ "goal": "Nói mình và người khác có gì.",
+ "vocab": [
+  {
+   "id": "e019-v01",
+   "en": "have",
+   "vi": "có",
+   "emoji": "🤲",
+   "ipa": "hæv"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d019-v06",
-      "options": [
-        "in the morning",
-        "half past",
-        "minute"
-      ],
-      "answer": "in the morning"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d019-v08",
-      "options": [
-        "in the afternoon",
-        "at night",
-        "half past"
-      ],
-      "answer": "at night"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d019-v04",
-      "options": [
-        "at night",
-        "half past",
-        "in the morning"
-      ],
-      "answer": "half past"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d019-v05",
-      "options": [
-        "quarter past",
-        "hour",
-        "minute"
-      ],
-      "answer": "quarter past"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "hour",
-          "giờ (đồng hồ)"
-        ],
-        [
-          "minute",
-          "phút"
-        ],
-        [
-          "quarter past",
-          "giờ kém mười lăm... (hơn 15)"
-        ],
-        [
-          "at night",
-          "vào ban đêm"
-        ],
-        [
-          "in the afternoon",
-          "vào buổi chiều"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "giờ kém mười lăm... (hơn 15)",
-      "options": [
-        "half past",
-        "in the afternoon",
-        "quarter past"
-      ],
-      "answer": "quarter past"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "giờ (đồng hồ)",
-      "options": [
-        "in the morning",
-        "at night",
-        "hour"
-      ],
-      "answer": "hour"
-    },
-    {
-      "type": "arrange",
-      "vi": "Mấy giờ rồi?",
-      "words": [
-        "is",
-        "it?",
-        "time",
-        "What"
-      ],
-      "answer": "What time is it?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bây giờ là sáu giờ rưỡi.",
-      "words": [
-        "half",
-        "six.",
-        "It's",
-        "past"
-      ],
-      "answer": "It's half past six."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bây giờ là tám giờ mười lăm.",
-      "words": [
-        "past",
-        "eight.",
-        "quarter",
-        "It's",
-        "a"
-      ],
-      "answer": "It's a quarter past eight."
-    },
-    {
-      "type": "arrange",
-      "vi": "Hẹn gặp lúc chín giờ.",
-      "words": [
-        "See",
-        "at",
-        "nine",
-        "o'clock.",
-        "you"
-      ],
-      "answer": "See you at nine o'clock."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What ____ is it?",
-      "options": [
-        "time",
-        "o'clock",
-        "minute"
-      ],
-      "answer": "time"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "It's half past ____.",
-      "options": [
-        "minute",
-        "six",
-        "hour"
-      ],
-      "answer": "six"
-    }
-  ],
-  "review_from": [
-    16,
-    17
-  ],
-  "speaking": {
-    "scenario_vi": "Hẹn gặp bạn vào một giờ cụ thể: hỏi và nói giờ",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 19/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Hỏi và nói giờ, hẹn giờ gặp.\nTÌNH HUỐNG: Hẹn gặp bạn vào một giờ cụ thể: hỏi và nói giờ. Bạn đóng vai một người bạn hẹn gặp; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What time is it?; It's half past six.; It's a quarter past eight.; See you at nine o'clock.; hour; minute; o'clock; half past\nCỤM CŨ CẦN GÀI LẠI: I like the blue chair.; The room is big and bright.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e019-v02",
+   "en": "has",
+   "vi": "có (he, she, it)",
+   "emoji": "🙋",
+   "ipa": "hæz"
+  },
+  {
+   "id": "e019-v03",
+   "en": "car",
+   "vi": "ô tô",
+   "emoji": "🚗",
+   "ipa": "kɑːr"
+  },
+  {
+   "id": "e019-v04",
+   "en": "motorbike",
+   "vi": "xe máy",
+   "emoji": "🏍️",
+   "ipa": "ˈmoʊtərˌbaɪk"
+  },
+  {
+   "id": "e019-v05",
+   "en": "bicycle",
+   "vi": "xe đạp",
+   "emoji": "🚲",
+   "ipa": "ˈbaɪsɪkəl"
+  },
+  {
+   "id": "e019-v06",
+   "en": "computer",
+   "vi": "máy tính",
+   "emoji": "💻",
+   "ipa": "kəmˈpjuːtər"
+  },
+  {
+   "id": "e019-v07",
+   "en": "television",
+   "vi": "ti vi",
+   "emoji": "📺",
+   "ipa": "ˈtɛlɪˌvɪʒən"
+  },
+  {
+   "id": "e019-v08",
+   "en": "dog",
+   "vi": "con chó",
+   "emoji": "🐕",
+   "ipa": "dɑːɡ"
+  },
+  {
+   "id": "e019-v09",
+   "en": "cat",
+   "vi": "con mèo",
+   "emoji": "🐈",
+   "ipa": "kæt"
+  },
+  {
+   "id": "e019-v10",
+   "en": "fish",
+   "vi": "con cá",
+   "emoji": "🐟",
+   "ipa": "fɪʃ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e019-p01",
+   "en": "Do you have a car?",
+   "vi": "Bạn có ô tô không?",
+   "reply_en": "No, I have a motorbike."
+  },
+  {
+   "id": "e019-p02",
+   "en": "She has two children.",
+   "vi": "Cô ấy có hai con.",
+   "reply_en": "Boys or girls?"
+  },
+  {
+   "id": "e019-p03",
+   "en": "I don't have a dog.",
+   "vi": "Tôi không nuôi chó.",
+   "reply_en": "Do you like dogs?"
+  },
+  {
+   "id": "e019-p04",
+   "en": "Does he have a computer?",
+   "vi": "Anh ấy có máy tính không?",
+   "reply_en": "Yes, he does."
+  }
+ ],
+ "grammar_tip": {
+  "title": "have, has",
+  "explain_vi": "I, you, we, they dùng have. He, she, it dùng has. Câu hỏi và phủ định dùng do hoặc does + have.",
+  "examples": [
+   "I have a bike.",
+   "She has a cat.",
+   "Does he have a car?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e019-v01",
+   "say": "have",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "xe đạp",
+    "ti vi",
+    "có"
+   ],
+   "answer": "có",
+   "show": "have: có"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e019-v06",
+   "say": "computer",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ti vi",
+    "máy tính",
+    "có (he, she, it)"
+   ],
+   "answer": "máy tính",
+   "show": "computer: máy tính"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e019-v04",
+   "say": "motorbike",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "motorbike",
+    "dog",
+    "computer"
+   ],
+   "answer": "motorbike",
+   "show": "motorbike: xe máy"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e019-v10",
+   "say": "fish",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "has",
+    "bicycle",
+    "fish"
+   ],
+   "answer": "fish",
+   "show": "fish: con cá"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "car",
+     "ô tô"
+    ],
+    [
+     "motorbike",
+     "xe máy"
+    ],
+    [
+     "television",
+     "ti vi"
+    ],
+    [
+     "cat",
+     "con mèo"
+    ],
+    [
+     "dog",
+     "con chó"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "có (he, she, it)",
+   "options": [
+    "has",
+    "car",
+    "television"
+   ],
+   "answer": "has"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "con chó",
+   "options": [
+    "dog",
+    "fish",
+    "has"
+   ],
+   "answer": "dog"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "They ___ a big house.",
+   "options": [
+    "have",
+    "has",
+    "are"
+   ],
+   "answer": "have",
+   "show": "They have a big house."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Does she ___ a car?",
+   "options": [
+    "is",
+    "has",
+    "have"
+   ],
+   "answer": "have",
+   "show": "Does she have a car?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He ___ a new phone.",
+   "options": [
+    "have",
+    "is",
+    "has"
+   ],
+   "answer": "has",
+   "show": "He has a new phone."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ you have a pet?",
+   "options": [
+    "Does",
+    "Are",
+    "Do"
+   ],
+   "answer": "Do",
+   "show": "Do you have a pet?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi không nuôi chó.",
+   "words": [
+    "have",
+    "a",
+    "dog",
+    "I",
+    "don't"
+   ],
+   "answer": "I don't have a dog",
+   "show": "I don't have a dog."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn có ô tô không?",
+   "words": [
+    "you",
+    "have",
+    "car",
+    "a",
+    "do"
+   ],
+   "answer": "do you have a car",
+   "show": "Do you have a car?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e019-p03",
+   "say": "I don't have a dog.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I don't have a dog."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e019-d01",
+     "who": "A",
+     "en": "Do you have any pets?",
+     "vi": "Bạn có nuôi con gì không?"
+    },
+    {
+     "id": "e019-d02",
+     "who": "B",
+     "en": "Yes, I have a dog and two cats.",
+     "vi": "Có, mình nuôi một con chó và hai con mèo."
+    },
+    {
+     "id": "e019-d03",
+     "who": "A",
+     "en": "Wow! Do you have a garden?",
+     "vi": "Chà! Bạn có vườn không?"
+    },
+    {
+     "id": "e019-d04",
+     "who": "B",
+     "en": "No, I don't. My apartment is small.",
+     "vi": "Không. Căn hộ mình nhỏ."
+    },
+    {
+     "id": "e019-d05",
+     "who": "A",
+     "en": "My brother has a garden, but he doesn't have a pet.",
+     "vi": "Anh mình có vườn nhưng không nuôi gì."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người thứ hai nuôi gì?",
+     "options": [
+      "một chó, hai mèo",
+      "một con cá",
+      "hai chó, một mèo"
+     ],
+     "answer": "một chó, hai mèo"
+    },
+    {
+     "q": "Ai có vườn?",
+     "options": [
+      "người trả lời",
+      "anh của người hỏi",
+      "người hỏi"
+     ],
+     "answer": "anh của người hỏi"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r019",
+   "text": "Mr. Brown has a big family. He has a wife and four children. They don't have a car, but they have three bicycles and a motorbike. Their youngest son has a small fish.",
+   "vi": "Ông Brown có gia đình đông. Ông có vợ và bốn con. Họ không có ô tô, nhưng có ba xe đạp và một xe máy. Con trai út nuôi một con cá nhỏ.",
+   "questions": [
+    {
+     "q": "Nhà ông Brown có mấy xe đạp?",
+     "options": [
+      "1",
+      "3",
+      "4"
+     ],
+     "answer": "3"
+    },
+    {
+     "q": "Ai nuôi cá?",
+     "options": [
+      "con trai út",
+      "ông Brown",
+      "vợ ông"
+     ],
+     "answer": "con trai út"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn có xe máy không?",
+    "answers": [
+     "Do you have a motorbike?"
+    ]
+   },
+   {
+    "vi": "Cô ấy có một con mèo.",
+    "answers": [
+     "She has a cat."
+    ]
+   },
+   {
+    "audio_id": "e019-d04",
+    "answers": [
+     "No, I don't. My apartment is small."
+    ]
+   },
+   {
+    "audio_id": "e019-d02",
+    "answers": [
+     "Yes, I have a dog and two cats."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "She has two children.",
+    "I don't have a dog."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi nhau về đồ đạc và vật nuôi",
+  "role": "một người bạn mới đang hỏi về cuộc sống của tôi"
+ },
+ "pron": {
+  "title": "Âm /θ/ và /ð/",
+  "explain": "Đặt đầu lưỡi giữa hai hàm răng rồi đẩy hơi. three, thank đọc không rung cổ; this, mother có rung. Đừng đọc thành t, đ, s hay d.",
+  "words": [
+   {
+    "id": "w04-01",
+    "en": "three",
+    "ipa": "θriː"
+   },
+   {
+    "id": "w04-02",
+    "en": "thank",
+    "ipa": "θæŋk"
+   },
+   {
+    "id": "w04-03",
+    "en": "Thursday",
+    "ipa": "ˈθɜːrzdeɪ"
+   },
+   {
+    "id": "w04-04",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w04-05",
+    "en": "that",
+    "ipa": "ðæt"
+   },
+   {
+    "id": "w04-06",
+    "en": "mother",
+    "ipa": "ˈmʌðər"
+   }
+  ]
+ }
 }

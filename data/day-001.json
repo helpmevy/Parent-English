@@ -1,254 +1,411 @@
 {
-  "day": 1,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Chào hỏi và cảm ơn",
-  "hero": "👋",
-  "goal": "Cuối ngày bạn có thể: Chào hỏi, hỏi thăm, cảm ơn, xin lỗi, tạm biệt được bằng tiếng Anh.",
-  "vocab": [
-    {
-      "id": "d001-v01",
-      "en": "Hello",
-      "vi": "Xin chào",
-      "pron_vi": "hê-lô",
-      "emoji": "👋"
-    },
-    {
-      "id": "d001-v02",
-      "en": "Hi",
-      "vi": "Chào (thân mật)",
-      "pron_vi": "hai",
-      "emoji": "🙋"
-    },
-    {
-      "id": "d001-v03",
-      "en": "Good morning",
-      "vi": "Chào buổi sáng",
-      "pron_vi": "gút mó-ning",
-      "emoji": "🌅"
-    },
-    {
-      "id": "d001-v04",
-      "en": "Good afternoon",
-      "vi": "Chào buổi chiều",
-      "pron_vi": "gút áp-tơ-nun",
-      "emoji": "☀️"
-    },
-    {
-      "id": "d001-v05",
-      "en": "Good evening",
-      "vi": "Chào buổi tối",
-      "pron_vi": "gút ív-ning",
-      "emoji": "🌆"
-    },
-    {
-      "id": "d001-v06",
-      "en": "Goodbye",
-      "vi": "Tạm biệt",
-      "pron_vi": "gút-bai",
-      "emoji": "👋"
-    },
-    {
-      "id": "d001-v07",
-      "en": "Thank you",
-      "vi": "Cảm ơn",
-      "pron_vi": "thanh-kiu",
-      "emoji": "🙏"
-    },
-    {
-      "id": "d001-v08",
-      "en": "Sorry",
-      "vi": "Xin lỗi",
-      "pron_vi": "xo-ri",
-      "emoji": "😔"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d001-p01",
-      "en": "How are you?",
-      "vi": "Bạn khỏe không?",
-      "reply_en": "I'm fine, thank you. And you?"
-    },
-    {
-      "id": "d001-p02",
-      "en": "Nice to meet you.",
-      "vi": "Rất vui được gặp bạn.",
-      "reply_en": "Nice to meet you, too."
-    },
-    {
-      "id": "d001-p03",
-      "en": "See you tomorrow.",
-      "vi": "Hẹn gặp lại ngày mai.",
-      "reply_en": "See you!"
-    },
-    {
-      "id": "d001-p04",
-      "en": "Thank you.",
-      "vi": "Cảm ơn bạn.",
-      "reply_en": "You're welcome."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Thank you và You're welcome",
-    "explain_vi": "Ai cảm ơn bạn thì bạn đáp lại bằng You're welcome (không có gì). Khi xin lỗi thì nói Sorry.",
-    "examples": [
-      "Thank you. - You're welcome.",
-      "Sorry. - That's OK."
-    ]
+ "day": 1,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Chào hỏi và cảm ơn",
+ "hero": "👋",
+ "goal": "Cuối ngày bạn có thể: Chào hỏi, hỏi thăm, cảm ơn, xin lỗi, tạm biệt được bằng tiếng Anh.",
+ "vocab": [
+  {
+   "id": "d001-v01",
+   "en": "Hello",
+   "vi": "Xin chào",
+   "pron_vi": "hê-lô",
+   "emoji": "👋",
+   "ipa": "həˈloʊ"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d001-v08",
-      "options": [
-        "Good afternoon",
-        "Sorry",
-        "Good evening"
-      ],
-      "answer": "Sorry"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d001-v07",
-      "options": [
-        "Good evening",
-        "Thank you",
-        "Hi"
-      ],
-      "answer": "Thank you"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d001-v05",
-      "options": [
-        "Good afternoon",
-        "Good evening",
-        "Hello"
-      ],
-      "answer": "Good evening"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d001-v04",
-      "options": [
-        "Hello",
-        "Good afternoon",
-        "Goodbye"
-      ],
-      "answer": "Good afternoon"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "Thank you",
-          "Cảm ơn"
-        ],
-        [
-          "Good afternoon",
-          "Chào buổi chiều"
-        ],
-        [
-          "Goodbye",
-          "Tạm biệt"
-        ],
-        [
-          "Good evening",
-          "Chào buổi tối"
-        ],
-        [
-          "Hi",
-          "Chào (thân mật)"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "Xin chào",
-      "options": [
-        "Goodbye",
-        "Hi",
-        "Hello"
-      ],
-      "answer": "Hello"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "Cảm ơn",
-      "options": [
-        "Hi",
-        "Thank you",
-        "Sorry"
-      ],
-      "answer": "Thank you"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn khỏe không?",
-      "words": [
-        "How",
-        "you?",
-        "are"
-      ],
-      "answer": "How are you?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Rất vui được gặp bạn.",
-      "words": [
-        "to",
-        "Nice",
-        "meet",
-        "you."
-      ],
-      "answer": "Nice to meet you."
-    },
-    {
-      "type": "arrange",
-      "vi": "Hẹn gặp lại ngày mai.",
-      "words": [
-        "you",
-        "See",
-        "tomorrow."
-      ],
-      "answer": "See you tomorrow."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cảm ơn bạn.",
-      "words": [
-        "you.",
-        "Thank"
-      ],
-      "answer": "Thank you."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How ____ you?",
-      "options": [
-        "are",
-        "Goodbye",
-        "Sorry"
-      ],
-      "answer": "are"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Nice to ____ you.",
-      "options": [
-        "Hi",
-        "Goodbye",
-        "meet"
-      ],
-      "answer": "meet"
-    }
-  ],
-  "review_from": [],
-  "speaking": {
-    "scenario_vi": "Gặp nhau lần đầu: chào theo buổi trong ngày, hỏi thăm, cảm ơn, xin lỗi, tạm biệt",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 1/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Chào hỏi, hỏi thăm, cảm ơn, xin lỗi, tạm biệt được bằng tiếng Anh.\nTÌNH HUỐNG: Gặp nhau lần đầu: chào theo buổi trong ngày, hỏi thăm, cảm ơn, xin lỗi, tạm biệt. Bạn đóng vai một người bạn mới quen; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How are you?; Nice to meet you.; See you tomorrow.; Thank you.; Hello; Hi; Good morning; Good afternoon\nCỤM CŨ CẦN GÀI LẠI: không có (ngày đầu tiên)\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "d001-v02",
+   "en": "Hi",
+   "vi": "Chào (thân mật)",
+   "pron_vi": "hai",
+   "emoji": "🙋",
+   "ipa": "haɪ"
+  },
+  {
+   "id": "d001-v03",
+   "en": "Good morning",
+   "vi": "Chào buổi sáng",
+   "pron_vi": "gút mó-ning",
+   "emoji": "🌅",
+   "ipa": "ɡʊd ˈmɔːrnɪŋ"
+  },
+  {
+   "id": "d001-v04",
+   "en": "Good afternoon",
+   "vi": "Chào buổi chiều",
+   "pron_vi": "gút áp-tơ-nun",
+   "emoji": "☀️",
+   "ipa": "ɡʊd ˌæftərˈnuːn"
+  },
+  {
+   "id": "d001-v05",
+   "en": "Good evening",
+   "vi": "Chào buổi tối",
+   "pron_vi": "gút ív-ning",
+   "emoji": "🌆",
+   "ipa": "ɡʊd ˈiːvnɪŋ"
+  },
+  {
+   "id": "d001-v06",
+   "en": "Goodbye",
+   "vi": "Tạm biệt",
+   "pron_vi": "gút-bai",
+   "emoji": "👋",
+   "ipa": "ɡʊdˈbaɪ"
+  },
+  {
+   "id": "d001-v07",
+   "en": "Thank you",
+   "vi": "Cảm ơn",
+   "pron_vi": "thanh-kiu",
+   "emoji": "🙏",
+   "ipa": "θæŋk juː"
+  },
+  {
+   "id": "d001-v08",
+   "en": "Sorry",
+   "vi": "Xin lỗi",
+   "pron_vi": "xo-ri",
+   "emoji": "😔",
+   "ipa": "ˈsɑːri"
   }
+ ],
+ "patterns": [
+  {
+   "id": "d001-p01",
+   "en": "How are you?",
+   "vi": "Bạn khỏe không?",
+   "reply_en": "I'm fine, thank you. And you?"
+  },
+  {
+   "id": "d001-p02",
+   "en": "Nice to meet you.",
+   "vi": "Rất vui được gặp bạn.",
+   "reply_en": "Nice to meet you, too."
+  },
+  {
+   "id": "d001-p03",
+   "en": "See you tomorrow.",
+   "vi": "Hẹn gặp lại ngày mai.",
+   "reply_en": "See you!"
+  },
+  {
+   "id": "d001-p04",
+   "en": "Thank you.",
+   "vi": "Cảm ơn bạn.",
+   "reply_en": "You're welcome."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Thank you và You're welcome",
+  "explain_vi": "Ai cảm ơn bạn thì bạn đáp lại bằng You're welcome (không có gì). Khi xin lỗi thì nói Sorry.",
+  "examples": [
+   "Thank you. - You're welcome.",
+   "Sorry. - That's OK."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "d001-v08",
+   "options": [
+    "Good afternoon",
+    "Sorry",
+    "Good evening"
+   ],
+   "answer": "Sorry"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "d001-v07",
+   "options": [
+    "Good evening",
+    "Thank you",
+    "Hi"
+   ],
+   "answer": "Thank you"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "d001-v05",
+   "options": [
+    "Good afternoon",
+    "Good evening",
+    "Hello"
+   ],
+   "answer": "Good evening"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "d001-v04",
+   "options": [
+    "Hello",
+    "Good afternoon",
+    "Goodbye"
+   ],
+   "answer": "Good afternoon"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "Thank you",
+     "Cảm ơn"
+    ],
+    [
+     "Good afternoon",
+     "Chào buổi chiều"
+    ],
+    [
+     "Goodbye",
+     "Tạm biệt"
+    ],
+    [
+     "Good evening",
+     "Chào buổi tối"
+    ],
+    [
+     "Hi",
+     "Chào (thân mật)"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "Xin chào",
+   "options": [
+    "Goodbye",
+    "Hi",
+    "Hello"
+   ],
+   "answer": "Hello"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "Cảm ơn",
+   "options": [
+    "Hi",
+    "Thank you",
+    "Sorry"
+   ],
+   "answer": "Thank you"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn khỏe không?",
+   "words": [
+    "How",
+    "you?",
+    "are"
+   ],
+   "answer": "How are you?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Rất vui được gặp bạn.",
+   "words": [
+    "to",
+    "Nice",
+    "meet",
+    "you."
+   ],
+   "answer": "Nice to meet you."
+  },
+  {
+   "type": "arrange",
+   "vi": "Hẹn gặp lại ngày mai.",
+   "words": [
+    "you",
+    "See",
+    "tomorrow."
+   ],
+   "answer": "See you tomorrow."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cảm ơn bạn.",
+   "words": [
+    "you.",
+    "Thank"
+   ],
+   "answer": "Thank you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How ____ you?",
+   "options": [
+    "are",
+    "Goodbye",
+    "Sorry"
+   ],
+   "answer": "are"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Nice to ____ you.",
+   "options": [
+    "Hi",
+    "Goodbye",
+    "meet"
+   ],
+   "answer": "meet"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e001-d01",
+     "who": "A",
+     "en": "Good morning!",
+     "vi": "Chào buổi sáng!"
+    },
+    {
+     "id": "e001-d02",
+     "who": "B",
+     "en": "Good morning! How are you?",
+     "vi": "Chào buổi sáng! Bạn khỏe không?"
+    },
+    {
+     "id": "e001-d03",
+     "who": "A",
+     "en": "I'm fine, thank you. And you?",
+     "vi": "Tôi khỏe, cảm ơn. Còn bạn?"
+    },
+    {
+     "id": "e001-d04",
+     "who": "B",
+     "en": "I'm fine, thanks. Nice to meet you.",
+     "vi": "Tôi khỏe. Rất vui được gặp bạn."
+    },
+    {
+     "id": "e001-d05",
+     "who": "A",
+     "en": "Nice to meet you, too. Goodbye!",
+     "vi": "Tôi cũng rất vui. Tạm biệt!"
+    },
+    {
+     "id": "e001-d06",
+     "who": "B",
+     "en": "Goodbye! See you tomorrow.",
+     "vi": "Tạm biệt! Hẹn gặp ngày mai."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Hai người chào nhau vào lúc nào?",
+     "options": [
+      "buổi chiều",
+      "buổi tối",
+      "buổi sáng"
+     ],
+     "answer": "buổi sáng"
+    },
+    {
+     "q": "Họ hẹn gặp lại khi nào?",
+     "options": [
+      "tối nay",
+      "tuần sau",
+      "ngày mai"
+     ],
+     "answer": "ngày mai"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r001",
+   "text": "Hello! I am Anna. In the morning, I say \"Good morning\" to my friend Tom. In the evening, I say \"Good evening\". When Tom helps me, I say \"Thank you\". Tom says \"You're welcome\".",
+   "vi": "Xin chào! Mình là Anna. Buổi sáng mình nói \"Good morning\" với bạn Tom. Buổi tối mình nói \"Good evening\". Khi Tom giúp mình, mình nói \"Thank you\". Tom đáp \"You're welcome\".",
+   "questions": [
+    {
+     "q": "Buổi sáng Anna nói gì?",
+     "options": [
+      "Goodbye",
+      "Good evening",
+      "Good morning"
+     ],
+     "answer": "Good morning"
+    },
+    {
+     "q": "Khi được giúp, Anna nói gì?",
+     "options": [
+      "Thank you",
+      "Sorry",
+      "Hello"
+     ],
+     "answer": "Thank you"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn khỏe không?",
+    "answers": [
+     "How are you?"
+    ]
+   },
+   {
+    "vi": "Rất vui được gặp bạn.",
+    "answers": [
+     "Nice to meet you."
+    ]
+   },
+   {
+    "audio_id": "e001-d06",
+    "answers": [
+     "Goodbye! See you tomorrow."
+    ]
+   },
+   {
+    "audio_id": "e001-d05",
+    "answers": [
+     "Nice to meet you, too. Goodbye!"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Gặp nhau lần đầu: chào theo buổi, hỏi thăm, cảm ơn, tạm biệt",
+  "role": "một người hàng xóm mới"
+ },
+ "pron": {
+  "title": "Đừng nuốt âm cuối",
+  "explain": "Người Việt hay bỏ âm cuối. Đọc đủ /t/, /d/, /k/, /s/ ở cuối từ: nhẹ nhưng phải có.",
+  "words": [
+   {
+    "id": "w01-01",
+    "en": "nice",
+    "ipa": "naɪs"
+   },
+   {
+    "id": "w01-02",
+    "en": "meet",
+    "ipa": "miːt"
+   },
+   {
+    "id": "w01-03",
+    "en": "good",
+    "ipa": "ɡʊd"
+   },
+   {
+    "id": "w01-04",
+    "en": "eight",
+    "ipa": "eɪt"
+   },
+   {
+    "id": "w01-05",
+    "en": "what",
+    "ipa": "wʌt"
+   },
+   {
+    "id": "w01-06",
+    "en": "thank",
+    "ipa": "θæŋk"
+   }
+  ]
+ }
 }

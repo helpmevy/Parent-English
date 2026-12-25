@@ -1,297 +1,579 @@
 {
-  "day": 48,
-  "month": 2,
-  "type": "review",
-  "level": "A1+",
-  "title": "Ôn tập ngày 43-47",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d043-v01",
-      "en": "feed",
-      "vi": "cho ăn",
-      "pron_vi": "phíd",
-      "emoji": "🍼"
-    },
-    {
-      "id": "d043-v02",
-      "en": "bathe",
-      "vi": "tắm cho",
-      "pron_vi": "bây-đ",
-      "emoji": "🛁"
-    },
-    {
-      "id": "d044-v01",
-      "en": "school",
-      "vi": "trường học",
-      "pron_vi": "xcun",
-      "emoji": "🏫"
-    },
-    {
-      "id": "d044-v02",
-      "en": "class",
-      "vi": "lớp học",
-      "pron_vi": "clát-x",
-      "emoji": "🧑‍🏫"
-    },
-    {
-      "id": "d045-v01",
-      "en": "toy",
-      "vi": "đồ chơi",
-      "pron_vi": "toi",
-      "emoji": "🧸"
-    },
-    {
-      "id": "d045-v02",
-      "en": "ball",
-      "vi": "quả bóng",
-      "pron_vi": "bôl",
-      "emoji": "⚽"
-    },
-    {
-      "id": "d046-v01",
-      "en": "rule",
-      "vi": "quy tắc",
-      "pron_vi": "ru-ồ",
-      "emoji": "📏"
-    },
-    {
-      "id": "d046-v02",
-      "en": "must",
-      "vi": "phải",
-      "pron_vi": "mắx-t",
-      "emoji": "❗"
-    },
-    {
-      "id": "d047-v01",
-      "en": "fever",
-      "vi": "sốt",
-      "pron_vi": "phi-vơ",
-      "emoji": "🤒"
-    },
-    {
-      "id": "d047-v02",
-      "en": "cough",
-      "vi": "ho",
-      "pron_vi": "cóf",
-      "emoji": "😷"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d043-p01",
-      "en": "I feed the baby at seven.",
-      "vi": "Tôi cho em bé ăn lúc bảy giờ.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d044-p01",
-      "en": "What subject do you like?",
-      "vi": "Con thích môn nào?",
-      "reply_en": "I like math."
-    },
-    {
-      "id": "d045-p01",
-      "en": "Can you ride a bike?",
-      "vi": "Bạn đi xe đạp được không?",
-      "reply_en": "Yes, I can."
-    },
-    {
-      "id": "d046-p01",
-      "en": "You must wash your hands.",
-      "vi": "Con phải rửa tay.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d047-p01",
-      "en": "He has a fever.",
-      "vi": "Cháu bị sốt.",
-      "reply_en": "Since when?"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 48,
+ "month": 2,
+ "type": "review",
+ "level": "A1",
+ "title": "Ôn tuần 3: Ngay lúc này",
+ "hero": "🥕",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: rau củ và hải sản.",
+ "vocab": [
+  {
+   "id": "e048-v01",
+   "en": "carrot",
+   "vi": "củ cà rốt",
+   "emoji": "🥕",
+   "ipa": "ˈkærət"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d043-v01",
-      "options": [
-        "feed",
-        "fever",
-        "rule"
-      ],
-      "answer": "feed"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d044-v02",
-      "options": [
-        "cough",
-        "rule",
-        "class"
-      ],
-      "answer": "class"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d046-v02",
-      "options": [
-        "ball",
-        "toy",
-        "must"
-      ],
-      "answer": "must"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d043-v02",
-      "options": [
-        "bathe",
-        "feed",
-        "toy"
-      ],
-      "answer": "bathe"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "rule",
-          "quy tắc"
-        ],
-        [
-          "fever",
-          "sốt"
-        ],
-        [
-          "class",
-          "lớp học"
-        ],
-        [
-          "bathe",
-          "tắm cho"
-        ],
-        [
-          "toy",
-          "đồ chơi"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "lớp học",
-      "options": [
-        "toy",
-        "class",
-        "must"
-      ],
-      "answer": "class"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "quả bóng",
-      "options": [
-        "ball",
-        "feed",
-        "toy"
-      ],
-      "answer": "ball"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi cho em bé ăn lúc bảy giờ.",
-      "words": [
-        "baby",
-        "seven.",
-        "I",
-        "at",
-        "the",
-        "feed"
-      ],
-      "answer": "I feed the baby at seven."
-    },
-    {
-      "type": "arrange",
-      "vi": "Con thích môn nào?",
-      "words": [
-        "do",
-        "What",
-        "you",
-        "like?",
-        "subject"
-      ],
-      "answer": "What subject do you like?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn đi xe đạp được không?",
-      "words": [
-        "bike?",
-        "you",
-        "Can",
-        "ride",
-        "a"
-      ],
-      "answer": "Can you ride a bike?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Con phải rửa tay.",
-      "words": [
-        "You",
-        "your",
-        "wash",
-        "hands.",
-        "must"
-      ],
-      "answer": "You must wash your hands."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cháu bị sốt.",
-      "words": [
-        "has",
-        "a",
-        "He",
-        "fever."
-      ],
-      "answer": "He has a fever."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I ____ the baby at seven.",
-      "options": [
-        "feed",
-        "class",
-        "must"
-      ],
-      "answer": "feed"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What subject do ____ like?",
-      "options": [
-        "bathe",
-        "feed",
-        "you"
-      ],
-      "answer": "you"
-    }
-  ],
-  "review_from": [
-    43,
-    44,
-    45,
-    46,
-    47
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Chăm con; Trường học, bài tập; Đồ chơi, hoạt động của trẻ; Quy tắc trong nhà; Trẻ ốm, triệu chứng",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 48/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Chăm con; Trường học, bài tập; Đồ chơi, hoạt động của trẻ; Quy tắc trong nhà; Trẻ ốm, triệu chứng. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I feed the baby at seven.; What subject do you like?; Can you ride a bike?; You must wash your hands.; He has a fever.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Chăm con, Trường học, bài tập, Đồ chơi, hoạt động của trẻ, Quy tắc trong nhà, Trẻ ốm, triệu chứng\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e048-v02",
+   "en": "cucumber",
+   "vi": "quả dưa chuột",
+   "emoji": "🥒",
+   "ipa": "ˈkjuːkʌmbər"
+  },
+  {
+   "id": "e048-v03",
+   "en": "corn",
+   "vi": "bắp ngô",
+   "emoji": "🌽",
+   "ipa": "kɔːrn"
+  },
+  {
+   "id": "e048-v04",
+   "en": "cabbage",
+   "vi": "bắp cải",
+   "emoji": "🥬",
+   "ipa": "ˈkæbɪdʒ"
+  },
+  {
+   "id": "e048-v05",
+   "en": "mushroom",
+   "vi": "cây nấm",
+   "emoji": "🍄",
+   "ipa": "ˈmʌʃruːm"
+  },
+  {
+   "id": "e048-v06",
+   "en": "chili pepper",
+   "vi": "quả ớt",
+   "emoji": "🌶️",
+   "ipa": "ˈtʃɪli ˈpɛpər"
+  },
+  {
+   "id": "e048-v07",
+   "en": "eggplant",
+   "vi": "quả cà tím",
+   "emoji": "🍆",
+   "ipa": "ˈɛɡplənt"
+  },
+  {
+   "id": "e048-v08",
+   "en": "pork",
+   "vi": "thịt lợn",
+   "emoji": "🐖",
+   "ipa": "pɔːrk"
+  },
+  {
+   "id": "e048-v09",
+   "en": "shrimp",
+   "vi": "con tôm",
+   "emoji": "🦐",
+   "ipa": "ʃrɪmp"
+  },
+  {
+   "id": "e048-v10",
+   "en": "crab",
+   "vi": "con cua",
+   "emoji": "🦀",
+   "ipa": "kræb"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e045-p02",
+   "en": "It's raining. Take an umbrella.",
+   "vi": "Trời đang mưa. Mang ô đi.",
+   "reply_en": "Thanks, I will."
+  },
+  {
+   "id": "e043-p01",
+   "en": "What are you doing?",
+   "vi": "Bạn đang làm gì?",
+   "reply_en": "I'm cooking dinner."
+  },
+  {
+   "id": "e046-p03",
+   "en": "He works in a shop, but he isn't working today.",
+   "vi": "Anh ấy làm ở cửa hàng, nhưng hôm nay không làm.",
+   "reply_en": "Is he sick?"
+  },
+  {
+   "id": "e044-p01",
+   "en": "What are you wearing?",
+   "vi": "Bạn đang mặc gì?",
+   "reply_en": "I'm wearing a blue shirt."
+  },
+  {
+   "id": "e045-p04",
+   "en": "Is it cold there?",
+   "vi": "Ở đó có lạnh không?",
+   "reply_en": "Yes, it's freezing!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "am, is, are + V-ing • wear và is wearing • It + thời tiết • Hiện tại đơn và tiếp diễn • Câu dùng khi gọi điện",
+  "examples": [
+   "I am cooking.",
+   "Today she is wearing pants.",
+   "It's windy.",
+   "I drink tea every day.",
+   "This is Nam."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e048-v07",
+   "say": "eggplant",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🥕",
+    "🦀",
+    "🌽",
+    "🍆"
+   ],
+   "answer": "🍆",
+   "show": "eggplant: quả cà tím"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e048-v04",
+   "say": "cabbage",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🥒",
+    "🥬",
+    "🥕",
+    "🌶️"
+   ],
+   "answer": "🥬",
+   "show": "cabbage: bắp cải"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e048-v02",
+   "say": "cucumber",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🦐",
+    "🦀",
+    "🥒",
+    "🍆"
+   ],
+   "answer": "🥒",
+   "show": "cucumber: quả dưa chuột"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "con tôm",
+   "options": [
+    "carrot",
+    "shrimp",
+    "cucumber"
+   ],
+   "answer": "shrimp"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "shrimp",
+     "con tôm"
+    ],
+    [
+     "cucumber",
+     "quả dưa chuột"
+    ],
+    [
+     "pork",
+     "thịt lợn"
+    ],
+    [
+     "cabbage",
+     "bắp cải"
+    ],
+    [
+     "eggplant",
+     "quả cà tím"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e043-v06",
+   "say": "watching",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đang đọc",
+    "đang xem",
+    "mùa đông"
+   ],
+   "answer": "đang xem",
+   "show": "watching: đang xem"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e044-v03",
+   "say": "pants",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ấm",
+    "quần dài",
+    "đang xem"
+   ],
+   "answer": "quần dài",
+   "show": "pants: quần dài"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e047-v10",
+   "say": "line",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sleeping",
+    "line",
+    "hold on"
+   ],
+   "answer": "line",
+   "show": "line: đường dây"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "reading",
+     "đang đọc"
+    ],
+    [
+     "watching",
+     "đang xem"
+    ],
+    [
+     "hold on",
+     "chờ máy"
+    ],
+    [
+     "pants",
+     "quần dài"
+    ],
+    [
+     "warm",
+     "ấm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đôi tất",
+   "options": [
+    "put on",
+    "dress",
+    "socks"
+   ],
+   "answer": "socks"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đang ngủ",
+   "options": [
+    "line",
+    "sleeping",
+    "winter"
+   ],
+   "answer": "sleeping"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Today he ___ a black jacket.",
+   "options": [
+    "wearing",
+    "wear",
+    "is wearing"
+   ],
+   "answer": "is wearing",
+   "show": "Today he is wearing a black jacket."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We go to the beach ___ summer.",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "in",
+   "show": "We go to the beach in summer."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What's the weather ___?",
+   "options": [
+    "like",
+    "how",
+    "as"
+   ],
+   "answer": "like",
+   "show": "What's the weather like?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I will call ___ later.",
+   "options": [
+    "return",
+    "back",
+    "answer"
+   ],
+   "answer": "back",
+   "show": "I will call back later."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ TV now.",
+   "options": [
+    "watches",
+    "watching",
+    "is watching"
+   ],
+   "answer": "is watching",
+   "show": "She is watching TV now."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ở đó có lạnh không?",
+   "words": [
+    "there",
+    "cold",
+    "is",
+    "it"
+   ],
+   "answer": "is it cold there",
+   "show": "Is it cold there?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Trời đang mưa. Mang ô đi.",
+   "words": [
+    "an",
+    "raining.",
+    "umbrella",
+    "Take",
+    "it's"
+   ],
+   "answer": "it's raining. Take an umbrella",
+   "show": "It's raining. Take an umbrella."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn đang mặc gì?",
+   "words": [
+    "are",
+    "what",
+    "wearing",
+    "you"
+   ],
+   "answer": "what are you wearing",
+   "show": "What are you wearing?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e045-p02",
+   "say": "It's raining. Take an umbrella.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It's raining. Take an umbrella."
+  }
+ ],
+ "review_from": [
+  43,
+  44,
+  45,
+  46,
+  47
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e043-d01",
+     "who": "A",
+     "en": "Hi, Mom. What are you doing?",
+     "vi": "Mẹ ơi, mẹ đang làm gì?"
+    },
+    {
+     "id": "e043-d02",
+     "who": "B",
+     "en": "I'm cooking. Your dad is cleaning the floor.",
+     "vi": "Mẹ đang nấu ăn. Bố con đang lau nhà."
+    },
+    {
+     "id": "e043-d03",
+     "who": "A",
+     "en": "Really? Dad is cleaning?",
+     "vi": "Thật á? Bố đang lau nhà?"
+    },
+    {
+     "id": "e043-d04",
+     "who": "B",
+     "en": "Yes! And your sister is studying.",
+     "vi": "Ừ! Còn em con đang học bài."
+    },
+    {
+     "id": "e043-d05",
+     "who": "A",
+     "en": "Is Grandma sleeping?",
+     "vi": "Bà đang ngủ ạ?"
+    },
+    {
+     "id": "e043-d06",
+     "who": "B",
+     "en": "No, she's watching TV.",
+     "vi": "Không, bà đang xem ti vi."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Bố đang làm gì?",
+     "options": [
+      "lau nhà",
+      "xem ti vi",
+      "nấu ăn"
+     ],
+     "answer": "lau nhà"
+    },
+    {
+     "q": "Bà đang làm gì?",
+     "options": [
+      "xem ti vi",
+      "học bài",
+      "đang ngủ"
+     ],
+     "answer": "xem ti vi"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r048",
+   "text": "It is Saturday afternoon and it is raining. I am sitting by the window with a cup of tea. What is my family doing? My husband is fixing the old radio. He is wearing his glasses and his favorite green shirt. My daughter is talking on the phone. \"I can't go out,\" she says, \"the weather is terrible.\" My son usually plays soccer on Saturdays, but today he is reading a comic book on the sofa.",
+   "vi": "Chiều thứ Bảy, trời đang mưa. Tôi ngồi bên cửa sổ với tách trà. Cả nhà đang làm gì? Chồng đang sửa cái đài cũ, đeo kính và mặc chiếc áo xanh yêu thích. Con gái đang nói điện thoại: \"Mình không đi được, trời xấu quá.\" Con trai thường đá bóng thứ Bảy, nhưng hôm nay đọc truyện tranh trên ghế.",
+   "questions": [
+    {
+     "q": "Thời tiết thế nào?",
+     "options": [
+      "nắng nóng",
+      "có tuyết",
+      "đang mưa"
+     ],
+     "answer": "đang mưa"
+    },
+    {
+     "q": "Người chồng đang làm gì?",
+     "options": [
+      "gọi điện",
+      "đọc truyện",
+      "sửa cái đài"
+     ],
+     "answer": "sửa cái đài"
+    },
+    {
+     "q": "Bình thường thứ Bảy con trai làm gì?",
+     "options": [
+      "đá bóng",
+      "đi chợ",
+      "đọc sách"
+     ],
+     "answer": "đá bóng"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Hôm nay tôi không đi làm.",
+    "answers": [
+     "I am not working today.",
+     "I am not going to work today."
+    ]
+   },
+   {
+    "vi": "Bạn đang chờ ai?",
+    "answers": [
+     "Who are you waiting for?"
+    ]
+   },
+   {
+    "vi": "Em bé đang ngủ.",
+    "answers": [
+     "The baby is sleeping."
+    ]
+   },
+   {
+    "vi": "Cô ấy đang mặc váy liền màu đỏ.",
+    "answers": [
+     "She is wearing a red dress."
+    ]
+   },
+   {
+    "audio_id": "e043-d02",
+    "answers": [
+     "I'm cooking. Your dad is cleaning the floor."
+    ]
+   },
+   {
+    "audio_id": "e043-d05",
+    "answers": [
+     "Is Grandma sleeping?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Đang làm gì? Hiện tại tiếp diễn, Quần áo: đang mặc gì?, Thời tiết và bốn mùa, Thường ngày và hôm nay, Gọi điện thoại",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Rau củ và hải sản",
+ "pron": {
+  "title": "Âm /p/ và /b/ đầu từ",
+  "explain": "Tiếng Việt ít có /p/ đứng đầu nên hay đọc pen thành ben. /p/: mím môi rồi bật hơi mạnh, để tay trước miệng thấy có gió. /b/: rung cổ, không có gió.",
+  "words": [
+   {
+    "id": "w08-01",
+    "en": "pen",
+    "ipa": "pɛn"
+   },
+   {
+    "id": "w08-02",
+    "en": "Ben",
+    "ipa": "bɛn"
+   },
+   {
+    "id": "w08-03",
+    "en": "pay",
+    "ipa": "peɪ"
+   },
+   {
+    "id": "w08-04",
+    "en": "bay",
+    "ipa": "beɪ"
+   },
+   {
+    "id": "w08-05",
+    "en": "park",
+    "ipa": "pɑːrk"
+   },
+   {
+    "id": "w08-06",
+    "en": "bark",
+    "ipa": "bɑːrk"
+   },
+   {
+    "id": "w08-07",
+    "en": "pack",
+    "ipa": "pæk"
+   },
+   {
+    "id": "w08-08",
+    "en": "back",
+    "ipa": "bæk"
+   }
+  ]
+ }
 }

@@ -1,261 +1,463 @@
 {
-  "day": 101,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Hỏi người địa phương, nhờ chụp ảnh",
-  "hero": "📸",
-  "goal": "Cuối ngày bạn có thể: nhờ giúp đỡ nhỏ khi đi du lịch.",
-  "vocab": [
-    {
-      "id": "d101-v01",
-      "en": "take a photo",
-      "vi": "chụp ảnh",
-      "emoji": "📸"
-    },
-    {
-      "id": "d101-v02",
-      "en": "local",
-      "vi": "người địa phương",
-      "emoji": "🧑"
-    },
-    {
-      "id": "d101-v03",
-      "en": "kind",
-      "vi": "tốt bụng",
-      "emoji": "💗"
-    },
-    {
-      "id": "d101-v04",
-      "en": "recommend",
-      "vi": "gợi ý",
-      "emoji": "👍"
-    },
-    {
-      "id": "d101-v05",
-      "en": "nearby",
-      "vi": "gần đây",
-      "emoji": "📍"
-    },
-    {
-      "id": "d101-v06",
-      "en": "safe",
-      "vi": "an toàn",
-      "emoji": "🛡️"
-    },
-    {
-      "id": "d101-v07",
-      "en": "worth",
-      "vi": "đáng giá",
-      "emoji": "⭐"
-    },
-    {
-      "id": "d101-v08",
-      "en": "hidden gem",
-      "vi": "nơi ít người biết nhưng hay",
-      "emoji": "💎"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d101-p01",
-      "en": "Could you take a photo of us, please?",
-      "vi": "Bạn chụp giúp chúng tôi một tấm ảnh được không?",
-      "reply_en": "Sure."
-    },
-    {
-      "id": "d101-p02",
-      "en": "Is this place safe at night?",
-      "vi": "Chỗ này ban đêm có an toàn không?",
-      "reply_en": "Yes, it's fine."
-    },
-    {
-      "id": "d101-p03",
-      "en": "Is it worth visiting?",
-      "vi": "Nơi đó có đáng đi không?",
-      "reply_en": "Definitely."
-    },
-    {
-      "id": "d101-p04",
-      "en": "Do you know a good local restaurant?",
-      "vi": "Bạn biết quán địa phương nào ngon không?",
-      "reply_en": "Yes, I know one."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Nhờ vả lịch sự",
-    "explain_vi": "Could you...? Would you mind...? Dạng Would you mind + V-ing? lịch sự hơn: Would you mind taking a photo?",
-    "examples": [
-      "Would you mind helping me?"
-    ]
+ "day": 101,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Mua vé tàu, xe",
+ "hero": "🎫",
+ "goal": "Mua vé, hỏi giờ và hỏi chuyển tuyến.",
+ "vocab": [
+  {
+   "id": "e101-v01",
+   "en": "one-way ticket",
+   "vi": "vé một chiều",
+   "emoji": "➡️",
+   "ipa": "wʌn weɪ ˈtɪkɪt"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d101-v08",
-      "options": [
-        "recommend",
-        "nearby",
-        "hidden gem"
-      ],
-      "answer": "hidden gem"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d101-v05",
-      "options": [
-        "kind",
-        "nearby",
-        "hidden gem"
-      ],
-      "answer": "nearby"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d101-v04",
-      "options": [
-        "recommend",
-        "nearby",
-        "hidden gem"
-      ],
-      "answer": "recommend"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d101-v07",
-      "options": [
-        "safe",
-        "take a photo",
-        "worth"
-      ],
-      "answer": "worth"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "take a photo",
-          "chụp ảnh"
-        ],
-        [
-          "kind",
-          "tốt bụng"
-        ],
-        [
-          "nearby",
-          "gần đây"
-        ],
-        [
-          "worth",
-          "đáng giá"
-        ],
-        [
-          "hidden gem",
-          "nơi ít người biết nhưng hay"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "người địa phương",
-      "options": [
-        "worth",
-        "take a photo",
-        "local"
-      ],
-      "answer": "local"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chụp ảnh",
-      "options": [
-        "local",
-        "take a photo",
-        "recommend"
-      ],
-      "answer": "take a photo"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn chụp giúp chúng tôi một tấm ảnh được không?",
-      "words": [
-        "photo",
-        "Could",
-        "us,",
-        "take",
-        "please?",
-        "you",
-        "of",
-        "a"
-      ],
-      "answer": "Could you take a photo of us, please?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chỗ này ban đêm có an toàn không?",
-      "words": [
-        "safe",
-        "this",
-        "place",
-        "Is",
-        "at",
-        "night?"
-      ],
-      "answer": "Is this place safe at night?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Nơi đó có đáng đi không?",
-      "words": [
-        "worth",
-        "Is",
-        "visiting?",
-        "it"
-      ],
-      "answer": "Is it worth visiting?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn biết quán địa phương nào ngon không?",
-      "words": [
-        "local",
-        "you",
-        "Do",
-        "restaurant?",
-        "a",
-        "good",
-        "know"
-      ],
-      "answer": "Do you know a good local restaurant?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Could you take a photo of us, ____?",
-      "options": [
-        "local",
-        "nearby",
-        "please"
-      ],
-      "answer": "please"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Is this place ____ at night?",
-      "options": [
-        "worth",
-        "kind",
-        "safe"
-      ],
-      "answer": "safe"
-    }
-  ],
-  "review_from": [
-    99,
-    100
-  ],
-  "speaking": {
-    "scenario_vi": "Nhờ giúp đỡ nhỏ khi đi du lịch",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 101/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Nhờ giúp đỡ nhỏ khi đi du lịch\nTÌNH HUỐNG: Nhờ giúp đỡ nhỏ khi đi du lịch. Bạn đóng vai người địa phương; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Could you take a photo of us, please?; Is this place safe at night?; Is it worth visiting?; Do you know a good local restaurant?; take a photo; local; kind; recommend\nCỤM CŨ CẦN GÀI LẠI: What are the opening hours?; How much is the entrance fee?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e101-v02",
+   "en": "round-trip ticket",
+   "vi": "vé khứ hồi",
+   "emoji": "🔁",
+   "ipa": "raʊnd trɪp ˈtɪkɪt"
+  },
+  {
+   "id": "e101-v03",
+   "en": "platform",
+   "vi": "sân ga",
+   "emoji": "🚉",
+   "ipa": "ˈplætfɔːrm"
+  },
+  {
+   "id": "e101-v04",
+   "en": "train schedule",
+   "vi": "bảng giờ tàu",
+   "emoji": "🗓️",
+   "ipa": "treɪn ˈskɛdʒuːl"
+  },
+  {
+   "id": "e101-v05",
+   "en": "change trains",
+   "vi": "đổi tàu",
+   "emoji": "🔀",
+   "ipa": "tʃeɪndʒ treɪnz"
+  },
+  {
+   "id": "e101-v06",
+   "en": "direct",
+   "vi": "đi thẳng, không đổi",
+   "emoji": "⬆️",
+   "ipa": "dɪˈrɛkt"
+  },
+  {
+   "id": "e101-v07",
+   "en": "first class",
+   "vi": "hạng nhất",
+   "emoji": "🥇",
+   "ipa": "fɜːrst klæs"
+  },
+  {
+   "id": "e101-v08",
+   "en": "sleeper",
+   "vi": "toa giường nằm",
+   "emoji": "🛌",
+   "ipa": "ˈsliːpər"
+  },
+  {
+   "id": "e101-v09",
+   "en": "reserve a seat",
+   "vi": "giữ chỗ",
+   "emoji": "💺",
+   "ipa": "rɪˈzɜːrv ə siːt"
+  },
+  {
+   "id": "e101-v10",
+   "en": "miss the train",
+   "vi": "lỡ tàu",
+   "emoji": "🏃",
+   "ipa": "mɪs ðə treɪn"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e101-p01",
+   "en": "A round-trip ticket to Hue, please.",
+   "vi": "Cho tôi một vé khứ hồi đi Huế.",
+   "reply_en": "When are you coming back?"
+  },
+  {
+   "id": "e101-p02",
+   "en": "Which platform does it leave from?",
+   "vi": "Tàu chạy ở sân ga nào?",
+   "reply_en": "Platform two."
+  },
+  {
+   "id": "e101-p03",
+   "en": "Do I have to change trains?",
+   "vi": "Tôi có phải đổi tàu không?",
+   "reply_en": "No, it's a direct train."
+  },
+  {
+   "id": "e101-p04",
+   "en": "When is the next one?",
+   "vi": "Chuyến tiếp theo lúc nào?",
+   "reply_en": "In fifteen minutes."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Hỏi giờ tàu chạy",
+  "explain_vi": "Lịch cố định dùng hiện tại đơn: What time does the train leave? It gets in at six. miss: lỡ; catch: bắt kịp.",
+  "examples": [
+   "The bus leaves at 8.",
+   "I missed the last train."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e101-v06",
+   "say": "direct",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bảng giờ tàu",
+    "đi thẳng, không đổi",
+    "sân ga"
+   ],
+   "answer": "đi thẳng, không đổi",
+   "show": "direct: đi thẳng, không đổi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e101-v07",
+   "say": "first class",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "toa giường nằm",
+    "hạng nhất",
+    "đổi tàu"
+   ],
+   "answer": "hạng nhất",
+   "show": "first class: hạng nhất"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e101-v10",
+   "say": "miss the train",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "one-way ticket",
+    "train schedule",
+    "miss the train"
+   ],
+   "answer": "miss the train",
+   "show": "miss the train: lỡ tàu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e101-v02",
+   "say": "round-trip ticket",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "round-trip ticket",
+    "one-way ticket",
+    "first class"
+   ],
+   "answer": "round-trip ticket",
+   "show": "round-trip ticket: vé khứ hồi"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "miss the train",
+     "lỡ tàu"
+    ],
+    [
+     "one-way ticket",
+     "vé một chiều"
+    ],
+    [
+     "first class",
+     "hạng nhất"
+    ],
+    [
+     "sleeper",
+     "toa giường nằm"
+    ],
+    [
+     "round-trip ticket",
+     "vé khứ hồi"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giữ chỗ",
+   "options": [
+    "platform",
+    "first class",
+    "reserve a seat"
+   ],
+   "answer": "reserve a seat"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "toa giường nằm",
+   "options": [
+    "sleeper",
+    "direct",
+    "train schedule"
+   ],
+   "answer": "sleeper"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd like a round-___ ticket.",
+   "options": [
+    "trip",
+    "way",
+    "travel"
+   ],
+   "answer": "trip",
+   "show": "I'd like a round-trip ticket."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What time ___ the next train leave?",
+   "options": [
+    "does",
+    "do",
+    "is"
+   ],
+   "answer": "does",
+   "show": "What time does the next train leave?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Hurry up or we'll ___ the bus.",
+   "options": [
+    "miss",
+    "lose",
+    "forget"
+   ],
+   "answer": "miss",
+   "show": "Hurry up or we'll miss the bus."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It leaves ___ platform three.",
+   "options": [
+    "out",
+    "from",
+    "of"
+   ],
+   "answer": "from",
+   "show": "It leaves from platform three."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chuyến tiếp theo lúc nào?",
+   "words": [
+    "one",
+    "When",
+    "is",
+    "the",
+    "next"
+   ],
+   "answer": "When is the next one",
+   "show": "When is the next one?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tàu chạy ở sân ga nào?",
+   "words": [
+    "platform",
+    "which",
+    "from",
+    "it",
+    "leave",
+    "does"
+   ],
+   "answer": "which platform does it leave from",
+   "show": "Which platform does it leave from?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e101-p03",
+   "say": "Do I have to change trains?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Do I have to change trains?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e101-d01",
+     "who": "A",
+     "en": "Two tickets to Lao Cai, please.",
+     "vi": "Cho hai vé đi Lào Cai."
+    },
+    {
+     "id": "e101-d02",
+     "who": "B",
+     "en": "One-way or round-trip?",
+     "vi": "Một chiều hay khứ hồi ạ?"
+    },
+    {
+     "id": "e101-d03",
+     "who": "A",
+     "en": "Round-trip. We're coming back on Sunday.",
+     "vi": "Khứ hồi. Chủ nhật chúng tôi về."
+    },
+    {
+     "id": "e101-d04",
+     "who": "B",
+     "en": "Would you like seats or a sleeper?",
+     "vi": "Anh chị đi ghế ngồi hay giường nằm?"
+    },
+    {
+     "id": "e101-d05",
+     "who": "A",
+     "en": "A sleeper, please. What time does it leave?",
+     "vi": "Giường nằm. Mấy giờ tàu chạy?"
+    },
+    {
+     "id": "e101-d06",
+     "who": "B",
+     "en": "At 9:30 tonight, from platform one.",
+     "vi": "9 rưỡi tối nay, sân ga số một."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "When are they coming back?",
+     "options": [
+      "On Sunday",
+      "On Saturday",
+      "Tonight"
+     ],
+     "answer": "On Sunday"
+    },
+    {
+     "q": "Where does the train leave from?",
+     "options": [
+      "Platform three",
+      "Platform nine",
+      "Platform one"
+     ],
+     "answer": "Platform one"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r101",
+   "text": "The night train from Hanoi to Sa Pa takes about eight hours. You can sleep in a small room with four beds. My advice is to reserve your seat early, especially on weekends. And don't forget a jacket, because the mountains are cold in the morning. If you can't sleep, sit by the window for a while. You will see small lights from villages along the river. There is a hot water machine at the end of every car, so bring some tea or instant noodles. The train arrives at about six. From the station, a bus takes you up to the town in one hour.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How long does the trip take?",
+     "options": [
+      "A full day",
+      "About four hours",
+      "About eight hours"
+     ],
+     "answer": "About eight hours"
+    },
+    {
+     "q": "Why bring a jacket?",
+     "options": [
+      "The train is slow",
+      "The mornings are cold",
+      "It always rains"
+     ],
+     "answer": "The mornings are cold"
+    },
+    {
+     "q": "What can passengers get on the train?",
+     "options": [
+      "Hot water",
+      "A warm jacket",
+      "Free breakfast"
+     ],
+     "answer": "Hot water"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cho tôi một vé khứ hồi.",
+    "answers": [
+     "A round-trip ticket, please.",
+     "Can I have a round-trip ticket, please?"
+    ]
+   },
+   {
+    "vi": "Chuyến tiếp theo lúc mấy giờ?",
+    "answers": [
+     "What time is the next one?",
+     "What time is the next train?"
+    ]
+   },
+   {
+    "audio_id": "e101-d04",
+    "answers": [
+     "Would you like seats or a sleeper?"
+    ]
+   },
+   {
+    "audio_id": "e101-d06",
+    "answers": [
+     "At 9:30 tonight, from platform one."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Nhắn cho người nhà giờ tàu chạy, giờ đến và chỗ đón bạn.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Mua vé tàu ở ga và hỏi đường chuyển tuyến",
+  "role": "nhân viên bán vé"
+ },
+ "pron": {
+  "title": "Âm /l/ cuối",
+  "explain": "call, well, hotel: đầu lưỡi chạm lợi trên và giữ. Đừng bỏ âm l hoặc đọc thành n.",
+  "words": [
+   {
+    "id": "w17-01",
+    "en": "call",
+    "ipa": "kɔːl"
+   },
+   {
+    "id": "w17-02",
+    "en": "well",
+    "ipa": "wɛl"
+   },
+   {
+    "id": "w17-03",
+    "en": "hotel",
+    "ipa": "hoʊˈtɛl"
+   },
+   {
+    "id": "w17-04",
+    "en": "bill",
+    "ipa": "bɪl"
+   },
+   {
+    "id": "w17-05",
+    "en": "small",
+    "ipa": "smɔːl"
+   },
+   {
+    "id": "w17-06",
+    "en": "people",
+    "ipa": "ˈpiːpəl"
+   }
+  ]
+ }
 }

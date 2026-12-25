@@ -1,0 +1,489 @@
+{
+ "day": 356,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Ôn: công việc",
+ "hero": "💼",
+ "goal": "Phổ biến việc, báo tiến độ và xử lý vướng mắc.",
+ "vocab": [
+  {
+   "id": "e356-v01",
+   "en": "workflow",
+   "vi": "trình tự công việc",
+   "emoji": "🔗",
+   "ipa": "ˈwɜːrkfloʊ"
+  },
+  {
+   "id": "e356-v02",
+   "en": "brief",
+   "vi": "phổ biến cho nắm việc",
+   "emoji": "🗒️",
+   "ipa": "briːf"
+  },
+  {
+   "id": "e356-v03",
+   "en": "troubleshoot",
+   "vi": "dò ra lỗi rồi sửa",
+   "emoji": "🔧",
+   "ipa": "ˈtrʌbəlˌʃuːt"
+  },
+  {
+   "id": "e356-v04",
+   "en": "turnaround",
+   "vi": "thời gian làm xong một đơn",
+   "emoji": "⏱️",
+   "ipa": "ˈtɜːrnəˌraʊnd"
+  },
+  {
+   "id": "e356-v05",
+   "en": "sign off",
+   "vi": "ký duyệt",
+   "emoji": "✍️",
+   "ipa": "saɪn ɔːf"
+  },
+  {
+   "id": "e356-v06",
+   "en": "roll out",
+   "vi": "đưa vào áp dụng",
+   "emoji": "🛻",
+   "ipa": "roʊl aʊt"
+  },
+  {
+   "id": "e356-v07",
+   "en": "on top of it",
+   "vi": "nắm chắc trong tay",
+   "emoji": "🧗",
+   "ipa": "ɔːn tɑːp ʌv ɪt"
+  },
+  {
+   "id": "e356-v08",
+   "en": "ballpark figure",
+   "vi": "con số áng chừng",
+   "emoji": "📐",
+   "ipa": "ˈbɔːlpɑːrk ˈfɪɡjər"
+  },
+  {
+   "id": "e356-v09",
+   "en": "touch base",
+   "vi": "liên lạc trao đổi nhanh",
+   "emoji": "📞",
+   "ipa": "tʌtʃ beɪs"
+  },
+  {
+   "id": "e356-v10",
+   "en": "backlog",
+   "vi": "việc còn tồn đọng",
+   "emoji": "📚",
+   "ipa": "ˈbæklɑːɡ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e356-p01",
+   "en": "Let me brief you before the client arrives.",
+   "vi": "Để tôi nói tóm tình hình trước khi khách đến.",
+   "reply_en": "Go ahead."
+  },
+  {
+   "id": "e356-p02",
+   "en": "Can you give me a ballpark figure?",
+   "vi": "Cho tôi một con số áng chừng được không?",
+   "reply_en": "Around ten million."
+  },
+  {
+   "id": "e356-p03",
+   "en": "Don't worry, I'm on top of it.",
+   "vi": "Đừng lo, tôi nắm được rồi.",
+   "reply_en": "Good."
+  },
+  {
+   "id": "e356-p04",
+   "en": "I need the manager to sign off on this.",
+   "vi": "Tôi cần quản lý ký duyệt cái này.",
+   "reply_en": "She's in at two."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn: báo tiến độ",
+  "explain_vi": "Đã xong: have done. Đang làm: am doing, have been doing. Sẽ xong: will have done by... Đang vướng: I'm still waiting for...",
+  "examples": [
+   "We've finished the first half.",
+   "I'll have sent it by five."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e356-v04",
+   "say": "turnaround",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nắm chắc trong tay",
+    "việc còn tồn đọng",
+    "thời gian làm xong một đơn"
+   ],
+   "answer": "thời gian làm xong một đơn",
+   "show": "turnaround: thời gian làm xong một đơn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e356-v01",
+   "say": "workflow",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "dò ra lỗi rồi sửa",
+    "trình tự công việc",
+    "việc còn tồn đọng"
+   ],
+   "answer": "trình tự công việc",
+   "show": "workflow: trình tự công việc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e356-v06",
+   "say": "roll out",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "on top of it",
+    "roll out",
+    "ballpark figure"
+   ],
+   "answer": "roll out",
+   "show": "roll out: đưa vào áp dụng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e356-v08",
+   "say": "ballpark figure",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "ballpark figure",
+    "on top of it",
+    "brief"
+   ],
+   "answer": "ballpark figure",
+   "show": "ballpark figure: con số áng chừng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "troubleshoot",
+     "dò ra lỗi rồi sửa"
+    ],
+    [
+     "backlog",
+     "việc còn tồn đọng"
+    ],
+    [
+     "roll out",
+     "đưa vào áp dụng"
+    ],
+    [
+     "turnaround",
+     "thời gian làm xong một đơn"
+    ],
+    [
+     "workflow",
+     "trình tự công việc"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ký duyệt",
+   "options": [
+    "workflow",
+    "sign off",
+    "troubleshoot"
+   ],
+   "answer": "sign off"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "liên lạc trao đổi nhanh",
+   "options": [
+    "touch base",
+    "roll out",
+    "troubleshoot"
+   ],
+   "answer": "touch base"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ working on it all morning.",
+   "options": [
+    "has",
+    "have been",
+    "has been"
+   ],
+   "answer": "has been",
+   "show": "She has been working on it all morning."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'll have ___ the report by noon.",
+   "options": [
+    "finishing",
+    "finished",
+    "finish"
+   ],
+   "answer": "finished",
+   "show": "I'll have finished the report by noon."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ be done by Friday.",
+   "options": [
+    "will",
+    "have",
+    "am"
+   ],
+   "answer": "will",
+   "show": "I will be done by Friday."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We're still waiting ___ the client's reply.",
+   "options": [
+    "at",
+    "to",
+    "for"
+   ],
+   "answer": "for",
+   "show": "We're still waiting for the client's reply."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cho tôi một con số áng chừng được không?",
+   "words": [
+    "you",
+    "ballpark",
+    "Can",
+    "a",
+    "give",
+    "figure",
+    "me"
+   ],
+   "answer": "Can you give me a ballpark figure",
+   "show": "Can you give me a ballpark figure?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Để tôi nói tóm tình hình trước khi khách đến.",
+   "words": [
+    "brief",
+    "before",
+    "let",
+    "client",
+    "arrives",
+    "the",
+    "me",
+    "you"
+   ],
+   "answer": "let me brief you before the client arrives",
+   "show": "Let me brief you before the client arrives."
+  },
+  {
+   "type": "type",
+   "audio_id": "e356-p02",
+   "say": "Can you give me a ballpark figure?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Can you give me a ballpark figure?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e356-d01",
+     "who": "A",
+     "en": "Where are we with the Korean order?",
+     "vi": ""
+    },
+    {
+     "id": "e356-d02",
+     "who": "B",
+     "en": "Cutting's finished and sewing's about halfway.",
+     "vi": ""
+    },
+    {
+     "id": "e356-d03",
+     "who": "A",
+     "en": "Any problems?",
+     "vi": ""
+    },
+    {
+     "id": "e356-d04",
+     "who": "B",
+     "en": "The buttons are the wrong blue. I've emailed the supplier.",
+     "vi": ""
+    },
+    {
+     "id": "e356-d05",
+     "who": "A",
+     "en": "Will it hold us up?",
+     "vi": ""
+    },
+    {
+     "id": "e356-d06",
+     "who": "B",
+     "en": "Not if the new ones arrive by Wednesday.",
+     "vi": ""
+    },
+    {
+     "id": "e356-d07",
+     "who": "A",
+     "en": "And if they don't?",
+     "vi": ""
+    },
+    {
+     "id": "e356-d08",
+     "who": "B",
+     "en": "I have a ballpark cost for using local ones. Do you want to see it?",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the problem?",
+     "options": [
+      "The client canceled",
+      "The buttons are the wrong color",
+      "The cloth is torn"
+     ],
+     "answer": "The buttons are the wrong color"
+    },
+    {
+     "q": "What backup plan is ready?",
+     "options": [
+      "More workers",
+      "A cost for using local buttons",
+      "A different client"
+     ],
+     "answer": "A cost for using local buttons"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r356",
+   "text": "When our first foreign client called, I hid. I actually went and stood behind the rolls of cloth while my niece, who was fourteen and had some school English, dealt with him. She told him that we were closed for lunch. It was half past nine. Last week the same man called to say that half his order had to arrive two weeks early. I asked which half. I told him what we could do, what we could not do and what it would cost to pay the women for working on Sunday. He argued. I argued back, politely, and mentioned that this was covered in clause four. We settled on a third of the order, ten days early. Only when I had put down the phone did my knees begin to shake. My niece, now seventeen, said that I had pronounced \"clause\" wrong. I had not.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What happened the first time the client called?",
+     "options": [
+      "The writer argued about money",
+      "The writer hid and the niece answered",
+      "The writer hung up"
+     ],
+     "answer": "The writer hid and the niece answered"
+    },
+    {
+     "q": "What was agreed last week?",
+     "options": [
+      "The whole order two weeks early",
+      "Nothing at all",
+      "A third of the order, ten days early"
+     ],
+     "answer": "A third of the order, ten days early"
+    },
+    {
+     "q": "Why did the client call last week?",
+     "options": [
+      "He wanted a lower price",
+      "He wanted to cancel",
+      "He wanted part of the order early"
+     ],
+     "answer": "He wanted part of the order early"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn cho tôi con số áng chừng được không?",
+    "answers": [
+     "Could you give me a ballpark figure?",
+     "Can you give me a rough figure?",
+     "Could you give me a rough estimate?",
+     "Can you give me a rough estimate?",
+     "Can you give me a ballpark figure?"
+    ]
+   },
+   {
+    "vi": "Tôi vẫn đang đợi khách trả lời.",
+    "answers": [
+     "I am still waiting for the client to reply.",
+     "I am still waiting for the customer to reply.",
+     "I am still waiting for the client's reply.",
+     "I am still waiting for a reply from the client."
+    ]
+   },
+   {
+    "audio_id": "e356-d01",
+    "answers": [
+     "Where are we with the Korean order?"
+    ]
+   },
+   {
+    "audio_id": "e356-d07",
+    "answers": [
+     "And if they don't?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết báo cáo tiến độ một việc bạn đang làm: xong gì, còn gì, cần gì.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Báo cáo nhanh đơn hàng cho sếp trước giờ khách đến",
+  "role": "sếp đang vội"
+ },
+ "pron": {
+  "title": "Ôn lại những âm khó",
+  "explain": "Đọc lại những thứ đã luyện: âm cuối, /θ/ và /ð/, /ɪ/ và /iː/, /ʃ/ và /ʒ/. Chậm mà rõ vẫn hơn nhanh mà rơi âm.",
+  "words": [
+   {
+    "id": "w60-01",
+    "en": "think",
+    "ipa": "θɪŋk"
+   },
+   {
+    "id": "w60-02",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w60-03",
+    "en": "ship",
+    "ipa": "ʃɪp"
+   },
+   {
+    "id": "w60-04",
+    "en": "sheep",
+    "ipa": "ʃiːp"
+   },
+   {
+    "id": "w60-05",
+    "en": "last night",
+    "ipa": "læst naɪt"
+   },
+   {
+    "id": "w60-06",
+    "en": "usually",
+    "ipa": "ˈjuːʒuːəli"
+   },
+   {
+    "id": "w60-07",
+    "en": "walked",
+    "ipa": "wɔːkt"
+   }
+  ]
+ }
+}

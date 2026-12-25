@@ -1,295 +1,581 @@
 {
-  "day": 102,
-  "month": 4,
-  "type": "review",
-  "level": "A2+",
-  "title": "Ôn tập ngày 97-101",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d097-v01",
-      "en": "book",
-      "vi": "đặt chỗ",
-      "emoji": "📅"
-    },
-    {
-      "id": "d097-v02",
-      "en": "single room",
-      "vi": "phòng đơn",
-      "emoji": "🛏️"
-    },
-    {
-      "id": "d098-v01",
-      "en": "reservation",
-      "vi": "đặt phòng",
-      "emoji": "📋"
-    },
-    {
-      "id": "d098-v02",
-      "en": "key card",
-      "vi": "thẻ phòng",
-      "emoji": "🔑"
-    },
-    {
-      "id": "d099-v01",
-      "en": "local food",
-      "vi": "món địa phương",
-      "emoji": "🍲"
-    },
-    {
-      "id": "d099-v02",
-      "en": "specialty",
-      "vi": "món đặc sản",
-      "emoji": "⭐"
-    },
-    {
-      "id": "d100-v01",
-      "en": "museum",
-      "vi": "bảo tàng",
-      "emoji": "🏛️"
-    },
-    {
-      "id": "d100-v02",
-      "en": "temple",
-      "vi": "chùa, đền",
-      "emoji": "⛩️"
-    },
-    {
-      "id": "d101-v01",
-      "en": "take a photo",
-      "vi": "chụp ảnh",
-      "emoji": "📸"
-    },
-    {
-      "id": "d101-v02",
-      "en": "local",
-      "vi": "người địa phương",
-      "emoji": "🧑"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d097-p01",
-      "en": "I'd like to book a room for two nights.",
-      "vi": "Tôi muốn đặt một phòng hai đêm.",
-      "reply_en": "For which dates?"
-    },
-    {
-      "id": "d098-p01",
-      "en": "I have a reservation under Linh.",
-      "vi": "Tôi có đặt phòng tên Linh.",
-      "reply_en": "Let me check."
-    },
-    {
-      "id": "d099-p01",
-      "en": "What is the local specialty?",
-      "vi": "Món đặc sản của vùng này là gì?",
-      "reply_en": "Try the grilled fish."
-    },
-    {
-      "id": "d100-p01",
-      "en": "What are the opening hours?",
-      "vi": "Giờ mở cửa là khi nào?",
-      "reply_en": "From eight to five."
-    },
-    {
-      "id": "d101-p01",
-      "en": "Could you take a photo of us, please?",
-      "vi": "Bạn chụp giúp chúng tôi một tấm ảnh được không?",
-      "reply_en": "Sure."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 102,
+ "month": 4,
+ "type": "review",
+ "level": "A2",
+ "title": "Ôn tuần 2: Sân bay và khách sạn",
+ "hero": "🚚",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: phương tiện đi lại.",
+ "vocab": [
+  {
+   "id": "e102-v01",
+   "en": "truck",
+   "vi": "xe tải",
+   "emoji": "🚚",
+   "ipa": "trʌk"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d100-v01",
-      "options": [
-        "museum",
-        "local food",
-        "temple"
-      ],
-      "answer": "museum"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d101-v01",
-      "options": [
-        "temple",
-        "take a photo",
-        "book"
-      ],
-      "answer": "take a photo"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d097-v01",
-      "options": [
-        "local food",
-        "reservation",
-        "book"
-      ],
-      "answer": "book"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d099-v02",
-      "options": [
-        "local food",
-        "key card",
-        "specialty"
-      ],
-      "answer": "specialty"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "museum",
-          "bảo tàng"
-        ],
-        [
-          "local food",
-          "món địa phương"
-        ],
-        [
-          "temple",
-          "chùa, đền"
-        ],
-        [
-          "local",
-          "người địa phương"
-        ],
-        [
-          "single room",
-          "phòng đơn"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "người địa phương",
-      "options": [
-        "museum",
-        "local",
-        "book"
-      ],
-      "answer": "local"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chùa, đền",
-      "options": [
-        "take a photo",
-        "single room",
-        "temple"
-      ],
-      "answer": "temple"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn đặt một phòng hai đêm.",
-      "words": [
-        "a",
-        "book",
-        "for",
-        "like",
-        "two",
-        "I'd",
-        "nights.",
-        "to",
-        "room"
-      ],
-      "answer": "I'd like to book a room for two nights."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi có đặt phòng tên Linh.",
-      "words": [
-        "under",
-        "have",
-        "Linh.",
-        "I",
-        "a",
-        "reservation"
-      ],
-      "answer": "I have a reservation under Linh."
-    },
-    {
-      "type": "arrange",
-      "vi": "Món đặc sản của vùng này là gì?",
-      "words": [
-        "is",
-        "local",
-        "specialty?",
-        "the",
-        "What"
-      ],
-      "answer": "What is the local specialty?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Giờ mở cửa là khi nào?",
-      "words": [
-        "What",
-        "opening",
-        "are",
-        "hours?",
-        "the"
-      ],
-      "answer": "What are the opening hours?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn chụp giúp chúng tôi một tấm ảnh được không?",
-      "words": [
-        "please?",
-        "a",
-        "of",
-        "take",
-        "photo",
-        "us,",
-        "you",
-        "Could"
-      ],
-      "answer": "Could you take a photo of us, please?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'd ____ to book a room for two nights.",
-      "options": [
-        "reservation",
-        "like",
-        "book"
-      ],
-      "answer": "like"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I have a ____ under Linh.",
-      "options": [
-        "specialty",
-        "museum",
-        "reservation"
-      ],
-      "answer": "reservation"
-    }
-  ],
-  "review_from": [
-    97,
-    98,
-    99,
-    100,
-    101
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Đặt phòng khách sạn; Nhận phòng, sự cố; Ăn uống khi du lịch; Điểm tham quan, mua vé; Hỏi người địa phương, nhờ chụp ảnh",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 102/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Đặt phòng khách sạn; Nhận phòng, sự cố; Ăn uống khi du lịch; Điểm tham quan, mua vé; Hỏi người địa phương, nhờ chụp ảnh. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like to book a room for two nights.; I have a reservation under Linh.; What is the local specialty?; What are the opening hours?; Could you take a photo of us, please?\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Đặt phòng khách sạn, Nhận phòng, sự cố, Ăn uống khi du lịch, Điểm tham quan, mua vé, Hỏi người địa phương, nhờ chụp ảnh\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e102-v02",
+   "en": "van",
+   "vi": "xe van, xe thùng nhỏ",
+   "emoji": "🚐",
+   "ipa": "væn"
+  },
+  {
+   "id": "e102-v03",
+   "en": "scooter",
+   "vi": "xe tay ga",
+   "emoji": "🛵",
+   "ipa": "ˈskuːtər"
+  },
+  {
+   "id": "e102-v04",
+   "en": "police car",
+   "vi": "xe cảnh sát",
+   "emoji": "🚓",
+   "ipa": "pəˈliːs kɑːr"
+  },
+  {
+   "id": "e102-v05",
+   "en": "ship",
+   "vi": "tàu thủy",
+   "emoji": "🚢",
+   "ipa": "ʃɪp"
+  },
+  {
+   "id": "e102-v06",
+   "en": "ferry",
+   "vi": "chuyến phà",
+   "emoji": "⛴️",
+   "ipa": "ˈfɛri"
+  },
+  {
+   "id": "e102-v07",
+   "en": "helicopter",
+   "vi": "máy bay trực thăng",
+   "emoji": "🚁",
+   "ipa": "ˈhɛlɪˌkɑːptər"
+  },
+  {
+   "id": "e102-v08",
+   "en": "tire",
+   "vi": "lốp xe",
+   "emoji": "🛞",
+   "ipa": "taɪər"
+  },
+  {
+   "id": "e102-v09",
+   "en": "pilot",
+   "vi": "phi công",
+   "emoji": "🧑‍✈️",
+   "ipa": "ˈpaɪlət"
+  },
+  {
+   "id": "e102-v10",
+   "en": "passenger",
+   "vi": "hành khách",
+   "emoji": "🧳",
+   "ipa": "ˈpæsɪndʒər"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e099-p04",
+   "en": "Is it possible to change rooms?",
+   "vi": "Có đổi phòng được không?",
+   "reply_en": "Let me check for you."
+  },
+  {
+   "id": "e098-p04",
+   "en": "What time do we check out?",
+   "vi": "Mấy giờ phải trả phòng?",
+   "reply_en": "Before twelve, please."
+  },
+  {
+   "id": "e098-p01",
+   "en": "I have a reservation under Nguyen.",
+   "vi": "Tôi đã đặt phòng tên Nguyễn.",
+   "reply_en": "Let me check. Yes, two nights."
+  },
+  {
+   "id": "e099-p03",
+   "en": "Could you bring us two more towels?",
+   "vi": "Cho chúng tôi thêm hai cái khăn.",
+   "reply_en": "Certainly, sir."
+  },
+  {
+   "id": "e097-p02",
+   "en": "Could I have a window seat?",
+   "vi": "Cho tôi ghế cạnh cửa sổ được không?",
+   "reply_en": "Let me see. Yes, you can."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Câu hỏi ở sân bay • Số tầng và giờ • Phàn nàn lịch sự • Câu với xe • Hỏi giờ tàu chạy",
+  "examples": [
+   "The plane lands at two.",
+   "Your room is on the fifth floor.",
+   "I'm sorry to bother you, but the light is broken.",
+   "Get in the taxi.",
+   "The bus leaves at 8."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e102-v03",
+   "say": "scooter",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🚓",
+    "🧳",
+    "🚢",
+    "🛵"
+   ],
+   "answer": "🛵",
+   "show": "scooter: xe tay ga"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e102-v05",
+   "say": "ship",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🚓",
+    "🚁",
+    "🚢",
+    "🧑‍✈️"
+   ],
+   "answer": "🚢",
+   "show": "ship: tàu thủy"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e102-v08",
+   "say": "tire",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🚐",
+    "🛞",
+    "🚓",
+    "🛵"
+   ],
+   "answer": "🛞",
+   "show": "tire: lốp xe"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chuyến phà",
+   "options": [
+    "passenger",
+    "pilot",
+    "ferry"
+   ],
+   "answer": "ferry"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "pilot",
+     "phi công"
+    ],
+    [
+     "scooter",
+     "xe tay ga"
+    ],
+    [
+     "van",
+     "xe van, xe thùng nhỏ"
+    ],
+    [
+     "ship",
+     "tàu thủy"
+    ],
+    [
+     "helicopter",
+     "máy bay trực thăng"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e101-v03",
+   "say": "platform",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đổi tàu",
+    "mật khẩu Wi-Fi",
+    "sân ga"
+   ],
+   "answer": "sân ga",
+   "show": "platform: sân ga"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e097-v09",
+   "say": "carry-on",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hành lý xách tay",
+    "giờ cao điểm",
+    "đồng hồ tính tiền"
+   ],
+   "answer": "hành lý xách tay",
+   "show": "carry-on: hành lý xách tay"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e101-v05",
+   "say": "change trains",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "change trains",
+    "platform",
+    "meter"
+   ],
+   "answer": "change trains",
+   "show": "change trains: đổi tàu"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "first class",
+     "hạng nhất"
+    ],
+    [
+     "dirty",
+     "bẩn"
+    ],
+    [
+     "meter",
+     "đồng hồ tính tiền"
+    ],
+    [
+     "rush hour",
+     "giờ cao điểm"
+    ],
+    [
+     "round-trip ticket",
+     "vé khứ hồi"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "vé khứ hồi",
+   "options": [
+    "round-trip ticket",
+    "first class",
+    "reservation"
+   ],
+   "answer": "round-trip ticket"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phòng đôi",
+   "options": [
+    "dirty",
+    "toilet",
+    "double room"
+   ],
+   "answer": "double room"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please go to ___ five.",
+   "options": [
+    "ticket",
+    "plane",
+    "gate"
+   ],
+   "answer": "gate",
+   "show": "Please go to gate five."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Breakfast is served from six ___ ten.",
+   "options": [
+    "to",
+    "at",
+    "between"
+   ],
+   "answer": "to",
+   "show": "Breakfast is served from six to ten."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Your flight is ___ because of the weather.",
+   "options": [
+    "delay",
+    "delayed",
+    "delaying"
+   ],
+   "answer": "delayed",
+   "show": "Your flight is delayed because of the weather."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The room next door is very ___. I can't sleep.",
+   "options": [
+    "noise",
+    "quietly",
+    "noisy"
+   ],
+   "answer": "noisy",
+   "show": "The room next door is very noisy. I can't sleep."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's very busy during ___ hour.",
+   "options": [
+    "hurry",
+    "rush",
+    "run"
+   ],
+   "answer": "rush",
+   "show": "It's very busy during rush hour."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi đã đặt phòng tên Nguyễn.",
+   "words": [
+    "have",
+    "Nguyen",
+    "under",
+    "I",
+    "a",
+    "reservation"
+   ],
+   "answer": "I have a reservation under Nguyen",
+   "show": "I have a reservation under Nguyen."
+  },
+  {
+   "type": "arrange",
+   "vi": "Có đổi phòng được không?",
+   "words": [
+    "it",
+    "rooms",
+    "to",
+    "possible",
+    "change",
+    "is"
+   ],
+   "answer": "is it possible to change rooms",
+   "show": "Is it possible to change rooms?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Mấy giờ phải trả phòng?",
+   "words": [
+    "what",
+    "out",
+    "check",
+    "we",
+    "time",
+    "do"
+   ],
+   "answer": "what time do we check out",
+   "show": "What time do we check out?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e098-p04",
+   "say": "What time do we check out?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "What time do we check out?"
+  }
+ ],
+ "review_from": [
+  97,
+  98,
+  99,
+  100,
+  101
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e100-d01",
+     "who": "A",
+     "en": "Where to, ma'am?",
+     "vi": "Chị đi đâu ạ?"
+    },
+    {
+     "id": "e100-d02",
+     "who": "B",
+     "en": "The Old Quarter, please. Here's the address.",
+     "vi": "Cho tôi ra Phố Cổ. Địa chỉ đây."
+    },
+    {
+     "id": "e100-d03",
+     "who": "A",
+     "en": "No problem. Please fasten your seat belt.",
+     "vi": "Được ạ. Chị thắt dây an toàn nhé."
+    },
+    {
+     "id": "e100-d04",
+     "who": "B",
+     "en": "Is it far? How much will it be?",
+     "vi": "Xa không anh? Hết khoảng bao nhiêu?"
+    },
+    {
+     "id": "e100-d05",
+     "who": "A",
+     "en": "About ten kilometers. The meter will tell us.",
+     "vi": "Khoảng mười cây. Tính theo đồng hồ ạ."
+    },
+    {
+     "id": "e100-d06",
+     "who": "B",
+     "en": "Can we stop at an ATM on the way?",
+     "vi": "Trên đường ghé cây ATM được không?"
+    },
+    {
+     "id": "e100-d07",
+     "who": "A",
+     "en": "Of course. There's one near the bridge.",
+     "vi": "Được. Gần cầu có một cái."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the passenger going?",
+     "options": [
+      "The bridge",
+      "The airport",
+      "The Old Quarter"
+     ],
+     "answer": "The Old Quarter"
+    },
+    {
+     "q": "Where is the ATM?",
+     "options": [
+      "At the hotel",
+      "In the Old Quarter",
+      "Near the bridge"
+     ],
+     "answer": "Near the bridge"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r102",
+   "text": "Our first trip abroad did not start well. We arrived at the airport at five in the morning, and our flight was delayed for three hours. My husband went to buy coffee and forgot his boarding pass on the counter. A kind student found it. In Bangkok, we took a taxi to the hotel. The driver was friendly, but we were in rush hour and it took two hours. At last we checked in. \"I have a reservation,\" I said proudly. The receptionist looked at her computer. \"Yes, madam,\" she said, \"for next week.\" Luckily, they had one more room. It was small and noisy, but we slept like babies.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How long was the flight delayed?",
+     "options": [
+      "Three hours",
+      "Five hours",
+      "Two hours"
+     ],
+     "answer": "Three hours"
+    },
+    {
+     "q": "Who found the boarding pass?",
+     "options": [
+      "A student",
+      "The receptionist",
+      "The taxi driver"
+     ],
+     "answer": "A student"
+    },
+    {
+     "q": "What was wrong with the reservation?",
+     "options": [
+      "It was for another hotel",
+      "It was for next week",
+      "It was canceled"
+     ],
+     "answer": "It was for next week"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Máy lạnh không hoạt động.",
+    "answers": [
+     "The air conditioner does not work.",
+     "The air conditioning does not work."
+    ]
+   },
+   {
+    "vi": "Cho tôi một vé khứ hồi.",
+    "answers": [
+     "A round-trip ticket, please.",
+     "Can I have a round-trip ticket, please?"
+    ]
+   },
+   {
+    "vi": "Chuyến bay của tôi bị hoãn.",
+    "answers": [
+     "My flight is delayed."
+    ]
+   },
+   {
+    "vi": "Giá có bao gồm bữa sáng không?",
+    "answers": [
+     "Is breakfast included?"
+    ]
+   },
+   {
+    "audio_id": "e100-d01",
+    "answers": [
+     "Where to, ma'am?"
+    ]
+   },
+   {
+    "audio_id": "e100-d05",
+    "answers": [
+     "About ten kilometers. The meter will tell us."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Ở sân bay, Nhận phòng khách sạn, Phòng có vấn đề, Đi taxi và xe công nghệ, Mua vé tàu, xe",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Phương tiện đi lại",
+ "pron": {
+  "title": "Âm /l/ cuối",
+  "explain": "call, well, hotel: đầu lưỡi chạm lợi trên và giữ. Đừng bỏ âm l hoặc đọc thành n.",
+  "words": [
+   {
+    "id": "w17-01",
+    "en": "call",
+    "ipa": "kɔːl"
+   },
+   {
+    "id": "w17-02",
+    "en": "well",
+    "ipa": "wɛl"
+   },
+   {
+    "id": "w17-03",
+    "en": "hotel",
+    "ipa": "hoʊˈtɛl"
+   },
+   {
+    "id": "w17-04",
+    "en": "bill",
+    "ipa": "bɪl"
+   },
+   {
+    "id": "w17-05",
+    "en": "small",
+    "ipa": "smɔːl"
+   },
+   {
+    "id": "w17-06",
+    "en": "people",
+    "ipa": "ˈpiːpəl"
+   }
+  ]
+ }
 }

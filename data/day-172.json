@@ -1,255 +1,474 @@
 {
-  "day": 172,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Mô phỏng: thuê nhà",
-  "hero": "🏠",
-  "goal": "Cuối ngày bạn có thể: mô phỏng xem và thuê một căn nhà.",
-  "vocab": [
-    {
-      "id": "d172-v01",
-      "en": "rent",
-      "vi": "tiền thuê, thuê",
-      "emoji": "🏠"
-    },
-    {
-      "id": "d172-v02",
-      "en": "deposit",
-      "vi": "tiền đặt cọc",
-      "emoji": "🏠"
-    },
-    {
-      "id": "d172-v03",
-      "en": "lease",
-      "vi": "hợp đồng thuê",
-      "emoji": "🏠"
-    },
-    {
-      "id": "d172-v04",
-      "en": "furnished",
-      "vi": "có đồ nội thất",
-      "emoji": "🏠"
-    },
-    {
-      "id": "d172-v05",
-      "en": "utilities",
-      "vi": "điện nước",
-      "emoji": "🏠"
-    },
-    {
-      "id": "d172-v06",
-      "en": "landlord",
-      "vi": "chủ nhà",
-      "emoji": "🏠"
-    },
-    {
-      "id": "d172-v07",
-      "en": "move in",
-      "vi": "chuyển vào",
-      "emoji": "🏠"
-    },
-    {
-      "id": "d172-v08",
-      "en": "available from",
-      "vi": "có thể ở từ",
-      "emoji": "🏠"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d172-p01",
-      "en": "How much is the rent per month?",
-      "vi": "Tiền thuê mỗi tháng là bao nhiêu?",
-      "reply_en": "Eight million dong."
-    },
-    {
-      "id": "d172-p02",
-      "en": "Is the apartment furnished?",
-      "vi": "Căn hộ có nội thất không?",
-      "reply_en": "Yes, it has basic furniture."
-    },
-    {
-      "id": "d172-p03",
-      "en": "Are utilities included?",
-      "vi": "Điện nước đã gồm chưa?",
-      "reply_en": "No, you pay separately."
-    },
-    {
-      "id": "d172-p04",
-      "en": "When can I move in?",
-      "vi": "Khi nào tôi có thể chuyển vào?",
-      "reply_en": "From next Monday."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Thương lượng thuê nhà",
-    "explain_vi": "Hỏi tiền thuê, đặt cọc, thời hạn hợp đồng, điện nước. Thương lượng: Could you lower the rent a little? Would you accept...? Hỏi rõ trước khi ký.",
-    "examples": [
-      "Is the deposit refundable?"
-    ]
+ "day": 172,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Để làm gì: to và for",
+ "hero": "🔧",
+ "goal": "Giải thích mục đích và công dụng.",
+ "vocab": [
+  {
+   "id": "e172-v01",
+   "en": "tool",
+   "vi": "dụng cụ",
+   "emoji": "🛠️",
+   "ipa": "tuːl"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d172-v01",
-      "options": [
-        "rent",
-        "furnished",
-        "move in"
-      ],
-      "answer": "rent"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d172-v03",
-      "options": [
-        "lease",
-        "available from",
-        "landlord"
-      ],
-      "answer": "lease"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d172-v04",
-      "options": [
-        "move in",
-        "deposit",
-        "furnished"
-      ],
-      "answer": "furnished"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d172-v06",
-      "options": [
-        "furnished",
-        "lease",
-        "landlord"
-      ],
-      "answer": "landlord"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "available from",
-          "có thể ở từ"
-        ],
-        [
-          "rent",
-          "tiền thuê, thuê"
-        ],
-        [
-          "landlord",
-          "chủ nhà"
-        ],
-        [
-          "move in",
-          "chuyển vào"
-        ],
-        [
-          "deposit",
-          "tiền đặt cọc"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "có thể ở từ",
-      "options": [
-        "move in",
-        "available from",
-        "rent"
-      ],
-      "answer": "available from"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chủ nhà",
-      "options": [
-        "available from",
-        "landlord",
-        "move in"
-      ],
-      "answer": "landlord"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tiền thuê mỗi tháng là bao nhiêu?",
-      "words": [
-        "per",
-        "the",
-        "much",
-        "is",
-        "How",
-        "month?",
-        "rent"
-      ],
-      "answer": "How much is the rent per month?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Căn hộ có nội thất không?",
-      "words": [
-        "Is",
-        "apartment",
-        "the",
-        "furnished?"
-      ],
-      "answer": "Is the apartment furnished?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Điện nước đã gồm chưa?",
-      "words": [
-        "Are",
-        "included?",
-        "utilities"
-      ],
-      "answer": "Are utilities included?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Khi nào tôi có thể chuyển vào?",
-      "words": [
-        "in?",
-        "can",
-        "I",
-        "When",
-        "move"
-      ],
-      "answer": "When can I move in?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How much is the rent per ____?",
-      "options": [
-        "rent",
-        "deposit",
-        "month"
-      ],
-      "answer": "month"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Is ____ apartment furnished?",
-      "options": [
-        "rent",
-        "lease",
-        "the"
-      ],
-      "answer": "the"
-    }
-  ],
-  "review_from": [
-    170,
-    171
-  ],
-  "speaking": {
-    "scenario_vi": "Mô phỏng xem và thuê một căn nhà",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 172/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Mô phỏng xem và thuê một căn nhà\nTÌNH HUỐNG: Mô phỏng xem và thuê một căn nhà. Bạn đóng vai chủ nhà; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How much is the rent per month?; Is the apartment furnished?; Are utilities included?; When can I move in?; rent; deposit; lease; furnished\nCỤM CŨ CẦN GÀI LẠI: I've had a headache for three days.; It's a sharp pain on the right side.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e172-v02",
+   "en": "save time",
+   "vi": "đỡ mất thời gian",
+   "emoji": "⏱️",
+   "ipa": "seɪv taɪm"
+  },
+  {
+   "id": "e172-v03",
+   "en": "keep warm",
+   "vi": "giữ ấm",
+   "emoji": "🧤",
+   "ipa": "kiːp wɔːrm"
+  },
+  {
+   "id": "e172-v04",
+   "en": "keep cool",
+   "vi": "giữ mát",
+   "emoji": "🌬️",
+   "ipa": "kiːp kuːl"
+  },
+  {
+   "id": "e172-v05",
+   "en": "protect",
+   "vi": "bảo vệ",
+   "emoji": "🛡️",
+   "ipa": "prəˈtɛkt"
+  },
+  {
+   "id": "e172-v06",
+   "en": "thermos",
+   "vi": "cái phích nước",
+   "emoji": "🫙",
+   "ipa": "ˈθɜːrməs"
+  },
+  {
+   "id": "e172-v07",
+   "en": "mosquito net",
+   "vi": "cái màn chống muỗi",
+   "emoji": "🦟",
+   "ipa": "məˈskiːtoʊ nɛt"
+  },
+  {
+   "id": "e172-v08",
+   "en": "fan",
+   "vi": "cái quạt",
+   "emoji": "🪭",
+   "ipa": "fæn"
+  },
+  {
+   "id": "e172-v09",
+   "en": "altar",
+   "vi": "bàn thờ",
+   "emoji": "🕯️",
+   "ipa": "ˈɔːltər"
+  },
+  {
+   "id": "e172-v10",
+   "en": "insect",
+   "vi": "côn trùng",
+   "emoji": "🐜",
+   "ipa": "ˈɪnsɛkt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e172-p01",
+   "en": "I use this app to learn new words.",
+   "vi": "Tôi dùng ứng dụng này để học từ mới.",
+   "reply_en": "Does it work?"
+  },
+  {
+   "id": "e172-p02",
+   "en": "This hat is for keeping the sun off.",
+   "vi": "Cái mũ này để che nắng.",
+   "reply_en": "Very wise."
+  },
+  {
+   "id": "e172-p03",
+   "en": "I went out to buy some incense.",
+   "vi": "Tôi ra ngoài để mua hương.",
+   "reply_en": "For the altar?"
+  },
+  {
+   "id": "e172-p04",
+   "en": "We drink ginger tea to keep warm.",
+   "vi": "Chúng tôi uống trà gừng cho ấm người.",
+   "reply_en": "I'll try that."
+  }
+ ],
+ "grammar_tip": {
+  "title": "to + nguyên mẫu và for + V-ing",
+  "explain_vi": "to + động từ: mục đích của người làm. for + V-ing: công dụng của đồ vật. for + danh từ: I went out for bread.",
+  "examples": [
+   "I'm saving to buy a house.",
+   "A knife is for cutting."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e172-v09",
+   "say": "altar",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đỡ mất thời gian",
+    "dụng cụ",
+    "bàn thờ"
+   ],
+   "answer": "bàn thờ",
+   "show": "altar: bàn thờ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e172-v08",
+   "say": "fan",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bàn thờ",
+    "cái quạt",
+    "cái màn chống muỗi"
+   ],
+   "answer": "cái quạt",
+   "show": "fan: cái quạt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e172-v05",
+   "say": "protect",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "protect",
+    "insect",
+    "mosquito net"
+   ],
+   "answer": "protect",
+   "show": "protect: bảo vệ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e172-v02",
+   "say": "save time",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "protect",
+    "insect",
+    "save time"
+   ],
+   "answer": "save time",
+   "show": "save time: đỡ mất thời gian"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "thermos",
+     "cái phích nước"
+    ],
+    [
+     "fan",
+     "cái quạt"
+    ],
+    [
+     "mosquito net",
+     "cái màn chống muỗi"
+    ],
+    [
+     "protect",
+     "bảo vệ"
+    ],
+    [
+     "insect",
+     "côn trùng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dụng cụ",
+   "options": [
+    "tool",
+    "insect",
+    "keep warm"
+   ],
+   "answer": "tool"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cái màn chống muỗi",
+   "options": [
+    "mosquito net",
+    "keep cool",
+    "save time"
+   ],
+   "answer": "mosquito net"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This machine is ___ making coffee.",
+   "options": [
+    "by",
+    "for",
+    "to"
+   ],
+   "answer": "for",
+   "show": "This machine is for making coffee."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I called ___ ask about the price.",
+   "options": [
+    "so",
+    "for",
+    "to"
+   ],
+   "answer": "to",
+   "show": "I called to ask about the price."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She went to the market ___ some fish.",
+   "options": [
+    "to",
+    "at",
+    "for"
+   ],
+   "answer": "for",
+   "show": "She went to the market for some fish."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We use a fan to ___ cool.",
+   "options": [
+    "keep",
+    "kept",
+    "keeping"
+   ],
+   "answer": "keep",
+   "show": "We use a fan to keep cool."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi ra ngoài để mua hương.",
+   "words": [
+    "out",
+    "to",
+    "incense",
+    "I",
+    "buy",
+    "went",
+    "some"
+   ],
+   "answer": "I went out to buy some incense",
+   "show": "I went out to buy some incense."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi dùng ứng dụng này để học từ mới.",
+   "words": [
+    "to",
+    "learn",
+    "I",
+    "new",
+    "app",
+    "this",
+    "use",
+    "words"
+   ],
+   "answer": "I use this app to learn new words",
+   "show": "I use this app to learn new words."
+  },
+  {
+   "type": "type",
+   "audio_id": "e172-p04",
+   "say": "We drink ginger tea to keep warm.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We drink ginger tea to keep warm."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e172-d01",
+     "who": "A",
+     "en": "What's that big jar for?",
+     "vi": "Cái chum to kia để làm gì?"
+    },
+    {
+     "id": "e172-d02",
+     "who": "B",
+     "en": "It's for keeping water cool.",
+     "vi": "Để giữ nước mát."
+    },
+    {
+     "id": "e172-d03",
+     "who": "A",
+     "en": "And why is there a lid?",
+     "vi": "Sao lại phải đậy nắp?"
+    },
+    {
+     "id": "e172-d04",
+     "who": "B",
+     "en": "To keep the insects out.",
+     "vi": "Để côn trùng không vào."
+    },
+    {
+     "id": "e172-d05",
+     "who": "A",
+     "en": "Do you use the water to cook?",
+     "vi": "Nước đó có dùng nấu ăn không?"
+    },
+    {
+     "id": "e172-d06",
+     "who": "B",
+     "en": "No, only to drink. My grandmother made the jar.",
+     "vi": "Không, chỉ để uống. Cái chum này bà tôi làm."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the jar for?",
+     "options": [
+      "Cooking rice",
+      "Growing plants",
+      "Keeping water cool"
+     ],
+     "answer": "Keeping water cool"
+    },
+    {
+     "q": "Why is there a lid?",
+     "options": [
+      "To make it pretty",
+      "To change the taste",
+      "To keep insects out"
+     ],
+     "answer": "To keep insects out"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r172",
+   "text": "Visitors often ask about things in our house. The net over the bed is to stop mosquitoes. The small altar is for remembering our ancestors. We take off our shoes to keep the floor clean. And the plastic chairs outside? They are for neighbors who come to talk and never leave. Last week a visitor from Denmark pointed at the ceiling of our kitchen. \"What are those for?\" he asked. I looked up. There were three old baskets full of garlic and dried chilies. \"We hang them there to keep them dry,\" I said, \"and to hide snacks from my husband.\" My husband was standing behind me. Now I need a new place to hide the snacks.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What is the net for?",
+     "options": [
+      "Catching fish",
+      "Keeping warm",
+      "Stopping mosquitoes"
+     ],
+     "answer": "Stopping mosquitoes"
+    },
+    {
+     "q": "Why do they take off their shoes?",
+     "options": [
+      "To feel cool",
+      "To keep the floor clean",
+      "Because it is cold"
+     ],
+     "answer": "To keep the floor clean"
+    },
+    {
+     "q": "What was in the baskets?",
+     "options": [
+      "Old shoes",
+      "Garlic, chilies, and snacks",
+      "Fish and rice"
+     ],
+     "answer": "Garlic, chilies, and snacks"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi học tiếng Anh để nói chuyện với con rể.",
+    "answers": [
+     "I learn English to talk to my son-in-law.",
+     "I study English to talk to my son-in-law.",
+     "I am learning English to talk to my son-in-law.",
+     "I learn English to talk with my son-in-law.",
+     "I am learning English to talk with my son-in-law."
+    ]
+   },
+   {
+    "vi": "Cái này dùng để mở chai.",
+    "answers": [
+     "This is for opening bottles.",
+     "This is used for opening bottles.",
+     "It is used for opening bottles.",
+     "It is for opening bottles.",
+     "This is used to open bottles.",
+     "It is used to open bottles."
+    ]
+   },
+   {
+    "audio_id": "e172-d04",
+    "answers": [
+     "To keep the insects out."
+    ]
+   },
+   {
+    "audio_id": "e172-d02",
+    "answers": [
+     "It's for keeping water cool."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Chọn ba món đồ trong nhà. Viết bạn dùng chúng để làm gì và khi nào.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Giải thích đồ đạc và thói quen trong nhà",
+  "role": "một vị khách tò mò hỏi để làm gì"
+ },
+ "pron": {
+  "title": "Chữ câm",
+  "explain": "hour, honest không đọc h. know, write, walk, listen có chữ câm k, w, l, t. Đừng đọc theo mặt chữ.",
+  "words": [
+   {
+    "id": "w29-01",
+    "en": "hour",
+    "ipa": "aʊər"
+   },
+   {
+    "id": "w29-02",
+    "en": "honest",
+    "ipa": "ˈɑːnɪst"
+   },
+   {
+    "id": "w29-03",
+    "en": "know",
+    "ipa": "noʊ"
+   },
+   {
+    "id": "w29-04",
+    "en": "write",
+    "ipa": "raɪt"
+   },
+   {
+    "id": "w29-05",
+    "en": "walk",
+    "ipa": "wɔːk"
+   },
+   {
+    "id": "w29-06",
+    "en": "listen",
+    "ipa": "ˈlɪsən"
+   }
+  ]
+ }
 }

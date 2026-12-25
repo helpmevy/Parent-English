@@ -1,265 +1,458 @@
 {
-  "day": 38,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Nấu ăn: nguyên liệu, dụng cụ",
-  "hero": "🥘",
-  "goal": "Cuối ngày bạn có thể: nấu ăn cùng nhau, nhờ đưa đồ và nói thao tác.",
-  "vocab": [
-    {
-      "id": "d038-v01",
-      "en": "chop",
-      "vi": "thái, chặt",
-      "pron_vi": "chóp",
-      "emoji": "🔪"
-    },
-    {
-      "id": "d038-v02",
-      "en": "boil",
-      "vi": "luộc, đun sôi",
-      "pron_vi": "boi-ồ",
-      "emoji": "♨️"
-    },
-    {
-      "id": "d038-v03",
-      "en": "fry",
-      "vi": "chiên, rán",
-      "pron_vi": "phrai",
-      "emoji": "🍳"
-    },
-    {
-      "id": "d038-v04",
-      "en": "pan",
-      "vi": "chảo",
-      "pron_vi": "pan",
-      "emoji": "🍳"
-    },
-    {
-      "id": "d038-v05",
-      "en": "knife",
-      "vi": "con dao",
-      "pron_vi": "nai-ph",
-      "emoji": "🔪"
-    },
-    {
-      "id": "d038-v06",
-      "en": "oil",
-      "vi": "dầu ăn",
-      "pron_vi": "oi-ồ",
-      "emoji": "🫒"
-    },
-    {
-      "id": "d038-v07",
-      "en": "salt",
-      "vi": "muối",
-      "pron_vi": "xôlt",
-      "emoji": "🧂"
-    },
-    {
-      "id": "d038-v08",
-      "en": "sugar",
-      "vi": "đường",
-      "pron_vi": "xu-gơ",
-      "emoji": "🍬"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d038-p01",
-      "en": "First, boil the water.",
-      "vi": "Đầu tiên, đun sôi nước.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d038-p02",
-      "en": "Can you pass me the salt?",
-      "vi": "Bạn đưa tôi lọ muối được không?",
-      "reply_en": "Here you are."
-    },
-    {
-      "id": "d038-p03",
-      "en": "I fry the fish in oil.",
-      "vi": "Tôi chiên cá bằng dầu.",
-      "reply_en": "Smells good."
-    },
-    {
-      "id": "d038-p04",
-      "en": "The pan is hot.",
-      "vi": "Cái chảo đang nóng.",
-      "reply_en": "Be careful!"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Câu mệnh lệnh",
-    "explain_vi": "Khi hướng dẫn, bỏ chủ ngữ và dùng động từ nguyên mẫu: Boil the water. Phủ định: Don't touch the pan.",
-    "examples": [
-      "Chop the onion.",
-      "Don't touch it."
-    ]
+ "day": 38,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Xin phép và nhờ vả",
+ "hero": "🙏",
+ "goal": "Xin phép, nhờ giúp và đáp lại lịch sự.",
+ "vocab": [
+  {
+   "id": "e038-v01",
+   "en": "borrow",
+   "vi": "mượn",
+   "emoji": "🤲",
+   "ipa": "ˈbɑːroʊ"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d038-v04",
-      "options": [
-        "sugar",
-        "oil",
-        "pan"
-      ],
-      "answer": "pan"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d038-v07",
-      "options": [
-        "oil",
-        "salt",
-        "boil"
-      ],
-      "answer": "salt"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d038-v06",
-      "options": [
-        "fry",
-        "oil",
-        "salt"
-      ],
-      "answer": "oil"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d038-v05",
-      "options": [
-        "sugar",
-        "oil",
-        "knife"
-      ],
-      "answer": "knife"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "chop",
-          "thái, chặt"
-        ],
-        [
-          "oil",
-          "dầu ăn"
-        ],
-        [
-          "pan",
-          "chảo"
-        ],
-        [
-          "sugar",
-          "đường"
-        ],
-        [
-          "fry",
-          "chiên, rán"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "con dao",
-      "options": [
-        "oil",
-        "knife",
-        "pan"
-      ],
-      "answer": "knife"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đường",
-      "options": [
-        "boil",
-        "sugar",
-        "oil"
-      ],
-      "answer": "sugar"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đầu tiên, đun sôi nước.",
-      "words": [
-        "water.",
-        "the",
-        "First,",
-        "boil"
-      ],
-      "answer": "First, boil the water."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn đưa tôi lọ muối được không?",
-      "words": [
-        "pass",
-        "the",
-        "salt?",
-        "you",
-        "Can",
-        "me"
-      ],
-      "answer": "Can you pass me the salt?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi chiên cá bằng dầu.",
-      "words": [
-        "oil.",
-        "fry",
-        "the",
-        "I",
-        "fish",
-        "in"
-      ],
-      "answer": "I fry the fish in oil."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cái chảo đang nóng.",
-      "words": [
-        "pan",
-        "hot.",
-        "is",
-        "The"
-      ],
-      "answer": "The pan is hot."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "First, ____ the water.",
-      "options": [
-        "boil",
-        "chop",
-        "fry"
-      ],
-      "answer": "boil"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Can ____ pass me the salt?",
-      "options": [
-        "you",
-        "chop",
-        "sugar"
-      ],
-      "answer": "you"
-    }
-  ],
-  "review_from": [
-    35,
-    37
-  ],
-  "speaking": {
-    "scenario_vi": "Nấu ăn cùng nhau, nhờ đưa đồ và nói thao tác",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 38/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nấu ăn cùng nhau, nhờ đưa đồ và nói thao tác\nTÌNH HUỐNG: Nấu ăn cùng nhau, nhờ đưa đồ và nói thao tác. Bạn đóng vai người bạn nấu ăn cùng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): First, boil the water.; Can you pass me the salt?; I fry the fish in oil.; The pan is hot.; chop; boil; fry; pan\nCỤM CŨ CẦN GÀI LẠI: I do the laundry on Sunday.; Who washes the dishes?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e038-v02",
+   "en": "lend",
+   "vi": "cho mượn",
+   "emoji": "🤝",
+   "ipa": "lɛnd"
+  },
+  {
+   "id": "e038-v03",
+   "en": "open",
+   "vi": "mở",
+   "emoji": "🔓",
+   "ipa": "ˈoʊpən"
+  },
+  {
+   "id": "e038-v04",
+   "en": "close",
+   "vi": "đóng",
+   "emoji": "🔒",
+   "ipa": "kloʊz"
+  },
+  {
+   "id": "e038-v05",
+   "en": "sit here",
+   "vi": "ngồi đây",
+   "emoji": "🪑",
+   "ipa": "sɪt hɪr"
+  },
+  {
+   "id": "e038-v06",
+   "en": "try on",
+   "vi": "thử (quần áo)",
+   "emoji": "👕",
+   "ipa": "traɪ ɔːn"
+  },
+  {
+   "id": "e038-v07",
+   "en": "use",
+   "vi": "dùng",
+   "emoji": "🛠️",
+   "ipa": "juːz"
+  },
+  {
+   "id": "e038-v08",
+   "en": "wait",
+   "vi": "đợi",
+   "emoji": "⏳",
+   "ipa": "weɪt"
+  },
+  {
+   "id": "e038-v09",
+   "en": "of course",
+   "vi": "dĩ nhiên rồi",
+   "emoji": "👌",
+   "ipa": "ʌv kɔːrs"
+  },
+  {
+   "id": "e038-v10",
+   "en": "no problem",
+   "vi": "không sao",
+   "emoji": "🙆",
+   "ipa": "noʊ ˈprɑːbləm"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e038-p01",
+   "en": "Can I sit here?",
+   "vi": "Tôi ngồi đây được không?",
+   "reply_en": "Of course."
+  },
+  {
+   "id": "e038-p02",
+   "en": "Can I borrow your pen?",
+   "vi": "Tôi mượn bút của bạn được không?",
+   "reply_en": "Sure. Here you are."
+  },
+  {
+   "id": "e038-p03",
+   "en": "Can you open the window, please?",
+   "vi": "Bạn mở cửa sổ giúp được không?",
+   "reply_en": "No problem."
+  },
+  {
+   "id": "e038-p04",
+   "en": "Can you wait a minute?",
+   "vi": "Bạn đợi một phút được không?",
+   "reply_en": "Sure, take your time."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Can I, Can you",
+  "explain_vi": "Can I...? là xin phép cho mình. Can you...? là nhờ người khác. Thêm please để lịch sự. Đồng ý: Sure, Of course. Từ chối: Sorry, you can't.",
+  "examples": [
+   "Can I use your phone?",
+   "Can you help me, please?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e038-v02",
+   "say": "lend",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mở",
+    "ngồi đây",
+    "cho mượn"
+   ],
+   "answer": "cho mượn",
+   "show": "lend: cho mượn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e038-v10",
+   "say": "no problem",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ngồi đây",
+    "không sao",
+    "cho mượn"
+   ],
+   "answer": "không sao",
+   "show": "no problem: không sao"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e038-v05",
+   "say": "sit here",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sit here",
+    "try on",
+    "close"
+   ],
+   "answer": "sit here",
+   "show": "sit here: ngồi đây"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e038-v09",
+   "say": "of course",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "of course",
+    "no problem",
+    "close"
+   ],
+   "answer": "of course",
+   "show": "of course: dĩ nhiên rồi"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "try on",
+     "thử (quần áo)"
+    ],
+    [
+     "lend",
+     "cho mượn"
+    ],
+    [
+     "open",
+     "mở"
+    ],
+    [
+     "sit here",
+     "ngồi đây"
+    ],
+    [
+     "close",
+     "đóng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mượn",
+   "options": [
+    "wait",
+    "borrow",
+    "no problem"
+   ],
+   "answer": "borrow"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mở",
+   "options": [
+    "open",
+    "borrow",
+    "lend"
+   ],
+   "answer": "open"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can I ___ your pen?",
+   "options": [
+    "borrow",
+    "lend",
+    "to borrow"
+   ],
+   "answer": "borrow",
+   "show": "Can I borrow your pen?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Sorry, you ___ sit here. It's my seat.",
+   "options": [
+    "don't",
+    "can't",
+    "aren't"
+   ],
+   "answer": "can't",
+   "show": "Sorry, you can't sit here. It's my seat."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can ___ close the door, please?",
+   "options": [
+    "your",
+    "you",
+    "to"
+   ],
+   "answer": "you",
+   "show": "Can you close the door, please?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ I try this on?",
+   "options": [
+    "Can",
+    "Do",
+    "Am"
+   ],
+   "answer": "Can",
+   "show": "Can I try this on?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn đợi một phút được không?",
+   "words": [
+    "wait",
+    "you",
+    "a",
+    "minute",
+    "Can"
+   ],
+   "answer": "Can you wait a minute",
+   "show": "Can you wait a minute?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi mượn bút của bạn được không?",
+   "words": [
+    "pen",
+    "your",
+    "borrow",
+    "I",
+    "Can"
+   ],
+   "answer": "Can I borrow your pen",
+   "show": "Can I borrow your pen?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e038-p03",
+   "say": "Can you open the window, please?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Can you open the window, please?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e038-d01",
+     "who": "A",
+     "en": "Excuse me, can I try on this jacket?",
+     "vi": "Chị ơi, tôi thử cái áo khoác này được không?"
+    },
+    {
+     "id": "e038-d02",
+     "who": "B",
+     "en": "Of course. The fitting room is over there.",
+     "vi": "Được ạ. Phòng thử ở đằng kia."
+    },
+    {
+     "id": "e038-d03",
+     "who": "A",
+     "en": "Can you hold my bag, please?",
+     "vi": "Chị giữ giúp tôi cái túi được không?"
+    },
+    {
+     "id": "e038-d04",
+     "who": "B",
+     "en": "No problem.",
+     "vi": "Được ạ."
+    },
+    {
+     "id": "e038-d05",
+     "who": "A",
+     "en": "It's a bit small. Can I try a large one?",
+     "vi": "Hơi chật. Tôi thử cỡ lớn được không?"
+    },
+    {
+     "id": "e038-d06",
+     "who": "B",
+     "en": "Sure. Please wait a minute.",
+     "vi": "Được. Chị đợi một chút."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Khách muốn thử gì?",
+     "options": [
+      "cái quần",
+      "áo khoác",
+      "đôi giày"
+     ],
+     "answer": "áo khoác"
+    },
+    {
+     "q": "Cái áo đầu tiên thế nào?",
+     "options": [
+      "hơi rộng",
+      "quá đắt",
+      "hơi chật"
+     ],
+     "answer": "hơi chật"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r038",
+   "text": "In our English class, we can ask anything. \"Can I borrow your dictionary?\" \"Can you repeat the question?\" \"Can I go out for a minute?\" Our teacher always smiles and says, \"Of course!\"",
+   "vi": "Trong lớp tiếng Anh, chúng tôi được hỏi mọi thứ. \"Mình mượn từ điển được không?\" \"Thầy nhắc lại câu hỏi được không?\" \"Em ra ngoài một chút được không?\" Thầy luôn cười: \"Được chứ!\"",
+   "questions": [
+    {
+     "q": "Đây là lớp học gì?",
+     "options": [
+      "tiếng Anh",
+      "máy tính",
+      "nấu ăn"
+     ],
+     "answer": "tiếng Anh"
+    },
+    {
+     "q": "Thầy giáo thường trả lời thế nào?",
+     "options": [
+      "\"Sorry?\"",
+      "\"Of course!\"",
+      "\"No, you can't.\""
+     ],
+     "answer": "\"Of course!\""
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi mượn điện thoại của bạn được không?",
+    "answers": [
+     "Can I borrow your phone?",
+     "Can I use your phone?",
+     "Could I borrow your phone?",
+     "Could I use your phone?"
+    ]
+   },
+   {
+    "vi": "Bạn đóng cửa giúp được không?",
+    "answers": [
+     "Can you close the door, please?",
+     "Could you close the door, please?"
+    ]
+   },
+   {
+    "audio_id": "e038-d01",
+    "answers": [
+     "Excuse me, can I try on this jacket?"
+    ]
+   },
+   {
+    "audio_id": "e038-d02",
+    "answers": [
+     "Of course. The fitting room is over there."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "Can I sit here?"
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Ở lớp học và ở cửa hàng, xin phép và nhờ giúp",
+  "role": "một nhân viên cửa hàng"
+ },
+ "pron": {
+  "title": "can và can't",
+  "explain": "Can trong câu khẳng định đọc nhẹ /kən/, nhấn vào động từ. Can't đọc rõ và dài /kænt/. Nghe nhầm hai từ này là nghĩa ngược hẳn.",
+  "words": [
+   {
+    "id": "w07-01",
+    "en": "can",
+    "ipa": "kæn"
+   },
+   {
+    "id": "w07-02",
+    "en": "can't",
+    "ipa": "kænt"
+   },
+   {
+    "id": "w07-03",
+    "en": "swim",
+    "ipa": "swɪm"
+   },
+   {
+    "id": "w07-04",
+    "en": "drive",
+    "ipa": "draɪv"
+   },
+   {
+    "id": "w07-05",
+    "en": "left",
+    "ipa": "lɛft"
+   },
+   {
+    "id": "w07-06",
+    "en": "right",
+    "ipa": "raɪt"
+   }
+  ]
+ }
 }

@@ -1,0 +1,472 @@
+{
+ "day": 292,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Tranh luận: trẻ em và điện thoại",
+ "hero": "🗣️",
+ "goal": "Nêu ý kiến, phản bác lịch sự và biết nhượng một phần.",
+ "vocab": [
+  {
+   "id": "e292-v01",
+   "en": "debate",
+   "vi": "cuộc tranh luận",
+   "emoji": "🎙️",
+   "ipa": "dɪˈbeɪt"
+  },
+  {
+   "id": "e292-v02",
+   "en": "point of view",
+   "vi": "góc nhìn",
+   "emoji": "👁️",
+   "ipa": "pɔɪnt ʌv vjuː"
+  },
+  {
+   "id": "e292-v03",
+   "en": "valid point",
+   "vi": "ý có lý",
+   "emoji": "✔️",
+   "ipa": "ˈvælɪd pɔɪnt"
+  },
+  {
+   "id": "e292-v04",
+   "en": "harmful",
+   "vi": "gây hại",
+   "emoji": "☠️",
+   "ipa": "ˈhɑːrmfəl"
+  },
+  {
+   "id": "e292-v05",
+   "en": "beneficial",
+   "vi": "có lợi",
+   "emoji": "🌿",
+   "ipa": "ˌbɛnɪˈfɪʃəl"
+  },
+  {
+   "id": "e292-v06",
+   "en": "supervision",
+   "vi": "sự kèm cặp, trông chừng",
+   "emoji": "👀",
+   "ipa": "suːpərˈvɪʒən"
+  },
+  {
+   "id": "e292-v07",
+   "en": "set limits",
+   "vi": "đặt ra giới hạn",
+   "emoji": "🚧",
+   "ipa": "sɛt ˈlɪmɪts"
+  },
+  {
+   "id": "e292-v08",
+   "en": "extreme",
+   "vi": "cực đoan",
+   "emoji": "🌋",
+   "ipa": "ɪkˈstriːm"
+  },
+  {
+   "id": "e292-v09",
+   "en": "concede",
+   "vi": "chịu là đối phương đúng",
+   "emoji": "🏳️",
+   "ipa": "kənˈsiːd"
+  },
+  {
+   "id": "e292-v10",
+   "en": "overreact",
+   "vi": "phản ứng quá đà",
+   "emoji": "😱",
+   "ipa": "ˌoʊvərɪˈækt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e292-p01",
+   "en": "I see your point, but I don't agree.",
+   "vi": "Tôi hiểu ý bạn nhưng không đồng tình.",
+   "reply_en": "Why not?"
+  },
+  {
+   "id": "e292-p02",
+   "en": "That's true up to a point.",
+   "vi": "Cũng đúng, nhưng chỉ đến một mức thôi.",
+   "reply_en": "Only up to a point?"
+  },
+  {
+   "id": "e292-p03",
+   "en": "With respect, you're missing something.",
+   "vi": "Xin mạn phép, bạn đang bỏ sót một điều.",
+   "reply_en": "What is it?"
+  },
+  {
+   "id": "e292-p04",
+   "en": "All right, I'll give you that.",
+   "vi": "Được, điểm đó tôi chịu bạn.",
+   "reply_en": "Thank you."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Phản bác mà không gắt",
+  "explain_vi": "Công nhận trước rồi mới bác: I see what you mean, but... That may be so; however... Tránh nói thẳng You're wrong. Đặt câu hỏi cũng là cách phản bác hay.",
+  "examples": [
+   "You may be right, but...",
+   "Have you considered the cost?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e292-v07",
+   "say": "set limits",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đặt ra giới hạn",
+    "có lợi",
+    "ý có lý"
+   ],
+   "answer": "đặt ra giới hạn",
+   "show": "set limits: đặt ra giới hạn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e292-v09",
+   "say": "concede",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đặt ra giới hạn",
+    "chịu là đối phương đúng",
+    "ý có lý"
+   ],
+   "answer": "chịu là đối phương đúng",
+   "show": "concede: chịu là đối phương đúng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e292-v03",
+   "say": "valid point",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "set limits",
+    "valid point",
+    "overreact"
+   ],
+   "answer": "valid point",
+   "show": "valid point: ý có lý"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e292-v06",
+   "say": "supervision",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "valid point",
+    "point of view",
+    "supervision"
+   ],
+   "answer": "supervision",
+   "show": "supervision: sự kèm cặp, trông chừng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "debate",
+     "cuộc tranh luận"
+    ],
+    [
+     "concede",
+     "chịu là đối phương đúng"
+    ],
+    [
+     "overreact",
+     "phản ứng quá đà"
+    ],
+    [
+     "extreme",
+     "cực đoan"
+    ],
+    [
+     "beneficial",
+     "có lợi"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "có lợi",
+   "options": [
+    "extreme",
+    "set limits",
+    "beneficial"
+   ],
+   "answer": "beneficial"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "gây hại",
+   "options": [
+    "set limits",
+    "harmful",
+    "supervision"
+   ],
+   "answer": "harmful"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I see what you ___, but I disagree.",
+   "options": [
+    "means",
+    "mean",
+    "meaning"
+   ],
+   "answer": "mean",
+   "show": "I see what you mean, but I disagree."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We need to ___ limits, not ban everything.",
+   "options": [
+    "sit",
+    "say",
+    "set"
+   ],
+   "answer": "set",
+   "show": "We need to set limits, not ban everything."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Phones can be very ___ for learning.",
+   "options": [
+    "usefully",
+    "useful",
+    "use"
+   ],
+   "answer": "useful",
+   "show": "Phones can be very useful for learning."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That's true up to a ___.",
+   "options": [
+    "line",
+    "point",
+    "place"
+   ],
+   "answer": "point",
+   "show": "That's true up to a point."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cũng đúng, nhưng chỉ đến một mức thôi.",
+   "words": [
+    "That's",
+    "true",
+    "up",
+    "point",
+    "to",
+    "a"
+   ],
+   "answer": "That's true up to a point",
+   "show": "That's true up to a point."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi hiểu ý bạn nhưng không đồng tình.",
+   "words": [
+    "point",
+    "agree",
+    "your",
+    "I",
+    "don't",
+    "see",
+    "but",
+    "I"
+   ],
+   "answer": "I see your point but I don't agree",
+   "show": "I see your point, but I don't agree."
+  },
+  {
+   "type": "type",
+   "audio_id": "e292-p04",
+   "say": "All right, I'll give you that.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "All right, I'll give you that."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e292-d01",
+     "who": "A",
+     "en": "Phones should be completely banned in schools.",
+     "vi": ""
+    },
+    {
+     "id": "e292-d02",
+     "who": "B",
+     "en": "Completely? Even for the older students?",
+     "vi": ""
+    },
+    {
+     "id": "e292-d03",
+     "who": "A",
+     "en": "Yes. They can't concentrate with one in their pocket.",
+     "vi": ""
+    },
+    {
+     "id": "e292-d04",
+     "who": "B",
+     "en": "That's a valid point. But they need to learn to manage it somewhere.",
+     "vi": ""
+    },
+    {
+     "id": "e292-d05",
+     "who": "A",
+     "en": "Let them learn at home.",
+     "vi": ""
+    },
+    {
+     "id": "e292-d06",
+     "who": "B",
+     "en": "Some parents are on their phones all evening. Who teaches them there?",
+     "vi": ""
+    },
+    {
+     "id": "e292-d07",
+     "who": "A",
+     "en": "Hmm. I'll give you that.",
+     "vi": ""
+    },
+    {
+     "id": "e292-d08",
+     "who": "B",
+     "en": "So perhaps locked away in class, and allowed at lunch?",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the first speaker want at first?",
+     "options": [
+      "Phones at all times",
+      "A complete ban in schools",
+      "Tablets for everyone"
+     ],
+     "answer": "A complete ban in schools"
+    },
+    {
+     "q": "What middle way is suggested?",
+     "options": [
+      "Locked away in class, allowed at lunch",
+      "Banned at home too",
+      "Allowed only in class"
+     ],
+     "answer": "Locked away in class, allowed at lunch"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r292",
+   "text": "Our evening class held a debate on whether children under twelve should have phones. I was told to argue for, although I am strongly against. For ten minutes I was furious. Then I began to prepare. A child who walks home alone can call for help. A child in a remote village can reach lessons that no local teacher offers. A shy child may find a friend who likes the same strange things. By the end of the week I had not changed my mind, but I could no longer say that the other side was foolish. On the day, I argued so warmly that a woman accused me of working for a phone company. Afterwards my own daughter, aged ten, asked whether this meant yes. I told her that it was only an exercise. She said that she had found my third point very convincing.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was the writer's real opinion?",
+     "options": [
+      "Strongly in favor of them",
+      "No opinion at all",
+      "Against phones for young children"
+     ],
+     "answer": "Against phones for young children"
+    },
+    {
+     "q": "What changed after preparing?",
+     "options": [
+      "The writer bought a phone",
+      "The writer changed sides completely",
+      "The writer respected the other side more"
+     ],
+     "answer": "The writer respected the other side more"
+    },
+    {
+     "q": "Which reason did the daughter find convincing?",
+     "options": [
+      "None of them",
+      "The first one",
+      "The third one"
+     ],
+     "answer": "The third one"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi hiểu ý bạn, nhưng tôi không đồng ý.",
+    "answers": [
+     "I see your point, but I do not agree.",
+     "I understand your point, but I do not agree.",
+     "I see what you mean, but I disagree.",
+     "I see your point, but I disagree."
+    ]
+   },
+   {
+    "vi": "Chúng ta nên đặt giới hạn thay vì cấm.",
+    "answers": [
+     "We should set limits instead of banning them.",
+     "We should set limits rather than ban them.",
+     "We should set limits instead of a ban.",
+     "We should set limits, not ban them."
+    ]
+   },
+   {
+    "audio_id": "e292-d03",
+    "answers": [
+     "Yes. They can't concentrate with one in their pocket."
+    ]
+   },
+   {
+    "audio_id": "e292-d01",
+    "answers": [
+     "Phones should be completely banned in schools."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Có nên cấm điện thoại ở trường? Viết ý bạn và đáp lại phía bên kia.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tranh luận có nên cấm điện thoại ở trường",
+  "role": "một người giữ ý ngược lại"
+ },
+ "pron": {
+  "title": "Ngữ điệu khi không đồng tình",
+  "explain": "Nói chậm và mềm ở phần công nhận, nghỉ một nhịp rồi mới tới but. Nói cụt ngủn dễ nghe như gắt, dù chữ nghĩa rất lịch sự.",
+  "words": [
+   {
+    "id": "w49-01",
+    "en": "I see your point, but",
+    "ipa": "aɪ siː jʊr pɔɪnt bʌt"
+   },
+   {
+    "id": "w49-02",
+    "en": "that's true, but",
+    "ipa": "ðæts truː bʌt"
+   },
+   {
+    "id": "w49-03",
+    "en": "I'm not so sure",
+    "ipa": "aɪm nɑːt soʊ ʃʊr"
+   },
+   {
+    "id": "w49-04",
+    "en": "do you really think so",
+    "ipa": "duː juː ˈriəli θɪŋk soʊ"
+   }
+  ]
+ }
+}

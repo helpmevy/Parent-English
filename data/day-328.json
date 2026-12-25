@@ -1,0 +1,479 @@
+{
+ "day": 328,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Xử lý khách phàn nàn",
+ "hero": "🧯",
+ "goal": "Nghe hết, xin lỗi, đưa cách sửa và kiểm tra lại.",
+ "vocab": [
+  {
+   "id": "e328-v01",
+   "en": "sympathize",
+   "vi": "đồng cảm",
+   "emoji": "🫂",
+   "ipa": "ˈsɪmpəˌθaɪz"
+  },
+  {
+   "id": "e328-v02",
+   "en": "make it right",
+   "vi": "sửa lại cho phải",
+   "emoji": "🔧",
+   "ipa": "meɪk ɪt raɪt"
+  },
+  {
+   "id": "e328-v03",
+   "en": "upgrade",
+   "vi": "nâng lên hạng tốt hơn",
+   "emoji": "⏫",
+   "ipa": "ˈʌpɡreɪd"
+  },
+  {
+   "id": "e328-v04",
+   "en": "waive",
+   "vi": "miễn cho một khoản",
+   "emoji": "🆓",
+   "ipa": "weɪv"
+  },
+  {
+   "id": "e328-v05",
+   "en": "misunderstanding",
+   "vi": "sự hiểu lầm",
+   "emoji": "❓",
+   "ipa": "mɪˌsʌndərˈstændɪŋ"
+  },
+  {
+   "id": "e328-v06",
+   "en": "bear with me",
+   "vi": "xin nán chờ một chút",
+   "emoji": "⏳",
+   "ipa": "bɛr wɪð miː"
+  },
+  {
+   "id": "e328-v07",
+   "en": "compensate",
+   "vi": "bù đắp thiệt hại",
+   "emoji": "⚖️",
+   "ipa": "ˈkɑːmpənˌseɪt"
+  },
+  {
+   "id": "e328-v08",
+   "en": "reassure",
+   "vi": "trấn an",
+   "emoji": "🤗",
+   "ipa": "ˌriːəˈʃʊr"
+  },
+  {
+   "id": "e328-v09",
+   "en": "furious",
+   "vi": "giận tím mặt",
+   "emoji": "🤬",
+   "ipa": "ˈfjʊriəs"
+  },
+  {
+   "id": "e328-v10",
+   "en": "follow through",
+   "vi": "làm đến nơi đến chốn",
+   "emoji": "✅",
+   "ipa": "ˈfɑːloʊ θruː"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e328-p01",
+   "en": "I'm so sorry. That's not acceptable.",
+   "vi": "Tôi thành thật xin lỗi. Như vậy là không được.",
+   "reply_en": "No, it isn't."
+  },
+  {
+   "id": "e328-p02",
+   "en": "I understand why you're upset.",
+   "vi": "Tôi hiểu vì sao anh chị bực.",
+   "reply_en": "I booked this a month ago."
+  },
+  {
+   "id": "e328-p03",
+   "en": "Let me see what I can do.",
+   "vi": "Để tôi xem mình làm được gì.",
+   "reply_en": "Please be quick."
+  },
+  {
+   "id": "e328-p04",
+   "en": "We won't charge you for tonight.",
+   "vi": "Đêm nay chúng tôi không tính tiền.",
+   "reply_en": "Thank you."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Bốn bước xử lý",
+  "explain_vi": "Nghe hết, xin lỗi, đề nghị cách sửa (What I can do is...), rồi hỏi lại (Is everything all right now?). Đừng đổ lỗi cho khách.",
+  "examples": [
+   "What I can do is move you today.",
+   "Would that be acceptable?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e328-v03",
+   "say": "upgrade",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nâng lên hạng tốt hơn",
+    "giận tím mặt",
+    "xin nán chờ một chút"
+   ],
+   "answer": "nâng lên hạng tốt hơn",
+   "show": "upgrade: nâng lên hạng tốt hơn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e328-v09",
+   "say": "furious",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giận tím mặt",
+    "xin nán chờ một chút",
+    "bù đắp thiệt hại"
+   ],
+   "answer": "giận tím mặt",
+   "show": "furious: giận tím mặt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e328-v08",
+   "say": "reassure",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "compensate",
+    "furious",
+    "reassure"
+   ],
+   "answer": "reassure",
+   "show": "reassure: trấn an"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e328-v10",
+   "say": "follow through",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "bear with me",
+    "reassure",
+    "follow through"
+   ],
+   "answer": "follow through",
+   "show": "follow through: làm đến nơi đến chốn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "bear with me",
+     "xin nán chờ một chút"
+    ],
+    [
+     "upgrade",
+     "nâng lên hạng tốt hơn"
+    ],
+    [
+     "waive",
+     "miễn cho một khoản"
+    ],
+    [
+     "reassure",
+     "trấn an"
+    ],
+    [
+     "make it right",
+     "sửa lại cho phải"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "miễn cho một khoản",
+   "options": [
+    "sympathize",
+    "waive",
+    "follow through"
+   ],
+   "answer": "waive"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sự hiểu lầm",
+   "options": [
+    "follow through",
+    "upgrade",
+    "misunderstanding"
+   ],
+   "answer": "misunderstanding"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We apologize for ___ you waiting.",
+   "options": [
+    "keep",
+    "to keep",
+    "keeping"
+   ],
+   "answer": "keeping",
+   "show": "We apologize for keeping you waiting."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm sorry ___ the mistake.",
+   "options": [
+    "about",
+    "of",
+    "at"
+   ],
+   "answer": "about",
+   "show": "I'm sorry about the mistake."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What I can do is ___ you another room.",
+   "options": [
+    "offering",
+    "offer",
+    "offered"
+   ],
+   "answer": "offer",
+   "show": "What I can do is offer you another room."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please bear ___ me for a moment.",
+   "options": [
+    "for",
+    "to",
+    "with"
+   ],
+   "answer": "with",
+   "show": "Please bear with me for a moment."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi hiểu vì sao anh chị bực.",
+   "words": [
+    "I",
+    "you're",
+    "upset",
+    "why",
+    "understand"
+   ],
+   "answer": "I understand why you're upset",
+   "show": "I understand why you're upset."
+  },
+  {
+   "type": "arrange",
+   "vi": "Để tôi xem mình làm được gì.",
+   "words": [
+    "see",
+    "let",
+    "do",
+    "can",
+    "what",
+    "I",
+    "me"
+   ],
+   "answer": "let me see what I can do",
+   "show": "Let me see what I can do."
+  },
+  {
+   "type": "type",
+   "audio_id": "e328-p01",
+   "say": "I'm so sorry. That's not acceptable.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'm so sorry. That's not acceptable."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e328-d01",
+     "who": "A",
+     "en": "I booked a room with a balcony and a view. This one faces a wall.",
+     "vi": ""
+    },
+    {
+     "id": "e328-d02",
+     "who": "B",
+     "en": "I'm very sorry. Let me check your booking.",
+     "vi": ""
+    },
+    {
+     "id": "e328-d03",
+     "who": "A",
+     "en": "I've checked it. I have it here.",
+     "vi": ""
+    },
+    {
+     "id": "e328-d04",
+     "who": "B",
+     "en": "You're quite right. The mistake is ours.",
+     "vi": ""
+    },
+    {
+     "id": "e328-d05",
+     "who": "A",
+     "en": "So what happens now?",
+     "vi": ""
+    },
+    {
+     "id": "e328-d06",
+     "who": "B",
+     "en": "The balcony room will be free at noon tomorrow. We'll waive tonight's charge.",
+     "vi": ""
+    },
+    {
+     "id": "e328-d07",
+     "who": "A",
+     "en": "And tonight I look at the wall?",
+     "vi": ""
+    },
+    {
+     "id": "e328-d08",
+     "who": "B",
+     "en": "Tonight I can offer you dinner on our roof, where the view is excellent.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What did the guest book?",
+     "options": [
+      "A family room",
+      "A room near the kitchen",
+      "A room with a balcony and a view"
+     ],
+     "answer": "A room with a balcony and a view"
+    },
+    {
+     "q": "What two things are offered?",
+     "options": [
+      "No charge tonight and dinner on the roof",
+      "A second room and a tour",
+      "A refund and a taxi"
+     ],
+     "answer": "No charge tonight and dinner on the roof"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r328",
+   "text": "My mother has run a small guesthouse for sixteen years and has received every complaint that can be made, including one about the moon. Her method does not change. First she brings the guest something to drink, because it is difficult to shout while holding a warm cup. Then she listens until there is nothing left to hear, and she never interrupts, even when the guest is wrong. After that she says what she is sorry about, exactly. Not \"sorry for any problem\" but \"I am sorry that you had no hot water after your bus journey.\" People can tell the difference. Only then does she say what she will do and when, and she does it a little sooner than she said. As for the guest who complained that the moon was too bright, she apologized that he had been unable to sleep and lent him a thick curtain. He returns every year.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why does she bring a drink first?",
+     "options": [
+      "It is the law",
+      "It is hard to shout while holding it",
+      "Guests pay extra for it"
+     ],
+     "answer": "It is hard to shout while holding it"
+    },
+    {
+     "q": "How did she help the guest who blamed the moon?",
+     "options": [
+      "She laughed at him",
+      "She lowered his room price",
+      "She lent him a thick curtain"
+     ],
+     "answer": "She lent him a thick curtain"
+    },
+    {
+     "q": "What does she do after she makes a promise?",
+     "options": [
+      "Does it sooner than she said",
+      "Writes it on the wall",
+      "Asks for more money"
+     ],
+     "answer": "Does it sooner than she said"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi rất xin lỗi vì sự bất tiện này.",
+    "answers": [
+     "I am very sorry for the inconvenience.",
+     "I am so sorry about the inconvenience.",
+     "I am very sorry about this inconvenience.",
+     "I am very sorry for this inconvenience."
+    ]
+   },
+   {
+    "vi": "Chúng tôi sẽ đổi phòng cho anh ngay.",
+    "answers": [
+     "We will change your room immediately.",
+     "We will change your room right away.",
+     "We will move you to another room right away."
+    ]
+   },
+   {
+    "audio_id": "e328-d07",
+    "answers": [
+     "And tonight I look at the wall?"
+    ]
+   },
+   {
+    "audio_id": "e328-d04",
+    "answers": [
+     "You're quite right. The mistake is ours."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Một khách phàn nàn về phòng. Viết câu trả lời: lắng nghe, xin lỗi, cách xử lý.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Khách trọ bực vì phòng không đúng như đã đặt",
+  "role": "một vị khách đang nổi nóng"
+ },
+ "pron": {
+  "title": "Âm /ʒ/",
+  "explain": "Chu môi như /ʃ/ nhưng rung dây thanh. Hay gặp trong usually, decision, pleasure. Tiếng Việt không có âm này nên phải nghe thật kỹ.",
+  "words": [
+   {
+    "id": "w55-01",
+    "en": "usually",
+    "ipa": "ˈjuːʒuːəli"
+   },
+   {
+    "id": "w55-02",
+    "en": "measure",
+    "ipa": "ˈmɛʒər"
+   },
+   {
+    "id": "w55-03",
+    "en": "decision",
+    "ipa": "dɪˈsɪʒən"
+   },
+   {
+    "id": "w55-04",
+    "en": "pleasure",
+    "ipa": "ˈplɛʒər"
+   },
+   {
+    "id": "w55-05",
+    "en": "television",
+    "ipa": "ˈtɛlɪˌvɪʒən"
+   },
+   {
+    "id": "w55-06",
+    "en": "Asia",
+    "ipa": "ˈeɪʒə"
+   }
+  ]
+ }
+}

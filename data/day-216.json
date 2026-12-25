@@ -1,0 +1,593 @@
+{
+ "day": 216,
+ "month": 8,
+ "type": "review",
+ "level": "B1",
+ "title": "Ôn tuần 1: Nếu như",
+ "hero": "🎂",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: tiệc và ngày lễ.",
+ "vocab": [
+  {
+   "id": "e216-v01",
+   "en": "birthday cake",
+   "vi": "bánh sinh nhật",
+   "emoji": "🎂",
+   "ipa": "ˈbɜːrθdeɪ keɪk"
+  },
+  {
+   "id": "e216-v02",
+   "en": "balloon",
+   "vi": "bóng bay",
+   "emoji": "🎈",
+   "ipa": "bəˈluːn"
+  },
+  {
+   "id": "e216-v03",
+   "en": "gift",
+   "vi": "món quà",
+   "emoji": "🎁",
+   "ipa": "ɡɪft"
+  },
+  {
+   "id": "e216-v04",
+   "en": "party hat",
+   "vi": "mũ dự tiệc",
+   "emoji": "🥳",
+   "ipa": "ˈpɑːrti hæt"
+  },
+  {
+   "id": "e216-v05",
+   "en": "rose",
+   "vi": "hoa hồng",
+   "emoji": "🌹",
+   "ipa": "roʊz"
+  },
+  {
+   "id": "e216-v06",
+   "en": "teddy bear",
+   "vi": "gấu bông",
+   "emoji": "🧸",
+   "ipa": "ˈtɛdi bɛr"
+  },
+  {
+   "id": "e216-v07",
+   "en": "crown",
+   "vi": "vương miện",
+   "emoji": "👑",
+   "ipa": "kraʊn"
+  },
+  {
+   "id": "e216-v08",
+   "en": "pumpkin",
+   "vi": "quả bí ngô",
+   "emoji": "🎃",
+   "ipa": "ˈpʌmpkɪn"
+  },
+  {
+   "id": "e216-v09",
+   "en": "Christmas tree",
+   "vi": "cây thông Nô-en",
+   "emoji": "🎄",
+   "ipa": "ˈkrɪsməs triː"
+  },
+  {
+   "id": "e216-v10",
+   "en": "Santa Claus",
+   "vi": "ông già Nô-en",
+   "emoji": "🎅",
+   "ipa": "ˈsæntə klaʊs"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e213-p03",
+   "en": "I wish you lived closer.",
+   "vi": "Ước gì bạn ở gần hơn.",
+   "reply_en": "Me too."
+  },
+  {
+   "id": "e212-p02",
+   "en": "I wouldn't accept it if I were you.",
+   "vi": "Tôi mà là bạn thì tôi không nhận.",
+   "reply_en": "Why not?"
+  },
+  {
+   "id": "e215-p04",
+   "en": "I hope your dream comes true.",
+   "vi": "Mong ước mơ của bạn thành hiện thực.",
+   "reply_en": "Thank you."
+  },
+  {
+   "id": "e213-p04",
+   "en": "If only it would stop raining!",
+   "vi": "Giá như trời chịu tạnh mưa!",
+   "reply_en": "The farmers like it."
+  },
+  {
+   "id": "e215-p01",
+   "en": "My ideal day would start without an alarm.",
+   "vi": "Ngày lý tưởng của tôi bắt đầu mà không có chuông báo thức.",
+   "reply_en": "What next?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "If + quá khứ, would + nguyên mẫu • If I were you • wish + quá khứ • Suppose và What if • would be, there'd be",
+  "examples": [
+   "If I had wings, I'd fly home.",
+   "If I were him, I'd say sorry.",
+   "I wish I knew.",
+   "Suppose we lost the client?",
+   "I'd have a dog."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e216-v10",
+   "say": "Santa Claus",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🎅",
+    "🎁",
+    "👑",
+    "🌹"
+   ],
+   "answer": "🎅",
+   "show": "Santa Claus: ông già Nô-en"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e216-v08",
+   "say": "pumpkin",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🥳",
+    "🎃",
+    "🎄",
+    "🎈"
+   ],
+   "answer": "🎃",
+   "show": "pumpkin: quả bí ngô"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e216-v04",
+   "say": "party hat",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🎂",
+    "🥳",
+    "🎈",
+    "🎅"
+   ],
+   "answer": "🥳",
+   "show": "party hat: mũ dự tiệc"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bóng bay",
+   "options": [
+    "teddy bear",
+    "Santa Claus",
+    "balloon"
+   ],
+   "answer": "balloon"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "balloon",
+     "bóng bay"
+    ],
+    [
+     "Christmas tree",
+     "cây thông Nô-en"
+    ],
+    [
+     "pumpkin",
+     "quả bí ngô"
+    ],
+    [
+     "party hat",
+     "mũ dự tiệc"
+    ],
+    [
+     "teddy bear",
+     "gấu bông"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e211-v07",
+   "say": "share it with",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "về già",
+    "chia sẻ với",
+    "giả sử mà"
+   ],
+   "answer": "chia sẻ với",
+   "show": "share it with: chia sẻ với"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e212-v03",
+   "say": "talk it over",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chia sẻ với",
+    "giả sử mà",
+    "bàn bạc cho kỹ"
+   ],
+   "answer": "bàn bạc cho kỹ",
+   "show": "talk it over: bàn bạc cho kỹ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e215-v08",
+   "say": "guesthouse",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "invest",
+    "generator",
+    "guesthouse"
+   ],
+   "answer": "guesthouse",
+   "show": "guesthouse: nhà nghỉ nhỏ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "interrupt",
+     "chen ngang lời"
+    ],
+    [
+     "talk it over",
+     "bàn bạc cho kỹ"
+    ],
+    [
+     "imagine if",
+     "giả sử mà"
+    ],
+    [
+     "charity",
+     "quỹ từ thiện"
+    ],
+    [
+     "invest",
+     "đem đầu tư"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "về già",
+   "options": [
+    "guesthouse",
+    "quit my job",
+    "grow old"
+   ],
+   "answer": "grow old"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "gian hàng",
+   "options": [
+    "share it with",
+    "stall",
+    "talk it over"
+   ],
+   "answer": "stall"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "In my ideal house, there ___ a big kitchen.",
+   "options": [
+    "will been",
+    "would be",
+    "would have"
+   ],
+   "answer": "would be",
+   "show": "In my ideal house, there would be a big kitchen."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Suppose nobody ___. What would we do?",
+   "options": [
+    "would came",
+    "coming",
+    "came"
+   ],
+   "answer": "came",
+   "show": "Suppose nobody came. What would we do?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I wish my house ___ bigger.",
+   "options": [
+    "will be",
+    "were",
+    "is"
+   ],
+   "answer": "were",
+   "show": "I wish my house were bigger."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If I ___ you, I'd see a doctor.",
+   "options": [
+    "were",
+    "would be",
+    "am"
+   ],
+   "answer": "were",
+   "show": "If I were you, I'd see a doctor."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If I ___ a lot of money, I'd travel.",
+   "options": [
+    "had",
+    "will have",
+    "have"
+   ],
+   "answer": "had",
+   "show": "If I had a lot of money, I'd travel."
+  },
+  {
+   "type": "arrange",
+   "vi": "Giá như trời chịu tạnh mưa!",
+   "words": [
+    "stop",
+    "raining",
+    "would",
+    "it",
+    "If",
+    "only"
+   ],
+   "answer": "If only it would stop raining",
+   "show": "If only it would stop raining!"
+  },
+  {
+   "type": "arrange",
+   "vi": "Mong ước mơ của bạn thành hiện thực.",
+   "words": [
+    "hope",
+    "I",
+    "comes",
+    "dream",
+    "your",
+    "true"
+   ],
+   "answer": "I hope your dream comes true",
+   "show": "I hope your dream comes true."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ước gì bạn ở gần hơn.",
+   "words": [
+    "lived",
+    "wish",
+    "I",
+    "you",
+    "closer"
+   ],
+   "answer": "I wish you lived closer",
+   "show": "I wish you lived closer."
+  },
+  {
+   "type": "type",
+   "audio_id": "e215-p04",
+   "say": "I hope your dream comes true.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I hope your dream comes true."
+  }
+ ],
+ "review_from": [
+  211,
+  212,
+  213,
+  214,
+  215
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e215-d01",
+     "who": "A",
+     "en": "Describe your perfect life. No limits.",
+     "vi": ""
+    },
+    {
+     "id": "e215-d02",
+     "who": "B",
+     "en": "I'd live in a wooden house beside a stream.",
+     "vi": ""
+    },
+    {
+     "id": "e215-d03",
+     "who": "A",
+     "en": "What would you do all day?",
+     "vi": ""
+    },
+    {
+     "id": "e215-d04",
+     "who": "B",
+     "en": "In the morning I'd pick fruit. In the afternoon I'd lie in a hammock.",
+     "vi": ""
+    },
+    {
+     "id": "e215-d05",
+     "who": "A",
+     "en": "Wouldn't you get bored?",
+     "vi": ""
+    },
+    {
+     "id": "e215-d06",
+     "who": "B",
+     "en": "I'd run a tiny guesthouse with two rooms, so there'd be people to talk to.",
+     "vi": ""
+    },
+    {
+     "id": "e215-d07",
+     "who": "A",
+     "en": "Would there be internet?",
+     "vi": ""
+    },
+    {
+     "id": "e215-d08",
+     "who": "B",
+     "en": "For the guests, yes. I'd pretend I didn't know the password.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many rooms would the guesthouse have?",
+     "options": [
+      "Ten",
+      "One",
+      "Two"
+     ],
+     "answer": "Two"
+    },
+    {
+     "q": "What would the speaker pretend?",
+     "options": [
+      "That the internet was broken",
+      "Not to know the password",
+      "That rooms were free"
+     ],
+     "answer": "Not to know the password"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r216",
+   "text": "Mr. Binh drives a night bus, and between towns he likes to build imaginary houses. If he had the money, he would buy the land behind his sister's place. There would be a fish pond, but no fish, because he would feel sorry for them. He would plant jackfruit, although his wife hates the smell. One night a passenger who could not sleep asked what he was thinking about. He described everything, down to the color of the door. The passenger was quiet for a while. \"I own land like that,\" she said at last. \"There is a pond and an old jackfruit tree. Nobody visits. I wish I lived closer.\" Mr. Binh drove for several kilometers without speaking. \"Is there a blue door?\" he asked.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What does Mr. Binh like to do on the night bus?",
+     "options": [
+      "Read books",
+      "Sing songs",
+      "Imagine houses"
+     ],
+     "answer": "Imagine houses"
+    },
+    {
+     "q": "Why would his pond have no fish?",
+     "options": [
+      "They cost too much",
+      "His wife is afraid of them",
+      "He would feel sorry for them"
+     ],
+     "answer": "He would feel sorry for them"
+    },
+    {
+     "q": "What does the passenger own?",
+     "options": [
+      "Land with a pond and a tree",
+      "A blue car",
+      "A bus company"
+     ],
+     "answer": "Land with a pond and a tree"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn sẽ làm gì nếu mất việc?",
+    "answers": [
+     "What would you do if you lost your job?",
+     "If you lost your job, what would you do?"
+    ]
+   },
+   {
+    "vi": "Nếu tôi là bạn, tôi sẽ chờ thêm.",
+    "answers": [
+     "If I were you, I would wait.",
+     "If I were you, I would wait a bit longer.",
+     "If I were you, I would wait a little longer.",
+     "If I were you, I would wait longer.",
+     "I would wait if I were you."
+    ]
+   },
+   {
+    "vi": "Giả sử không ai đến thì sao?",
+    "answers": [
+     "Suppose nobody came?",
+     "What if nobody came?",
+     "What if no one came?"
+    ]
+   },
+   {
+    "vi": "Ước gì hôm nay là thứ Bảy.",
+    "answers": [
+     "I wish it were Saturday today.",
+     "I wish today were Saturday.",
+     "I wish it was Saturday today."
+    ]
+   },
+   {
+    "audio_id": "e215-d02",
+    "answers": [
+     "I'd live in a wooden house beside a stream."
+    ]
+   },
+   {
+    "audio_id": "e215-d03",
+    "answers": [
+     "What would you do all day?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Nếu... thì (giả định), Nếu tôi là bạn, Ước gì: I wish, Giả định trong công việc, Cuộc sống lý tưởng",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Tiệc và ngày lễ",
+ "pron": {
+  "title": "Rút gọn 'd",
+  "explain": "would rút thành 'd, chỉ còn một âm /d/ rất nhẹ sau đại từ. Nghe kỹ để không nhầm I like với I'd like.",
+  "words": [
+   {
+    "id": "w36-01",
+    "en": "I'd",
+    "ipa": "aɪd"
+   },
+   {
+    "id": "w36-02",
+    "en": "you'd",
+    "ipa": "juːd"
+   },
+   {
+    "id": "w36-03",
+    "en": "she'd",
+    "ipa": "ʃiːd"
+   },
+   {
+    "id": "w36-04",
+    "en": "we'd",
+    "ipa": "wiːd"
+   },
+   {
+    "id": "w36-05",
+    "en": "they'd",
+    "ipa": "ðeɪd"
+   },
+   {
+    "id": "w36-06",
+    "en": "I'd like",
+    "ipa": "aɪd laɪk"
+   }
+  ]
+ }
+}

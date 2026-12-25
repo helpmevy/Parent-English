@@ -1,0 +1,491 @@
+{
+ "day": 307,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Đưa lời đề nghị",
+ "hero": "🤝",
+ "goal": "Chào giá, đề xuất và thăm dò phía bên kia.",
+ "vocab": [
+  {
+   "id": "e307-v01",
+   "en": "negotiate",
+   "vi": "thương lượng",
+   "emoji": "🤝",
+   "ipa": "nɪˈɡoʊʃɪˌeɪt"
+  },
+  {
+   "id": "e307-v02",
+   "en": "terms",
+   "vi": "các điều kiện",
+   "emoji": "📜",
+   "ipa": "tɜːrmz"
+  },
+  {
+   "id": "e307-v03",
+   "en": "upfront",
+   "vi": "trả trước ngay từ đầu",
+   "emoji": "⏩",
+   "ipa": "ˈʌpfrʌnt"
+  },
+  {
+   "id": "e307-v04",
+   "en": "counteroffer",
+   "vi": "đề nghị đáp lại",
+   "emoji": "↩️",
+   "ipa": "ˈkaʊntəˌrɔːfər"
+  },
+  {
+   "id": "e307-v05",
+   "en": "bulk order",
+   "vi": "đơn số lượng lớn",
+   "emoji": "🏗️",
+   "ipa": "bʌlk ˈɔːrdər"
+  },
+  {
+   "id": "e307-v06",
+   "en": "payment terms",
+   "vi": "điều kiện thanh toán",
+   "emoji": "💳",
+   "ipa": "ˈpeɪmənt tɜːrmz"
+  },
+  {
+   "id": "e307-v07",
+   "en": "free of charge",
+   "vi": "không tính tiền",
+   "emoji": "🆓",
+   "ipa": "friː ʌv tʃɑːrdʒ"
+  },
+  {
+   "id": "e307-v08",
+   "en": "in return",
+   "vi": "đổi lại",
+   "emoji": "🔁",
+   "ipa": "ɪn rɪˈtɜːrn"
+  },
+  {
+   "id": "e307-v09",
+   "en": "willing to",
+   "vi": "sẵn lòng làm",
+   "emoji": "🙆",
+   "ipa": "ˈwɪlɪŋ tuː"
+  },
+  {
+   "id": "e307-v10",
+   "en": "margin",
+   "vi": "phần lời mỏng dày",
+   "emoji": "📏",
+   "ipa": "ˈmɑːrdʒɪn"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e307-p01",
+   "en": "We can offer ten percent off bulk orders.",
+   "vi": "Đơn lớn chúng tôi bớt được mười phần trăm.",
+   "reply_en": "Only ten?"
+  },
+  {
+   "id": "e307-p02",
+   "en": "What did you have in mind?",
+   "vi": "Bên mình đang nghĩ tới mức nào?",
+   "reply_en": "Something closer to fifteen."
+  },
+  {
+   "id": "e307-p03",
+   "en": "We'd be willing to deliver free of charge.",
+   "vi": "Chúng tôi sẵn lòng giao hàng không tính phí.",
+   "reply_en": "That helps."
+  },
+  {
+   "id": "e307-p04",
+   "en": "What can you offer in return?",
+   "vi": "Đổi lại bên bạn đưa ra được gì?",
+   "reply_en": "A two-year contract."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Đề nghị mềm mà rõ",
+  "explain_vi": "We could..., We'd be willing to..., How would you feel about...? Kèm điều kiện: if you order more. Hỏi ý trước, chốt sau.",
+  "examples": [
+   "How would you feel about monthly payments?",
+   "We're prepared to wait."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e307-v10",
+   "say": "margin",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phần lời mỏng dày",
+    "không tính tiền",
+    "đơn số lượng lớn"
+   ],
+   "answer": "phần lời mỏng dày",
+   "show": "margin: phần lời mỏng dày"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e307-v03",
+   "say": "upfront",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "không tính tiền",
+    "đơn số lượng lớn",
+    "trả trước ngay từ đầu"
+   ],
+   "answer": "trả trước ngay từ đầu",
+   "show": "upfront: trả trước ngay từ đầu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e307-v07",
+   "say": "free of charge",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "upfront",
+    "free of charge",
+    "margin"
+   ],
+   "answer": "free of charge",
+   "show": "free of charge: không tính tiền"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e307-v09",
+   "say": "willing to",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "willing to",
+    "counteroffer",
+    "in return"
+   ],
+   "answer": "willing to",
+   "show": "willing to: sẵn lòng làm"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "upfront",
+     "trả trước ngay từ đầu"
+    ],
+    [
+     "bulk order",
+     "đơn số lượng lớn"
+    ],
+    [
+     "counteroffer",
+     "đề nghị đáp lại"
+    ],
+    [
+     "negotiate",
+     "thương lượng"
+    ],
+    [
+     "free of charge",
+     "không tính tiền"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đổi lại",
+   "options": [
+    "terms",
+    "margin",
+    "in return"
+   ],
+   "answer": "in return"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đề nghị đáp lại",
+   "options": [
+    "terms",
+    "bulk order",
+    "counteroffer"
+   ],
+   "answer": "counteroffer"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What did you have ___ mind?",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "in",
+   "show": "What did you have in mind?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We're willing ___ reduce the price.",
+   "options": [
+    "to",
+    "for",
+    "of"
+   ],
+   "answer": "to",
+   "show": "We're willing to reduce the price."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We can deliver it free ___ charge.",
+   "options": [
+    "off",
+    "of",
+    "from"
+   ],
+   "answer": "of",
+   "show": "We can deliver it free of charge."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How would you feel ___ paying monthly?",
+   "options": [
+    "of",
+    "for",
+    "about"
+   ],
+   "answer": "about",
+   "show": "How would you feel about paying monthly?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Đổi lại bên bạn đưa ra được gì?",
+   "words": [
+    "in",
+    "return",
+    "what",
+    "offer",
+    "can",
+    "you"
+   ],
+   "answer": "what can you offer in return",
+   "show": "What can you offer in return?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Đơn lớn chúng tôi bớt được mười phần trăm.",
+   "words": [
+    "we",
+    "off",
+    "percent",
+    "can",
+    "bulk",
+    "orders",
+    "ten",
+    "offer"
+   ],
+   "answer": "we can offer ten percent off bulk orders",
+   "show": "We can offer ten percent off bulk orders."
+  },
+  {
+   "type": "type",
+   "audio_id": "e307-p02",
+   "say": "What did you have in mind?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "What did you have in mind?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e307-d01",
+     "who": "A",
+     "en": "We need three hundred uniforms. What's your best price?",
+     "vi": ""
+    },
+    {
+     "id": "e307-d02",
+     "who": "B",
+     "en": "For three hundred, a hundred and eighty thousand each.",
+     "vi": ""
+    },
+    {
+     "id": "e307-d03",
+     "who": "A",
+     "en": "Another workshop has quoted a hundred and sixty.",
+     "vi": ""
+    },
+    {
+     "id": "e307-d04",
+     "who": "B",
+     "en": "Is that with the school badge sewn on?",
+     "vi": ""
+    },
+    {
+     "id": "e307-d05",
+     "who": "A",
+     "en": "No, the badge is extra.",
+     "vi": ""
+    },
+    {
+     "id": "e307-d06",
+     "who": "B",
+     "en": "Ours includes the badge and one free repair.",
+     "vi": ""
+    },
+    {
+     "id": "e307-d07",
+     "who": "A",
+     "en": "How would you feel about a hundred and seventy?",
+     "vi": ""
+    },
+    {
+     "id": "e307-d08",
+     "who": "B",
+     "en": "If you can pay half upfront, we have something to discuss.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the second price include?",
+     "options": [
+      "Free shoes",
+      "The badge and one repair",
+      "Delivery abroad"
+     ],
+     "answer": "The badge and one repair"
+    },
+    {
+     "q": "What condition might lower the price?",
+     "options": [
+      "Paying next year",
+      "Paying half in advance",
+      "Ordering a thousand"
+     ],
+     "answer": "Paying half in advance"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r307",
+   "text": "My father-in-law buys and sells buffaloes, and he has never in his life stated a price first. He arrives at a farm and admires the view. He asks about the children, the weather and the roof. He may drink three cups of tea. When the animal is finally mentioned, he looks mildly surprised, as though he had forgotten that one was for sale. \"And what were you thinking of?\" he asks. Then he waits. The silence is very long. Sellers, who cannot bear it, often begin to lower the price before he has said a word. I asked him whether this was fair. He considered the question seriously. \"If they want a high price,\" he said, \"they only have to be quiet longer than I am.\" Only one person has ever managed it, a deaf widow, and he says that he paid her exactly what she asked and enjoyed it very much.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What does he do before talking about price?",
+     "options": [
+      "States his offer at once",
+      "Examines the animal for hours",
+      "Chats about other things over tea"
+     ],
+     "answer": "Chats about other things over tea"
+    },
+    {
+     "q": "Who was able to get her full price?",
+     "options": [
+      "His daughter-in-law",
+      "A young farmer",
+      "A deaf widow"
+     ],
+     "answer": "A deaf widow"
+    },
+    {
+     "q": "What do sellers often do during the long silence?",
+     "options": [
+      "Pour more tea",
+      "Leave the farm",
+      "Lower the price"
+     ],
+     "answer": "Lower the price"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chúng tôi có thể giảm giá nếu bạn đặt nhiều hơn.",
+    "answers": [
+     "We can offer a discount if you order more.",
+     "We can give you a discount if you order more.",
+     "We could lower the price if you order more.",
+     "We can lower the price if you order more."
+    ]
+   },
+   {
+    "vi": "Bạn đang nghĩ đến mức giá nào?",
+    "answers": [
+     "What price did you have in mind?",
+     "What price do you have in mind?",
+     "What price were you thinking of?"
+    ]
+   },
+   {
+    "audio_id": "e307-d03",
+    "answers": [
+     "Another workshop has quoted a hundred and sixty."
+    ]
+   },
+   {
+    "audio_id": "e307-d05",
+    "answers": [
+     "No, the badge is extra."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết đề nghị gửi một khách hàng: bán gì, giá bao nhiêu, kèm gì.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bàn đơn đồng phục với nhà trường",
+  "role": "hiệu trưởng muốn giá tốt"
+ },
+ "pron": {
+  "title": "Nguyên âm trượt /eɪ/ và /oʊ/",
+  "explain": "Đừng đọc cụt như ê và ô. /eɪ/ bắt đầu gần ê rồi trượt lên i: late khác let. /oʊ/ bắt đầu gần ô rồi chụm môi về u: coat, home. Trượt hết rồi mới khép âm cuối.",
+  "words": [
+   {
+    "id": "w52-01",
+    "en": "late",
+    "ipa": "leɪt"
+   },
+   {
+    "id": "w52-02",
+    "en": "let",
+    "ipa": "lɛt"
+   },
+   {
+    "id": "w52-03",
+    "en": "wait",
+    "ipa": "weɪt"
+   },
+   {
+    "id": "w52-04",
+    "en": "wet",
+    "ipa": "wɛt"
+   },
+   {
+    "id": "w52-05",
+    "en": "home",
+    "ipa": "hoʊm"
+   },
+   {
+    "id": "w52-06",
+    "en": "coat",
+    "ipa": "koʊt"
+   },
+   {
+    "id": "w52-07",
+    "en": "paper",
+    "ipa": "ˈpeɪpər"
+   },
+   {
+    "id": "w52-08",
+    "en": "open",
+    "ipa": "ˈoʊpən"
+   }
+  ]
+ }
+}

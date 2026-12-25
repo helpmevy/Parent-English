@@ -1,0 +1,467 @@
+{
+ "day": 291,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Sức khỏe và khoa học",
+ "hero": "🔬",
+ "goal": "Nói về nghiên cứu, phát hiện và lời khuyên sức khỏe.",
+ "vocab": [
+  {
+   "id": "e291-v01",
+   "en": "research",
+   "vi": "công trình nghiên cứu",
+   "emoji": "📚",
+   "ipa": "ˈriːsɜːrtʃ"
+  },
+  {
+   "id": "e291-v02",
+   "en": "scientist",
+   "vi": "nhà khoa học",
+   "emoji": "🧑‍🔬",
+   "ipa": "ˈsaɪəntɪst"
+  },
+  {
+   "id": "e291-v03",
+   "en": "discover",
+   "vi": "khám phá ra",
+   "emoji": "🔭",
+   "ipa": "dɪˈskʌvər"
+  },
+  {
+   "id": "e291-v04",
+   "en": "experiment",
+   "vi": "thí nghiệm",
+   "emoji": "🧪",
+   "ipa": "ɪkˈspɛrɪmənt"
+  },
+  {
+   "id": "e291-v05",
+   "en": "vaccine",
+   "vi": "vắc-xin",
+   "emoji": "💉",
+   "ipa": "vækˈsiːn"
+  },
+  {
+   "id": "e291-v06",
+   "en": "immune system",
+   "vi": "hệ miễn dịch",
+   "emoji": "🛡️",
+   "ipa": "ɪˈmjuːn ˈsɪstəm"
+  },
+  {
+   "id": "e291-v07",
+   "en": "clinical trial",
+   "vi": "thử nghiệm lâm sàng",
+   "emoji": "🏥",
+   "ipa": "ˈklɪnɪkəl traɪəl"
+  },
+  {
+   "id": "e291-v08",
+   "en": "lack of",
+   "vi": "sự thiếu hụt",
+   "emoji": "🕳️",
+   "ipa": "læk ʌv"
+  },
+  {
+   "id": "e291-v09",
+   "en": "cure",
+   "vi": "chữa khỏi bệnh",
+   "emoji": "💊",
+   "ipa": "kjʊr"
+  },
+  {
+   "id": "e291-v10",
+   "en": "prove",
+   "vi": "chứng minh",
+   "emoji": "🧾",
+   "ipa": "pruːv"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e291-p01",
+   "en": "Research shows that sleep helps memory.",
+   "vi": "Nghiên cứu cho thấy giấc ngủ giúp trí nhớ.",
+   "reply_en": "How much sleep?"
+  },
+  {
+   "id": "e291-p02",
+   "en": "They haven't found a cure yet.",
+   "vi": "Người ta chưa tìm ra cách chữa khỏi.",
+   "reply_en": "One day, perhaps."
+  },
+  {
+   "id": "e291-p03",
+   "en": "Lack of exercise can cause problems.",
+   "vi": "Ít vận động có thể sinh bệnh.",
+   "reply_en": "I'd better walk."
+  },
+  {
+   "id": "e291-p04",
+   "en": "It hasn't been proven yet.",
+   "vi": "Điều đó chưa được chứng minh.",
+   "reply_en": "So be careful."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Nói về bằng chứng cho chừng mực",
+  "explain_vi": "Research shows hoặc suggests that... suggests thận trọng hơn shows. may help, is linked to: chỉ nói có liên quan, chưa khẳng định nguyên nhân.",
+  "examples": [
+   "Studies suggest it may help.",
+   "It is linked to stress."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e291-v10",
+   "say": "prove",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "công trình nghiên cứu",
+    "thử nghiệm lâm sàng",
+    "chứng minh"
+   ],
+   "answer": "chứng minh",
+   "show": "prove: chứng minh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e291-v07",
+   "say": "clinical trial",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sự thiếu hụt",
+    "thử nghiệm lâm sàng",
+    "khám phá ra"
+   ],
+   "answer": "thử nghiệm lâm sàng",
+   "show": "clinical trial: thử nghiệm lâm sàng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e291-v03",
+   "say": "discover",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "clinical trial",
+    "prove",
+    "discover"
+   ],
+   "answer": "discover",
+   "show": "discover: khám phá ra"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e291-v09",
+   "say": "cure",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "prove",
+    "cure",
+    "vaccine"
+   ],
+   "answer": "cure",
+   "show": "cure: chữa khỏi bệnh"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "discover",
+     "khám phá ra"
+    ],
+    [
+     "cure",
+     "chữa khỏi bệnh"
+    ],
+    [
+     "scientist",
+     "nhà khoa học"
+    ],
+    [
+     "immune system",
+     "hệ miễn dịch"
+    ],
+    [
+     "clinical trial",
+     "thử nghiệm lâm sàng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thí nghiệm",
+   "options": [
+    "experiment",
+    "research",
+    "scientist"
+   ],
+   "answer": "experiment"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhà khoa học",
+   "options": [
+    "lack of",
+    "scientist",
+    "experiment"
+   ],
+   "answer": "scientist"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "A new treatment has ___ discovered.",
+   "options": [
+    "being",
+    "be",
+    "been"
+   ],
+   "answer": "been",
+   "show": "A new treatment has been discovered."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Stress is linked ___ poor sleep.",
+   "options": [
+    "for",
+    "to",
+    "of"
+   ],
+   "answer": "to",
+   "show": "Stress is linked to poor sleep."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Lack ___ sleep affects your memory.",
+   "options": [
+    "for",
+    "of",
+    "in"
+   ],
+   "answer": "of",
+   "show": "Lack of sleep affects your memory."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Research ___ that walking is good for the heart.",
+   "options": [
+    "showing",
+    "shows",
+    "show"
+   ],
+   "answer": "shows",
+   "show": "Research shows that walking is good for the heart."
+  },
+  {
+   "type": "arrange",
+   "vi": "Người ta chưa tìm ra cách chữa khỏi.",
+   "words": [
+    "cure",
+    "haven't",
+    "found",
+    "a",
+    "yet",
+    "they"
+   ],
+   "answer": "they haven't found a cure yet",
+   "show": "They haven't found a cure yet."
+  },
+  {
+   "type": "arrange",
+   "vi": "Điều đó chưa được chứng minh.",
+   "words": [
+    "it",
+    "proven",
+    "hasn't",
+    "yet",
+    "been"
+   ],
+   "answer": "it hasn't been proven yet",
+   "show": "It hasn't been proven yet."
+  },
+  {
+   "type": "type",
+   "audio_id": "e291-p04",
+   "say": "It hasn't been proven yet.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It hasn't been proven yet."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e291-d01",
+     "who": "A",
+     "en": "It says here that sleeping after studying helps you remember.",
+     "vi": ""
+    },
+    {
+     "id": "e291-d02",
+     "who": "B",
+     "en": "Is that proven, or is it just one of those articles?",
+     "vi": ""
+    },
+    {
+     "id": "e291-d03",
+     "who": "A",
+     "en": "There have been lots of experiments.",
+     "vi": ""
+    },
+    {
+     "id": "e291-d04",
+     "who": "B",
+     "en": "What did they do?",
+     "vi": ""
+    },
+    {
+     "id": "e291-d05",
+     "who": "A",
+     "en": "One group learned words and slept. The other stayed awake.",
+     "vi": ""
+    },
+    {
+     "id": "e291-d06",
+     "who": "B",
+     "en": "And the sleepers remembered more?",
+     "vi": ""
+    },
+    {
+     "id": "e291-d07",
+     "who": "A",
+     "en": "Quite a lot more.",
+     "vi": ""
+    },
+    {
+     "id": "e291-d08",
+     "who": "B",
+     "en": "Then I've been studying correctly. I fall asleep on page two.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What helps memory, according to the article?",
+     "options": [
+      "Sleeping after study",
+      "Drinking coffee",
+      "Studying all night"
+     ],
+     "answer": "Sleeping after study"
+    },
+    {
+     "q": "What did the second group do?",
+     "options": [
+      "Studied less",
+      "Stayed awake",
+      "Slept longer"
+     ],
+     "answer": "Stayed awake"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r291",
+   "text": "Our brains do not usually keep a new word the first time they meet it. People who study memory have found that forgetting is quick at first and then slower. Within a day or two, much of what we learned has gone, unless we meet it again. Each time we do, and particularly when we have to pull the word out of our own heads instead of simply reading it, the memory becomes stronger and lasts longer. This is why it works better to study for fifteen minutes every day than for three hours on Sunday. It is also why trying hard to remember is not wasted effort, even when you fail. The struggle itself helps, as long as you then check the answer. Sleep matters too, since the brain appears to sort and strengthen the day's learning during the night. None of this requires talent. It requires coming back.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What makes a memory especially strong?",
+     "options": [
+      "Studying once a week",
+      "Reading it just once",
+      "Pulling the word out of your own head"
+     ],
+     "answer": "Pulling the word out of your own head"
+    },
+    {
+     "q": "What does the writer say learning requires?",
+     "options": [
+      "Coming back again and again",
+      "Long hours on Sunday",
+      "A special talent"
+     ],
+     "answer": "Coming back again and again"
+    },
+    {
+     "q": "What happens to learning during sleep?",
+     "options": [
+      "Everything is forgotten",
+      "The brain stops working",
+      "The brain sorts and strengthens it"
+     ],
+     "answer": "The brain sorts and strengthens it"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Nghiên cứu cho thấy đi bộ tốt cho sức khỏe.",
+    "answers": [
+     "Research shows that walking is good for your health.",
+     "Research shows that walking is good for health.",
+     "Studies show that walking is good for your health.",
+     "Research shows that walking is good for you."
+    ]
+   },
+   {
+    "vi": "Tôi cần ngủ nhiều hơn.",
+    "answers": [
+     "I need more sleep.",
+     "I need to sleep more."
+    ]
+   },
+   {
+    "audio_id": "e291-d04",
+    "answers": [
+     "What did they do?"
+    ]
+   },
+   {
+    "audio_id": "e291-d06",
+    "answers": [
+     "And the sleepers remembered more?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một lời khuyên sức khỏe bạn từng nghe. Bằng chứng có đáng tin không?",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bàn một bài viết nói ngủ giúp nhớ lâu",
+  "role": "một người bạn hay nghi ngờ tin khoa học"
+ },
+ "pron": {
+  "title": "Ngữ điệu khi không đồng tình",
+  "explain": "Nói chậm và mềm ở phần công nhận, nghỉ một nhịp rồi mới tới but. Nói cụt ngủn dễ nghe như gắt, dù chữ nghĩa rất lịch sự.",
+  "words": [
+   {
+    "id": "w49-01",
+    "en": "I see your point, but",
+    "ipa": "aɪ siː jʊr pɔɪnt bʌt"
+   },
+   {
+    "id": "w49-02",
+    "en": "that's true, but",
+    "ipa": "ðæts truː bʌt"
+   },
+   {
+    "id": "w49-03",
+    "en": "I'm not so sure",
+    "ipa": "aɪm nɑːt soʊ ʃʊr"
+   },
+   {
+    "id": "w49-04",
+    "en": "do you really think so",
+    "ipa": "duː juː ˈriəli θɪŋk soʊ"
+   }
+  ]
+ }
+}

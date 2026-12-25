@@ -1,268 +1,465 @@
 {
-  "day": 89,
-  "month": 3,
-  "type": "learn",
-  "level": "A2",
-  "title": "Phàn nàn lịch sự",
-  "hero": "🙇",
-  "goal": "Cuối ngày bạn có thể: phàn nàn về vấn đề một cách lịch sự.",
-  "vocab": [
-    {
-      "id": "d089-v01",
-      "en": "complaint",
-      "vi": "lời phàn nàn",
-      "pron_vi": "cầm-plên-t",
-      "emoji": "😠"
-    },
-    {
-      "id": "d089-v02",
-      "en": "problem",
-      "vi": "vấn đề",
-      "pron_vi": "pró-blầm",
-      "emoji": "⚠️"
-    },
-    {
-      "id": "d089-v03",
-      "en": "wrong",
-      "vi": "sai",
-      "pron_vi": "rong",
-      "emoji": "❌"
-    },
-    {
-      "id": "d089-v04",
-      "en": "cold",
-      "vi": "nguội, lạnh",
-      "pron_vi": "cổuld",
-      "emoji": "🥶"
-    },
-    {
-      "id": "d089-v05",
-      "en": "dirty",
-      "vi": "bẩn",
-      "pron_vi": "đớ-ti",
-      "emoji": "🧽"
-    },
-    {
-      "id": "d089-v06",
-      "en": "apologize",
-      "vi": "xin lỗi",
-      "pron_vi": "ờ-pó-lờ-giai-z",
-      "emoji": "🙇"
-    },
-    {
-      "id": "d089-v07",
-      "en": "solve",
-      "vi": "giải quyết",
-      "pron_vi": "xólv",
-      "emoji": "✅"
-    },
-    {
-      "id": "d089-v08",
-      "en": "manager",
-      "vi": "quản lý",
-      "pron_vi": "ma-ni-giơ",
-      "emoji": "👔"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d089-p01",
-      "en": "Excuse me, I have a problem.",
-      "vi": "Xin lỗi, tôi có một vấn đề.",
-      "reply_en": "How can I help?"
-    },
-    {
-      "id": "d089-p02",
-      "en": "I'm afraid this food is cold.",
-      "vi": "Tôi e là món này bị nguội.",
-      "reply_en": "I'm so sorry."
-    },
-    {
-      "id": "d089-p03",
-      "en": "This is not what I ordered.",
-      "vi": "Đây không phải món tôi đã gọi.",
-      "reply_en": "Let me change it."
-    },
-    {
-      "id": "d089-p04",
-      "en": "Could I speak to the manager?",
-      "vi": "Tôi nói chuyện với quản lý được không?",
-      "reply_en": "Of course."
-    }
-  ],
-  "grammar_tip": {
-    "title": "I'm afraid... / Could I...?",
-    "explain_vi": "Phàn nàn lịch sự: Excuse me, I'm afraid... + vấn đề. Yêu cầu: Could you change it, please? Giữ giọng bình tĩnh.",
-    "examples": [
-      "I'm afraid there's a mistake."
-    ]
+ "day": 89,
+ "month": 3,
+ "type": "learn",
+ "level": "A1+",
+ "title": "Câu chuyện đáng nhớ",
+ "hero": "🌟",
+ "goal": "Kể một kỷ niệm trong hai phút, có bối cảnh, sự việc và cảm xúc.",
+ "vocab": [
+  {
+   "id": "e089-v01",
+   "en": "embarrassed",
+   "vi": "ngượng chín mặt",
+   "emoji": "😳",
+   "ipa": "ɪmˈbærəst"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d089-v07",
-      "options": [
-        "dirty",
-        "solve",
-        "complaint"
-      ],
-      "answer": "solve"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d089-v04",
-      "options": [
-        "complaint",
-        "solve",
-        "cold"
-      ],
-      "answer": "cold"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d089-v03",
-      "options": [
-        "problem",
-        "complaint",
-        "wrong"
-      ],
-      "answer": "wrong"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d089-v08",
-      "options": [
-        "complaint",
-        "problem",
-        "manager"
-      ],
-      "answer": "manager"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "complaint",
-          "lời phàn nàn"
-        ],
-        [
-          "problem",
-          "vấn đề"
-        ],
-        [
-          "dirty",
-          "bẩn"
-        ],
-        [
-          "wrong",
-          "sai"
-        ],
-        [
-          "solve",
-          "giải quyết"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nguội, lạnh",
-      "options": [
-        "dirty",
-        "manager",
-        "cold"
-      ],
-      "answer": "cold"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "sai",
-      "options": [
-        "solve",
-        "wrong",
-        "complaint"
-      ],
-      "answer": "wrong"
-    },
-    {
-      "type": "arrange",
-      "vi": "Xin lỗi, tôi có một vấn đề.",
-      "words": [
-        "have",
-        "Excuse",
-        "me,",
-        "a",
-        "I",
-        "problem."
-      ],
-      "answer": "Excuse me, I have a problem."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi e là món này bị nguội.",
-      "words": [
-        "this",
-        "is",
-        "afraid",
-        "cold.",
-        "I'm",
-        "food"
-      ],
-      "answer": "I'm afraid this food is cold."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đây không phải món tôi đã gọi.",
-      "words": [
-        "not",
-        "This",
-        "ordered.",
-        "is",
-        "I",
-        "what"
-      ],
-      "answer": "This is not what I ordered."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi nói chuyện với quản lý được không?",
-      "words": [
-        "speak",
-        "the",
-        "I",
-        "Could",
-        "to",
-        "manager?"
-      ],
-      "answer": "Could I speak to the manager?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Excuse me, I ____ a problem.",
-      "options": [
-        "cold",
-        "have",
-        "solve"
-      ],
-      "answer": "have"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'm ____ this food is cold.",
-      "options": [
-        "cold",
-        "problem",
-        "afraid"
-      ],
-      "answer": "afraid"
-    }
-  ],
-  "review_from": [
-    87,
-    88
-  ],
-  "speaking": {
-    "scenario_vi": "Phàn nàn về vấn đề một cách lịch sự",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 89/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Phàn nàn về vấn đề một cách lịch sự\nTÌNH HUỐNG: Phàn nàn về vấn đề một cách lịch sự. Bạn đóng vai nhân viên dịch vụ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Excuse me, I have a problem.; I'm afraid this food is cold.; This is not what I ordered.; Could I speak to the manager?; complaint; problem; wrong; cold\nCỤM CŨ CẦN GÀI LẠI: I'd like to open an account.; I want to transfer money.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e089-v02",
+   "en": "special",
+   "vi": "đặc biệt",
+   "emoji": "✨",
+   "ipa": "ˈspɛʃəl"
+  },
+  {
+   "id": "e089-v03",
+   "en": "at first",
+   "vi": "lúc đầu",
+   "emoji": "🌱",
+   "ipa": "æt fɜːrst"
+  },
+  {
+   "id": "e089-v04",
+   "en": "after a while",
+   "vi": "một lúc sau",
+   "emoji": "⏳",
+   "ipa": "ˈæftər ə waɪl"
+  },
+  {
+   "id": "e089-v05",
+   "en": "luckily",
+   "vi": "may mắn thay",
+   "emoji": "🍀",
+   "ipa": "ˈlʌkili"
+  },
+  {
+   "id": "e089-v06",
+   "en": "unfortunately",
+   "vi": "không may là",
+   "emoji": "🌧️",
+   "ipa": "ʌnˈfɔːrtʃənətli"
+  },
+  {
+   "id": "e089-v07",
+   "en": "excited",
+   "vi": "háo hức",
+   "emoji": "🤩",
+   "ipa": "ɪkˈsaɪtɪd"
+  },
+  {
+   "id": "e089-v08",
+   "en": "nervous",
+   "vi": "hồi hộp",
+   "emoji": "😬",
+   "ipa": "ˈnɜːrvəs"
+  },
+  {
+   "id": "e089-v09",
+   "en": "proud",
+   "vi": "tự hào",
+   "emoji": "🏅",
+   "ipa": "praʊd"
+  },
+  {
+   "id": "e089-v10",
+   "en": "cry",
+   "vi": "khóc",
+   "emoji": "😢",
+   "ipa": "kraɪ"
+  },
+  {
+   "id": "e089-v11",
+   "en": "story",
+   "vi": "câu chuyện",
+   "emoji": "📖",
+   "ipa": "ˈstɔːri"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e089-p01",
+   "en": "I'll never forget that day.",
+   "vi": "Tôi sẽ không bao giờ quên ngày đó.",
+   "reply_en": "Why? What happened?"
+  },
+  {
+   "id": "e089-p02",
+   "en": "At first I was nervous, but then I was fine.",
+   "vi": "Lúc đầu tôi hồi hộp, sau thì ổn.",
+   "reply_en": "That's normal."
+  },
+  {
+   "id": "e089-p03",
+   "en": "Luckily, a kind man helped us.",
+   "vi": "May mà có một người tốt giúp.",
+   "reply_en": "Who was he?"
+  },
+  {
+   "id": "e089-p04",
+   "en": "I was so happy that I cried.",
+   "vi": "Tôi vui đến phát khóc.",
+   "reply_en": "What a lovely story."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Tính từ đuôi -ed và -ing",
+  "explain_vi": "Người cảm thấy thế nào thì dùng -ed: I was excited, bored, surprised. Việc hoặc vật gây ra cảm giác thì dùng -ing: The trip was exciting, the movie was boring. Nói I am boring là tự chê mình nhạt nhẽo.",
+  "examples": [
+   "I was excited. The trip was exciting.",
+   "I was bored. The movie was boring.",
+   "We were surprised by the news."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e089-v06",
+   "say": "unfortunately",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đặc biệt",
+    "không may là",
+    "ngượng chín mặt"
+   ],
+   "answer": "không may là",
+   "show": "unfortunately: không may là"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e089-v08",
+   "say": "nervous",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khóc",
+    "hồi hộp",
+    "lúc đầu"
+   ],
+   "answer": "hồi hộp",
+   "show": "nervous: hồi hộp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e089-v09",
+   "say": "proud",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "nervous",
+    "unfortunately",
+    "proud"
+   ],
+   "answer": "proud",
+   "show": "proud: tự hào"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e089-v07",
+   "say": "excited",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "at first",
+    "luckily",
+    "excited"
+   ],
+   "answer": "excited",
+   "show": "excited: háo hức"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "after a while",
+     "một lúc sau"
+    ],
+    [
+     "nervous",
+     "hồi hộp"
+    ],
+    [
+     "special",
+     "đặc biệt"
+    ],
+    [
+     "embarrassed",
+     "ngượng chín mặt"
+    ],
+    [
+     "cry",
+     "khóc"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "một lúc sau",
+   "options": [
+    "story",
+    "after a while",
+    "cry"
+   ],
+   "answer": "after a while"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lúc đầu",
+   "options": [
+    "embarrassed",
+    "at first",
+    "special"
+   ],
+   "answer": "at first"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___, a taxi stopped for us.",
+   "options": [
+    "Lucky",
+    "Luck",
+    "Luckily"
+   ],
+   "answer": "Luckily",
+   "show": "Luckily, a taxi stopped for us."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The children were ___ about the trip.",
+   "options": [
+    "excite",
+    "excited",
+    "exciting"
+   ],
+   "answer": "excited",
+   "show": "The children were excited about the trip."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I was very ___ of my son.",
+   "options": [
+    "proudly",
+    "proud",
+    "pride"
+   ],
+   "answer": "proud",
+   "show": "I was very proud of my son."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That was a ___ movie. We almost fell asleep.",
+   "options": [
+    "bored",
+    "boring",
+    "bore"
+   ],
+   "answer": "boring",
+   "show": "That was a boring movie. We almost fell asleep."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi sẽ không bao giờ quên ngày đó.",
+   "words": [
+    "that",
+    "forget",
+    "I'll",
+    "day",
+    "never"
+   ],
+   "answer": "I'll never forget that day",
+   "show": "I'll never forget that day."
+  },
+  {
+   "type": "arrange",
+   "vi": "May mà có một người tốt giúp.",
+   "words": [
+    "kind",
+    "us",
+    "a",
+    "man",
+    "luckily",
+    "helped"
+   ],
+   "answer": "luckily a kind man helped us",
+   "show": "Luckily, a kind man helped us."
+  },
+  {
+   "type": "type",
+   "audio_id": "e089-p04",
+   "say": "I was so happy that I cried.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I was so happy that I cried."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e089-d01",
+     "who": "A",
+     "en": "What's your happiest memory?",
+     "vi": "Kỷ niệm vui nhất của bạn là gì?"
+    },
+    {
+     "id": "e089-d02",
+     "who": "B",
+     "en": "The day my daughter was born.",
+     "vi": "Ngày con gái mình chào đời."
+    },
+    {
+     "id": "e089-d03",
+     "who": "A",
+     "en": "Do you remember it well?",
+     "vi": "Bạn còn nhớ rõ không?"
+    },
+    {
+     "id": "e089-d04",
+     "who": "B",
+     "en": "Yes. It was raining, and there were no taxis.",
+     "vi": "Rõ. Hôm đó mưa, không có taxi."
+    },
+    {
+     "id": "e089-d05",
+     "who": "A",
+     "en": "So what did you do?",
+     "vi": "Thế làm sao?"
+    },
+    {
+     "id": "e089-d06",
+     "who": "B",
+     "en": "Luckily, our neighbor drove us. I cried when I saw her.",
+     "vi": "May có hàng xóm chở. Nhìn thấy con là mình khóc."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Kỷ niệm vui nhất là gì?",
+     "options": [
+      "ngày con gái chào đời",
+      "ngày cưới",
+      "ngày tốt nghiệp"
+     ],
+     "answer": "ngày con gái chào đời"
+    },
+    {
+     "q": "Ai chở đến bệnh viện?",
+     "options": [
+      "taxi",
+      "hàng xóm",
+      "chồng"
+     ],
+     "answer": "hàng xóm"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r089",
+   "text": "In 2015, I got my first job in the city. I was nervous because I didn't know anyone. On the first morning, I took the wrong bus and arrived an hour late. I wanted to cry. But my new boss smiled and said, \"I did the same on my first day.\" I still work there.",
+   "vi": "Năm 2015 tôi có việc làm đầu tiên ở thành phố. Tôi hồi hộp vì không quen ai. Sáng đầu tiên đi nhầm xe buýt, muộn cả tiếng. Tôi muốn khóc. Nhưng sếp mới cười: \"Ngày đầu của tôi cũng y vậy.\" Giờ tôi vẫn làm ở đó.",
+   "questions": [
+    {
+     "q": "Vì sao đến muộn?",
+     "options": [
+      "ngủ quên",
+      "trời mưa",
+      "đi nhầm xe buýt"
+     ],
+     "answer": "đi nhầm xe buýt"
+    },
+    {
+     "q": "Sếp phản ứng thế nào?",
+     "options": [
+      "không để ý",
+      "thông cảm, mỉm cười",
+      "tức giận"
+     ],
+     "answer": "thông cảm, mỉm cười"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi sẽ không bao giờ quên ngày đó.",
+    "answers": [
+     "I will never forget that day."
+    ]
+   },
+   {
+    "vi": "Lúc đầu tôi rất hồi hộp.",
+    "answers": [
+     "At first I was very nervous.",
+     "I was very nervous at first."
+    ]
+   },
+   {
+    "audio_id": "e089-d03",
+    "answers": [
+     "Do you remember it well?"
+    ]
+   },
+   {
+    "audio_id": "e089-d04",
+    "answers": [
+     "Yes. It was raining, and there were no taxis."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I'll never forget that day.",
+    "Luckily, a kind man helped us."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể kỷ niệm đáng nhớ nhất và trả lời câu hỏi",
+  "role": "một người bạn chăm chú lắng nghe"
+ },
+ "pron": {
+  "title": "Cụm phụ âm đầu st, sp, sk",
+  "explain": "stop, sport, school: đọc /s/ rồi vào ngay phụ âm sau, không chèn nguyên âm thành sờ-top.",
+  "words": [
+   {
+    "id": "w15-01",
+    "en": "stop",
+    "ipa": "stɑːp"
+   },
+   {
+    "id": "w15-02",
+    "en": "start",
+    "ipa": "stɑːrt"
+   },
+   {
+    "id": "w15-03",
+    "en": "sport",
+    "ipa": "spɔːrt"
+   },
+   {
+    "id": "w15-04",
+    "en": "speak",
+    "ipa": "spiːk"
+   },
+   {
+    "id": "w15-05",
+    "en": "school",
+    "ipa": "skuːl"
+   },
+   {
+    "id": "w15-06",
+    "en": "street",
+    "ipa": "striːt"
+   }
+  ]
+ }
 }

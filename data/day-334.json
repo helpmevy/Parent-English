@@ -1,0 +1,463 @@
+{
+ "day": 334,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Bài học đời",
+ "hero": "🪷",
+ "goal": "Rút ra điều đã học và chia sẻ mà không lên lớp.",
+ "vocab": [
+  {
+   "id": "e334-v01",
+   "en": "forgive",
+   "vi": "tha thứ",
+   "emoji": "🤍",
+   "ipa": "fərˈɡɪv"
+  },
+  {
+   "id": "e334-v02",
+   "en": "hold a grudge",
+   "vi": "ôm hận trong lòng",
+   "emoji": "🪨",
+   "ipa": "hoʊld ə ɡrʌdʒ"
+  },
+  {
+   "id": "e334-v03",
+   "en": "let go",
+   "vi": "buông bỏ",
+   "emoji": "🎈",
+   "ipa": "lɛt ɡoʊ"
+  },
+  {
+   "id": "e334-v04",
+   "en": "take for granted",
+   "vi": "coi là đương nhiên",
+   "emoji": "🙄",
+   "ipa": "teɪk fɔːr ˈɡræntɪd"
+  },
+  {
+   "id": "e334-v05",
+   "en": "perspective",
+   "vi": "cách nhìn sự việc",
+   "emoji": "🔭",
+   "ipa": "pərˈspɛktɪv"
+  },
+  {
+   "id": "e334-v06",
+   "en": "learn the hard way",
+   "vi": "vấp mới vỡ ra",
+   "emoji": "🤕",
+   "ipa": "lɜːrn ðə hɑːrd weɪ"
+  },
+  {
+   "id": "e334-v07",
+   "en": "count your blessings",
+   "vi": "biết quý cái đang có",
+   "emoji": "🌾",
+   "ipa": "kaʊnt jʊr ˈblɛsɪŋz"
+  },
+  {
+   "id": "e334-v08",
+   "en": "move on",
+   "vi": "bước tiếp",
+   "emoji": "🚶",
+   "ipa": "muːv ɔːn"
+  },
+  {
+   "id": "e334-v09",
+   "en": "be true to yourself",
+   "vi": "sống đúng với mình",
+   "emoji": "🪞",
+   "ipa": "biː truː tuː jɔːrˈsɛlf"
+  },
+  {
+   "id": "e334-v10",
+   "en": "make amends",
+   "vi": "chuộc lại lỗi",
+   "emoji": "🩹",
+   "ipa": "meɪk əˈmɛndz"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e334-p01",
+   "en": "I learned the hard way that health matters.",
+   "vi": "Vấp rồi tôi mới hiểu sức khỏe quan trọng.",
+   "reply_en": "What happened?"
+  },
+  {
+   "id": "e334-p02",
+   "en": "Don't take your parents for granted.",
+   "vi": "Đừng coi chuyện còn cha mẹ là đương nhiên.",
+   "reply_en": "I try not to."
+  },
+  {
+   "id": "e334-p03",
+   "en": "Holding a grudge only hurts you.",
+   "vi": "Ôm hận chỉ làm khổ mình.",
+   "reply_en": "Easier said than done."
+  },
+  {
+   "id": "e334-p04",
+   "en": "If I've learned anything, it's patience.",
+   "vi": "Nếu tôi học được điều gì thì đó là kiên nhẫn.",
+   "reply_en": "Teach me."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Lời khuyên đúc từ đời mình",
+  "explain_vi": "The older I get, the more I...; If I've learned one thing, it's...; I wish someone had told me...",
+  "examples": [
+   "The older I get, the less I argue.",
+   "I wish I had known that."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e334-v08",
+   "say": "move on",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bước tiếp",
+    "vấp mới vỡ ra",
+    "sống đúng với mình"
+   ],
+   "answer": "bước tiếp",
+   "show": "move on: bước tiếp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e334-v02",
+   "say": "hold a grudge",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bước tiếp",
+    "buông bỏ",
+    "ôm hận trong lòng"
+   ],
+   "answer": "ôm hận trong lòng",
+   "show": "hold a grudge: ôm hận trong lòng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e334-v01",
+   "say": "forgive",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "move on",
+    "take for granted",
+    "forgive"
+   ],
+   "answer": "forgive",
+   "show": "forgive: tha thứ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e334-v07",
+   "say": "count your blessings",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "take for granted",
+    "be true to yourself",
+    "count your blessings"
+   ],
+   "answer": "count your blessings",
+   "show": "count your blessings: biết quý cái đang có"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "hold a grudge",
+     "ôm hận trong lòng"
+    ],
+    [
+     "take for granted",
+     "coi là đương nhiên"
+    ],
+    [
+     "count your blessings",
+     "biết quý cái đang có"
+    ],
+    [
+     "be true to yourself",
+     "sống đúng với mình"
+    ],
+    [
+     "make amends",
+     "chuộc lại lỗi"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "coi là đương nhiên",
+   "options": [
+    "take for granted",
+    "perspective",
+    "forgive"
+   ],
+   "answer": "take for granted"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sống đúng với mình",
+   "options": [
+    "be true to yourself",
+    "move on",
+    "learn the hard way"
+   ],
+   "answer": "be true to yourself"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The older I get, ___ I worry.",
+   "options": [
+    "the fewer",
+    "the less",
+    "less"
+   ],
+   "answer": "the less",
+   "show": "The older I get, the less I worry."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's time to let ___.",
+   "options": [
+    "go",
+    "to go",
+    "going"
+   ],
+   "answer": "go",
+   "show": "It's time to let go."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I wish someone ___ me that earlier.",
+   "options": [
+    "tells",
+    "had told",
+    "has told"
+   ],
+   "answer": "had told",
+   "show": "I wish someone had told me that earlier."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Don't take good friends for ___.",
+   "options": [
+    "granted",
+    "grant",
+    "granting"
+   ],
+   "answer": "granted",
+   "show": "Don't take good friends for granted."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ôm hận chỉ làm khổ mình.",
+   "words": [
+    "holding",
+    "grudge",
+    "only",
+    "you",
+    "a",
+    "hurts"
+   ],
+   "answer": "holding a grudge only hurts you",
+   "show": "Holding a grudge only hurts you."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đừng coi chuyện còn cha mẹ là đương nhiên.",
+   "words": [
+    "parents",
+    "granted",
+    "for",
+    "your",
+    "Don't",
+    "take"
+   ],
+   "answer": "Don't take your parents for granted",
+   "show": "Don't take your parents for granted."
+  },
+  {
+   "type": "type",
+   "audio_id": "e334-p04",
+   "say": "If I've learned anything, it's patience.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "If I've learned anything, it's patience."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e334-d01",
+     "who": "A",
+     "en": "What would you tell yourself at twenty?",
+     "vi": ""
+    },
+    {
+     "id": "e334-d02",
+     "who": "B",
+     "en": "Stop trying to win every argument.",
+     "vi": ""
+    },
+    {
+     "id": "e334-d03",
+     "who": "A",
+     "en": "Did you win them?",
+     "vi": ""
+    },
+    {
+     "id": "e334-d04",
+     "who": "B",
+     "en": "Most of them. I lost two friends doing it.",
+     "vi": ""
+    },
+    {
+     "id": "e334-d05",
+     "who": "A",
+     "en": "Are you still in touch?",
+     "vi": ""
+    },
+    {
+     "id": "e334-d06",
+     "who": "B",
+     "en": "With one of them. I wrote to her after nine years.",
+     "vi": ""
+    },
+    {
+     "id": "e334-d07",
+     "who": "A",
+     "en": "What did you say?",
+     "vi": ""
+    },
+    {
+     "id": "e334-d08",
+     "who": "B",
+     "en": "That she had been wrong, and that it didn't matter. We're still discussing the first part.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What would the speaker tell their younger self?",
+     "options": [
+      "Stop trying to win every argument",
+      "Save more money",
+      "Travel more"
+     ],
+     "answer": "Stop trying to win every argument"
+    },
+    {
+     "q": "What happened with one friend?",
+     "options": [
+      "They never spoke again",
+      "They quarreled at a wedding",
+      "The speaker wrote after nine years"
+     ],
+     "answer": "The speaker wrote after nine years"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r334",
+   "text": "A nurse who works with very old people told me what her patients talk about at night, when they cannot sleep. I expected money, or mistakes at work. It is neither, she said, or very seldom. It is nearly always somebody. A brother they stopped speaking to over a piece of land. A friend they meant to visit when things were less busy. Things were never less busy. One man, ninety-two, asked her every night for a week whether it was too late to call his sister. At last she asked him for the number. He did not have it, and it took her three days to find a niece. The sister was alive. They did not discuss the quarrel at all. They talked for an hour about a dog that had died in 1961. The nurse said that he slept very well after that.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What do the patients mostly talk about at night?",
+     "options": [
+      "People they lost touch with",
+      "Money",
+      "Mistakes at work"
+     ],
+     "answer": "People they lost touch with"
+    },
+    {
+     "q": "What did the brother and sister talk about?",
+     "options": [
+      "A dog from long ago",
+      "Their health",
+      "The quarrel over land"
+     ],
+     "answer": "A dog from long ago"
+    },
+    {
+     "q": "How long did it take to find the niece?",
+     "options": [
+      "One week",
+      "Nine years",
+      "Three days"
+     ],
+     "answer": "Three days"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi phải vấp mới hiểu ra điều đó.",
+    "answers": [
+     "I learned that the hard way.",
+     "I have learned that the hard way.",
+     "I learned it the hard way."
+    ]
+   },
+   {
+    "vi": "Đừng coi mọi thứ là đương nhiên.",
+    "answers": [
+     "Do not take things for granted.",
+     "Do not take everything for granted.",
+     "Never take anything for granted."
+    ]
+   },
+   {
+    "audio_id": "e334-d01",
+    "answers": [
+     "What would you tell yourself at twenty?"
+    ]
+   },
+   {
+    "audio_id": "e334-d02",
+    "answers": [
+     "Stop trying to win every argument."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết thư cho chính bạn năm hai mươi tuổi.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nói điều mình muốn nhắn cho chính mình năm hai mươi tuổi",
+  "role": "một người trẻ xin lời khuyên"
+ },
+ "pron": {
+  "title": "Ngắt nghỉ khi đọc thành tiếng",
+  "explain": "Nghỉ một nhịp ở dấu phẩy, hai nhịp ở dấu chấm. Đừng đọc một mạch đến hụt hơi; người nghe cần khoảng lặng để theo kịp.",
+  "words": [
+   {
+    "id": "w56-01",
+    "en": "when I was young, we had no car",
+    "ipa": "wɛn aɪ wʌz jʌŋ wiː hæd noʊ kɑːr"
+   },
+   {
+    "id": "w56-02",
+    "en": "after lunch, we walked home",
+    "ipa": "ˈæftər lʌntʃ wiː wɔːkt hoʊm"
+   },
+   {
+    "id": "w56-03",
+    "en": "the man, who was very old, sat down",
+    "ipa": "ðə mæn huː wʌz ˈvɛri oʊld sæt daʊn"
+   }
+  ]
+ }
+}

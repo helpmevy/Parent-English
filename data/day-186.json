@@ -1,0 +1,591 @@
+{
+ "day": 186,
+ "month": 7,
+ "type": "review",
+ "level": "A2+",
+ "title": "Ôn tuần 1: Công việc của tôi",
+ "hero": "🧤",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: động tác.",
+ "vocab": [
+  {
+   "id": "e186-v01",
+   "en": "push",
+   "vi": "đẩy",
+   "emoji": "~act:push",
+   "ipa": "pʊʃ"
+  },
+  {
+   "id": "e186-v02",
+   "en": "pull",
+   "vi": "kéo",
+   "emoji": "~act:pull",
+   "ipa": "pʊl"
+  },
+  {
+   "id": "e186-v03",
+   "en": "catch",
+   "vi": "bắt lấy",
+   "emoji": "🧤",
+   "ipa": "kætʃ"
+  },
+  {
+   "id": "e186-v04",
+   "en": "lift",
+   "vi": "nhấc lên",
+   "emoji": "🏋️",
+   "ipa": "lɪft"
+  },
+  {
+   "id": "e186-v05",
+   "en": "hide",
+   "vi": "trốn, giấu đi",
+   "emoji": "🙈",
+   "ipa": "haɪd"
+  },
+  {
+   "id": "e186-v06",
+   "en": "stand up",
+   "vi": "đứng dậy",
+   "emoji": "🧍",
+   "ipa": "stænd ʌp"
+  },
+  {
+   "id": "e186-v07",
+   "en": "lie down",
+   "vi": "nằm xuống",
+   "emoji": "🛌",
+   "ipa": "laɪ daʊn"
+  },
+  {
+   "id": "e186-v08",
+   "en": "crawl",
+   "vi": "bò bằng tay và gối",
+   "emoji": "👶",
+   "ipa": "krɔːl"
+  },
+  {
+   "id": "e186-v09",
+   "en": "kneel",
+   "vi": "quỳ gối",
+   "emoji": "🧎",
+   "ipa": "niːl"
+  },
+  {
+   "id": "e186-v10",
+   "en": "spin",
+   "vi": "quay tròn",
+   "emoji": "🌀",
+   "ipa": "spɪn"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e184-p01",
+   "en": "I'm responsible for ordering supplies.",
+   "vi": "Tôi lo việc đặt vật tư.",
+   "reply_en": "How often do you do that?"
+  },
+  {
+   "id": "e183-p04",
+   "en": "I took it up after I retired.",
+   "vi": "Tôi theo nghề này sau khi nghỉ hưu.",
+   "reply_en": "Good timing!"
+  },
+  {
+   "id": "e181-p03",
+   "en": "I'm self-employed, so I choose my own hours.",
+   "vi": "Tôi tự làm chủ nên tự chọn giờ giấc.",
+   "reply_en": "That sounds nice."
+  },
+  {
+   "id": "e183-p02",
+   "en": "I've been teaching myself from videos.",
+   "vi": "Tôi tự học qua video.",
+   "reply_en": "That takes discipline."
+  },
+  {
+   "id": "e182-p04",
+   "en": "It's been raining since lunchtime.",
+   "vi": "Trời mưa từ trưa đến giờ.",
+   "reply_en": "The streets will flood."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Nói về công việc • have been + V-ing • How long have you been + V-ing • Nói về trách nhiệm • tend to và cách nói giảm",
+  "examples": [
+   "I work as a cook.",
+   "I've been waiting for ages.",
+   "How long have you been waiting?",
+   "My main task is to train people.",
+   "She tends to be late."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e186-v02",
+   "say": "pull",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "👶",
+    "🌀",
+    "~act:pull",
+    "🙈"
+   ],
+   "answer": "~act:pull",
+   "show": "pull: kéo"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e186-v08",
+   "say": "crawl",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🧎",
+    "~act:pull",
+    "👶",
+    "🏋️"
+   ],
+   "answer": "👶",
+   "show": "crawl: bò bằng tay và gối"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e186-v09",
+   "say": "kneel",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🏋️",
+    "🛌",
+    "🧎",
+    "👶"
+   ],
+   "answer": "🧎",
+   "show": "kneel: quỳ gối"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "quay tròn",
+   "options": [
+    "crawl",
+    "lift",
+    "spin"
+   ],
+   "answer": "spin"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "catch",
+     "bắt lấy"
+    ],
+    [
+     "lift",
+     "nhấc lên"
+    ],
+    [
+     "hide",
+     "trốn, giấu đi"
+    ],
+    [
+     "kneel",
+     "quỳ gối"
+    ],
+    [
+     "pull",
+     "kéo"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e181-v07",
+   "say": "staff",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đội ngũ nhân viên",
+    "suốt buổi sáng",
+    "vật tư"
+   ],
+   "answer": "đội ngũ nhân viên",
+   "show": "staff: đội ngũ nhân viên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e185-v02",
+   "say": "supportive",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "suốt buổi sáng",
+    "hay giúp đỡ",
+    "bảo đảm rằng"
+   ],
+   "answer": "hay giúp đỡ",
+   "show": "supportive: hay giúp đỡ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e184-v07",
+   "say": "supplies",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "supportive",
+    "supplies",
+    "apprentice"
+   ],
+   "answer": "supplies",
+   "show": "supplies: vật tư"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "supplies",
+     "vật tư"
+    ],
+    [
+     "apprentice",
+     "người học việc"
+    ],
+    [
+     "gossip",
+     "ngồi lê đôi mách"
+    ],
+    [
+     "self-employed",
+     "tự làm chủ"
+    ],
+    [
+     "deal with",
+     "đứng ra lo"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ngồi lê đôi mách",
+   "options": [
+    "feedback",
+    "all morning",
+    "gossip"
+   ],
+   "answer": "gossip"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "suốt buổi sáng",
+   "options": [
+    "staff",
+    "all morning",
+    "make sure"
+   ],
+   "answer": "all morning"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've been ___ this fence since eight.",
+   "options": [
+    "repairing",
+    "repair",
+    "repaired"
+   ],
+   "answer": "repairing",
+   "show": "I've been repairing this fence since eight."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "They blamed me ___ the mistake.",
+   "options": [
+    "of",
+    "at",
+    "for"
+   ],
+   "answer": "for",
+   "show": "They blamed me for the mistake."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Who do you report ___?",
+   "options": [
+    "for",
+    "at",
+    "to"
+   ],
+   "answer": "to",
+   "show": "Who do you report to?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How long have you been ___ here?",
+   "options": [
+    "work",
+    "worked",
+    "working"
+   ],
+   "answer": "working",
+   "show": "How long have you been working here?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She gave me some useful ___.",
+   "options": [
+    "feedbacks",
+    "feedback",
+    "a feedback"
+   ],
+   "answer": "feedback",
+   "show": "She gave me some useful feedback."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi theo nghề này sau khi nghỉ hưu.",
+   "words": [
+    "I",
+    "up",
+    "took",
+    "I",
+    "it",
+    "retired",
+    "after"
+   ],
+   "answer": "I took it up after I retired",
+   "show": "I took it up after I retired."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi lo việc đặt vật tư.",
+   "words": [
+    "I'm",
+    "responsible",
+    "supplies",
+    "for",
+    "ordering"
+   ],
+   "answer": "I'm responsible for ordering supplies",
+   "show": "I'm responsible for ordering supplies."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi tự làm chủ nên tự chọn giờ giấc.",
+   "words": [
+    "choose",
+    "hours",
+    "I",
+    "my",
+    "self-employed",
+    "I'm",
+    "own",
+    "so"
+   ],
+   "answer": "I'm self-employed so I choose my own hours",
+   "show": "I'm self-employed, so I choose my own hours."
+  },
+  {
+   "type": "type",
+   "audio_id": "e184-p01",
+   "say": "I'm responsible for ordering supplies.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'm responsible for ordering supplies."
+  }
+ ],
+ "review_from": [
+  181,
+  182,
+  183,
+  184,
+  185
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e182-d01",
+     "who": "A",
+     "en": "You look exhausted. What have you been doing?",
+     "vi": ""
+    },
+    {
+     "id": "e182-d02",
+     "who": "B",
+     "en": "I've been helping my brother move.",
+     "vi": ""
+    },
+    {
+     "id": "e182-d03",
+     "who": "A",
+     "en": "All day?",
+     "vi": ""
+    },
+    {
+     "id": "e182-d04",
+     "who": "B",
+     "en": "Since six this morning. We've been carrying boxes up four floors.",
+     "vi": ""
+    },
+    {
+     "id": "e182-d05",
+     "who": "A",
+     "en": "Four floors! Isn't there an elevator?",
+     "vi": ""
+    },
+    {
+     "id": "e182-d06",
+     "who": "B",
+     "en": "It's been broken since last week.",
+     "vi": ""
+    },
+    {
+     "id": "e182-d07",
+     "who": "A",
+     "en": "Have you had anything to eat?",
+     "vi": ""
+    },
+    {
+     "id": "e182-d08",
+     "who": "B",
+     "en": "Just a banana. I've been dreaming about noodles for an hour.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What has the speaker been doing?",
+     "options": [
+      "Painting a house",
+      "Helping a brother move",
+      "Running a race"
+     ],
+     "answer": "Helping a brother move"
+    },
+    {
+     "q": "Why did they use the stairs?",
+     "options": [
+      "For exercise",
+      "The stairs were quicker",
+      "The elevator was broken"
+     ],
+     "answer": "The elevator was broken"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r186",
+   "text": "The office printer kept breaking. After the fourth time in one week, our team leader, Ms. Vy, called a meeting. \"Who has been using it so much?\" she asked. Everybody looked at the floor. I was new, so I stayed quiet. Finally Mr. Dat, who has worked for the company for twenty years, raised his hand. He explained that he was printing recipes for his wife, about thirty pages a day. We waited for Ms. Vy to shout. Instead, she asked, \"Which recipe is the best?\" Now Mr. Dat buys his own paper, and every Friday he brings one of his wife's dishes for the whole team. The printer has been working well ever since.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did the printer keep breaking?",
+     "options": [
+      "The new worker broke it",
+      "It was very old",
+      "Mr. Dat was printing many recipes"
+     ],
+     "answer": "Mr. Dat was printing many recipes"
+    },
+    {
+     "q": "How did Ms. Vy react?",
+     "options": [
+      "She asked about the best recipe",
+      "She shouted at him",
+      "She sold the printer"
+     ],
+     "answer": "She asked about the best recipe"
+    },
+    {
+     "q": "What happens on Fridays now?",
+     "options": [
+      "Mr. Dat brings a dish for the team",
+      "Nobody prints anything",
+      "There is a meeting about the printer"
+     ],
+     "answer": "Mr. Dat brings a dish for the team"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Trời mưa từ sáng đến giờ.",
+    "answers": [
+     "It has been raining since this morning.",
+     "It has been raining since the morning."
+    ]
+   },
+   {
+    "vi": "Bạn đợi bao lâu rồi?",
+    "answers": [
+     "How long have you been waiting?"
+    ]
+   },
+   {
+    "vi": "Tôi làm thợ may được mười năm rồi.",
+    "answers": [
+     "I have been a tailor for ten years.",
+     "I have been working as a tailor for ten years."
+    ]
+   },
+   {
+    "vi": "Tôi làm việc cho một công ty du lịch.",
+    "answers": [
+     "I work for a travel company.",
+     "I work for a tourism company.",
+     "I work for a tour company."
+    ]
+   },
+   {
+    "audio_id": "e182-d07",
+    "answers": [
+     "Have you had anything to eat?"
+    ]
+   },
+   {
+    "audio_id": "e182-d06",
+    "answers": [
+     "It's been broken since last week."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Công việc của tôi, Làm suốt từ nãy: have been doing, Bạn làm việc đó bao lâu rồi?, Trách nhiệm trong công việc, Đồng nghiệp và sếp",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Động tác",
+ "pron": {
+  "title": "Trọng âm đổi theo từ",
+  "explain": "PHOtograph, phoTOgrapher. REcord là danh từ, reCORD là động từ. Sai trọng âm khiến người nghe khó hiểu hơn sai một âm.",
+  "words": [
+   {
+    "id": "w31-01",
+    "en": "photograph",
+    "ipa": "ˈfoʊtəˌɡræf"
+   },
+   {
+    "id": "w31-02",
+    "en": "photographer",
+    "ipa": "fəˈtɑːɡrəfər"
+   },
+   {
+    "id": "w31-03",
+    "en": "a record",
+    "ipa": "ə ˈrɛkərd"
+   },
+   {
+    "id": "w31-04",
+    "en": "to record",
+    "ipa": "tuː ˈrɛkərd"
+   },
+   {
+    "id": "w31-05",
+    "en": "a present",
+    "ipa": "ə ˈprɛzənt"
+   },
+   {
+    "id": "w31-06",
+    "en": "to present",
+    "ipa": "tuː ˈprɛzənt"
+   }
+  ]
+ }
+}

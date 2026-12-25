@@ -1,0 +1,489 @@
+{
+ "day": 269,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Chuyến đi để đời",
+ "hero": "🏔️",
+ "goal": "Kể trọn một chuyến đi: cảnh, người và cảm nghĩ.",
+ "vocab": [
+  {
+   "id": "e269-v01",
+   "en": "breathtaking",
+   "vi": "đẹp nghẹt thở",
+   "emoji": "🤩",
+   "ipa": "ˈbrɛθteɪkɪŋ"
+  },
+  {
+   "id": "e269-v02",
+   "en": "summit",
+   "vi": "đỉnh núi",
+   "emoji": "🏔️",
+   "ipa": "ˈsʌmɪt"
+  },
+  {
+   "id": "e269-v03",
+   "en": "trek",
+   "vi": "chuyến đi bộ đường dài",
+   "emoji": "🥾",
+   "ipa": "trɛk"
+  },
+  {
+   "id": "e269-v04",
+   "en": "hospitality",
+   "vi": "lòng hiếu khách",
+   "emoji": "🫖",
+   "ipa": "ˌhɑːspɪˈtælɪti"
+  },
+  {
+   "id": "e269-v05",
+   "en": "remote",
+   "vi": "hẻo lánh",
+   "emoji": "🏕️",
+   "ipa": "rɪˈmoʊt"
+  },
+  {
+   "id": "e269-v06",
+   "en": "exhausting",
+   "vi": "mệt rã rời",
+   "emoji": "🥵",
+   "ipa": "ɪɡˈzɔːstɪŋ"
+  },
+  {
+   "id": "e269-v07",
+   "en": "once-in-a-lifetime",
+   "vi": "cả đời mới có một lần",
+   "emoji": "💫",
+   "ipa": "wʌns ɪn ə ˈlaɪftaɪm"
+  },
+  {
+   "id": "e269-v08",
+   "en": "look back on",
+   "vi": "nhớ lại",
+   "emoji": "🔙",
+   "ipa": "lʊk bæk ɔːn"
+  },
+  {
+   "id": "e269-v09",
+   "en": "terraced fields",
+   "vi": "ruộng bậc thang",
+   "emoji": "🌾",
+   "ipa": "ˈtɛrɪst fiːldz"
+  },
+  {
+   "id": "e269-v10",
+   "en": "stilt house",
+   "vi": "nhà sàn",
+   "emoji": "🛖",
+   "ipa": "stɪlt haʊs"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e269-p01",
+   "en": "It was the most breathtaking view I'd ever seen.",
+   "vi": "Đó là cảnh đẹp nghẹt thở nhất tôi từng thấy.",
+   "reply_en": "Did you take photos?"
+  },
+  {
+   "id": "e269-p02",
+   "en": "What struck me most was the people.",
+   "vi": "Điều tôi ấn tượng nhất là con người ở đó.",
+   "reply_en": "In what way?"
+  },
+  {
+   "id": "e269-p03",
+   "en": "I'd go back in a heartbeat.",
+   "vi": "Có dịp là tôi quay lại ngay.",
+   "reply_en": "Take me with you."
+  },
+  {
+   "id": "e269-p04",
+   "en": "Looking back, it was worth every blister.",
+   "vi": "Nghĩ lại, chân phồng rộp cũng đáng.",
+   "reply_en": "How far did you walk?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "So sánh nhất với ever",
+  "explain_vi": "the most beautiful place I've ever seen. Hiện tại hoàn thành: tính đến nay. Quá khứ hoàn thành: tính đến lúc đó.",
+  "examples": [
+   "It's the longest walk I've ever done.",
+   "It was the coldest night I'd ever known."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e269-v06",
+   "say": "exhausting",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhớ lại",
+    "mệt rã rời",
+    "đẹp nghẹt thở"
+   ],
+   "answer": "mệt rã rời",
+   "show": "exhausting: mệt rã rời"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e269-v04",
+   "say": "hospitality",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đỉnh núi",
+    "đẹp nghẹt thở",
+    "lòng hiếu khách"
+   ],
+   "answer": "lòng hiếu khách",
+   "show": "hospitality: lòng hiếu khách"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e269-v09",
+   "say": "terraced fields",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "hospitality",
+    "once-in-a-lifetime",
+    "terraced fields"
+   ],
+   "answer": "terraced fields",
+   "show": "terraced fields: ruộng bậc thang"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e269-v08",
+   "say": "look back on",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "look back on",
+    "exhausting",
+    "breathtaking"
+   ],
+   "answer": "look back on",
+   "show": "look back on: nhớ lại"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "terraced fields",
+     "ruộng bậc thang"
+    ],
+    [
+     "stilt house",
+     "nhà sàn"
+    ],
+    [
+     "exhausting",
+     "mệt rã rời"
+    ],
+    [
+     "summit",
+     "đỉnh núi"
+    ],
+    [
+     "once-in-a-lifetime",
+     "cả đời mới có một lần"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đẹp nghẹt thở",
+   "options": [
+    "trek",
+    "breathtaking",
+    "look back on"
+   ],
+   "answer": "breathtaking"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cả đời mới có một lần",
+   "options": [
+    "once-in-a-lifetime",
+    "stilt house",
+    "trek"
+   ],
+   "answer": "once-in-a-lifetime"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That was the ___ night of my life.",
+   "options": [
+    "coldest",
+    "most cold",
+    "colder"
+   ],
+   "answer": "coldest",
+   "show": "That was the coldest night of my life."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I had never ___ so tired before.",
+   "options": [
+    "be",
+    "being",
+    "been"
+   ],
+   "answer": "been",
+   "show": "I had never been so tired before."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What struck me ___ was the silence.",
+   "options": [
+    "much",
+    "many",
+    "most"
+   ],
+   "answer": "most",
+   "show": "What struck me most was the silence."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's the best coffee I've ___ tasted.",
+   "options": [
+    "never",
+    "ever",
+    "always"
+   ],
+   "answer": "ever",
+   "show": "It's the best coffee I've ever tasted."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nghĩ lại, chân phồng rộp cũng đáng.",
+   "words": [
+    "worth",
+    "blister",
+    "looking",
+    "every",
+    "back",
+    "it",
+    "was"
+   ],
+   "answer": "looking back it was worth every blister",
+   "show": "Looking back, it was worth every blister."
+  },
+  {
+   "type": "arrange",
+   "vi": "Có dịp là tôi quay lại ngay.",
+   "words": [
+    "go",
+    "back",
+    "heartbeat",
+    "in",
+    "I'd",
+    "a"
+   ],
+   "answer": "I'd go back in a heartbeat",
+   "show": "I'd go back in a heartbeat."
+  },
+  {
+   "type": "type",
+   "audio_id": "e269-p02",
+   "say": "What struck me most was the people.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "What struck me most was the people."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e269-d01",
+     "who": "A",
+     "en": "What's the best trip you've ever taken?",
+     "vi": ""
+    },
+    {
+     "id": "e269-d02",
+     "who": "B",
+     "en": "Three days walking in the northern mountains.",
+     "vi": ""
+    },
+    {
+     "id": "e269-d03",
+     "who": "A",
+     "en": "Was it hard?",
+     "vi": ""
+    },
+    {
+     "id": "e269-d04",
+     "who": "B",
+     "en": "Exhausting. My legs complained for a week.",
+     "vi": ""
+    },
+    {
+     "id": "e269-d05",
+     "who": "A",
+     "en": "So what made it special?",
+     "vi": ""
+    },
+    {
+     "id": "e269-d06",
+     "who": "B",
+     "en": "One night a family took us into their stilt house and fed us.",
+     "vi": ""
+    },
+    {
+     "id": "e269-d07",
+     "who": "A",
+     "en": "Could you talk to them?",
+     "vi": ""
+    },
+    {
+     "id": "e269-d08",
+     "who": "B",
+     "en": "Hardly at all. We laughed a lot, mostly at how I held the cup.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Where did the speaker walk?",
+     "options": [
+      "In a big city",
+      "Along the coast",
+      "In the northern mountains"
+     ],
+     "answer": "In the northern mountains"
+    },
+    {
+     "q": "What made the trip special?",
+     "options": [
+      "A family's hospitality",
+      "The perfect weather",
+      "An expensive hotel"
+     ],
+     "answer": "A family's hospitality"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r269",
+   "text": "We set out to reach the top of the mountain by sunrise. We got up at two, climbed for four hours in the dark and arrived just in time to see the inside of a cloud. Our guide, who had done this some three hundred times, ate an egg. We were bitterly disappointed. Then, as we were packing up, the cloud opened for perhaps a minute. Below us lay the terraced fields, gold and enormous. Nobody reached for a camera. I think we all knew there was no time.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did they see when they first arrived?",
+     "options": [
+      "A village",
+      "A golden sunrise",
+      "Only cloud"
+     ],
+     "answer": "Only cloud"
+    },
+    {
+     "q": "Why did nobody take a photo?",
+     "options": [
+      "Cameras were not allowed",
+      "The guide said no",
+      "They knew there was no time"
+     ],
+     "answer": "They knew there was no time"
+    },
+    {
+     "q": "What did they see when the cloud opened?",
+     "options": [
+      "Golden terraced fields",
+      "Another mountain",
+      "The sea"
+     ],
+     "answer": "Golden terraced fields"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đó là chuyến đi tuyệt nhất đời tôi.",
+    "answers": [
+     "It was the best trip of my life.",
+     "That was the best trip of my life.",
+     "It was the best trip I have ever had."
+    ]
+   },
+   {
+    "vi": "Tôi muốn quay lại đó.",
+    "answers": [
+     "I want to go back there.",
+     "I would like to go back there.",
+     "I would love to go back there."
+    ]
+   },
+   {
+    "audio_id": "e269-d07",
+    "answers": [
+     "Could you talk to them?"
+    ]
+   },
+   {
+    "audio_id": "e269-d02",
+    "answers": [
+     "Three days walking in the northern mountains."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể chuyến đi đáng nhớ nhất đời bạn.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể chuyến đi đáng nhớ nhất cho người mới quen",
+  "role": "một người mê du lịch"
+ },
+ "pron": {
+  "title": "Âm cuối làm nguyên âm dài hay ngắn",
+  "explain": "Trước âm cuối rung như /b/, /d/, /g/, /v/, /z/, nguyên âm đọc dài hơn: bag dài, back ngắn. Người nghe phân biệt hai từ nhờ độ dài đó, và âm cuối vẫn phải đọc.",
+  "words": [
+   {
+    "id": "w45-01",
+    "en": "bag",
+    "ipa": "bæɡ"
+   },
+   {
+    "id": "w45-02",
+    "en": "back",
+    "ipa": "bæk"
+   },
+   {
+    "id": "w45-03",
+    "en": "bad",
+    "ipa": "bæd"
+   },
+   {
+    "id": "w45-04",
+    "en": "bat",
+    "ipa": "bæt"
+   },
+   {
+    "id": "w45-05",
+    "en": "eyes",
+    "ipa": "aɪz"
+   },
+   {
+    "id": "w45-06",
+    "en": "ice",
+    "ipa": "aɪs"
+   },
+   {
+    "id": "w45-07",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w45-08",
+    "en": "safe",
+    "ipa": "seɪf"
+   }
+  ]
+ }
+}

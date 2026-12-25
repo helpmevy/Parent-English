@@ -1,0 +1,578 @@
+{
+ "day": 336,
+ "month": 12,
+ "type": "review",
+ "level": "B1+",
+ "title": "Ôn tuần 1: Chuyện đời mình",
+ "hero": "🏆",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: từ trừu tượng.",
+ "vocab": [
+  {
+   "id": "e336-v01",
+   "en": "success",
+   "vi": "sự thành công",
+   "emoji": "🏆",
+   "ipa": "səkˈsɛs"
+  },
+  {
+   "id": "e336-v02",
+   "en": "failure",
+   "vi": "sự thất bại",
+   "emoji": "📉",
+   "ipa": "ˈfeɪlɪr"
+  },
+  {
+   "id": "e336-v03",
+   "en": "luck",
+   "vi": "sự may mắn",
+   "emoji": "🍀",
+   "ipa": "lʌk"
+  },
+  {
+   "id": "e336-v04",
+   "en": "hope",
+   "vi": "niềm hy vọng",
+   "emoji": "🌅",
+   "ipa": "hoʊp"
+  },
+  {
+   "id": "e336-v05",
+   "en": "trust",
+   "vi": "lòng tin",
+   "emoji": "🤝",
+   "ipa": "trʌst"
+  },
+  {
+   "id": "e336-v06",
+   "en": "power",
+   "vi": "sức mạnh, quyền lực",
+   "emoji": "⚡",
+   "ipa": "paʊər"
+  },
+  {
+   "id": "e336-v07",
+   "en": "wisdom",
+   "vi": "sự khôn ngoan",
+   "emoji": "🦉",
+   "ipa": "ˈwɪzdəm"
+  },
+  {
+   "id": "e336-v08",
+   "en": "silence",
+   "vi": "sự im lặng",
+   "emoji": "🤫",
+   "ipa": "ˈsaɪləns"
+  },
+  {
+   "id": "e336-v09",
+   "en": "beauty",
+   "vi": "vẻ đẹp",
+   "emoji": "🌹",
+   "ipa": "ˈbjuːti"
+  },
+  {
+   "id": "e336-v10",
+   "en": "energy",
+   "vi": "năng lượng",
+   "emoji": "🔋",
+   "ipa": "ˈɛnərdʒi"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e332-p04",
+   "en": "For me, it's more than a job.",
+   "vi": "Với tôi, nó không chỉ là việc làm.",
+   "reply_en": "I can tell."
+  },
+  {
+   "id": "e335-p01",
+   "en": "You'll never believe what happened to me.",
+   "vi": "Bạn không tin nổi chuyện vừa xảy ra với tôi đâu.",
+   "reply_en": "Try me."
+  },
+  {
+   "id": "e334-p04",
+   "en": "If I've learned anything, it's patience.",
+   "vi": "Nếu tôi học được điều gì thì đó là kiên nhẫn.",
+   "reply_en": "Teach me."
+  },
+  {
+   "id": "e334-p01",
+   "en": "I learned the hard way that health matters.",
+   "vi": "Vấp rồi tôi mới hiểu sức khỏe quan trọng.",
+   "reply_en": "What happened?"
+  },
+  {
+   "id": "e334-p02",
+   "en": "Don't take your parents for granted.",
+   "vi": "Đừng coi chuyện còn cha mẹ là đương nhiên.",
+   "reply_en": "I try not to."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Phối hợp thì khi kể đời mình • Kể chặng đường làm nghề • It was... who, it is... that • Lời khuyên đúc từ đời mình • Kể chuyện cười",
+  "examples": [
+   "I've lived here ever since.",
+   "I started out washing dishes.",
+   "It was he who paid my fees.",
+   "The older I get, the less I argue.",
+   "So there I was, standing there."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e336-v09",
+   "say": "beauty",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🌅",
+    "🌹",
+    "📉",
+    "🤫"
+   ],
+   "answer": "🌹",
+   "show": "beauty: vẻ đẹp"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e336-v02",
+   "say": "failure",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "📉",
+    "🤫",
+    "🔋",
+    "🤝"
+   ],
+   "answer": "📉",
+   "show": "failure: sự thất bại"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e336-v04",
+   "say": "hope",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "📉",
+    "🌹",
+    "⚡",
+    "🌅"
+   ],
+   "answer": "🌅",
+   "show": "hope: niềm hy vọng"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sự khôn ngoan",
+   "options": [
+    "failure",
+    "luck",
+    "wisdom"
+   ],
+   "answer": "wisdom"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "hope",
+     "niềm hy vọng"
+    ],
+    [
+     "wisdom",
+     "sự khôn ngoan"
+    ],
+    [
+     "failure",
+     "sự thất bại"
+    ],
+    [
+     "success",
+     "sự thành công"
+    ],
+    [
+     "luck",
+     "sự may mắn"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e331-v08",
+   "say": "proud moment",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "câu chốt gây cười",
+    "giây phút tự hào",
+    "biết quý cái đang có"
+   ],
+   "answer": "giây phút tự hào",
+   "show": "proud moment: giây phút tự hào"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e334-v03",
+   "say": "let go",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "buông bỏ",
+    "kế sinh nhai",
+    "một chương đời"
+   ],
+   "answer": "buông bỏ",
+   "show": "let go: buông bỏ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e331-v07",
+   "say": "struggle",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "let go",
+    "struggle",
+    "tease"
+   ],
+   "answer": "struggle",
+   "show": "struggle: sự vật lộn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "mix-up",
+     "vụ lộn xộn nhầm lẫn"
+    ],
+    [
+     "proud moment",
+     "giây phút tự hào"
+    ],
+    [
+     "count your blessings",
+     "biết quý cái đang có"
+    ],
+    [
+     "chapter",
+     "một chương đời"
+    ],
+    [
+     "be true to yourself",
+     "sống đúng với mình"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "một chương đời",
+   "options": [
+    "count your blessings",
+    "let go",
+    "chapter"
+   ],
+   "answer": "chapter"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "câu chốt gây cười",
+   "options": [
+    "vocation",
+    "punchline",
+    "count your blessings"
+   ],
+   "answer": "punchline"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He soon moved ___ to manager.",
+   "options": [
+    "at",
+    "in",
+    "up"
+   ],
+   "answer": "up",
+   "show": "He soon moved up to manager."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'll never forget what he said ___ me.",
+   "options": [
+    "for",
+    "at",
+    "to"
+   ],
+   "answer": "to",
+   "show": "I'll never forget what he said to me."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I was born ___ raised in Can Tho.",
+   "options": [
+    "and",
+    "also",
+    "with"
+   ],
+   "answer": "and",
+   "show": "I was born and raised in Can Tho."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I wish someone ___ me that earlier.",
+   "options": [
+    "tells",
+    "had told",
+    "has told"
+   ],
+   "answer": "had told",
+   "show": "I wish someone had told me that earlier."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Don't take good friends for ___.",
+   "options": [
+    "granting",
+    "granted",
+    "grant"
+   ],
+   "answer": "granted",
+   "show": "Don't take good friends for granted."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nếu tôi học được điều gì thì đó là kiên nhẫn.",
+   "words": [
+    "I've",
+    "If",
+    "learned",
+    "it's",
+    "anything",
+    "patience"
+   ],
+   "answer": "If I've learned anything it's patience",
+   "show": "If I've learned anything, it's patience."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đừng coi chuyện còn cha mẹ là đương nhiên.",
+   "words": [
+    "parents",
+    "granted",
+    "your",
+    "take",
+    "for",
+    "Don't"
+   ],
+   "answer": "Don't take your parents for granted",
+   "show": "Don't take your parents for granted."
+  },
+  {
+   "type": "arrange",
+   "vi": "Với tôi, nó không chỉ là việc làm.",
+   "words": [
+    "job",
+    "a",
+    "For",
+    "me",
+    "more",
+    "it's",
+    "than"
+   ],
+   "answer": "For me it's more than a job",
+   "show": "For me, it's more than a job."
+  },
+  {
+   "type": "type",
+   "audio_id": "e332-p04",
+   "say": "For me, it's more than a job.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "For me, it's more than a job."
+  }
+ ],
+ "review_from": [
+  331,
+  332,
+  333,
+  334,
+  335
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e334-d01",
+     "who": "A",
+     "en": "What would you tell yourself at twenty?",
+     "vi": ""
+    },
+    {
+     "id": "e334-d02",
+     "who": "B",
+     "en": "Stop trying to win every argument.",
+     "vi": ""
+    },
+    {
+     "id": "e334-d03",
+     "who": "A",
+     "en": "Did you win them?",
+     "vi": ""
+    },
+    {
+     "id": "e334-d04",
+     "who": "B",
+     "en": "Most of them. I lost two friends doing it.",
+     "vi": ""
+    },
+    {
+     "id": "e334-d05",
+     "who": "A",
+     "en": "Are you still in touch?",
+     "vi": ""
+    },
+    {
+     "id": "e334-d06",
+     "who": "B",
+     "en": "With one of them. I wrote to her after nine years.",
+     "vi": ""
+    },
+    {
+     "id": "e334-d07",
+     "who": "A",
+     "en": "What did you say?",
+     "vi": ""
+    },
+    {
+     "id": "e334-d08",
+     "who": "B",
+     "en": "That she had been wrong, and that it didn't matter. We're still discussing the first part.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What would the speaker tell their younger self?",
+     "options": [
+      "Stop trying to win every argument",
+      "Save more money",
+      "Travel more"
+     ],
+     "answer": "Stop trying to win every argument"
+    },
+    {
+     "q": "What happened with one friend?",
+     "options": [
+      "They never spoke again",
+      "They quarreled at a wedding",
+      "The speaker wrote after nine years"
+     ],
+     "answer": "The speaker wrote after nine years"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r336",
+   "text": "At the retirement party for Mr. Phan, who had driven the school bus for thirty-two years, the principal asked for stories. He expected praise. The first speaker, now a surgeon, said that Mr. Phan had once left him at the bus stop for being rude to a girl, and had driven away very slowly so that he could see her waving. The second said that Mr. Phan sang the same song every Monday, badly, and that she still could not hear it without checking that she had her homework. A man of forty stood up and found that he could not begin. He said that he had been hungry for most of one winter, and that there had somehow always been two bread rolls on the front seat, where only he was allowed to sit. Mr. Phan studied the floor. \"I'm a big eater,\" he said, when he could speak. \"I sometimes bought too many.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the surgeon remember?",
+     "options": [
+      "Learning a song",
+      "Being left at the bus stop for rudeness",
+      "Being given bread"
+     ],
+     "answer": "Being left at the bus stop for rudeness"
+    },
+    {
+     "q": "Why did the man of forty sit at the front?",
+     "options": [
+      "He was the best student",
+      "He felt sick on the bus",
+      "Bread was left there for him"
+     ],
+     "answer": "Bread was left there for him"
+    },
+    {
+     "q": "How did Mr. Phan react?",
+     "options": [
+      "He pretended it was nothing special",
+      "He made a long speech",
+      "He sang the song"
+     ],
+     "answer": "He pretended it was nothing special"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi sống ở đây được hai mươi năm rồi.",
+    "answers": [
+     "I have lived here for twenty years.",
+     "I have been living here for twenty years."
+    ]
+   },
+   {
+    "vi": "Tôi đã làm nghề này được mười năm.",
+    "answers": [
+     "I have been doing this job for ten years.",
+     "I have done this job for ten years.",
+     "I have been in this job for ten years."
+    ]
+   },
+   {
+    "vi": "Tôi phải vấp mới hiểu ra điều đó.",
+    "answers": [
+     "I learned that the hard way.",
+     "I have learned that the hard way.",
+     "I learned it the hard way."
+    ]
+   },
+   {
+    "vi": "Mọi người phá lên cười.",
+    "answers": [
+     "Everyone burst out laughing.",
+     "Everybody burst out laughing.",
+     "Everyone burst into laughter."
+    ]
+   },
+   {
+    "audio_id": "e334-d05",
+    "answers": [
+     "Are you still in touch?"
+    ]
+   },
+   {
+    "audio_id": "e334-d07",
+    "answers": [
+     "What did you say?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Kể về đời mình, Đời đi làm, Người ảnh hưởng đến đời tôi, Bài học đời, Kể chuyện cười",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Từ trừu tượng",
+ "pron": {
+  "title": "Ngắt nghỉ khi đọc thành tiếng",
+  "explain": "Nghỉ một nhịp ở dấu phẩy, hai nhịp ở dấu chấm. Đừng đọc một mạch đến hụt hơi; người nghe cần khoảng lặng để theo kịp.",
+  "words": [
+   {
+    "id": "w56-01",
+    "en": "when I was young, we had no car",
+    "ipa": "wɛn aɪ wʌz jʌŋ wiː hæd noʊ kɑːr"
+   },
+   {
+    "id": "w56-02",
+    "en": "after lunch, we walked home",
+    "ipa": "ˈæftər lʌntʃ wiː wɔːkt hoʊm"
+   },
+   {
+    "id": "w56-03",
+    "en": "the man, who was very old, sat down",
+    "ipa": "ðə mæn huː wʌz ˈvɛri oʊld sæt daʊn"
+   }
+  ]
+ }
+}

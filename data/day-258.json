@@ -1,0 +1,608 @@
+{
+ "day": 258,
+ "month": 9,
+ "type": "review",
+ "level": "B1",
+ "title": "Ôn tuần 3: Tiền trong nhà",
+ "hero": "🤗",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: cử chỉ.",
+ "vocab": [
+  {
+   "id": "e258-v01",
+   "en": "hug",
+   "vi": "ôm",
+   "emoji": "🤗",
+   "ipa": "hʌɡ"
+  },
+  {
+   "id": "e258-v02",
+   "en": "kiss",
+   "vi": "hôn",
+   "emoji": "😘",
+   "ipa": "kɪs"
+  },
+  {
+   "id": "e258-v03",
+   "en": "wave",
+   "vi": "vẫy tay",
+   "emoji": "👋",
+   "ipa": "weɪv"
+  },
+  {
+   "id": "e258-v04",
+   "en": "clap",
+   "vi": "vỗ tay",
+   "emoji": "👏",
+   "ipa": "klæp"
+  },
+  {
+   "id": "e258-v05",
+   "en": "point at",
+   "vi": "chỉ tay vào",
+   "emoji": "👉",
+   "ipa": "pɔɪnt æt"
+  },
+  {
+   "id": "e258-v06",
+   "en": "nod",
+   "vi": "gật đầu",
+   "emoji": "🙂",
+   "scene": [
+    "↕️"
+   ],
+   "ipa": "nɑːd"
+  },
+  {
+   "id": "e258-v07",
+   "en": "shake your head",
+   "vi": "lắc đầu",
+   "emoji": "🙂",
+   "scene": [
+    "↔️"
+   ],
+   "ipa": "ʃeɪk jʊr hɛd"
+  },
+  {
+   "id": "e258-v08",
+   "en": "sneeze",
+   "vi": "hắt hơi",
+   "emoji": "🤧",
+   "ipa": "sniːz"
+  },
+  {
+   "id": "e258-v09",
+   "en": "yawn",
+   "vi": "ngáp ngủ",
+   "emoji": "🥱",
+   "ipa": "jɔːn"
+  },
+  {
+   "id": "e258-v10",
+   "en": "cross your fingers",
+   "vi": "bắt chéo ngón tay cầu may",
+   "emoji": "🤞",
+   "ipa": "krɔːs jʊr ˈfɪŋɡərz"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e256-p03",
+   "en": "What's the total price with interest?",
+   "vi": "Tính cả lãi thì hết bao nhiêu?",
+   "reply_en": "Let me calculate it."
+  },
+  {
+   "id": "e253-p02",
+   "en": "I can't afford it this month.",
+   "vi": "Tháng này tôi không kham nổi.",
+   "reply_en": "Maybe next month."
+  },
+  {
+   "id": "e254-p04",
+   "en": "Why don't we cancel that subscription?",
+   "vi": "Hay mình hủy gói thuê bao đó đi?",
+   "reply_en": "I forgot we had it."
+  },
+  {
+   "id": "e256-p02",
+   "en": "How much is the down payment?",
+   "vi": "Phải trả trước bao nhiêu?",
+   "reply_en": "Thirty percent."
+  },
+  {
+   "id": "e257-p04",
+   "en": "Dental care isn't covered.",
+   "vi": "Chữa răng không được chi trả.",
+   "reply_en": "Why not?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "stop, try, remember + V-ing hay to • Đề nghị khi bàn chuyện tiền • Câu hỏi gián tiếp cho lịch sự • would rather • unless, as long as, provided that",
+  "examples": [
+   "I stopped buying coffee out.",
+   "Let's cook instead of ordering.",
+   "Could you tell me how much it is?",
+   "I'd rather walk.",
+   "We'll pay, provided you have a receipt."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e258-v09",
+   "say": "yawn",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "👏",
+    "😘",
+    "👋",
+    "🥱"
+   ],
+   "answer": "🥱",
+   "show": "yawn: ngáp ngủ"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e258-v02",
+   "say": "kiss",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🤞",
+    "😘",
+    "🙂 ↕️",
+    "👏"
+   ],
+   "answer": "😘",
+   "show": "kiss: hôn"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e258-v08",
+   "say": "sneeze",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🤗",
+    "👏",
+    "😘",
+    "🤧"
+   ],
+   "answer": "🤧",
+   "show": "sneeze: hắt hơi"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "gật đầu",
+   "options": [
+    "clap",
+    "nod",
+    "cross your fingers"
+   ],
+   "answer": "nod"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "clap",
+     "vỗ tay"
+    ],
+    [
+     "wave",
+     "vẫy tay"
+    ],
+    [
+     "point at",
+     "chỉ tay vào"
+    ],
+    [
+     "hug",
+     "ôm"
+    ],
+    [
+     "nod",
+     "gật đầu"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e255-v10",
+   "say": "included",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tổng số tiền",
+    "tiền cọc thuê nhà",
+    "đã gồm trong giá"
+   ],
+   "answer": "đã gồm trong giá",
+   "show": "included: đã gồm trong giá"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e256-v09",
+   "say": "loan",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hợp đồng thuê",
+    "khoản vay",
+    "dọn đến ở"
+   ],
+   "answer": "khoản vay",
+   "show": "loan: khoản vay"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e256-v04",
+   "say": "total price",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "total price",
+    "bookkeeping",
+    "move in"
+   ],
+   "answer": "total price",
+   "show": "total price: tổng số tiền"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "make ends meet",
+     "xoay đủ sống"
+    ],
+    [
+     "security deposit",
+     "tiền cọc thuê nhà"
+    ],
+    [
+     "included",
+     "đã gồm trong giá"
+    ],
+    [
+     "total price",
+     "tổng số tiền"
+    ],
+    [
+     "brand-new",
+     "mới tinh"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dọn đến ở",
+   "options": [
+    "total price",
+    "move in",
+    "illness"
+   ],
+   "answer": "move in"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "loại trừ ra",
+   "options": [
+    "exclude",
+    "make ends meet",
+    "loan"
+   ],
+   "answer": "exclude"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd rather ___ than borrow money.",
+   "options": [
+    "wait",
+    "to wait",
+    "waiting"
+   ],
+   "answer": "wait",
+   "show": "I'd rather wait than borrow money."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You're covered as long ___ you pay on time.",
+   "options": [
+    "like",
+    "as",
+    "than"
+   ],
+   "answer": "as",
+   "show": "You're covered as long as you pay on time."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Do you know ___ water is included?",
+   "options": [
+    "if",
+    "does",
+    "that is"
+   ],
+   "answer": "if",
+   "show": "Do you know if water is included?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You must give one month's ___ before leaving.",
+   "options": [
+    "notice",
+    "note",
+    "news"
+   ],
+   "answer": "notice",
+   "show": "You must give one month's notice before leaving."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We spend too much ___ food delivery.",
+   "options": [
+    "on",
+    "for",
+    "in"
+   ],
+   "answer": "on",
+   "show": "We spend too much on food delivery."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chữa răng không được chi trả.",
+   "words": [
+    "care",
+    "dental",
+    "covered",
+    "isn't"
+   ],
+   "answer": "dental care isn't covered",
+   "show": "Dental care isn't covered."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tháng này tôi không kham nổi.",
+   "words": [
+    "it",
+    "afford",
+    "can't",
+    "this",
+    "I",
+    "month"
+   ],
+   "answer": "I can't afford it this month",
+   "show": "I can't afford it this month.",
+   "also": [
+    "this month i can't afford it"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Phải trả trước bao nhiêu?",
+   "words": [
+    "down",
+    "is",
+    "the",
+    "how",
+    "payment",
+    "much"
+   ],
+   "answer": "how much is the down payment",
+   "show": "How much is the down payment?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e256-p02",
+   "say": "How much is the down payment?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "How much is the down payment?"
+  }
+ ],
+ "review_from": [
+  253,
+  254,
+  255,
+  256,
+  257
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e255-d01",
+     "who": "A",
+     "en": "Come in. This is the room. It's furnished, as you can see.",
+     "vi": ""
+    },
+    {
+     "id": "e255-d02",
+     "who": "B",
+     "en": "It's bright. Could you tell me how much the rent is?",
+     "vi": ""
+    },
+    {
+     "id": "e255-d03",
+     "who": "A",
+     "en": "Three million a month, not including electricity and water.",
+     "vi": ""
+    },
+    {
+     "id": "e255-d04",
+     "who": "B",
+     "en": "Is there a deposit?",
+     "vi": ""
+    },
+    {
+     "id": "e255-d05",
+     "who": "A",
+     "en": "One month. You get it back when you leave, if nothing's broken.",
+     "vi": ""
+    },
+    {
+     "id": "e255-d06",
+     "who": "B",
+     "en": "What's that stain on the ceiling?",
+     "vi": ""
+    },
+    {
+     "id": "e255-d07",
+     "who": "A",
+     "en": "That? It was a small leak. It's been fixed.",
+     "vi": ""
+    },
+    {
+     "id": "e255-d08",
+     "who": "B",
+     "en": "Then why is it dripping on my shoe?",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is not included in the rent?",
+     "options": [
+      "The furniture",
+      "The bed",
+      "Electricity and water"
+     ],
+     "answer": "Electricity and water"
+    },
+    {
+     "q": "What is wrong with the room?",
+     "options": [
+      "The bed is broken",
+      "The ceiling is leaking",
+      "There are no windows"
+     ],
+     "answer": "The ceiling is leaking"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r258",
+   "text": "When my grandmother died, we found a cloth bag under her mattress. Inside were two gold rings, some old paper money that was no longer worth anything, and a small school notebook. For thirty years she had written down every sum that she had lent. Most of the lines had been crossed out. Next to the others she had drawn a little circle. My uncle added them up with great excitement. The total was nearly the price of a house. Then my mother turned to the last page. \"The circles,\" it said, in large, careful letters, \"are people who cannot pay. Do not ask them.\" My uncle read it twice. He said that it was not legally binding. My mother put the notebook into the kitchen fire, and we had dinner.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was written in the notebook?",
+     "options": [
+      "Money the grandmother had lent",
+      "Family recipes",
+      "A list of birthdays"
+     ],
+     "answer": "Money the grandmother had lent"
+    },
+    {
+     "q": "What did the circles mean?",
+     "options": [
+      "People who had paid",
+      "Rich friends",
+      "People who couldn't pay"
+     ],
+     "answer": "People who couldn't pay"
+    },
+    {
+     "q": "What did the mother do with the notebook?",
+     "options": [
+      "Gave it to the uncle",
+      "Burned it",
+      "Took it to a lawyer"
+     ],
+     "answer": "Burned it"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tiền điện tháng này cao quá.",
+    "answers": [
+     "The electricity bill is very high this month.",
+     "The electricity bill is too high this month."
+    ]
+   },
+   {
+    "vi": "Tiền thuê đã gồm nước chưa?",
+    "answers": [
+     "Is water included in the rent?",
+     "Does the rent include water?",
+     "Is the water included in the rent?"
+    ]
+   },
+   {
+    "vi": "Tôi thà đợi còn hơn vay tiền.",
+    "answers": [
+     "I would rather wait than borrow money.",
+     "I would rather wait than borrow."
+    ]
+   },
+   {
+    "vi": "Tôi muốn dọn đến vào đầu tháng sau.",
+    "answers": [
+     "I would like to move in at the beginning of next month.",
+     "I would like to move in early next month.",
+     "I want to move in at the start of next month."
+    ]
+   },
+   {
+    "audio_id": "e255-d07",
+    "answers": [
+     "That? It was a small leak. It's been fixed."
+    ]
+   },
+   {
+    "audio_id": "e255-d08",
+    "answers": [
+     "Then why is it dripping on my shoe?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Tiết kiệm và chi tiêu, Ngân sách gia đình, Thuê nhà, Mua món lớn, trả góp, Bảo hiểm",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Cử chỉ",
+ "pron": {
+  "title": "Âm /f/ và /v/",
+  "explain": "Cả hai đều chạm răng trên vào môi dưới. /f/ chỉ có hơi, còn /v/ rung dây thanh. Đặt tay lên cổ để cảm nhận sự khác nhau.",
+  "words": [
+   {
+    "id": "w43-01",
+    "en": "fan",
+    "ipa": "fæn"
+   },
+   {
+    "id": "w43-02",
+    "en": "van",
+    "ipa": "væn"
+   },
+   {
+    "id": "w43-03",
+    "en": "fine",
+    "ipa": "faɪn"
+   },
+   {
+    "id": "w43-04",
+    "en": "vine",
+    "ipa": "vaɪn"
+   },
+   {
+    "id": "w43-05",
+    "en": "safe",
+    "ipa": "seɪf"
+   },
+   {
+    "id": "w43-06",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w43-07",
+    "en": "leaf",
+    "ipa": "liːf"
+   },
+   {
+    "id": "w43-08",
+    "en": "leave",
+    "ipa": "liːv"
+   }
+  ]
+ }
+}

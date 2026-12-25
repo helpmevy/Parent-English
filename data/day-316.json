@@ -1,0 +1,479 @@
+{
+ "day": 316,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Đến lượt mình hỏi",
+ "hero": "🙋",
+ "goal": "Hỏi về công việc, điều kiện và bước tiếp theo.",
+ "vocab": [
+  {
+   "id": "e316-v01",
+   "en": "typical day",
+   "vi": "một ngày làm việc điển hình",
+   "emoji": "🌤️",
+   "ipa": "ˈtɪpɪkəl deɪ"
+  },
+  {
+   "id": "e316-v02",
+   "en": "probation",
+   "vi": "thời gian thử việc",
+   "emoji": "⏳",
+   "ipa": "proʊˈbeɪʃən"
+  },
+  {
+   "id": "e316-v03",
+   "en": "overtime",
+   "vi": "làm ngoài giờ",
+   "emoji": "🌙",
+   "ipa": "ˈoʊvərˌtaɪm"
+  },
+  {
+   "id": "e316-v04",
+   "en": "benefits",
+   "vi": "chế độ phúc lợi",
+   "emoji": "🎁",
+   "ipa": "ˈbɛnɪˌfɪts"
+  },
+  {
+   "id": "e316-v05",
+   "en": "paid vacation",
+   "vi": "ngày nghỉ có lương",
+   "emoji": "🏖️",
+   "ipa": "peɪd veɪˈkeɪʃən"
+  },
+  {
+   "id": "e316-v06",
+   "en": "career path",
+   "vi": "lộ trình thăng tiến",
+   "emoji": "🪜",
+   "ipa": "kəˈrɪr pæθ"
+  },
+  {
+   "id": "e316-v07",
+   "en": "training provided",
+   "vi": "có đào tạo sẵn",
+   "emoji": "🧑‍🏫",
+   "ipa": "ˈtreɪnɪŋ prəˈvaɪdɪd"
+  },
+  {
+   "id": "e316-v08",
+   "en": "dress code",
+   "vi": "quy định về trang phục",
+   "emoji": "👔",
+   "ipa": "drɛs koʊd"
+  },
+  {
+   "id": "e316-v09",
+   "en": "staff turnover",
+   "vi": "tỷ lệ người nghỉ việc",
+   "emoji": "🚪",
+   "ipa": "stæf ˈtɜːrnoʊvər"
+  },
+  {
+   "id": "e316-v10",
+   "en": "hear back",
+   "vi": "nhận được hồi âm",
+   "emoji": "📬",
+   "ipa": "hɪr bæk"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e316-p01",
+   "en": "Could you describe a typical day?",
+   "vi": "Anh chị tả giúp một ngày làm việc bình thường được không?",
+   "reply_en": "It starts at seven."
+  },
+  {
+   "id": "e316-p02",
+   "en": "Is there a probation period?",
+   "vi": "Có thời gian thử việc không?",
+   "reply_en": "Two months."
+  },
+  {
+   "id": "e316-p03",
+   "en": "How is overtime paid?",
+   "vi": "Làm thêm giờ được tính lương thế nào?",
+   "reply_en": "At one and a half times."
+  },
+  {
+   "id": "e316-p04",
+   "en": "When can I expect to hear back?",
+   "vi": "Chừng nào tôi nhận được hồi âm?",
+   "reply_en": "By next Friday."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Hỏi lịch sự và đúng lúc",
+  "explain_vi": "Could you tell me...?, I was wondering whether..., Would it be possible to...? Hỏi về công việc trước, lương và phép sau.",
+  "examples": [
+   "I was wondering whether training is provided.",
+   "Would it be possible to see the kitchen?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e316-v04",
+   "say": "benefits",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhận được hồi âm",
+    "chế độ phúc lợi",
+    "làm ngoài giờ"
+   ],
+   "answer": "chế độ phúc lợi",
+   "show": "benefits: chế độ phúc lợi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e316-v10",
+   "say": "hear back",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "làm ngoài giờ",
+    "tỷ lệ người nghỉ việc",
+    "nhận được hồi âm"
+   ],
+   "answer": "nhận được hồi âm",
+   "show": "hear back: nhận được hồi âm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e316-v02",
+   "say": "probation",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "overtime",
+    "hear back",
+    "probation"
+   ],
+   "answer": "probation",
+   "show": "probation: thời gian thử việc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e316-v01",
+   "say": "typical day",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "typical day",
+    "staff turnover",
+    "training provided"
+   ],
+   "answer": "typical day",
+   "show": "typical day: một ngày làm việc điển hình"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "staff turnover",
+     "tỷ lệ người nghỉ việc"
+    ],
+    [
+     "career path",
+     "lộ trình thăng tiến"
+    ],
+    [
+     "training provided",
+     "có đào tạo sẵn"
+    ],
+    [
+     "hear back",
+     "nhận được hồi âm"
+    ],
+    [
+     "dress code",
+     "quy định về trang phục"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "có đào tạo sẵn",
+   "options": [
+    "paid vacation",
+    "training provided",
+    "dress code"
+   ],
+   "answer": "training provided"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tỷ lệ người nghỉ việc",
+   "options": [
+    "overtime",
+    "hear back",
+    "staff turnover"
+   ],
+   "answer": "staff turnover"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I was wondering ___ there is any training.",
+   "options": [
+    "whether",
+    "that",
+    "what"
+   ],
+   "answer": "whether",
+   "show": "I was wondering whether there is any training."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I look forward to hearing ___ you.",
+   "options": [
+    "from",
+    "of",
+    "to"
+   ],
+   "answer": "from",
+   "show": "I look forward to hearing from you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would it be possible ___ the workshop?",
+   "options": [
+    "to see",
+    "seeing",
+    "see"
+   ],
+   "answer": "to see",
+   "show": "Would it be possible to see the workshop?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could you tell me what the hours ___?",
+   "options": [
+    "are they",
+    "do",
+    "are"
+   ],
+   "answer": "are",
+   "show": "Could you tell me what the hours are?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Chừng nào tôi nhận được hồi âm?",
+   "words": [
+    "can",
+    "expect",
+    "When",
+    "hear",
+    "to",
+    "back",
+    "I"
+   ],
+   "answer": "When can I expect to hear back",
+   "show": "When can I expect to hear back?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Anh chị tả giúp một ngày làm việc bình thường được không?",
+   "words": [
+    "you",
+    "day",
+    "describe",
+    "Could",
+    "typical",
+    "a"
+   ],
+   "answer": "Could you describe a typical day",
+   "show": "Could you describe a typical day?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e316-p03",
+   "say": "How is overtime paid?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "How is overtime paid?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e316-d01",
+     "who": "A",
+     "en": "Do you have any questions for us?",
+     "vi": ""
+    },
+    {
+     "id": "e316-d02",
+     "who": "B",
+     "en": "Yes. What does a good first month look like?",
+     "vi": ""
+    },
+    {
+     "id": "e316-d03",
+     "who": "A",
+     "en": "Good question. You'd know the orders and most of the names.",
+     "vi": ""
+    },
+    {
+     "id": "e316-d04",
+     "who": "B",
+     "en": "Is there someone who'd show me the work?",
+     "vi": ""
+    },
+    {
+     "id": "e316-d05",
+     "who": "A",
+     "en": "Our senior cutter. She's been here twenty years.",
+     "vi": ""
+    },
+    {
+     "id": "e316-d06",
+     "who": "B",
+     "en": "And why is the position open?",
+     "vi": ""
+    },
+    {
+     "id": "e316-d07",
+     "who": "A",
+     "en": "The last person moved to Korea to be with her husband.",
+     "vi": ""
+    },
+    {
+     "id": "e316-d08",
+     "who": "B",
+     "en": "Thank you. When will you decide?",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is expected after the first month?",
+     "options": [
+      "Knowing the orders and most names",
+      "Leading the team",
+      "Designing uniforms"
+     ],
+     "answer": "Knowing the orders and most names"
+    },
+    {
+     "q": "Why is the job open?",
+     "options": [
+      "The last worker moved to Korea",
+      "The workshop is new",
+      "The last worker was dismissed"
+     ],
+     "answer": "The last worker moved to Korea"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r316",
+   "text": "At the end of an interview, when they ask whether you have any questions, do not say no. It sounds as if you do not mind where you spend your days. However, do not begin with vacation days. My cousin's first question at a bakery was how soon she could take a week off at Tet. The baker, for whom Tet is the busiest week of the year, was silent. Ask instead about the work itself. What is the hardest part? How will they know that you are doing well? Why did the last person leave? The answers will tell you a great deal. If nobody can say why the last three people left, you have learned something important. The question about money is perfectly reasonable, and you should ask it. Only let them see first that you are interested in what you would be doing for it.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was wrong with the cousin's question?",
+     "options": [
+      "It was rude about the last worker",
+      "It was about bread",
+      "It asked about time off first"
+     ],
+     "answer": "It asked about time off first"
+    },
+    {
+     "q": "What does the writer say about asking about money?",
+     "options": [
+      "It is fine, after showing interest in the work",
+      "Ask about it first",
+      "Never ask about it"
+     ],
+     "answer": "It is fine, after showing interest in the work"
+    },
+    {
+     "q": "What should you ask about first?",
+     "options": [
+      "The work itself",
+      "The salary",
+      "The days off"
+     ],
+     "answer": "The work itself"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Thời gian thử việc là bao lâu?",
+    "answers": [
+     "How long is the probation period?",
+     "How long is the probation?"
+    ]
+   },
+   {
+    "vi": "Chừng nào tôi nhận được kết quả?",
+    "answers": [
+     "When can I expect to hear from you?",
+     "When will I hear back?",
+     "When can I expect to hear back?",
+     "When will you let me know?"
+    ]
+   },
+   {
+    "audio_id": "e316-d05",
+    "answers": [
+     "Our senior cutter. She's been here twenty years."
+    ]
+   },
+   {
+    "audio_id": "e316-d01",
+    "answers": [
+     "Do you have any questions for us?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết năm câu bạn sẽ hỏi nhà tuyển dụng và vì sao hỏi.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phần cuối buổi phỏng vấn, đến lượt ứng viên đặt câu hỏi",
+  "role": "người tuyển dụng sẵn lòng giải đáp"
+ },
+ "pron": {
+  "title": "Nối âm với you",
+  "explain": "Khi nói nhanh, did you thành /ˈdɪdʒə/, would you thành /ˈwʊdʒə/. Nghe quen để không bị hụt; lúc nói thì nối nhẹ là đủ.",
+  "words": [
+   {
+    "id": "w53-01",
+    "en": "did you",
+    "ipa": "dɪd juː"
+   },
+   {
+    "id": "w53-02",
+    "en": "would you",
+    "ipa": "wʊd juː"
+   },
+   {
+    "id": "w53-03",
+    "en": "could you",
+    "ipa": "kʊd juː"
+   },
+   {
+    "id": "w53-04",
+    "en": "don't you",
+    "ipa": "doʊnt juː"
+   },
+   {
+    "id": "w53-05",
+    "en": "can't you",
+    "ipa": "kænt juː"
+   },
+   {
+    "id": "w53-06",
+    "en": "what did you do",
+    "ipa": "wʌt dɪd juː duː"
+   }
+  ]
+ }
+}

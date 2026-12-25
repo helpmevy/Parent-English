@@ -1,0 +1,465 @@
+{
+ "day": 194,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Hướng dẫn từng bước",
+ "hero": "🪜",
+ "goal": "Giải thích cách làm một việc theo đúng thứ tự.",
+ "vocab": [
+  {
+   "id": "e194-v01",
+   "en": "step",
+   "vi": "bước làm",
+   "emoji": "🪜",
+   "ipa": "stɛp"
+  },
+  {
+   "id": "e194-v02",
+   "en": "firstly",
+   "vi": "thứ nhất là",
+   "emoji": "1️⃣",
+   "ipa": "ˈfɜːrstli"
+  },
+  {
+   "id": "e194-v03",
+   "en": "press and hold",
+   "vi": "bấm giữ",
+   "emoji": "⏺️",
+   "ipa": "prɛs ænd hoʊld"
+  },
+  {
+   "id": "e194-v04",
+   "en": "select",
+   "vi": "chọn trên màn hình",
+   "emoji": "🖱️",
+   "ipa": "sɪˈlɛkt"
+  },
+  {
+   "id": "e194-v05",
+   "en": "enter",
+   "vi": "nhập vào",
+   "emoji": "⌨️",
+   "ipa": "ˈɛntər"
+  },
+  {
+   "id": "e194-v06",
+   "en": "amount",
+   "vi": "số tiền cần trả",
+   "emoji": "🔢",
+   "ipa": "əˈmaʊnt"
+  },
+  {
+   "id": "e194-v07",
+   "en": "insert",
+   "vi": "đút vào khe",
+   "emoji": "📥",
+   "ipa": "ɪnˈsɜːrt"
+  },
+  {
+   "id": "e194-v08",
+   "en": "remove",
+   "vi": "rút ra",
+   "emoji": "📤",
+   "ipa": "rɪˈmuːv"
+  },
+  {
+   "id": "e194-v09",
+   "en": "ticket machine",
+   "vi": "máy bán vé",
+   "emoji": "🏧",
+   "ipa": "ˈtɪkɪt məˈʃiːn"
+  },
+  {
+   "id": "e194-v10",
+   "en": "dollar bill",
+   "vi": "tờ đô la giấy",
+   "emoji": "💵",
+   "ipa": "ˈdɑːlər bɪl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e194-p01",
+   "en": "First, insert your card.",
+   "vi": "Đầu tiên, đút thẻ vào.",
+   "reply_en": "Which way up?"
+  },
+  {
+   "id": "e194-p02",
+   "en": "Then select the language.",
+   "vi": "Sau đó chọn ngôn ngữ.",
+   "reply_en": "English, please."
+  },
+  {
+   "id": "e194-p03",
+   "en": "Once you've entered the amount, press OK.",
+   "vi": "Nhập số tiền xong thì bấm OK.",
+   "reply_en": "Like this?"
+  },
+  {
+   "id": "e194-p04",
+   "en": "Don't forget to take your receipt.",
+   "vi": "Đừng quên lấy biên lai.",
+   "reply_en": "Thanks for reminding me."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Thứ tự các bước",
+  "explain_vi": "First..., Then..., After that..., Once you've..., Finally... once + hiện tại hoàn thành: ngay sau khi xong bước trước.",
+  "examples": [
+   "Once you've washed it, cut it.",
+   "Finally, turn it off."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e194-v06",
+   "say": "amount",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhập vào",
+    "bấm giữ",
+    "số tiền cần trả"
+   ],
+   "answer": "số tiền cần trả",
+   "show": "amount: số tiền cần trả"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e194-v09",
+   "say": "ticket machine",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhập vào",
+    "chọn trên màn hình",
+    "máy bán vé"
+   ],
+   "answer": "máy bán vé",
+   "show": "ticket machine: máy bán vé"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e194-v02",
+   "say": "firstly",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "step",
+    "firstly",
+    "select"
+   ],
+   "answer": "firstly",
+   "show": "firstly: thứ nhất là"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e194-v01",
+   "say": "step",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "step",
+    "enter",
+    "firstly"
+   ],
+   "answer": "step",
+   "show": "step: bước làm"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "amount",
+     "số tiền cần trả"
+    ],
+    [
+     "dollar bill",
+     "tờ đô la giấy"
+    ],
+    [
+     "press and hold",
+     "bấm giữ"
+    ],
+    [
+     "firstly",
+     "thứ nhất là"
+    ],
+    [
+     "step",
+     "bước làm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "rút ra",
+   "options": [
+    "remove",
+    "insert",
+    "enter"
+   ],
+   "answer": "remove"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đút vào khe",
+   "options": [
+    "insert",
+    "press and hold",
+    "remove"
+   ],
+   "answer": "insert"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Firstly, ___ the water.",
+   "options": [
+    "boils",
+    "boiling",
+    "boil"
+   ],
+   "answer": "boil",
+   "show": "Firstly, boil the water."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Press and ___ the button for three seconds.",
+   "options": [
+    "hold",
+    "holding",
+    "held"
+   ],
+   "answer": "hold",
+   "show": "Press and hold the button for three seconds."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please ___ your card after the sound.",
+   "options": [
+    "removing",
+    "removes",
+    "remove"
+   ],
+   "answer": "remove",
+   "show": "Please remove your card after the sound."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Once you've ___ your PIN, press the green button.",
+   "options": [
+    "enter",
+    "entering",
+    "entered"
+   ],
+   "answer": "entered",
+   "show": "Once you've entered your PIN, press the green button."
+  },
+  {
+   "type": "arrange",
+   "vi": "Sau đó chọn ngôn ngữ.",
+   "words": [
+    "select",
+    "language",
+    "Then",
+    "the"
+   ],
+   "answer": "Then select the language",
+   "show": "Then select the language."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nhập số tiền xong thì bấm OK.",
+   "words": [
+    "entered",
+    "once",
+    "press",
+    "OK",
+    "you've",
+    "amount",
+    "the"
+   ],
+   "answer": "once you've entered the amount press OK",
+   "show": "Once you've entered the amount, press OK."
+  },
+  {
+   "type": "type",
+   "audio_id": "e194-p03",
+   "say": "Once you've entered the amount, press OK.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Once you've entered the amount, press OK."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e194-d01",
+     "who": "A",
+     "en": "This ticket machine hates me.",
+     "vi": ""
+    },
+    {
+     "id": "e194-d02",
+     "who": "B",
+     "en": "Let me help. First, touch the screen to wake it up.",
+     "vi": ""
+    },
+    {
+     "id": "e194-d03",
+     "who": "A",
+     "en": "Done. Now it's asking where I'm going.",
+     "vi": ""
+    },
+    {
+     "id": "e194-d04",
+     "who": "B",
+     "en": "Select your station, then the number of tickets.",
+     "vi": ""
+    },
+    {
+     "id": "e194-d05",
+     "who": "A",
+     "en": "Two. Now it wants money.",
+     "vi": ""
+    },
+    {
+     "id": "e194-d06",
+     "who": "B",
+     "en": "Once you've put the bills in, wait for your change.",
+     "vi": ""
+    },
+    {
+     "id": "e194-d07",
+     "who": "A",
+     "en": "It's given my twenty back!",
+     "vi": ""
+    },
+    {
+     "id": "e194-d08",
+     "who": "B",
+     "en": "Turn it over and try again. Flat bills work better.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What are they using?",
+     "options": [
+      "A ticket machine",
+      "A washing machine",
+      "A computer"
+     ],
+     "answer": "A ticket machine"
+    },
+    {
+     "q": "What does the helper say works better?",
+     "options": [
+      "A second card",
+      "Old coins",
+      "Flat bills"
+     ],
+     "answer": "Flat bills"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r194",
+   "text": "How to make my grandmother's salad. First, peel one green papaya and cut it into very thin pieces. Then add some salt and squeeze it gently. After that, rinse it and let it dry. Once the papaya is dry, add carrot, herbs and peanuts. Finally, pour on the sauce just before you serve it. If you add the sauce too early, she will know. My grandmother says a good salad should be a little sour, a little sweet, a little salty, and noisy when you eat it. The first time I made it for my friends, they finished the whole bowl in five minutes. The first time I made it for her, she took one bite, closed her eyes, and asked me to cut the papaya thinner next time.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What do you do after adding the salt?",
+     "options": [
+      "Add the sauce",
+      "Squeeze the papaya",
+      "Cook it"
+     ],
+     "answer": "Squeeze the papaya"
+    },
+    {
+     "q": "When should you add the sauce?",
+     "options": [
+      "The night before",
+      "At the very beginning",
+      "Just before serving"
+     ],
+     "answer": "Just before serving"
+    },
+    {
+     "q": "What did the grandmother want the writer to change?",
+     "options": [
+      "Cut the papaya thinner",
+      "Add more salt",
+      "Use a bigger bowl"
+     ],
+     "answer": "Cut the papaya thinner"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đầu tiên, bạn đút thẻ vào.",
+    "answers": [
+     "First, insert your card.",
+     "First, you insert your card."
+    ]
+   },
+   {
+    "vi": "Đừng quên lấy biên lai.",
+    "answers": [
+     "Do not forget to take your receipt.",
+     "Remember to take your receipt."
+    ]
+   },
+   {
+    "audio_id": "e194-d03",
+    "answers": [
+     "Done. Now it's asking where I'm going."
+    ]
+   },
+   {
+    "audio_id": "e194-d04",
+    "answers": [
+     "Select your station, then the number of tickets."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Chọn một cái máy trong nhà. Viết cách dùng theo từng bước.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chỉ người bạn vụng về cách dùng một cái máy",
+  "role": "một người bạn đang loay hoay trước máy bán vé"
+ },
+ "pron": {
+  "title": "Âm yếu của of, to, for, and",
+  "explain": "of /əv/, to /tə/, for /fər/, and /ən/ đọc rất nhẹ và dính vào từ bên cạnh. Nghe quen thì mới theo kịp người bản ngữ.",
+  "words": [
+   {
+    "id": "w33-01",
+    "en": "a cup of tea",
+    "ipa": "ə kʌp ʌv tiː"
+   },
+   {
+    "id": "w33-02",
+    "en": "go to bed",
+    "ipa": "ɡoʊ tuː bɛd"
+   },
+   {
+    "id": "w33-03",
+    "en": "for a while",
+    "ipa": "fɔːr ə waɪl"
+   },
+   {
+    "id": "w33-04",
+    "en": "bread and butter",
+    "ipa": "brɛd ænd ˈbʌtər"
+   }
+  ]
+ }
+}

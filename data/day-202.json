@@ -1,0 +1,476 @@
+{
+ "day": 202,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Cụm động từ chuyện chăm sóc",
+ "hero": "🤱",
+ "goal": "Nói chuyện nuôi con, chăm cha mẹ và đau ốm.",
+ "vocab": [
+  {
+   "id": "e202-v01",
+   "en": "take after",
+   "vi": "giống nết ai",
+   "emoji": "🧬",
+   "ipa": "teɪk ˈæftər"
+  },
+  {
+   "id": "e202-v02",
+   "en": "look up to",
+   "vi": "ngưỡng mộ noi theo",
+   "emoji": "🌟",
+   "ipa": "lʊk ʌp tuː"
+  },
+  {
+   "id": "e202-v03",
+   "en": "yell at",
+   "vi": "quát mắng",
+   "emoji": "😠",
+   "ipa": "jɛl æt"
+  },
+  {
+   "id": "e202-v04",
+   "en": "calm down",
+   "vi": "hạ hỏa",
+   "emoji": "😌",
+   "ipa": "kɑːm daʊn"
+  },
+  {
+   "id": "e202-v05",
+   "en": "come down with",
+   "vi": "đổ bệnh",
+   "emoji": "🤧",
+   "ipa": "kʌm daʊn wɪð"
+  },
+  {
+   "id": "e202-v06",
+   "en": "get over",
+   "vi": "qua khỏi",
+   "emoji": "🩹",
+   "ipa": "ɡɛt ˈoʊvər"
+  },
+  {
+   "id": "e202-v07",
+   "en": "pick up after",
+   "vi": "đi dọn theo sau",
+   "emoji": "🧹",
+   "ipa": "pɪk ʌp ˈæftər"
+  },
+  {
+   "id": "e202-v08",
+   "en": "stay up with",
+   "vi": "thức cùng",
+   "emoji": "🌙",
+   "ipa": "steɪ ʌp wɪð"
+  },
+  {
+   "id": "e202-v09",
+   "en": "put up with",
+   "vi": "cắn răng chịu",
+   "emoji": "😤",
+   "ipa": "pʊt ʌp wɪð"
+  },
+  {
+   "id": "e202-v10",
+   "en": "cheer on",
+   "vi": "cổ vũ cho",
+   "emoji": "📣",
+   "ipa": "tʃɪr ɔːn"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e202-p01",
+   "en": "My son takes after his grandfather.",
+   "vi": "Con trai tôi giống nết ông nội.",
+   "reply_en": "Stubborn too?"
+  },
+  {
+   "id": "e202-p02",
+   "en": "She's come down with the flu.",
+   "vi": "Cô ấy bị cúm rồi.",
+   "reply_en": "I hope she gets over it soon."
+  },
+  {
+   "id": "e202-p03",
+   "en": "I'm tired of picking up after everyone.",
+   "vi": "Tôi ngán cảnh cứ đi dọn theo mọi người.",
+   "reply_en": "Tell them!"
+  },
+  {
+   "id": "e202-p04",
+   "en": "Calm down. It's only a broken cup.",
+   "vi": "Bình tĩnh nào, chỉ vỡ cái cốc thôi.",
+   "reply_en": "It was my favorite!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "take after, look after, look up to",
+  "explain_vi": "take after: giống người thân. look after: chăm sóc. look up to: ngưỡng mộ. Ba cụm dễ nhầm, hãy nhớ kèm ví dụ.",
+  "examples": [
+   "She looks after her father.",
+   "He looks up to his teacher."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e202-v05",
+   "say": "come down with",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đổ bệnh",
+    "quát mắng",
+    "giống nết ai"
+   ],
+   "answer": "đổ bệnh",
+   "show": "come down with: đổ bệnh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e202-v08",
+   "say": "stay up with",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thức cùng",
+    "cắn răng chịu",
+    "quát mắng"
+   ],
+   "answer": "thức cùng",
+   "show": "stay up with: thức cùng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e202-v07",
+   "say": "pick up after",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "pick up after",
+    "take after",
+    "look up to"
+   ],
+   "answer": "pick up after",
+   "show": "pick up after: đi dọn theo sau"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e202-v06",
+   "say": "get over",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "take after",
+    "yell at",
+    "get over"
+   ],
+   "answer": "get over",
+   "show": "get over: qua khỏi"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "cheer on",
+     "cổ vũ cho"
+    ],
+    [
+     "calm down",
+     "hạ hỏa"
+    ],
+    [
+     "take after",
+     "giống nết ai"
+    ],
+    [
+     "come down with",
+     "đổ bệnh"
+    ],
+    [
+     "stay up with",
+     "thức cùng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ngưỡng mộ noi theo",
+   "options": [
+    "look up to",
+    "calm down",
+    "cheer on"
+   ],
+   "answer": "look up to"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giống nết ai",
+   "options": [
+    "calm down",
+    "take after",
+    "stay up with"
+   ],
+   "answer": "take after"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It took him a month to get ___ it.",
+   "options": [
+    "over",
+    "up",
+    "on"
+   ],
+   "answer": "over",
+   "show": "It took him a month to get over it."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He ___ after his mother. They have the same laugh.",
+   "options": [
+    "picks",
+    "looks",
+    "takes"
+   ],
+   "answer": "takes",
+   "show": "He takes after his mother. They have the same laugh."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I can't put up ___ that noise.",
+   "options": [
+    "to",
+    "on",
+    "with"
+   ],
+   "answer": "with",
+   "show": "I can't put up with that noise."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've come down ___ a cold.",
+   "options": [
+    "of",
+    "with",
+    "to"
+   ],
+   "answer": "with",
+   "show": "I've come down with a cold."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi ngán cảnh cứ đi dọn theo mọi người.",
+   "words": [
+    "of",
+    "picking",
+    "after",
+    "everyone",
+    "I'm",
+    "tired",
+    "up"
+   ],
+   "answer": "I'm tired of picking up after everyone",
+   "show": "I'm tired of picking up after everyone."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy bị cúm rồi.",
+   "words": [
+    "flu",
+    "with",
+    "she's",
+    "the",
+    "come",
+    "down"
+   ],
+   "answer": "she's come down with the flu",
+   "show": "She's come down with the flu."
+  },
+  {
+   "type": "type",
+   "audio_id": "e202-p03",
+   "say": "I'm tired of picking up after everyone.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'm tired of picking up after everyone."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e202-d01",
+     "who": "A",
+     "en": "You look tired. Is everything all right at home?",
+     "vi": ""
+    },
+    {
+     "id": "e202-d02",
+     "who": "B",
+     "en": "My youngest has come down with something, and I stayed up with her.",
+     "vi": ""
+    },
+    {
+     "id": "e202-d03",
+     "who": "A",
+     "en": "Poor thing. Is your mother still living with you?",
+     "vi": ""
+    },
+    {
+     "id": "e202-d04",
+     "who": "B",
+     "en": "Yes, and she needs looking after too.",
+     "vi": ""
+    },
+    {
+     "id": "e202-d05",
+     "who": "A",
+     "en": "That's a lot. Does your husband help?",
+     "vi": ""
+    },
+    {
+     "id": "e202-d06",
+     "who": "B",
+     "en": "He does, although he yells at the children too easily.",
+     "vi": ""
+    },
+    {
+     "id": "e202-d07",
+     "who": "A",
+     "en": "Do they listen to him?",
+     "vi": ""
+    },
+    {
+     "id": "e202-d08",
+     "who": "B",
+     "en": "Not much. They take after me. They argue.",
+     "vi": ""
+    }
+   ],
+   "cast": "MF",
+   "questions": [
+    {
+     "q": "Why is the second speaker tired?",
+     "options": [
+      "They went to a party",
+      "They stayed up with a sick child",
+      "They worked overtime"
+     ],
+     "answer": "They stayed up with a sick child"
+    },
+    {
+     "q": "Who do the children take after?",
+     "options": [
+      "The tired parent who is speaking",
+      "Their grandmother",
+      "Their father"
+     ],
+     "answer": "The tired parent who is speaking"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r202",
+   "text": "People say I take after my father. He was quiet, careful and very stubborn. When I was small, I looked up to him so much that I copied the way he held his cup. He never yelled at us. He just looked at us over his glasses. Last week my daughter broke a plate, and I heard myself say nothing at all. I was looking at her over my glasses. After a while she brought me the pieces in a paper bag. \"Are you angry?\" she asked. \"No,\" I said. \"Are you hurt?\" She shook her head. We found some glue, sat down at the kitchen table, and spent the whole evening on it. The plate is back on the shelf now. It looks terrible. But I look at it more often than at any of the good ones.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How did the father show he was unhappy?",
+     "options": [
+      "He shouted",
+      "He left the room",
+      "He looked over his glasses"
+     ],
+     "answer": "He looked over his glasses"
+    },
+    {
+     "q": "What did the writer do when the plate broke?",
+     "options": [
+      "Shouted loudly",
+      "The same as the father used to do",
+      "Laughed"
+     ],
+     "answer": "The same as the father used to do"
+    },
+    {
+     "q": "What did they do with the broken plate?",
+     "options": [
+      "Hid it from the family",
+      "Glued it together",
+      "Threw it away"
+     ],
+     "answer": "Glued it together"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Con gái tôi giống tính mẹ.",
+    "answers": [
+     "My daughter takes after her mother."
+    ]
+   },
+   {
+    "vi": "Bình tĩnh lại đi.",
+    "answers": [
+     "Calm down.",
+     "Please calm down."
+    ]
+   },
+   {
+    "audio_id": "e202-d03",
+    "answers": [
+     "Poor thing. Is your mother still living with you?"
+    ]
+   },
+   {
+    "audio_id": "e202-d01",
+    "answers": [
+     "You look tired. Is everything all right at home?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể về một người đã chăm sóc bạn hoặc người bạn đang chăm sóc.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tâm sự cảnh vừa chăm con vừa chăm cha mẹ",
+  "role": "một người bạn cùng cảnh"
+ },
+ "pron": {
+  "title": "Nối phụ âm cuối với nguyên âm",
+  "explain": "Từ trước hết bằng phụ âm, từ sau bắt đầu bằng nguyên âm thì đọc dính liền: turn it off nghe như tur-ni-toff, pick it up nghe như pi-ki-tup. Đọc rời từng từ nghe rất cứng.",
+  "words": [
+   {
+    "id": "w34-01",
+    "en": "turn it off",
+    "ipa": "tɜːrn ɪt ɔːf"
+   },
+   {
+    "id": "w34-02",
+    "en": "pick it up",
+    "ipa": "pɪk ɪt ʌp"
+   },
+   {
+    "id": "w34-03",
+    "en": "put it on",
+    "ipa": "pʊt ɪt ɔːn"
+   },
+   {
+    "id": "w34-04",
+    "en": "look it up",
+    "ipa": "lʊk ɪt ʌp"
+   },
+   {
+    "id": "w34-05",
+    "en": "think about it",
+    "ipa": "θɪŋk əˈbaʊt ɪt"
+   },
+   {
+    "id": "w34-06",
+    "en": "run out of it",
+    "ipa": "rʌn aʊt ʌv ɪt"
+   }
+  ]
+ }
+}

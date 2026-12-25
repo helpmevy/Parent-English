@@ -1,0 +1,494 @@
+{
+ "day": 357,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Ôn: đi lại đường xa",
+ "hero": "✈️",
+ "goal": "Qua sân bay, nhập cảnh và xử lý chuyến bay trễ.",
+ "vocab": [
+  {
+   "id": "e357-v01",
+   "en": "stopover",
+   "vi": "chặng dừng giữa đường",
+   "emoji": "🛬",
+   "ipa": "ˈstɑːpoʊvər"
+  },
+  {
+   "id": "e357-v02",
+   "en": "gate change",
+   "vi": "đổi cửa ra máy bay",
+   "emoji": "🚪",
+   "ipa": "ɡeɪt tʃeɪndʒ"
+  },
+  {
+   "id": "e357-v03",
+   "en": "carry-on bag",
+   "vi": "túi xách lên khoang",
+   "emoji": "🎒",
+   "ipa": "ˈkæri ɔːn bæɡ"
+  },
+  {
+   "id": "e357-v04",
+   "en": "duty-free shop",
+   "vi": "cửa hàng miễn thuế",
+   "emoji": "🛍️",
+   "ipa": "ˈduːti friː ʃɑːp"
+  },
+  {
+   "id": "e357-v05",
+   "en": "overhead bin",
+   "vi": "ngăn hành lý trên đầu",
+   "emoji": "🗄️",
+   "ipa": "ˌoʊvərˈhɛd bɪn"
+  },
+  {
+   "id": "e357-v06",
+   "en": "departure lounge",
+   "vi": "phòng chờ bay",
+   "emoji": "💺",
+   "ipa": "dɪˈpɑːrtʃər laʊndʒ"
+  },
+  {
+   "id": "e357-v07",
+   "en": "turbulence",
+   "vi": "rung lắc khi bay",
+   "emoji": "🌪️",
+   "ipa": "ˈtɜːrbjʊləns"
+  },
+  {
+   "id": "e357-v08",
+   "en": "aisle seat",
+   "vi": "ghế sát lối đi",
+   "emoji": "🚶",
+   "ipa": "aɪl siːt"
+  },
+  {
+   "id": "e357-v09",
+   "en": "travel agent",
+   "vi": "người bán vé du lịch",
+   "emoji": "🧳",
+   "ipa": "ˈtrævəl ˈeɪdʒənt"
+  },
+  {
+   "id": "e357-v10",
+   "en": "liquids",
+   "vi": "chất lỏng mang theo",
+   "emoji": "🧴",
+   "ipa": "ˈlɪkwɪdz"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e357-p01",
+   "en": "Do I need to check this bag?",
+   "vi": "Túi này có phải ký gửi không?",
+   "reply_en": "No, you can carry it on."
+  },
+  {
+   "id": "e357-p02",
+   "en": "Could I have an aisle seat?",
+   "vi": "Cho tôi ghế cạnh lối đi được không?",
+   "reply_en": "Let me check."
+  },
+  {
+   "id": "e357-p03",
+   "en": "My connecting flight leaves in an hour.",
+   "vi": "Chuyến nối của tôi bay sau một tiếng nữa.",
+   "reply_en": "You'd better hurry."
+  },
+  {
+   "id": "e357-p04",
+   "en": "I have a two-day stopover in Tokyo.",
+   "vi": "Tôi dừng lại Tokyo hai ngày.",
+   "reply_en": "Lucky you!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn: câu hỏi ở sân bay",
+  "explain_vi": "Which gate is it? What time does boarding start? Is the flight on time? Could you tell me where...?",
+  "examples": [
+   "Has boarding started?",
+   "Do I need to collect my bags?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e357-v10",
+   "say": "liquids",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "túi xách lên khoang",
+    "cửa hàng miễn thuế",
+    "chất lỏng mang theo"
+   ],
+   "answer": "chất lỏng mang theo",
+   "show": "liquids: chất lỏng mang theo"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e357-v07",
+   "say": "turbulence",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ghế sát lối đi",
+    "cửa hàng miễn thuế",
+    "rung lắc khi bay"
+   ],
+   "answer": "rung lắc khi bay",
+   "show": "turbulence: rung lắc khi bay"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e357-v09",
+   "say": "travel agent",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "departure lounge",
+    "travel agent",
+    "turbulence"
+   ],
+   "answer": "travel agent",
+   "show": "travel agent: người bán vé du lịch"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e357-v02",
+   "say": "gate change",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "duty-free shop",
+    "travel agent",
+    "gate change"
+   ],
+   "answer": "gate change",
+   "show": "gate change: đổi cửa ra máy bay"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "liquids",
+     "chất lỏng mang theo"
+    ],
+    [
+     "gate change",
+     "đổi cửa ra máy bay"
+    ],
+    [
+     "stopover",
+     "chặng dừng giữa đường"
+    ],
+    [
+     "travel agent",
+     "người bán vé du lịch"
+    ],
+    [
+     "turbulence",
+     "rung lắc khi bay"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ghế sát lối đi",
+   "options": [
+    "duty-free shop",
+    "liquids",
+    "aisle seat"
+   ],
+   "answer": "aisle seat"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "túi xách lên khoang",
+   "options": [
+    "aisle seat",
+    "travel agent",
+    "carry-on bag"
+   ],
+   "answer": "carry-on bag"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm here ___ a business trip.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "on",
+   "show": "I'm here on a business trip."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Is the flight ___ time?",
+   "options": [
+    "on",
+    "of",
+    "at"
+   ],
+   "answer": "on",
+   "show": "Is the flight on time?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Boarding starts ___ twenty minutes.",
+   "options": [
+    "in",
+    "since",
+    "ago"
+   ],
+   "answer": "in",
+   "show": "Boarding starts in twenty minutes."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've never ___ abroad before.",
+   "options": [
+    "being",
+    "been",
+    "be"
+   ],
+   "answer": "been",
+   "show": "I've never been abroad before."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chuyến nối của tôi bay sau một tiếng nữa.",
+   "words": [
+    "connecting",
+    "my",
+    "hour",
+    "an",
+    "flight",
+    "leaves",
+    "in"
+   ],
+   "answer": "my connecting flight leaves in an hour",
+   "show": "My connecting flight leaves in an hour."
+  },
+  {
+   "type": "arrange",
+   "vi": "Túi này có phải ký gửi không?",
+   "words": [
+    "bag",
+    "need",
+    "to",
+    "do",
+    "this",
+    "I",
+    "check"
+   ],
+   "answer": "do I need to check this bag",
+   "show": "Do I need to check this bag?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e357-p01",
+   "say": "Do I need to check this bag?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Do I need to check this bag?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e357-d01",
+     "who": "A",
+     "en": "Passport and ticket, please.",
+     "vi": ""
+    },
+    {
+     "id": "e357-d02",
+     "who": "B",
+     "en": "Here you are. Is the flight on time?",
+     "vi": ""
+    },
+    {
+     "id": "e357-d03",
+     "who": "A",
+     "en": "It's delayed by forty minutes.",
+     "vi": ""
+    },
+    {
+     "id": "e357-d04",
+     "who": "B",
+     "en": "I have a connection in Singapore.",
+     "vi": ""
+    },
+    {
+     "id": "e357-d05",
+     "who": "A",
+     "en": "How long is there between flights?",
+     "vi": ""
+    },
+    {
+     "id": "e357-d06",
+     "who": "B",
+     "en": "An hour and ten minutes.",
+     "vi": ""
+    },
+    {
+     "id": "e357-d07",
+     "who": "A",
+     "en": "I'll put you near the front and print both boarding passes.",
+     "vi": ""
+    },
+    {
+     "id": "e357-d08",
+     "who": "B",
+     "en": "And if I miss it?",
+     "vi": ""
+    },
+    {
+     "id": "e357-d09",
+     "who": "A",
+     "en": "The airline will put you on the next one, free of charge.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How late is the flight?",
+     "options": [
+      "Forty minutes",
+      "An hour",
+      "Ten minutes"
+     ],
+     "answer": "Forty minutes"
+    },
+    {
+     "q": "What happens if the connection is missed?",
+     "options": [
+      "The passenger stays in Singapore",
+      "The passenger pays again",
+      "A free seat on the next flight"
+     ],
+     "answer": "A free seat on the next flight"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r357",
+   "text": "My father had never been on an airplane, and at seventy-five he had to fly alone to my sister's home in Australia. His English consisted of \"hello\", \"thank you\" and, for reasons that nobody can explain, \"no problem\". We made him a card. On one side it gave his name, his flight and my sister's number. On the other were pictures: a toilet, a cup of water, a person looking lost. He hung it around his neck and walked through the gate without looking back. My sister called a day later. He had arrived. At the border an officer had asked whether he was carrying any food, and my father, who had four kilos of dried fish in his bag, replied \"No problem!\" with great warmth. There was a problem. But he came away with the officer's best wishes, a form and, he insists, no hard feelings on either side.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was on the card?",
+     "options": [
+      "Some money",
+      "A map of Australia",
+      "His details and some pictures"
+     ],
+     "answer": "His details and some pictures"
+    },
+    {
+     "q": "What caused trouble at the border?",
+     "options": [
+      "He talked too much",
+      "A lost passport",
+      "The dried fish in his bag"
+     ],
+     "answer": "The dried fish in his bag"
+    },
+    {
+     "q": "How old was the father when he made this trip?",
+     "options": [
+      "Fifty-five",
+      "Ninety",
+      "Seventy-five"
+     ],
+     "answer": "Seventy-five"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chuyến bay bị hoãn một tiếng.",
+    "answers": [
+     "The flight is delayed by an hour.",
+     "The flight has been delayed by an hour.",
+     "The flight is delayed for an hour.",
+     "The flight has been delayed for an hour.",
+     "The flight is an hour late."
+    ]
+   },
+   {
+    "vi": "Tôi xin ghế cạnh cửa sổ được không?",
+    "answers": [
+     "Could I have a window seat?",
+     "Can I have a window seat?",
+     "May I have a window seat?",
+     "Could I have a window seat, please?"
+    ]
+   },
+   {
+    "audio_id": "e357-d03",
+    "answers": [
+     "It's delayed by forty minutes."
+    ]
+   },
+   {
+    "audio_id": "e357-d06",
+    "answers": [
+     "An hour and ten minutes."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết cho hãng bay vì chuyến bay bị hoãn: sự việc và điều bạn cần.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Làm thủ tục ở quầy khi chuyến bay bị hoãn",
+  "role": "nhân viên hàng không"
+ },
+ "pron": {
+  "title": "Ôn lại những âm khó",
+  "explain": "Đọc lại những thứ đã luyện: âm cuối, /θ/ và /ð/, /ɪ/ và /iː/, /ʃ/ và /ʒ/. Chậm mà rõ vẫn hơn nhanh mà rơi âm.",
+  "words": [
+   {
+    "id": "w60-01",
+    "en": "think",
+    "ipa": "θɪŋk"
+   },
+   {
+    "id": "w60-02",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w60-03",
+    "en": "ship",
+    "ipa": "ʃɪp"
+   },
+   {
+    "id": "w60-04",
+    "en": "sheep",
+    "ipa": "ʃiːp"
+   },
+   {
+    "id": "w60-05",
+    "en": "last night",
+    "ipa": "læst naɪt"
+   },
+   {
+    "id": "w60-06",
+    "en": "usually",
+    "ipa": "ˈjuːʒuːəli"
+   },
+   {
+    "id": "w60-07",
+    "en": "walked",
+    "ipa": "wɔːkt"
+   }
+  ]
+ }
+}

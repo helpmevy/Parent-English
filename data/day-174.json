@@ -1,302 +1,606 @@
 {
-  "day": 174,
-  "month": 6,
-  "type": "review",
-  "level": "B1",
-  "title": "Ôn tập ngày 169-173",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d169-v01",
-      "en": "settle in",
-      "vi": "ổn định cuộc sống",
-      "emoji": "🌏"
-    },
-    {
-      "id": "d169-v02",
-      "en": "SIM card",
-      "vi": "thẻ SIM",
-      "emoji": "🌏"
-    },
-    {
-      "id": "d170-v01",
-      "en": "thanks for inviting me",
-      "vi": "cảm ơn đã mời tôi",
-      "emoji": "🎉"
-    },
-    {
-      "id": "d170-v02",
-      "en": "make yourself at home",
-      "vi": "cứ tự nhiên",
-      "emoji": "🎉"
-    },
-    {
-      "id": "d171-v01",
-      "en": "symptoms",
-      "vi": "triệu chứng",
-      "emoji": "🏥"
-    },
-    {
-      "id": "d171-v02",
-      "en": "how long",
-      "vi": "bao lâu",
-      "emoji": "🏥"
-    },
-    {
-      "id": "d172-v01",
-      "en": "rent",
-      "vi": "tiền thuê, thuê",
-      "emoji": "🏠"
-    },
-    {
-      "id": "d172-v02",
-      "en": "deposit",
-      "vi": "tiền đặt cọc",
-      "emoji": "🏠"
-    },
-    {
-      "id": "d173-v01",
-      "en": "resume",
-      "vi": "sơ yếu lý lịch",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d173-v02",
-      "en": "qualification",
-      "vi": "bằng cấp, trình độ",
-      "emoji": "🧑‍💼"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d169-p01",
-      "en": "I just arrived. Where can I buy a SIM card?",
-      "vi": "Tôi vừa đến. Tôi mua thẻ SIM ở đâu?",
-      "reply_en": "There's a shop over there."
-    },
-    {
-      "id": "d170-p01",
-      "en": "Thanks for inviting me. I brought some fruit.",
-      "vi": "Cảm ơn đã mời tôi. Tôi mang ít trái cây.",
-      "reply_en": "You shouldn't have!"
-    },
-    {
-      "id": "d171-p01",
-      "en": "I've had a headache for three days.",
-      "vi": "Tôi bị đau đầu ba ngày rồi.",
-      "reply_en": "Have you taken any medicine?"
-    },
-    {
-      "id": "d172-p01",
-      "en": "How much is the rent per month?",
-      "vi": "Tiền thuê mỗi tháng là bao nhiêu?",
-      "reply_en": "Eight million dong."
-    },
-    {
-      "id": "d173-p01",
-      "en": "I have five years of experience in sales.",
-      "vi": "Tôi có năm năm kinh nghiệm bán hàng.",
-      "reply_en": "Tell me about an achievement."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 174,
+ "month": 6,
+ "type": "review",
+ "level": "A2+",
+ "title": "Ôn tuần 4: Thích, muốn, định",
+ "hero": "🛋️",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 12 từ có hình: tính từ hay dùng.",
+ "vocab": [
+  {
+   "id": "e174-v01",
+   "en": "comfortable",
+   "vi": "thoải mái, êm ái",
+   "emoji": "🛋️",
+   "ipa": "ˈkʌmftəbəl"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d170-v02",
-      "options": [
-        "settle in",
-        "symptoms",
-        "make yourself at home"
-      ],
-      "answer": "make yourself at home"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d169-v02",
-      "options": [
-        "how long",
-        "resume",
-        "SIM card"
-      ],
-      "answer": "SIM card"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d173-v01",
-      "options": [
-        "resume",
-        "make yourself at home",
-        "thanks for inviting me"
-      ],
-      "answer": "resume"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d172-v01",
-      "options": [
-        "rent",
-        "how long",
-        "symptoms"
-      ],
-      "answer": "rent"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "how long",
-          "bao lâu"
-        ],
-        [
-          "symptoms",
-          "triệu chứng"
-        ],
-        [
-          "make yourself at home",
-          "cứ tự nhiên"
-        ],
-        [
-          "rent",
-          "tiền thuê, thuê"
-        ],
-        [
-          "thanks for inviting me",
-          "cảm ơn đã mời tôi"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "thẻ SIM",
-      "options": [
-        "resume",
-        "SIM card",
-        "deposit"
-      ],
-      "answer": "SIM card"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "triệu chứng",
-      "options": [
-        "resume",
-        "symptoms",
-        "qualification"
-      ],
-      "answer": "symptoms"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi vừa đến. Tôi mua thẻ SIM ở đâu?",
-      "words": [
-        "can",
-        "buy",
-        "SIM",
-        "I",
-        "just",
-        "arrived.",
-        "card?",
-        "I",
-        "a",
-        "Where"
-      ],
-      "answer": "I just arrived. Where can I buy a SIM card?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cảm ơn đã mời tôi. Tôi mang ít trái cây.",
-      "words": [
-        "inviting",
-        "brought",
-        "some",
-        "I",
-        "Thanks",
-        "fruit.",
-        "for",
-        "me."
-      ],
-      "answer": "Thanks for inviting me. I brought some fruit."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi bị đau đầu ba ngày rồi.",
-      "words": [
-        "for",
-        "had",
-        "I've",
-        "a",
-        "headache",
-        "three",
-        "days."
-      ],
-      "answer": "I've had a headache for three days."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tiền thuê mỗi tháng là bao nhiêu?",
-      "words": [
-        "is",
-        "per",
-        "month?",
-        "much",
-        "rent",
-        "How",
-        "the"
-      ],
-      "answer": "How much is the rent per month?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi có năm năm kinh nghiệm bán hàng.",
-      "words": [
-        "years",
-        "five",
-        "of",
-        "have",
-        "in",
-        "sales.",
-        "I",
-        "experience"
-      ],
-      "answer": "I have five years of experience in sales."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I just arrived. Where can I buy a ____ card?",
-      "options": [
-        "rent",
-        "resume",
-        "SIM"
-      ],
-      "answer": "SIM"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Thanks for ____ me. I brought some fruit.",
-      "options": [
-        "deposit",
-        "rent",
-        "inviting"
-      ],
-      "answer": "inviting"
-    }
-  ],
-  "review_from": [
-    169,
-    170,
-    171,
-    172,
-    173
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Mô phỏng: ngày đầu ở nước ngoài; Mô phỏng: tiệc ở nhà bạn; Mô phỏng: đi khám bệnh; Mô phỏng: thuê nhà; Mô phỏng: phỏng vấn xin việc",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 174/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Mô phỏng: ngày đầu ở nước ngoài; Mô phỏng: tiệc ở nhà bạn; Mô phỏng: đi khám bệnh; Mô phỏng: thuê nhà; Mô phỏng: phỏng vấn xin việc. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I just arrived. Where can I buy a SIM card?; Thanks for inviting me. I brought some fruit.; I've had a headache for three days.; How much is the rent per month?; I have five years of experience in sales.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Mô phỏng: ngày đầu ở nước ngoài, Mô phỏng: tiệc ở nhà bạn, Mô phỏng: đi khám bệnh, Mô phỏng: thuê nhà, Mô phỏng: phỏng vấn xin việc\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e174-v02",
+   "en": "modern",
+   "vi": "hiện đại",
+   "emoji": "🏙️",
+   "ipa": "ˈmɑːdərn"
+  },
+  {
+   "id": "e174-v03",
+   "en": "traditional",
+   "vi": "theo lối truyền thống",
+   "emoji": "🏯",
+   "ipa": "trəˈdɪʃənəl"
+  },
+  {
+   "id": "e174-v04",
+   "en": "similar",
+   "vi": "gần giống nhau",
+   "emoji": "👯",
+   "ipa": "ˈsɪmɪlər"
+  },
+  {
+   "id": "e174-v05",
+   "en": "necessary",
+   "vi": "cần thiết",
+   "emoji": "❗",
+   "ipa": "ˈnɛsɪsəri"
+  },
+  {
+   "id": "e174-v06",
+   "en": "dangerous",
+   "vi": "nguy hiểm",
+   "emoji": "☠️",
+   "ipa": "ˈdeɪndʒərəs"
+  },
+  {
+   "id": "e174-v07",
+   "en": "safe",
+   "vi": "an toàn",
+   "emoji": "🛡️",
+   "ipa": "seɪf"
+  },
+  {
+   "id": "e174-v08",
+   "en": "wonderful",
+   "vi": "tuyệt vời",
+   "emoji": "🤩",
+   "ipa": "ˈwʌndərfəl"
+  },
+  {
+   "id": "e174-v09",
+   "en": "terrible",
+   "vi": "kinh khủng, tồi tệ",
+   "emoji": "😖",
+   "ipa": "ˈtɛrɪbəl"
+  },
+  {
+   "id": "e174-v10",
+   "en": "simple",
+   "vi": "đơn giản",
+   "emoji": "👌",
+   "ipa": "ˈsɪmpəl"
+  },
+  {
+   "id": "e174-v11",
+   "en": "serious",
+   "vi": "nghiêm trọng, nghiêm túc",
+   "emoji": "😐",
+   "ipa": "ˈsɪriəs"
+  },
+  {
+   "id": "e174-v12",
+   "en": "polite",
+   "vi": "lịch sự",
+   "emoji": "🙇",
+   "ipa": "pəˈlaɪt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e169-p02",
+   "en": "I avoid driving at night.",
+   "vi": "Tôi tránh lái xe ban đêm.",
+   "reply_en": "That's sensible."
+  },
+  {
+   "id": "e171-p04",
+   "en": "Thank you for helping me.",
+   "vi": "Cảm ơn bạn đã giúp tôi.",
+   "reply_en": "Anytime."
+  },
+  {
+   "id": "e171-p01",
+   "en": "I'm good at fixing things.",
+   "vi": "Tôi giỏi sửa đồ.",
+   "reply_en": "That's very useful."
+  },
+  {
+   "id": "e172-p01",
+   "en": "I use this app to learn new words.",
+   "vi": "Tôi dùng ứng dụng này để học từ mới.",
+   "reply_en": "Does it work?"
+  },
+  {
+   "id": "e172-p02",
+   "en": "This hat is for keeping the sun off.",
+   "vi": "Cái mũ này để che nắng.",
+   "reply_en": "Very wise."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Động từ + V-ing • Động từ + to • Giới từ + V-ing • to + nguyên mẫu và for + V-ing • the more..., the more...",
+  "examples": [
+   "I finished reading it.",
+   "She decided not to go.",
+   "before leaving",
+   "I'm saving to buy a house.",
+   "The sooner, the better."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e174-v10",
+   "say": "simple",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🏯",
+    "😖",
+    "😐",
+    "👌"
+   ],
+   "answer": "👌",
+   "show": "simple: đơn giản"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e174-v07",
+   "say": "safe",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🤩",
+    "🛡️",
+    "👯",
+    "🏯"
+   ],
+   "answer": "🛡️",
+   "show": "safe: an toàn"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e174-v11",
+   "say": "serious",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "👯",
+    "👌",
+    "😐",
+    "🏙️"
+   ],
+   "answer": "😐",
+   "show": "serious: nghiêm trọng, nghiêm túc"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "kinh khủng, tồi tệ",
+   "options": [
+    "terrible",
+    "modern",
+    "polite"
+   ],
+   "answer": "terrible"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "necessary",
+     "cần thiết"
+    ],
+    [
+     "serious",
+     "nghiêm trọng, nghiêm túc"
+    ],
+    [
+     "traditional",
+     "theo lối truyền thống"
+    ],
+    [
+     "simple",
+     "đơn giản"
+    ],
+    [
+     "terrible",
+     "kinh khủng, tồi tệ"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e170-v04",
+   "say": "expect to",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "dự kiến sẽ",
+    "mà không",
+    "có đủ tiền để"
+   ],
+   "answer": "dự kiến sẽ",
+   "show": "expect to: dự kiến sẽ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e170-v10",
+   "say": "persuade",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "dự kiến sẽ",
+    "rửa bát",
+    "thuyết phục"
+   ],
+   "answer": "thuyết phục",
+   "show": "persuade: thuyết phục"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e169-v08",
+   "say": "doing the dishes",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "progress",
+    "forget to",
+    "doing the dishes"
+   ],
+   "answer": "doing the dishes",
+   "show": "doing the dishes: rửa bát"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "without",
+     "mà không"
+    ],
+    [
+     "progress",
+     "sự tiến bộ"
+    ],
+    [
+     "interested in",
+     "có hứng thú với"
+    ],
+    [
+     "struggle with",
+     "chật vật với"
+    ],
+    [
+     "expect to",
+     "dự kiến sẽ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mà không",
+   "options": [
+    "without",
+    "doing the dishes",
+    "persuade"
+   ],
+   "answer": "without"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sự tiến bộ",
+   "options": [
+    "progress",
+    "persuade",
+    "doing the dishes"
+   ],
+   "answer": "progress"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She managed ___ the last train.",
+   "options": [
+    "catch",
+    "catching",
+    "to catch"
+   ],
+   "answer": "to catch",
+   "show": "She managed to catch the last train."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She avoids ___ sugar.",
+   "options": [
+    "eating",
+    "eat",
+    "to eat"
+   ],
+   "answer": "eating",
+   "show": "She avoids eating sugar."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My goal is ___ movies without subtitles.",
+   "options": [
+    "watched",
+    "to watch",
+    "watch"
+   ],
+   "answer": "to watch",
+   "show": "My goal is to watch movies without subtitles."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He refused ___ for the broken chair.",
+   "options": [
+    "paying",
+    "pay",
+    "to pay"
+   ],
+   "answer": "to pay",
+   "show": "He refused to pay for the broken chair."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Have you finished ___ your report?",
+   "options": [
+    "wrote",
+    "writing",
+    "to write"
+   ],
+   "answer": "writing",
+   "show": "Have you finished writing your report?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi tránh lái xe ban đêm.",
+   "words": [
+    "avoid",
+    "driving",
+    "I",
+    "at",
+    "night"
+   ],
+   "answer": "I avoid driving at night",
+   "show": "I avoid driving at night.",
+   "also": [
+    "at night i avoid driving"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi dùng ứng dụng này để học từ mới.",
+   "words": [
+    "to",
+    "new",
+    "use",
+    "this",
+    "app",
+    "words",
+    "I",
+    "learn"
+   ],
+   "answer": "I use this app to learn new words",
+   "show": "I use this app to learn new words."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cái mũ này để che nắng.",
+   "words": [
+    "keeping",
+    "is",
+    "for",
+    "hat",
+    "sun",
+    "the",
+    "off",
+    "This"
+   ],
+   "answer": "This hat is for keeping the sun off",
+   "show": "This hat is for keeping the sun off."
+  },
+  {
+   "type": "type",
+   "audio_id": "e169-p02",
+   "say": "I avoid driving at night.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I avoid driving at night."
+  }
+ ],
+ "review_from": [
+  169,
+  170,
+  171,
+  172,
+  173
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e170-d01",
+     "who": "A",
+     "en": "I hear you've made a big decision.",
+     "vi": "Nghe nói bạn vừa quyết định chuyện lớn."
+    },
+    {
+     "id": "e170-d02",
+     "who": "B",
+     "en": "Yes. I've decided to go back to school.",
+     "vi": "Ừ. Mình quyết định đi học lại."
+    },
+    {
+     "id": "e170-d03",
+     "who": "A",
+     "en": "At your age? Sorry, I mean, wonderful!",
+     "vi": "Tuổi này á? Xin lỗi, ý mình là tuyệt quá!"
+    },
+    {
+     "id": "e170-d04",
+     "who": "B",
+     "en": "My boss agreed to give me Tuesday evenings off.",
+     "vi": "Sếp đồng ý cho mình nghỉ tối thứ Ba."
+    },
+    {
+     "id": "e170-d05",
+     "who": "A",
+     "en": "How did you manage to persuade him?",
+     "vi": "Làm sao bạn thuyết phục được hay vậy?"
+    },
+    {
+     "id": "e170-d06",
+     "who": "B",
+     "en": "I offered to train the new staff on Saturdays.",
+     "vi": "Mình ngỏ ý thứ Bảy kèm nhân viên mới."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What has the second speaker decided?",
+     "options": [
+      "To change jobs",
+      "To go back to school",
+      "To move to another city"
+     ],
+     "answer": "To go back to school"
+    },
+    {
+     "q": "What did the speaker offer to do?",
+     "options": [
+      "Work on Sundays",
+      "Train new staff",
+      "Take less money"
+     ],
+     "answer": "Train new staff"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r174",
+   "text": "When Mrs. Dao decided to learn English at fifty-six, her son offered to help. He suggested using an app and avoiding thick grammar books. She agreed to try for one month. At first she enjoyed listening but hated speaking. She kept closing the app when it asked her to talk. Then her grandson was born in Australia. She wanted to sing to him, but everyone around him spoke English. So she learned to sing three English songs. In June she flew to Sydney to see him. She was afraid of making mistakes, but when she held the baby, she forgot to be afraid. She sang. The baby went to sleep. \"It worked,\" her son whispered. \"Of course it worked,\" she said. \"I practiced on the cat for a month.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did she learn English songs?",
+     "options": [
+      "To teach at a school",
+      "To pass a test",
+      "To sing to her grandson"
+     ],
+     "answer": "To sing to her grandson"
+    },
+    {
+     "q": "What did she hate doing at first?",
+     "options": [
+      "Speaking",
+      "Listening",
+      "Flying"
+     ],
+     "answer": "Speaking"
+    },
+    {
+     "q": "Who did she practice on?",
+     "options": [
+      "A teacher",
+      "Her son",
+      "The cat"
+     ],
+     "answer": "The cat"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cái này dùng để mở chai.",
+    "answers": [
+     "This is for opening bottles.",
+     "This is used for opening bottles.",
+     "It is used for opening bottles.",
+     "It is for opening bottles.",
+     "This is used to open bottles.",
+     "It is used to open bottles."
+    ]
+   },
+   {
+    "vi": "Tôi học tiếng Anh để nói chuyện với con rể.",
+    "answers": [
+     "I learn English to talk to my son-in-law.",
+     "I study English to talk to my son-in-law.",
+     "I am learning English to talk to my son-in-law.",
+     "I learn English to talk with my son-in-law.",
+     "I am learning English to talk with my son-in-law."
+    ]
+   },
+   {
+    "vi": "Càng luyện tập, tôi càng tự tin.",
+    "answers": [
+     "The more I practice, the more confident I am.",
+     "The more I practice, the more confident I become.",
+     "The more I practice, the more confident I feel.",
+     "The more I practice, the more confident I get."
+    ]
+   },
+   {
+    "vi": "Tôi muốn học bơi.",
+    "answers": [
+     "I want to learn to swim.",
+     "I want to learn how to swim."
+    ]
+   },
+   {
+    "audio_id": "e170-d02",
+    "answers": [
+     "Yes. I've decided to go back to school."
+    ]
+   },
+   {
+    "audio_id": "e170-d05",
+    "answers": [
+     "How did you manage to persuade him?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Thích, tránh, gợi ý: + V-ing, Muốn, định, quyết: + to, Sau giới từ dùng V-ing, Để làm gì: to và for, Nhìn lại việc học tiếng Anh",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Tính từ hay dùng",
+ "pron": {
+  "title": "Chữ câm",
+  "explain": "hour, honest không đọc h. know, write, walk, listen có chữ câm k, w, l, t. Đừng đọc theo mặt chữ.",
+  "words": [
+   {
+    "id": "w29-01",
+    "en": "hour",
+    "ipa": "aʊər"
+   },
+   {
+    "id": "w29-02",
+    "en": "honest",
+    "ipa": "ˈɑːnɪst"
+   },
+   {
+    "id": "w29-03",
+    "en": "know",
+    "ipa": "noʊ"
+   },
+   {
+    "id": "w29-04",
+    "en": "write",
+    "ipa": "raɪt"
+   },
+   {
+    "id": "w29-05",
+    "en": "walk",
+    "ipa": "wɔːk"
+   },
+   {
+    "id": "w29-06",
+    "en": "listen",
+    "ipa": "ˈlɪsən"
+   }
+  ]
+ }
 }

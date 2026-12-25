@@ -1,258 +1,465 @@
 {
-  "day": 122,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Đồng ý, không đồng ý lịch sự",
-  "hero": "🤝",
-  "goal": "Cuối ngày bạn có thể: đồng ý và bất đồng một cách lịch sự.",
-  "vocab": [
-    {
-      "id": "d122-v01",
-      "en": "I agree",
-      "vi": "tôi đồng ý",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d122-v02",
-      "en": "I totally agree",
-      "vi": "tôi hoàn toàn đồng ý",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d122-v03",
-      "en": "I see your point",
-      "vi": "tôi hiểu ý bạn",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d122-v04",
-      "en": "but",
-      "vi": "nhưng",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d122-v05",
-      "en": "on the other hand",
-      "vi": "mặt khác",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d122-v06",
-      "en": "I'm not sure about that",
-      "vi": "tôi không chắc về điều đó",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d122-v07",
-      "en": "I disagree",
-      "vi": "tôi không đồng ý",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d122-v08",
-      "en": "fair enough",
-      "vi": "có lý",
-      "emoji": "🤝"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d122-p01",
-      "en": "I totally agree with you.",
-      "vi": "Tôi hoàn toàn đồng ý với bạn.",
-      "reply_en": "Great minds think alike."
-    },
-    {
-      "id": "d122-p02",
-      "en": "I see your point, but I think differently.",
-      "vi": "Tôi hiểu ý bạn nhưng tôi nghĩ khác.",
-      "reply_en": "Why is that?"
-    },
-    {
-      "id": "d122-p03",
-      "en": "I'm not sure about that.",
-      "vi": "Tôi không chắc về điều đó.",
-      "reply_en": "Let me explain."
-    },
-    {
-      "id": "d122-p04",
-      "en": "Fair enough. Let's try your idea.",
-      "vi": "Có lý. Mình thử ý của bạn nhé.",
-      "reply_en": "Thanks."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Bất đồng lịch sự",
-    "explain_vi": "Công thức: I see your point, but... / I understand, however... Tránh nói thẳng You're wrong. Giữ giọng nhẹ và nêu lý do.",
-    "examples": [
-      "I see your point, but I'm worried."
-    ]
+ "day": 122,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Quá khứ phân từ hay gặp",
+ "hero": "🧩",
+ "goal": "Dùng đúng phân từ bất quy tắc.",
+ "vocab": [
+  {
+   "id": "e122-v01",
+   "en": "eaten",
+   "vi": "đã ăn (phân từ)",
+   "emoji": "🍜",
+   "ipa": "ˈiːtən"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d122-v02",
-      "options": [
-        "I totally agree",
-        "but",
-        "I see your point"
-      ],
-      "answer": "I totally agree"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d122-v01",
-      "options": [
-        "I see your point",
-        "I agree",
-        "on the other hand"
-      ],
-      "answer": "I agree"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d122-v06",
-      "options": [
-        "I agree",
-        "I see your point",
-        "I'm not sure about that"
-      ],
-      "answer": "I'm not sure about that"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d122-v03",
-      "options": [
-        "I see your point",
-        "I totally agree",
-        "but"
-      ],
-      "answer": "I see your point"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "I see your point",
-          "tôi hiểu ý bạn"
-        ],
-        [
-          "I disagree",
-          "tôi không đồng ý"
-        ],
-        [
-          "I totally agree",
-          "tôi hoàn toàn đồng ý"
-        ],
-        [
-          "on the other hand",
-          "mặt khác"
-        ],
-        [
-          "I'm not sure about that",
-          "tôi không chắc về điều đó"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tôi hiểu ý bạn",
-      "options": [
-        "I see your point",
-        "I disagree",
-        "fair enough"
-      ],
-      "answer": "I see your point"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tôi không đồng ý",
-      "options": [
-        "I agree",
-        "I disagree",
-        "on the other hand"
-      ],
-      "answer": "I disagree"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi hoàn toàn đồng ý với bạn.",
-      "words": [
-        "with",
-        "agree",
-        "I",
-        "you.",
-        "totally"
-      ],
-      "answer": "I totally agree with you."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi hiểu ý bạn nhưng tôi nghĩ khác.",
-      "words": [
-        "but",
-        "I",
-        "point,",
-        "think",
-        "your",
-        "differently.",
-        "see",
-        "I"
-      ],
-      "answer": "I see your point, but I think differently."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi không chắc về điều đó.",
-      "words": [
-        "about",
-        "not",
-        "sure",
-        "I'm",
-        "that."
-      ],
-      "answer": "I'm not sure about that."
-    },
-    {
-      "type": "arrange",
-      "vi": "Có lý. Mình thử ý của bạn nhé.",
-      "words": [
-        "Fair",
-        "your",
-        "enough.",
-        "idea.",
-        "Let's",
-        "try"
-      ],
-      "answer": "Fair enough. Let's try your idea."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I totally ____ with you.",
-      "options": [
-        "but",
-        "agree"
-      ],
-      "answer": "agree"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I see your point, but I ____ differently.",
-      "options": [
-        "think",
-        "but"
-      ],
-      "answer": "think"
-    }
-  ],
-  "review_from": [
-    119,
-    121
-  ],
-  "speaking": {
-    "scenario_vi": "Đồng ý và bất đồng một cách lịch sự",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 122/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Đồng ý và bất đồng một cách lịch sự\nTÌNH HUỐNG: Đồng ý và bất đồng một cách lịch sự. Bạn đóng vai đồng nghiệp; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I totally agree with you.; I see your point, but I think differently.; I'm not sure about that.; Fair enough. Let's try your idea.; I agree; I totally agree; I see your point; but\nCỤM CŨ CẦN GÀI LẠI: In my opinion, it's a good idea.; I think that learning English is important.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e122-v02",
+   "en": "seen",
+   "vi": "đã thấy (phân từ)",
+   "emoji": "👀",
+   "ipa": "siːn"
+  },
+  {
+   "id": "e122-v03",
+   "en": "been",
+   "vi": "đã đến (phân từ)",
+   "emoji": "📍",
+   "ipa": "bɪn"
+  },
+  {
+   "id": "e122-v04",
+   "en": "done",
+   "vi": "đã làm (phân từ)",
+   "emoji": "✅",
+   "ipa": "dʌn"
+  },
+  {
+   "id": "e122-v05",
+   "en": "taken",
+   "vi": "đã chụp, đã lấy (phân từ)",
+   "emoji": "📷",
+   "ipa": "ˈteɪkən"
+  },
+  {
+   "id": "e122-v06",
+   "en": "written",
+   "vi": "đã viết (phân từ)",
+   "emoji": "✍️",
+   "ipa": "ˈrɪtən"
+  },
+  {
+   "id": "e122-v07",
+   "en": "spoken",
+   "vi": "đã nói (phân từ)",
+   "emoji": "🗣️",
+   "ipa": "ˈspoʊkən"
+  },
+  {
+   "id": "e122-v08",
+   "en": "driven",
+   "vi": "đã lái (phân từ)",
+   "emoji": "🚗",
+   "ipa": "ˈdrɪvən"
+  },
+  {
+   "id": "e122-v09",
+   "en": "worn",
+   "vi": "đã mặc (phân từ)",
+   "emoji": "👘",
+   "ipa": "wɔːrn"
+  },
+  {
+   "id": "e122-v10",
+   "en": "flown",
+   "vi": "đã bay (phân từ)",
+   "emoji": "✈️",
+   "ipa": "floʊn"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e122-p01",
+   "en": "I've written a letter to a newspaper.",
+   "vi": "Tôi từng viết thư gửi báo.",
+   "reply_en": "Did they print it?"
+  },
+  {
+   "id": "e122-p02",
+   "en": "She's spoken English on TV.",
+   "vi": "Cô ấy từng nói tiếng Anh trên ti vi.",
+   "reply_en": "How brave!"
+  },
+  {
+   "id": "e122-p03",
+   "en": "We've flown with that airline.",
+   "vi": "Chúng tôi từng bay hãng đó.",
+   "reply_en": "Was it good?"
+  },
+  {
+   "id": "e122-p04",
+   "en": "I've never worn a suit.",
+   "vi": "Tôi chưa bao giờ mặc com-lê.",
+   "reply_en": "You'd look great."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ba dạng của động từ",
+  "explain_vi": "Học theo bộ ba: eat, ate, eaten; see, saw, seen; write, wrote, written. Động từ có quy tắc thì quá khứ và phân từ giống nhau (-ed).",
+  "examples": [
+   "I saw it yesterday.",
+   "I have seen it.",
+   "I have watched it."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e122-v08",
+   "say": "driven",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đã thấy (phân từ)",
+    "đã lái (phân từ)",
+    "đã bay (phân từ)"
+   ],
+   "answer": "đã lái (phân từ)",
+   "show": "driven: đã lái (phân từ)"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e122-v01",
+   "say": "eaten",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đã ăn (phân từ)",
+    "đã nói (phân từ)",
+    "đã chụp, đã lấy (phân từ)"
+   ],
+   "answer": "đã ăn (phân từ)",
+   "show": "eaten: đã ăn (phân từ)"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e122-v05",
+   "say": "taken",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "eaten",
+    "spoken",
+    "taken"
+   ],
+   "answer": "taken",
+   "show": "taken: đã chụp, đã lấy (phân từ)"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e122-v03",
+   "say": "been",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "taken",
+    "spoken",
+    "been"
+   ],
+   "answer": "been",
+   "show": "been: đã đến (phân từ)"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "taken",
+     "đã chụp, đã lấy (phân từ)"
+    ],
+    [
+     "been",
+     "đã đến (phân từ)"
+    ],
+    [
+     "eaten",
+     "đã ăn (phân từ)"
+    ],
+    [
+     "driven",
+     "đã lái (phân từ)"
+    ],
+    [
+     "done",
+     "đã làm (phân từ)"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đã bay (phân từ)",
+   "options": [
+    "been",
+    "flown",
+    "done"
+   ],
+   "answer": "flown"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đã viết (phân từ)",
+   "options": [
+    "written",
+    "seen",
+    "worn"
+   ],
+   "answer": "written"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Look! They have ___ all the cake!",
+   "options": [
+    "ate",
+    "eat",
+    "eaten"
+   ],
+   "answer": "eaten",
+   "show": "Look! They have eaten all the cake!"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He has never ___ a love letter.",
+   "options": [
+    "wrote",
+    "write",
+    "written"
+   ],
+   "answer": "written",
+   "show": "He has never written a love letter."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Have you ever ___ in a plane?",
+   "options": [
+    "fly",
+    "flew",
+    "flown"
+   ],
+   "answer": "flown",
+   "show": "Have you ever flown in a plane?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I have ___ that movie twice.",
+   "options": [
+    "seen",
+    "saw",
+    "see"
+   ],
+   "answer": "seen",
+   "show": "I have seen that movie twice."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chúng tôi từng bay hãng đó.",
+   "words": [
+    "airline",
+    "we've",
+    "flown",
+    "with",
+    "that"
+   ],
+   "answer": "we've flown with that airline",
+   "show": "We've flown with that airline."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi chưa bao giờ mặc com-lê.",
+   "words": [
+    "worn",
+    "suit",
+    "never",
+    "a",
+    "I've"
+   ],
+   "answer": "I've never worn a suit",
+   "show": "I've never worn a suit."
+  },
+  {
+   "type": "type",
+   "audio_id": "e122-p02",
+   "say": "She's spoken English on TV.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She's spoken English on TV."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e122-d01",
+     "who": "A",
+     "en": "Let's play a game. Say something you have never done.",
+     "vi": "Chơi trò này đi. Nói một việc bạn chưa làm bao giờ."
+    },
+    {
+     "id": "e122-d02",
+     "who": "B",
+     "en": "Okay. I have never flown in a plane.",
+     "vi": "Được. Mình chưa đi máy bay bao giờ."
+    },
+    {
+     "id": "e122-d03",
+     "who": "A",
+     "en": "Really? I've flown many times.",
+     "vi": "Thật á? Mình bay nhiều lần rồi."
+    },
+    {
+     "id": "e122-d04",
+     "who": "B",
+     "en": "Your turn.",
+     "vi": "Đến lượt bạn."
+    },
+    {
+     "id": "e122-d05",
+     "who": "A",
+     "en": "I have never eaten durian.",
+     "vi": "Mình chưa ăn sầu riêng bao giờ."
+    },
+    {
+     "id": "e122-d06",
+     "who": "B",
+     "en": "What? You've been here for three years!",
+     "vi": "Hả? Bạn ở đây ba năm rồi cơ mà!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What has the second speaker never done?",
+     "options": [
+      "Eaten durian",
+      "Played a game",
+      "Flown in a plane"
+     ],
+     "answer": "Flown in a plane"
+    },
+    {
+     "q": "How long has the first speaker been there?",
+     "options": [
+      "Three years",
+      "Thirty years",
+      "Three months"
+     ],
+     "answer": "Three years"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r122",
+   "text": "My grandmother is seventy-eight. She has never flown in a plane, and she has never seen snow. But she has grown rice for sixty years, raised six children and cooked for more than a hundred weddings. When I talk about my travels, she smiles and says, \"Have you ever fed a hundred people?\" Last month I took her to the airport to meet my uncle. She watched the planes for an hour and didn't say a word. On the way home she asked, \"How do they stay up there?\" I have studied for sixteen years, and I couldn't explain it well. \"Never mind,\" she said. \"You have shown me a plane. That's enough.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What has the grandmother done many times?",
+     "options": [
+      "Flown abroad",
+      "Seen snow",
+      "Cooked for weddings"
+     ],
+     "answer": "Cooked for weddings"
+    },
+    {
+     "q": "What does her question show?",
+     "options": [
+      "She is proud of her own life",
+      "She is hungry",
+      "She wants to travel"
+     ],
+     "answer": "She is proud of her own life"
+    },
+    {
+     "q": "What did the grandmother watch at the airport?",
+     "options": [
+      "The rice fields",
+      "The planes",
+      "A movie"
+     ],
+     "answer": "The planes"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi đã xem phim đó rồi.",
+    "answers": [
+     "I have seen that movie.",
+     "I have watched that movie.",
+     "I have already seen that movie.",
+     "I have already watched that movie.",
+     "I have seen that film."
+    ]
+   },
+   {
+    "vi": "Cô ấy chưa bao giờ lái ô tô.",
+    "answers": [
+     "She has never driven a car."
+    ]
+   },
+   {
+    "audio_id": "e122-d03",
+    "answers": [
+     "Really? I've flown many times."
+    ]
+   },
+   {
+    "audio_id": "e122-d02",
+    "answers": [
+     "Okay. I have never flown in a plane."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết bốn câu \"tôi đã từng\" hoặc \"tôi chưa từng\", mỗi câu một động từ khác nhau.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chơi trò \"tôi chưa bao giờ\" để luyện phân từ",
+  "role": "một người bạn đang chơi trò chơi với tôi"
+ },
+ "pron": {
+  "title": "Rút gọn 've và 's",
+  "explain": "I've, we've: thêm âm /v/ thật nhẹ sau đại từ. he's, she's: thêm âm /z/. Bỏ mất âm này là người nghe tưởng bạn nói thì khác.",
+  "words": [
+   {
+    "id": "w21-01",
+    "en": "I've",
+    "ipa": "aɪv"
+   },
+   {
+    "id": "w21-02",
+    "en": "you've",
+    "ipa": "juːv"
+   },
+   {
+    "id": "w21-03",
+    "en": "we've",
+    "ipa": "wiːv"
+   },
+   {
+    "id": "w21-04",
+    "en": "he's",
+    "ipa": "hiːz"
+   },
+   {
+    "id": "w21-05",
+    "en": "she's",
+    "ipa": "ʃiːz"
+   },
+   {
+    "id": "w21-06",
+    "en": "they've",
+    "ipa": "ðeɪv"
+   }
+  ]
+ }
 }

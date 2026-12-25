@@ -1,266 +1,460 @@
 {
-  "day": 59,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Sở thích, cuối tuần",
-  "hero": "🎣",
-  "goal": "Cuối ngày bạn có thể: nói về sở thích và việc làm cuối tuần.",
-  "vocab": [
-    {
-      "id": "d059-v01",
-      "en": "hiking",
-      "vi": "đi bộ đường dài",
-      "pron_vi": "hai-kinh",
-      "emoji": "🥾"
-    },
-    {
-      "id": "d059-v02",
-      "en": "cooking",
-      "vi": "nấu ăn (sở thích)",
-      "pron_vi": "cúc-kinh",
-      "emoji": "👩‍🍳"
-    },
-    {
-      "id": "d059-v03",
-      "en": "gardening",
-      "vi": "làm vườn",
-      "pron_vi": "ga-đờ-ninh",
-      "emoji": "🌱"
-    },
-    {
-      "id": "d059-v04",
-      "en": "fishing",
-      "vi": "câu cá",
-      "pron_vi": "phí-sinh",
-      "emoji": "🎣"
-    },
-    {
-      "id": "d059-v05",
-      "en": "swimming",
-      "vi": "bơi lội",
-      "pron_vi": "xuy-minh",
-      "emoji": "🏊"
-    },
-    {
-      "id": "d059-v06",
-      "en": "reading",
-      "vi": "đọc sách",
-      "pron_vi": "rí-đinh",
-      "emoji": "📖"
-    },
-    {
-      "id": "d059-v07",
-      "en": "traveling",
-      "vi": "du lịch",
-      "pron_vi": "trá-vơ-linh",
-      "emoji": "✈️"
-    },
-    {
-      "id": "d059-v08",
-      "en": "relax",
-      "vi": "thư giãn",
-      "pron_vi": "ri-láx",
-      "emoji": "😌"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d059-p01",
-      "en": "I enjoy cooking.",
-      "vi": "Tôi thích nấu ăn.",
-      "reply_en": "What do you cook?"
-    },
-    {
-      "id": "d059-p02",
-      "en": "What do you do at the weekend?",
-      "vi": "Cuối tuần bạn làm gì?",
-      "reply_en": "I go fishing."
-    },
-    {
-      "id": "d059-p03",
-      "en": "I like going to the park.",
-      "vi": "Tôi thích đi công viên.",
-      "reply_en": "Nice."
-    },
-    {
-      "id": "d059-p04",
-      "en": "We often visit my parents.",
-      "vi": "Chúng tôi hay thăm bố mẹ.",
-      "reply_en": "That's lovely."
-    }
-  ],
-  "grammar_tip": {
-    "title": "enjoy / like + V-ing",
-    "explain_vi": "Sau enjoy, like, love, hate có thể dùng động từ thêm -ing: I enjoy cooking. I like swimming.",
-    "examples": [
-      "I enjoy reading.",
-      "She likes traveling."
-    ]
+ "day": 59,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Một ngày của tôi",
+ "hero": "🕰️",
+ "goal": "Kể trọn một ngày, từ sáng đến tối, trong hai phút.",
+ "vocab": [
+  {
+   "id": "e059-v01",
+   "en": "in the morning",
+   "vi": "vào buổi sáng",
+   "emoji": "🌅",
+   "ipa": "ɪn ðə ˈmɔːrnɪŋ"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d059-v03",
-      "options": [
-        "gardening",
-        "fishing",
-        "hiking"
-      ],
-      "answer": "gardening"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d059-v08",
-      "options": [
-        "relax",
-        "fishing",
-        "gardening"
-      ],
-      "answer": "relax"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d059-v05",
-      "options": [
-        "gardening",
-        "cooking",
-        "swimming"
-      ],
-      "answer": "swimming"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d059-v06",
-      "options": [
-        "hiking",
-        "traveling",
-        "reading"
-      ],
-      "answer": "reading"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "hiking",
-          "đi bộ đường dài"
-        ],
-        [
-          "relax",
-          "thư giãn"
-        ],
-        [
-          "swimming",
-          "bơi lội"
-        ],
-        [
-          "traveling",
-          "du lịch"
-        ],
-        [
-          "fishing",
-          "câu cá"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đọc sách",
-      "options": [
-        "fishing",
-        "reading",
-        "cooking"
-      ],
-      "answer": "reading"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "du lịch",
-      "options": [
-        "gardening",
-        "traveling",
-        "reading"
-      ],
-      "answer": "traveling"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thích nấu ăn.",
-      "words": [
-        "enjoy",
-        "cooking.",
-        "I"
-      ],
-      "answer": "I enjoy cooking."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cuối tuần bạn làm gì?",
-      "words": [
-        "the",
-        "you",
-        "do",
-        "at",
-        "weekend?",
-        "do",
-        "What"
-      ],
-      "answer": "What do you do at the weekend?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thích đi công viên.",
-      "words": [
-        "the",
-        "like",
-        "park.",
-        "to",
-        "going",
-        "I"
-      ],
-      "answer": "I like going to the park."
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúng tôi hay thăm bố mẹ.",
-      "words": [
-        "my",
-        "often",
-        "parents.",
-        "We",
-        "visit"
-      ],
-      "answer": "We often visit my parents."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I ____ cooking.",
-      "options": [
-        "swimming",
-        "enjoy",
-        "traveling"
-      ],
-      "answer": "enjoy"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What do you do at the ____?",
-      "options": [
-        "cooking",
-        "hiking",
-        "weekend"
-      ],
-      "answer": "weekend"
-    }
-  ],
-  "review_from": [
-    57,
-    58
-  ],
-  "speaking": {
-    "scenario_vi": "Nói về sở thích và việc làm cuối tuần",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 59/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nói về sở thích và việc làm cuối tuần\nTÌNH HUỐNG: Nói về sở thích và việc làm cuối tuần. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I enjoy cooking.; What do you do at the weekend?; I like going to the park.; We often visit my parents.; hiking; cooking; gardening; fishing\nCỤM CŨ CẦN GÀI LẠI: I like summer because it's warm.; In winter, I wear a coat.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e059-v02",
+   "en": "in the afternoon",
+   "vi": "vào buổi chiều",
+   "emoji": "🌇",
+   "ipa": "ɪn ðə ˌæftərˈnuːn"
+  },
+  {
+   "id": "e059-v03",
+   "en": "in the evening",
+   "vi": "vào buổi tối",
+   "emoji": "🌆",
+   "ipa": "ɪn ðə ˈiːvnɪŋ"
+  },
+  {
+   "id": "e059-v04",
+   "en": "at night",
+   "vi": "vào ban đêm",
+   "emoji": "🌙",
+   "ipa": "æt naɪt"
+  },
+  {
+   "id": "e059-v05",
+   "en": "first",
+   "vi": "đầu tiên",
+   "emoji": "🥇",
+   "ipa": "fɜːrst"
+  },
+  {
+   "id": "e059-v06",
+   "en": "next",
+   "vi": "tiếp theo",
+   "emoji": "⏭️",
+   "ipa": "nɛkst"
+  },
+  {
+   "id": "e059-v07",
+   "en": "after that",
+   "vi": "sau đó",
+   "emoji": "🔜",
+   "ipa": "ˈæftər ðæt"
+  },
+  {
+   "id": "e059-v08",
+   "en": "finally",
+   "vi": "cuối cùng",
+   "emoji": "🏁",
+   "ipa": "ˈfaɪnəli"
+  },
+  {
+   "id": "e059-v09",
+   "en": "every day",
+   "vi": "mỗi ngày",
+   "emoji": "🔁",
+   "ipa": "ˈɛvri deɪ"
+  },
+  {
+   "id": "e059-v10",
+   "en": "busy day",
+   "vi": "ngày bận rộn",
+   "emoji": "🐝",
+   "ipa": "ˈbɪzi deɪ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e059-p01",
+   "en": "Tell me about your day.",
+   "vi": "Kể cho tôi nghe một ngày của bạn.",
+   "reply_en": "Well, first I get up at six."
+  },
+  {
+   "id": "e059-p02",
+   "en": "After that, I take my children to school.",
+   "vi": "Sau đó tôi đưa con đi học.",
+   "reply_en": "How do you take them?"
+  },
+  {
+   "id": "e059-p03",
+   "en": "In the evening, I usually relax.",
+   "vi": "Buổi tối tôi thường thư giãn.",
+   "reply_en": "What do you do to relax?"
+  },
+  {
+   "id": "e059-p04",
+   "en": "Finally, I go to bed at eleven.",
+   "vi": "Cuối cùng, tôi đi ngủ lúc 11 giờ.",
+   "reply_en": "That's late!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Nối câu theo trình tự",
+  "explain_vi": "first, next, then, after that, finally giúp người nghe theo dõi. Đặt ở đầu câu, sau đó có dấu phẩy.",
+  "examples": [
+   "First, I wake up.",
+   "Next, I shower.",
+   "Finally, I sleep."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e059-v01",
+   "say": "in the morning",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "vào buổi chiều",
+    "vào buổi sáng",
+    "ngày bận rộn"
+   ],
+   "answer": "vào buổi sáng",
+   "show": "in the morning: vào buổi sáng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e059-v02",
+   "say": "in the afternoon",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "vào buổi chiều",
+    "cuối cùng",
+    "đầu tiên"
+   ],
+   "answer": "vào buổi chiều",
+   "show": "in the afternoon: vào buổi chiều"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e059-v09",
+   "say": "every day",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "busy day",
+    "after that",
+    "every day"
+   ],
+   "answer": "every day",
+   "show": "every day: mỗi ngày"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e059-v08",
+   "say": "finally",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "finally",
+    "busy day",
+    "in the afternoon"
+   ],
+   "answer": "finally",
+   "show": "finally: cuối cùng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "in the afternoon",
+     "vào buổi chiều"
+    ],
+    [
+     "after that",
+     "sau đó"
+    ],
+    [
+     "first",
+     "đầu tiên"
+    ],
+    [
+     "in the morning",
+     "vào buổi sáng"
+    ],
+    [
+     "at night",
+     "vào ban đêm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đầu tiên",
+   "options": [
+    "after that",
+    "first",
+    "finally"
+   ],
+   "answer": "first"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ngày bận rộn",
+   "options": [
+    "first",
+    "busy day",
+    "in the morning"
+   ],
+   "answer": "busy day"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ lunch at noon every day.",
+   "options": [
+    "have",
+    "is having",
+    "has"
+   ],
+   "answer": "has",
+   "show": "She has lunch at noon every day."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I study ___ night.",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": "at",
+   "show": "I study at night."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What time ___ your son start school?",
+   "options": [
+    "do",
+    "does",
+    "is"
+   ],
+   "answer": "does",
+   "show": "What time does your son start school?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ that, I go to work.",
+   "options": [
+    "Then",
+    "Next",
+    "After"
+   ],
+   "answer": "After",
+   "show": "After that, I go to work."
+  },
+  {
+   "type": "arrange",
+   "vi": "Kể cho tôi nghe một ngày của bạn.",
+   "words": [
+    "day",
+    "your",
+    "me",
+    "tell",
+    "about"
+   ],
+   "answer": "tell me about your day",
+   "show": "Tell me about your day."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cuối cùng, tôi đi ngủ lúc 11 giờ.",
+   "words": [
+    "go",
+    "bed",
+    "at",
+    "to",
+    "eleven",
+    "finally",
+    "I"
+   ],
+   "answer": "finally I go to bed at eleven",
+   "show": "Finally, I go to bed at eleven."
+  },
+  {
+   "type": "type",
+   "audio_id": "e059-p01",
+   "say": "Tell me about your day.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Tell me about your day."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e059-d01",
+     "who": "A",
+     "en": "So, what's your day like?",
+     "vi": "Vậy một ngày của bạn thế nào?"
+    },
+    {
+     "id": "e059-d02",
+     "who": "B",
+     "en": "First, I make breakfast. Then I take my daughter to school.",
+     "vi": "Đầu tiên mình làm bữa sáng, rồi đưa con gái đi học."
+    },
+    {
+     "id": "e059-d03",
+     "who": "A",
+     "en": "And in the afternoon?",
+     "vi": "Còn buổi chiều?"
+    },
+    {
+     "id": "e059-d04",
+     "who": "B",
+     "en": "I work at a shop until five.",
+     "vi": "Mình làm ở cửa hàng đến năm giờ."
+    },
+    {
+     "id": "e059-d05",
+     "who": "A",
+     "en": "Do you relax in the evening?",
+     "vi": "Buổi tối có được nghỉ không?"
+    },
+    {
+     "id": "e059-d06",
+     "who": "B",
+     "en": "Finally, yes! I sit down and drink tea.",
+     "vi": "Cuối cùng thì có! Mình ngồi uống trà."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người thứ hai làm ở đâu?",
+     "options": [
+      "bệnh viện",
+      "cửa hàng",
+      "trường học"
+     ],
+     "answer": "cửa hàng"
+    },
+    {
+     "q": "Buổi tối người đó làm gì?",
+     "options": [
+      "ngồi uống trà",
+      "đi bộ",
+      "nấu cơm cho con"
+     ],
+     "answer": "ngồi uống trà"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r059",
+   "text": "Every day is busy for me. In the morning, I cook and clean. At ten o'clock I open my small shop. I sell drinks and snacks. My children come home at four. In the evening we eat together, and at night I study English on my phone.",
+   "vi": "Ngày nào tôi cũng bận. Sáng nấu ăn, dọn nhà. 10 giờ mở quán nhỏ bán nước và đồ ăn vặt. Bọn trẻ về lúc 4 giờ. Tối cả nhà ăn cơm, khuya tôi học tiếng Anh trên điện thoại.",
+   "questions": [
+    {
+     "q": "Người viết bán gì?",
+     "options": [
+      "quần áo",
+      "nước uống và đồ ăn vặt",
+      "rau"
+     ],
+     "answer": "nước uống và đồ ăn vặt"
+    },
+    {
+     "q": "Khi nào người viết học tiếng Anh?",
+     "options": [
+      "buổi sáng",
+      "ban đêm",
+      "buổi trưa"
+     ],
+     "answer": "ban đêm"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đầu tiên, tôi làm bữa sáng.",
+    "answers": [
+     "First, I make breakfast.",
+     "First I cook breakfast."
+    ]
+   },
+   {
+    "vi": "Sau đó tôi đi làm.",
+    "answers": [
+     "After that, I go to work.",
+     "Then I go to work."
+    ]
+   },
+   {
+    "audio_id": "e059-d06",
+    "answers": [
+     "Finally, yes! I sit down and drink tea."
+    ]
+   },
+   {
+    "audio_id": "e059-d03",
+    "answers": [
+     "And in the afternoon?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "Tell me about your day.",
+    "After that, I take my children to school."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể một ngày của mình và hỏi lại về ngày của người kia",
+  "role": "một người bạn nước ngoài mới quen"
+ },
+ "pron": {
+  "title": "Âm dài /iː/ và âm ngắn /ɪ/",
+  "explain": "sheep đọc dài, miệng cười; ship đọc ngắn, miệng thả lỏng. Nhầm là đổi nghĩa: leave và live, feel và fill.",
+  "words": [
+   {
+    "id": "w10-01",
+    "en": "leave",
+    "ipa": "liːv"
+   },
+   {
+    "id": "w10-02",
+    "en": "live",
+    "ipa": "lɪv"
+   },
+   {
+    "id": "w10-03",
+    "en": "sheep",
+    "ipa": "ʃiːp"
+   },
+   {
+    "id": "w10-04",
+    "en": "ship",
+    "ipa": "ʃɪp"
+   },
+   {
+    "id": "w10-05",
+    "en": "feel",
+    "ipa": "fiːl"
+   },
+   {
+    "id": "w10-06",
+    "en": "fill",
+    "ipa": "fɪl"
+   }
+  ]
+ }
 }

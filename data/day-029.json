@@ -1,217 +1,472 @@
 {
-  "day": 29,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Tự giới thiệu 1 phút",
-  "hero": "🎤",
-  "goal": "Cuối ngày bạn có thể: Tự giới thiệu bản thân trong khoảng 1 phút.",
-  "vocab": [
-    {
-      "id": "d029-v01",
-      "en": "introduce",
-      "vi": "giới thiệu",
-      "pron_vi": "in-trờ-đius",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d029-v02",
-      "en": "myself",
-      "vi": "bản thân tôi",
-      "pron_vi": "mai-xelf",
-      "emoji": "🙋"
-    },
-    {
-      "id": "d029-v03",
-      "en": "hobby",
-      "vi": "sở thích",
-      "pron_vi": "hó-bi",
-      "emoji": "🎨"
-    },
-    {
-      "id": "d029-v04",
-      "en": "job",
-      "vi": "công việc",
-      "pron_vi": "giob",
-      "emoji": "💼"
-    },
-    {
-      "id": "d029-v05",
-      "en": "city",
-      "vi": "thành phố",
-      "pron_vi": "xi-ti",
-      "emoji": "🏙️"
-    },
-    {
-      "id": "d029-v06",
-      "en": "country",
-      "vi": "đất nước",
-      "pron_vi": "căn-chri",
-      "emoji": "🌏"
-    },
-    {
-      "id": "d029-v07",
-      "en": "a little",
-      "vi": "một chút",
-      "pron_vi": "ờ lít-tồ",
-      "emoji": "🤏"
-    },
-    {
-      "id": "d029-v08",
-      "en": "free time",
-      "vi": "thời gian rảnh",
-      "pron_vi": "phri taim",
-      "emoji": "🕰️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d029-p01",
-      "en": "Let me introduce myself.",
-      "vi": "Để tôi tự giới thiệu.",
-      "reply_en": "Please go ahead."
-    },
-    {
-      "id": "d029-p02",
-      "en": "My name is ... and I'm ... years old.",
-      "vi": "Tên tôi là ... và tôi ... tuổi.",
-      "reply_en": "Nice to meet you."
-    },
-    {
-      "id": "d029-p03",
-      "en": "I live in ... with my family.",
-      "vi": "Tôi sống ở ... cùng gia đình.",
-      "reply_en": "That sounds nice."
-    },
-    {
-      "id": "d029-p04",
-      "en": "In my free time, I like ...",
-      "vi": "Lúc rảnh, tôi thích ...",
-      "reply_en": "That's a great hobby!"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ghép các câu thành bài giới thiệu",
-    "explain_vi": "Bài 1 phút gồm: tên, tuổi, quê, nơi sống, nghề nghiệp, gia đình, sở thích. Mỗi ý 1 câu ngắn là đủ.",
-    "examples": [
-      "Hello, my name is ... I'm from ... I live in ..."
-    ]
+ "day": 29,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Giới thiệu bản thân trong một phút",
+ "hero": "🙋",
+ "goal": "Tự giới thiệu tên, tuổi, quê, gia đình, công việc, sở thích.",
+ "vocab": [
+  {
+   "id": "e029-v01",
+   "en": "myself",
+   "vi": "bản thân tôi",
+   "emoji": "🙋",
+   "ipa": "maɪˈsɛlf"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d029-v04",
-      "options": [
-        "hobby",
-        "job",
-        "myself"
-      ],
-      "answer": "job"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d029-v03",
-      "options": [
-        "introduce",
-        "hobby",
-        "city"
-      ],
-      "answer": "hobby"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d029-v02",
-      "options": [
-        "introduce",
-        "country",
-        "myself"
-      ],
-      "answer": "myself"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d029-v06",
-      "options": [
-        "hobby",
-        "country",
-        "city"
-      ],
-      "answer": "country"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "hobby",
-          "sở thích"
-        ],
-        [
-          "free time",
-          "thời gian rảnh"
-        ],
-        [
-          "myself",
-          "bản thân tôi"
-        ],
-        [
-          "country",
-          "đất nước"
-        ],
-        [
-          "city",
-          "thành phố"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "thành phố",
-      "options": [
-        "country",
-        "introduce",
-        "city"
-      ],
-      "answer": "city"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đất nước",
-      "options": [
-        "country",
-        "city",
-        "introduce"
-      ],
-      "answer": "country"
-    },
-    {
-      "type": "arrange",
-      "vi": "Để tôi tự giới thiệu.",
-      "words": [
-        "introduce",
-        "myself.",
-        "me",
-        "Let"
-      ],
-      "answer": "Let me introduce myself."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Let me ____ myself.",
-      "options": [
-        "introduce",
-        "job",
-        "myself"
-      ],
-      "answer": "introduce"
-    }
-  ],
-  "review_from": [
-    27,
-    28
-  ],
-  "speaking": {
-    "scenario_vi": "Giáo viên phỏng vấn nhẹ nhàng: học viên tự giới thiệu 1 phút rồi trả lời vài câu hỏi",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 29/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Tự giới thiệu bản thân trong khoảng 1 phút.\nTÌNH HUỐNG: Giáo viên phỏng vấn nhẹ nhàng: học viên tự giới thiệu 1 phút rồi trả lời vài câu hỏi. Bạn đóng vai giáo viên phỏng vấn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Let me introduce myself.; My name is ... and I'm ... years old.; I live in ... with my family.; In my free time, I like ...; introduce; myself; hobby; job\nCỤM CŨ CẦN GÀI LẠI: I like music.; I don't like spicy food.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e029-v02",
+   "en": "hometown",
+   "vi": "quê quán",
+   "emoji": "🏞️",
+   "ipa": "ˈhoʊmtaʊn"
+  },
+  {
+   "id": "e029-v03",
+   "en": "married",
+   "vi": "đã kết hôn",
+   "emoji": "💍",
+   "ipa": "ˈmærid"
+  },
+  {
+   "id": "e029-v04",
+   "en": "single",
+   "vi": "độc thân",
+   "emoji": "🙂",
+   "ipa": "ˈsɪŋɡəl"
+  },
+  {
+   "id": "e029-v05",
+   "en": "job",
+   "vi": "công việc",
+   "emoji": "💼",
+   "ipa": "dʒɑːb"
+  },
+  {
+   "id": "e029-v06",
+   "en": "hobby",
+   "vi": "sở thích",
+   "emoji": "🎨",
+   "ipa": "ˈhɑːbi"
+  },
+  {
+   "id": "e029-v07",
+   "en": "favorite",
+   "vi": "yêu thích nhất",
+   "emoji": "⭐",
+   "ipa": "ˈfeɪvərɪt"
+  },
+  {
+   "id": "e029-v08",
+   "en": "also",
+   "vi": "cũng",
+   "emoji": "➕",
+   "ipa": "ˈɔːlsoʊ"
+  },
+  {
+   "id": "e029-v09",
+   "en": "because",
+   "vi": "bởi vì",
+   "emoji": "🔗",
+   "ipa": "bɪˈkʌz"
+  },
+  {
+   "id": "e029-v10",
+   "en": "everyone",
+   "vi": "mọi người",
+   "emoji": "👥",
+   "ipa": "ˈɛvrɪˌwʌn"
+  },
+  {
+   "id": "e029-v11",
+   "en": "why",
+   "vi": "tại sao",
+   "emoji": "❓",
+   "ipa": "waɪ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e029-p01",
+   "en": "Let me introduce myself.",
+   "vi": "Cho tôi tự giới thiệu.",
+   "reply_en": "Sure, go ahead."
+  },
+  {
+   "id": "e029-p02",
+   "en": "I'm married with two children.",
+   "vi": "Tôi đã lập gia đình, có hai con.",
+   "reply_en": "How old are they?"
+  },
+  {
+   "id": "e029-p03",
+   "en": "My hometown is Nam Dinh.",
+   "vi": "Quê tôi ở Nam Định.",
+   "reply_en": "Is it far from here?"
+  },
+  {
+   "id": "e029-p04",
+   "en": "My favorite food is pho.",
+   "vi": "Món tôi thích nhất là phở.",
+   "reply_en": "Mine too!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "and, but, because",
+  "explain_vi": "and là và, but là nhưng, because là bởi vì. also đứng trước động từ thường. Dùng chúng để nối câu ngắn thành câu dài.",
+  "examples": [
+   "I like tea and coffee.",
+   "I'm tired because I work at night.",
+   "I also like music."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e029-v10",
+   "say": "everyone",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mọi người",
+    "công việc",
+    "quê quán"
+   ],
+   "answer": "mọi người",
+   "show": "everyone: mọi người"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e029-v05",
+   "say": "job",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "công việc",
+    "mọi người",
+    "cũng"
+   ],
+   "answer": "công việc",
+   "show": "job: công việc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e029-v09",
+   "say": "because",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "everyone",
+    "job",
+    "because"
+   ],
+   "answer": "because",
+   "show": "because: bởi vì"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e029-v03",
+   "say": "married",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "married",
+    "myself",
+    "favorite"
+   ],
+   "answer": "married",
+   "show": "married: đã kết hôn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "myself",
+     "bản thân tôi"
+    ],
+    [
+     "why",
+     "tại sao"
+    ],
+    [
+     "hobby",
+     "sở thích"
+    ],
+    [
+     "married",
+     "đã kết hôn"
+    ],
+    [
+     "everyone",
+     "mọi người"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sở thích",
+   "options": [
+    "hobby",
+    "single",
+    "married"
+   ],
+   "answer": "hobby"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tại sao",
+   "options": [
+    "job",
+    "why",
+    "hometown"
+   ],
+   "answer": "why"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I like my job, ___ it is busy.",
+   "options": [
+    "because",
+    "or",
+    "but"
+   ],
+   "answer": "but",
+   "show": "I like my job, but it is busy."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My ___ food is rice.",
+   "options": [
+    "like",
+    "love",
+    "favorite"
+   ],
+   "answer": "favorite",
+   "show": "My favorite food is rice."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She is a teacher. She ___ likes cooking.",
+   "options": [
+    "too",
+    "also",
+    "and"
+   ],
+   "answer": "also",
+   "show": "She is a teacher. She also likes cooking."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm happy ___ today is Sunday.",
+   "options": [
+    "or",
+    "but",
+    "because"
+   ],
+   "answer": "because",
+   "show": "I'm happy because today is Sunday."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi đã lập gia đình, có hai con.",
+   "words": [
+    "married",
+    "two",
+    "I'm",
+    "with",
+    "children"
+   ],
+   "answer": "I'm married with two children",
+   "show": "I'm married with two children."
+  },
+  {
+   "type": "arrange",
+   "vi": "Quê tôi ở Nam Định.",
+   "words": [
+    "hometown",
+    "is",
+    "my",
+    "Nam",
+    "Dinh"
+   ],
+   "answer": "my hometown is Nam Dinh",
+   "show": "My hometown is Nam Dinh."
+  },
+  {
+   "type": "type",
+   "audio_id": "e029-p02",
+   "say": "I'm married with two children.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'm married with two children."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e029-d01",
+     "who": "A",
+     "en": "Hello, everyone. Let me introduce myself.",
+     "vi": "Chào mọi người. Tôi xin tự giới thiệu."
+    },
+    {
+     "id": "e029-d02",
+     "who": "A",
+     "en": "My name is Thu. I'm forty-one, and I'm from Nam Dinh.",
+     "vi": "Tôi tên Thu, 41 tuổi, quê Nam Định."
+    },
+    {
+     "id": "e029-d03",
+     "who": "A",
+     "en": "I'm married, and I have two sons.",
+     "vi": "Tôi đã có gia đình và hai con trai."
+    },
+    {
+     "id": "e029-d04",
+     "who": "B",
+     "en": "What do you do, Thu?",
+     "vi": "Chị Thu làm nghề gì?"
+    },
+    {
+     "id": "e029-d05",
+     "who": "A",
+     "en": "I'm an office worker. I also like cooking.",
+     "vi": "Tôi là nhân viên văn phòng. Tôi cũng thích nấu ăn."
+    },
+    {
+     "id": "e029-d06",
+     "who": "B",
+     "en": "What's your favorite food?",
+     "vi": "Chị thích món gì nhất?"
+    },
+    {
+     "id": "e029-d07",
+     "who": "A",
+     "en": "Pho, because it's delicious!",
+     "vi": "Phở, vì nó ngon!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Thu quê ở đâu?",
+     "options": [
+      "Huế",
+      "Nam Định",
+      "Hà Nội"
+     ],
+     "answer": "Nam Định"
+    },
+    {
+     "q": "Vì sao Thu thích phở?",
+     "options": [
+      "vì dễ nấu",
+      "vì ngon",
+      "vì rẻ"
+     ],
+     "answer": "vì ngon"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r029",
+   "text": "Hi, I'm Daniel. I'm twenty-eight and single. I come from a small town in Canada, but I live in Hanoi now because I teach English here. My hobbies are cycling and taking photos. I love Vietnamese food very much.",
+   "vi": "Chào, mình là Daniel, 28 tuổi, độc thân. Mình đến từ một thị trấn nhỏ ở Canada, nhưng giờ sống ở Hà Nội vì dạy tiếng Anh ở đây. Mình thích đạp xe và chụp ảnh. Mình rất mê món Việt.",
+   "questions": [
+    {
+     "q": "Daniel đang sống ở đâu?",
+     "options": [
+      "Hà Nội",
+      "Huế",
+      "Canada"
+     ],
+     "answer": "Hà Nội"
+    },
+    {
+     "q": "Daniel làm gì?",
+     "options": [
+      "chụp ảnh thuê",
+      "nấu ăn",
+      "dạy tiếng Anh"
+     ],
+     "answer": "dạy tiếng Anh"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi đã kết hôn và có hai con.",
+    "answers": [
+     "I am married and I have two children.",
+     "I am married with two children.",
+     "I am married and have two children."
+    ]
+   },
+   {
+    "vi": "Món tôi thích nhất là phở.",
+    "answers": [
+     "My favorite food is pho.",
+     "My favourite food is pho."
+    ]
+   },
+   {
+    "audio_id": "e029-d07",
+    "answers": [
+     "Pho, because it's delicious!"
+    ]
+   },
+   {
+    "audio_id": "e029-d01",
+    "answers": [
+     "Hello, everyone. Let me introduce myself."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "Let me introduce myself.",
+    "I'm married with two children."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tự giới thiệu khoảng một phút ở buổi gặp mặt rồi trả lời câu hỏi",
+  "role": "người chủ trì buổi gặp mặt"
+ },
+ "pron": {
+  "title": "Trọng âm của từ",
+  "explain": "Mỗi từ dài có một âm tiết đọc to, rõ và dài hơn. Đọc sai trọng âm thì người nghe khó hiểu.",
+  "words": [
+   {
+    "id": "w05-01",
+    "en": "today",
+    "ipa": "təˈdeɪ"
+   },
+   {
+    "id": "w05-02",
+    "en": "teacher",
+    "ipa": "ˈtiːtʃər"
+   },
+   {
+    "id": "w05-03",
+    "en": "hotel",
+    "ipa": "hoʊˈtɛl"
+   },
+   {
+    "id": "w05-04",
+    "en": "banana",
+    "ipa": "bəˈnænə"
+   },
+   {
+    "id": "w05-05",
+    "en": "thirteen",
+    "ipa": "θɜːrˈtiːn"
+   },
+   {
+    "id": "w05-06",
+    "en": "thirty",
+    "ipa": "ˈθɜːrti"
+   }
+  ]
+ }
 }

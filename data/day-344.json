@@ -1,0 +1,470 @@
+{
+ "day": 344,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Hỏi chuyện cho sâu",
+ "hero": "🎙️",
+ "goal": "Đặt câu hỏi mở và gợi người ta kể thêm.",
+ "vocab": [
+  {
+   "id": "e344-v01",
+   "en": "interviewee",
+   "vi": "người được hỏi chuyện",
+   "emoji": "🎤",
+   "ipa": "ˌɪntərvjuːˈiː"
+  },
+  {
+   "id": "e344-v02",
+   "en": "open-ended question",
+   "vi": "câu hỏi mở",
+   "emoji": "🔓",
+   "ipa": "ˈoʊpən ˈɛndɪd ˈkwɛstʃən"
+  },
+  {
+   "id": "e344-v03",
+   "en": "probe",
+   "vi": "gặng hỏi cho tới",
+   "emoji": "⛏️",
+   "ipa": "proʊb"
+  },
+  {
+   "id": "e344-v04",
+   "en": "off the record",
+   "vi": "nói riêng không đăng",
+   "emoji": "🤐",
+   "ipa": "ɔːf ðə ˈrɛkərd"
+  },
+  {
+   "id": "e344-v05",
+   "en": "elaborate",
+   "vi": "nói kỹ thêm",
+   "emoji": "🔍",
+   "ipa": "ɪˈlæbəˌreɪt"
+  },
+  {
+   "id": "e344-v06",
+   "en": "rapport",
+   "vi": "sự ăn ý gần gũi",
+   "emoji": "🤝",
+   "ipa": "ræˈpɔːr"
+  },
+  {
+   "id": "e344-v07",
+   "en": "candid",
+   "vi": "bộc trực, không giấu giếm",
+   "emoji": "🪟",
+   "ipa": "ˈkændɪd"
+  },
+  {
+   "id": "e344-v08",
+   "en": "recording",
+   "vi": "đoạn ghi âm",
+   "emoji": "⏺️",
+   "ipa": "rɪˈkɔːrdɪŋ"
+  },
+  {
+   "id": "e344-v09",
+   "en": "transcript",
+   "vi": "bản chép lại lời nói",
+   "emoji": "📜",
+   "ipa": "ˈtrænskrɪpt"
+  },
+  {
+   "id": "e344-v10",
+   "en": "put someone at ease",
+   "vi": "làm ai bớt e dè",
+   "emoji": "🫖",
+   "ipa": "pʊt ˈsʌmwʌn æt iːz"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e344-p01",
+   "en": "Could you tell me how it all began?",
+   "vi": "Anh kể giúp mọi chuyện bắt đầu thế nào?",
+   "reply_en": "Well, it was by accident."
+  },
+  {
+   "id": "e344-p02",
+   "en": "Could you elaborate on that?",
+   "vi": "Anh nói kỹ thêm ý đó được không?",
+   "reply_en": "Of course."
+  },
+  {
+   "id": "e344-p03",
+   "en": "What did that feel like?",
+   "vi": "Lúc đó cảm giác ra sao?",
+   "reply_en": "Terrifying."
+  },
+  {
+   "id": "e344-p04",
+   "en": "Is it all right to publish this?",
+   "vi": "Chuyện này tôi đăng được chứ?",
+   "reply_en": "Not that part."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Câu hỏi mở và câu hỏi đóng",
+  "explain_vi": "Câu đóng (Did you like it?) chỉ nhận được yes hay no. Câu mở (What was it like? How did you...? Why...?) để người ta kể.",
+  "examples": [
+   "What happened next?",
+   "How did you cope?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e344-v07",
+   "say": "candid",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bộc trực, không giấu giếm",
+    "gặng hỏi cho tới",
+    "nói riêng không đăng"
+   ],
+   "answer": "bộc trực, không giấu giếm",
+   "show": "candid: bộc trực, không giấu giếm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e344-v08",
+   "say": "recording",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đoạn ghi âm",
+    "bộc trực, không giấu giếm",
+    "làm ai bớt e dè"
+   ],
+   "answer": "đoạn ghi âm",
+   "show": "recording: đoạn ghi âm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e344-v10",
+   "say": "put someone at ease",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "interviewee",
+    "elaborate",
+    "put someone at ease"
+   ],
+   "answer": "put someone at ease",
+   "show": "put someone at ease: làm ai bớt e dè"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e344-v02",
+   "say": "open-ended question",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "candid",
+    "open-ended question",
+    "put someone at ease"
+   ],
+   "answer": "open-ended question",
+   "show": "open-ended question: câu hỏi mở"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "interviewee",
+     "người được hỏi chuyện"
+    ],
+    [
+     "probe",
+     "gặng hỏi cho tới"
+    ],
+    [
+     "elaborate",
+     "nói kỹ thêm"
+    ],
+    [
+     "transcript",
+     "bản chép lại lời nói"
+    ],
+    [
+     "off the record",
+     "nói riêng không đăng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nói kỹ thêm",
+   "options": [
+    "elaborate",
+    "probe",
+    "open-ended question"
+   ],
+   "answer": "elaborate"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bản chép lại lời nói",
+   "options": [
+    "put someone at ease",
+    "transcript",
+    "interviewee"
+   ],
+   "answer": "transcript"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She soon put me at ___.",
+   "options": [
+    "easy",
+    "easily",
+    "ease"
+   ],
+   "answer": "ease",
+   "show": "She soon put me at ease."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could you elaborate ___ that?",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "on",
+   "show": "Could you elaborate on that?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What was it ___ to live through the war?",
+   "options": [
+    "like",
+    "as",
+    "similar"
+   ],
+   "answer": "like",
+   "show": "What was it like to live through the war?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let's keep this ___ the record.",
+   "options": [
+    "away",
+    "out",
+    "off"
+   ],
+   "answer": "off",
+   "show": "Let's keep this off the record."
+  },
+  {
+   "type": "arrange",
+   "vi": "Anh kể giúp mọi chuyện bắt đầu thế nào?",
+   "words": [
+    "how",
+    "it",
+    "tell",
+    "Could",
+    "me",
+    "you",
+    "began",
+    "all"
+   ],
+   "answer": "Could you tell me how it all began",
+   "show": "Could you tell me how it all began?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Lúc đó cảm giác ra sao?",
+   "words": [
+    "feel",
+    "did",
+    "what",
+    "like",
+    "that"
+   ],
+   "answer": "what did that feel like",
+   "show": "What did that feel like?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e344-p04",
+   "say": "Is it all right to publish this?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Is it all right to publish this?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e344-d01",
+     "who": "A",
+     "en": "You've caught thousands of snakes. Were you ever afraid?",
+     "vi": ""
+    },
+    {
+     "id": "e344-d02",
+     "who": "B",
+     "en": "Yes.",
+     "vi": ""
+    },
+    {
+     "id": "e344-d03",
+     "who": "A",
+     "en": "Could you say more about that?",
+     "vi": ""
+    },
+    {
+     "id": "e344-d04",
+     "who": "B",
+     "en": "The first hundred times.",
+     "vi": ""
+    },
+    {
+     "id": "e344-d05",
+     "who": "A",
+     "en": "What changed after that?",
+     "vi": ""
+    },
+    {
+     "id": "e344-d06",
+     "who": "B",
+     "en": "I stopped thinking about the snake and watched it instead.",
+     "vi": ""
+    },
+    {
+     "id": "e344-d07",
+     "who": "A",
+     "en": "What's the difference?",
+     "vi": ""
+    },
+    {
+     "id": "e344-d08",
+     "who": "B",
+     "en": "The snake in your head is bigger, and it always wants to bite you.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the interviewee's job?",
+     "options": [
+      "Catching snakes",
+      "Teaching",
+      "Fishing"
+     ],
+     "answer": "Catching snakes"
+    },
+    {
+     "q": "What changed the fear?",
+     "options": [
+      "Watching the snake instead of imagining it",
+      "Buying better gloves",
+      "Catching only small ones"
+     ],
+     "answer": "Watching the snake instead of imagining it"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r344",
+   "text": "For a school project my daughter had to interview someone with an unusual job, and she chose the woman who washes the bodies of the dead before funerals in our district. I was uneasy. Children ask things. She began badly, with questions that could be answered in one word, and received one word each time. Then she came to the end of her list. There was a pause, and because she is ten and had nothing else prepared, she asked the thing that she actually wanted to know. \"Do you talk to them?\" The woman put down her tea. She was quiet so long that I began to apologize. \"Every one,\" she said. \"I tell them what I'm doing, so they're not startled.\" She then talked for nearly two hours. Driving home, my daughter said that it had gone quite well after the questions stopped.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did the first questions fail?",
+     "options": [
+      "They were rude",
+      "They were too long",
+      "They could be answered in one word"
+     ],
+     "answer": "They could be answered in one word"
+    },
+    {
+     "q": "Which question made the woman open up?",
+     "options": [
+      "How much she earned",
+      "When she had started",
+      "Whether she talked to the dead"
+     ],
+     "answer": "Whether she talked to the dead"
+    },
+    {
+     "q": "Why was the last question better than the others?",
+     "options": [
+      "Her teacher had written it",
+      "She really wanted to know the answer",
+      "It was very short"
+     ],
+     "answer": "She really wanted to know the answer"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn nói kỹ hơn được không?",
+    "answers": [
+     "Could you elaborate?",
+     "Could you say more about that?",
+     "Can you tell me more about that?",
+     "Could you explain that in more detail?"
+    ]
+   },
+   {
+    "vi": "Công việc đó như thế nào?",
+    "answers": [
+     "What is that job like?",
+     "What is the job like?",
+     "What is that work like?"
+    ]
+   },
+   {
+    "audio_id": "e344-d05",
+    "answers": [
+     "What changed after that?"
+    ]
+   },
+   {
+    "audio_id": "e344-d07",
+    "answers": [
+     "What's the difference?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Bạn được phỏng vấn một người làm nghề lạ. Viết sáu câu hỏi và giải thích một câu.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phỏng vấn một người làm nghề lạ cho đài phường",
+  "role": "người bắt rắn kiệm lời"
+ },
+ "pron": {
+  "title": "Ngữ điệu khi trình bày",
+  "explain": "Xuống giọng dứt khoát khi hết ý, giữ giọng hơi cao khi còn nói tiếp. Đều đều một giọng khiến người nghe lơ đãng dù câu cú đúng hết.",
+  "words": [
+   {
+    "id": "w58-01",
+    "en": "first, the price",
+    "ipa": "fɜːrst ðə praɪs"
+   },
+   {
+    "id": "w58-02",
+    "en": "second, the time",
+    "ipa": "ˈsɛkənd ðə taɪm"
+   },
+   {
+    "id": "w58-03",
+    "en": "thank you for listening",
+    "ipa": "θæŋk juː fɔːr ˈlɪsənɪŋ"
+   },
+   {
+    "id": "w58-04",
+    "en": "are there any questions",
+    "ipa": "ɑːr ðɛr ˈɛni ˈkwɛstʃənz"
+   }
+  ]
+ }
+}

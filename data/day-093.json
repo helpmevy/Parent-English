@@ -1,263 +1,465 @@
 {
-  "day": 93,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Xe buýt, tàu, taxi, Grab",
-  "hero": "🚕",
-  "goal": "Cuối ngày bạn có thể: mua vé và đi lại bằng phương tiện công cộng.",
-  "vocab": [
-    {
-      "id": "d093-v01",
-      "en": "ticket",
-      "vi": "vé",
-      "emoji": "🎫"
-    },
-    {
-      "id": "d093-v02",
-      "en": "one-way",
-      "vi": "một chiều",
-      "emoji": "➡️"
-    },
-    {
-      "id": "d093-v03",
-      "en": "return ticket",
-      "vi": "vé khứ hồi",
-      "emoji": "🔁"
-    },
-    {
-      "id": "d093-v04",
-      "en": "platform",
-      "vi": "sân ga",
-      "emoji": "🚉"
-    },
-    {
-      "id": "d093-v05",
-      "en": "driver",
-      "vi": "tài xế",
-      "emoji": "🧑‍✈️"
-    },
-    {
-      "id": "d093-v06",
-      "en": "fare",
-      "vi": "giá vé",
-      "emoji": "💵"
-    },
-    {
-      "id": "d093-v07",
-      "en": "app",
-      "vi": "ứng dụng",
-      "emoji": "📱"
-    },
-    {
-      "id": "d093-v08",
-      "en": "stop",
-      "vi": "điểm dừng",
-      "emoji": "🚏"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d093-p01",
-      "en": "One ticket to the city center, please.",
-      "vi": "Cho tôi một vé vào trung tâm.",
-      "reply_en": "One-way or return?"
-    },
-    {
-      "id": "d093-p02",
-      "en": "What time is the next bus?",
-      "vi": "Chuyến xe buýt tiếp theo mấy giờ?",
-      "reply_en": "In ten minutes."
-    },
-    {
-      "id": "d093-p03",
-      "en": "Which platform does the train leave from?",
-      "vi": "Tàu chạy từ sân ga nào?",
-      "reply_en": "Platform three."
-    },
-    {
-      "id": "d093-p04",
-      "en": "Can you take me to the airport?",
-      "vi": "Bạn chở tôi ra sân bay được không?",
-      "reply_en": "Sure, get in."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Which...?",
-    "explain_vi": "Which dùng khi có sự lựa chọn giới hạn: Which bus goes to the airport? Which platform? Which stop?",
-    "examples": [
-      "Which bus goes there?"
-    ]
+ "day": 93,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Lịch đã hẹn: hiện tại tiếp diễn",
+ "hero": "🗓️",
+ "goal": "Nói về lịch hẹn đã sắp xếp.",
+ "vocab": [
+  {
+   "id": "e093-v01",
+   "en": "schedule",
+   "vi": "lịch trình",
+   "emoji": "🗓️",
+   "ipa": "ˈskɛdʒuːl"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d093-v08",
-      "options": [
-        "ticket",
-        "stop",
-        "return ticket"
-      ],
-      "answer": "stop"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d093-v06",
-      "options": [
-        "driver",
-        "fare",
-        "app"
-      ],
-      "answer": "fare"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d093-v05",
-      "options": [
-        "one-way",
-        "driver",
-        "return ticket"
-      ],
-      "answer": "driver"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d093-v03",
-      "options": [
-        "return ticket",
-        "ticket",
-        "one-way"
-      ],
-      "answer": "return ticket"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "one-way",
-          "một chiều"
-        ],
-        [
-          "app",
-          "ứng dụng"
-        ],
-        [
-          "driver",
-          "tài xế"
-        ],
-        [
-          "fare",
-          "giá vé"
-        ],
-        [
-          "stop",
-          "điểm dừng"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "giá vé",
-      "options": [
-        "stop",
-        "one-way",
-        "fare"
-      ],
-      "answer": "fare"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "vé",
-      "options": [
-        "ticket",
-        "platform",
-        "app"
-      ],
-      "answer": "ticket"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cho tôi một vé vào trung tâm.",
-      "words": [
-        "to",
-        "One",
-        "the",
-        "please.",
-        "ticket",
-        "city",
-        "center,"
-      ],
-      "answer": "One ticket to the city center, please."
-    },
-    {
-      "type": "arrange",
-      "vi": "Chuyến xe buýt tiếp theo mấy giờ?",
-      "words": [
-        "bus?",
-        "next",
-        "the",
-        "What",
-        "time",
-        "is"
-      ],
-      "answer": "What time is the next bus?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tàu chạy từ sân ga nào?",
-      "words": [
-        "does",
-        "leave",
-        "Which",
-        "platform",
-        "train",
-        "the",
-        "from?"
-      ],
-      "answer": "Which platform does the train leave from?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn chở tôi ra sân bay được không?",
-      "words": [
-        "airport?",
-        "you",
-        "take",
-        "Can",
-        "the",
-        "to",
-        "me"
-      ],
-      "answer": "Can you take me to the airport?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "One ticket to the ____ center, please.",
-      "options": [
-        "ticket",
-        "driver",
-        "city"
-      ],
-      "answer": "city"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What time is ____ next bus?",
-      "options": [
-        "driver",
-        "the",
-        "platform"
-      ],
-      "answer": "the"
-    }
-  ],
-  "review_from": [
-    91,
-    92
-  ],
-  "speaking": {
-    "scenario_vi": "Mua vé và đi lại bằng phương tiện công cộng",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 93/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Mua vé và đi lại bằng phương tiện công cộng\nTÌNH HUỐNG: Mua vé và đi lại bằng phương tiện công cộng. Bạn đóng vai nhân viên bán vé; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): One ticket to the city center, please.; What time is the next bus?; Which platform does the train leave from?; Can you take me to the airport?; ticket; one-way; return ticket; platform\nCỤM CŨ CẦN GÀI LẠI: Go straight for two blocks.; Turn left at the traffic light.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e093-v02",
+   "en": "arrange",
+   "vi": "sắp xếp",
+   "emoji": "🧩",
+   "ipa": "əˈreɪndʒ"
+  },
+  {
+   "id": "e093-v03",
+   "en": "dentist",
+   "vi": "nha sĩ",
+   "emoji": "🦷",
+   "ipa": "ˈdɛntɪst"
+  },
+  {
+   "id": "e093-v04",
+   "en": "parent-teacher meeting",
+   "vi": "họp phụ huynh",
+   "emoji": "🏫",
+   "ipa": "ˈpɛrənt ˈtiːtʃər ˈmiːtɪŋ"
+  },
+  {
+   "id": "e093-v05",
+   "en": "haircut",
+   "vi": "cắt tóc",
+   "emoji": "💇",
+   "ipa": "ˈhɛrkʌt"
+  },
+  {
+   "id": "e093-v06",
+   "en": "client",
+   "vi": "khách hàng",
+   "emoji": "🤝",
+   "ipa": "klaɪənt"
+  },
+  {
+   "id": "e093-v07",
+   "en": "available",
+   "vi": "có thể gặp",
+   "emoji": "🆓",
+   "ipa": "əˈveɪləbəl"
+  },
+  {
+   "id": "e093-v08",
+   "en": "tonight",
+   "vi": "tối nay",
+   "emoji": "🌃",
+   "ipa": "təˈnaɪt"
+  },
+  {
+   "id": "e093-v09",
+   "en": "the day after tomorrow",
+   "vi": "ngày kia",
+   "emoji": "⏭️",
+   "ipa": "ðə deɪ ˈæftər təˈmɑːroʊ"
+  },
+  {
+   "id": "e093-v10",
+   "en": "calendar",
+   "vi": "lịch",
+   "emoji": "📆",
+   "ipa": "ˈkæləndər"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e093-p01",
+   "en": "I'm seeing the dentist on Monday.",
+   "vi": "Thứ Hai tôi có hẹn nha sĩ.",
+   "reply_en": "What time?"
+  },
+  {
+   "id": "e093-p02",
+   "en": "Are you doing anything tonight?",
+   "vi": "Tối nay bạn có bận gì không?",
+   "reply_en": "No, I'm not."
+  },
+  {
+   "id": "e093-p03",
+   "en": "We're meeting at the café at three.",
+   "vi": "Chúng ta gặp ở quán lúc ba giờ.",
+   "reply_en": "Perfect. See you there."
+  },
+  {
+   "id": "e093-p04",
+   "en": "I'm not available on Friday. I'm working.",
+   "vi": "Thứ Sáu tôi không rảnh, tôi đi làm.",
+   "reply_en": "How about Saturday?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Tiếp diễn chỉ tương lai",
+  "explain_vi": "Lịch đã hẹn, đã sắp xếp với người khác dùng am, is, are + V-ing kèm mốc thời gian tương lai.",
+  "examples": [
+   "I'm flying to Hue on Sunday.",
+   "She's having lunch with us tomorrow."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e093-v06",
+   "say": "client",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khách hàng",
+    "họp phụ huynh",
+    "lịch"
+   ],
+   "answer": "khách hàng",
+   "show": "client: khách hàng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e093-v07",
+   "say": "available",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "có thể gặp",
+    "nha sĩ",
+    "lịch"
+   ],
+   "answer": "có thể gặp",
+   "show": "available: có thể gặp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e093-v10",
+   "say": "calendar",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "arrange",
+    "available",
+    "calendar"
+   ],
+   "answer": "calendar",
+   "show": "calendar: lịch"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e093-v02",
+   "say": "arrange",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "arrange",
+    "haircut",
+    "tonight"
+   ],
+   "answer": "arrange",
+   "show": "arrange: sắp xếp"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "schedule",
+     "lịch trình"
+    ],
+    [
+     "available",
+     "có thể gặp"
+    ],
+    [
+     "client",
+     "khách hàng"
+    ],
+    [
+     "arrange",
+     "sắp xếp"
+    ],
+    [
+     "dentist",
+     "nha sĩ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "họp phụ huynh",
+   "options": [
+    "available",
+    "parent-teacher meeting",
+    "client"
+   ],
+   "answer": "parent-teacher meeting"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lịch trình",
+   "options": [
+    "the day after tomorrow",
+    "schedule",
+    "available"
+   ],
+   "answer": "schedule"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm ___ anything on Sunday. I'm free.",
+   "options": [
+    "no doing",
+    "not do",
+    "not doing"
+   ],
+   "answer": "not doing",
+   "show": "I'm not doing anything on Sunday. I'm free."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We ___ dinner with my boss on Friday.",
+   "options": [
+    "have had",
+    "are having",
+    "having"
+   ],
+   "answer": "are having",
+   "show": "We are having dinner with my boss on Friday."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She's ___ to Japan next month.",
+   "options": [
+    "flying",
+    "fly",
+    "flies"
+   ],
+   "answer": "flying",
+   "show": "She's flying to Japan next month."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What are you ___ this evening?",
+   "options": [
+    "did",
+    "doing",
+    "do"
+   ],
+   "answer": "doing",
+   "show": "What are you doing this evening?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tối nay bạn có bận gì không?",
+   "words": [
+    "doing",
+    "Are",
+    "anything",
+    "you",
+    "tonight"
+   ],
+   "answer": "Are you doing anything tonight",
+   "show": "Are you doing anything tonight?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Thứ Hai tôi có hẹn nha sĩ.",
+   "words": [
+    "the",
+    "seeing",
+    "dentist",
+    "Monday",
+    "I'm",
+    "on"
+   ],
+   "answer": "I'm seeing the dentist on Monday",
+   "show": "I'm seeing the dentist on Monday.",
+   "also": [
+    "on monday i'm seeing the dentist"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e093-p02",
+   "say": "Are you doing anything tonight?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Are you doing anything tonight?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e093-d01",
+     "who": "A",
+     "en": "Can we meet this week?",
+     "vi": "Tuần này mình gặp được không?"
+    },
+    {
+     "id": "e093-d02",
+     "who": "B",
+     "en": "Let me check my calendar. I'm working late tomorrow.",
+     "vi": "Để mình xem lịch. Mai mình làm muộn."
+    },
+    {
+     "id": "e093-d03",
+     "who": "A",
+     "en": "How about Wednesday?",
+     "vi": "Thế thứ Tư?"
+    },
+    {
+     "id": "e093-d04",
+     "who": "B",
+     "en": "On Wednesday I'm taking my mother to the dentist.",
+     "vi": "Thứ Tư mình đưa mẹ đi nha sĩ."
+    },
+    {
+     "id": "e093-d05",
+     "who": "A",
+     "en": "Are you free on Thursday night?",
+     "vi": "Tối thứ Năm rảnh không?"
+    },
+    {
+     "id": "e093-d06",
+     "who": "B",
+     "en": "Yes, I'm not doing anything. Let's meet at seven.",
+     "vi": "Rảnh, không bận gì. Bảy giờ gặp nhé."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why can't they meet on Wednesday?",
+     "options": [
+      "They are both on vacation",
+      "One of them is working late",
+      "One of them is taking Mom to the dentist"
+     ],
+     "answer": "One of them is taking Mom to the dentist"
+    },
+    {
+     "q": "When will they meet?",
+     "options": [
+      "Thursday at seven",
+      "Wednesday at seven",
+      "Friday at noon"
+     ],
+     "answer": "Thursday at seven"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r093",
+   "text": "My week is already full. On Monday I'm having lunch with a client. On Tuesday evening I'm going to my son's parent-teacher meeting. On Friday we're flying to Phu Quoc for three days. So if you want to see me, please come on Wednesday! When we come back, my mother is staying with us for a week. She doesn't like restaurants, so we aren't eating out. She's teaching my wife to make her famous fish soup on Tuesday, and the whole family is visiting my uncle on Thursday. And the weekend after that? I'm not doing anything. I'm sleeping!",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What is the writer doing on Tuesday?",
+     "options": [
+      "Going to a school meeting",
+      "Flying to Phu Quoc",
+      "Meeting a client"
+     ],
+     "answer": "Going to a school meeting"
+    },
+    {
+     "q": "Which day can you see the writer?",
+     "options": [
+      "Friday",
+      "Wednesday",
+      "Monday"
+     ],
+     "answer": "Wednesday"
+    },
+    {
+     "q": "What is the writer's mother teaching?",
+     "options": [
+      "How to make fish soup",
+      "How to fly a kite",
+      "How to save money"
+     ],
+     "answer": "How to make fish soup"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tối nay bạn làm gì?",
+    "answers": [
+     "What are you doing tonight?"
+    ]
+   },
+   {
+    "vi": "Thứ Hai tôi đi gặp nha sĩ.",
+    "answers": [
+     "I am seeing the dentist on Monday.",
+     "I am going to the dentist on Monday."
+    ]
+   },
+   {
+    "audio_id": "e093-d06",
+    "answers": [
+     "Yes, I'm not doing anything. Let's meet at seven."
+    ]
+   },
+   {
+    "audio_id": "e093-d02",
+    "answers": [
+     "Let me check my calendar. I'm working late tomorrow."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết lịch hẹn tuần này của bạn: ngày nào, gặp ai, lúc mấy giờ.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Sắp lịch gặp nhau giữa hai người bận rộn",
+  "role": "một người quen đang muốn hẹn gặp tôi"
+ },
+ "pron": {
+  "title": "Cụm phụ âm cuối -nd, -st, -ks",
+  "explain": "and, last, thanks: đọc đủ cả hai âm cuối. Người Việt hay đọc thiếu một âm, ví dụ last thành las.",
+  "words": [
+   {
+    "id": "w16-01",
+    "en": "and",
+    "ipa": "ænd"
+   },
+   {
+    "id": "w16-02",
+    "en": "last",
+    "ipa": "læst"
+   },
+   {
+    "id": "w16-03",
+    "en": "next",
+    "ipa": "nɛkst"
+   },
+   {
+    "id": "w16-04",
+    "en": "thanks",
+    "ipa": "θæŋks"
+   },
+   {
+    "id": "w16-05",
+    "en": "friend",
+    "ipa": "frɛnd"
+   },
+   {
+    "id": "w16-06",
+    "en": "books",
+    "ipa": "bʊks"
+   }
+  ]
+ }
 }

@@ -1,0 +1,467 @@
+{
+ "day": 293,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Tóm tắt một bài đọc",
+ "hero": "📄",
+ "goal": "Tìm ý chính và kể lại bằng lời của mình.",
+ "vocab": [
+  {
+   "id": "e293-v01",
+   "en": "article",
+   "vi": "bài báo",
+   "emoji": "📰",
+   "ipa": "ˈɑːrtɪkəl"
+  },
+  {
+   "id": "e293-v02",
+   "en": "author",
+   "vi": "tác giả",
+   "emoji": "✍️",
+   "ipa": "ˈɔːθər"
+  },
+  {
+   "id": "e293-v03",
+   "en": "main idea",
+   "vi": "ý chính",
+   "emoji": "🎯",
+   "ipa": "meɪn aɪˈdiə"
+  },
+  {
+   "id": "e293-v04",
+   "en": "summarize",
+   "vi": "tóm tắt",
+   "emoji": "🗜️",
+   "ipa": "ˈsʌməˌraɪz"
+  },
+  {
+   "id": "e293-v05",
+   "en": "paragraph",
+   "vi": "đoạn văn",
+   "emoji": "📑",
+   "ipa": "ˈpærəˌɡræf"
+  },
+  {
+   "id": "e293-v06",
+   "en": "quotation",
+   "vi": "câu trích dẫn",
+   "emoji": "💬",
+   "ipa": "kwoʊˈteɪʃən"
+  },
+  {
+   "id": "e293-v07",
+   "en": "point out",
+   "vi": "chỉ ra",
+   "emoji": "👉",
+   "ipa": "pɔɪnt aʊt"
+  },
+  {
+   "id": "e293-v08",
+   "en": "overview",
+   "vi": "cái nhìn bao quát",
+   "emoji": "🦅",
+   "ipa": "ˈoʊvərˌvjuː"
+  },
+  {
+   "id": "e293-v09",
+   "en": "skim",
+   "vi": "đọc lướt",
+   "emoji": "💨",
+   "ipa": "skɪm"
+  },
+  {
+   "id": "e293-v10",
+   "en": "in short",
+   "vi": "nói gọn lại",
+   "emoji": "✂️",
+   "ipa": "ɪn ʃɔːrt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e293-p01",
+   "en": "The article is about working from home.",
+   "vi": "Bài báo nói về làm việc tại nhà.",
+   "reply_en": "What's the main point?"
+  },
+  {
+   "id": "e293-p02",
+   "en": "The author argues that it saves time.",
+   "vi": "Tác giả lập luận rằng nó đỡ tốn thời giờ.",
+   "reply_en": "Do you agree?"
+  },
+  {
+   "id": "e293-p03",
+   "en": "She also points out some drawbacks.",
+   "vi": "Cô ấy cũng chỉ ra vài nhược điểm.",
+   "reply_en": "Such as?"
+  },
+  {
+   "id": "e293-p04",
+   "en": "In short, it suits some people but not all.",
+   "vi": "Tóm lại, nó hợp người này mà không hợp người kia.",
+   "reply_en": "Thanks, that's all I need."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Khung tóm tắt",
+  "explain_vi": "The article is about... The main point is that... The author also says... Finally,... Dùng lời của mình và bỏ chi tiết vụn.",
+  "examples": [
+   "It argues that...",
+   "It concludes that..."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e293-v05",
+   "say": "paragraph",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tác giả",
+    "đoạn văn",
+    "bài báo"
+   ],
+   "answer": "đoạn văn",
+   "show": "paragraph: đoạn văn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e293-v01",
+   "say": "article",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bài báo",
+    "câu trích dẫn",
+    "tóm tắt"
+   ],
+   "answer": "bài báo",
+   "show": "article: bài báo"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e293-v08",
+   "say": "overview",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "quotation",
+    "in short",
+    "overview"
+   ],
+   "answer": "overview",
+   "show": "overview: cái nhìn bao quát"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e293-v04",
+   "say": "summarize",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "summarize",
+    "overview",
+    "main idea"
+   ],
+   "answer": "summarize",
+   "show": "summarize: tóm tắt"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "summarize",
+     "tóm tắt"
+    ],
+    [
+     "paragraph",
+     "đoạn văn"
+    ],
+    [
+     "in short",
+     "nói gọn lại"
+    ],
+    [
+     "author",
+     "tác giả"
+    ],
+    [
+     "skim",
+     "đọc lướt"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ý chính",
+   "options": [
+    "main idea",
+    "skim",
+    "quotation"
+   ],
+   "answer": "main idea"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nói gọn lại",
+   "options": [
+    "in short",
+    "summarize",
+    "quotation"
+   ],
+   "answer": "in short"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The article is ___ healthy eating.",
+   "options": [
+    "at",
+    "of",
+    "about"
+   ],
+   "answer": "about",
+   "show": "The article is about healthy eating."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can you summarize it ___ two sentences?",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "in",
+   "show": "Can you summarize it in two sentences?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ short, it's worth reading.",
+   "options": [
+    "In",
+    "On",
+    "At"
+   ],
+   "answer": "In",
+   "show": "In short, it's worth reading."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The author points ___ that prices vary.",
+   "options": [
+    "up",
+    "out",
+    "off"
+   ],
+   "answer": "out",
+   "show": "The author points out that prices vary."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy cũng chỉ ra vài nhược điểm.",
+   "words": [
+    "out",
+    "also",
+    "some",
+    "she",
+    "drawbacks",
+    "points"
+   ],
+   "answer": "she also points out some drawbacks",
+   "show": "She also points out some drawbacks."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bài báo nói về làm việc tại nhà.",
+   "words": [
+    "article",
+    "home",
+    "about",
+    "working",
+    "the",
+    "from",
+    "is"
+   ],
+   "answer": "the article is about working from home",
+   "show": "The article is about working from home."
+  },
+  {
+   "type": "type",
+   "audio_id": "e293-p01",
+   "say": "The article is about working from home.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The article is about working from home."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e293-d01",
+     "who": "A",
+     "en": "Did you read that article I sent?",
+     "vi": ""
+    },
+    {
+     "id": "e293-d02",
+     "who": "B",
+     "en": "I skimmed it. It was long.",
+     "vi": ""
+    },
+    {
+     "id": "e293-d03",
+     "who": "A",
+     "en": "So what's it about? Tell me in three sentences.",
+     "vi": ""
+    },
+    {
+     "id": "e293-d04",
+     "who": "B",
+     "en": "All right. It says small markets are disappearing in many towns.",
+     "vi": ""
+    },
+    {
+     "id": "e293-d05",
+     "who": "A",
+     "en": "Why?",
+     "vi": ""
+    },
+    {
+     "id": "e293-d06",
+     "who": "B",
+     "en": "The main reason is that young people prefer shopping online.",
+     "vi": ""
+    },
+    {
+     "id": "e293-d07",
+     "who": "A",
+     "en": "Does the author offer a solution?",
+     "vi": ""
+    },
+    {
+     "id": "e293-d08",
+     "who": "B",
+     "en": "She suggests markets should open in the evening, when people are free.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the article about?",
+     "options": [
+      "Small markets disappearing",
+      "Online games",
+      "Evening classes"
+     ],
+     "answer": "Small markets disappearing"
+    },
+    {
+     "q": "What does the author suggest?",
+     "options": [
+      "Opening markets in the evening",
+      "Building supermarkets",
+      "Banning online shops"
+     ],
+     "answer": "Opening markets in the evening"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r293",
+   "text": "The article, written by a doctor, looks at why so many office workers have bad backs. Her main idea is that the chair is not really the problem. Expensive chairs, she points out, are bought by people who then sit in them for even longer. The body is not designed to hold any position, however correct, for eight hours. She reviews several studies and concludes that moving often matters more than sitting perfectly. Standing up for two minutes every half hour appears to help. So does walking while on the telephone. She admits that the evidence is not complete, and that people with serious pain should see a specialist. In her final paragraph she confesses that she wrote the whole article without standing up once, and that she cannot recommend the experience.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What is the doctor's main idea?",
+     "options": [
+      "People should stand all day",
+      "Moving often matters more than the chair",
+      "Expensive chairs solve the problem"
+     ],
+     "answer": "Moving often matters more than the chair"
+    },
+    {
+     "q": "What does she confess at the end?",
+     "options": [
+      "She has never had back pain",
+      "She dislikes doctors",
+      "She never stood up while writing it"
+     ],
+     "answer": "She never stood up while writing it"
+    },
+    {
+     "q": "How often should people stand up, according to the doctor?",
+     "options": [
+      "Once a day",
+      "Every two hours",
+      "Every half hour"
+     ],
+     "answer": "Every half hour"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bài báo này nói về ô nhiễm không khí.",
+    "answers": [
+     "This article is about air pollution.",
+     "The article is about air pollution."
+    ]
+   },
+   {
+    "vi": "Tóm lại, tác giả đồng ý.",
+    "answers": [
+     "In short, the author agrees.",
+     "In short, the writer agrees."
+    ]
+   },
+   {
+    "audio_id": "e293-d07",
+    "answers": [
+     "Does the author offer a solution?"
+    ]
+   },
+   {
+    "audio_id": "e293-d01",
+    "answers": [
+     "Did you read that article I sent?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Tóm tắt một bài báo hoặc video bạn mới xem cho người không có thời gian.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tóm tắt bài báo cho người không có giờ đọc",
+  "role": "một người bận rộn chỉ muốn nghe ý chính"
+ },
+ "pron": {
+  "title": "Ngữ điệu khi không đồng tình",
+  "explain": "Nói chậm và mềm ở phần công nhận, nghỉ một nhịp rồi mới tới but. Nói cụt ngủn dễ nghe như gắt, dù chữ nghĩa rất lịch sự.",
+  "words": [
+   {
+    "id": "w49-01",
+    "en": "I see your point, but",
+    "ipa": "aɪ siː jʊr pɔɪnt bʌt"
+   },
+   {
+    "id": "w49-02",
+    "en": "that's true, but",
+    "ipa": "ðæts truː bʌt"
+   },
+   {
+    "id": "w49-03",
+    "en": "I'm not so sure",
+    "ipa": "aɪm nɑːt soʊ ʃʊr"
+   },
+   {
+    "id": "w49-04",
+    "en": "do you really think so",
+    "ipa": "duː juː ˈriəli θɪŋk soʊ"
+   }
+  ]
+ }
+}

@@ -1,243 +1,464 @@
 {
-  "day": 68,
-  "month": 3,
-  "type": "learn",
-  "level": "A2",
-  "title": "Quá khứ đơn có quy tắc",
-  "hero": "🕰️",
-  "goal": "Cuối ngày bạn có thể: kể việc đã làm bằng động từ có quy tắc.",
-  "vocab": [
-    {
-      "id": "d068-v01",
-      "en": "work, worked",
-      "vi": "làm việc → đã làm",
-      "pron_vi": "guớc, guớc-t",
-      "emoji": "💼"
-    },
-    {
-      "id": "d068-v02",
-      "en": "cook, cooked",
-      "vi": "nấu → đã nấu",
-      "pron_vi": "cúc, cúc-t",
-      "emoji": "🍳"
-    },
-    {
-      "id": "d068-v03",
-      "en": "clean, cleaned",
-      "vi": "dọn → đã dọn",
-      "pron_vi": "clin, clin-d",
-      "emoji": "🧹"
-    },
-    {
-      "id": "d068-v04",
-      "en": "watch, watched",
-      "vi": "xem → đã xem",
-      "pron_vi": "goát-ch, goát-ch-t",
-      "emoji": "📺"
-    },
-    {
-      "id": "d068-v05",
-      "en": "visit, visited",
-      "vi": "thăm → đã thăm",
-      "pron_vi": "vi-zịt, vi-zí-tịd",
-      "emoji": "🏡"
-    },
-    {
-      "id": "d068-v06",
-      "en": "walk, walked",
-      "vi": "đi bộ → đã đi bộ",
-      "pron_vi": "guók, guók-t",
-      "emoji": "🚶"
-    },
-    {
-      "id": "d068-v07",
-      "en": "call, called",
-      "vi": "gọi → đã gọi",
-      "pron_vi": "côl, côl-d",
-      "emoji": "📞"
-    },
-    {
-      "id": "d068-v08",
-      "en": "study, studied",
-      "vi": "học → đã học",
-      "pron_vi": "xtă-đi, xtă-đíd",
-      "emoji": "📚"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d068-p01",
-      "en": "I cooked dinner last night.",
-      "vi": "Tối qua tôi đã nấu bữa tối.",
-      "reply_en": "What did you cook?"
-    },
-    {
-      "id": "d068-p02",
-      "en": "We visited my grandmother.",
-      "vi": "Chúng tôi đã thăm bà.",
-      "reply_en": "How is she?"
-    },
-    {
-      "id": "d068-p03",
-      "en": "She walked to the market.",
-      "vi": "Cô ấy đã đi bộ ra chợ.",
-      "reply_en": "It's not far."
-    },
-    {
-      "id": "d068-p04",
-      "en": "He studied English yesterday.",
-      "vi": "Hôm qua anh ấy học tiếng Anh.",
-      "reply_en": "Good."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Động từ có quy tắc + ed",
-    "explain_vi": "Quá khứ đơn: động từ + ed (work thành worked). Tận cùng e chỉ thêm d (live thành lived). Tận cùng phụ âm + y đổi y thành ied (study thành studied).",
-    "examples": [
-      "I worked.",
-      "She lived there."
-    ]
+ "day": 68,
+ "month": 3,
+ "type": "learn",
+ "level": "A1+",
+ "title": "Bất quy tắc 1: went, had, got, saw, ate",
+ "hero": "🚶",
+ "goal": "Kể chuyện với năm động từ bất quy tắc thông dụng.",
+ "vocab": [
+  {
+   "id": "e068-v01",
+   "en": "went",
+   "vi": "đã đi",
+   "emoji": "🚶",
+   "ipa": "wɛnt"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d068-v03",
-      "options": [
-        "cook, cooked",
-        "walk, walked",
-        "clean, cleaned"
-      ],
-      "answer": "clean, cleaned"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d068-v04",
-      "options": [
-        "study, studied",
-        "watch, watched",
-        "call, called"
-      ],
-      "answer": "watch, watched"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d068-v08",
-      "options": [
-        "study, studied",
-        "work, worked",
-        "cook, cooked"
-      ],
-      "answer": "study, studied"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d068-v02",
-      "options": [
-        "cook, cooked",
-        "visit, visited",
-        "watch, watched"
-      ],
-      "answer": "cook, cooked"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "walk, walked",
-          "đi bộ → đã đi bộ"
-        ],
-        [
-          "work, worked",
-          "làm việc → đã làm"
-        ],
-        [
-          "clean, cleaned",
-          "dọn → đã dọn"
-        ],
-        [
-          "study, studied",
-          "học → đã học"
-        ],
-        [
-          "cook, cooked",
-          "nấu → đã nấu"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "thăm → đã thăm",
-      "options": [
-        "visit, visited",
-        "watch, watched",
-        "clean, cleaned"
-      ],
-      "answer": "visit, visited"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "xem → đã xem",
-      "options": [
-        "call, called",
-        "watch, watched",
-        "clean, cleaned"
-      ],
-      "answer": "watch, watched"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tối qua tôi đã nấu bữa tối.",
-      "words": [
-        "last",
-        "dinner",
-        "cooked",
-        "I",
-        "night."
-      ],
-      "answer": "I cooked dinner last night."
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúng tôi đã thăm bà.",
-      "words": [
-        "visited",
-        "grandmother.",
-        "my",
-        "We"
-      ],
-      "answer": "We visited my grandmother."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cô ấy đã đi bộ ra chợ.",
-      "words": [
-        "She",
-        "to",
-        "market.",
-        "walked",
-        "the"
-      ],
-      "answer": "She walked to the market."
-    },
-    {
-      "type": "arrange",
-      "vi": "Hôm qua anh ấy học tiếng Anh.",
-      "words": [
-        "English",
-        "He",
-        "yesterday.",
-        "studied"
-      ],
-      "answer": "He studied English yesterday."
-    }
-  ],
-  "review_from": [
-    65,
-    67
-  ],
-  "speaking": {
-    "scenario_vi": "Kể việc đã làm bằng động từ có quy tắc",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 68/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Kể việc đã làm bằng động từ có quy tắc\nTÌNH HUỐNG: Kể việc đã làm bằng động từ có quy tắc. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I cooked dinner last night.; We visited my grandmother.; She walked to the market.; He studied English yesterday.; work, worked; cook, cooked; clean, cleaned; watch, watched\nCỤM CŨ CẦN GÀI LẠI: I was at home yesterday.; We were at the market last week.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e068-v02",
+   "en": "had",
+   "vi": "đã có, đã ăn",
+   "emoji": "🍽️",
+   "ipa": "hæd"
+  },
+  {
+   "id": "e068-v03",
+   "en": "got",
+   "vi": "đã nhận, đã đến",
+   "emoji": "📦",
+   "ipa": "ɡɑːt"
+  },
+  {
+   "id": "e068-v04",
+   "en": "saw",
+   "vi": "đã thấy",
+   "emoji": "👀",
+   "ipa": "sɔː"
+  },
+  {
+   "id": "e068-v05",
+   "en": "ate",
+   "vi": "đã ăn",
+   "emoji": "🍜",
+   "ipa": "eɪt"
+  },
+  {
+   "id": "e068-v06",
+   "en": "drank",
+   "vi": "đã uống",
+   "emoji": "🥤",
+   "ipa": "dræŋk"
+  },
+  {
+   "id": "e068-v07",
+   "en": "slept",
+   "vi": "đã ngủ",
+   "emoji": "😴",
+   "ipa": "slɛpt"
+  },
+  {
+   "id": "e068-v08",
+   "en": "woke up",
+   "vi": "đã thức dậy",
+   "emoji": "⏰",
+   "ipa": "woʊk ʌp"
+  },
+  {
+   "id": "e068-v09",
+   "en": "found",
+   "vi": "đã tìm thấy",
+   "emoji": "🔎",
+   "ipa": "faʊnd"
+  },
+  {
+   "id": "e068-v10",
+   "en": "felt",
+   "vi": "đã cảm thấy",
+   "emoji": "💗",
+   "ipa": "fɛlt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e068-p01",
+   "en": "I went to the market this morning.",
+   "vi": "Sáng nay tôi đã đi chợ.",
+   "reply_en": "What did you buy?"
+  },
+  {
+   "id": "e068-p02",
+   "en": "We had lunch by the sea.",
+   "vi": "Chúng tôi ăn trưa bên biển.",
+   "reply_en": "That sounds nice."
+  },
+  {
+   "id": "e068-p03",
+   "en": "I saw your sister yesterday.",
+   "vi": "Hôm qua tôi thấy chị bạn.",
+   "reply_en": "Really? Where?"
+  },
+  {
+   "id": "e068-p04",
+   "en": "I got home at ten.",
+   "vi": "Tôi về nhà lúc mười giờ.",
+   "reply_en": "So late!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Động từ bất quy tắc",
+  "explain_vi": "Một số động từ đổi hẳn dạng, phải học thuộc: go → went, have → had, get → got, see → saw, eat → ate, drink → drank, sleep → slept, find → found.",
+  "examples": [
+   "I went home.",
+   "He ate two bowls.",
+   "We got there early."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e068-v07",
+   "say": "slept",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đã thức dậy",
+    "đã ngủ",
+    "đã ăn"
+   ],
+   "answer": "đã ngủ",
+   "show": "slept: đã ngủ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e068-v08",
+   "say": "woke up",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đã uống",
+    "đã thức dậy",
+    "đã đi"
+   ],
+   "answer": "đã thức dậy",
+   "show": "woke up: đã thức dậy"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e068-v04",
+   "say": "saw",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "had",
+    "went",
+    "saw"
+   ],
+   "answer": "saw",
+   "show": "saw: đã thấy"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e068-v09",
+   "say": "found",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "found",
+    "had",
+    "got"
+   ],
+   "answer": "found",
+   "show": "found: đã tìm thấy"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "felt",
+     "đã cảm thấy"
+    ],
+    [
+     "woke up",
+     "đã thức dậy"
+    ],
+    [
+     "had",
+     "đã có, đã ăn"
+    ],
+    [
+     "saw",
+     "đã thấy"
+    ],
+    [
+     "drank",
+     "đã uống"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đã ăn",
+   "options": [
+    "ate",
+    "slept",
+    "saw"
+   ],
+   "answer": "ate"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đã nhận, đã đến",
+   "options": [
+    "got",
+    "ate",
+    "woke up"
+   ],
+   "answer": "got"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He ___ his keys under the sofa.",
+   "options": [
+    "find",
+    "found",
+    "finding"
+   ],
+   "answer": "found",
+   "show": "He found his keys under the sofa."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ two cups of coffee this morning.",
+   "options": [
+    "drank",
+    "drunk",
+    "drink"
+   ],
+   "answer": "drank",
+   "show": "She drank two cups of coffee this morning."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ a good movie last Sunday.",
+   "options": [
+    "see",
+    "seen",
+    "saw"
+   ],
+   "answer": "saw",
+   "show": "I saw a good movie last Sunday."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Last night we ___ to a restaurant.",
+   "options": [
+    "gone",
+    "go",
+    "went"
+   ],
+   "answer": "went",
+   "show": "Last night we went to a restaurant."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chúng tôi ăn trưa bên biển.",
+   "words": [
+    "had",
+    "sea",
+    "the",
+    "we",
+    "by",
+    "lunch"
+   ],
+   "answer": "we had lunch by the sea",
+   "show": "We had lunch by the sea."
+  },
+  {
+   "type": "arrange",
+   "vi": "Sáng nay tôi đã đi chợ.",
+   "words": [
+    "went",
+    "morning",
+    "the",
+    "market",
+    "to",
+    "I",
+    "this"
+   ],
+   "answer": "I went to the market this morning",
+   "show": "I went to the market this morning.",
+   "also": [
+    "this morning i went to the market"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e068-p01",
+   "say": "I went to the market this morning.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I went to the market this morning."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e068-d01",
+     "who": "A",
+     "en": "You look tired. What time did you get home?",
+     "vi": "Trông bạn mệt quá. Mấy giờ mới về?"
+    },
+    {
+     "id": "e068-d02",
+     "who": "B",
+     "en": "I got home after midnight.",
+     "vi": "Mình về sau nửa đêm."
+    },
+    {
+     "id": "e068-d03",
+     "who": "A",
+     "en": "Where did you go?",
+     "vi": "Đi đâu thế?"
+    },
+    {
+     "id": "e068-d04",
+     "who": "B",
+     "en": "We went to Ha Long Bay. We saw the islands.",
+     "vi": "Tụi mình đi Vịnh Hạ Long. Ngắm đảo."
+    },
+    {
+     "id": "e068-d05",
+     "who": "A",
+     "en": "Lucky you! Did you eat seafood?",
+     "vi": "Sướng thế! Có ăn hải sản không?"
+    },
+    {
+     "id": "e068-d06",
+     "who": "B",
+     "en": "Of course. I ate so much that I felt sick!",
+     "vi": "Tất nhiên. Ăn nhiều đến phát ốm!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Họ đã đi đâu?",
+     "options": [
+      "Đà Lạt",
+      "Vịnh Hạ Long",
+      "Phú Quốc"
+     ],
+     "answer": "Vịnh Hạ Long"
+    },
+    {
+     "q": "Vì sao người thứ hai thấy khó chịu?",
+     "options": [
+      "say sóng",
+      "thiếu ngủ",
+      "ăn quá nhiều"
+     ],
+     "answer": "ăn quá nhiều"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r068",
+   "text": "Yesterday I woke up very early. I had a quick breakfast and went to the bus station. There I saw an old friend from school. We got on the same bus. We talked, ate some cake and drank tea. I felt very happy.",
+   "vi": "Hôm qua tôi dậy rất sớm, ăn sáng vội rồi ra bến xe. Ở đó tôi gặp bạn học cũ. Chúng tôi lên cùng chuyến, trò chuyện, ăn bánh và uống trà. Tôi thấy rất vui.",
+   "questions": [
+    {
+     "q": "Người viết gặp ai ở bến xe?",
+     "options": [
+      "bạn học cũ",
+      "thầy giáo",
+      "người hàng xóm"
+     ],
+     "answer": "bạn học cũ"
+    },
+    {
+     "q": "Họ làm gì trên xe?",
+     "options": [
+      "trò chuyện, ăn bánh",
+      "ngủ suốt",
+      "xem phim"
+     ],
+     "answer": "trò chuyện, ăn bánh"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Sáng nay tôi đi chợ.",
+    "answers": [
+     "I went to the market this morning.",
+     "This morning I went to the market."
+    ]
+   },
+   {
+    "vi": "Tôi về nhà lúc chín giờ.",
+    "answers": [
+     "I got home at nine.",
+     "I got home at nine o'clock."
+    ]
+   },
+   {
+    "audio_id": "e068-d03",
+    "answers": [
+     "Where did you go?"
+    ]
+   },
+   {
+    "audio_id": "e068-d02",
+    "answers": [
+     "I got home after midnight."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I went to the market this morning.",
+    "We had lunch by the sea."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể một ngày đi chơi xa",
+  "role": "người thân hỏi chuyến đi hôm qua"
+ },
+ "pron": {
+  "title": "Đuôi -ed: /t/, /d/, /ɪd/",
+  "explain": "Sau p, k, s, sh, ch đọc /t/: worked. Sau âm rung và nguyên âm đọc /d/: played. Chỉ sau t và d mới thêm âm tiết /ɪd/: wanted.",
+  "words": [
+   {
+    "id": "w12-01",
+    "en": "worked",
+    "ipa": "wɜːrkt"
+   },
+   {
+    "id": "w12-02",
+    "en": "watched",
+    "ipa": "wɑːtʃt"
+   },
+   {
+    "id": "w12-03",
+    "en": "played",
+    "ipa": "pleɪd"
+   },
+   {
+    "id": "w12-04",
+    "en": "cleaned",
+    "ipa": "kliːnd"
+   },
+   {
+    "id": "w12-05",
+    "en": "wanted",
+    "ipa": "ˈwɑːntɪd"
+   },
+   {
+    "id": "w12-06",
+    "en": "needed",
+    "ipa": "ˈniːdɪd"
+   }
+  ]
+ }
 }

@@ -1,0 +1,489 @@
+{
+ "day": 248,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Đã được làm, sẽ được làm",
+ "hero": "📋",
+ "goal": "Báo việc nào đã xong, việc nào chưa và việc sắp được làm.",
+ "vocab": [
+  {
+   "id": "e248-v01",
+   "en": "venue",
+   "vi": "địa điểm tổ chức",
+   "emoji": "🏛️",
+   "ipa": "ˈvɛnjuː"
+  },
+  {
+   "id": "e248-v02",
+   "en": "caterer",
+   "vi": "bên nấu cỗ",
+   "emoji": "🍲",
+   "ipa": "ˈkeɪtərər"
+  },
+  {
+   "id": "e248-v03",
+   "en": "deposit",
+   "vi": "tiền đặt cọc",
+   "emoji": "💵",
+   "ipa": "dɪˈpɑːzɪt"
+  },
+  {
+   "id": "e248-v04",
+   "en": "seating plan",
+   "vi": "sơ đồ chỗ ngồi",
+   "emoji": "🪑",
+   "ipa": "ˈsiːtɪŋ plæn"
+  },
+  {
+   "id": "e248-v05",
+   "en": "rehearsal",
+   "vi": "buổi tập dượt",
+   "emoji": "🎭",
+   "ipa": "rɪˈhɜːrsəl"
+  },
+  {
+   "id": "e248-v06",
+   "en": "invitation card",
+   "vi": "thiệp mời",
+   "emoji": "💌",
+   "ipa": "ɪnvɪˈteɪʃən kɑːrd"
+  },
+  {
+   "id": "e248-v07",
+   "en": "decorate",
+   "vi": "trang trí",
+   "emoji": "🎀",
+   "ipa": "ˈdɛkəˌreɪt"
+  },
+  {
+   "id": "e248-v08",
+   "en": "florist",
+   "vi": "người bán hoa",
+   "emoji": "💐",
+   "ipa": "ˈflɔːrɪst"
+  },
+  {
+   "id": "e248-v09",
+   "en": "banquet",
+   "vi": "yến tiệc",
+   "emoji": "🍽️",
+   "ipa": "ˈbæŋkwɪt"
+  },
+  {
+   "id": "e248-v10",
+   "en": "checklist",
+   "vi": "danh sách việc cần làm",
+   "emoji": "✅",
+   "ipa": "ˈtʃɛklɪst"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e248-p01",
+   "en": "The invitations have been sent.",
+   "vi": "Thiệp mời đã được gửi đi.",
+   "reply_en": "All of them?"
+  },
+  {
+   "id": "e248-p02",
+   "en": "The cake hasn't been ordered yet.",
+   "vi": "Bánh vẫn chưa được đặt.",
+   "reply_en": "I'll do it today."
+  },
+  {
+   "id": "e248-p03",
+   "en": "The chairs will be delivered on Friday.",
+   "vi": "Ghế sẽ được giao vào thứ Sáu.",
+   "reply_en": "What time?"
+  },
+  {
+   "id": "e248-p04",
+   "en": "The tables need to be moved.",
+   "vi": "Mấy cái bàn cần được dời đi.",
+   "reply_en": "I'll get some help."
+  }
+ ],
+ "grammar_tip": {
+  "title": "have been, will be, be + phân từ",
+  "explain_vi": "has/have been done: đã xong. will be done: sẽ được làm. Sau need to, can, must, should dùng be + phân từ.",
+  "examples": [
+   "The room has been cleaned.",
+   "It must be done today."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e248-v10",
+   "say": "checklist",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "buổi tập dượt",
+    "danh sách việc cần làm",
+    "yến tiệc"
+   ],
+   "answer": "danh sách việc cần làm",
+   "show": "checklist: danh sách việc cần làm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e248-v09",
+   "say": "banquet",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "yến tiệc",
+    "người bán hoa",
+    "bên nấu cỗ"
+   ],
+   "answer": "yến tiệc",
+   "show": "banquet: yến tiệc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e248-v04",
+   "say": "seating plan",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "seating plan",
+    "decorate",
+    "rehearsal"
+   ],
+   "answer": "seating plan",
+   "show": "seating plan: sơ đồ chỗ ngồi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e248-v03",
+   "say": "deposit",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "florist",
+    "checklist",
+    "deposit"
+   ],
+   "answer": "deposit",
+   "show": "deposit: tiền đặt cọc"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "invitation card",
+     "thiệp mời"
+    ],
+    [
+     "rehearsal",
+     "buổi tập dượt"
+    ],
+    [
+     "florist",
+     "người bán hoa"
+    ],
+    [
+     "deposit",
+     "tiền đặt cọc"
+    ],
+    [
+     "banquet",
+     "yến tiệc"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thiệp mời",
+   "options": [
+    "banquet",
+    "caterer",
+    "invitation card"
+   ],
+   "answer": "invitation card"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "người bán hoa",
+   "options": [
+    "rehearsal",
+    "florist",
+    "caterer"
+   ],
+   "answer": "florist"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This form must ___ signed.",
+   "options": [
+    "been",
+    "be",
+    "to be"
+   ],
+   "answer": "be",
+   "show": "This form must be signed."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The tickets have ___ sold.",
+   "options": [
+    "being",
+    "be",
+    "been"
+   ],
+   "answer": "been",
+   "show": "The tickets have been sold."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Your order will ___ sent tomorrow.",
+   "options": [
+    "being",
+    "be",
+    "been"
+   ],
+   "answer": "be",
+   "show": "Your order will be sent tomorrow."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The flowers ___ been delivered.",
+   "options": [
+    "has",
+    "are",
+    "have"
+   ],
+   "answer": "have",
+   "show": "The flowers have been delivered."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ghế sẽ được giao vào thứ Sáu.",
+   "words": [
+    "on",
+    "be",
+    "the",
+    "will",
+    "delivered",
+    "chairs",
+    "Friday"
+   ],
+   "answer": "the chairs will be delivered on Friday",
+   "show": "The chairs will be delivered on Friday.",
+   "also": [
+    "on friday the chairs will be delivered"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Mấy cái bàn cần được dời đi.",
+   "words": [
+    "moved",
+    "tables",
+    "to",
+    "the",
+    "need",
+    "be"
+   ],
+   "answer": "the tables need to be moved",
+   "show": "The tables need to be moved."
+  },
+  {
+   "type": "type",
+   "audio_id": "e248-p01",
+   "say": "The invitations have been sent.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The invitations have been sent."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e248-d01",
+     "who": "A",
+     "en": "The wedding is on Saturday. Where are we?",
+     "vi": ""
+    },
+    {
+     "id": "e248-d02",
+     "who": "B",
+     "en": "The venue has been booked and the deposit has been paid.",
+     "vi": ""
+    },
+    {
+     "id": "e248-d03",
+     "who": "A",
+     "en": "And the invitations?",
+     "vi": ""
+    },
+    {
+     "id": "e248-d04",
+     "who": "B",
+     "en": "They've all been sent, except one.",
+     "vi": ""
+    },
+    {
+     "id": "e248-d05",
+     "who": "A",
+     "en": "Which one?",
+     "vi": ""
+    },
+    {
+     "id": "e248-d06",
+     "who": "B",
+     "en": "The one for the groom's old girlfriend. It's being discussed.",
+     "vi": ""
+    },
+    {
+     "id": "e248-d07",
+     "who": "A",
+     "en": "I see. And the food?",
+     "vi": ""
+    },
+    {
+     "id": "e248-d08",
+     "who": "B",
+     "en": "It'll be delivered at ten, and the tables will be decorated before that.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What has been paid?",
+     "options": [
+      "The whole bill",
+      "The caterer's wages",
+      "The deposit"
+     ],
+     "answer": "The deposit"
+    },
+    {
+     "q": "When will the food arrive?",
+     "options": [
+      "At noon",
+      "The night before",
+      "At ten"
+     ],
+     "answer": "At ten"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r248",
+   "text": "Notice to residents. The water pipes in Lane 12 will be replaced next week. Work will be carried out between eight in the morning and five in the afternoon. Water will be turned off on Monday and Tuesday, so tanks should be filled on Sunday night. Motorbikes must be moved from the sides of the lane. Homes that have already been visited do not need to do anything else. Any damage to walls or doors will be repaired by the company. If you have small children or elderly people at home, please tell the office before Sunday, and two containers of drinking water will be brought to your door. We are sorry for the noise, and we thank you for your patience.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "When should people fill their tanks?",
+     "options": [
+      "On Monday morning",
+      "On Sunday night",
+      "On Friday"
+     ],
+     "answer": "On Sunday night"
+    },
+    {
+     "q": "Who will repair damaged walls?",
+     "options": [
+      "The company",
+      "The residents",
+      "The city"
+     ],
+     "answer": "The company"
+    },
+    {
+     "q": "What can families with small children get?",
+     "options": [
+      "Drinking water at the door",
+      "Free electricity",
+      "A room in a hotel"
+     ],
+     "answer": "Drinking water at the door"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Thiệp mời đã được gửi rồi.",
+    "answers": [
+     "The invitations have been sent.",
+     "The invitations have already been sent."
+    ]
+   },
+   {
+    "vi": "Phòng sẽ được dọn vào ngày mai.",
+    "answers": [
+     "The room will be cleaned tomorrow."
+    ]
+   },
+   {
+    "audio_id": "e248-d04",
+    "answers": [
+     "They've all been sent, except one."
+    ]
+   },
+   {
+    "audio_id": "e248-d07",
+    "answers": [
+     "I see. And the food?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Nhà bạn sắp có tiệc. Viết việc gì đã được làm, việc gì sẽ được làm.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Rà lại khâu chuẩn bị đám cưới",
+  "role": "người điều phối tiệc cưới"
+ },
+ "pron": {
+  "title": "Âm /s/ và /ʃ/",
+  "explain": "/s/ là tiếng xì sắc, đầu lưỡi sát răng. /ʃ/ hơi chu môi, như khi bảo ai giữ im lặng. Đọc lẫn hai âm sẽ đổi nghĩa.",
+  "words": [
+   {
+    "id": "w42-01",
+    "en": "see",
+    "ipa": "siː"
+   },
+   {
+    "id": "w42-02",
+    "en": "she",
+    "ipa": "ʃiː"
+   },
+   {
+    "id": "w42-03",
+    "en": "sip",
+    "ipa": "sɪp"
+   },
+   {
+    "id": "w42-04",
+    "en": "ship",
+    "ipa": "ʃɪp"
+   },
+   {
+    "id": "w42-05",
+    "en": "sell",
+    "ipa": "sɛl"
+   },
+   {
+    "id": "w42-06",
+    "en": "shell",
+    "ipa": "ʃɛl"
+   },
+   {
+    "id": "w42-07",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w42-08",
+    "en": "shave",
+    "ipa": "ʃeɪv"
+   }
+  ]
+ }
+}

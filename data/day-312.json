@@ -1,0 +1,618 @@
+{
+ "day": 312,
+ "month": 11,
+ "type": "review",
+ "level": "B1+",
+ "title": "Ôn tuần 2: Mặc cả và chốt việc",
+ "hero": "🛣️",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 11 từ có hình: công trình và đường phố.",
+ "vocab": [
+  {
+   "id": "e312-v01",
+   "en": "highway",
+   "vi": "đường cao tốc",
+   "emoji": "🛣️",
+   "ipa": "ˈhaɪweɪ"
+  },
+  {
+   "id": "e312-v02",
+   "en": "intersection",
+   "vi": "ngã tư",
+   "emoji": "🚦",
+   "ipa": "ˌɪntərˈsɛkʃən"
+  },
+  {
+   "id": "e312-v03",
+   "en": "tunnel",
+   "vi": "đường hầm",
+   "emoji": "🚇",
+   "ipa": "ˈtʌnəl"
+  },
+  {
+   "id": "e312-v04",
+   "en": "stop sign",
+   "vi": "biển dừng xe",
+   "emoji": "🛑",
+   "ipa": "stɑːp saɪn"
+  },
+  {
+   "id": "e312-v05",
+   "en": "construction site",
+   "vi": "công trường",
+   "emoji": "🏗️",
+   "ipa": "kənˈstrʌkʃən saɪt"
+  },
+  {
+   "id": "e312-v06",
+   "en": "tow truck",
+   "vi": "xe kéo cứu hộ",
+   "emoji": "🛻",
+   "ipa": "toʊ trʌk"
+  },
+  {
+   "id": "e312-v07",
+   "en": "fountain",
+   "vi": "đài phun nước",
+   "emoji": "⛲",
+   "ipa": "ˈfaʊntɪn"
+  },
+  {
+   "id": "e312-v08",
+   "en": "tower",
+   "vi": "tòa tháp",
+   "emoji": "🗼",
+   "ipa": "taʊər"
+  },
+  {
+   "id": "e312-v09",
+   "en": "castle",
+   "vi": "lâu đài",
+   "emoji": "🏰",
+   "ipa": "ˈkæsəl"
+  },
+  {
+   "id": "e312-v10",
+   "en": "mosque",
+   "vi": "nhà thờ Hồi giáo",
+   "emoji": "🕌",
+   "ipa": "mɑːsk"
+  },
+  {
+   "id": "e312-v11",
+   "en": "Ferris wheel",
+   "vi": "vòng đu quay",
+   "emoji": "🎡",
+   "ipa": "ˈfɛrɪs wiːl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e311-p03",
+   "en": "I'm stretched a little thin right now.",
+   "vi": "Dạo này tôi hơi quá tải.",
+   "reply_en": "I understand."
+  },
+  {
+   "id": "e308-p02",
+   "en": "Could you do any better on the price?",
+   "vi": "Giá còn bớt được chút nào không?",
+   "reply_en": "How many rolls?"
+  },
+  {
+   "id": "e311-p04",
+   "en": "Could I take a rain check?",
+   "vi": "Cho tôi hẹn lại dịp khác nhé?",
+   "reply_en": "Of course."
+  },
+  {
+   "id": "e310-p03",
+   "en": "What happens if the delivery is late?",
+   "vi": "Nếu giao trễ thì sao?",
+   "reply_en": "There's a five percent penalty."
+  },
+  {
+   "id": "e308-p03",
+   "en": "If I take twenty, what's your bottom price?",
+   "vi": "Tôi lấy hai mươi cây thì giá chót bao nhiêu?",
+   "reply_en": "For twenty, we can talk."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Đề nghị mềm mà rõ • Trả giá kèm điều kiện • Nhượng có điều kiện • Chốt cho chắc • Từ chối ba phần",
+  "examples": [
+   "How would you feel about monthly payments?",
+   "If you can deliver Monday, I'll pay today.",
+   "I can come early as long as I leave early.",
+   "As agreed, we'll deliver on the fifth.",
+   "I'd better say no."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e312-v09",
+   "say": "castle",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🕌",
+    "🛑",
+    "🚦",
+    "🏰"
+   ],
+   "answer": "🏰",
+   "show": "castle: lâu đài"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e312-v02",
+   "say": "intersection",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🏗️",
+    "🚦",
+    "🛣️",
+    "🏰"
+   ],
+   "answer": "🚦",
+   "show": "intersection: ngã tư"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e312-v10",
+   "say": "mosque",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🚦",
+    "🗼",
+    "🛑",
+    "🕌"
+   ],
+   "answer": "🕌",
+   "show": "mosque: nhà thờ Hồi giáo"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đài phun nước",
+   "options": [
+    "mosque",
+    "fountain",
+    "castle"
+   ],
+   "answer": "fountain"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "Ferris wheel",
+     "vòng đu quay"
+    ],
+    [
+     "fountain",
+     "đài phun nước"
+    ],
+    [
+     "highway",
+     "đường cao tốc"
+    ],
+    [
+     "tunnel",
+     "đường hầm"
+    ],
+    [
+     "tower",
+     "tòa tháp"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e310-v05",
+   "say": "clause",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bản thỏa thuận",
+    "điều khoản hợp đồng",
+    "bỏ đi không mua"
+   ],
+   "answer": "điều khoản hợp đồng",
+   "show": "clause: điều khoản hợp đồng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e311-v09",
+   "say": "tactful",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khéo ăn nói",
+    "bản thỏa thuận",
+    "điều khoản hợp đồng"
+   ],
+   "answer": "khéo ăn nói",
+   "show": "tactful: khéo ăn nói"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e308-v02",
+   "say": "wholesale",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "penalty",
+    "wholesale",
+    "negotiate"
+   ],
+   "answer": "wholesale",
+   "show": "wholesale: bán sỉ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "penalty",
+     "khoản phạt"
+    ],
+    [
+     "clause",
+     "điều khoản hợp đồng"
+    ],
+    [
+     "bottom price",
+     "giá chót"
+    ],
+    [
+     "negotiate",
+     "thương lượng"
+    ],
+    [
+     "agreement",
+     "bản thỏa thuận"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bằng văn bản",
+   "options": [
+    "middle ground",
+    "walk away",
+    "in writing"
+   ],
+   "answer": "in writing"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bỏ đi không mua",
+   "options": [
+    "in writing",
+    "walk away",
+    "negotiate"
+   ],
+   "answer": "walk away"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I was hoping ___ a lower price.",
+   "options": [
+    "at",
+    "to",
+    "for"
+   ],
+   "answer": "for",
+   "show": "I was hoping for a lower price."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If you ___ thirty, I'll give you a discount.",
+   "options": [
+    "take",
+    "will take",
+    "would take"
+   ],
+   "answer": "take",
+   "show": "If you take thirty, I'll give you a discount."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm afraid I'll have to turn ___ your offer.",
+   "options": [
+    "off",
+    "down",
+    "out"
+   ],
+   "answer": "down",
+   "show": "I'm afraid I'll have to turn down your offer."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We can deliver it free ___ charge.",
+   "options": [
+    "of",
+    "off",
+    "from"
+   ],
+   "answer": "of",
+   "show": "We can deliver it free of charge."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What did you have ___ mind?",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": "in",
+   "show": "What did you have in mind?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Giá còn bớt được chút nào không?",
+   "words": [
+    "any",
+    "you",
+    "better",
+    "price",
+    "do",
+    "the",
+    "on",
+    "Could"
+   ],
+   "answer": "Could you do any better on the price",
+   "show": "Could you do any better on the price?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Cho tôi hẹn lại dịp khác nhé?",
+   "words": [
+    "rain",
+    "a",
+    "check",
+    "Could",
+    "take",
+    "I"
+   ],
+   "answer": "Could I take a rain check",
+   "show": "Could I take a rain check?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi lấy hai mươi cây thì giá chót bao nhiêu?",
+   "words": [
+    "bottom",
+    "If",
+    "your",
+    "price",
+    "twenty",
+    "take",
+    "what's",
+    "I"
+   ],
+   "answer": "If I take twenty what's your bottom price",
+   "show": "If I take twenty, what's your bottom price?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e310-p03",
+   "say": "What happens if the delivery is late?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "What happens if the delivery is late?"
+  }
+ ],
+ "review_from": [
+  307,
+  308,
+  309,
+  310,
+  311
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e307-d01",
+     "who": "A",
+     "en": "We need three hundred uniforms. What's your best price?",
+     "vi": ""
+    },
+    {
+     "id": "e307-d02",
+     "who": "B",
+     "en": "For three hundred, a hundred and eighty thousand each.",
+     "vi": ""
+    },
+    {
+     "id": "e307-d03",
+     "who": "A",
+     "en": "Another workshop has quoted a hundred and sixty.",
+     "vi": ""
+    },
+    {
+     "id": "e307-d04",
+     "who": "B",
+     "en": "Is that with the school badge sewn on?",
+     "vi": ""
+    },
+    {
+     "id": "e307-d05",
+     "who": "A",
+     "en": "No, the badge is extra.",
+     "vi": ""
+    },
+    {
+     "id": "e307-d06",
+     "who": "B",
+     "en": "Ours includes the badge and one free repair.",
+     "vi": ""
+    },
+    {
+     "id": "e307-d07",
+     "who": "A",
+     "en": "How would you feel about a hundred and seventy?",
+     "vi": ""
+    },
+    {
+     "id": "e307-d08",
+     "who": "B",
+     "en": "If you can pay half upfront, we have something to discuss.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the second price include?",
+     "options": [
+      "Free shoes",
+      "The badge and one repair",
+      "Delivery abroad"
+     ],
+     "answer": "The badge and one repair"
+    },
+    {
+     "q": "What condition might lower the price?",
+     "options": [
+      "Paying next year",
+      "Paying half in advance",
+      "Ordering a thousand"
+     ],
+     "answer": "Paying half in advance"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r312",
+   "text": "The company that wanted to buy our whole year's honey sent a very pleasant young man. He had a contract of nine pages, a gift box and a price that made my mother sit down. It was almost double what we got at the market. All we had to do was sign that day. My mother thanked him, refilled his tea and asked what happened in a bad year, when the bees gave half as much. He said that it was on page seven. She asked him to read page seven aloud. He read more and more slowly. If we delivered less than promised, we paid for the difference at the company's price, which meant that one wet spring could cost us the house. \"That's standard,\" he said, looking less pleasant. \"Then I'm sure you'll easily find someone standard,\" said my mother. She gave him back the box, but first she wrapped a jar of honey for him to take home.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was attractive about the offer?",
+     "options": [
+      "A very short contract",
+      "Free bee boxes",
+      "Almost double the market price"
+     ],
+     "answer": "Almost double the market price"
+    },
+    {
+     "q": "What was the danger on page seven?",
+     "options": [
+      "Paying the difference in a poor year",
+      "Selling the house at once",
+      "Keeping fewer bees"
+     ],
+     "answer": "Paying the difference in a poor year"
+    },
+    {
+     "q": "What did the mother do at the end?",
+     "options": [
+      "Kept the gift box",
+      "Refused, and gave him some honey",
+      "Signed the contract"
+     ],
+     "answer": "Refused, and gave him some honey"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cảm ơn bạn đã mời, nhưng tối nay tôi bận.",
+    "answers": [
+     "Thank you for inviting me, but I am busy tonight.",
+     "Thanks for inviting me, but I am busy tonight.",
+     "Thank you for the invitation, but I am busy this evening.",
+     "Thank you for inviting me, but I am busy this evening."
+    ]
+   },
+   {
+    "vi": "Nếu bạn muốn, tôi sẽ đổi ca với bạn.",
+    "answers": [
+     "I will swap shifts with you if you like.",
+     "I will swap shifts with you if you want.",
+     "If you like, I will swap shifts with you.",
+     "If you want, I will swap shifts with you."
+    ]
+   },
+   {
+    "vi": "Bạn bớt cho tôi được không?",
+    "answers": [
+     "Could you give me a discount?",
+     "Can you give me a discount?",
+     "Could you do any better on the price?",
+     "Can you lower the price?",
+     "Could you lower the price?"
+    ]
+   },
+   {
+    "vi": "Bạn đang nghĩ đến mức giá nào?",
+    "answers": [
+     "What price did you have in mind?",
+     "What price do you have in mind?",
+     "What price were you thinking of?"
+    ]
+   },
+   {
+    "audio_id": "e307-d04",
+    "answers": [
+     "Is that with the school badge sewn on?"
+    ]
+   },
+   {
+    "audio_id": "e307-d07",
+    "answers": [
+     "How would you feel about a hundred and seventy?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Đưa lời đề nghị, Trả giá và giữ giá, Tìm chỗ dung hòa, Chốt thỏa thuận, Từ chối cho khéo",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Công trình và đường phố",
+ "pron": {
+  "title": "Nguyên âm trượt /eɪ/ và /oʊ/",
+  "explain": "Đừng đọc cụt như ê và ô. /eɪ/ bắt đầu gần ê rồi trượt lên i: late khác let. /oʊ/ bắt đầu gần ô rồi chụm môi về u: coat, home. Trượt hết rồi mới khép âm cuối.",
+  "words": [
+   {
+    "id": "w52-01",
+    "en": "late",
+    "ipa": "leɪt"
+   },
+   {
+    "id": "w52-02",
+    "en": "let",
+    "ipa": "lɛt"
+   },
+   {
+    "id": "w52-03",
+    "en": "wait",
+    "ipa": "weɪt"
+   },
+   {
+    "id": "w52-04",
+    "en": "wet",
+    "ipa": "wɛt"
+   },
+   {
+    "id": "w52-05",
+    "en": "home",
+    "ipa": "hoʊm"
+   },
+   {
+    "id": "w52-06",
+    "en": "coat",
+    "ipa": "koʊt"
+   },
+   {
+    "id": "w52-07",
+    "en": "paper",
+    "ipa": "ˈpeɪpər"
+   },
+   {
+    "id": "w52-08",
+    "en": "open",
+    "ipa": "ˈoʊpən"
+   }
+  ]
+ }
+}

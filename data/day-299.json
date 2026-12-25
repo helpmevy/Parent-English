@@ -1,0 +1,488 @@
+{
+ "day": 299,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Kể chuyện cho có duyên",
+ "hero": "🎭",
+ "goal": "Lồng thành ngữ vào câu chuyện cho sinh động.",
+ "vocab": [
+  {
+   "id": "e299-v01",
+   "en": "out of the blue",
+   "vi": "bỗng dưng",
+   "emoji": "⚡",
+   "ipa": "aʊt ʌv ðə bluː"
+  },
+  {
+   "id": "e299-v02",
+   "en": "in hot water",
+   "vi": "gặp rắc rối to",
+   "emoji": "♨️",
+   "ipa": "ɪn hɑːt ˈwɔːtər"
+  },
+  {
+   "id": "e299-v03",
+   "en": "a blessing in disguise",
+   "vi": "trong rủi có may",
+   "emoji": "🎁",
+   "ipa": "ə ˈblɛsɪŋ ɪn dɪsˈɡaɪz"
+  },
+  {
+   "id": "e299-v04",
+   "en": "face the music",
+   "vi": "ra mà chịu trận",
+   "emoji": "🎺",
+   "ipa": "feɪs ðə ˈmjuːzɪk"
+  },
+  {
+   "id": "e299-v05",
+   "en": "turn a blind eye",
+   "vi": "nhắm mắt làm ngơ",
+   "emoji": "🙈",
+   "ipa": "tɜːrn ə blaɪnd aɪ"
+  },
+  {
+   "id": "e299-v06",
+   "en": "touch and go",
+   "vi": "ngàn cân treo sợi tóc",
+   "emoji": "😰",
+   "ipa": "tʌtʃ ænd ɡoʊ"
+  },
+  {
+   "id": "e299-v07",
+   "en": "save the day",
+   "vi": "cứu nguy phút chót",
+   "emoji": "🦸",
+   "ipa": "seɪv ðə deɪ"
+  },
+  {
+   "id": "e299-v08",
+   "en": "a drop in the bucket",
+   "vi": "muối bỏ bể",
+   "emoji": "💧",
+   "ipa": "ə drɑːp ɪn ðə ˈbʌkɪt"
+  },
+  {
+   "id": "e299-v09",
+   "en": "full of energy",
+   "vi": "hăng hái tràn trề",
+   "emoji": "🤸",
+   "ipa": "fʊl ʌv ˈɛnərdʒi"
+  },
+  {
+   "id": "e299-v10",
+   "en": "hold your breath",
+   "vi": "nín thở chờ đợi",
+   "emoji": "😶",
+   "ipa": "hoʊld jʊr brɛθ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e299-p01",
+   "en": "Out of the blue, the manager called me.",
+   "vi": "Đùng một cái quản lý gọi cho tôi.",
+   "reply_en": "What had you done?"
+  },
+  {
+   "id": "e299-p02",
+   "en": "It turned out to be a blessing in disguise.",
+   "vi": "Hóa ra trong rủi lại có may.",
+   "reply_en": "How so?"
+  },
+  {
+   "id": "e299-p03",
+   "en": "My neighbor saved the day.",
+   "vi": "Hàng xóm đã cứu nguy cho tôi.",
+   "reply_en": "What did she do?"
+  },
+  {
+   "id": "e299-p04",
+   "en": "I'm afraid it's time to face the music.",
+   "vi": "E là đến lúc phải ra chịu trận rồi.",
+   "reply_en": "Good luck."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Làm câu chuyện sống động",
+  "explain_vi": "Mở: You won't believe this. Cao trào: Out of the blue..., It was touch and go. Kết: Luckily..., It was a blessing in disguise.",
+  "examples": [
+   "Then, out of the blue, it rang.",
+   "In the end, Dad saved the day."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e299-v06",
+   "say": "touch and go",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ngàn cân treo sợi tóc",
+    "cứu nguy phút chót",
+    "gặp rắc rối to"
+   ],
+   "answer": "ngàn cân treo sợi tóc",
+   "show": "touch and go: ngàn cân treo sợi tóc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e299-v08",
+   "say": "a drop in the bucket",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hăng hái tràn trề",
+    "muối bỏ bể",
+    "cứu nguy phút chót"
+   ],
+   "answer": "muối bỏ bể",
+   "show": "a drop in the bucket: muối bỏ bể"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e299-v03",
+   "say": "a blessing in disguise",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "save the day",
+    "a blessing in disguise",
+    "face the music"
+   ],
+   "answer": "a blessing in disguise",
+   "show": "a blessing in disguise: trong rủi có may"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e299-v02",
+   "say": "in hot water",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "save the day",
+    "in hot water",
+    "out of the blue"
+   ],
+   "answer": "in hot water",
+   "show": "in hot water: gặp rắc rối to"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "hold your breath",
+     "nín thở chờ đợi"
+    ],
+    [
+     "out of the blue",
+     "bỗng dưng"
+    ],
+    [
+     "a drop in the bucket",
+     "muối bỏ bể"
+    ],
+    [
+     "in hot water",
+     "gặp rắc rối to"
+    ],
+    [
+     "a blessing in disguise",
+     "trong rủi có may"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hăng hái tràn trề",
+   "options": [
+    "full of energy",
+    "out of the blue",
+    "turn a blind eye"
+   ],
+   "answer": "full of energy"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nín thở chờ đợi",
+   "options": [
+    "hold your breath",
+    "face the music",
+    "touch and go"
+   ],
+   "answer": "hold your breath"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We thought we'd miss the flight. It was touch and ___.",
+   "options": [
+    "run",
+    "go",
+    "move"
+   ],
+   "answer": "go",
+   "show": "We thought we'd miss the flight. It was touch and go."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Losing that job was a blessing in ___.",
+   "options": [
+    "advance",
+    "surprise",
+    "disguise"
+   ],
+   "answer": "disguise",
+   "show": "Losing that job was a blessing in disguise."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I forgot the report, so now I'm in hot ___.",
+   "options": [
+    "water",
+    "oil",
+    "tea"
+   ],
+   "answer": "water",
+   "show": "I forgot the report, so now I'm in hot water."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I can't just turn a blind ___ to it.",
+   "options": [
+    "face",
+    "eye",
+    "look"
+   ],
+   "answer": "eye",
+   "show": "I can't just turn a blind eye to it."
+  },
+  {
+   "type": "arrange",
+   "vi": "E là đến lúc phải ra chịu trận rồi.",
+   "words": [
+    "afraid",
+    "music",
+    "the",
+    "face",
+    "I'm",
+    "time",
+    "it's",
+    "to"
+   ],
+   "answer": "I'm afraid it's time to face the music",
+   "show": "I'm afraid it's time to face the music."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đùng một cái quản lý gọi cho tôi.",
+   "words": [
+    "manager",
+    "the",
+    "called",
+    "the",
+    "of",
+    "blue",
+    "me",
+    "out"
+   ],
+   "answer": "out of the blue the manager called me",
+   "show": "Out of the blue, the manager called me."
+  },
+  {
+   "type": "type",
+   "audio_id": "e299-p03",
+   "say": "My neighbor saved the day.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "My neighbor saved the day."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e299-d01",
+     "who": "A",
+     "en": "You won't believe my morning.",
+     "vi": ""
+    },
+    {
+     "id": "e299-d02",
+     "who": "B",
+     "en": "Try me.",
+     "vi": ""
+    },
+    {
+     "id": "e299-d03",
+     "who": "A",
+     "en": "I left the electricity bill unpaid, and then, out of the blue, the power was cut.",
+     "vi": ""
+    },
+    {
+     "id": "e299-d04",
+     "who": "B",
+     "en": "That's not out of the blue if you didn't pay.",
+     "vi": ""
+    },
+    {
+     "id": "e299-d05",
+     "who": "A",
+     "en": "Fine. But the freezer was full of fish for a party tonight.",
+     "vi": ""
+    },
+    {
+     "id": "e299-d06",
+     "who": "B",
+     "en": "Oh, you're in hot water.",
+     "vi": ""
+    },
+    {
+     "id": "e299-d07",
+     "who": "A",
+     "en": "Then my neighbor saved the day. She has room in her freezer.",
+     "vi": ""
+    },
+    {
+     "id": "e299-d08",
+     "who": "B",
+     "en": "The same neighbor whose cat you shout at?",
+     "vi": ""
+    },
+    {
+     "id": "e299-d09",
+     "who": "A",
+     "en": "We've agreed to turn a blind eye to the cat.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What went wrong?",
+     "options": [
+      "The party was canceled",
+      "The freezer broke down",
+      "The electricity was cut off"
+     ],
+     "answer": "The electricity was cut off"
+    },
+    {
+     "q": "Who helped?",
+     "options": [
+      "The power company",
+      "A cousin",
+      "A neighbor"
+     ],
+     "answer": "A neighbor"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r299",
+   "text": "Out of the blue, at six in the evening, my son announced that he needed a crocodile costume by the next morning. I had known for three weeks, he said. It turned out that the note was in his shoe. The stores were closed. I am not a tailor, and it was touch and go from the start. I cut up a green raincoat, which I later learned belonged to my husband. For teeth I used egg cartons. Around midnight the tail fell off for the third time, and I was ready to face the music at school. Then my father, who had been asleep, woke up full of energy and stuffed the tail with old socks. He saved the day. At the school gate my son looked down at himself for a long moment. \"It is a very good frog,\" he said kindly. He wore it proudly. The raincoat has not been mentioned yet.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did the parent not know in time?",
+     "options": [
+      "The note was in the son's shoe",
+      "The school never sent one",
+      "The parent was away"
+     ],
+     "answer": "The note was in the son's shoe"
+    },
+    {
+     "q": "Who saved the day?",
+     "options": [
+      "A tailor",
+      "The writer's husband",
+      "The writer's father"
+     ],
+     "answer": "The writer's father"
+    },
+    {
+     "q": "What was the costume supposed to be?",
+     "options": [
+      "A fish",
+      "A crocodile",
+      "A frog"
+     ],
+     "answer": "A crocodile"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đùng một cái anh ấy gọi cho tôi.",
+    "answers": [
+     "He called me out of the blue.",
+     "Out of the blue, he called me.",
+     "Out of the blue, he phoned me.",
+     "He phoned me out of the blue."
+    ]
+   },
+   {
+    "vi": "Đó hóa ra lại là cái may trong cái rủi.",
+    "answers": [
+     "It was a blessing in disguise.",
+     "It turned out to be a blessing in disguise."
+    ]
+   },
+   {
+    "audio_id": "e299-d06",
+    "answers": [
+     "Oh, you're in hot water."
+    ]
+   },
+   {
+    "audio_id": "e299-d01",
+    "answers": [
+     "You won't believe my morning."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một ngày rối ren mà kết thúc vui. Thêm lời thoại cho sống động.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể một ngày rối ren mà kết thúc có hậu",
+  "role": "một người nghe thích chuyện hài"
+ },
+ "pron": {
+  "title": "Những từ hay bị đọc sai",
+  "explain": "Nhiều từ quen bị lược âm: comfortable chỉ còn ba âm tiết, vegetable đọc /ˈvedʒtəbəl/, clothes chỉ có một âm tiết, nghe gần như close. Hãy nghe rồi bắt chước, đừng đọc theo mặt chữ.",
+  "words": [
+   {
+    "id": "w50-01",
+    "en": "comfortable",
+    "ipa": "ˈkʌmftəbəl"
+   },
+   {
+    "id": "w50-02",
+    "en": "vegetable",
+    "ipa": "ˈvɛdʒɪtəbəl"
+   },
+   {
+    "id": "w50-03",
+    "en": "clothes",
+    "ipa": "kloʊðz"
+   },
+   {
+    "id": "w50-04",
+    "en": "chocolate",
+    "ipa": "ˈtʃɑːklət"
+   },
+   {
+    "id": "w50-05",
+    "en": "interesting",
+    "ipa": "ˈɪntrɛstɪŋ"
+   },
+   {
+    "id": "w50-06",
+    "en": "every",
+    "ipa": "ˈɛvri"
+   }
+  ]
+ }
+}

@@ -1,0 +1,585 @@
+{
+ "day": 228,
+ "month": 8,
+ "type": "review",
+ "level": "B1",
+ "title": "Ôn tuần 3: Phỏng đoán",
+ "hero": "🎨",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: nhạc cụ và nghệ thuật.",
+ "vocab": [
+  {
+   "id": "e228-v01",
+   "en": "art",
+   "vi": "nghệ thuật",
+   "emoji": "🎨",
+   "ipa": "ɑːrt"
+  },
+  {
+   "id": "e228-v02",
+   "en": "painting",
+   "vi": "bức tranh sơn",
+   "emoji": "🖼️",
+   "ipa": "ˈpeɪntɪŋ"
+  },
+  {
+   "id": "e228-v03",
+   "en": "statue",
+   "vi": "bức tượng",
+   "emoji": "🗿",
+   "ipa": "ˈstætʃuː"
+  },
+  {
+   "id": "e228-v04",
+   "en": "piano",
+   "vi": "đàn pi-a-nô",
+   "emoji": "🎹",
+   "ipa": "piˈænoʊ"
+  },
+  {
+   "id": "e228-v05",
+   "en": "violin",
+   "vi": "đàn vi-ô-lông",
+   "emoji": "🎻",
+   "ipa": "vaɪəˈlɪn"
+  },
+  {
+   "id": "e228-v06",
+   "en": "drum",
+   "vi": "cái trống",
+   "emoji": "🥁",
+   "ipa": "drʌm"
+  },
+  {
+   "id": "e228-v07",
+   "en": "trumpet",
+   "vi": "kèn trôm-pét",
+   "emoji": "🎺",
+   "ipa": "ˈtrʌmpɪt"
+  },
+  {
+   "id": "e228-v08",
+   "en": "flute",
+   "vi": "cây sáo",
+   "emoji": "🪈",
+   "ipa": "fluːt"
+  },
+  {
+   "id": "e228-v09",
+   "en": "ballet",
+   "vi": "múa ba-lê",
+   "emoji": "🩰",
+   "ipa": "bæˈleɪ"
+  },
+  {
+   "id": "e228-v10",
+   "en": "puzzle",
+   "vi": "trò ghép hình",
+   "emoji": "🧩",
+   "ipa": "ˈpʌzəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e226-p04",
+   "en": "The cat looks very guilty.",
+   "vi": "Con mèo trông đầy vẻ tội lỗi.",
+   "reply_en": "She has a feather on her nose."
+  },
+  {
+   "id": "e225-p03",
+   "en": "They seem to be waiting for something.",
+   "vi": "Họ có vẻ đang chờ điều gì đó.",
+   "reply_en": "Maybe a bus."
+  },
+  {
+   "id": "e227-p02",
+   "en": "It'll probably be a tie.",
+   "vi": "Chắc là hòa thôi.",
+   "reply_en": "That's what you said last time."
+  },
+  {
+   "id": "e226-p03",
+   "en": "It can't be a thief. Nothing's missing.",
+   "vi": "Không thể là trộm, chẳng mất gì cả.",
+   "reply_en": "Then what?"
+  },
+  {
+   "id": "e223-p02",
+   "en": "That can't be true.",
+   "vi": "Không thể nào đúng được.",
+   "reply_en": "It is. I saw it."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "must be và can't be • might, may, could + nguyên mẫu • look, look like, look as if, seem • Đoán chuyện đã qua • Mức độ chắc chắn",
+  "examples": [
+   "He must be joking.",
+   "It could be true.",
+   "She seems happy.",
+   "Someone must have come in.",
+   "He's likely to be late."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e228-v10",
+   "say": "puzzle",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🪈",
+    "🩰",
+    "🧩",
+    "🥁"
+   ],
+   "answer": "🧩",
+   "show": "puzzle: trò ghép hình"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e228-v02",
+   "say": "painting",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🪈",
+    "🎨",
+    "🖼️",
+    "🎹"
+   ],
+   "answer": "🖼️",
+   "show": "painting: bức tranh sơn"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e228-v01",
+   "say": "art",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🎹",
+    "🧩",
+    "🎺",
+    "🎨"
+   ],
+   "answer": "🎨",
+   "show": "art: nghệ thuật"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bức tượng",
+   "options": [
+    "piano",
+    "trumpet",
+    "statue"
+   ],
+   "answer": "statue"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "puzzle",
+     "trò ghép hình"
+    ],
+    [
+     "ballet",
+     "múa ba-lê"
+    ],
+    [
+     "piano",
+     "đàn pi-a-nô"
+    ],
+    [
+     "drum",
+     "cái trống"
+    ],
+    [
+     "violin",
+     "đàn vi-ô-lông"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e227-v01",
+   "say": "likely",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "có vẻ như",
+    "to khổng lồ",
+    "nhiều khả năng"
+   ],
+   "answer": "nhiều khả năng",
+   "show": "likely: nhiều khả năng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e225-v01",
+   "say": "foreground",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nét mặt",
+    "tiền cảnh",
+    "ngủ quên"
+   ],
+   "answer": "tiền cảnh",
+   "show": "foreground: tiền cảnh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e227-v03",
+   "say": "definitely",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "likely",
+    "delighted",
+    "definitely"
+   ],
+   "answer": "definitely",
+   "show": "definitely: nhất định"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "seem",
+     "có vẻ như"
+    ],
+    [
+     "clothesline",
+     "dây phơi"
+    ],
+    [
+     "foreground",
+     "tiền cảnh"
+    ],
+    [
+     "enormous",
+     "to khổng lồ"
+    ],
+    [
+     "oversleep",
+     "ngủ quên"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "to khổng lồ",
+   "options": [
+    "enormous",
+    "definitely",
+    "expression"
+   ],
+   "answer": "enormous"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cứ như thể",
+   "options": [
+    "foreground",
+    "as if",
+    "likely"
+   ],
+   "answer": "as if"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That ___ be Nam. He's in Japan this week.",
+   "options": [
+    "can't",
+    "should",
+    "must"
+   ],
+   "answer": "can't",
+   "show": "That can't be Nam. He's in Japan this week."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She is likely ___ the job.",
+   "options": [
+    "getting",
+    "get",
+    "to get"
+   ],
+   "answer": "to get",
+   "show": "She is likely to get the job."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There ___ be a good reason for this.",
+   "options": [
+    "must",
+    "must to",
+    "has"
+   ],
+   "answer": "must",
+   "show": "There must be a good reason for this."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The woman looks ___.",
+   "options": [
+    "happy",
+    "happily",
+    "happiness"
+   ],
+   "answer": "happy",
+   "show": "The woman looks happy."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He's not answering. He could be ___.",
+   "options": [
+    "driving",
+    "to drive",
+    "drive"
+   ],
+   "answer": "driving",
+   "show": "He's not answering. He could be driving."
+  },
+  {
+   "type": "arrange",
+   "vi": "Không thể là trộm, chẳng mất gì cả.",
+   "words": [
+    "can't",
+    "be",
+    "thief.",
+    "Nothing's",
+    "a",
+    "it",
+    "missing"
+   ],
+   "answer": "it can't be a thief. Nothing's missing",
+   "show": "It can't be a thief. Nothing's missing."
+  },
+  {
+   "type": "arrange",
+   "vi": "Không thể nào đúng được.",
+   "words": [
+    "That",
+    "true",
+    "be",
+    "can't"
+   ],
+   "answer": "That can't be true",
+   "show": "That can't be true."
+  },
+  {
+   "type": "arrange",
+   "vi": "Con mèo trông đầy vẻ tội lỗi.",
+   "words": [
+    "cat",
+    "looks",
+    "the",
+    "guilty",
+    "very"
+   ],
+   "answer": "the cat looks very guilty",
+   "show": "The cat looks very guilty."
+  },
+  {
+   "type": "type",
+   "audio_id": "e223-p02",
+   "say": "That can't be true.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "That can't be true."
+  }
+ ],
+ "review_from": [
+  223,
+  224,
+  225,
+  226,
+  227
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e223-d01",
+     "who": "A",
+     "en": "Look at Mr. Phu's house. Something's going on.",
+     "vi": ""
+    },
+    {
+     "id": "e223-d02",
+     "who": "B",
+     "en": "There are shoes all over the step. He must have visitors.",
+     "vi": ""
+    },
+    {
+     "id": "e223-d03",
+     "who": "A",
+     "en": "It can't be a party. It's only ten in the morning.",
+     "vi": ""
+    },
+    {
+     "id": "e223-d04",
+     "who": "B",
+     "en": "Listen. Somebody's crying.",
+     "vi": ""
+    },
+    {
+     "id": "e223-d05",
+     "who": "A",
+     "en": "Oh dear. Do you think it's bad news?",
+     "vi": ""
+    },
+    {
+     "id": "e223-d06",
+     "who": "B",
+     "en": "Wait, now they're laughing.",
+     "vi": ""
+    },
+    {
+     "id": "e223-d07",
+     "who": "A",
+     "en": "There's a tiny pink hat on the clothesline.",
+     "vi": ""
+    },
+    {
+     "id": "e223-d08",
+     "who": "B",
+     "en": "Then it must be the new granddaughter!",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is on the step?",
+     "options": [
+      "Flowers",
+      "Many shoes",
+      "A big box"
+     ],
+     "answer": "Many shoes"
+    },
+    {
+     "q": "What is the news probably?",
+     "options": [
+      "A new granddaughter has arrived",
+      "Someone has a new job",
+      "A wedding is planned"
+     ],
+     "answer": "A new granddaughter has arrived"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r228",
+   "text": "My mother had baked a cake for my father's birthday and left it on the table while she went to buy candles. When she returned, the plate was empty. \"Nobody leaves this room,\" she said. My brother said that he couldn't have eaten it because eggs made him sick. They don't. My sister suggested that a rat might have taken it, but a rat would not wash the knife. My grandfather, who was asleep in his chair, was clearly innocent. Then my mother looked more closely. There was cream on his glasses. He opened one eye and explained that he had only wanted to make sure it was safe for the rest of us.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What disappeared?",
+     "options": [
+      "A knife",
+      "A birthday cake",
+      "The candles"
+     ],
+     "answer": "A birthday cake"
+    },
+    {
+     "q": "Why was the rat idea unlikely?",
+     "options": [
+      "The door was shut",
+      "There are no rats there",
+      "A rat wouldn't wash a knife"
+     ],
+     "answer": "A rat wouldn't wash a knife"
+    },
+    {
+     "q": "Who had eaten the cake?",
+     "options": [
+      "The brother",
+      "The grandfather",
+      "The sister"
+     ],
+     "answer": "The grandfather"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Nó trông giống một cái chợ.",
+    "answers": [
+     "It looks like a market."
+    ]
+   },
+   {
+    "vi": "Nhiều khả năng họ sẽ đến muộn.",
+    "answers": [
+     "They are likely to be late.",
+     "They will probably be late."
+    ]
+   },
+   {
+    "vi": "Chắc phải có lời giải thích.",
+    "answers": [
+     "There must be an explanation."
+    ]
+   },
+   {
+    "vi": "Tôi chắc chắn sẽ không quên.",
+    "answers": [
+     "I definitely will not forget.",
+     "I will definitely not forget."
+    ]
+   },
+   {
+    "audio_id": "e223-d06",
+    "answers": [
+     "Wait, now they're laughing."
+    ]
+   },
+   {
+    "audio_id": "e223-d04",
+    "answers": [
+     "Listen. Somebody's crying."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Chắc là, không thể nào, Có lẽ: might, may, could, Tả và đoán từ một bức ảnh, Giải thích một cảnh lạ, Khả năng cao hay thấp",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Nhạc cụ và nghệ thuật",
+ "pron": {
+  "title": "Nối âm bằng /w/ và /j/",
+  "explain": "Giữa hai nguyên âm, người bản ngữ lướt thêm một âm: go out nghe như go-wout, I am nghe như I-yam.",
+  "words": [
+   {
+    "id": "w38-01",
+    "en": "go out",
+    "ipa": "ɡoʊ aʊt"
+   },
+   {
+    "id": "w38-02",
+    "en": "do it",
+    "ipa": "duː ɪt"
+   },
+   {
+    "id": "w38-03",
+    "en": "I am",
+    "ipa": "aɪ æm"
+   },
+   {
+    "id": "w38-04",
+    "en": "see us",
+    "ipa": "siː ʌs"
+   },
+   {
+    "id": "w38-05",
+    "en": "who is",
+    "ipa": "huː ɪz"
+   },
+   {
+    "id": "w38-06",
+    "en": "the end",
+    "ipa": "ðə ɛnd"
+   }
+  ]
+ }
+}

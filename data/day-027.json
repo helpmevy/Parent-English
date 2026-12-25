@@ -1,266 +1,456 @@
 {
-  "day": 27,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Gọi món ở nhà hàng",
-  "hero": "🍜",
-  "goal": "Cuối ngày bạn có thể: Gọi món, xin hóa đơn lịch sự.",
-  "vocab": [
-    {
-      "id": "d027-v01",
-      "en": "menu",
-      "vi": "thực đơn",
-      "pron_vi": "men-iu",
-      "emoji": "📖"
-    },
-    {
-      "id": "d027-v02",
-      "en": "order",
-      "vi": "gọi món",
-      "pron_vi": "o-đơ",
-      "emoji": "📝"
-    },
-    {
-      "id": "d027-v03",
-      "en": "bill",
-      "vi": "hóa đơn",
-      "pron_vi": "bil",
-      "emoji": "🧾"
-    },
-    {
-      "id": "d027-v04",
-      "en": "a cup of",
-      "vi": "một tách",
-      "pron_vi": "ờ cắp ốp",
-      "emoji": "☕"
-    },
-    {
-      "id": "d027-v05",
-      "en": "a glass of",
-      "vi": "một ly",
-      "pron_vi": "ờ glát ốp",
-      "emoji": "🥛"
-    },
-    {
-      "id": "d027-v06",
-      "en": "spicy",
-      "vi": "cay",
-      "pron_vi": "xpai-xi",
-      "emoji": "🌶️"
-    },
-    {
-      "id": "d027-v07",
-      "en": "delicious",
-      "vi": "ngon",
-      "pron_vi": "đi-lí-sợ-x",
-      "emoji": "😋"
-    },
-    {
-      "id": "d027-v08",
-      "en": "takeaway",
-      "vi": "mang đi",
-      "pron_vi": "teik-ờ-guây",
-      "emoji": "🥡"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d027-p01",
-      "en": "Can I have the menu, please?",
-      "vi": "Cho tôi xem thực đơn.",
-      "reply_en": "Here you are."
-    },
-    {
-      "id": "d027-p02",
-      "en": "I'd like a cup of coffee, please.",
-      "vi": "Cho tôi một tách cà phê.",
-      "reply_en": "Anything else?"
-    },
-    {
-      "id": "d027-p03",
-      "en": "Can I have the bill, please?",
-      "vi": "Cho tôi xin hóa đơn.",
-      "reply_en": "Sure."
-    },
-    {
-      "id": "d027-p04",
-      "en": "It's delicious!",
-      "vi": "Ngon quá!",
-      "reply_en": "Thank you!"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Can I have...? và I'd like...",
-    "explain_vi": "Hai mẫu này lịch sự hơn I want. Thêm please ở cuối. I'd like = I would like.",
-    "examples": [
-      "Can I have some water, please?",
-      "I'd like a coffee, please."
-    ]
+ "day": 27,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Đồ ăn: want, need, would like",
+ "hero": "🍜",
+ "goal": "Nói mình muốn và cần gì.",
+ "vocab": [
+  {
+   "id": "e027-v01",
+   "en": "rice",
+   "vi": "cơm, gạo",
+   "emoji": "🍚",
+   "ipa": "raɪs"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d027-v07",
-      "options": [
-        "bill",
-        "delicious",
-        "takeaway"
-      ],
-      "answer": "delicious"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d027-v06",
-      "options": [
-        "menu",
-        "spicy",
-        "order"
-      ],
-      "answer": "spicy"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d027-v04",
-      "options": [
-        "a glass of",
-        "spicy",
-        "a cup of"
-      ],
-      "answer": "a cup of"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d027-v05",
-      "options": [
-        "delicious",
-        "a glass of",
-        "menu"
-      ],
-      "answer": "a glass of"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "a glass of",
-          "một ly"
-        ],
-        [
-          "spicy",
-          "cay"
-        ],
-        [
-          "a cup of",
-          "một tách"
-        ],
-        [
-          "order",
-          "gọi món"
-        ],
-        [
-          "menu",
-          "thực đơn"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "cay",
-      "options": [
-        "a glass of",
-        "spicy",
-        "a cup of"
-      ],
-      "answer": "spicy"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "ngon",
-      "options": [
-        "delicious",
-        "order",
-        "spicy"
-      ],
-      "answer": "delicious"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cho tôi xem thực đơn.",
-      "words": [
-        "I",
-        "have",
-        "the",
-        "please?",
-        "Can",
-        "menu,"
-      ],
-      "answer": "Can I have the menu, please?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cho tôi một tách cà phê.",
-      "words": [
-        "a",
-        "like",
-        "please.",
-        "cup",
-        "coffee,",
-        "of",
-        "I'd"
-      ],
-      "answer": "I'd like a cup of coffee, please."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cho tôi xin hóa đơn.",
-      "words": [
-        "bill,",
-        "the",
-        "please?",
-        "Can",
-        "have",
-        "I"
-      ],
-      "answer": "Can I have the bill, please?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Ngon quá!",
-      "words": [
-        "delicious!",
-        "It's"
-      ],
-      "answer": "It's delicious!"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Can I have the menu, ____?",
-      "options": [
-        "delicious",
-        "please",
-        "spicy"
-      ],
-      "answer": "please"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'd like a cup of ____, please.",
-      "options": [
-        "takeaway",
-        "delicious",
-        "coffee"
-      ],
-      "answer": "coffee"
-    }
-  ],
-  "review_from": [
-    25,
-    26
-  ],
-  "speaking": {
-    "scenario_vi": "Gọi món ở quán ăn, xin hóa đơn",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 27/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Gọi món, xin hóa đơn lịch sự.\nTÌNH HUỐNG: Gọi món ở quán ăn, xin hóa đơn. Bạn đóng vai nhân viên phục vụ nhà hàng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Can I have the menu, please?; I'd like a cup of coffee, please.; Can I have the bill, please?; It's delicious!; menu; order; bill; a cup of\nCỤM CŨ CẦN GÀI LẠI: I want some water.; I like rice and fish.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e027-v02",
+   "en": "noodles",
+   "vi": "mì, phở",
+   "emoji": "🍜",
+   "ipa": "ˈnuːdəlz"
+  },
+  {
+   "id": "e027-v03",
+   "en": "bread",
+   "vi": "bánh mì",
+   "emoji": "🍞",
+   "ipa": "brɛd"
+  },
+  {
+   "id": "e027-v04",
+   "en": "egg",
+   "vi": "quả trứng",
+   "emoji": "🥚",
+   "ipa": "ɛɡ"
+  },
+  {
+   "id": "e027-v05",
+   "en": "meat",
+   "vi": "thịt",
+   "emoji": "🥩",
+   "ipa": "miːt"
+  },
+  {
+   "id": "e027-v06",
+   "en": "chicken",
+   "vi": "thịt gà",
+   "emoji": "🍗",
+   "ipa": "ˈtʃɪkɪn"
+  },
+  {
+   "id": "e027-v07",
+   "en": "vegetables",
+   "vi": "rau",
+   "emoji": "🥬",
+   "ipa": "ˈvɛdʒɪtəbəlz"
+  },
+  {
+   "id": "e027-v08",
+   "en": "fruit",
+   "vi": "trái cây",
+   "emoji": "🍎",
+   "ipa": "fruːt"
+  },
+  {
+   "id": "e027-v09",
+   "en": "water",
+   "vi": "nước",
+   "emoji": "💧",
+   "ipa": "ˈwɔːtər"
+  },
+  {
+   "id": "e027-v10",
+   "en": "milk",
+   "vi": "sữa",
+   "emoji": "🥛",
+   "ipa": "mɪlk"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e027-p01",
+   "en": "What do you want for dinner?",
+   "vi": "Tối nay bạn muốn ăn gì?",
+   "reply_en": "I want noodles, please."
+  },
+  {
+   "id": "e027-p02",
+   "en": "We need some eggs.",
+   "vi": "Chúng ta cần ít trứng.",
+   "reply_en": "Okay, no problem."
+  },
+  {
+   "id": "e027-p03",
+   "en": "Would you like some tea?",
+   "vi": "Bạn dùng chút trà nhé?",
+   "reply_en": "Yes, please."
+  },
+  {
+   "id": "e027-p04",
+   "en": "I'd like chicken and rice.",
+   "vi": "Tôi muốn cơm gà.",
+   "reply_en": "Sure."
+  }
+ ],
+ "grammar_tip": {
+  "title": "want, need, would like",
+  "explain_vi": "want là muốn, need là cần, would like là muốn theo cách lịch sự. Thịt, gạo, sữa, nước không đếm được: không thêm -s, dùng some.",
+  "examples": [
+   "I want some water.",
+   "We need two eggs.",
+   "I'd like some bread."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e027-v01",
+   "say": "rice",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cơm, gạo",
+    "sữa",
+    "mì, phở"
+   ],
+   "answer": "cơm, gạo",
+   "show": "rice: cơm, gạo"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e027-v02",
+   "say": "noodles",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mì, phở",
+    "sữa",
+    "trái cây"
+   ],
+   "answer": "mì, phở",
+   "show": "noodles: mì, phở"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e027-v09",
+   "say": "water",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "meat",
+    "water",
+    "vegetables"
+   ],
+   "answer": "water",
+   "show": "water: nước"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e027-v05",
+   "say": "meat",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "egg",
+    "bread",
+    "meat"
+   ],
+   "answer": "meat",
+   "show": "meat: thịt"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "milk",
+     "sữa"
+    ],
+    [
+     "meat",
+     "thịt"
+    ],
+    [
+     "rice",
+     "cơm, gạo"
+    ],
+    [
+     "egg",
+     "quả trứng"
+    ],
+    [
+     "water",
+     "nước"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "quả trứng",
+   "options": [
+    "water",
+    "egg",
+    "rice"
+   ],
+   "answer": "egg"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trái cây",
+   "options": [
+    "bread",
+    "milk",
+    "fruit"
+   ],
+   "answer": "fruit"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I want two ___.",
+   "options": [
+    "eggs",
+    "an egg",
+    "egg"
+   ],
+   "answer": "eggs",
+   "show": "I want two eggs."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There isn't any ___ in the bottle.",
+   "options": [
+    "water",
+    "a water",
+    "waters"
+   ],
+   "answer": "water",
+   "show": "There isn't any water in the bottle."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We need ___ milk.",
+   "options": [
+    "some",
+    "a",
+    "two"
+   ],
+   "answer": "some",
+   "show": "We need some milk."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would you ___ some coffee?",
+   "options": [
+    "likes",
+    "liking",
+    "like"
+   ],
+   "answer": "like",
+   "show": "Would you like some coffee?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Chúng ta cần ít trứng.",
+   "words": [
+    "some",
+    "eggs",
+    "need",
+    "we"
+   ],
+   "answer": "we need some eggs",
+   "show": "We need some eggs."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn dùng chút trà nhé?",
+   "words": [
+    "like",
+    "tea",
+    "some",
+    "Would",
+    "you"
+   ],
+   "answer": "Would you like some tea",
+   "show": "Would you like some tea?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e027-p03",
+   "say": "Would you like some tea?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Would you like some tea?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e027-d01",
+     "who": "A",
+     "en": "What do we need from the market?",
+     "vi": "Mình cần mua gì ở chợ?"
+    },
+    {
+     "id": "e027-d02",
+     "who": "B",
+     "en": "We need rice, eggs and some vegetables.",
+     "vi": "Cần gạo, trứng và ít rau."
+    },
+    {
+     "id": "e027-d03",
+     "who": "A",
+     "en": "Do you want chicken or fish?",
+     "vi": "Em muốn gà hay cá?"
+    },
+    {
+     "id": "e027-d04",
+     "who": "B",
+     "en": "Chicken, please. And some fruit for the children.",
+     "vi": "Gà đi anh. Và ít trái cây cho các con."
+    },
+    {
+     "id": "e027-d05",
+     "who": "A",
+     "en": "Okay. Would you like some milk, too?",
+     "vi": "Được. Mua thêm sữa nhé?"
+    },
+    {
+     "id": "e027-d06",
+     "who": "B",
+     "en": "No, we have milk.",
+     "vi": "Không, nhà còn sữa."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Họ không cần mua gì?",
+     "options": [
+      "trứng",
+      "sữa",
+      "rau"
+     ],
+     "answer": "sữa"
+    },
+    {
+     "q": "Trái cây mua cho ai?",
+     "options": [
+      "khách",
+      "bố mẹ",
+      "các con"
+     ],
+     "answer": "các con"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r027",
+   "text": "For breakfast, I usually have bread and an egg. My children like noodles. At lunch, I want rice, meat and vegetables. We drink a lot of water, and the baby needs milk.",
+   "vi": "Bữa sáng tôi thường ăn bánh mì và trứng. Các con thích phở. Bữa trưa tôi muốn cơm, thịt và rau. Cả nhà uống nhiều nước, còn em bé cần sữa.",
+   "questions": [
+    {
+     "q": "Bữa sáng người viết thường ăn gì?",
+     "options": [
+      "cơm thịt",
+      "bánh mì và trứng",
+      "phở"
+     ],
+     "answer": "bánh mì và trứng"
+    },
+    {
+     "q": "Em bé cần gì?",
+     "options": [
+      "sữa",
+      "rau",
+      "nước"
+     ],
+     "answer": "sữa"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn muốn ăn gì?",
+    "answers": [
+     "What do you want to eat?",
+     "What would you like to eat?"
+    ]
+   },
+   {
+    "vi": "Chúng ta cần ít rau.",
+    "answers": [
+     "We need some vegetables."
+    ]
+   },
+   {
+    "audio_id": "e027-d02",
+    "answers": [
+     "We need rice, eggs and some vegetables."
+    ]
+   },
+   {
+    "audio_id": "e027-d06",
+    "answers": [
+     "No, we have milk."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "We need some eggs.",
+    "I'd like chicken and rice."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chuẩn bị bữa tối và đi chợ",
+  "role": "người nhà đang cùng chuẩn bị bữa tối"
+ },
+ "pron": {
+  "title": "Trọng âm của từ",
+  "explain": "Mỗi từ dài có một âm tiết đọc to, rõ và dài hơn. Đọc sai trọng âm thì người nghe khó hiểu.",
+  "words": [
+   {
+    "id": "w05-01",
+    "en": "today",
+    "ipa": "təˈdeɪ"
+   },
+   {
+    "id": "w05-02",
+    "en": "teacher",
+    "ipa": "ˈtiːtʃər"
+   },
+   {
+    "id": "w05-03",
+    "en": "hotel",
+    "ipa": "hoʊˈtɛl"
+   },
+   {
+    "id": "w05-04",
+    "en": "banana",
+    "ipa": "bəˈnænə"
+   },
+   {
+    "id": "w05-05",
+    "en": "thirteen",
+    "ipa": "θɜːrˈtiːn"
+   },
+   {
+    "id": "w05-06",
+    "en": "thirty",
+    "ipa": "ˈθɜːrti"
+   }
+  ]
+ }
 }

@@ -1,290 +1,575 @@
 {
-  "day": 96,
-  "month": 4,
-  "type": "review",
-  "level": "A2+",
-  "title": "Ôn tập ngày 91-95",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d091-v01",
-      "en": "excuse me",
-      "vi": "xin lỗi (để hỏi)",
-      "emoji": "🙋"
-    },
-    {
-      "id": "d091-v02",
-      "en": "far",
-      "vi": "xa",
-      "emoji": "📏"
-    },
-    {
-      "id": "d092-v01",
-      "en": "go straight",
-      "vi": "đi thẳng",
-      "emoji": "⬆️"
-    },
-    {
-      "id": "d092-v02",
-      "en": "turn left",
-      "vi": "rẽ trái",
-      "emoji": "⬅️"
-    },
-    {
-      "id": "d093-v01",
-      "en": "ticket",
-      "vi": "vé",
-      "emoji": "🎫"
-    },
-    {
-      "id": "d093-v02",
-      "en": "one-way",
-      "vi": "một chiều",
-      "emoji": "➡️"
-    },
-    {
-      "id": "d094-v01",
-      "en": "gas station",
-      "vi": "trạm xăng",
-      "emoji": "⛽"
-    },
-    {
-      "id": "d094-v02",
-      "en": "fill up",
-      "vi": "đổ đầy",
-      "emoji": "⛽"
-    },
-    {
-      "id": "d095-v01",
-      "en": "check in",
-      "vi": "làm thủ tục",
-      "emoji": "🛂"
-    },
-    {
-      "id": "d095-v02",
-      "en": "boarding pass",
-      "vi": "thẻ lên máy bay",
-      "emoji": "🎫"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d091-p01",
-      "en": "Excuse me, where is the bank?",
-      "vi": "Xin lỗi, ngân hàng ở đâu?",
-      "reply_en": "It's on the next street."
-    },
-    {
-      "id": "d092-p01",
-      "en": "Go straight for two blocks.",
-      "vi": "Đi thẳng hai dãy nhà.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d093-p01",
-      "en": "One ticket to the city center, please.",
-      "vi": "Cho tôi một vé vào trung tâm.",
-      "reply_en": "One-way or return?"
-    },
-    {
-      "id": "d094-p01",
-      "en": "Fill it up, please.",
-      "vi": "Làm ơn đổ đầy bình.",
-      "reply_en": "Regular or premium?"
-    },
-    {
-      "id": "d095-p01",
-      "en": "I'd like to check in, please.",
-      "vi": "Tôi muốn làm thủ tục.",
-      "reply_en": "May I see your passport?"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 96,
+ "month": 4,
+ "type": "review",
+ "level": "A2",
+ "title": "Ôn tuần 1: Kế hoạch tương lai",
+ "hero": "🛋️",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: phòng ngủ và phòng khách.",
+ "vocab": [
+  {
+   "id": "e096-v01",
+   "en": "furniture",
+   "vi": "đồ đạc trong nhà",
+   "emoji": "🛋️",
+   "ipa": "ˈfɜːrnɪtʃər"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d093-v02",
-      "options": [
-        "excuse me",
-        "one-way",
-        "fill up"
-      ],
-      "answer": "one-way"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d092-v01",
-      "options": [
-        "one-way",
-        "far",
-        "go straight"
-      ],
-      "answer": "go straight"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d094-v01",
-      "options": [
-        "gas station",
-        "far",
-        "turn left"
-      ],
-      "answer": "gas station"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d095-v02",
-      "options": [
-        "boarding pass",
-        "ticket",
-        "excuse me"
-      ],
-      "answer": "boarding pass"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "check in",
-          "làm thủ tục"
-        ],
-        [
-          "boarding pass",
-          "thẻ lên máy bay"
-        ],
-        [
-          "ticket",
-          "vé"
-        ],
-        [
-          "far",
-          "xa"
-        ],
-        [
-          "fill up",
-          "đổ đầy"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "thẻ lên máy bay",
-      "options": [
-        "far",
-        "boarding pass",
-        "gas station"
-      ],
-      "answer": "boarding pass"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "rẽ trái",
-      "options": [
-        "one-way",
-        "excuse me",
-        "turn left"
-      ],
-      "answer": "turn left"
-    },
-    {
-      "type": "arrange",
-      "vi": "Xin lỗi, ngân hàng ở đâu?",
-      "words": [
-        "the",
-        "bank?",
-        "is",
-        "Excuse",
-        "me,",
-        "where"
-      ],
-      "answer": "Excuse me, where is the bank?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đi thẳng hai dãy nhà.",
-      "words": [
-        "Go",
-        "blocks.",
-        "two",
-        "straight",
-        "for"
-      ],
-      "answer": "Go straight for two blocks."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cho tôi một vé vào trung tâm.",
-      "words": [
-        "center,",
-        "please.",
-        "city",
-        "to",
-        "ticket",
-        "One",
-        "the"
-      ],
-      "answer": "One ticket to the city center, please."
-    },
-    {
-      "type": "arrange",
-      "vi": "Làm ơn đổ đầy bình.",
-      "words": [
-        "Fill",
-        "please.",
-        "it",
-        "up,"
-      ],
-      "answer": "Fill it up, please."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn làm thủ tục.",
-      "words": [
-        "I'd",
-        "check",
-        "to",
-        "like",
-        "in,",
-        "please."
-      ],
-      "answer": "I'd like to check in, please."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Excuse me, where is ____ bank?",
-      "options": [
-        "the",
-        "one-way",
-        "ticket"
-      ],
-      "answer": "the"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Go straight for ____ blocks.",
-      "options": [
-        "ticket",
-        "one-way",
-        "two"
-      ],
-      "answer": "two"
-    }
-  ],
-  "review_from": [
-    91,
-    92,
-    93,
-    94,
-    95
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Hỏi đường; Chỉ đường; Xe buýt, tàu, taxi, Grab; Lái xe, đổ xăng, đỗ xe; Sân bay, check-in",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 96/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Hỏi đường; Chỉ đường; Xe buýt, tàu, taxi, Grab; Lái xe, đổ xăng, đỗ xe; Sân bay, check-in. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Excuse me, where is the bank?; Go straight for two blocks.; One ticket to the city center, please.; Fill it up, please.; I'd like to check in, please.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Hỏi đường, Chỉ đường, Xe buýt, tàu, taxi, Grab, Lái xe, đổ xăng, đỗ xe, Sân bay, check-in\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e096-v02",
+   "en": "bed",
+   "vi": "cái giường",
+   "emoji": "🛏️",
+   "ipa": "bɛd"
+  },
+  {
+   "id": "e096-v03",
+   "en": "pillow",
+   "vi": "cái gối",
+   "emoji": "~pillow",
+   "ipa": "ˈpɪloʊ"
+  },
+  {
+   "id": "e096-v04",
+   "en": "blanket",
+   "vi": "cái chăn",
+   "emoji": "~blanket",
+   "ipa": "ˈblæŋkɪt"
+  },
+  {
+   "id": "e096-v05",
+   "en": "closet",
+   "vi": "tủ quần áo",
+   "emoji": "~closet",
+   "ipa": "ˈklɑːzɪt"
+  },
+  {
+   "id": "e096-v06",
+   "en": "curtain",
+   "vi": "rèm cửa",
+   "emoji": "~curtain",
+   "ipa": "ˈkɜːrtən"
+  },
+  {
+   "id": "e096-v07",
+   "en": "carpet",
+   "vi": "tấm thảm",
+   "emoji": "~carpet",
+   "ipa": "ˈkɑːrpɪt"
+  },
+  {
+   "id": "e096-v08",
+   "en": "lamp",
+   "vi": "cây đèn bàn",
+   "emoji": "~lamp",
+   "ipa": "læmp"
+  },
+  {
+   "id": "e096-v09",
+   "en": "door",
+   "vi": "cánh cửa",
+   "emoji": "🚪",
+   "ipa": "dɔːr"
+  },
+  {
+   "id": "e096-v10",
+   "en": "wall",
+   "vi": "bức tường",
+   "emoji": "🧱",
+   "ipa": "wɔːl"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e095-p02",
+   "en": "I'm stuck in a traffic jam.",
+   "vi": "Tôi đang kẹt xe.",
+   "reply_en": "How long will you be?"
+  },
+  {
+   "id": "e091-p01",
+   "en": "What are you going to do this weekend?",
+   "vi": "Cuối tuần này bạn định làm gì?",
+   "reply_en": "I'm going to visit my parents."
+  },
+  {
+   "id": "e093-p02",
+   "en": "Are you doing anything tonight?",
+   "vi": "Tối nay bạn có bận gì không?",
+   "reply_en": "No, I'm not."
+  },
+  {
+   "id": "e095-p03",
+   "en": "Can we meet at the movie theater instead?",
+   "vi": "Mình gặp ở rạp phim được không?",
+   "reply_en": "Sure, that's easier."
+  },
+  {
+   "id": "e092-p04",
+   "en": "Will you remind me tomorrow?",
+   "vi": "Mai bạn nhắc tôi nhé?",
+   "reply_en": "Sure, I will."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "be going to + nguyên mẫu • will + nguyên mẫu • Tiếp diễn chỉ tương lai • Nói nhẹ nhàng khi đổi hẹn • someone, anything, nothing...",
+  "examples": [
+   "I'm going to study.",
+   "The phone is ringing. I'll get it.",
+   "I'm flying to Hue on Sunday.",
+   "I'm afraid we're fully booked.",
+   "Something came up."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e096-v03",
+   "say": "pillow",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🚪",
+    "~blanket",
+    "~carpet",
+    "~pillow"
+   ],
+   "answer": "~pillow",
+   "show": "pillow: cái gối"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e096-v07",
+   "say": "carpet",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~curtain",
+    "🧱",
+    "🚪",
+    "~carpet"
+   ],
+   "answer": "~carpet",
+   "show": "carpet: tấm thảm"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e096-v04",
+   "say": "blanket",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🛏️",
+    "🛋️",
+    "~blanket",
+    "~closet"
+   ],
+   "answer": "~blanket",
+   "show": "blanket: cái chăn"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "rèm cửa",
+   "options": [
+    "curtain",
+    "pillow",
+    "carpet"
+   ],
+   "answer": "curtain"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "pillow",
+     "cái gối"
+    ],
+    [
+     "lamp",
+     "cây đèn bàn"
+    ],
+    [
+     "bed",
+     "cái giường"
+    ],
+    [
+     "blanket",
+     "cái chăn"
+    ],
+    [
+     "carpet",
+     "tấm thảm"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e094-v05",
+   "say": "receptionist",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lễ tân",
+    "tìm kiếm",
+    "mang, xách"
+   ],
+   "answer": "lễ tân",
+   "show": "receptionist: lễ tân"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e091-v08",
+   "say": "look for",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhắc",
+    "tìm kiếm",
+    "cuộc hẹn"
+   ],
+   "answer": "tìm kiếm",
+   "show": "look for: tìm kiếm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e095-v07",
+   "say": "flat tire",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "carry",
+    "available",
+    "flat tire"
+   ],
+   "answer": "flat tire",
+   "show": "flat tire: xịt lốp"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "look for",
+     "tìm kiếm"
+    ],
+    [
+     "flat tire",
+     "xịt lốp"
+    ],
+    [
+     "move",
+     "chuyển nhà"
+    ],
+    [
+     "carry",
+     "mang, xách"
+    ],
+    [
+     "plan",
+     "kế hoạch"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "có thể gặp",
+   "options": [
+    "appointment",
+    "available",
+    "traffic jam"
+   ],
+   "answer": "available"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chuyển nhà",
+   "options": [
+    "carry",
+    "clinic",
+    "move"
+   ],
+   "answer": "move"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could we make it an hour ___?",
+   "options": [
+    "late",
+    "latest",
+    "later"
+   ],
+   "answer": "later",
+   "show": "Could we make it an hour later?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let's take a taxi instead ___ the bus.",
+   "options": [
+    "of",
+    "than",
+    "for"
+   ],
+   "answer": "of",
+   "show": "Let's take a taxi instead of the bus."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm ___ in traffic.",
+   "options": [
+    "sticking",
+    "stick",
+    "stuck"
+   ],
+   "answer": "stuck",
+   "show": "I'm stuck in traffic."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The bag looks heavy. I ___ help you.",
+   "options": [
+    "am going",
+    "going",
+    "will"
+   ],
+   "answer": "will",
+   "show": "The bag looks heavy. I will help you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Look at those black clouds. It ___ rain.",
+   "options": [
+    "goes to",
+    "is going to",
+    "will going to"
+   ],
+   "answer": "is going to",
+   "show": "Look at those black clouds. It is going to rain."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mai bạn nhắc tôi nhé?",
+   "words": [
+    "tomorrow",
+    "will",
+    "remind",
+    "me",
+    "you"
+   ],
+   "answer": "will you remind me tomorrow",
+   "show": "Will you remind me tomorrow?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi đang kẹt xe.",
+   "words": [
+    "traffic",
+    "jam",
+    "in",
+    "I'm",
+    "a",
+    "stuck"
+   ],
+   "answer": "I'm stuck in a traffic jam",
+   "show": "I'm stuck in a traffic jam."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tối nay bạn có bận gì không?",
+   "words": [
+    "anything",
+    "you",
+    "Are",
+    "tonight",
+    "doing"
+   ],
+   "answer": "Are you doing anything tonight",
+   "show": "Are you doing anything tonight?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e093-p02",
+   "say": "Are you doing anything tonight?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Are you doing anything tonight?"
+  }
+ ],
+ "review_from": [
+  91,
+  92,
+  93,
+  94,
+  95
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e092-d01",
+     "who": "A",
+     "en": "We need food, drinks and music for Saturday.",
+     "vi": "Thứ Bảy cần đồ ăn, đồ uống và nhạc."
+    },
+    {
+     "id": "e092-d02",
+     "who": "B",
+     "en": "I'll make the spring rolls.",
+     "vi": "Để mình làm nem."
+    },
+    {
+     "id": "e092-d03",
+     "who": "A",
+     "en": "Great. I'll buy the drinks.",
+     "vi": "Tuyệt. Mình sẽ mua đồ uống."
+    },
+    {
+     "id": "e092-d04",
+     "who": "B",
+     "en": "Who will pick up Grandma?",
+     "vi": "Ai đón bà?"
+    },
+    {
+     "id": "e092-d05",
+     "who": "A",
+     "en": "I will. I won't be late, I promise.",
+     "vi": "Mình. Mình hứa không trễ."
+    },
+    {
+     "id": "e092-d06",
+     "who": "B",
+     "en": "I'll remind you anyway!",
+     "vi": "Mình vẫn sẽ nhắc cho chắc!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Who will make the spring rolls?",
+     "options": [
+      "Grandma",
+      "The first speaker",
+      "The second speaker"
+     ],
+     "answer": "The second speaker"
+    },
+    {
+     "q": "What does the first speaker promise?",
+     "options": [
+      "Not to be late",
+      "To cook dinner",
+      "To bring music"
+     ],
+     "answer": "Not to be late"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r096",
+   "text": "Next Sunday is my father's seventieth birthday, and my family is planning a surprise. My brother is flying home from Germany on Friday. I am going to pick him up at the airport. My sister will make the cake. She promised not to put too much sugar in it. My mother is taking Dad to the temple in the morning, so we can prepare everything. We have invited twenty people. There is only one problem: the weather report says it is going to rain. \"Don't worry,\" my sister says. \"We'll eat inside.\" Our house is very small. It will be a very friendly party!",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How old is the father going to be?",
+     "options": [
+      "Sixty",
+      "Seventy",
+      "Seventeen"
+     ],
+     "answer": "Seventy"
+    },
+    {
+     "q": "Who will pick up the brother?",
+     "options": [
+      "The sister",
+      "The writer",
+      "The mother"
+     ],
+     "answer": "The writer"
+    },
+    {
+     "q": "What is the problem?",
+     "options": [
+      "The brother can't come",
+      "The cake is too sweet",
+      "It is going to rain"
+     ],
+     "answer": "It is going to rain"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đừng lo, tôi sẽ giúp bạn.",
+    "answers": [
+     "Don't worry, I will help you."
+    ]
+   },
+   {
+    "vi": "Thứ Hai tôi đi gặp nha sĩ.",
+    "answers": [
+     "I am seeing the dentist on Monday.",
+     "I am going to the dentist on Monday."
+    ]
+   },
+   {
+    "vi": "Xin lỗi, tôi bị trễ.",
+    "answers": [
+     "Sorry, I am late.",
+     "I am sorry, I am late.",
+     "Sorry, I am running late."
+    ]
+   },
+   {
+    "vi": "Chúng ta đổi giờ được không?",
+    "answers": [
+     "Can we change the time?",
+     "Could we change the time?"
+    ]
+   },
+   {
+    "audio_id": "e092-d05",
+    "answers": [
+     "I will. I won't be late, I promise."
+    ]
+   },
+   {
+    "audio_id": "e092-d04",
+    "answers": [
+     "Who will pick up Grandma?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Dự định: going to, will: hứa, đề nghị, dự đoán, Lịch đã hẹn: hiện tại tiếp diễn, Đặt lịch hẹn, Đổi kế hoạch phút chót",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Phòng ngủ và phòng khách",
+ "pron": {
+  "title": "Cụm phụ âm cuối -nd, -st, -ks",
+  "explain": "and, last, thanks: đọc đủ cả hai âm cuối. Người Việt hay đọc thiếu một âm, ví dụ last thành las.",
+  "words": [
+   {
+    "id": "w16-01",
+    "en": "and",
+    "ipa": "ænd"
+   },
+   {
+    "id": "w16-02",
+    "en": "last",
+    "ipa": "læst"
+   },
+   {
+    "id": "w16-03",
+    "en": "next",
+    "ipa": "nɛkst"
+   },
+   {
+    "id": "w16-04",
+    "en": "thanks",
+    "ipa": "θæŋks"
+   },
+   {
+    "id": "w16-05",
+    "en": "friend",
+    "ipa": "frɛnd"
+   },
+   {
+    "id": "w16-06",
+    "en": "books",
+    "ipa": "bʊks"
+   }
+  ]
+ }
 }

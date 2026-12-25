@@ -1,261 +1,460 @@
 {
-  "day": 113,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Xin phép",
-  "hero": "✋",
-  "goal": "Cuối ngày bạn có thể: xin phép trong nhiều tình huống.",
-  "vocab": [
-    {
-      "id": "d113-v01",
-      "en": "permission",
-      "vi": "sự cho phép",
-      "emoji": "✋"
-    },
-    {
-      "id": "d113-v02",
-      "en": "allowed",
-      "vi": "được phép",
-      "emoji": "✅"
-    },
-    {
-      "id": "d113-v03",
-      "en": "May I",
-      "vi": "tôi có thể (xin phép)",
-      "emoji": "🙋"
-    },
-    {
-      "id": "d113-v04",
-      "en": "sit here",
-      "vi": "ngồi ở đây",
-      "emoji": "🪑"
-    },
-    {
-      "id": "d113-v05",
-      "en": "open the window",
-      "vi": "mở cửa sổ",
-      "emoji": "🪟"
-    },
-    {
-      "id": "d113-v06",
-      "en": "use your phone",
-      "vi": "dùng điện thoại của bạn",
-      "emoji": "📱"
-    },
-    {
-      "id": "d113-v07",
-      "en": "smoke",
-      "vi": "hút thuốc",
-      "emoji": "🚬"
-    },
-    {
-      "id": "d113-v08",
-      "en": "leave early",
-      "vi": "về sớm",
-      "emoji": "🚪"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d113-p01",
-      "en": "May I sit here?",
-      "vi": "Tôi ngồi đây được không?",
-      "reply_en": "Sure, go ahead."
-    },
-    {
-      "id": "d113-p02",
-      "en": "Can I use your phone, please?",
-      "vi": "Tôi dùng điện thoại của bạn được không?",
-      "reply_en": "Of course."
-    },
-    {
-      "id": "d113-p03",
-      "en": "Is it OK if I open the window?",
-      "vi": "Tôi mở cửa sổ có được không?",
-      "reply_en": "Yes, it's fine."
-    },
-    {
-      "id": "d113-p04",
-      "en": "Am I allowed to take photos here?",
-      "vi": "Ở đây có được chụp ảnh không?",
-      "reply_en": "No, I'm sorry."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Xin phép",
-    "explain_vi": "May I...? Can I...? Is it OK if I...? Am I allowed to...? Mức lịch sự: May I và Is it OK if I trang trọng hơn Can I.",
-    "examples": [
-      "Is it OK if I sit here?"
-    ]
+ "day": 113,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Nhờ người lạ giúp",
+ "hero": "📸",
+ "goal": "Nhờ chụp ảnh, hỏi đường và cảm ơn đúng mực.",
+ "vocab": [
+  {
+   "id": "e113-v01",
+   "en": "excuse me",
+   "vi": "xin lỗi cho hỏi",
+   "emoji": "🙋",
+   "ipa": "ɪkˈskjuːz miː"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d113-v08",
-      "options": [
-        "leave early",
-        "allowed",
-        "smoke"
-      ],
-      "answer": "leave early"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d113-v03",
-      "options": [
-        "May I",
-        "leave early",
-        "open the window"
-      ],
-      "answer": "May I"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d113-v06",
-      "options": [
-        "use your phone",
-        "open the window",
-        "permission"
-      ],
-      "answer": "use your phone"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d113-v01",
-      "options": [
-        "smoke",
-        "May I",
-        "permission"
-      ],
-      "answer": "permission"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "smoke",
-          "hút thuốc"
-        ],
-        [
-          "May I",
-          "tôi có thể (xin phép)"
-        ],
-        [
-          "permission",
-          "sự cho phép"
-        ],
-        [
-          "open the window",
-          "mở cửa sổ"
-        ],
-        [
-          "sit here",
-          "ngồi ở đây"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "được phép",
-      "options": [
-        "permission",
-        "use your phone",
-        "allowed"
-      ],
-      "answer": "allowed"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "ngồi ở đây",
-      "options": [
-        "May I",
-        "sit here",
-        "smoke"
-      ],
-      "answer": "sit here"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi ngồi đây được không?",
-      "words": [
-        "I",
-        "May",
-        "here?",
-        "sit"
-      ],
-      "answer": "May I sit here?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi dùng điện thoại của bạn được không?",
-      "words": [
-        "please?",
-        "phone,",
-        "use",
-        "Can",
-        "your",
-        "I"
-      ],
-      "answer": "Can I use your phone, please?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi mở cửa sổ có được không?",
-      "words": [
-        "OK",
-        "if",
-        "it",
-        "I",
-        "open",
-        "the",
-        "Is",
-        "window?"
-      ],
-      "answer": "Is it OK if I open the window?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Ở đây có được chụp ảnh không?",
-      "words": [
-        "to",
-        "here?",
-        "allowed",
-        "I",
-        "Am",
-        "take",
-        "photos"
-      ],
-      "answer": "Am I allowed to take photos here?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "May I ____ here?",
-      "options": [
-        "smoke",
-        "sit",
-        "allowed"
-      ],
-      "answer": "sit"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Can I use your ____, please?",
-      "options": [
-        "smoke",
-        "phone",
-        "allowed"
-      ],
-      "answer": "phone"
-    }
-  ],
-  "review_from": [
-    111,
-    112
-  ],
-  "speaking": {
-    "scenario_vi": "Xin phép trong nhiều tình huống",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 113/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Xin phép trong nhiều tình huống\nTÌNH HUỐNG: Xin phép trong nhiều tình huống. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): May I sit here?; Can I use your phone, please?; Is it OK if I open the window?; Am I allowed to take photos here?; permission; allowed; May I; sit here\nCỤM CŨ CẦN GÀI LẠI: Could you do me a favor?; Could I borrow your pen?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e113-v02",
+   "en": "take a picture",
+   "vi": "chụp ảnh",
+   "emoji": "📷",
+   "ipa": "teɪk ə ˈpɪktʃər"
+  },
+  {
+   "id": "e113-v03",
+   "en": "press",
+   "vi": "bấm",
+   "emoji": "👇",
+   "ipa": "prɛs"
+  },
+  {
+   "id": "e113-v04",
+   "en": "button",
+   "vi": "cái nút",
+   "emoji": "🔘",
+   "ipa": "ˈbʌtən"
+  },
+  {
+   "id": "e113-v05",
+   "en": "one more",
+   "vi": "thêm một cái",
+   "emoji": "➕",
+   "ipa": "wʌn mɔːr"
+  },
+  {
+   "id": "e113-v06",
+   "en": "background",
+   "vi": "phông nền",
+   "emoji": "🌄",
+   "ipa": "ˈbækɡraʊnd"
+  },
+  {
+   "id": "e113-v07",
+   "en": "stranger",
+   "vi": "người lạ",
+   "emoji": "🕶️",
+   "ipa": "ˈstreɪndʒər"
+  },
+  {
+   "id": "e113-v08",
+   "en": "battery",
+   "vi": "pin",
+   "emoji": "🔋",
+   "ipa": "ˈbætəri"
+  },
+  {
+   "id": "e113-v09",
+   "en": "charge",
+   "vi": "sạc",
+   "emoji": "🔌",
+   "ipa": "tʃɑːrdʒ"
+  },
+  {
+   "id": "e113-v10",
+   "en": "appreciate",
+   "vi": "biết ơn, trân trọng",
+   "emoji": "💖",
+   "ipa": "əˈpriːʃɪˌeɪt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e113-p01",
+   "en": "Excuse me, would you mind taking a picture of us?",
+   "vi": "Xin lỗi, anh chụp giúp chúng tôi một tấm được không?",
+   "reply_en": "Not at all."
+  },
+  {
+   "id": "e113-p02",
+   "en": "Just press this button.",
+   "vi": "Chỉ cần bấm nút này.",
+   "reply_en": "Say cheese!"
+  },
+  {
+   "id": "e113-p03",
+   "en": "Could you take one more, please?",
+   "vi": "Chụp thêm một tấm nữa được không?",
+   "reply_en": "Sure. Move a bit to the left."
+  },
+  {
+   "id": "e113-p04",
+   "en": "Thank you, I really appreciate it.",
+   "vi": "Cảm ơn, tôi rất biết ơn.",
+   "reply_en": "My pleasure."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Would you mind + V-ing",
+  "explain_vi": "Cách nhờ rất lịch sự. Đồng ý lại trả lời Not at all, hoặc No, of course not, vì nghĩa là không phiền.",
+  "examples": [
+   "Would you mind helping me?",
+   "Would you mind waiting?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e113-v01",
+   "say": "excuse me",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "xin lỗi cho hỏi",
+    "biết ơn, trân trọng",
+    "bấm"
+   ],
+   "answer": "xin lỗi cho hỏi",
+   "show": "excuse me: xin lỗi cho hỏi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e113-v10",
+   "say": "appreciate",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "xin lỗi cho hỏi",
+    "chụp ảnh",
+    "biết ơn, trân trọng"
+   ],
+   "answer": "biết ơn, trân trọng",
+   "show": "appreciate: biết ơn, trân trọng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e113-v04",
+   "say": "button",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "battery",
+    "button",
+    "background"
+   ],
+   "answer": "button",
+   "show": "button: cái nút"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e113-v09",
+   "say": "charge",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "battery",
+    "appreciate",
+    "charge"
+   ],
+   "answer": "charge",
+   "show": "charge: sạc"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "background",
+     "phông nền"
+    ],
+    [
+     "appreciate",
+     "biết ơn, trân trọng"
+    ],
+    [
+     "one more",
+     "thêm một cái"
+    ],
+    [
+     "take a picture",
+     "chụp ảnh"
+    ],
+    [
+     "excuse me",
+     "xin lỗi cho hỏi"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phông nền",
+   "options": [
+    "button",
+    "background",
+    "charge"
+   ],
+   "answer": "background"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "người lạ",
+   "options": [
+    "appreciate",
+    "stranger",
+    "background"
+   ],
+   "answer": "stranger"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Just ___ the red button.",
+   "options": [
+    "presses",
+    "press",
+    "pressing"
+   ],
+   "answer": "press",
+   "show": "Just press the red button."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can you take ___ more?",
+   "options": [
+    "the",
+    "one",
+    "a"
+   ],
+   "answer": "one",
+   "show": "Can you take one more?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My phone is dead. I need to ___ it.",
+   "options": [
+    "pay",
+    "charge",
+    "fill"
+   ],
+   "answer": "charge",
+   "show": "My phone is dead. I need to charge it."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would you mind ___ the door?",
+   "options": [
+    "open",
+    "opening",
+    "to open"
+   ],
+   "answer": "opening",
+   "show": "Would you mind opening the door?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Chụp thêm một tấm nữa được không?",
+   "words": [
+    "take",
+    "more",
+    "one",
+    "you",
+    "Could",
+    "please"
+   ],
+   "answer": "Could you take one more please",
+   "show": "Could you take one more, please?",
+   "also": [
+    "please could you take one more"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Cảm ơn, tôi rất biết ơn.",
+   "words": [
+    "really",
+    "Thank",
+    "you",
+    "it",
+    "I",
+    "appreciate"
+   ],
+   "answer": "Thank you I really appreciate it",
+   "show": "Thank you, I really appreciate it."
+  },
+  {
+   "type": "type",
+   "audio_id": "e113-p04",
+   "say": "Thank you, I really appreciate it.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Thank you, I really appreciate it."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e113-d01",
+     "who": "A",
+     "en": "Excuse me, would you mind taking a photo for us?",
+     "vi": "Xin lỗi, chị chụp giúp tụi em tấm ảnh được không?"
+    },
+    {
+     "id": "e113-d02",
+     "who": "B",
+     "en": "Not at all. Which button?",
+     "vi": "Được chứ. Bấm nút nào?"
+    },
+    {
+     "id": "e113-d03",
+     "who": "A",
+     "en": "The big one at the bottom. Can you get the bridge, too?",
+     "vi": "Nút to phía dưới. Lấy cả cây cầu nhé?"
+    },
+    {
+     "id": "e113-d04",
+     "who": "B",
+     "en": "Sure. Move a little to the right. Smile!",
+     "vi": "Được. Dịch sang phải chút. Cười nào!"
+    },
+    {
+     "id": "e113-d05",
+     "who": "A",
+     "en": "Thank you so much. Are you from around here?",
+     "vi": "Cảm ơn chị nhiều. Chị người vùng này à?"
+    },
+    {
+     "id": "e113-d06",
+     "who": "B",
+     "en": "Yes, I am. The sunset is better from that hill.",
+     "vi": "Ừ. Ngắm hoàng hôn từ đồi kia đẹp hơn."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What should be in the photo?",
+     "options": [
+      "A café",
+      "The hill",
+      "The bridge"
+     ],
+     "answer": "The bridge"
+    },
+    {
+     "q": "Where is the sunset better?",
+     "options": [
+      "From the hotel",
+      "From the bridge",
+      "From the hill"
+     ],
+     "answer": "From the hill"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r113",
+   "text": "On my last day in Kyoto, my phone battery died and I was lost. I stopped an old woman and showed her the name of my hotel. She didn't speak English, and I didn't speak Japanese. She smiled and walked with me for twenty minutes, all the way to the door. I wanted to give her some money, but she shook her head. So I gave her a small box of candy from Vietnam. She laughed and put one in her mouth right away. I never learned her name. But now, when I see a tourist with a map in my city, I stop and ask, \"Can I help you?\" Sometimes I walk with them, too.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What happened to the phone?",
+     "options": [
+      "It was stolen",
+      "It fell in the water",
+      "The battery died"
+     ],
+     "answer": "The battery died"
+    },
+    {
+     "q": "How did the woman help?",
+     "options": [
+      "She walked with the writer to the hotel",
+      "She called a taxi",
+      "She drew a map"
+     ],
+     "answer": "She walked with the writer to the hotel"
+    },
+    {
+     "q": "What did the writer give the woman?",
+     "options": [
+      "Some candy",
+      "Some money",
+      "A map"
+     ],
+     "answer": "Some candy"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn chụp giúp chúng tôi một tấm được không?",
+    "answers": [
+     "Can you take a picture of us?",
+     "Could you take a picture of us?",
+     "Would you mind taking a picture of us?",
+     "Can you take a photo of us?",
+     "Could you take a photo of us?",
+     "Would you mind taking a photo of us?"
+    ]
+   },
+   {
+    "vi": "Chỉ cần bấm nút này.",
+    "answers": [
+     "Just press this button."
+    ]
+   },
+   {
+    "audio_id": "e113-d04",
+    "answers": [
+     "Sure. Move a little to the right. Smile!"
+    ]
+   },
+   {
+    "audio_id": "e113-d05",
+    "answers": [
+     "Thank you so much. Are you from around here?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một lần bạn nhờ người lạ giúp, hoặc người lạ nhờ bạn.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nhờ người lạ chụp ảnh và hỏi thêm thông tin",
+  "role": "một người đi đường thân thiện"
+ },
+ "pron": {
+  "title": "Ngữ điệu câu hỏi",
+  "explain": "Câu hỏi có/không thường lên giọng ở cuối. Câu hỏi có từ để hỏi (what, where) thường xuống giọng.",
+  "words": [
+   {
+    "id": "w19-01",
+    "en": "Are you ready",
+    "ipa": "ɑːr juː ˈrɛdi"
+   },
+   {
+    "id": "w19-02",
+    "en": "Is it far",
+    "ipa": "ɪz ɪt fɑːr"
+   },
+   {
+    "id": "w19-03",
+    "en": "Where is it",
+    "ipa": "wɛr ɪz ɪt"
+   },
+   {
+    "id": "w19-04",
+    "en": "What time is it",
+    "ipa": "wʌt taɪm ɪz ɪt"
+   }
+  ]
+ }
 }

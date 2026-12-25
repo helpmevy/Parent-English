@@ -1,0 +1,464 @@
+{
+ "day": 331,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Kể về đời mình",
+ "hero": "🧶",
+ "goal": "Kể các mốc đời theo thứ tự, nối quá khứ với hiện tại.",
+ "vocab": [
+  {
+   "id": "e331-v01",
+   "en": "memoir",
+   "vi": "hồi ký",
+   "emoji": "📖",
+   "ipa": "ˈmɛmwɑːr"
+  },
+  {
+   "id": "e331-v02",
+   "en": "upbringing",
+   "vi": "nền nếp được dạy dỗ",
+   "emoji": "🏠",
+   "ipa": "ˈʌpˌbrɪŋɪŋ"
+  },
+  {
+   "id": "e331-v03",
+   "en": "milestone",
+   "vi": "cột mốc đáng nhớ",
+   "emoji": "🪨",
+   "ipa": "ˈmaɪlstoʊn"
+  },
+  {
+   "id": "e331-v04",
+   "en": "start a family",
+   "vi": "lập gia đình",
+   "emoji": "👨‍👩‍👧",
+   "ipa": "stɑːrt ə ˈfæmɪli"
+  },
+  {
+   "id": "e331-v05",
+   "en": "born and raised",
+   "vi": "sinh ra và lớn lên",
+   "emoji": "🌱",
+   "ipa": "bɔːrn ænd reɪzd"
+  },
+  {
+   "id": "e331-v06",
+   "en": "in my twenties",
+   "vi": "hồi ngoài hai mươi",
+   "emoji": "🎈",
+   "ipa": "ɪn maɪ ˈtwɛntiz"
+  },
+  {
+   "id": "e331-v07",
+   "en": "struggle",
+   "vi": "sự vật lộn",
+   "emoji": "🧗",
+   "ipa": "ˈstrʌɡəl"
+  },
+  {
+   "id": "e331-v08",
+   "en": "proud moment",
+   "vi": "giây phút tự hào",
+   "emoji": "🏅",
+   "ipa": "praʊd ˈmoʊmənt"
+  },
+  {
+   "id": "e331-v09",
+   "en": "chapter",
+   "vi": "một chương đời",
+   "emoji": "🔖",
+   "ipa": "ˈtʃæptər"
+  },
+  {
+   "id": "e331-v10",
+   "en": "so far",
+   "vi": "tính đến lúc này",
+   "emoji": "📍",
+   "ipa": "soʊ fɑːr"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e331-p01",
+   "en": "I was born and raised in a fishing village.",
+   "vi": "Tôi sinh ra và lớn lên ở một làng chài.",
+   "reply_en": "What was it like?"
+  },
+  {
+   "id": "e331-p02",
+   "en": "In my twenties, I moved to the city.",
+   "vi": "Hồi ngoài hai mươi, tôi lên thành phố.",
+   "reply_en": "To do what?"
+  },
+  {
+   "id": "e331-p03",
+   "en": "Having my daughter was a turning point.",
+   "vi": "Có con gái là bước ngoặt đời tôi.",
+   "reply_en": "I can imagine."
+  },
+  {
+   "id": "e331-p04",
+   "en": "So far, it's been quite a journey.",
+   "vi": "Tính đến giờ đó là cả một chặng đường.",
+   "reply_en": "And what's next?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Phối hợp thì khi kể đời mình",
+  "explain_vi": "Quá khứ đơn cho từng mốc, used to cho thói quen xưa, hiện tại hoàn thành cho điều kéo đến nay, hope to và will cho phía trước.",
+  "examples": [
+   "I've lived here ever since.",
+   "I hope to open a shop."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e331-v10",
+   "say": "so far",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sinh ra và lớn lên",
+    "tính đến lúc này",
+    "nền nếp được dạy dỗ"
+   ],
+   "answer": "tính đến lúc này",
+   "show": "so far: tính đến lúc này"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e331-v09",
+   "say": "chapter",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "một chương đời",
+    "nền nếp được dạy dỗ",
+    "lập gia đình"
+   ],
+   "answer": "một chương đời",
+   "show": "chapter: một chương đời"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e331-v08",
+   "say": "proud moment",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "born and raised",
+    "proud moment",
+    "struggle"
+   ],
+   "answer": "proud moment",
+   "show": "proud moment: giây phút tự hào"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e331-v07",
+   "say": "struggle",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "upbringing",
+    "so far",
+    "struggle"
+   ],
+   "answer": "struggle",
+   "show": "struggle: sự vật lộn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "struggle",
+     "sự vật lộn"
+    ],
+    [
+     "memoir",
+     "hồi ký"
+    ],
+    [
+     "so far",
+     "tính đến lúc này"
+    ],
+    [
+     "start a family",
+     "lập gia đình"
+    ],
+    [
+     "upbringing",
+     "nền nếp được dạy dỗ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lập gia đình",
+   "options": [
+    "born and raised",
+    "start a family",
+    "milestone"
+   ],
+   "answer": "start a family"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nền nếp được dạy dỗ",
+   "options": [
+    "start a family",
+    "chapter",
+    "upbringing"
+   ],
+   "answer": "upbringing"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I used to ___ to school by boat.",
+   "options": [
+    "went",
+    "go",
+    "going"
+   ],
+   "answer": "go",
+   "show": "I used to go to school by boat."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I was born ___ raised in Can Tho.",
+   "options": [
+    "also",
+    "and",
+    "with"
+   ],
+   "answer": "and",
+   "show": "I was born and raised in Can Tho."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We've lived here ___ 2010.",
+   "options": [
+    "since",
+    "for",
+    "from"
+   ],
+   "answer": "since",
+   "show": "We've lived here since 2010."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ then, I had never seen a big city.",
+   "options": [
+    "From",
+    "Until",
+    "Since"
+   ],
+   "answer": "Until",
+   "show": "Until then, I had never seen a big city."
+  },
+  {
+   "type": "arrange",
+   "vi": "Có con gái là bước ngoặt đời tôi.",
+   "words": [
+    "my",
+    "turning",
+    "was",
+    "point",
+    "daughter",
+    "having",
+    "a"
+   ],
+   "answer": "having my daughter was a turning point",
+   "show": "Having my daughter was a turning point."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tính đến giờ đó là cả một chặng đường.",
+   "words": [
+    "it's",
+    "So",
+    "far",
+    "been",
+    "a",
+    "journey",
+    "quite"
+   ],
+   "answer": "So far it's been quite a journey",
+   "show": "So far, it's been quite a journey."
+  },
+  {
+   "type": "type",
+   "audio_id": "e331-p03",
+   "say": "Having my daughter was a turning point.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Having my daughter was a turning point."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e331-d01",
+     "who": "A",
+     "en": "Tell me your story in two minutes.",
+     "vi": ""
+    },
+    {
+     "id": "e331-d02",
+     "who": "B",
+     "en": "I was born in a village with one road and a great many ducks.",
+     "vi": ""
+    },
+    {
+     "id": "e331-d03",
+     "who": "A",
+     "en": "What did you want to be?",
+     "vi": ""
+    },
+    {
+     "id": "e331-d04",
+     "who": "B",
+     "en": "A bus driver. I liked the horn.",
+     "vi": ""
+    },
+    {
+     "id": "e331-d05",
+     "who": "A",
+     "en": "And what happened?",
+     "vi": ""
+    },
+    {
+     "id": "e331-d06",
+     "who": "B",
+     "en": "I married at twenty-three and found that I was good at sewing.",
+     "vi": ""
+    },
+    {
+     "id": "e331-d07",
+     "who": "A",
+     "en": "Any regrets about the bus?",
+     "vi": ""
+    },
+    {
+     "id": "e331-d08",
+     "who": "B",
+     "en": "None. I've started learning to drive, though.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What did the speaker want to be as a child?",
+     "options": [
+      "A duck farmer",
+      "A bus driver",
+      "A tailor"
+     ],
+     "answer": "A bus driver"
+    },
+    {
+     "q": "What is the speaker doing now?",
+     "options": [
+      "Learning to drive",
+      "Looking for work",
+      "Selling ducks"
+     ],
+     "answer": "Learning to drive"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r331",
+   "text": "When my grandson was given a school project called \"A Life\", he chose mine, probably because I was sitting nearest. He had a list of questions. Where was I born? What was my greatest achievement? I gave short, sensible answers, and he wrote them down without interest. Then he reached the last question: what did you have for breakfast when you were my age? That one took me the whole afternoon. I told him about the sweet potatoes, and the rain that came through the kitchen roof, and my mother dividing one egg among four children with a thread, so that no knife could be accused of unfairness. He stopped writing. He wanted to see how it was done with the thread. We boiled an egg. His project is four pages long. Three of them are about the egg.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Which question led to a long answer?",
+     "options": [
+      "The one about achievements",
+      "The one about childhood breakfast",
+      "The one about birthplace"
+     ],
+     "answer": "The one about childhood breakfast"
+    },
+    {
+     "q": "How did the mother divide an egg?",
+     "options": [
+      "With her fingers",
+      "With a knife",
+      "With a thread"
+     ],
+     "answer": "With a thread"
+    },
+    {
+     "q": "What did the grandson want to see?",
+     "options": [
+      "The old kitchen roof",
+      "How the egg was divided",
+      "A family photo"
+     ],
+     "answer": "How the egg was divided"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi sinh ra và lớn lên ở một ngôi làng nhỏ.",
+    "answers": [
+     "I was born and raised in a small village.",
+     "I was born and brought up in a small village.",
+     "I was born and grew up in a small village."
+    ]
+   },
+   {
+    "vi": "Tôi sống ở đây được hai mươi năm rồi.",
+    "answers": [
+     "I have lived here for twenty years.",
+     "I have been living here for twenty years."
+    ]
+   },
+   {
+    "audio_id": "e331-d08",
+    "answers": [
+     "None. I've started learning to drive, though."
+    ]
+   },
+   {
+    "audio_id": "e331-d07",
+    "answers": [
+     "Any regrets about the bus?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể đời bạn trong một đoạn: lớn lên, bước ngoặt, hiện tại.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tự giới thiệu đời mình trong hai phút",
+  "role": "một người bạn mới rất chịu khó nghe"
+ },
+ "pron": {
+  "title": "Ngắt nghỉ khi đọc thành tiếng",
+  "explain": "Nghỉ một nhịp ở dấu phẩy, hai nhịp ở dấu chấm. Đừng đọc một mạch đến hụt hơi; người nghe cần khoảng lặng để theo kịp.",
+  "words": [
+   {
+    "id": "w56-01",
+    "en": "when I was young, we had no car",
+    "ipa": "wɛn aɪ wʌz jʌŋ wiː hæd noʊ kɑːr"
+   },
+   {
+    "id": "w56-02",
+    "en": "after lunch, we walked home",
+    "ipa": "ˈæftər lʌntʃ wiː wɔːkt hoʊm"
+   },
+   {
+    "id": "w56-03",
+    "en": "the man, who was very old, sat down",
+    "ipa": "ðə mæn huː wʌz ˈvɛri oʊld sæt daʊn"
+   }
+  ]
+ }
+}

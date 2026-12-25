@@ -1,261 +1,454 @@
 {
-  "day": 14,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Đồ vật trong nhà",
-  "hero": "🛋️",
-  "goal": "Cuối ngày bạn có thể: Chỉ và hỏi tên đồ vật trong nhà.",
-  "vocab": [
-    {
-      "id": "d014-v01",
-      "en": "sofa",
-      "vi": "ghế sô-pha",
-      "pron_vi": "xô-phờ",
-      "emoji": "🛋️"
-    },
-    {
-      "id": "d014-v02",
-      "en": "TV",
-      "vi": "ti vi",
-      "pron_vi": "ti-vi",
-      "emoji": "📺"
-    },
-    {
-      "id": "d014-v03",
-      "en": "table",
-      "vi": "cái bàn",
-      "pron_vi": "tây-bồ",
-      "emoji": "🪑"
-    },
-    {
-      "id": "d014-v04",
-      "en": "chair",
-      "vi": "cái ghế",
-      "pron_vi": "che-ơ",
-      "emoji": "🪑"
-    },
-    {
-      "id": "d014-v05",
-      "en": "bed",
-      "vi": "cái giường",
-      "pron_vi": "bét",
-      "emoji": "🛏️"
-    },
-    {
-      "id": "d014-v06",
-      "en": "pillow",
-      "vi": "cái gối",
-      "pron_vi": "pi-lâu",
-      "emoji": "🛌"
-    },
-    {
-      "id": "d014-v07",
-      "en": "blanket",
-      "vi": "cái chăn",
-      "pron_vi": "blăng-kịt",
-      "emoji": "🧣"
-    },
-    {
-      "id": "d014-v08",
-      "en": "fan",
-      "vi": "cái quạt",
-      "pron_vi": "phan",
-      "emoji": "🌀"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d014-p01",
-      "en": "This is my bed.",
-      "vi": "Đây là giường của tôi.",
-      "reply_en": "It's very nice."
-    },
-    {
-      "id": "d014-p02",
-      "en": "That is a big TV.",
-      "vi": "Kia là một chiếc ti vi lớn.",
-      "reply_en": "Yes, it is."
-    },
-    {
-      "id": "d014-p03",
-      "en": "These are my chairs.",
-      "vi": "Đây là những chiếc ghế của tôi.",
-      "reply_en": "They're new."
-    },
-    {
-      "id": "d014-p04",
-      "en": "What is this?",
-      "vi": "Cái này là gì?",
-      "reply_en": "It's a fan."
-    }
-  ],
-  "grammar_tip": {
-    "title": "this / that / these / those",
-    "explain_vi": "This (cái này, gần), that (cái kia, xa). Số nhiều: these (gần), those (xa). Chỉ bằng tay khi nói cho dễ nhớ.",
-    "examples": [
-      "This is a table.",
-      "Those are chairs."
-    ]
+ "day": 14,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Đây và kia: this, that, these, those",
+ "hero": "👉",
+ "goal": "Chỉ và hỏi về đồ vật ở gần hoặc xa.",
+ "vocab": [
+  {
+   "id": "e014-v01",
+   "en": "this",
+   "vi": "cái này",
+   "emoji": "👇",
+   "ipa": "ðɪs"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d014-v07",
-      "options": [
-        "blanket",
-        "sofa",
-        "chair"
-      ],
-      "answer": "blanket"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d014-v05",
-      "options": [
-        "blanket",
-        "bed",
-        "TV"
-      ],
-      "answer": "bed"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d014-v02",
-      "options": [
-        "fan",
-        "TV",
-        "bed"
-      ],
-      "answer": "TV"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d014-v08",
-      "options": [
-        "sofa",
-        "bed",
-        "fan"
-      ],
-      "answer": "fan"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "bed",
-          "cái giường"
-        ],
-        [
-          "chair",
-          "cái ghế"
-        ],
-        [
-          "blanket",
-          "cái chăn"
-        ],
-        [
-          "fan",
-          "cái quạt"
-        ],
-        [
-          "sofa",
-          "ghế sô-pha"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "cái ghế",
-      "options": [
-        "sofa",
-        "bed",
-        "chair"
-      ],
-      "answer": "chair"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "cái gối",
-      "options": [
-        "pillow",
-        "fan",
-        "table"
-      ],
-      "answer": "pillow"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đây là giường của tôi.",
-      "words": [
-        "bed.",
-        "is",
-        "my",
-        "This"
-      ],
-      "answer": "This is my bed."
-    },
-    {
-      "type": "arrange",
-      "vi": "Kia là một chiếc ti vi lớn.",
-      "words": [
-        "a",
-        "big",
-        "is",
-        "TV.",
-        "That"
-      ],
-      "answer": "That is a big TV."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đây là những chiếc ghế của tôi.",
-      "words": [
-        "my",
-        "These",
-        "are",
-        "chairs."
-      ],
-      "answer": "These are my chairs."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cái này là gì?",
-      "words": [
-        "this?",
-        "What",
-        "is"
-      ],
-      "answer": "What is this?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "This is my ____.",
-      "options": [
-        "bed",
-        "fan",
-        "chair"
-      ],
-      "answer": "bed"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "That is a ____ TV.",
-      "options": [
-        "big",
-        "bed",
-        "pillow"
-      ],
-      "answer": "big"
-    }
-  ],
-  "review_from": [
-    11,
-    13
-  ],
-  "speaking": {
-    "scenario_vi": "Chỉ và hỏi đồ vật trong nhà bằng this/that/these/those",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 14/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Chỉ và hỏi tên đồ vật trong nhà.\nTÌNH HUỐNG: Chỉ và hỏi đồ vật trong nhà bằng this/that/these/those. Bạn đóng vai người bạn đến chơi nhà; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): This is my bed.; That is a big TV.; These are my chairs.; What is this?; sofa; TV; table; chair\nCỤM CŨ CẦN GÀI LẠI: I live in a small house.; There is a kitchen in my house.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e014-v02",
+   "en": "that",
+   "vi": "cái kia",
+   "emoji": "👉",
+   "ipa": "ðæt"
+  },
+  {
+   "id": "e014-v03",
+   "en": "these",
+   "vi": "những cái này",
+   "emoji": "🤲",
+   "ipa": "ðiːz"
+  },
+  {
+   "id": "e014-v04",
+   "en": "those",
+   "vi": "những cái kia",
+   "emoji": "👆",
+   "ipa": "ðoʊz"
+  },
+  {
+   "id": "e014-v05",
+   "en": "key",
+   "vi": "chìa khóa",
+   "emoji": "🔑",
+   "ipa": "kiː"
+  },
+  {
+   "id": "e014-v06",
+   "en": "cup",
+   "vi": "cái cốc",
+   "emoji": "☕",
+   "ipa": "kʌp"
+  },
+  {
+   "id": "e014-v07",
+   "en": "phone",
+   "vi": "điện thoại",
+   "emoji": "📱",
+   "ipa": "foʊn"
+  },
+  {
+   "id": "e014-v08",
+   "en": "bag",
+   "vi": "cái túi",
+   "emoji": "👜",
+   "ipa": "bæɡ"
+  },
+  {
+   "id": "e014-v09",
+   "en": "book",
+   "vi": "quyển sách",
+   "emoji": "📖",
+   "ipa": "bʊk"
+  },
+  {
+   "id": "e014-v10",
+   "en": "umbrella",
+   "vi": "cái ô",
+   "emoji": "☂️",
+   "ipa": "ʌmˈbrɛlə"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e014-p01",
+   "en": "What is this?",
+   "vi": "Đây là cái gì?",
+   "reply_en": "It's a key."
+  },
+  {
+   "id": "e014-p02",
+   "en": "What are those?",
+   "vi": "Kia là những cái gì?",
+   "reply_en": "They're my books."
+  },
+  {
+   "id": "e014-p03",
+   "en": "Is this your bag?",
+   "vi": "Đây có phải túi của bạn không?",
+   "reply_en": "Yes, it is. Thank you."
+  },
+  {
+   "id": "e014-p04",
+   "en": "These are my keys.",
+   "vi": "Đây là chìa khóa của tôi.",
+   "reply_en": "Oh, good! Here you are."
+  }
+ ],
+ "grammar_tip": {
+  "title": "this, that, these, those",
+  "explain_vi": "Gần, một vật: this. Xa, một vật: that. Gần, nhiều vật: these. Xa, nhiều vật: those. Trả lời bằng It's hoặc They're.",
+  "examples": [
+   "this cup",
+   "that phone",
+   "these keys",
+   "those books"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e014-v09",
+   "say": "book",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "quyển sách",
+    "cái túi",
+    "cái ô"
+   ],
+   "answer": "quyển sách",
+   "show": "book: quyển sách"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e014-v01",
+   "say": "this",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cái ô",
+    "cái kia",
+    "cái này"
+   ],
+   "answer": "cái này",
+   "show": "this: cái này"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e014-v04",
+   "say": "those",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "this",
+    "those",
+    "these"
+   ],
+   "answer": "those",
+   "show": "those: những cái kia"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e014-v03",
+   "say": "these",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "key",
+    "these",
+    "phone"
+   ],
+   "answer": "these",
+   "show": "these: những cái này"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "these",
+     "những cái này"
+    ],
+    [
+     "those",
+     "những cái kia"
+    ],
+    [
+     "phone",
+     "điện thoại"
+    ],
+    [
+     "umbrella",
+     "cái ô"
+    ],
+    [
+     "book",
+     "quyển sách"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cái ô",
+   "options": [
+    "this",
+    "umbrella",
+    "cup"
+   ],
+   "answer": "umbrella"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cái túi",
+   "options": [
+    "those",
+    "bag",
+    "book"
+   ],
+   "answer": "bag"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What is ___ over there?",
+   "options": [
+    "those",
+    "these",
+    "that"
+   ],
+   "answer": "that",
+   "show": "What is that over there?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Is this your phone? Yes, ___ is.",
+   "options": [
+    "these",
+    "it",
+    "they"
+   ],
+   "answer": "it",
+   "show": "Is this your phone? Yes, it is."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Look! ___ are my shoes.",
+   "options": [
+    "That",
+    "These",
+    "This"
+   ],
+   "answer": "These",
+   "show": "Look! These are my shoes."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ books over there are old.",
+   "options": [
+    "That",
+    "This",
+    "Those"
+   ],
+   "answer": "Those",
+   "show": "Those books over there are old."
+  },
+  {
+   "type": "arrange",
+   "vi": "Kia là những cái gì?",
+   "words": [
+    "are",
+    "what",
+    "those"
+   ],
+   "answer": "what are those",
+   "show": "What are those?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Đây có phải túi của bạn không?",
+   "words": [
+    "bag",
+    "this",
+    "is",
+    "your"
+   ],
+   "answer": "is this your bag",
+   "show": "Is this your bag?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e014-p04",
+   "say": "These are my keys.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "These are my keys."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e014-d01",
+     "who": "A",
+     "en": "Excuse me, is this your umbrella?",
+     "vi": "Xin lỗi, đây là ô của anh phải không?"
+    },
+    {
+     "id": "e014-d02",
+     "who": "B",
+     "en": "No, it isn't. My umbrella is black.",
+     "vi": "Không. Ô của tôi màu đen."
+    },
+    {
+     "id": "e014-d03",
+     "who": "A",
+     "en": "And these keys?",
+     "vi": "Còn chùm chìa khóa này?"
+    },
+    {
+     "id": "e014-d04",
+     "who": "B",
+     "en": "Oh, those are my keys! Thank you.",
+     "vi": "Ôi, chìa khóa của tôi! Cảm ơn."
+    },
+    {
+     "id": "e014-d05",
+     "who": "A",
+     "en": "You're welcome. Is that your bag?",
+     "vi": "Không có gì. Kia là túi của anh à?"
+    },
+    {
+     "id": "e014-d06",
+     "who": "B",
+     "en": "Yes, it is.",
+     "vi": "Đúng vậy."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Cái gì là của người thứ hai?",
+     "options": [
+      "quyển sách",
+      "chùm chìa khóa",
+      "cái ô này"
+     ],
+     "answer": "chùm chìa khóa"
+    },
+    {
+     "q": "Ô của người thứ hai màu gì?",
+     "options": [
+      "đen",
+      "đỏ",
+      "nâu"
+     ],
+     "answer": "đen"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r014",
+   "text": "This is my desk. That is my chair. These are my books, and those are my son's toys. This cup is old, but I like it.",
+   "vi": "Đây là bàn của tôi. Kia là ghế của tôi. Đây là sách của tôi, còn kia là đồ chơi của con trai. Cái cốc này cũ nhưng tôi thích.",
+   "questions": [
+    {
+     "q": "Đồ chơi là của ai?",
+     "options": [
+      "bạn bè",
+      "người viết",
+      "con trai"
+     ],
+     "answer": "con trai"
+    },
+    {
+     "q": "Cái gì cũ?",
+     "options": [
+      "cái ghế",
+      "cái cốc",
+      "quyển sách"
+     ],
+     "answer": "cái cốc"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đây là cái gì?",
+    "answers": [
+     "What is this?"
+    ]
+   },
+   {
+    "vi": "Kia là chìa khóa của tôi.",
+    "answers": [
+     "Those are my keys.",
+     "That is my key."
+    ]
+   },
+   {
+    "audio_id": "e014-d02",
+    "answers": [
+     "No, it isn't. My umbrella is black."
+    ]
+   },
+   {
+    "audio_id": "e014-d05",
+    "answers": [
+     "You're welcome. Is that your bag?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "These are my keys."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi tên đồ vật xung quanh bằng tiếng Anh",
+  "role": "một người bạn đang giúp tôi học tên đồ vật"
+ },
+ "pron": {
+  "title": "Đuôi số nhiều /s/, /z/, /ɪz/",
+  "explain": "Sau p, t, k đọc /s/: cups. Sau nguyên âm và âm rung đọc /z/: chairs. Sau s, ch, sh thêm hẳn một âm /ɪz/: glasses.",
+  "words": [
+   {
+    "id": "w03-01",
+    "en": "books",
+    "ipa": "bʊks"
+   },
+   {
+    "id": "w03-02",
+    "en": "cups",
+    "ipa": "kʌps"
+   },
+   {
+    "id": "w03-03",
+    "en": "chairs",
+    "ipa": "tʃɛrz"
+   },
+   {
+    "id": "w03-04",
+    "en": "keys",
+    "ipa": "kiːz"
+   },
+   {
+    "id": "w03-05",
+    "en": "boxes",
+    "ipa": "ˈbɑːksɪz"
+   },
+   {
+    "id": "w03-06",
+    "en": "houses",
+    "ipa": "ˈhaʊzɪz"
+   }
+  ]
+ }
 }

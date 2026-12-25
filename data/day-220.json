@@ -1,0 +1,476 @@
+{
+ "day": 220,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Thuật lại lời nhờ, lời dặn",
+ "hero": "📨",
+ "goal": "Kể lại ai bảo ai làm gì.",
+ "vocab": [
+  {
+   "id": "e220-v01",
+   "en": "request",
+   "vi": "lời yêu cầu",
+   "emoji": "🙏",
+   "ipa": "rɪˈkwɛst"
+  },
+  {
+   "id": "e220-v02",
+   "en": "order someone to",
+   "vi": "ra lệnh cho ai",
+   "emoji": "👮",
+   "ipa": "ˈɔːrdər ˈsʌmwʌn tuː"
+  },
+  {
+   "id": "e220-v03",
+   "en": "advise",
+   "vi": "khuyên nhủ",
+   "emoji": "🧭",
+   "ipa": "ədˈvaɪz"
+  },
+  {
+   "id": "e220-v04",
+   "en": "urge",
+   "vi": "hối thúc",
+   "emoji": "📣",
+   "ipa": "ɜːrdʒ"
+  },
+  {
+   "id": "e220-v05",
+   "en": "forbid",
+   "vi": "cấm đoán",
+   "emoji": "⛔",
+   "ipa": "fərˈbɪd"
+  },
+  {
+   "id": "e220-v06",
+   "en": "encourage",
+   "vi": "khích lệ",
+   "emoji": "🌟",
+   "ipa": "ɪnˈkɜːrɪdʒ"
+  },
+  {
+   "id": "e220-v07",
+   "en": "instruct",
+   "vi": "chỉ thị",
+   "emoji": "📋",
+   "ipa": "ɪnˈstrʌkt"
+  },
+  {
+   "id": "e220-v08",
+   "en": "beg",
+   "vi": "năn nỉ",
+   "emoji": "🥺",
+   "ipa": "bɛɡ"
+  },
+  {
+   "id": "e220-v09",
+   "en": "inventory",
+   "vi": "việc kiểm kho",
+   "emoji": "📦",
+   "ipa": "ˈɪnvənˌtɔːri"
+  },
+  {
+   "id": "e220-v10",
+   "en": "workbench",
+   "vi": "bàn thợ",
+   "emoji": "🪚",
+   "ipa": "ˈwɜːrkbɛntʃ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e220-p01",
+   "en": "She asked me to water the plants.",
+   "vi": "Cô ấy nhờ tôi tưới cây.",
+   "reply_en": "Did you?"
+  },
+  {
+   "id": "e220-p02",
+   "en": "He told us not to wait.",
+   "vi": "Anh ấy bảo chúng tôi đừng đợi.",
+   "reply_en": "So you left?"
+  },
+  {
+   "id": "e220-p03",
+   "en": "The doctor advised him to rest.",
+   "vi": "Bác sĩ khuyên anh ấy nghỉ ngơi.",
+   "reply_en": "Will he listen?"
+  },
+  {
+   "id": "e220-p04",
+   "en": "Mom reminded me to call you.",
+   "vi": "Mẹ nhắc tôi gọi cho bạn.",
+   "reply_en": "How thoughtful."
+  }
+ ],
+ "grammar_tip": {
+  "title": "ask, tell + người + to",
+  "explain_vi": "Nhờ hay bảo ai làm gì: asked me to..., told us to... Phủ định đặt not trước to: told him not to smoke.",
+  "examples": [
+   "She asked him to sit down.",
+   "They warned us not to swim."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e220-v05",
+   "say": "forbid",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cấm đoán",
+    "năn nỉ",
+    "bàn thợ"
+   ],
+   "answer": "cấm đoán",
+   "show": "forbid: cấm đoán"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e220-v10",
+   "say": "workbench",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bàn thợ",
+    "khích lệ",
+    "hối thúc"
+   ],
+   "answer": "bàn thợ",
+   "show": "workbench: bàn thợ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e220-v02",
+   "say": "order someone to",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "encourage",
+    "forbid",
+    "order someone to"
+   ],
+   "answer": "order someone to",
+   "show": "order someone to: ra lệnh cho ai"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e220-v03",
+   "say": "advise",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "order someone to",
+    "inventory",
+    "advise"
+   ],
+   "answer": "advise",
+   "show": "advise: khuyên nhủ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "advise",
+     "khuyên nhủ"
+    ],
+    [
+     "workbench",
+     "bàn thợ"
+    ],
+    [
+     "order someone to",
+     "ra lệnh cho ai"
+    ],
+    [
+     "request",
+     "lời yêu cầu"
+    ],
+    [
+     "urge",
+     "hối thúc"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "năn nỉ",
+   "options": [
+    "inventory",
+    "beg",
+    "request"
+   ],
+   "answer": "beg"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chỉ thị",
+   "options": [
+    "request",
+    "urge",
+    "instruct"
+   ],
+   "answer": "instruct"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She told the children ___ noisy.",
+   "options": [
+    "don't be",
+    "not to be",
+    "to not being"
+   ],
+   "answer": "not to be",
+   "show": "She told the children not to be noisy."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He reminded me ___ the bill.",
+   "options": [
+    "paying",
+    "to pay",
+    "for pay"
+   ],
+   "answer": "to pay",
+   "show": "He reminded me to pay the bill."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The boss asked me ___ late.",
+   "options": [
+    "to stay",
+    "staying",
+    "stay"
+   ],
+   "answer": "to stay",
+   "show": "The boss asked me to stay late."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The police warned us ___ in the river.",
+   "options": [
+    "no swim",
+    "not to swim",
+    "not swimming"
+   ],
+   "answer": "not to swim",
+   "show": "The police warned us not to swim in the river."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bác sĩ khuyên anh ấy nghỉ ngơi.",
+   "words": [
+    "him",
+    "the",
+    "doctor",
+    "to",
+    "rest",
+    "advised"
+   ],
+   "answer": "the doctor advised him to rest",
+   "show": "The doctor advised him to rest."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mẹ nhắc tôi gọi cho bạn.",
+   "words": [
+    "reminded",
+    "to",
+    "Mom",
+    "call",
+    "me",
+    "you"
+   ],
+   "answer": "Mom reminded me to call you",
+   "show": "Mom reminded me to call you."
+  },
+  {
+   "type": "type",
+   "audio_id": "e220-p02",
+   "say": "He told us not to wait.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "He told us not to wait."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e220-d01",
+     "who": "A",
+     "en": "You're back! How was your vacation?",
+     "vi": ""
+    },
+    {
+     "id": "e220-d02",
+     "who": "B",
+     "en": "Lovely. Did I miss anything?",
+     "vi": ""
+    },
+    {
+     "id": "e220-d03",
+     "who": "A",
+     "en": "The boss asked us to finish the inventory by Friday.",
+     "vi": ""
+    },
+    {
+     "id": "e220-d04",
+     "who": "B",
+     "en": "This Friday?",
+     "vi": ""
+    },
+    {
+     "id": "e220-d05",
+     "who": "A",
+     "en": "Yes. She also told us not to take long lunches.",
+     "vi": ""
+    },
+    {
+     "id": "e220-d06",
+     "who": "B",
+     "en": "Did she say anything about me?",
+     "vi": ""
+    },
+    {
+     "id": "e220-d07",
+     "who": "A",
+     "en": "She asked me to remind you to send your report.",
+     "vi": ""
+    },
+    {
+     "id": "e220-d08",
+     "who": "B",
+     "en": "Which I haven't started. Could you remind me tomorrow instead?",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What must be finished by Friday?",
+     "options": [
+      "The vacation plan",
+      "A new office",
+      "The inventory"
+     ],
+     "answer": "The inventory"
+    },
+    {
+     "q": "What should the second speaker send?",
+     "options": [
+      "A photo",
+      "Some money",
+      "A report"
+     ],
+     "answer": "A report"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r220",
+   "text": "A note on my father's workbench: \"Mom asked me to tell you to stop buying tools. I advised her not to hope for too much. She also wants you to repair the kitchen door, which she has been asking you to do since the spring. I have been told to leave this where you cannot miss it. Please hurry. Your daughter.\" \"P.S. I have also been told not to tell you this, but she has hidden your new saw. She said you could have it back when the door closed properly. I would look under the rice bag, but you didn't hear that from me. P.P.S. She has just read this note over my shoulder. She asks me to inform you that the saw is not under the rice bag anymore.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What does the mother want him to stop?",
+     "options": [
+      "Working late",
+      "Buying tools",
+      "Reading notes"
+     ],
+     "answer": "Buying tools"
+    },
+    {
+     "q": "What has needed repair since spring?",
+     "options": [
+      "The roof",
+      "The kitchen door",
+      "The workbench"
+     ],
+     "answer": "The kitchen door"
+    },
+    {
+     "q": "Why did the mother hide the saw?",
+     "options": [
+      "To get the door repaired",
+      "To give it to a neighbor",
+      "Because it was dangerous"
+     ],
+     "answer": "To get the door repaired"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cô ấy nhờ tôi đóng cửa.",
+    "answers": [
+     "She asked me to close the door.",
+     "She asked me to shut the door."
+    ]
+   },
+   {
+    "vi": "Bác sĩ khuyên tôi đừng thức khuya.",
+    "answers": [
+     "The doctor advised me not to stay up late.",
+     "The doctor told me not to stay up late."
+    ]
+   },
+   {
+    "audio_id": "e220-d06",
+    "answers": [
+     "Did she say anything about me?"
+    ]
+   },
+   {
+    "audio_id": "e220-d01",
+    "answers": [
+     "You're back! How was your vacation?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết lại bốn điều sếp, thầy cô hoặc bố mẹ từng bảo bạn làm hay không làm.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Truyền đạt lời sếp dặn cho đồng nghiệp",
+  "role": "đồng nghiệp vừa đi nghỉ phép về"
+ },
+ "pron": {
+  "title": "said và says",
+  "explain": "said đọc /sɛd/, says đọc /sɛz/, không đọc theo mặt chữ. asked phải đọc đủ cả cụm phụ âm cuối.",
+  "words": [
+   {
+    "id": "w37-01",
+    "en": "said",
+    "ipa": "sɛd"
+   },
+   {
+    "id": "w37-02",
+    "en": "says",
+    "ipa": "sɛz"
+   },
+   {
+    "id": "w37-03",
+    "en": "asked",
+    "ipa": "æskt"
+   },
+   {
+    "id": "w37-04",
+    "en": "told",
+    "ipa": "toʊld"
+   },
+   {
+    "id": "w37-05",
+    "en": "answered",
+    "ipa": "ˈænsərd"
+   },
+   {
+    "id": "w37-06",
+    "en": "explained",
+    "ipa": "ɪkˈspleɪnd"
+   }
+  ]
+ }
+}

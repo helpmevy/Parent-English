@@ -1,0 +1,485 @@
+{
+ "day": 359,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Kế hoạch sau một năm",
+ "hero": "🗺️",
+ "goal": "Đặt mục tiêu đo được và giữ thói quen học tiếp.",
+ "vocab": [
+  {
+   "id": "e359-v01",
+   "en": "consistency",
+   "vi": "sự đều đặn",
+   "emoji": "📆",
+   "ipa": "kənˈsɪstənsi"
+  },
+  {
+   "id": "e359-v02",
+   "en": "immersion",
+   "vi": "đắm mình trong tiếng",
+   "emoji": "🌊",
+   "ipa": "ɪˈmɜːrʒən"
+  },
+  {
+   "id": "e359-v03",
+   "en": "fluency",
+   "vi": "sự lưu loát",
+   "emoji": "🏄",
+   "ipa": "ˈfluːənsi"
+  },
+  {
+   "id": "e359-v04",
+   "en": "accuracy",
+   "vi": "độ chính xác",
+   "emoji": "🎯",
+   "ipa": "ˈækjʊrəsi"
+  },
+  {
+   "id": "e359-v05",
+   "en": "plateau",
+   "vi": "quãng giậm chân tại chỗ",
+   "emoji": "⛰️",
+   "ipa": "plæˈtoʊ"
+  },
+  {
+   "id": "e359-v06",
+   "en": "motivation",
+   "vi": "động lực",
+   "emoji": "🔋",
+   "ipa": "ˌmoʊtɪˈveɪʃən"
+  },
+  {
+   "id": "e359-v07",
+   "en": "resource",
+   "vi": "nguồn tài liệu",
+   "emoji": "🗃️",
+   "ipa": "ˈriːsɔːrs"
+  },
+  {
+   "id": "e359-v08",
+   "en": "proficiency",
+   "vi": "trình độ thành thạo",
+   "emoji": "🎓",
+   "ipa": "prəˈfɪʃənsi"
+  },
+  {
+   "id": "e359-v09",
+   "en": "keep a journal",
+   "vi": "viết nhật ký đều",
+   "emoji": "📔",
+   "ipa": "kiːp ə ˈdʒɜːrnəl"
+  },
+  {
+   "id": "e359-v10",
+   "en": "language partner",
+   "vi": "bạn cùng luyện tiếng",
+   "emoji": "👥",
+   "ipa": "ˈlæŋɡwɪdʒ ˈpɑːrtnər"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e359-p01",
+   "en": "My next goal is to talk for ten minutes without stopping.",
+   "vi": "Mục tiêu kế tiếp là nói liền mười phút không ngắt.",
+   "reply_en": "You can do it."
+  },
+  {
+   "id": "e359-p02",
+   "en": "I've hit a plateau lately.",
+   "vi": "Dạo này tôi giậm chân tại chỗ.",
+   "reply_en": "That's normal."
+  },
+  {
+   "id": "e359-p03",
+   "en": "I'm going to keep a journal in English.",
+   "vi": "Tôi sẽ viết nhật ký bằng tiếng Anh.",
+   "reply_en": "Every day?"
+  },
+  {
+   "id": "e359-p04",
+   "en": "Consistency matters more than talent.",
+   "vi": "Đều đặn quan trọng hơn năng khiếu.",
+   "reply_en": "You've proved it."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Mục tiêu cụ thể",
+  "explain_vi": "By + mốc thời gian, I will be able to... / I'm going to... every + đơn vị. Mục tiêu nên đo được: số phút, số trang, số lần.",
+  "examples": [
+   "By June I'll be able to order by phone.",
+   "I'm going to read a page a day."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e359-v08",
+   "say": "proficiency",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "động lực",
+    "độ chính xác",
+    "trình độ thành thạo"
+   ],
+   "answer": "trình độ thành thạo",
+   "show": "proficiency: trình độ thành thạo"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e359-v04",
+   "say": "accuracy",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "viết nhật ký đều",
+    "quãng giậm chân tại chỗ",
+    "độ chính xác"
+   ],
+   "answer": "độ chính xác",
+   "show": "accuracy: độ chính xác"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e359-v02",
+   "say": "immersion",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "immersion",
+    "motivation",
+    "keep a journal"
+   ],
+   "answer": "immersion",
+   "show": "immersion: đắm mình trong tiếng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e359-v01",
+   "say": "consistency",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "accuracy",
+    "plateau",
+    "consistency"
+   ],
+   "answer": "consistency",
+   "show": "consistency: sự đều đặn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "accuracy",
+     "độ chính xác"
+    ],
+    [
+     "consistency",
+     "sự đều đặn"
+    ],
+    [
+     "language partner",
+     "bạn cùng luyện tiếng"
+    ],
+    [
+     "fluency",
+     "sự lưu loát"
+    ],
+    [
+     "plateau",
+     "quãng giậm chân tại chỗ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "động lực",
+   "options": [
+    "language partner",
+    "motivation",
+    "proficiency"
+   ],
+   "answer": "motivation"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nguồn tài liệu",
+   "options": [
+    "resource",
+    "accuracy",
+    "language partner"
+   ],
+   "answer": "resource"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm looking forward ___ my next step.",
+   "options": [
+    "for",
+    "at",
+    "to"
+   ],
+   "answer": "to",
+   "show": "I'm looking forward to my next step."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Keep ___, even when progress seems slow.",
+   "options": [
+    "to go",
+    "go",
+    "going"
+   ],
+   "answer": "going",
+   "show": "Keep going, even when progress seems slow."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm going to practice ___ day.",
+   "options": [
+    "many",
+    "whole",
+    "every"
+   ],
+   "answer": "every",
+   "show": "I'm going to practice every day."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "By next year, I will ___ able to read a novel.",
+   "options": [
+    "been",
+    "be",
+    "being"
+   ],
+   "answer": "be",
+   "show": "By next year, I will be able to read a novel."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi sẽ viết nhật ký bằng tiếng Anh.",
+   "words": [
+    "journal",
+    "keep",
+    "going",
+    "to",
+    "I'm",
+    "in",
+    "a",
+    "English"
+   ],
+   "answer": "I'm going to keep a journal in English",
+   "show": "I'm going to keep a journal in English."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đều đặn quan trọng hơn năng khiếu.",
+   "words": [
+    "consistency",
+    "matters",
+    "than",
+    "more",
+    "talent"
+   ],
+   "answer": "consistency matters more than talent",
+   "show": "Consistency matters more than talent."
+  },
+  {
+   "type": "type",
+   "audio_id": "e359-p04",
+   "say": "Consistency matters more than talent.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Consistency matters more than talent."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e359-d01",
+     "who": "A",
+     "en": "A year ago you couldn't say your own address. What now?",
+     "vi": ""
+    },
+    {
+     "id": "e359-d02",
+     "who": "B",
+     "en": "I don't want to stop.",
+     "vi": ""
+    },
+    {
+     "id": "e359-d03",
+     "who": "A",
+     "en": "What do you want to be able to do?",
+     "vi": ""
+    },
+    {
+     "id": "e359-d04",
+     "who": "B",
+     "en": "Talk to my grandchildren's friends without translating in my head.",
+     "vi": ""
+    },
+    {
+     "id": "e359-d05",
+     "who": "A",
+     "en": "How will you get there?",
+     "vi": ""
+    },
+    {
+     "id": "e359-d06",
+     "who": "B",
+     "en": "Fifteen minutes of listening, a short talk with an AI and one page of a book.",
+     "vi": ""
+    },
+    {
+     "id": "e359-d07",
+     "who": "A",
+     "en": "Every day?",
+     "vi": ""
+    },
+    {
+     "id": "e359-d08",
+     "who": "B",
+     "en": "Six days. On the seventh I'll forget everything on purpose.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the new goal?",
+     "options": [
+      "Teaching English",
+      "Talking without translating in the head",
+      "Passing a school exam"
+     ],
+     "answer": "Talking without translating in the head"
+    },
+    {
+     "q": "How many days a week will the speaker practice?",
+     "options": [
+      "Seven",
+      "One",
+      "Six"
+     ],
+     "answer": "Six"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r359",
+   "text": "A letter to myself, to be opened in a year. A year ago you began with \"hello\", and you were shy even about that. Today you have read stories, written messages, argued about phones and explained a soup to a stranger. Please do not be too pleased. You still swallow the ends of words when you are tired, you say \"he\" about your sister and you cannot follow two people joking at once. These are the next things. Here is what I ask. Find one person to speak to every week, a real one, who does not correct everything. Read what you enjoy, not what you think you should. When you stop, which you will, in some busy month, do not spend another month feeling ashamed. Open the lessons, do the smallest thing and go to bed. You already know how to start. You have done it three hundred and fifty-nine times.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What does the writer still do when tired?",
+     "options": [
+      "Forgets all the grammar",
+      "Speaks only Vietnamese",
+      "Swallows the ends of words"
+     ],
+     "answer": "Swallows the ends of words"
+    },
+    {
+     "q": "What should be done after stopping for a while?",
+     "options": [
+      "Do a small thing and carry on",
+      "Feel ashamed for a month",
+      "Start again from day one"
+     ],
+     "answer": "Do a small thing and carry on"
+    },
+    {
+     "q": "Who should the writer speak to every week?",
+     "options": [
+      "Nobody",
+      "A real person",
+      "A teacher from school"
+     ],
+     "answer": "A real person"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi sẽ tiếp tục học mỗi ngày.",
+    "answers": [
+     "I will keep learning every day.",
+     "I will keep studying every day.",
+     "I am going to keep learning every day.",
+     "I will continue learning every day.",
+     "I will continue to learn every day."
+    ]
+   },
+   {
+    "vi": "Đến năm sau, tôi sẽ đọc được tiểu thuyết.",
+    "answers": [
+     "By next year, I will be able to read a novel.",
+     "By next year, I will be able to read novels."
+    ]
+   },
+   {
+    "audio_id": "e359-d03",
+    "answers": [
+     "What do you want to be able to do?"
+    ]
+   },
+   {
+    "audio_id": "e359-d02",
+    "answers": [
+     "I don't want to stop."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết kế hoạch học tiếng Anh năm sau: mục tiêu, lịch, cách tự kiểm tra.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Lập kế hoạch học cho năm sau",
+  "role": "một người cố vấn học tập"
+ },
+ "pron": {
+  "title": "Ôn lại những âm khó",
+  "explain": "Đọc lại những thứ đã luyện: âm cuối, /θ/ và /ð/, /ɪ/ và /iː/, /ʃ/ và /ʒ/. Chậm mà rõ vẫn hơn nhanh mà rơi âm.",
+  "words": [
+   {
+    "id": "w60-01",
+    "en": "think",
+    "ipa": "θɪŋk"
+   },
+   {
+    "id": "w60-02",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w60-03",
+    "en": "ship",
+    "ipa": "ʃɪp"
+   },
+   {
+    "id": "w60-04",
+    "en": "sheep",
+    "ipa": "ʃiːp"
+   },
+   {
+    "id": "w60-05",
+    "en": "last night",
+    "ipa": "læst naɪt"
+   },
+   {
+    "id": "w60-06",
+    "en": "usually",
+    "ipa": "ˈjuːʒuːəli"
+   },
+   {
+    "id": "w60-07",
+    "en": "walked",
+    "ipa": "wɔːkt"
+   }
+  ]
+ }
+}

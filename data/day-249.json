@@ -1,0 +1,490 @@
+{
+ "day": 249,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Nấu phở ra sao",
+ "hero": "🍜",
+ "goal": "Tả quy trình nấu một món bằng câu bị động.",
+ "vocab": [
+  {
+   "id": "e249-v01",
+   "en": "broth",
+   "vi": "nước dùng",
+   "emoji": "🍲",
+   "ipa": "brɑːθ"
+  },
+  {
+   "id": "e249-v02",
+   "en": "simmer",
+   "vi": "ninh lửa nhỏ",
+   "emoji": "🔥",
+   "ipa": "ˈsɪmər"
+  },
+  {
+   "id": "e249-v03",
+   "en": "beef bone",
+   "vi": "xương bò",
+   "emoji": "🦴",
+   "ipa": "biːf boʊn"
+  },
+  {
+   "id": "e249-v04",
+   "en": "skim",
+   "vi": "vớt bọt",
+   "emoji": "🥄",
+   "ipa": "skɪm"
+  },
+  {
+   "id": "e249-v05",
+   "en": "star anise",
+   "vi": "hoa hồi",
+   "emoji": "⭐",
+   "ipa": "stɑːr ˈænɪs"
+  },
+  {
+   "id": "e249-v06",
+   "en": "cinnamon",
+   "vi": "quế",
+   "emoji": "🪵",
+   "ipa": "ˈsɪnəmən"
+  },
+  {
+   "id": "e249-v07",
+   "en": "charred",
+   "vi": "được nướng xém",
+   "emoji": "🧅",
+   "ipa": "tʃɑːrd"
+  },
+  {
+   "id": "e249-v08",
+   "en": "rice noodles",
+   "vi": "bánh phở",
+   "emoji": "🍜",
+   "ipa": "raɪs ˈnuːdəlz"
+  },
+  {
+   "id": "e249-v09",
+   "en": "thinly sliced",
+   "vi": "được thái mỏng",
+   "emoji": "🔪",
+   "ipa": "ˈθɪnli slaɪst"
+  },
+  {
+   "id": "e249-v10",
+   "en": "ladle",
+   "vi": "cái vá múc canh",
+   "emoji": "🥣",
+   "ipa": "ˈleɪdəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e249-p01",
+   "en": "The bones are simmered for at least six hours.",
+   "vi": "Xương được ninh ít nhất sáu tiếng.",
+   "reply_en": "Six hours!"
+  },
+  {
+   "id": "e249-p02",
+   "en": "The onion and ginger are charred first.",
+   "vi": "Hành và gừng được nướng xém trước.",
+   "reply_en": "What for?"
+  },
+  {
+   "id": "e249-p03",
+   "en": "The foam has to be skimmed off.",
+   "vi": "Phải vớt cho hết bọt.",
+   "reply_en": "To keep it clear?"
+  },
+  {
+   "id": "e249-p04",
+   "en": "The hot broth is poured over the meat.",
+   "vi": "Nước dùng nóng được chan lên thịt.",
+   "reply_en": "So it cooks in the bowl?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Quy trình bằng bị động",
+  "explain_vi": "Bị động + từ chỉ thứ tự: First the bones are washed. Then they are boiled. After that... Finally... Đúng giọng công thức nấu ăn.",
+  "examples": [
+   "The meat is sliced thinly.",
+   "Finally, herbs are added."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e249-v09",
+   "say": "thinly sliced",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "được thái mỏng",
+    "cái vá múc canh",
+    "xương bò"
+   ],
+   "answer": "được thái mỏng",
+   "show": "thinly sliced: được thái mỏng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e249-v04",
+   "say": "skim",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "vớt bọt",
+    "cái vá múc canh",
+    "xương bò"
+   ],
+   "answer": "vớt bọt",
+   "show": "skim: vớt bọt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e249-v03",
+   "say": "beef bone",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "ladle",
+    "beef bone",
+    "cinnamon"
+   ],
+   "answer": "beef bone",
+   "show": "beef bone: xương bò"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e249-v02",
+   "say": "simmer",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "thinly sliced",
+    "simmer",
+    "skim"
+   ],
+   "answer": "simmer",
+   "show": "simmer: ninh lửa nhỏ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "rice noodles",
+     "bánh phở"
+    ],
+    [
+     "broth",
+     "nước dùng"
+    ],
+    [
+     "cinnamon",
+     "quế"
+    ],
+    [
+     "ladle",
+     "cái vá múc canh"
+    ],
+    [
+     "simmer",
+     "ninh lửa nhỏ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cái vá múc canh",
+   "options": [
+    "skim",
+    "cinnamon",
+    "ladle"
+   ],
+   "answer": "ladle"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "quế",
+   "options": [
+    "cinnamon",
+    "simmer",
+    "skim"
+   ],
+   "answer": "cinnamon"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The noodles are ___ in hot water for a few seconds.",
+   "options": [
+    "dip",
+    "dipped",
+    "dipping"
+   ],
+   "answer": "dipped",
+   "show": "The noodles are dipped in hot water for a few seconds."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The broth ___ simmered overnight.",
+   "options": [
+    "is",
+    "are",
+    "does"
+   ],
+   "answer": "is",
+   "show": "The broth is simmered overnight."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The bones have to ___ washed twice.",
+   "options": [
+    "be",
+    "been",
+    "being"
+   ],
+   "answer": "be",
+   "show": "The bones have to be washed twice."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "After that, fresh herbs are ___.",
+   "options": [
+    "added",
+    "adding",
+    "add"
+   ],
+   "answer": "added",
+   "show": "After that, fresh herbs are added."
+  },
+  {
+   "type": "arrange",
+   "vi": "Phải vớt cho hết bọt.",
+   "words": [
+    "skimmed",
+    "off",
+    "to",
+    "be",
+    "foam",
+    "the",
+    "has"
+   ],
+   "answer": "the foam has to be skimmed off",
+   "show": "The foam has to be skimmed off."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nước dùng nóng được chan lên thịt.",
+   "words": [
+    "the",
+    "over",
+    "is",
+    "poured",
+    "hot",
+    "broth",
+    "the",
+    "meat"
+   ],
+   "answer": "the hot broth is poured over the meat",
+   "show": "The hot broth is poured over the meat."
+  },
+  {
+   "type": "type",
+   "audio_id": "e249-p02",
+   "say": "The onion and ginger are charred first.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The onion and ginger are charred first."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e249-d01",
+     "who": "A",
+     "en": "I've eaten pho many times, but I've never made it. Where do you start?",
+     "vi": ""
+    },
+    {
+     "id": "e249-d02",
+     "who": "B",
+     "en": "With the broth. The bones are boiled quickly and then washed.",
+     "vi": ""
+    },
+    {
+     "id": "e249-d03",
+     "who": "A",
+     "en": "Why wash them after boiling?",
+     "vi": ""
+    },
+    {
+     "id": "e249-d04",
+     "who": "B",
+     "en": "So that the soup is clear. Then they're simmered for hours.",
+     "vi": ""
+    },
+    {
+     "id": "e249-d05",
+     "who": "A",
+     "en": "What is that wonderful smell?",
+     "vi": ""
+    },
+    {
+     "id": "e249-d06",
+     "who": "B",
+     "en": "Charred ginger and onion, with star anise and cinnamon.",
+     "vi": ""
+    },
+    {
+     "id": "e249-d07",
+     "who": "A",
+     "en": "When are the noodles cooked?",
+     "vi": ""
+    },
+    {
+     "id": "e249-d08",
+     "who": "B",
+     "en": "At the very end. They're dipped in hot water while you watch.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why are the bones washed after the first boiling?",
+     "options": [
+      "To save time",
+      "To keep the soup clear",
+      "To make it spicy"
+     ],
+     "answer": "To keep the soup clear"
+    },
+    {
+     "q": "When are the noodles cooked?",
+     "options": [
+      "At the very end",
+      "The night before",
+      "Before the broth"
+     ],
+     "answer": "At the very end"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r249",
+   "text": "In my aunt's kitchen, pho is started the night before. At nine the bones are cleaned and put on a low fire. Ginger and onions are charred until the skin is black, and the spices are warmed in a dry pan. Nothing is measured; everything is smelled. At four in the morning the broth is tasted, and only my aunt is allowed to do it. If she nods, the stall opens. If she frowns, more fish sauce is added and the rest of us keep very quiet. At half past six the first customer arrives. He is always the same man, and he has never said that the soup is good. He only finishes the bowl, puts down his chopsticks, and comes back the next day.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "When is the pho started?",
+     "options": [
+      "The night before",
+      "At four in the morning",
+      "At noon"
+     ],
+     "answer": "The night before"
+    },
+    {
+     "q": "Who may taste the broth?",
+     "options": [
+      "The first customer",
+      "Only the aunt",
+      "Anyone in the family"
+     ],
+     "answer": "Only the aunt"
+    },
+    {
+     "q": "How do we know the first customer likes the soup?",
+     "options": [
+      "He comes back every day",
+      "He pays double",
+      "He writes good reviews"
+     ],
+     "answer": "He comes back every day"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Nước dùng được ninh trong tám tiếng.",
+    "answers": [
+     "The broth is simmered for eight hours.",
+     "The broth is simmered for 8 hours."
+    ]
+   },
+   {
+    "vi": "Rau thơm được cho vào sau cùng.",
+    "answers": [
+     "The herbs are added last.",
+     "The herbs are added at the end.",
+     "Herbs are added last."
+    ]
+   },
+   {
+    "audio_id": "e249-d03",
+    "answers": [
+     "Why wash them after boiling?"
+    ]
+   },
+   {
+    "audio_id": "e249-d05",
+    "answers": [
+     "What is that wonderful smell?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết công thức một món bạn nấu giỏi, theo từng bước.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Giải thích cách nấu phở cho đầu bếp nước ngoài",
+  "role": "một đầu bếp muốn học món Việt"
+ },
+ "pron": {
+  "title": "Âm /s/ và /ʃ/",
+  "explain": "/s/ là tiếng xì sắc, đầu lưỡi sát răng. /ʃ/ hơi chu môi, như khi bảo ai giữ im lặng. Đọc lẫn hai âm sẽ đổi nghĩa.",
+  "words": [
+   {
+    "id": "w42-01",
+    "en": "see",
+    "ipa": "siː"
+   },
+   {
+    "id": "w42-02",
+    "en": "she",
+    "ipa": "ʃiː"
+   },
+   {
+    "id": "w42-03",
+    "en": "sip",
+    "ipa": "sɪp"
+   },
+   {
+    "id": "w42-04",
+    "en": "ship",
+    "ipa": "ʃɪp"
+   },
+   {
+    "id": "w42-05",
+    "en": "sell",
+    "ipa": "sɛl"
+   },
+   {
+    "id": "w42-06",
+    "en": "shell",
+    "ipa": "ʃɛl"
+   },
+   {
+    "id": "w42-07",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w42-08",
+    "en": "shave",
+    "ipa": "ʃeɪv"
+   }
+  ]
+ }
+}

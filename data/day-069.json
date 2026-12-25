@@ -1,247 +1,459 @@
 {
-  "day": 69,
-  "month": 3,
-  "type": "learn",
-  "level": "A2",
-  "title": "Quá khứ bất quy tắc 1",
-  "hero": "🔀",
-  "goal": "Cuối ngày bạn có thể: kể việc đã làm bằng động từ bất quy tắc nhóm 1.",
-  "vocab": [
-    {
-      "id": "d069-v01",
-      "en": "go, went",
-      "vi": "đi → đã đi",
-      "pron_vi": "gô, guen-t",
-      "emoji": "🚶"
-    },
-    {
-      "id": "d069-v02",
-      "en": "eat, ate",
-      "vi": "ăn → đã ăn",
-      "pron_vi": "ít, ết",
-      "emoji": "🍽️"
-    },
-    {
-      "id": "d069-v03",
-      "en": "see, saw",
-      "vi": "thấy → đã thấy",
-      "pron_vi": "xi, xô",
-      "emoji": "👀"
-    },
-    {
-      "id": "d069-v04",
-      "en": "have, had",
-      "vi": "có → đã có",
-      "pron_vi": "hav, hát",
-      "emoji": "✋"
-    },
-    {
-      "id": "d069-v05",
-      "en": "buy, bought",
-      "vi": "mua → đã mua",
-      "pron_vi": "bai, bốt",
-      "emoji": "🛒"
-    },
-    {
-      "id": "d069-v06",
-      "en": "make, made",
-      "vi": "làm ra → đã làm",
-      "pron_vi": "mêik, mêi-đ",
-      "emoji": "🛠️"
-    },
-    {
-      "id": "d069-v07",
-      "en": "come, came",
-      "vi": "đến → đã đến",
-      "pron_vi": "căm, kêim",
-      "emoji": "🚪"
-    },
-    {
-      "id": "d069-v08",
-      "en": "get, got",
-      "vi": "lấy → đã lấy",
-      "pron_vi": "get, gót",
-      "emoji": "📥"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d069-p01",
-      "en": "I went to the market yesterday.",
-      "vi": "Hôm qua tôi đã đi chợ.",
-      "reply_en": "What did you buy?"
-    },
-    {
-      "id": "d069-p02",
-      "en": "We ate rice and fish.",
-      "vi": "Chúng tôi đã ăn cơm và cá.",
-      "reply_en": "Sounds good."
-    },
-    {
-      "id": "d069-p03",
-      "en": "She bought a new dress.",
-      "vi": "Cô ấy đã mua một cái váy mới.",
-      "reply_en": "Nice!"
-    },
-    {
-      "id": "d069-p04",
-      "en": "I saw my friend last week.",
-      "vi": "Tuần trước tôi đã gặp bạn.",
-      "reply_en": "How is he?"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Động từ bất quy tắc",
-    "explain_vi": "Một số động từ có dạng quá khứ riêng, phải học thuộc: go thành went, eat thành ate, buy thành bought. Hãy ghi âm và nói to mỗi ngày.",
-    "examples": [
-      "I went home.",
-      "We ate lunch."
-    ]
+ "day": 69,
+ "month": 3,
+ "type": "learn",
+ "level": "A1+",
+ "title": "Bất quy tắc 2: bought, made, took, came, gave",
+ "hero": "🛍️",
+ "goal": "Kể việc mua sắm, tặng quà, tiếp khách.",
+ "vocab": [
+  {
+   "id": "e069-v01",
+   "en": "bought",
+   "vi": "đã mua",
+   "emoji": "🛍️",
+   "ipa": "bɔːt"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d069-v05",
-      "options": [
-        "buy, bought",
-        "come, came",
-        "eat, ate"
-      ],
-      "answer": "buy, bought"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d069-v06",
-      "options": [
-        "see, saw",
-        "buy, bought",
-        "make, made"
-      ],
-      "answer": "make, made"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d069-v04",
-      "options": [
-        "buy, bought",
-        "eat, ate",
-        "have, had"
-      ],
-      "answer": "have, had"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d069-v01",
-      "options": [
-        "buy, bought",
-        "see, saw",
-        "go, went"
-      ],
-      "answer": "go, went"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "buy, bought",
-          "mua → đã mua"
-        ],
-        [
-          "eat, ate",
-          "ăn → đã ăn"
-        ],
-        [
-          "get, got",
-          "lấy → đã lấy"
-        ],
-        [
-          "have, had",
-          "có → đã có"
-        ],
-        [
-          "make, made",
-          "làm ra → đã làm"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "làm ra → đã làm",
-      "options": [
-        "get, got",
-        "buy, bought",
-        "make, made"
-      ],
-      "answer": "make, made"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đi → đã đi",
-      "options": [
-        "come, came",
-        "make, made",
-        "go, went"
-      ],
-      "answer": "go, went"
-    },
-    {
-      "type": "arrange",
-      "vi": "Hôm qua tôi đã đi chợ.",
-      "words": [
-        "to",
-        "yesterday.",
-        "I",
-        "went",
-        "market",
-        "the"
-      ],
-      "answer": "I went to the market yesterday."
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúng tôi đã ăn cơm và cá.",
-      "words": [
-        "rice",
-        "and",
-        "ate",
-        "fish.",
-        "We"
-      ],
-      "answer": "We ate rice and fish."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cô ấy đã mua một cái váy mới.",
-      "words": [
-        "bought",
-        "She",
-        "a",
-        "dress.",
-        "new"
-      ],
-      "answer": "She bought a new dress."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tuần trước tôi đã gặp bạn.",
-      "words": [
-        "friend",
-        "last",
-        "I",
-        "saw",
-        "my",
-        "week."
-      ],
-      "answer": "I saw my friend last week."
-    }
-  ],
-  "review_from": [
-    67,
-    68
-  ],
-  "speaking": {
-    "scenario_vi": "Kể việc đã làm bằng động từ bất quy tắc nhóm 1",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 69/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Kể việc đã làm bằng động từ bất quy tắc nhóm 1\nTÌNH HUỐNG: Kể việc đã làm bằng động từ bất quy tắc nhóm 1. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I went to the market yesterday.; We ate rice and fish.; She bought a new dress.; I saw my friend last week.; go, went; eat, ate; see, saw; have, had\nCỤM CŨ CẦN GÀI LẠI: I cooked dinner last night.; We visited my grandmother.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e069-v02",
+   "en": "made",
+   "vi": "đã làm, đã nấu",
+   "emoji": "🥘",
+   "ipa": "meɪd"
+  },
+  {
+   "id": "e069-v03",
+   "en": "took",
+   "vi": "đã lấy, đã chụp",
+   "emoji": "📷",
+   "ipa": "tʊk"
+  },
+  {
+   "id": "e069-v04",
+   "en": "came",
+   "vi": "đã đến",
+   "emoji": "🚪",
+   "ipa": "keɪm"
+  },
+  {
+   "id": "e069-v05",
+   "en": "gave",
+   "vi": "đã tặng",
+   "emoji": "🎁",
+   "ipa": "ɡeɪv"
+  },
+  {
+   "id": "e069-v06",
+   "en": "said",
+   "vi": "đã nói",
+   "emoji": "💬",
+   "ipa": "sɛd"
+  },
+  {
+   "id": "e069-v07",
+   "en": "told",
+   "vi": "đã kể",
+   "emoji": "🗣️",
+   "ipa": "toʊld"
+  },
+  {
+   "id": "e069-v08",
+   "en": "brought",
+   "vi": "đã mang đến",
+   "emoji": "🧺",
+   "ipa": "brɔːt"
+  },
+  {
+   "id": "e069-v09",
+   "en": "sang",
+   "vi": "đã hát",
+   "emoji": "🎤",
+   "ipa": "sæŋ"
+  },
+  {
+   "id": "e069-v10",
+   "en": "left",
+   "vi": "đã rời đi",
+   "emoji": "👋",
+   "ipa": "lɛft"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e069-p01",
+   "en": "My friends came to my house.",
+   "vi": "Bạn bè đến nhà tôi chơi.",
+   "reply_en": "How many people?"
+  },
+  {
+   "id": "e069-p02",
+   "en": "She gave me a beautiful scarf.",
+   "vi": "Cô ấy tặng tôi cái khăn rất đẹp.",
+   "reply_en": "What color is it?"
+  },
+  {
+   "id": "e069-p03",
+   "en": "I made a cake for him.",
+   "vi": "Tôi làm bánh cho anh ấy.",
+   "reply_en": "Did he like it?"
+  },
+  {
+   "id": "e069-p04",
+   "en": "We took a lot of photos.",
+   "vi": "Chúng tôi chụp nhiều ảnh.",
+   "reply_en": "Can I see them?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Thêm động từ bất quy tắc",
+  "explain_vi": "buy → bought, make → made, take → took, come → came, give → gave, say → said, tell → told, bring → brought, sing → sang, leave → left.",
+  "examples": [
+   "I bought a cake.",
+   "They came at six.",
+   "He told a joke."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e069-v06",
+   "say": "said",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đã nói",
+    "đã mang đến",
+    "đã lấy, đã chụp"
+   ],
+   "answer": "đã nói",
+   "show": "said: đã nói"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e069-v03",
+   "say": "took",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đã tặng",
+    "đã lấy, đã chụp",
+    "đã mua"
+   ],
+   "answer": "đã lấy, đã chụp",
+   "show": "took: đã lấy, đã chụp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e069-v08",
+   "say": "brought",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "brought",
+    "gave",
+    "took"
+   ],
+   "answer": "brought",
+   "show": "brought: đã mang đến"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e069-v01",
+   "say": "bought",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "gave",
+    "took",
+    "bought"
+   ],
+   "answer": "bought",
+   "show": "bought: đã mua"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "said",
+     "đã nói"
+    ],
+    [
+     "bought",
+     "đã mua"
+    ],
+    [
+     "made",
+     "đã làm, đã nấu"
+    ],
+    [
+     "sang",
+     "đã hát"
+    ],
+    [
+     "told",
+     "đã kể"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đã kể",
+   "options": [
+    "told",
+    "made",
+    "brought"
+   ],
+   "answer": "told"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đã tặng",
+   "options": [
+    "said",
+    "told",
+    "gave"
+   ],
+   "answer": "gave"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ this shirt at the market.",
+   "options": [
+    "brought",
+    "bought",
+    "buy"
+   ],
+   "answer": "bought",
+   "show": "I bought this shirt at the market."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Everyone ___ at about ten o'clock.",
+   "options": [
+    "left",
+    "leave",
+    "lived"
+   ],
+   "answer": "left",
+   "show": "Everyone left at about ten o'clock."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "They ___ us a funny story.",
+   "options": [
+    "tell",
+    "told",
+    "said"
+   ],
+   "answer": "told",
+   "show": "They told us a funny story."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He ___ me some flowers for my birthday.",
+   "options": [
+    "gave",
+    "given",
+    "give"
+   ],
+   "answer": "gave",
+   "show": "He gave me some flowers for my birthday."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chúng tôi chụp nhiều ảnh.",
+   "words": [
+    "took",
+    "we",
+    "a",
+    "of",
+    "lot",
+    "photos"
+   ],
+   "answer": "we took a lot of photos",
+   "show": "We took a lot of photos."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi làm bánh cho anh ấy.",
+   "words": [
+    "made",
+    "cake",
+    "a",
+    "for",
+    "him",
+    "I"
+   ],
+   "answer": "I made a cake for him",
+   "show": "I made a cake for him."
+  },
+  {
+   "type": "type",
+   "audio_id": "e069-p03",
+   "say": "I made a cake for him.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I made a cake for him."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e069-d01",
+     "who": "A",
+     "en": "How was your birthday party?",
+     "vi": "Tiệc sinh nhật thế nào?"
+    },
+    {
+     "id": "e069-d02",
+     "who": "B",
+     "en": "Wonderful. My family came, and my friends too.",
+     "vi": "Tuyệt. Cả nhà đến, bạn bè cũng đến."
+    },
+    {
+     "id": "e069-d03",
+     "who": "A",
+     "en": "Did you get any presents?",
+     "vi": "Có được quà không?"
+    },
+    {
+     "id": "e069-d04",
+     "who": "B",
+     "en": "Yes! My husband gave me a watch.",
+     "vi": "Có! Chồng tặng mình cái đồng hồ."
+    },
+    {
+     "id": "e069-d05",
+     "who": "A",
+     "en": "Who made the food?",
+     "vi": "Ai nấu đồ ăn?"
+    },
+    {
+     "id": "e069-d06",
+     "who": "B",
+     "en": "My mother made everything. We took lots of photos.",
+     "vi": "Mẹ mình nấu hết. Tụi mình chụp nhiều ảnh."
+    }
+   ],
+   "cast": "MF",
+   "questions": [
+    {
+     "q": "Chồng tặng gì?",
+     "options": [
+      "hoa",
+      "đồng hồ",
+      "khăn"
+     ],
+     "answer": "đồng hồ"
+    },
+    {
+     "q": "Ai nấu đồ ăn?",
+     "options": [
+      "mẹ",
+      "chồng",
+      "bạn bè"
+     ],
+     "answer": "mẹ"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r069",
+   "text": "Last Tet, my uncle came from Australia. He brought chocolate for the children and gave my father a warm jacket. My mother made banh chung. My uncle said, \"I ate a lot of food in Sydney, but nothing like this!\"",
+   "vi": "Tết vừa rồi, chú tôi từ Úc về. Chú mang sô-cô-la cho bọn trẻ và tặng bố áo ấm. Mẹ gói bánh chưng. Chú nói: \"Ở Sydney chú ăn nhiều món, nhưng không gì bằng món này!\"",
+   "questions": [
+    {
+     "q": "Chú tặng bố cái gì?",
+     "options": [
+      "sô-cô-la",
+      "đồng hồ",
+      "áo ấm"
+     ],
+     "answer": "áo ấm"
+    },
+    {
+     "q": "Chú đến từ đâu?",
+     "options": [
+      "Anh",
+      "Mỹ",
+      "Úc"
+     ],
+     "answer": "Úc"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi mua một chiếc váy mới.",
+    "answers": [
+     "I bought a new dress."
+    ]
+   },
+   {
+    "vi": "Họ đến nhà tôi tối qua.",
+    "answers": [
+     "They came to my house last night.",
+     "Last night they came to my house."
+    ]
+   },
+   {
+    "audio_id": "e069-d05",
+    "answers": [
+     "Who made the food?"
+    ]
+   },
+   {
+    "audio_id": "e069-d03",
+    "answers": [
+     "Did you get any presents?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "My friends came to my house.",
+    "She gave me a beautiful scarf."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể về một bữa tiệc ở nhà",
+  "role": "một người bạn không dự được tiệc"
+ },
+ "pron": {
+  "title": "Đuôi -ed: /t/, /d/, /ɪd/",
+  "explain": "Sau p, k, s, sh, ch đọc /t/: worked. Sau âm rung và nguyên âm đọc /d/: played. Chỉ sau t và d mới thêm âm tiết /ɪd/: wanted.",
+  "words": [
+   {
+    "id": "w12-01",
+    "en": "worked",
+    "ipa": "wɜːrkt"
+   },
+   {
+    "id": "w12-02",
+    "en": "watched",
+    "ipa": "wɑːtʃt"
+   },
+   {
+    "id": "w12-03",
+    "en": "played",
+    "ipa": "pleɪd"
+   },
+   {
+    "id": "w12-04",
+    "en": "cleaned",
+    "ipa": "kliːnd"
+   },
+   {
+    "id": "w12-05",
+    "en": "wanted",
+    "ipa": "ˈwɑːntɪd"
+   },
+   {
+    "id": "w12-06",
+    "en": "needed",
+    "ipa": "ˈniːdɪd"
+   }
+  ]
+ }
 }

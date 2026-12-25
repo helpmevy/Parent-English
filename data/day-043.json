@@ -1,263 +1,463 @@
 {
-  "day": 43,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Chăm con",
-  "hero": "🍼",
-  "goal": "Cuối ngày bạn có thể: nói chuyện với con và nhờ người giúp chăm con.",
-  "vocab": [
-    {
-      "id": "d043-v01",
-      "en": "feed",
-      "vi": "cho ăn",
-      "pron_vi": "phíd",
-      "emoji": "🍼"
-    },
-    {
-      "id": "d043-v02",
-      "en": "bathe",
-      "vi": "tắm cho",
-      "pron_vi": "bây-đ",
-      "emoji": "🛁"
-    },
-    {
-      "id": "d043-v03",
-      "en": "play with",
-      "vi": "chơi cùng",
-      "pron_vi": "plêi guít",
-      "emoji": "🧸"
-    },
-    {
-      "id": "d043-v04",
-      "en": "put to sleep",
-      "vi": "dỗ ngủ",
-      "pron_vi": "pút tu xlíp",
-      "emoji": "😴"
-    },
-    {
-      "id": "d043-v05",
-      "en": "diaper",
-      "vi": "tã",
-      "pron_vi": "đai-pơ",
-      "emoji": "👶"
-    },
-    {
-      "id": "d043-v06",
-      "en": "bottle",
-      "vi": "bình sữa",
-      "pron_vi": "bó-tồ",
-      "emoji": "🍼"
-    },
-    {
-      "id": "d043-v07",
-      "en": "bedtime story",
-      "vi": "truyện kể trước khi ngủ",
-      "pron_vi": "bét-taim xtó-ri",
-      "emoji": "📚"
-    },
-    {
-      "id": "d043-v08",
-      "en": "cry",
-      "vi": "khóc",
-      "pron_vi": "crai",
-      "emoji": "😢"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d043-p01",
-      "en": "I feed the baby at seven.",
-      "vi": "Tôi cho em bé ăn lúc bảy giờ.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d043-p02",
-      "en": "Please wash your hands.",
-      "vi": "Làm ơn rửa tay đi.",
-      "reply_en": "OK, Mom."
-    },
-    {
-      "id": "d043-p03",
-      "en": "It's time for bed.",
-      "vi": "Đến giờ đi ngủ rồi.",
-      "reply_en": "Five more minutes!"
-    },
-    {
-      "id": "d043-p04",
-      "en": "Let's read a story.",
-      "vi": "Mình đọc truyện nhé.",
-      "reply_en": "Yes!"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Let's + động từ",
-    "explain_vi": "Let's + động từ nguyên mẫu = chúng ta hãy... Dùng để rủ rê, đề nghị: Let's play. Let's go.",
-    "examples": [
-      "Let's eat.",
-      "Let's read a book."
-    ]
+ "day": 43,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Đang làm gì? Hiện tại tiếp diễn",
+ "hero": "🍳",
+ "goal": "Nói việc đang xảy ra ngay lúc này.",
+ "vocab": [
+  {
+   "id": "e043-v01",
+   "en": "now",
+   "vi": "bây giờ",
+   "emoji": "⏱️",
+   "ipa": "naʊ"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d043-v01",
-      "options": [
-        "cry",
-        "bedtime story",
-        "feed"
-      ],
-      "answer": "feed"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d043-v07",
-      "options": [
-        "diaper",
-        "bedtime story",
-        "put to sleep"
-      ],
-      "answer": "bedtime story"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d043-v06",
-      "options": [
-        "put to sleep",
-        "bathe",
-        "bottle"
-      ],
-      "answer": "bottle"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d043-v02",
-      "options": [
-        "bedtime story",
-        "bathe",
-        "cry"
-      ],
-      "answer": "bathe"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "play with",
-          "chơi cùng"
-        ],
-        [
-          "bottle",
-          "bình sữa"
-        ],
-        [
-          "bedtime story",
-          "truyện kể trước khi ngủ"
-        ],
-        [
-          "bathe",
-          "tắm cho"
-        ],
-        [
-          "feed",
-          "cho ăn"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tã",
-      "options": [
-        "bathe",
-        "bottle",
-        "diaper"
-      ],
-      "answer": "diaper"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "truyện kể trước khi ngủ",
-      "options": [
-        "diaper",
-        "put to sleep",
-        "bedtime story"
-      ],
-      "answer": "bedtime story"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi cho em bé ăn lúc bảy giờ.",
-      "words": [
-        "seven.",
-        "feed",
-        "I",
-        "at",
-        "baby",
-        "the"
-      ],
-      "answer": "I feed the baby at seven."
-    },
-    {
-      "type": "arrange",
-      "vi": "Làm ơn rửa tay đi.",
-      "words": [
-        "wash",
-        "your",
-        "Please",
-        "hands."
-      ],
-      "answer": "Please wash your hands."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đến giờ đi ngủ rồi.",
-      "words": [
-        "for",
-        "It's",
-        "bed.",
-        "time"
-      ],
-      "answer": "It's time for bed."
-    },
-    {
-      "type": "arrange",
-      "vi": "Mình đọc truyện nhé.",
-      "words": [
-        "a",
-        "read",
-        "Let's",
-        "story."
-      ],
-      "answer": "Let's read a story."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I feed ____ baby at seven.",
-      "options": [
-        "diaper",
-        "bathe",
-        "the"
-      ],
-      "answer": "the"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Please ____ your hands.",
-      "options": [
-        "bathe",
-        "wash",
-        "diaper"
-      ],
-      "answer": "wash"
-    }
-  ],
-  "review_from": [
-    40,
-    41
-  ],
-  "speaking": {
-    "scenario_vi": "Nói chuyện với con và nhờ người giúp chăm con",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 43/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nói chuyện với con và nhờ người giúp chăm con\nTÌNH HUỐNG: Nói chuyện với con và nhờ người giúp chăm con. Bạn đóng vai người thân giúp trông con; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I feed the baby at seven.; Please wash your hands.; It's time for bed.; Let's read a story.; feed; bathe; play with; put to sleep\nCỤM CŨ CẦN GÀI LẠI: I live on a quiet street.; Is there a market near here?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e043-v02",
+   "en": "doing",
+   "vi": "đang làm",
+   "emoji": "⚙️",
+   "ipa": "duːɪŋ"
+  },
+  {
+   "id": "e043-v03",
+   "en": "cooking",
+   "vi": "đang nấu",
+   "emoji": "🍳",
+   "ipa": "ˈkʊkɪŋ"
+  },
+  {
+   "id": "e043-v04",
+   "en": "reading",
+   "vi": "đang đọc",
+   "emoji": "📖",
+   "ipa": "ˈriːdɪŋ"
+  },
+  {
+   "id": "e043-v05",
+   "en": "sleeping",
+   "vi": "đang ngủ",
+   "emoji": "😴",
+   "ipa": "ˈsliːpɪŋ"
+  },
+  {
+   "id": "e043-v06",
+   "en": "watching",
+   "vi": "đang xem",
+   "emoji": "📺",
+   "ipa": "ˈwɑːtʃɪŋ"
+  },
+  {
+   "id": "e043-v07",
+   "en": "studying",
+   "vi": "đang học",
+   "emoji": "📚",
+   "ipa": "ˈstʌdiɪŋ"
+  },
+  {
+   "id": "e043-v08",
+   "en": "working",
+   "vi": "đang làm việc",
+   "emoji": "💻",
+   "ipa": "ˈwɜːrkɪŋ"
+  },
+  {
+   "id": "e043-v09",
+   "en": "playing",
+   "vi": "đang chơi",
+   "emoji": "⚽",
+   "ipa": "pleɪɪŋ"
+  },
+  {
+   "id": "e043-v10",
+   "en": "cleaning",
+   "vi": "đang dọn dẹp",
+   "emoji": "🧹",
+   "ipa": "ˈkliːnɪŋ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e043-p01",
+   "en": "What are you doing?",
+   "vi": "Bạn đang làm gì?",
+   "reply_en": "I'm cooking dinner."
+  },
+  {
+   "id": "e043-p02",
+   "en": "The baby is sleeping.",
+   "vi": "Em bé đang ngủ.",
+   "reply_en": "Let's be quiet."
+  },
+  {
+   "id": "e043-p03",
+   "en": "Are you working now?",
+   "vi": "Bây giờ bạn đang làm việc à?",
+   "reply_en": "No, I'm not."
+  },
+  {
+   "id": "e043-p04",
+   "en": "What is Dad doing?",
+   "vi": "Bố đang làm gì?",
+   "reply_en": "He's reading the news."
+  }
+ ],
+ "grammar_tip": {
+  "title": "am, is, are + V-ing",
+  "explain_vi": "Việc đang diễn ra lúc nói dùng am, is, are + động từ thêm -ing. Hỏi: đưa am, is, are lên đầu.",
+  "examples": [
+   "I am cooking.",
+   "Is he sleeping?",
+   "They aren't working."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e043-v10",
+   "say": "cleaning",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đang dọn dẹp",
+    "đang đọc",
+    "đang làm việc"
+   ],
+   "answer": "đang dọn dẹp",
+   "show": "cleaning: đang dọn dẹp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e043-v06",
+   "say": "watching",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đang xem",
+    "đang làm",
+    "đang ngủ"
+   ],
+   "answer": "đang xem",
+   "show": "watching: đang xem"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e043-v09",
+   "say": "playing",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "watching",
+    "sleeping",
+    "playing"
+   ],
+   "answer": "playing",
+   "show": "playing: đang chơi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e043-v04",
+   "say": "reading",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "working",
+    "playing",
+    "reading"
+   ],
+   "answer": "reading",
+   "show": "reading: đang đọc"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "watching",
+     "đang xem"
+    ],
+    [
+     "now",
+     "bây giờ"
+    ],
+    [
+     "doing",
+     "đang làm"
+    ],
+    [
+     "cleaning",
+     "đang dọn dẹp"
+    ],
+    [
+     "studying",
+     "đang học"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đang làm",
+   "options": [
+    "watching",
+    "doing",
+    "cooking"
+   ],
+   "answer": "doing"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đang làm việc",
+   "options": [
+    "reading",
+    "working",
+    "watching"
+   ],
+   "answer": "working"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ TV now.",
+   "options": [
+    "watches",
+    "is watching",
+    "watching"
+   ],
+   "answer": "is watching",
+   "show": "She is watching TV now."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Look! The children ___ in the yard.",
+   "options": [
+    "are playing",
+    "play",
+    "is playing"
+   ],
+   "answer": "are playing",
+   "show": "Look! The children are playing in the yard."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm not ___. I'm reading.",
+   "options": [
+    "sleeps",
+    "sleep",
+    "sleeping"
+   ],
+   "answer": "sleeping",
+   "show": "I'm not sleeping. I'm reading."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What ___ you doing?",
+   "options": [
+    "is",
+    "are",
+    "do"
+   ],
+   "answer": "are",
+   "show": "What are you doing?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bây giờ bạn đang làm việc à?",
+   "words": [
+    "Are",
+    "working",
+    "you",
+    "now"
+   ],
+   "answer": "Are you working now",
+   "show": "Are you working now?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bố đang làm gì?",
+   "words": [
+    "is",
+    "what",
+    "Dad",
+    "doing"
+   ],
+   "answer": "what is Dad doing",
+   "show": "What is Dad doing?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e043-p03",
+   "say": "Are you working now?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Are you working now?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e043-d01",
+     "who": "A",
+     "en": "Hi, Mom. What are you doing?",
+     "vi": "Mẹ ơi, mẹ đang làm gì?"
+    },
+    {
+     "id": "e043-d02",
+     "who": "B",
+     "en": "I'm cooking. Your dad is cleaning the floor.",
+     "vi": "Mẹ đang nấu ăn. Bố con đang lau nhà."
+    },
+    {
+     "id": "e043-d03",
+     "who": "A",
+     "en": "Really? Dad is cleaning?",
+     "vi": "Thật á? Bố đang lau nhà?"
+    },
+    {
+     "id": "e043-d04",
+     "who": "B",
+     "en": "Yes! And your sister is studying.",
+     "vi": "Ừ! Còn em con đang học bài."
+    },
+    {
+     "id": "e043-d05",
+     "who": "A",
+     "en": "Is Grandma sleeping?",
+     "vi": "Bà đang ngủ ạ?"
+    },
+    {
+     "id": "e043-d06",
+     "who": "B",
+     "en": "No, she's watching TV.",
+     "vi": "Không, bà đang xem ti vi."
+    }
+   ],
+   "cast": "MF",
+   "questions": [
+    {
+     "q": "Bố đang làm gì?",
+     "options": [
+      "lau nhà",
+      "xem ti vi",
+      "nấu ăn"
+     ],
+     "answer": "lau nhà"
+    },
+    {
+     "q": "Bà đang làm gì?",
+     "options": [
+      "xem ti vi",
+      "học bài",
+      "đang ngủ"
+     ],
+     "answer": "xem ti vi"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r043",
+   "text": "It is seven o'clock in the evening. In my house, everyone is busy. My wife is making soup. My son is doing his homework. My daughter is playing with the cat. And me? I am sitting here and writing to you.",
+   "vi": "Bảy giờ tối. Cả nhà tôi đều bận. Vợ đang nấu canh. Con trai đang làm bài. Con gái đang chơi với mèo. Còn tôi? Tôi ngồi đây viết cho bạn.",
+   "questions": [
+    {
+     "q": "Con gái đang chơi với gì?",
+     "options": [
+      "búp bê",
+      "con mèo",
+      "con chó"
+     ],
+     "answer": "con mèo"
+    },
+    {
+     "q": "Người viết đang làm gì?",
+     "options": [
+      "viết thư",
+      "làm bài",
+      "nấu canh"
+     ],
+     "answer": "viết thư"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn đang làm gì?",
+    "answers": [
+     "What are you doing?"
+    ]
+   },
+   {
+    "vi": "Em bé đang ngủ.",
+    "answers": [
+     "The baby is sleeping."
+    ]
+   },
+   {
+    "audio_id": "e043-d05",
+    "answers": [
+     "Is Grandma sleeping?"
+    ]
+   },
+   {
+    "audio_id": "e043-d01",
+    "answers": [
+     "Hi, Mom. What are you doing?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "The baby is sleeping."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Gọi điện hỏi người nhà đang làm gì",
+  "role": "người thân gọi điện cho tôi"
+ },
+ "pron": {
+  "title": "Âm /p/ và /b/ đầu từ",
+  "explain": "Tiếng Việt ít có /p/ đứng đầu nên hay đọc pen thành ben. /p/: mím môi rồi bật hơi mạnh, để tay trước miệng thấy có gió. /b/: rung cổ, không có gió.",
+  "words": [
+   {
+    "id": "w08-01",
+    "en": "pen",
+    "ipa": "pɛn"
+   },
+   {
+    "id": "w08-02",
+    "en": "Ben",
+    "ipa": "bɛn"
+   },
+   {
+    "id": "w08-03",
+    "en": "pay",
+    "ipa": "peɪ"
+   },
+   {
+    "id": "w08-04",
+    "en": "bay",
+    "ipa": "beɪ"
+   },
+   {
+    "id": "w08-05",
+    "en": "park",
+    "ipa": "pɑːrk"
+   },
+   {
+    "id": "w08-06",
+    "en": "bark",
+    "ipa": "bɑːrk"
+   },
+   {
+    "id": "w08-07",
+    "en": "pack",
+    "ipa": "pæk"
+   },
+   {
+    "id": "w08-08",
+    "en": "back",
+    "ipa": "bæk"
+   }
+  ]
+ }
 }

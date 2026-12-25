@@ -1,0 +1,481 @@
+{
+ "day": 329,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Tiễn khách",
+ "hero": "🛫",
+ "goal": "Nhìn lại chuyến thăm, cảm ơn và hẹn gặp lại.",
+ "vocab": [
+  {
+   "id": "e329-v01",
+   "en": "send-off",
+   "vi": "buổi tiễn đưa",
+   "emoji": "🎊",
+   "ipa": "sɛnd ɔːf"
+  },
+  {
+   "id": "e329-v02",
+   "en": "cherish",
+   "vi": "trân quý",
+   "emoji": "💝",
+   "ipa": "ˈtʃɛrɪʃ"
+  },
+  {
+   "id": "e329-v03",
+   "en": "partnership",
+   "vi": "mối hợp tác",
+   "emoji": "🤝",
+   "ipa": "ˈpɑːrtnərˌʃɪp"
+  },
+  {
+   "id": "e329-v04",
+   "en": "small token",
+   "vi": "chút quà làm kỷ niệm",
+   "emoji": "🎀",
+   "ipa": "smɔːl ˈtoʊkən"
+  },
+  {
+   "id": "e329-v05",
+   "en": "luggage allowance",
+   "vi": "hạn mức hành lý",
+   "emoji": "⚖️",
+   "ipa": "ˈlʌɡɪdʒ əˈlaʊəns"
+  },
+  {
+   "id": "e329-v06",
+   "en": "wave goodbye",
+   "vi": "vẫy tay chào",
+   "emoji": "🖐️",
+   "ipa": "weɪv ɡʊdˈbaɪ"
+  },
+  {
+   "id": "e329-v07",
+   "en": "gratitude",
+   "vi": "lòng biết ơn",
+   "emoji": "🙏",
+   "ipa": "ˈɡrætɪˌtuːd"
+  },
+  {
+   "id": "e329-v08",
+   "en": "see off",
+   "vi": "đưa tiễn",
+   "emoji": "👋",
+   "ipa": "siː ɔːf"
+  },
+  {
+   "id": "e329-v09",
+   "en": "pleasure",
+   "vi": "niềm hân hạnh",
+   "emoji": "☺️",
+   "ipa": "ˈplɛʒər"
+  },
+  {
+   "id": "e329-v10",
+   "en": "warmth",
+   "vi": "sự nồng hậu",
+   "emoji": "🔥",
+   "ipa": "wɔːrmθ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e329-p01",
+   "en": "It's been a real pleasure having you.",
+   "vi": "Được đón bạn thật là một niềm vui.",
+   "reply_en": "The pleasure was all mine."
+  },
+  {
+   "id": "e329-p02",
+   "en": "Here's a small token from all of us.",
+   "vi": "Đây là chút quà của cả nhà.",
+   "reply_en": "You shouldn't have!"
+  },
+  {
+   "id": "e329-p03",
+   "en": "What was the highlight of your visit?",
+   "vi": "Chuyến này bạn thích nhất điều gì?",
+   "reply_en": "The people, without doubt."
+  },
+  {
+   "id": "e329-p04",
+   "en": "Have a safe flight, and do come back.",
+   "vi": "Chúc bay bình an, nhớ quay lại nhé.",
+   "reply_en": "I certainly will."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Khép chuyến thăm",
+  "explain_vi": "Nhìn lại bằng hiện tại hoàn thành (It's been wonderful), cảm ơn điều cụ thể, hẹn bằng I hope... / We look forward to...",
+  "examples": [
+   "We've learned a lot from you.",
+   "I hope we'll work together again."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e329-v07",
+   "say": "gratitude",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "buổi tiễn đưa",
+    "lòng biết ơn",
+    "đưa tiễn"
+   ],
+   "answer": "lòng biết ơn",
+   "show": "gratitude: lòng biết ơn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e329-v08",
+   "say": "see off",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lòng biết ơn",
+    "đưa tiễn",
+    "hạn mức hành lý"
+   ],
+   "answer": "đưa tiễn",
+   "show": "see off: đưa tiễn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e329-v03",
+   "say": "partnership",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "gratitude",
+    "partnership",
+    "cherish"
+   ],
+   "answer": "partnership",
+   "show": "partnership: mối hợp tác"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e329-v05",
+   "say": "luggage allowance",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "pleasure",
+    "luggage allowance",
+    "wave goodbye"
+   ],
+   "answer": "luggage allowance",
+   "show": "luggage allowance: hạn mức hành lý"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "send-off",
+     "buổi tiễn đưa"
+    ],
+    [
+     "warmth",
+     "sự nồng hậu"
+    ],
+    [
+     "partnership",
+     "mối hợp tác"
+    ],
+    [
+     "wave goodbye",
+     "vẫy tay chào"
+    ],
+    [
+     "small token",
+     "chút quà làm kỷ niệm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chút quà làm kỷ niệm",
+   "options": [
+    "wave goodbye",
+    "warmth",
+    "small token"
+   ],
+   "answer": "small token"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sự nồng hậu",
+   "options": [
+    "partnership",
+    "warmth",
+    "luggage allowance"
+   ],
+   "answer": "warmth"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We look forward to ___ you back.",
+   "options": [
+    "welcome",
+    "welcoming",
+    "welcomed"
+   ],
+   "answer": "welcoming",
+   "show": "We look forward to welcoming you back."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We'll come to see you ___ at the airport.",
+   "options": [
+    "off",
+    "up",
+    "down"
+   ],
+   "answer": "off",
+   "show": "We'll come to see you off at the airport."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Thank you for everything you've ___ for us.",
+   "options": [
+    "did",
+    "done",
+    "do"
+   ],
+   "answer": "done",
+   "show": "Thank you for everything you've done for us."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's been a pleasure ___ with you.",
+   "options": [
+    "to working",
+    "work",
+    "working"
+   ],
+   "answer": "working",
+   "show": "It's been a pleasure working with you."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chuyến này bạn thích nhất điều gì?",
+   "words": [
+    "of",
+    "visit",
+    "highlight",
+    "the",
+    "what",
+    "your",
+    "was"
+   ],
+   "answer": "what was the highlight of your visit",
+   "show": "What was the highlight of your visit?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Được đón bạn thật là một niềm vui.",
+   "words": [
+    "real",
+    "been",
+    "pleasure",
+    "having",
+    "a",
+    "you",
+    "it's"
+   ],
+   "answer": "it's been a real pleasure having you",
+   "show": "It's been a real pleasure having you."
+  },
+  {
+   "type": "type",
+   "audio_id": "e329-p01",
+   "say": "It's been a real pleasure having you.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It's been a real pleasure having you."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e329-d01",
+     "who": "A",
+     "en": "Is that everything? Passport, ticket, coconut candy?",
+     "vi": ""
+    },
+    {
+     "id": "e329-d02",
+     "who": "B",
+     "en": "Three boxes of it. I'm not sure the bag will close.",
+     "vi": ""
+    },
+    {
+     "id": "e329-d03",
+     "who": "A",
+     "en": "This is a little something from the workshop.",
+     "vi": ""
+    },
+    {
+     "id": "e329-d04",
+     "who": "B",
+     "en": "A shirt! With my name on it.",
+     "vi": ""
+    },
+    {
+     "id": "e329-d05",
+     "who": "A",
+     "en": "The team sewed it last night. One sleeve may be longer.",
+     "vi": ""
+    },
+    {
+     "id": "e329-d06",
+     "who": "B",
+     "en": "Then I'll treasure it even more.",
+     "vi": ""
+    },
+    {
+     "id": "e329-d07",
+     "who": "A",
+     "en": "What will you tell people at home?",
+     "vi": ""
+    },
+    {
+     "id": "e329-d08",
+     "who": "B",
+     "en": "That I came to check a factory and found friends. And that it's never cool here.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What gift does the guest receive?",
+     "options": [
+      "A painting",
+      "A box of tea",
+      "A shirt with their name"
+     ],
+     "answer": "A shirt with their name"
+    },
+    {
+     "q": "What was the original purpose of the visit?",
+     "options": [
+      "To take a vacation",
+      "To learn cooking",
+      "To check a factory"
+     ],
+     "answer": "To check a factory"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r329",
+   "text": "Dear Hoa and everyone at the workshop, I arrived home on Sunday and slept for fourteen hours. Since then I have been trying to explain to my colleagues what happened during my week with you. I can describe the orders and the quality of the stitching, which I have done in a proper report. It is harder to explain the rest: that your mother would not let me leave the table, that Mr. Tu drove back forty kilometers to return my glasses, or that somebody noticed on the second day that I do not eat cilantro, and that it never appeared again. I am not used to being looked after so quietly. We will certainly be ordering in the spring. Quite apart from that, I would like to come back, and I hope you will let me do the dishes. With warm thanks, Erik",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did Mr. Tu do?",
+     "options": [
+      "Drove back to return the glasses",
+      "Wrote a report",
+      "Cooked a dinner"
+     ],
+     "answer": "Drove back to return the glasses"
+    },
+    {
+     "q": "What does Erik hope to do next time?",
+     "options": [
+      "Stay only one day",
+      "Bring some cilantro",
+      "Wash the dishes"
+     ],
+     "answer": "Wash the dishes"
+    },
+    {
+     "q": "Why did Mr. Tu drive forty kilometers?",
+     "options": [
+      "To meet a buyer",
+      "To return Erik's glasses",
+      "To buy candy"
+     ],
+     "answer": "To return Erik's glasses"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Được làm việc với anh là một niềm vui.",
+    "answers": [
+     "It has been a pleasure working with you.",
+     "It was a pleasure working with you.",
+     "It has been a pleasure to work with you.",
+     "It is a pleasure working with you."
+    ]
+   },
+   {
+    "vi": "Chúc anh thượng lộ bình an.",
+    "answers": [
+     "Have a safe flight.",
+     "Have a safe trip.",
+     "Have a safe journey."
+    ]
+   },
+   {
+    "audio_id": "e329-d01",
+    "answers": [
+     "Is that everything? Passport, ticket, coconut candy?"
+    ]
+   },
+   {
+    "audio_id": "e329-d07",
+    "answers": [
+     "What will you tell people at home?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết lời cảm ơn và chia tay một vị khách quý.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bữa cuối trước khi tiễn đối tác ra sân bay",
+  "role": "vị khách sắp về nước"
+ },
+ "pron": {
+  "title": "Âm /ʒ/",
+  "explain": "Chu môi như /ʃ/ nhưng rung dây thanh. Hay gặp trong usually, decision, pleasure. Tiếng Việt không có âm này nên phải nghe thật kỹ.",
+  "words": [
+   {
+    "id": "w55-01",
+    "en": "usually",
+    "ipa": "ˈjuːʒuːəli"
+   },
+   {
+    "id": "w55-02",
+    "en": "measure",
+    "ipa": "ˈmɛʒər"
+   },
+   {
+    "id": "w55-03",
+    "en": "decision",
+    "ipa": "dɪˈsɪʒən"
+   },
+   {
+    "id": "w55-04",
+    "en": "pleasure",
+    "ipa": "ˈplɛʒər"
+   },
+   {
+    "id": "w55-05",
+    "en": "television",
+    "ipa": "ˈtɛlɪˌvɪʒən"
+   },
+   {
+    "id": "w55-06",
+    "en": "Asia",
+    "ipa": "ˈeɪʒə"
+   }
+  ]
+ }
+}

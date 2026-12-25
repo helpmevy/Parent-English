@@ -1,263 +1,467 @@
 {
-  "day": 46,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Quy tắc trong nhà",
-  "hero": "📏",
-  "goal": "Cuối ngày bạn có thể: đặt ra và nhắc các quy tắc trong gia đình.",
-  "vocab": [
-    {
-      "id": "d046-v01",
-      "en": "rule",
-      "vi": "quy tắc",
-      "pron_vi": "ru-ồ",
-      "emoji": "📏"
-    },
-    {
-      "id": "d046-v02",
-      "en": "must",
-      "vi": "phải",
-      "pron_vi": "mắx-t",
-      "emoji": "❗"
-    },
-    {
-      "id": "d046-v03",
-      "en": "mustn't",
-      "vi": "không được",
-      "pron_vi": "mắ-xần-t",
-      "emoji": "🚫"
-    },
-    {
-      "id": "d046-v04",
-      "en": "clean up",
-      "vi": "dọn dẹp",
-      "pron_vi": "clin ắp",
-      "emoji": "🧹"
-    },
-    {
-      "id": "d046-v05",
-      "en": "turn off",
-      "vi": "tắt",
-      "pron_vi": "tơn óp",
-      "emoji": "🔌"
-    },
-    {
-      "id": "d046-v06",
-      "en": "careful",
-      "vi": "cẩn thận",
-      "pron_vi": "ke-ơ-phồ",
-      "emoji": "⚠️"
-    },
-    {
-      "id": "d046-v07",
-      "en": "early",
-      "vi": "sớm",
-      "pron_vi": "ơ-li",
-      "emoji": "🌅"
-    },
-    {
-      "id": "d046-v08",
-      "en": "share",
-      "vi": "chia sẻ",
-      "pron_vi": "se-ơ",
-      "emoji": "🤝"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d046-p01",
-      "en": "You must wash your hands.",
-      "vi": "Con phải rửa tay.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d046-p02",
-      "en": "You mustn't run in the house.",
-      "vi": "Con không được chạy trong nhà.",
-      "reply_en": "Sorry."
-    },
-    {
-      "id": "d046-p03",
-      "en": "Turn off the TV, please.",
-      "vi": "Tắt ti vi đi.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d046-p04",
-      "en": "Be careful!",
-      "vi": "Cẩn thận!",
-      "reply_en": "I will."
-    }
-  ],
-  "grammar_tip": {
-    "title": "must / mustn't",
-    "explain_vi": "must = bắt buộc phải, mustn't = cấm, không được. Theo sau là động từ nguyên mẫu: You mustn't touch it.",
-    "examples": [
-      "You must sleep early.",
-      "You mustn't shout."
-    ]
+ "day": 46,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Thường ngày và hôm nay",
+ "hero": "⚖️",
+ "goal": "Phân biệt việc thường làm và việc đang làm.",
+ "vocab": [
+  {
+   "id": "e046-v01",
+   "en": "normally",
+   "vi": "bình thường thì",
+   "emoji": "🔁",
+   "ipa": "ˈnɔːrməli"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d046-v03",
-      "options": [
-        "share",
-        "mustn't",
-        "must"
-      ],
-      "answer": "mustn't"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d046-v02",
-      "options": [
-        "must",
-        "share",
-        "clean up"
-      ],
-      "answer": "must"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d046-v08",
-      "options": [
-        "careful",
-        "share",
-        "must"
-      ],
-      "answer": "share"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d046-v07",
-      "options": [
-        "early",
-        "rule",
-        "must"
-      ],
-      "answer": "early"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "clean up",
-          "dọn dẹp"
-        ],
-        [
-          "turn off",
-          "tắt"
-        ],
-        [
-          "must",
-          "phải"
-        ],
-        [
-          "mustn't",
-          "không được"
-        ],
-        [
-          "careful",
-          "cẩn thận"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chia sẻ",
-      "options": [
-        "share",
-        "turn off",
-        "early"
-      ],
-      "answer": "share"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "quy tắc",
-      "options": [
-        "rule",
-        "mustn't",
-        "share"
-      ],
-      "answer": "rule"
-    },
-    {
-      "type": "arrange",
-      "vi": "Con phải rửa tay.",
-      "words": [
-        "must",
-        "wash",
-        "You",
-        "your",
-        "hands."
-      ],
-      "answer": "You must wash your hands."
-    },
-    {
-      "type": "arrange",
-      "vi": "Con không được chạy trong nhà.",
-      "words": [
-        "the",
-        "You",
-        "mustn't",
-        "house.",
-        "run",
-        "in"
-      ],
-      "answer": "You mustn't run in the house."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tắt ti vi đi.",
-      "words": [
-        "TV,",
-        "please.",
-        "Turn",
-        "the",
-        "off"
-      ],
-      "answer": "Turn off the TV, please."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cẩn thận!",
-      "words": [
-        "careful!",
-        "Be"
-      ],
-      "answer": "Be careful!"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "You ____ wash your hands.",
-      "options": [
-        "early",
-        "must",
-        "careful"
-      ],
-      "answer": "must"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "You mustn't ____ in the house.",
-      "options": [
-        "rule",
-        "run",
-        "must"
-      ],
-      "answer": "run"
-    }
-  ],
-  "review_from": [
-    44,
-    45
-  ],
-  "speaking": {
-    "scenario_vi": "Đặt ra và nhắc các quy tắc trong gia đình",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 46/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Đặt ra và nhắc các quy tắc trong gia đình\nTÌNH HUỐNG: Đặt ra và nhắc các quy tắc trong gia đình. Bạn đóng vai con của học viên; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): You must wash your hands.; You mustn't run in the house.; Turn off the TV, please.; Be careful!; rule; must; mustn't; clean up\nCỤM CŨ CẦN GÀI LẠI: Can you ride a bike?; He can't swim.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e046-v02",
+   "en": "right now",
+   "vi": "ngay lúc này",
+   "emoji": "⏺️",
+   "ipa": "raɪt naʊ"
+  },
+  {
+   "id": "e046-v03",
+   "en": "for now",
+   "vi": "tạm thời lúc này",
+   "emoji": "⏸️",
+   "ipa": "fɔːr naʊ"
+  },
+  {
+   "id": "e046-v04",
+   "en": "this week",
+   "vi": "tuần này",
+   "emoji": "🗓️",
+   "ipa": "ðɪs wiːk"
+  },
+  {
+   "id": "e046-v05",
+   "en": "at the moment",
+   "vi": "hiện giờ",
+   "emoji": "⌚",
+   "ipa": "æt ðə ˈmoʊmənt"
+  },
+  {
+   "id": "e046-v06",
+   "en": "but",
+   "vi": "nhưng",
+   "emoji": "↪️",
+   "ipa": "bʌt"
+  },
+  {
+   "id": "e046-v07",
+   "en": "wait for",
+   "vi": "chờ ai, chờ gì",
+   "emoji": "⏳",
+   "ipa": "weɪt fɔːr"
+  },
+  {
+   "id": "e046-v08",
+   "en": "stay with",
+   "vi": "ở cùng",
+   "emoji": "🏡",
+   "ipa": "steɪ wɪð"
+  },
+  {
+   "id": "e046-v09",
+   "en": "guest",
+   "vi": "khách",
+   "emoji": "🧳",
+   "ipa": "ɡɛst"
+  },
+  {
+   "id": "e046-v10",
+   "en": "different",
+   "vi": "khác",
+   "emoji": "🔀",
+   "ipa": "ˈdɪfrənt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e046-p01",
+   "en": "I usually walk, but today I'm taking a taxi.",
+   "vi": "Bình thường tôi đi bộ, nhưng hôm nay tôi đi taxi.",
+   "reply_en": "Why? Are you late?"
+  },
+  {
+   "id": "e046-p02",
+   "en": "What are you doing this week?",
+   "vi": "Tuần này bạn đang làm gì?",
+   "reply_en": "I'm staying with my parents."
+  },
+  {
+   "id": "e046-p03",
+   "en": "He works in a shop, but he isn't working today.",
+   "vi": "Anh ấy làm ở cửa hàng, nhưng hôm nay không làm.",
+   "reply_en": "Is he sick?"
+  },
+  {
+   "id": "e046-p04",
+   "en": "Who are you waiting for?",
+   "vi": "Bạn đang chờ ai?",
+   "reply_en": "I'm waiting for my son."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Hiện tại đơn và tiếp diễn",
+  "explain_vi": "Thói quen, sự thật: hiện tại đơn (usually, every day). Đang diễn ra hoặc tạm thời: tiếp diễn (now, today, this week). Động từ like, know, want, need không dùng tiếp diễn.",
+  "examples": [
+   "I drink tea every day.",
+   "I'm drinking coffee today.",
+   "I want some water."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e046-v08",
+   "say": "stay with",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khác",
+    "hiện giờ",
+    "ở cùng"
+   ],
+   "answer": "ở cùng",
+   "show": "stay with: ở cùng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e046-v10",
+   "say": "different",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khách",
+    "khác",
+    "nhưng"
+   ],
+   "answer": "khác",
+   "show": "different: khác"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e046-v02",
+   "say": "right now",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "guest",
+    "wait for",
+    "right now"
+   ],
+   "answer": "right now",
+   "show": "right now: ngay lúc này"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e046-v03",
+   "say": "for now",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "wait for",
+    "for now",
+    "different"
+   ],
+   "answer": "for now",
+   "show": "for now: tạm thời lúc này"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "wait for",
+     "chờ ai, chờ gì"
+    ],
+    [
+     "normally",
+     "bình thường thì"
+    ],
+    [
+     "right now",
+     "ngay lúc này"
+    ],
+    [
+     "this week",
+     "tuần này"
+    ],
+    [
+     "for now",
+     "tạm thời lúc này"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chờ ai, chờ gì",
+   "options": [
+    "wait for",
+    "at the moment",
+    "stay with"
+   ],
+   "answer": "wait for"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "khách",
+   "options": [
+    "normally",
+    "different",
+    "guest"
+   ],
+   "answer": "guest"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This week we ___ at a hotel.",
+   "options": [
+    "are staying",
+    "stays",
+    "staying"
+   ],
+   "answer": "are staying",
+   "show": "This week we are staying at a hotel."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ to work every day.",
+   "options": [
+    "drives",
+    "drive",
+    "is driving"
+   ],
+   "answer": "drives",
+   "show": "She drives to work every day."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Listen! Someone ___.",
+   "options": [
+    "sings",
+    "is singing",
+    "sing"
+   ],
+   "answer": "is singing",
+   "show": "Listen! Someone is singing."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ this song.",
+   "options": [
+    "liking",
+    "like",
+    "am liking"
+   ],
+   "answer": "like",
+   "show": "I like this song."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tuần này bạn đang làm gì?",
+   "words": [
+    "doing",
+    "are",
+    "week",
+    "you",
+    "what",
+    "this"
+   ],
+   "answer": "what are you doing this week",
+   "show": "What are you doing this week?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn đang chờ ai?",
+   "words": [
+    "for",
+    "waiting",
+    "you",
+    "are",
+    "who"
+   ],
+   "answer": "who are you waiting for",
+   "show": "Who are you waiting for?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e046-p04",
+   "say": "Who are you waiting for?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Who are you waiting for?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e046-d01",
+     "who": "A",
+     "en": "You're cooking! You usually eat out.",
+     "vi": "Anh đang nấu ăn à! Bình thường anh ăn ngoài mà."
+    },
+    {
+     "id": "e046-d02",
+     "who": "B",
+     "en": "Yes, but today I'm cooking for a guest.",
+     "vi": "Ừ, nhưng hôm nay tôi nấu đãi khách."
+    },
+    {
+     "id": "e046-d03",
+     "who": "A",
+     "en": "Who is it?",
+     "vi": "Ai vậy?"
+    },
+    {
+     "id": "e046-d04",
+     "who": "B",
+     "en": "My old teacher. She's staying with us this week.",
+     "vi": "Cô giáo cũ của tôi. Tuần này cô ở nhà tôi."
+    },
+    {
+     "id": "e046-d05",
+     "who": "A",
+     "en": "Does she like fish?",
+     "vi": "Cô có thích cá không?"
+    },
+    {
+     "id": "e046-d06",
+     "who": "B",
+     "en": "She loves it. I'm making fish soup.",
+     "vi": "Cô thích lắm. Tôi đang nấu canh cá."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Hôm nay người đàn ông nấu cho ai?",
+     "options": [
+      "mẹ",
+      "cô giáo cũ",
+      "bạn thân"
+     ],
+     "answer": "cô giáo cũ"
+    },
+    {
+     "q": "Ông ấy đang nấu gì?",
+     "options": [
+      "cơm gà",
+      "canh cá",
+      "phở"
+     ],
+     "answer": "canh cá"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r046",
+   "text": "I usually start work at eight and have lunch at my desk. But today is different. I'm working at home because my son is sick. He is sleeping now, and I'm writing emails next to his bed.",
+   "vi": "Tôi thường làm việc từ 8 giờ và ăn trưa tại bàn. Nhưng hôm nay khác. Tôi làm ở nhà vì con trai ốm. Cháu đang ngủ, còn tôi viết email cạnh giường con.",
+   "questions": [
+    {
+     "q": "Vì sao hôm nay làm ở nhà?",
+     "options": [
+      "trời mưa to",
+      "được nghỉ lễ",
+      "con trai ốm"
+     ],
+     "answer": "con trai ốm"
+    },
+    {
+     "q": "Người viết đang làm gì?",
+     "options": [
+      "ăn trưa",
+      "viết email",
+      "ngủ"
+     ],
+     "answer": "viết email"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Hôm nay tôi không đi làm.",
+    "answers": [
+     "I am not working today.",
+     "I am not going to work today."
+    ]
+   },
+   {
+    "vi": "Bạn đang chờ ai?",
+    "answers": [
+     "Who are you waiting for?"
+    ]
+   },
+   {
+    "audio_id": "e046-d03",
+    "answers": [
+     "Who is it?"
+    ]
+   },
+   {
+    "audio_id": "e046-d01",
+    "answers": [
+     "You're cooking! You usually eat out."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I usually walk, but today I'm taking a taxi."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể hôm nay khác mọi ngày thế nào",
+  "role": "một người bạn ghé nhà bất ngờ"
+ },
+ "pron": {
+  "title": "Âm /p/ và /b/ đầu từ",
+  "explain": "Tiếng Việt ít có /p/ đứng đầu nên hay đọc pen thành ben. /p/: mím môi rồi bật hơi mạnh, để tay trước miệng thấy có gió. /b/: rung cổ, không có gió.",
+  "words": [
+   {
+    "id": "w08-01",
+    "en": "pen",
+    "ipa": "pɛn"
+   },
+   {
+    "id": "w08-02",
+    "en": "Ben",
+    "ipa": "bɛn"
+   },
+   {
+    "id": "w08-03",
+    "en": "pay",
+    "ipa": "peɪ"
+   },
+   {
+    "id": "w08-04",
+    "en": "bay",
+    "ipa": "beɪ"
+   },
+   {
+    "id": "w08-05",
+    "en": "park",
+    "ipa": "pɑːrk"
+   },
+   {
+    "id": "w08-06",
+    "en": "bark",
+    "ipa": "bɑːrk"
+   },
+   {
+    "id": "w08-07",
+    "en": "pack",
+    "ipa": "pæk"
+   },
+   {
+    "id": "w08-08",
+    "en": "back",
+    "ipa": "bæk"
+   }
+  ]
+ }
 }

@@ -1,0 +1,478 @@
+{
+ "day": 233,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Đề xuất giải pháp",
+ "hero": "💡",
+ "goal": "Nêu vấn đề, đưa cách làm và cân được mất.",
+ "vocab": [
+  {
+   "id": "e233-v01",
+   "en": "solution",
+   "vi": "giải pháp",
+   "emoji": "💡",
+   "ipa": "səˈluːʃən"
+  },
+  {
+   "id": "e233-v02",
+   "en": "reduce",
+   "vi": "cắt giảm",
+   "emoji": "📉",
+   "ipa": "rɪˈduːs"
+  },
+  {
+   "id": "e233-v03",
+   "en": "reward",
+   "vi": "phần thưởng",
+   "emoji": "🎁",
+   "ipa": "rɪˈwɔːrd"
+  },
+  {
+   "id": "e233-v04",
+   "en": "ban",
+   "vi": "lệnh cấm",
+   "emoji": "🚫",
+   "ipa": "bæn"
+  },
+  {
+   "id": "e233-v05",
+   "en": "charge for",
+   "vi": "tính tiền",
+   "emoji": "🪙",
+   "ipa": "tʃɑːrdʒ fɔːr"
+  },
+  {
+   "id": "e233-v06",
+   "en": "target",
+   "vi": "chỉ tiêu",
+   "emoji": "🎯",
+   "ipa": "ˈtɑːrɡɪt"
+  },
+  {
+   "id": "e233-v07",
+   "en": "practical",
+   "vi": "khả thi",
+   "emoji": "🔧",
+   "ipa": "ˈpræktɪkəl"
+  },
+  {
+   "id": "e233-v08",
+   "en": "drawback",
+   "vi": "mặt trở ngại",
+   "emoji": "👎",
+   "ipa": "ˈdrɔːbæk"
+  },
+  {
+   "id": "e233-v09",
+   "en": "trial period",
+   "vi": "giai đoạn làm thử",
+   "emoji": "🧪",
+   "ipa": "traɪəl ˈpɪriəd"
+  },
+  {
+   "id": "e233-v10",
+   "en": "in the long run",
+   "vi": "xét về lâu dài",
+   "emoji": "⏳",
+   "ipa": "ɪn ðə lɔːŋ rʌn"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e233-p01",
+   "en": "One solution would be to charge for bags.",
+   "vi": "Một giải pháp là thu tiền túi.",
+   "reply_en": "Customers would complain."
+  },
+  {
+   "id": "e233-p02",
+   "en": "That would reduce waste in the long run.",
+   "vi": "Về lâu dài sẽ giảm rác.",
+   "reply_en": "And in the short run?"
+  },
+  {
+   "id": "e233-p03",
+   "en": "We could try it for a trial period.",
+   "vi": "Ta có thể làm thử một thời gian.",
+   "reply_en": "How long?"
+  },
+  {
+   "id": "e233-p04",
+   "en": "The main drawback is the cost.",
+   "vi": "Trở ngại chính là chi phí.",
+   "reply_en": "Let's look at the numbers."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Khung trình bày giải pháp",
+  "explain_vi": "The problem is... One solution would be to... This would... The drawback is... On balance, I suggest...",
+  "examples": [
+   "Another option would be to ban them.",
+   "On balance, it's worth trying."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e233-v06",
+   "say": "target",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chỉ tiêu",
+    "xét về lâu dài",
+    "tính tiền"
+   ],
+   "answer": "chỉ tiêu",
+   "show": "target: chỉ tiêu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e233-v05",
+   "say": "charge for",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cắt giảm",
+    "tính tiền",
+    "giai đoạn làm thử"
+   ],
+   "answer": "tính tiền",
+   "show": "charge for: tính tiền"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e233-v09",
+   "say": "trial period",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "practical",
+    "target",
+    "trial period"
+   ],
+   "answer": "trial period",
+   "show": "trial period: giai đoạn làm thử"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e233-v02",
+   "say": "reduce",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "trial period",
+    "reduce",
+    "drawback"
+   ],
+   "answer": "reduce",
+   "show": "reduce: cắt giảm"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "charge for",
+     "tính tiền"
+    ],
+    [
+     "target",
+     "chỉ tiêu"
+    ],
+    [
+     "reduce",
+     "cắt giảm"
+    ],
+    [
+     "drawback",
+     "mặt trở ngại"
+    ],
+    [
+     "practical",
+     "khả thi"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "xét về lâu dài",
+   "options": [
+    "solution",
+    "in the long run",
+    "practical"
+   ],
+   "answer": "in the long run"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phần thưởng",
+   "options": [
+    "ban",
+    "trial period",
+    "reward"
+   ],
+   "answer": "reward"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This would help to ___ the amount of trash.",
+   "options": [
+    "reduction",
+    "reducing",
+    "reduce"
+   ],
+   "answer": "reduce",
+   "show": "This would help to reduce the amount of trash."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "One solution would be ___ trash cans at each end.",
+   "options": [
+    "to put",
+    "put",
+    "puts"
+   ],
+   "answer": "to put",
+   "show": "One solution would be to put trash cans at each end."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "In the long ___, it saves money.",
+   "options": [
+    "run",
+    "way",
+    "walk"
+   ],
+   "answer": "run",
+   "show": "In the long run, it saves money."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We could charge people ___ plastic bags.",
+   "options": [
+    "at",
+    "to",
+    "for"
+   ],
+   "answer": "for",
+   "show": "We could charge people for plastic bags."
+  },
+  {
+   "type": "arrange",
+   "vi": "Trở ngại chính là chi phí.",
+   "words": [
+    "drawback",
+    "main",
+    "is",
+    "the",
+    "cost",
+    "the"
+   ],
+   "answer": "the main drawback is the cost",
+   "show": "The main drawback is the cost."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ta có thể làm thử một thời gian.",
+   "words": [
+    "we",
+    "period",
+    "it",
+    "a",
+    "could",
+    "try",
+    "trial",
+    "for"
+   ],
+   "answer": "we could try it for a trial period",
+   "show": "We could try it for a trial period."
+  },
+  {
+   "type": "type",
+   "audio_id": "e233-p04",
+   "say": "The main drawback is the cost.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The main drawback is the cost."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e233-d01",
+     "who": "A",
+     "en": "You say you have an idea about the trash.",
+     "vi": ""
+    },
+    {
+     "id": "e233-d02",
+     "who": "B",
+     "en": "Yes. At the moment every stall gives away free bags.",
+     "vi": ""
+    },
+    {
+     "id": "e233-d03",
+     "who": "A",
+     "en": "And if we banned them, there would be a riot.",
+     "vi": ""
+    },
+    {
+     "id": "e233-d04",
+     "who": "B",
+     "en": "So don't ban them. Charge a small amount.",
+     "vi": ""
+    },
+    {
+     "id": "e233-d05",
+     "who": "A",
+     "en": "People would shop somewhere else.",
+     "vi": ""
+    },
+    {
+     "id": "e233-d06",
+     "who": "B",
+     "en": "Not if the money paid for cleaning the toilets.",
+     "vi": ""
+    },
+    {
+     "id": "e233-d07",
+     "who": "A",
+     "en": "Hmm. That would be popular. What's the drawback?",
+     "vi": ""
+    },
+    {
+     "id": "e233-d08",
+     "who": "B",
+     "en": "Somebody has to collect the money. We could try it for one month.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the idea?",
+     "options": [
+      "Banning all bags",
+      "Closing the toilets",
+      "Charging for bags"
+     ],
+     "answer": "Charging for bags"
+    },
+    {
+     "q": "What would the money pay for?",
+     "options": [
+      "Cleaning the toilets",
+      "Buying more bags",
+      "The manager's salary"
+     ],
+     "answer": "Cleaning the toilets"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r233",
+   "text": "Our school wanted to cut waste, so the children were asked for ideas. One suggested banning homework, to save paper. Another wanted a goat. The winning idea came from a girl of nine: put a clear box by the gate so that everyone can see how much trash there is. In the first week it was full by Wednesday. In the sixth week it was still half empty on Friday. Nobody wanted to be seen adding to it. The principal was so pleased that he offered the girl a reward. She could choose anything under ten dollars. She thought about it for a whole weekend. On Monday she asked for a second box, exactly the same, for the teachers' room. It was full by Tuesday. Nobody has seen it since, but the teachers now bring their own cups.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was the winning idea?",
+     "options": [
+      "A clear box that shows the trash",
+      "Banning homework",
+      "Keeping a goat"
+     ],
+     "answer": "A clear box that shows the trash"
+    },
+    {
+     "q": "Why did it work?",
+     "options": [
+      "People didn't want to be seen adding to it",
+      "The school paid money",
+      "The box was very small"
+     ],
+     "answer": "People didn't want to be seen adding to it"
+    },
+    {
+     "q": "What reward did the girl ask for?",
+     "options": [
+      "A day without homework",
+      "A goat",
+      "A box for the teachers' room"
+     ],
+     "answer": "A box for the teachers' room"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Một giải pháp là dùng túi vải.",
+    "answers": [
+     "One solution would be to use cloth bags.",
+     "One solution is to use cloth bags."
+    ]
+   },
+   {
+    "vi": "Trở ngại chính là chi phí.",
+    "answers": [
+     "The main drawback is the cost.",
+     "The main disadvantage is the cost."
+    ]
+   },
+   {
+    "audio_id": "e233-d05",
+    "answers": [
+     "People would shop somewhere else."
+    ]
+   },
+   {
+    "audio_id": "e233-d07",
+    "answers": [
+     "Hmm. That would be popular. What's the drawback?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Đề xuất một cách giảm rác ở khu bạn: vấn đề, giải pháp, lợi ích.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trình bày ý tưởng giảm rác trước ban quản lý chợ",
+  "role": "trưởng ban quản lý chợ khó tính"
+ },
+ "pron": {
+  "title": "Trọng âm từ ghép",
+  "explain": "Danh từ ghép thường nhấn vào từ đầu: BUS stop, TOOTHbrush, PARKing lot. Còn tính từ đi với danh từ thì nhấn từ sau.",
+  "words": [
+   {
+    "id": "w39-01",
+    "en": "bus stop",
+    "ipa": "bʌs stɑːp"
+   },
+   {
+    "id": "w39-02",
+    "en": "toothbrush",
+    "ipa": "ˈtuːθbrʌʃ"
+   },
+   {
+    "id": "w39-03",
+    "en": "greenhouse",
+    "ipa": "ˈɡriːnhaʊs"
+   },
+   {
+    "id": "w39-04",
+    "en": "trash can",
+    "ipa": "træʃ kæn"
+   },
+   {
+    "id": "w39-05",
+    "en": "parking lot",
+    "ipa": "ˈpɑːrkɪŋ lɑːt"
+   },
+   {
+    "id": "w39-06",
+    "en": "traffic light",
+    "ipa": "ˈtræfɪk laɪt"
+   }
+  ]
+ }
+}

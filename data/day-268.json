@@ -1,0 +1,488 @@
+{
+ "day": 268,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Sự cố khi ở nước ngoài",
+ "hero": "🛂",
+ "goal": "Trình báo mất đồ và nhờ giúp đỡ nơi đất khách.",
+ "vocab": [
+  {
+   "id": "e268-v01",
+   "en": "embassy",
+   "vi": "đại sứ quán",
+   "emoji": "🏛️",
+   "ipa": "ˈɛmbəsi"
+  },
+  {
+   "id": "e268-v02",
+   "en": "police report",
+   "vi": "biên bản trình báo",
+   "emoji": "📝",
+   "ipa": "pəˈliːs rɪˈpɔːrt"
+  },
+  {
+   "id": "e268-v03",
+   "en": "con artist",
+   "vi": "kẻ lừa đảo",
+   "emoji": "🎭",
+   "ipa": "kɑːn ˈɑːrtɪst"
+  },
+  {
+   "id": "e268-v04",
+   "en": "replacement",
+   "vi": "giấy tờ cấp lại",
+   "emoji": "🔄",
+   "ipa": "rɪˈpleɪsmənt"
+  },
+  {
+   "id": "e268-v05",
+   "en": "temporary",
+   "vi": "tạm thời",
+   "emoji": "⏱️",
+   "ipa": "ˈtɛmpəˌrɛri"
+  },
+  {
+   "id": "e268-v06",
+   "en": "consulate",
+   "vi": "tòa lãnh sự",
+   "emoji": "🏢",
+   "ipa": "ˈkɑːnsjʊlət"
+  },
+  {
+   "id": "e268-v07",
+   "en": "interpreter",
+   "vi": "người phiên dịch",
+   "emoji": "🗣️",
+   "ipa": "ɪnˈtɜːrprɪtər"
+  },
+  {
+   "id": "e268-v08",
+   "en": "travel document",
+   "vi": "giấy tờ đi đường",
+   "emoji": "🛂",
+   "ipa": "ˈtrævəl ˈdɑːkjuːmənt"
+  },
+  {
+   "id": "e268-v09",
+   "en": "get stranded",
+   "vi": "bị mắc kẹt lại",
+   "emoji": "🏝️",
+   "ipa": "ɡɛt ˈstrændɪd"
+  },
+  {
+   "id": "e268-v10",
+   "en": "cancel a card",
+   "vi": "khóa thẻ",
+   "emoji": "💳",
+   "ipa": "ˈkænsəl ə kɑːrd"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e268-p01",
+   "en": "I'd like to report a theft.",
+   "vi": "Tôi muốn trình báo mất cắp.",
+   "reply_en": "What was taken?"
+  },
+  {
+   "id": "e268-p02",
+   "en": "My passport was stolen on the tram.",
+   "vi": "Hộ chiếu tôi bị lấy mất trên tàu điện.",
+   "reply_en": "Did you see anyone?"
+  },
+  {
+   "id": "e268-p03",
+   "en": "Could I have a copy of the report?",
+   "vi": "Cho tôi xin một bản biên bản được không?",
+   "reply_en": "Of course."
+  },
+  {
+   "id": "e268-p04",
+   "en": "Is there anyone who speaks Vietnamese?",
+   "vi": "Ở đây có ai nói được tiếng Việt không?",
+   "reply_en": "Let me check."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Kể sự cố cho rõ",
+  "explain_vi": "Nêu đủ: chuyện gì, khi nào, ở đâu, mất gì. I was + V-ing when... My... was stolen. Rồi nói điều mình cần: I need..., Could you...?",
+  "examples": [
+   "I was getting off when it happened.",
+   "My card was taken."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e268-v02",
+   "say": "police report",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tạm thời",
+    "biên bản trình báo",
+    "tòa lãnh sự"
+   ],
+   "answer": "biên bản trình báo",
+   "show": "police report: biên bản trình báo"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e268-v10",
+   "say": "cancel a card",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tạm thời",
+    "khóa thẻ",
+    "tòa lãnh sự"
+   ],
+   "answer": "khóa thẻ",
+   "show": "cancel a card: khóa thẻ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e268-v03",
+   "say": "con artist",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "cancel a card",
+    "temporary",
+    "con artist"
+   ],
+   "answer": "con artist",
+   "show": "con artist: kẻ lừa đảo"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e268-v05",
+   "say": "temporary",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "con artist",
+    "embassy",
+    "temporary"
+   ],
+   "answer": "temporary",
+   "show": "temporary: tạm thời"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "travel document",
+     "giấy tờ đi đường"
+    ],
+    [
+     "police report",
+     "biên bản trình báo"
+    ],
+    [
+     "interpreter",
+     "người phiên dịch"
+    ],
+    [
+     "con artist",
+     "kẻ lừa đảo"
+    ],
+    [
+     "replacement",
+     "giấy tờ cấp lại"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tòa lãnh sự",
+   "options": [
+    "embassy",
+    "consulate",
+    "temporary"
+   ],
+   "answer": "consulate"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "người phiên dịch",
+   "options": [
+    "temporary",
+    "interpreter",
+    "travel document"
+   ],
+   "answer": "interpreter"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could you tell me how ___ to the embassy?",
+   "options": [
+    "get",
+    "getting",
+    "to get"
+   ],
+   "answer": "to get",
+   "show": "Could you tell me how to get to the embassy?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My wallet ___ stolen about an hour ago.",
+   "options": [
+    "has been",
+    "was",
+    "is"
+   ],
+   "answer": "was",
+   "show": "My wallet was stolen about an hour ago."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I was ___ on the tram when it happened.",
+   "options": [
+    "standing",
+    "stands",
+    "stand"
+   ],
+   "answer": "standing",
+   "show": "I was standing on the tram when it happened."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I need to ___ my bank card immediately.",
+   "options": [
+    "cancer",
+    "canceled",
+    "cancel"
+   ],
+   "answer": "cancel",
+   "show": "I need to cancel my bank card immediately."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi muốn trình báo mất cắp.",
+   "words": [
+    "to",
+    "I'd",
+    "theft",
+    "report",
+    "like",
+    "a"
+   ],
+   "answer": "I'd like to report a theft",
+   "show": "I'd like to report a theft."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cho tôi xin một bản biên bản được không?",
+   "words": [
+    "I",
+    "Could",
+    "copy",
+    "have",
+    "the",
+    "report",
+    "a",
+    "of"
+   ],
+   "answer": "Could I have a copy of the report",
+   "show": "Could I have a copy of the report?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e268-p02",
+   "say": "My passport was stolen on the tram.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "My passport was stolen on the tram."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e268-d01",
+     "who": "A",
+     "en": "Good afternoon. How can I help you?",
+     "vi": ""
+    },
+    {
+     "id": "e268-d02",
+     "who": "B",
+     "en": "Someone has taken my bag. My passport was in it.",
+     "vi": ""
+    },
+    {
+     "id": "e268-d03",
+     "who": "A",
+     "en": "Where did this happen?",
+     "vi": ""
+    },
+    {
+     "id": "e268-d04",
+     "who": "B",
+     "en": "On the number five tram, about half an hour ago.",
+     "vi": ""
+    },
+    {
+     "id": "e268-d05",
+     "who": "A",
+     "en": "Did you see who took it?",
+     "vi": ""
+    },
+    {
+     "id": "e268-d06",
+     "who": "B",
+     "en": "No. A man pushed past me, and then I noticed it was gone.",
+     "vi": ""
+    },
+    {
+     "id": "e268-d07",
+     "who": "A",
+     "en": "You'll need this report for your embassy. Have you canceled your cards?",
+     "vi": ""
+    },
+    {
+     "id": "e268-d08",
+     "who": "B",
+     "en": "Not yet. Could I use your phone? Mine was in the bag too.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Where was the bag taken?",
+     "options": [
+      "At the airport",
+      "On a tram",
+      "In a hotel"
+     ],
+     "answer": "On a tram"
+    },
+    {
+     "q": "Why does the visitor need to borrow a phone?",
+     "options": [
+      "The battery is dead",
+      "They have no money for calls",
+      "Their own phone was in the bag"
+     ],
+     "answer": "Their own phone was in the bag"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r268",
+   "text": "At the airport in Seoul, I discovered that my suitcase had gone to Sydney. I had practiced many English dialogues, but none of them began with this. The woman at the desk asked me to describe the case. I said it was black. She showed me a picture of forty black suitcases. Then I remembered the red ribbon that my mother had tied to the handle while I told her not to be silly. The case arrived two days later, ribbon first. I have flown many times since then. The ribbon has almost lost its color, but I have never thought about replacing it. At every airport I stand and wait with the others, and I always look for my mother first.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Where had the suitcase gone?",
+     "options": [
+      "To Sydney",
+      "To Seoul",
+      "Back home"
+     ],
+     "answer": "To Sydney"
+    },
+    {
+     "q": "What helped to identify it?",
+     "options": [
+      "A red ribbon",
+      "Its color",
+      "A name card"
+     ],
+     "answer": "A red ribbon"
+    },
+    {
+     "q": "What does the writer still keep on the case?",
+     "options": [
+      "A new lock",
+      "The mother's ribbon",
+      "A name card"
+     ],
+     "answer": "The mother's ribbon"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi muốn trình báo mất cắp.",
+    "answers": [
+     "I would like to report a theft.",
+     "I want to report a theft."
+    ]
+   },
+   {
+    "vi": "Hộ chiếu của tôi bị lấy cắp.",
+    "answers": [
+     "My passport was stolen.",
+     "My passport has been stolen."
+    ]
+   },
+   {
+    "audio_id": "e268-d03",
+    "answers": [
+     "Where did this happen?"
+    ]
+   },
+   {
+    "audio_id": "e268-d01",
+    "answers": [
+     "Good afternoon. How can I help you?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết tường trình mất hộ chiếu: khi nào, ở đâu, đã làm gì, cần gì.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trình báo mất hộ chiếu ở đồn cảnh sát",
+  "role": "cảnh sát trực ban ở nước ngoài"
+ },
+ "pron": {
+  "title": "Âm cuối làm nguyên âm dài hay ngắn",
+  "explain": "Trước âm cuối rung như /b/, /d/, /g/, /v/, /z/, nguyên âm đọc dài hơn: bag dài, back ngắn. Người nghe phân biệt hai từ nhờ độ dài đó, và âm cuối vẫn phải đọc.",
+  "words": [
+   {
+    "id": "w45-01",
+    "en": "bag",
+    "ipa": "bæɡ"
+   },
+   {
+    "id": "w45-02",
+    "en": "back",
+    "ipa": "bæk"
+   },
+   {
+    "id": "w45-03",
+    "en": "bad",
+    "ipa": "bæd"
+   },
+   {
+    "id": "w45-04",
+    "en": "bat",
+    "ipa": "bæt"
+   },
+   {
+    "id": "w45-05",
+    "en": "eyes",
+    "ipa": "aɪz"
+   },
+   {
+    "id": "w45-06",
+    "en": "ice",
+    "ipa": "aɪs"
+   },
+   {
+    "id": "w45-07",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w45-08",
+    "en": "safe",
+    "ipa": "seɪf"
+   }
+  ]
+ }
+}

@@ -1,0 +1,470 @@
+{
+ "day": 274,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Chuyển đề tài cho êm",
+ "hero": "🔀",
+ "goal": "Nối sang chuyện khác hoặc quay lại chuyện cũ.",
+ "vocab": [
+  {
+   "id": "e274-v01",
+   "en": "speaking of",
+   "vi": "nhân nói đến",
+   "emoji": "💬",
+   "ipa": "ˈspiːkɪŋ ʌv"
+  },
+  {
+   "id": "e274-v02",
+   "en": "that reminds me",
+   "vi": "nhắc mới nhớ",
+   "emoji": "💡",
+   "ipa": "ðæt rɪˈmaɪndz miː"
+  },
+  {
+   "id": "e274-v03",
+   "en": "incidentally",
+   "vi": "nói thêm ngoài lề",
+   "emoji": "📎",
+   "ipa": "ˌɪnsɪˈdɛntəli"
+  },
+  {
+   "id": "e274-v04",
+   "en": "on a different note",
+   "vi": "sang một chuyện khác",
+   "emoji": "🎵",
+   "ipa": "ɔːn ə ˈdɪfrənt noʊt"
+  },
+  {
+   "id": "e274-v05",
+   "en": "back to the point",
+   "vi": "trở lại ý chính",
+   "emoji": "🎯",
+   "ipa": "bæk tuː ðə pɔɪnt"
+  },
+  {
+   "id": "e274-v06",
+   "en": "off topic",
+   "vi": "lạc đề",
+   "emoji": "🧭",
+   "ipa": "ɔːf ˈtɑːpɪk"
+  },
+  {
+   "id": "e274-v07",
+   "en": "awkward",
+   "vi": "khó xử, ngượng ngập",
+   "emoji": "😬",
+   "ipa": "ˈɔːkwərd"
+  },
+  {
+   "id": "e274-v08",
+   "en": "touchy subject",
+   "vi": "chuyện dễ đụng chạm",
+   "emoji": "🌵",
+   "ipa": "ˈtʌtʃi ˈsʌbdʒɛkt"
+  },
+  {
+   "id": "e274-v09",
+   "en": "change the subject",
+   "vi": "đổi chủ đề",
+   "emoji": "🔀",
+   "ipa": "tʃeɪndʒ ðə ˈsʌbdʒɛkt"
+  },
+  {
+   "id": "e274-v10",
+   "en": "ramble",
+   "vi": "nói lan man",
+   "emoji": "🌀",
+   "ipa": "ˈræmbəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e274-p01",
+   "en": "Speaking of food, have you eaten?",
+   "vi": "Nhân nói chuyện ăn, bạn ăn chưa?",
+   "reply_en": "Not yet."
+  },
+  {
+   "id": "e274-p02",
+   "en": "That reminds me, I owe you some money.",
+   "vi": "Nhắc mới nhớ, tôi còn nợ bạn tiền.",
+   "reply_en": "I hadn't forgotten."
+  },
+  {
+   "id": "e274-p03",
+   "en": "Let's talk about something else.",
+   "vi": "Mình nói sang chuyện khác đi.",
+   "reply_en": "Good idea."
+  },
+  {
+   "id": "e274-p04",
+   "en": "Anyway, getting back to the trip.",
+   "vi": "Mà thôi, trở lại chuyến đi.",
+   "reply_en": "Yes, where were we?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Chuyển đề tài",
+  "explain_vi": "Speaking of... nối từ ý vừa nói. That reminds me... chuyện chợt nhớ. Incidentally, by the way: chuyện bên lề. Anyway: quay lại hoặc khép lại.",
+  "examples": [
+   "Speaking of rain, did you shut the window?",
+   "Anyway, as I said."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e274-v02",
+   "say": "that reminds me",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhắc mới nhớ",
+    "trở lại ý chính",
+    "khó xử, ngượng ngập"
+   ],
+   "answer": "nhắc mới nhớ",
+   "show": "that reminds me: nhắc mới nhớ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e274-v06",
+   "say": "off topic",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nói thêm ngoài lề",
+    "lạc đề",
+    "chuyện dễ đụng chạm"
+   ],
+   "answer": "lạc đề",
+   "show": "off topic: lạc đề"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e274-v08",
+   "say": "touchy subject",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "back to the point",
+    "touchy subject",
+    "off topic"
+   ],
+   "answer": "touchy subject",
+   "show": "touchy subject: chuyện dễ đụng chạm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e274-v09",
+   "say": "change the subject",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "change the subject",
+    "back to the point",
+    "that reminds me"
+   ],
+   "answer": "change the subject",
+   "show": "change the subject: đổi chủ đề"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "touchy subject",
+     "chuyện dễ đụng chạm"
+    ],
+    [
+     "speaking of",
+     "nhân nói đến"
+    ],
+    [
+     "back to the point",
+     "trở lại ý chính"
+    ],
+    [
+     "ramble",
+     "nói lan man"
+    ],
+    [
+     "awkward",
+     "khó xử, ngượng ngập"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nói lan man",
+   "options": [
+    "ramble",
+    "touchy subject",
+    "that reminds me"
+   ],
+   "answer": "ramble"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trở lại ý chính",
+   "options": [
+    "back to the point",
+    "change the subject",
+    "off topic"
+   ],
+   "answer": "back to the point"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That ___ me, I need to call the bank.",
+   "options": [
+    "reminds",
+    "remembers",
+    "recalls"
+   ],
+   "answer": "reminds",
+   "show": "That reminds me, I need to call the bank."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ of vacations, are you going away?",
+   "options": [
+    "Telling",
+    "Speaking",
+    "Saying"
+   ],
+   "answer": "Speaking",
+   "show": "Speaking of vacations, are you going away?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Sorry, I'm getting ___ topic.",
+   "options": [
+    "off",
+    "away",
+    "out"
+   ],
+   "answer": "off",
+   "show": "Sorry, I'm getting off topic."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let's change the ___.",
+   "options": [
+    "subject",
+    "sentence",
+    "object"
+   ],
+   "answer": "subject",
+   "show": "Let's change the subject."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nhắc mới nhớ, tôi còn nợ bạn tiền.",
+   "words": [
+    "money",
+    "reminds",
+    "That",
+    "you",
+    "some",
+    "me",
+    "owe",
+    "I"
+   ],
+   "answer": "That reminds me I owe you some money",
+   "show": "That reminds me, I owe you some money."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mình nói sang chuyện khác đi.",
+   "words": [
+    "something",
+    "about",
+    "else",
+    "let's",
+    "talk"
+   ],
+   "answer": "let's talk about something else",
+   "show": "Let's talk about something else."
+  },
+  {
+   "type": "type",
+   "audio_id": "e274-p03",
+   "say": "Let's talk about something else.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Let's talk about something else."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e274-d01",
+     "who": "A",
+     "en": "So when are you two getting married?",
+     "vi": ""
+    },
+    {
+     "id": "e274-d02",
+     "who": "B",
+     "en": "Ha. Speaking of weddings, did you hear about Linh's?",
+     "vi": ""
+    },
+    {
+     "id": "e274-d03",
+     "who": "A",
+     "en": "You're changing the subject.",
+     "vi": ""
+    },
+    {
+     "id": "e274-d04",
+     "who": "B",
+     "en": "I'm not. Her cake fell over. The whole thing.",
+     "vi": ""
+    },
+    {
+     "id": "e274-d05",
+     "who": "A",
+     "en": "No! Anyway, back to you.",
+     "vi": ""
+    },
+    {
+     "id": "e274-d06",
+     "who": "B",
+     "en": "That reminds me, I promised to take Linh some fruit.",
+     "vi": ""
+    },
+    {
+     "id": "e274-d07",
+     "who": "A",
+     "en": "Right now?",
+     "vi": ""
+    },
+    {
+     "id": "e274-d08",
+     "who": "B",
+     "en": "It's urgent fruit.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What question is being avoided?",
+     "options": [
+      "Where Linh lives",
+      "Whether they have eaten",
+      "When they will get married"
+     ],
+     "answer": "When they will get married"
+    },
+    {
+     "q": "What happened at Linh's wedding?",
+     "options": [
+      "The groom was late",
+      "It rained all day",
+      "The cake fell over"
+     ],
+     "answer": "The cake fell over"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r274",
+   "text": "Every Tet I face the same questions: how much I earn, when I will marry and why I have put on weight. For years I answered honestly and suffered. Now I have a method. I answer in three words and then throw the ball somewhere else. \"Salary? Not enough! Speaking of money, how is your shrimp farm?\" My uncle can talk about shrimp for forty minutes. \"Marriage? One day! That reminds me, who made these rice cakes?\" My aunt made them, and she will tell you how. It never fails, because people are far more interested in their own lives than in mine. Last year, however, my little cousin asked the marriage question. I began to talk about shrimp. She looked at me and said, \"You are changing the subject.\" She is six.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What is the writer's method?",
+     "options": [
+      "Refusing to visit anyone",
+      "Telling the whole truth",
+      "A short answer, then a new topic"
+     ],
+     "answer": "A short answer, then a new topic"
+    },
+    {
+     "q": "Who noticed the trick?",
+     "options": [
+      "An aunt",
+      "A six-year-old cousin",
+      "An uncle"
+     ],
+     "answer": "A six-year-old cousin"
+    },
+    {
+     "q": "What does the uncle like to talk about?",
+     "options": [
+      "Rice cakes",
+      "The writer's marriage",
+      "His shrimp farm"
+     ],
+     "answer": "His shrimp farm"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Nhân nói về công việc, dạo này bạn thế nào?",
+    "answers": [
+     "Speaking of work, how have you been lately?",
+     "Speaking of work, how are things lately?",
+     "Speaking of work, how are you doing these days?"
+    ]
+   },
+   {
+    "vi": "Nhắc mới nhớ, tôi phải gọi cho mẹ.",
+    "answers": [
+     "That reminds me, I have to call my mother.",
+     "That reminds me, I need to call my mother.",
+     "That reminds me, I must call my mom.",
+     "That reminds me, I have to call my mom."
+    ]
+   },
+   {
+    "audio_id": "e274-d05",
+    "answers": [
+     "No! Anyway, back to you."
+    ]
+   },
+   {
+    "audio_id": "e274-d04",
+    "answers": [
+     "I'm not. Her cake fell over. The whole thing."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Ở cỗ Tết người ta hay hỏi bạn những gì? Bạn chuyển đề tài ra sao?",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Né câu hỏi khó đáp ở bữa cỗ Tết",
+  "role": "một người bác hay tò mò chuyện riêng"
+ },
+ "pron": {
+  "title": "Nói theo cụm ý",
+  "explain": "Chia câu dài thành từng cụm ngắn và ngắt rất nhẹ giữa các cụm. Người nghe dễ theo hơn, còn bạn kịp thở và kịp nghĩ.",
+  "words": [
+   {
+    "id": "w46-01",
+    "en": "to be honest, I'm not sure",
+    "ipa": "tuː biː ˈɑːnɪst aɪm nɑːt ʃʊr"
+   },
+   {
+    "id": "w46-02",
+    "en": "if you ask me, it's fine",
+    "ipa": "ɪf juː æsk miː ɪts faɪn"
+   },
+   {
+    "id": "w46-03",
+    "en": "after lunch, we went home",
+    "ipa": "ˈæftər lʌntʃ wiː wɛnt hoʊm"
+   },
+   {
+    "id": "w46-04",
+    "en": "the man in the hat is my uncle",
+    "ipa": "ðə mæn ɪn ðə hæt ɪz maɪ ˈʌŋkəl"
+   }
+  ]
+ }
+}

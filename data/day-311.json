@@ -1,0 +1,492 @@
+{
+ "day": 311,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Từ chối cho khéo",
+ "hero": "🙅",
+ "goal": "Nói không mà vẫn giữ được tình cảm.",
+ "vocab": [
+  {
+   "id": "e311-v01",
+   "en": "turn down",
+   "vi": "khước từ lời mời",
+   "emoji": "👎",
+   "ipa": "tɜːrn daʊn"
+  },
+  {
+   "id": "e311-v02",
+   "en": "regretfully",
+   "vi": "lấy làm tiếc",
+   "emoji": "😔",
+   "ipa": "rɪˈɡrɛtfəli"
+  },
+  {
+   "id": "e311-v03",
+   "en": "commitment",
+   "vi": "việc đã hứa nhận",
+   "emoji": "📌",
+   "ipa": "kəˈmɪtmənt"
+  },
+  {
+   "id": "e311-v04",
+   "en": "stretched thin",
+   "vi": "bị quá tải",
+   "emoji": "🪢",
+   "ipa": "strɛtʃt θɪn"
+  },
+  {
+   "id": "e311-v05",
+   "en": "I'll pass",
+   "vi": "tôi xin kiếu",
+   "emoji": "🙅",
+   "ipa": "aɪl pæs"
+  },
+  {
+   "id": "e311-v06",
+   "en": "boundary",
+   "vi": "giới hạn của riêng mình",
+   "emoji": "🚧",
+   "ipa": "ˈbaʊndəri"
+  },
+  {
+   "id": "e311-v07",
+   "en": "flattered",
+   "vi": "lấy làm vinh dự",
+   "emoji": "🌷",
+   "ipa": "ˈflætərd"
+  },
+  {
+   "id": "e311-v08",
+   "en": "take a rain check",
+   "vi": "xin hẹn dịp khác",
+   "emoji": "🌦️",
+   "ipa": "teɪk ə reɪn tʃɛk"
+  },
+  {
+   "id": "e311-v09",
+   "en": "tactful",
+   "vi": "khéo ăn nói",
+   "emoji": "🕊️",
+   "ipa": "ˈtæktfəl"
+  },
+  {
+   "id": "e311-v10",
+   "en": "excuse",
+   "vi": "cớ thoái thác",
+   "emoji": "🎭",
+   "ipa": "ɪkˈskjuːs"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e311-p01",
+   "en": "I'd love to, but I'm afraid I can't.",
+   "vi": "Tôi muốn lắm nhưng e là không được.",
+   "reply_en": "Not even for an hour?"
+  },
+  {
+   "id": "e311-p02",
+   "en": "Thank you for thinking of me.",
+   "vi": "Cảm ơn bạn đã nghĩ tới tôi.",
+   "reply_en": "You were the first."
+  },
+  {
+   "id": "e311-p03",
+   "en": "I'm stretched a little thin right now.",
+   "vi": "Dạo này tôi hơi quá tải.",
+   "reply_en": "I understand."
+  },
+  {
+   "id": "e311-p04",
+   "en": "Could I take a rain check?",
+   "vi": "Cho tôi hẹn lại dịp khác nhé?",
+   "reply_en": "Of course."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Từ chối ba phần",
+  "explain_vi": "Cảm ơn, nói không kèm lý do ngắn, rồi gợi cách khác: That's kind, but I can't this week. Perhaps Minh could? Đừng giải thích dài dòng.",
+  "examples": [
+   "I'd better say no.",
+   "Not this time, I'm afraid."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e311-v03",
+   "say": "commitment",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cớ thoái thác",
+    "xin hẹn dịp khác",
+    "việc đã hứa nhận"
+   ],
+   "answer": "việc đã hứa nhận",
+   "show": "commitment: việc đã hứa nhận"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e311-v06",
+   "say": "boundary",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giới hạn của riêng mình",
+    "khước từ lời mời",
+    "khéo ăn nói"
+   ],
+   "answer": "giới hạn của riêng mình",
+   "show": "boundary: giới hạn của riêng mình"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e311-v09",
+   "say": "tactful",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "tactful",
+    "stretched thin",
+    "turn down"
+   ],
+   "answer": "tactful",
+   "show": "tactful: khéo ăn nói"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e311-v01",
+   "say": "turn down",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "turn down",
+    "take a rain check",
+    "tactful"
+   ],
+   "answer": "turn down",
+   "show": "turn down: khước từ lời mời"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "excuse",
+     "cớ thoái thác"
+    ],
+    [
+     "boundary",
+     "giới hạn của riêng mình"
+    ],
+    [
+     "flattered",
+     "lấy làm vinh dự"
+    ],
+    [
+     "stretched thin",
+     "bị quá tải"
+    ],
+    [
+     "tactful",
+     "khéo ăn nói"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bị quá tải",
+   "options": [
+    "stretched thin",
+    "tactful",
+    "take a rain check"
+   ],
+   "answer": "stretched thin"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lấy làm vinh dự",
+   "options": [
+    "commitment",
+    "take a rain check",
+    "flattered"
+   ],
+   "answer": "flattered"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd love to, but I ___ other plans.",
+   "options": [
+    "am",
+    "do",
+    "have"
+   ],
+   "answer": "have",
+   "show": "I'd love to, but I have other plans."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm afraid I'll have to turn ___ your offer.",
+   "options": [
+    "down",
+    "out",
+    "off"
+   ],
+   "answer": "down",
+   "show": "I'm afraid I'll have to turn down your offer."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That's very kind of you, ___ I can't.",
+   "options": [
+    "so",
+    "but",
+    "because"
+   ],
+   "answer": "but",
+   "show": "That's very kind of you, but I can't."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Thank you for ___ me.",
+   "options": [
+    "inviting",
+    "invite",
+    "to invite"
+   ],
+   "answer": "inviting",
+   "show": "Thank you for inviting me."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cho tôi hẹn lại dịp khác nhé?",
+   "words": [
+    "take",
+    "rain",
+    "Could",
+    "a",
+    "check",
+    "I"
+   ],
+   "answer": "Could I take a rain check",
+   "show": "Could I take a rain check?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi muốn lắm nhưng e là không được.",
+   "words": [
+    "afraid",
+    "I'm",
+    "love",
+    "can't",
+    "to",
+    "I",
+    "but",
+    "I'd"
+   ],
+   "answer": "I'd love to but I'm afraid I can't",
+   "show": "I'd love to, but I'm afraid I can't."
+  },
+  {
+   "type": "type",
+   "audio_id": "e311-p02",
+   "say": "Thank you for thinking of me.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Thank you for thinking of me."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e311-d01",
+     "who": "A",
+     "en": "You're so good at cakes. Could you make one for my daughter's wedding?",
+     "vi": ""
+    },
+    {
+     "id": "e311-d02",
+     "who": "B",
+     "en": "That's very flattering. When is it?",
+     "vi": ""
+    },
+    {
+     "id": "e311-d03",
+     "who": "A",
+     "en": "On Saturday.",
+     "vi": ""
+    },
+    {
+     "id": "e311-d04",
+     "who": "B",
+     "en": "This Saturday? For how many people?",
+     "vi": ""
+    },
+    {
+     "id": "e311-d05",
+     "who": "A",
+     "en": "Only three hundred.",
+     "vi": ""
+    },
+    {
+     "id": "e311-d06",
+     "who": "B",
+     "en": "I'd love to help, but I couldn't do it justice in two days.",
+     "vi": ""
+    },
+    {
+     "id": "e311-d07",
+     "who": "A",
+     "en": "Couldn't you just try? For me?",
+     "vi": ""
+    },
+    {
+     "id": "e311-d08",
+     "who": "B",
+     "en": "For you, I'll give you the number of a woman who does this properly.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How many guests will there be?",
+     "options": [
+      "Two",
+      "Three hundred",
+      "Thirty"
+     ],
+     "answer": "Three hundred"
+    },
+    {
+     "q": "What does the baker offer instead?",
+     "options": [
+      "A smaller cake",
+      "The number of a professional",
+      "To come on Sunday"
+     ],
+     "answer": "The number of a professional"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r311",
+   "text": "For most of my life I could not say no. I said \"maybe\", \"let me see\" and \"I'll try\", all of which were heard as \"yes\". In one month I agreed to keep a neighbor's chickens, to translate my cousin's medical papers, to sew costumes for a school and to lend my motorbike to a man whose family name I did not know. I did all of it badly, because I did all of it at once. My daughter finally asked whether I had a \"maybe\" for her bedtime story. That was the end of it. I began with small refusals and practiced them in front of the mirror. \"No, I'm sorry, I can't.\" I expected people to be hurt. Mostly they said \"Oh, all right,\" and went to ask someone else, and I stood there slightly offended that it had been so easy.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How were the writer's vague answers understood?",
+     "options": [
+      "As \"yes\"",
+      "As a joke",
+      "As \"no\""
+     ],
+     "answer": "As \"yes\""
+    },
+    {
+     "q": "How did people react to the refusals?",
+     "options": [
+      "They were deeply hurt",
+      "They calmly asked someone else",
+      "They stopped speaking to the writer"
+     ],
+     "answer": "They calmly asked someone else"
+    },
+    {
+     "q": "What made the writer change at last?",
+     "options": [
+      "A neighbor's chickens",
+      "The daughter's question",
+      "The costumes for the school"
+     ],
+     "answer": "The daughter's question"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi muốn lắm nhưng e là tôi không thể.",
+    "answers": [
+     "I would love to, but I am afraid I cannot.",
+     "I would like to, but I am afraid I cannot.",
+     "I would love to, but unfortunately I cannot.",
+     "I would love to, but I cannot."
+    ]
+   },
+   {
+    "vi": "Cảm ơn bạn đã mời, nhưng tối nay tôi bận.",
+    "answers": [
+     "Thank you for inviting me, but I am busy tonight.",
+     "Thanks for inviting me, but I am busy tonight.",
+     "Thank you for the invitation, but I am busy this evening.",
+     "Thank you for inviting me, but I am busy this evening."
+    ]
+   },
+   {
+    "audio_id": "e311-d02",
+    "answers": [
+     "That's very flattering. When is it?"
+    ]
+   },
+   {
+    "audio_id": "e311-d05",
+    "answers": [
+     "Only three hundred."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Từ chối một việc nhờ quá sức: cảm ơn, lý do, gợi ý khác.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Từ chối một lời nhờ quá sức",
+  "role": "một người quen rất giỏi nài nỉ"
+ },
+ "pron": {
+  "title": "Nguyên âm trượt /eɪ/ và /oʊ/",
+  "explain": "Đừng đọc cụt như ê và ô. /eɪ/ bắt đầu gần ê rồi trượt lên i: late khác let. /oʊ/ bắt đầu gần ô rồi chụm môi về u: coat, home. Trượt hết rồi mới khép âm cuối.",
+  "words": [
+   {
+    "id": "w52-01",
+    "en": "late",
+    "ipa": "leɪt"
+   },
+   {
+    "id": "w52-02",
+    "en": "let",
+    "ipa": "lɛt"
+   },
+   {
+    "id": "w52-03",
+    "en": "wait",
+    "ipa": "weɪt"
+   },
+   {
+    "id": "w52-04",
+    "en": "wet",
+    "ipa": "wɛt"
+   },
+   {
+    "id": "w52-05",
+    "en": "home",
+    "ipa": "hoʊm"
+   },
+   {
+    "id": "w52-06",
+    "en": "coat",
+    "ipa": "koʊt"
+   },
+   {
+    "id": "w52-07",
+    "en": "paper",
+    "ipa": "ˈpeɪpər"
+   },
+   {
+    "id": "w52-08",
+    "en": "open",
+    "ipa": "ˈoʊpən"
+   }
+  ]
+ }
+}

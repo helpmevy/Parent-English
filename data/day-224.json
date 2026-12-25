@@ -1,0 +1,478 @@
+{
+ "day": 224,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Có lẽ: might, may, could",
+ "hero": "🎲",
+ "goal": "Đoán khi chưa chắc và nêu nhiều khả năng.",
+ "vocab": [
+  {
+   "id": "e224-v01",
+   "en": "possibility",
+   "vi": "khả năng có thể",
+   "emoji": "🔮",
+   "ipa": "ˌpɑːsəˈbɪlɪti"
+  },
+  {
+   "id": "e224-v02",
+   "en": "oversleep",
+   "vi": "ngủ quên",
+   "emoji": "😴",
+   "ipa": "ˌoʊvərˈsliːp"
+  },
+  {
+   "id": "e224-v03",
+   "en": "get lost",
+   "vi": "đi lạc",
+   "emoji": "🗺️",
+   "ipa": "ɡɛt lɔːst"
+  },
+  {
+   "id": "e224-v04",
+   "en": "on silent",
+   "vi": "đang để im lặng",
+   "emoji": "🔕",
+   "ipa": "ɔːn ˈsaɪlənt"
+  },
+  {
+   "id": "e224-v05",
+   "en": "mix up the dates",
+   "vi": "lẫn lộn ngày",
+   "emoji": "📅",
+   "ipa": "mɪks ʌp ðə deɪts"
+  },
+  {
+   "id": "e224-v06",
+   "en": "somewhere",
+   "vi": "ở đâu đó",
+   "emoji": "📍",
+   "ipa": "ˈsʌmwɛr"
+  },
+  {
+   "id": "e224-v07",
+   "en": "perhaps",
+   "vi": "có khi",
+   "emoji": "🤔",
+   "ipa": "pərˈhæps"
+  },
+  {
+   "id": "e224-v08",
+   "en": "rule out",
+   "vi": "loại trừ",
+   "emoji": "✂️",
+   "ipa": "ruːl aʊt"
+  },
+  {
+   "id": "e224-v09",
+   "en": "dead battery",
+   "vi": "hết pin",
+   "emoji": "🪫",
+   "ipa": "dɛd ˈbætəri"
+  },
+  {
+   "id": "e224-v10",
+   "en": "ghost",
+   "vi": "con ma",
+   "emoji": "👻",
+   "ipa": "ɡoʊst"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e224-p01",
+   "en": "He might be stuck in traffic.",
+   "vi": "Có lẽ anh ấy đang kẹt xe.",
+   "reply_en": "At this hour?"
+  },
+  {
+   "id": "e224-p02",
+   "en": "She could have the wrong day.",
+   "vi": "Cũng có thể cô ấy nhớ nhầm ngày.",
+   "reply_en": "Did you send the date?"
+  },
+  {
+   "id": "e224-p03",
+   "en": "They may not know the address.",
+   "vi": "Có khi họ không biết địa chỉ.",
+   "reply_en": "I'll text it again."
+  },
+  {
+   "id": "e224-p04",
+   "en": "We can't rule that out.",
+   "vi": "Chuyện đó cũng không loại trừ được.",
+   "reply_en": "Let's call."
+  }
+ ],
+ "grammar_tip": {
+  "title": "might, may, could + nguyên mẫu",
+  "explain_vi": "Cả ba nghĩa là \"có thể\", độ chắc thấp. Đang diễn ra: might be + V-ing. Phủ định dùng might not, may not. couldn't lại nghĩa là không thể.",
+  "examples": [
+   "It could be true.",
+   "He might not come."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e224-v02",
+   "say": "oversleep",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ở đâu đó",
+    "ngủ quên",
+    "khả năng có thể"
+   ],
+   "answer": "ngủ quên",
+   "show": "oversleep: ngủ quên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e224-v03",
+   "say": "get lost",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đi lạc",
+    "ngủ quên",
+    "đang để im lặng"
+   ],
+   "answer": "đi lạc",
+   "show": "get lost: đi lạc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e224-v07",
+   "say": "perhaps",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "ghost",
+    "perhaps",
+    "mix up the dates"
+   ],
+   "answer": "perhaps",
+   "show": "perhaps: có khi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e224-v01",
+   "say": "possibility",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "possibility",
+    "dead battery",
+    "on silent"
+   ],
+   "answer": "possibility",
+   "show": "possibility: khả năng có thể"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "dead battery",
+     "hết pin"
+    ],
+    [
+     "possibility",
+     "khả năng có thể"
+    ],
+    [
+     "perhaps",
+     "có khi"
+    ],
+    [
+     "ghost",
+     "con ma"
+    ],
+    [
+     "somewhere",
+     "ở đâu đó"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đang để im lặng",
+   "options": [
+    "on silent",
+    "somewhere",
+    "dead battery"
+   ],
+   "answer": "on silent"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ở đâu đó",
+   "options": [
+    "mix up the dates",
+    "somewhere",
+    "oversleep"
+   ],
+   "answer": "somewhere"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's possible. We can't ___ it out.",
+   "options": [
+    "take",
+    "throw",
+    "rule"
+   ],
+   "answer": "rule",
+   "show": "It's possible. We can't rule it out."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He's not answering. He could be ___.",
+   "options": [
+    "driving",
+    "drive",
+    "to drive"
+   ],
+   "answer": "driving",
+   "show": "He's not answering. He could be driving."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Take a key. I ___ be out when you get home.",
+   "options": [
+    "mustn't",
+    "can't",
+    "might"
+   ],
+   "answer": "might",
+   "show": "Take a key. I might be out when you get home."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I don't know where she is. She ___ be at the market.",
+   "options": [
+    "can't",
+    "mustn't",
+    "might"
+   ],
+   "answer": "might",
+   "show": "I don't know where she is. She might be at the market."
+  },
+  {
+   "type": "arrange",
+   "vi": "Có lẽ anh ấy đang kẹt xe.",
+   "words": [
+    "traffic",
+    "he",
+    "be",
+    "might",
+    "in",
+    "stuck"
+   ],
+   "answer": "he might be stuck in traffic",
+   "show": "He might be stuck in traffic."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chuyện đó cũng không loại trừ được.",
+   "words": [
+    "out",
+    "that",
+    "can't",
+    "rule",
+    "we"
+   ],
+   "answer": "we can't rule that out",
+   "show": "We can't rule that out."
+  },
+  {
+   "type": "type",
+   "audio_id": "e224-p04",
+   "say": "We can't rule that out.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We can't rule that out."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e224-d01",
+     "who": "A",
+     "en": "Minh's half an hour late. That's not like him.",
+     "vi": ""
+    },
+    {
+     "id": "e224-d02",
+     "who": "B",
+     "en": "He might be stuck in traffic.",
+     "vi": ""
+    },
+    {
+     "id": "e224-d03",
+     "who": "A",
+     "en": "On a Sunday morning?",
+     "vi": ""
+    },
+    {
+     "id": "e224-d04",
+     "who": "B",
+     "en": "He could be at the wrong café. There are two with this name.",
+     "vi": ""
+    },
+    {
+     "id": "e224-d05",
+     "who": "A",
+     "en": "Or he may be sleeping. He was working late.",
+     "vi": ""
+    },
+    {
+     "id": "e224-d06",
+     "who": "B",
+     "en": "Try calling him again.",
+     "vi": ""
+    },
+    {
+     "id": "e224-d07",
+     "who": "A",
+     "en": "It's ringing. I can hear it. It's coming from under your bag.",
+     "vi": ""
+    },
+    {
+     "id": "e224-d08",
+     "who": "B",
+     "en": "Oh. I picked up his phone yesterday by mistake.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why hasn't Minh answered?",
+     "options": [
+      "He is driving",
+      "His phone is turned off",
+      "His friend has his phone"
+     ],
+     "answer": "His friend has his phone"
+    },
+    {
+     "q": "Which reason is not suggested?",
+     "options": [
+      "He is in traffic",
+      "He is sick",
+      "He went to the wrong café"
+     ],
+     "answer": "He is sick"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r224",
+   "text": "A letter arrived yesterday with no name on it. Inside was a photo of our house, taken many years ago, and a single dried flower. It might be from the family who lived here before us. It could be from an old friend of my mother's who forgot to sign. My son thinks it may be from a ghost. We cannot rule anything out, but we think ghosts do not pay for stamps. We put the photo on the fridge and looked for clues. The gate in the picture is blue, and ours is green. But when my son scratched it with his fingernail, there was blue paint under the green. On the back somebody had written one word: \"Thanks.\" We might never know who it was. We have painted the gate blue again, just in case they come back.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was inside the letter?",
+     "options": [
+      "A photo and a dried flower",
+      "Some money",
+      "A key"
+     ],
+     "answer": "A photo and a dried flower"
+    },
+    {
+     "q": "Why is a ghost unlikely?",
+     "options": [
+      "It came in the daytime",
+      "Someone paid for a stamp",
+      "The house is new"
+     ],
+     "answer": "Someone paid for a stamp"
+    },
+    {
+     "q": "Why did the family paint the gate blue again?",
+     "options": [
+      "The sender might come back",
+      "The green paint was old",
+      "The son likes blue"
+     ],
+     "answer": "The sender might come back"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Có lẽ anh ấy đang ngủ.",
+    "answers": [
+     "He might be sleeping.",
+     "He may be sleeping.",
+     "He could be sleeping."
+    ]
+   },
+   {
+    "vi": "Tôi có thể sẽ không đến.",
+    "answers": [
+     "I might not come.",
+     "I may not come.",
+     "I might not be able to come.",
+     "I may not be able to come."
+    ]
+   },
+   {
+    "audio_id": "e224-d05",
+    "answers": [
+     "Or he may be sleeping. He was working late."
+    ]
+   },
+   {
+    "audio_id": "e224-d02",
+    "answers": [
+     "He might be stuck in traffic."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Một người bạn trễ hẹn một tiếng. Viết bốn khả năng. Dùng \"might\", \"may\", \"could\".",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Cùng đoán vì sao một người bạn chưa đến",
+  "role": "người đang ngồi chờ cùng tôi"
+ },
+ "pron": {
+  "title": "Nối âm bằng /w/ và /j/",
+  "explain": "Giữa hai nguyên âm, người bản ngữ lướt thêm một âm: go out nghe như go-wout, I am nghe như I-yam.",
+  "words": [
+   {
+    "id": "w38-01",
+    "en": "go out",
+    "ipa": "ɡoʊ aʊt"
+   },
+   {
+    "id": "w38-02",
+    "en": "do it",
+    "ipa": "duː ɪt"
+   },
+   {
+    "id": "w38-03",
+    "en": "I am",
+    "ipa": "aɪ æm"
+   },
+   {
+    "id": "w38-04",
+    "en": "see us",
+    "ipa": "siː ʌs"
+   },
+   {
+    "id": "w38-05",
+    "en": "who is",
+    "ipa": "huː ɪz"
+   },
+   {
+    "id": "w38-06",
+    "en": "the end",
+    "ipa": "ðə ɛnd"
+   }
+  ]
+ }
+}

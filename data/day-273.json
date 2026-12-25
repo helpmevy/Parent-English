@@ -1,0 +1,471 @@
+{
+ "day": 273,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Ngắt lời cho khéo",
+ "hero": "✋",
+ "goal": "Xen vào khi cần và trả lại lượt nói.",
+ "vocab": [
+  {
+   "id": "e273-v01",
+   "en": "jump in",
+   "vi": "xen vào một câu",
+   "emoji": "🦘",
+   "ipa": "dʒʌmp ɪn"
+  },
+  {
+   "id": "e273-v02",
+   "en": "hang on",
+   "vi": "khoan đã",
+   "emoji": "✋",
+   "ipa": "hæŋ ɔːn"
+  },
+  {
+   "id": "e273-v03",
+   "en": "before I forget",
+   "vi": "kẻo tôi quên mất",
+   "emoji": "📌",
+   "ipa": "bɪˈfɔːr aɪ fərˈɡɛt"
+  },
+  {
+   "id": "e273-v04",
+   "en": "as I was saying",
+   "vi": "như tôi đang nói dở",
+   "emoji": "🔁",
+   "ipa": "æz aɪ wʌz seɪɪŋ"
+  },
+  {
+   "id": "e273-v05",
+   "en": "let me finish",
+   "vi": "để tôi nói nốt",
+   "emoji": "🤚",
+   "ipa": "lɛt miː ˈfɪnɪʃ"
+  },
+  {
+   "id": "e273-v06",
+   "en": "hold that thought",
+   "vi": "giữ ý đó đã nhé",
+   "emoji": "🧠",
+   "ipa": "hoʊld ðæt θɔːt"
+  },
+  {
+   "id": "e273-v07",
+   "en": "quick question",
+   "vi": "hỏi nhanh một câu",
+   "emoji": "❓",
+   "ipa": "kwɪk ˈkwɛstʃən"
+  },
+  {
+   "id": "e273-v08",
+   "en": "if I may",
+   "vi": "xin phép cho tôi nói",
+   "emoji": "🙏",
+   "ipa": "ɪf aɪ meɪ"
+  },
+  {
+   "id": "e273-v09",
+   "en": "cut in",
+   "vi": "cắt lời",
+   "emoji": "✂️",
+   "ipa": "kʌt ɪn"
+  },
+  {
+   "id": "e273-v10",
+   "en": "as you were saying",
+   "vi": "như bạn đang nói dở",
+   "emoji": "🔙",
+   "ipa": "æz juː wɜːr seɪɪŋ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e273-p01",
+   "en": "Sorry to interrupt, but your lights are on.",
+   "vi": "Xin lỗi cắt ngang, đèn xe bạn còn bật kìa.",
+   "reply_en": "Oh, thank you!"
+  },
+  {
+   "id": "e273-p02",
+   "en": "Can I just jump in here?",
+   "vi": "Tôi xin xen vào một chút được không?",
+   "reply_en": "Sure."
+  },
+  {
+   "id": "e273-p03",
+   "en": "Hang on. Did you say Friday?",
+   "vi": "Khoan. Bạn vừa nói thứ Sáu à?",
+   "reply_en": "Yes, this Friday."
+  },
+  {
+   "id": "e273-p04",
+   "en": "Let me finish, and then it's your turn.",
+   "vi": "Để tôi nói nốt rồi tới lượt bạn.",
+   "reply_en": "Of course. Sorry."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ngắt lời cho lịch sự",
+  "explain_vi": "Xin lỗi trước, nói lý do ngắn rồi trả lượt: Sorry to interrupt, but... Can I just add...? Sorry, you were saying?",
+  "examples": [
+   "Sorry to butt in.",
+   "Please, go ahead."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e273-v09",
+   "say": "cut in",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "xin phép cho tôi nói",
+    "để tôi nói nốt",
+    "cắt lời"
+   ],
+   "answer": "cắt lời",
+   "show": "cut in: cắt lời"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e273-v10",
+   "say": "as you were saying",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "như tôi đang nói dở",
+    "kẻo tôi quên mất",
+    "như bạn đang nói dở"
+   ],
+   "answer": "như bạn đang nói dở",
+   "show": "as you were saying: như bạn đang nói dở"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e273-v01",
+   "say": "jump in",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "cut in",
+    "quick question",
+    "jump in"
+   ],
+   "answer": "jump in",
+   "show": "jump in: xen vào một câu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e273-v04",
+   "say": "as I was saying",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "as I was saying",
+    "as you were saying",
+    "let me finish"
+   ],
+   "answer": "as I was saying",
+   "show": "as I was saying: như tôi đang nói dở"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "as I was saying",
+     "như tôi đang nói dở"
+    ],
+    [
+     "jump in",
+     "xen vào một câu"
+    ],
+    [
+     "if I may",
+     "xin phép cho tôi nói"
+    ],
+    [
+     "hang on",
+     "khoan đã"
+    ],
+    [
+     "quick question",
+     "hỏi nhanh một câu"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giữ ý đó đã nhé",
+   "options": [
+    "hold that thought",
+    "hang on",
+    "as you were saying"
+   ],
+   "answer": "hold that thought"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "để tôi nói nốt",
+   "options": [
+    "let me finish",
+    "before I forget",
+    "as you were saying"
+   ],
+   "answer": "let me finish"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Sorry ___ interrupt, but dinner's ready.",
+   "options": [
+    "of",
+    "to",
+    "for"
+   ],
+   "answer": "to",
+   "show": "Sorry to interrupt, but dinner's ready."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can I just ___ in here?",
+   "options": [
+    "to jump",
+    "jumping",
+    "jump"
+   ],
+   "answer": "jump",
+   "show": "Can I just jump in here?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Hold that ___. I'll be right back.",
+   "options": [
+    "think",
+    "thinking",
+    "thought"
+   ],
+   "answer": "thought",
+   "show": "Hold that thought. I'll be right back."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Sorry, you ___ saying?",
+   "options": [
+    "did",
+    "have",
+    "were"
+   ],
+   "answer": "were",
+   "show": "Sorry, you were saying?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Xin lỗi cắt ngang, đèn xe bạn còn bật kìa.",
+   "words": [
+    "on",
+    "interrupt",
+    "your",
+    "lights",
+    "Sorry",
+    "to",
+    "but",
+    "are"
+   ],
+   "answer": "Sorry to interrupt but your lights are on",
+   "show": "Sorry to interrupt, but your lights are on."
+  },
+  {
+   "type": "arrange",
+   "vi": "Khoan. Bạn vừa nói thứ Sáu à?",
+   "words": [
+    "Did",
+    "Hang",
+    "on.",
+    "Friday",
+    "you",
+    "say"
+   ],
+   "answer": "Hang on. Did you say Friday",
+   "show": "Hang on. Did you say Friday?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e273-p03",
+   "say": "Hang on. Did you say Friday?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Hang on. Did you say Friday?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e273-d01",
+     "who": "A",
+     "en": "So the first thing we did in Hue was find a boat.",
+     "vi": ""
+    },
+    {
+     "id": "e273-d02",
+     "who": "B",
+     "en": "Sorry to jump in. Was that the river trip my cousin recommended?",
+     "vi": ""
+    },
+    {
+     "id": "e273-d03",
+     "who": "A",
+     "en": "That's the one. As I was saying, we found a boat.",
+     "vi": ""
+    },
+    {
+     "id": "e273-d04",
+     "who": "B",
+     "en": "Hang on, your phone's ringing.",
+     "vi": ""
+    },
+    {
+     "id": "e273-d05",
+     "who": "A",
+     "en": "It can wait. The captain was about a hundred years old.",
+     "vi": ""
+    },
+    {
+     "id": "e273-d06",
+     "who": "B",
+     "en": "Can I just ask, did you get his number?",
+     "vi": ""
+    },
+    {
+     "id": "e273-d07",
+     "who": "A",
+     "en": "Let me finish! The boat stopped in the middle of the river.",
+     "vi": ""
+    },
+    {
+     "id": "e273-d08",
+     "who": "B",
+     "en": "Sorry. Go on. I'm not saying a word.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What kind of trip is being described?",
+     "options": [
+      "A train ride",
+      "A boat trip on a river",
+      "A mountain walk"
+     ],
+     "answer": "A boat trip on a river"
+    },
+    {
+     "q": "What happened to the boat?",
+     "options": [
+      "It left without them",
+      "It was too small",
+      "It stopped in the middle of the river"
+     ],
+     "answer": "It stopped in the middle of the river"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r273",
+   "text": "In my family, nobody waits for a turn. At dinner six people talk at once, and whoever is loudest wins. I thought this was normal until I had lunch with my friend's family. Her father began a story about his garden. It was not a good story. It was long, it went nowhere and it included the price of soil. Yet nobody cut in. When he finally finished, there was a small pause, and then her mother answered him. I sat with my mouth full, waiting for a chance that had passed several minutes before. That evening I tried it at home. I waited politely for my brother to finish. He talked until nine o'clock. Some good habits, I decided, need two people.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What is unusual about the friend's family?",
+     "options": [
+      "They shout all the time",
+      "They let each person finish",
+      "They never eat together"
+     ],
+     "answer": "They let each person finish"
+    },
+    {
+     "q": "What happened when the writer waited at home?",
+     "options": [
+      "The brother talked until nine",
+      "Nobody said anything",
+      "Everyone was pleased"
+     ],
+     "answer": "The brother talked until nine"
+    },
+    {
+     "q": "What did the writer do at the friend's lunch?",
+     "options": [
+      "Waited too long for a chance to speak",
+      "Left before the end",
+      "Told a long story"
+     ],
+     "answer": "Waited too long for a chance to speak"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Xin lỗi cắt ngang, tôi hỏi nhanh một câu được không?",
+    "answers": [
+     "Sorry to interrupt, can I ask a quick question?",
+     "Sorry to interrupt, but can I ask a quick question?",
+     "Sorry to interrupt. Can I ask a quick question?",
+     "Sorry to interrupt, may I ask a quick question?"
+    ]
+   },
+   {
+    "vi": "Để tôi nói nốt đã.",
+    "answers": [
+     "Let me finish.",
+     "Let me finish, please.",
+     "Please let me finish."
+    ]
+   },
+   {
+    "audio_id": "e273-d04",
+    "answers": [
+     "Hang on, your phone's ringing."
+    ]
+   },
+   {
+    "audio_id": "e273-d06",
+    "answers": [
+     "Can I just ask, did you get his number?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể về một người hay ngắt lời, hoặc một lần bạn phải ngắt lời người khác.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chen vào câu chuyện dài của bạn để hỏi và góp ý",
+  "role": "một người bạn nói không dứt"
+ },
+ "pron": {
+  "title": "Nói theo cụm ý",
+  "explain": "Chia câu dài thành từng cụm ngắn và ngắt rất nhẹ giữa các cụm. Người nghe dễ theo hơn, còn bạn kịp thở và kịp nghĩ.",
+  "words": [
+   {
+    "id": "w46-01",
+    "en": "to be honest, I'm not sure",
+    "ipa": "tuː biː ˈɑːnɪst aɪm nɑːt ʃʊr"
+   },
+   {
+    "id": "w46-02",
+    "en": "if you ask me, it's fine",
+    "ipa": "ɪf juː æsk miː ɪts faɪn"
+   },
+   {
+    "id": "w46-03",
+    "en": "after lunch, we went home",
+    "ipa": "ˈæftər lʌntʃ wiː wɛnt hoʊm"
+   },
+   {
+    "id": "w46-04",
+    "en": "the man in the hat is my uncle",
+    "ipa": "ðə mæn ɪn ðə hæt ɪz maɪ ˈʌŋkəl"
+   }
+  ]
+ }
+}

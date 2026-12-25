@@ -1,0 +1,465 @@
+{
+ "day": 196,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "An toàn trên mạng",
+ "hero": "🔒",
+ "goal": "Cảnh báo lừa đảo và đưa lời khuyên chắc chắn.",
+ "vocab": [
+  {
+   "id": "e196-v01",
+   "en": "scam",
+   "vi": "trò lừa đảo",
+   "emoji": "🎣",
+   "ipa": "skæm"
+  },
+  {
+   "id": "e196-v02",
+   "en": "suspicious",
+   "vi": "khả nghi",
+   "emoji": "🕵️",
+   "ipa": "səˈspɪʃəs"
+  },
+  {
+   "id": "e196-v03",
+   "en": "link",
+   "vi": "đường liên kết",
+   "emoji": "🔗",
+   "ipa": "lɪŋk"
+  },
+  {
+   "id": "e196-v04",
+   "en": "verification code",
+   "vi": "mã xác thực",
+   "emoji": "🔢",
+   "ipa": "ˌvɛrɪfɪˈkeɪʃən koʊd"
+  },
+  {
+   "id": "e196-v05",
+   "en": "block",
+   "vi": "chặn số",
+   "emoji": "⛔",
+   "ipa": "blɑːk"
+  },
+  {
+   "id": "e196-v06",
+   "en": "report it",
+   "vi": "trình báo vụ việc",
+   "emoji": "🚩",
+   "ipa": "rɪˈpɔːrt ɪt"
+  },
+  {
+   "id": "e196-v07",
+   "en": "personal information",
+   "vi": "thông tin cá nhân",
+   "emoji": "🪪",
+   "ipa": "ˈpɜːrsənəl ˌɪnfərˈmeɪʃən"
+  },
+  {
+   "id": "e196-v08",
+   "en": "urgent message",
+   "vi": "tin nhắn giục gấp",
+   "emoji": "⏱️",
+   "ipa": "ˈɜːrdʒənt ˈmɛsɪdʒ"
+  },
+  {
+   "id": "e196-v09",
+   "en": "too good to be true",
+   "vi": "ngon ăn đến khó tin",
+   "emoji": "✨",
+   "ipa": "tuː ɡʊd tuː biː truː"
+  },
+  {
+   "id": "e196-v10",
+   "en": "trick",
+   "vi": "đánh lừa",
+   "emoji": "🎭",
+   "ipa": "trɪk"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e196-p01",
+   "en": "Don't click on that link.",
+   "vi": "Đừng bấm vào đường link đó.",
+   "reply_en": "But it says I've won!"
+  },
+  {
+   "id": "e196-p02",
+   "en": "Never share your verification code.",
+   "vi": "Đừng bao giờ đưa mã xác thực cho ai.",
+   "reply_en": "Not even to the bank?"
+  },
+  {
+   "id": "e196-p03",
+   "en": "If it sounds too good to be true, it probably is.",
+   "vi": "Cái gì ngon quá mức thường là giả.",
+   "reply_en": "You're right."
+  },
+  {
+   "id": "e196-p04",
+   "en": "Call the bank yourself to check.",
+   "vi": "Tự mình gọi ngân hàng để hỏi.",
+   "reply_en": "Good idea."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Cảnh báo và khuyên",
+  "explain_vi": "Never + động từ. Whatever you do, don't... Điều luôn đúng dùng If + hiện tại, hiện tại: If someone asks for your code, it is a scam.",
+  "examples": [
+   "If you're not sure, ask.",
+   "Never give your PIN."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e196-v03",
+   "say": "link",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đường liên kết",
+    "trò lừa đảo",
+    "khả nghi"
+   ],
+   "answer": "đường liên kết",
+   "show": "link: đường liên kết"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e196-v05",
+   "say": "block",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đánh lừa",
+    "chặn số",
+    "trò lừa đảo"
+   ],
+   "answer": "chặn số",
+   "show": "block: chặn số"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e196-v08",
+   "say": "urgent message",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "report it",
+    "suspicious",
+    "urgent message"
+   ],
+   "answer": "urgent message",
+   "show": "urgent message: tin nhắn giục gấp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e196-v09",
+   "say": "too good to be true",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "trick",
+    "too good to be true",
+    "urgent message"
+   ],
+   "answer": "too good to be true",
+   "show": "too good to be true: ngon ăn đến khó tin"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "personal information",
+     "thông tin cá nhân"
+    ],
+    [
+     "link",
+     "đường liên kết"
+    ],
+    [
+     "report it",
+     "trình báo vụ việc"
+    ],
+    [
+     "suspicious",
+     "khả nghi"
+    ],
+    [
+     "too good to be true",
+     "ngon ăn đến khó tin"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thông tin cá nhân",
+   "options": [
+    "suspicious",
+    "personal information",
+    "block"
+   ],
+   "answer": "personal information"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đánh lừa",
+   "options": [
+    "trick",
+    "personal information",
+    "scam"
+   ],
+   "answer": "trick"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If a message asks for money, ___ it carefully.",
+   "options": [
+    "check",
+    "checking",
+    "to check"
+   ],
+   "answer": "check",
+   "show": "If a message asks for money, check it carefully."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Never ___ your password to anyone.",
+   "options": [
+    "giving",
+    "give",
+    "to give"
+   ],
+   "answer": "give",
+   "show": "Never give your password to anyone."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You should ___ that number so it can't call again.",
+   "options": [
+    "close",
+    "block",
+    "lock"
+   ],
+   "answer": "block",
+   "show": "You should block that number so it can't call again."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I think this email is a ___.",
+   "options": [
+    "scan",
+    "scam",
+    "scarf"
+   ],
+   "answer": "scam",
+   "show": "I think this email is a scam."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đừng bao giờ đưa mã xác thực cho ai.",
+   "words": [
+    "share",
+    "code",
+    "Never",
+    "verification",
+    "your"
+   ],
+   "answer": "Never share your verification code",
+   "show": "Never share your verification code."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tự mình gọi ngân hàng để hỏi.",
+   "words": [
+    "check",
+    "call",
+    "the",
+    "bank",
+    "yourself",
+    "to"
+   ],
+   "answer": "call the bank yourself to check",
+   "show": "Call the bank yourself to check."
+  },
+  {
+   "type": "type",
+   "audio_id": "e196-p04",
+   "say": "Call the bank yourself to check.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Call the bank yourself to check."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e196-d01",
+     "who": "A",
+     "en": "Look! The bank says my account will be closed tonight.",
+     "vi": ""
+    },
+    {
+     "id": "e196-d02",
+     "who": "B",
+     "en": "Wait. Don't tap anything. Who sent it?",
+     "vi": ""
+    },
+    {
+     "id": "e196-d03",
+     "who": "A",
+     "en": "It says it's from the bank.",
+     "vi": ""
+    },
+    {
+     "id": "e196-d04",
+     "who": "B",
+     "en": "But look at the number. Banks don't use ordinary cell phone numbers.",
+     "vi": ""
+    },
+    {
+     "id": "e196-d05",
+     "who": "A",
+     "en": "They're asking for my code. It's urgent!",
+     "vi": ""
+    },
+    {
+     "id": "e196-d06",
+     "who": "B",
+     "en": "That's exactly why it's suspicious. They want you to hurry.",
+     "vi": ""
+    },
+    {
+     "id": "e196-d07",
+     "who": "A",
+     "en": "What should I do, then?",
+     "vi": ""
+    },
+    {
+     "id": "e196-d08",
+     "who": "B",
+     "en": "Delete it, block the number, and call the bank on the number on your card.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why is the message suspicious?",
+     "options": [
+      "It asks for a code and tries to rush her",
+      "It is written in English",
+      "It arrived in the morning"
+     ],
+     "answer": "It asks for a code and tries to rush her"
+    },
+    {
+     "q": "How should she contact the bank?",
+     "options": [
+      "By replying to the message",
+      "Using the number on her card",
+      "By tapping the link"
+     ],
+     "answer": "Using the number on her card"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r196",
+   "text": "Last month my uncle got a phone call. A voice said his grandson was in an accident and needed money immediately. Uncle Tu was frightened, but he asked one question: \"What does he call me?\" There was a pause. \"Grandfather,\" said the voice. In our family, the boy has always called him \"Captain\". Uncle Tu put the phone down and called his grandson, who was happily eating noodles. That evening the whole family had a meeting. Everybody chose a secret question that only we can answer. My aunt's question is about a dog, and my father's is about a song. We wrote nothing down, because my uncle says paper talks, too. The boy is very proud of his part in the story. Now he wants his friends to call him \"Captain\", too.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the uncle ask the caller?",
+     "options": [
+      "What the grandson calls him",
+      "Where the accident was",
+      "How much money was needed"
+     ],
+     "answer": "What the grandson calls him"
+    },
+    {
+     "q": "What was the grandson really doing?",
+     "options": [
+      "Taking an exam",
+      "Lying in the hospital",
+      "Eating noodles"
+     ],
+     "answer": "Eating noodles"
+    },
+    {
+     "q": "What did the family decide to do?",
+     "options": [
+      "Choose secret questions",
+      "Stop answering the phone",
+      "Change their phone numbers"
+     ],
+     "answer": "Choose secret questions"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đừng bấm vào đường liên kết đó.",
+    "answers": [
+     "Do not click on that link.",
+     "Do not click that link."
+    ]
+   },
+   {
+    "vi": "Đừng chia sẻ mã xác thực của bạn.",
+    "answers": [
+     "Do not share your verification code.",
+     "Never share your verification code."
+    ]
+   },
+   {
+    "audio_id": "e196-d05",
+    "answers": [
+     "They're asking for my code. It's urgent!"
+    ]
+   },
+   {
+    "audio_id": "e196-d02",
+    "answers": [
+     "Wait. Don't tap anything. Who sent it?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết tin cảnh báo người nhà về lừa đảo trên mạng: dấu hiệu và việc nên làm.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trấn an người nhà vừa nhận tin nhắn đáng ngờ",
+  "role": "người nhà đang hoảng vì tin nhắn lạ"
+ },
+ "pron": {
+  "title": "Âm yếu của of, to, for, and",
+  "explain": "of /əv/, to /tə/, for /fər/, and /ən/ đọc rất nhẹ và dính vào từ bên cạnh. Nghe quen thì mới theo kịp người bản ngữ.",
+  "words": [
+   {
+    "id": "w33-01",
+    "en": "a cup of tea",
+    "ipa": "ə kʌp ʌv tiː"
+   },
+   {
+    "id": "w33-02",
+    "en": "go to bed",
+    "ipa": "ɡoʊ tuː bɛd"
+   },
+   {
+    "id": "w33-03",
+    "en": "for a while",
+    "ipa": "fɔːr ə waɪl"
+   },
+   {
+    "id": "w33-04",
+    "en": "bread and butter",
+    "ipa": "brɛd ænd ˈbʌtər"
+   }
+  ]
+ }
+}

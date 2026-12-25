@@ -1,0 +1,476 @@
+{
+ "day": 223,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Chắc là, không thể nào",
+ "hero": "🕵️",
+ "goal": "Suy đoán chắc chắn bằng must be, can't be.",
+ "vocab": [
+  {
+   "id": "e223-v01",
+   "en": "clue",
+   "vi": "manh mối",
+   "emoji": "🔍",
+   "ipa": "kluː"
+  },
+  {
+   "id": "e223-v02",
+   "en": "obviously",
+   "vi": "rõ ràng là",
+   "emoji": "💡",
+   "ipa": "ˈɑːbviəsli"
+  },
+  {
+   "id": "e223-v03",
+   "en": "impossible",
+   "vi": "không tài nào",
+   "emoji": "🚫",
+   "ipa": "ɪmˈpɑːsɪbəl"
+  },
+  {
+   "id": "e223-v04",
+   "en": "starving",
+   "vi": "đói meo",
+   "emoji": "🍜",
+   "ipa": "ˈstɑːrvɪŋ"
+  },
+  {
+   "id": "e223-v05",
+   "en": "freezing",
+   "vi": "lạnh cóng",
+   "emoji": "🥶",
+   "ipa": "ˈfriːzɪŋ"
+  },
+  {
+   "id": "e223-v06",
+   "en": "delighted",
+   "vi": "mừng rơn",
+   "emoji": "🤩",
+   "ipa": "dɪˈlaɪtɪd"
+  },
+  {
+   "id": "e223-v07",
+   "en": "upset",
+   "vi": "buồn bực",
+   "emoji": "😟",
+   "ipa": "ʌpˈsɛt"
+  },
+  {
+   "id": "e223-v08",
+   "en": "clothesline",
+   "vi": "dây phơi",
+   "emoji": "🧺",
+   "ipa": "ˈkloʊðslaɪn"
+  },
+  {
+   "id": "e223-v09",
+   "en": "visitor",
+   "vi": "khách đến chơi",
+   "emoji": "🚪",
+   "ipa": "ˈvɪzɪtər"
+  },
+  {
+   "id": "e223-v10",
+   "en": "worn out",
+   "vi": "mệt rã rời",
+   "emoji": "😫",
+   "ipa": "wɔːrn aʊt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e223-p01",
+   "en": "You must be exhausted.",
+   "vi": "Chắc bạn mệt lắm.",
+   "reply_en": "I am!"
+  },
+  {
+   "id": "e223-p02",
+   "en": "That can't be true.",
+   "vi": "Không thể nào đúng được.",
+   "reply_en": "It is. I saw it."
+  },
+  {
+   "id": "e223-p03",
+   "en": "They must be away. All the lights are off.",
+   "vi": "Chắc họ đi vắng, đèn tắt hết.",
+   "reply_en": "And the gate is locked."
+  },
+  {
+   "id": "e223-p04",
+   "en": "She can't be hungry. She's just eaten.",
+   "vi": "Cô ấy không thể đói được, vừa ăn xong.",
+   "reply_en": "Then why is she cooking?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "must be và can't be",
+  "explain_vi": "must + nguyên mẫu: gần như chắc chắn đúng. can't + nguyên mẫu: gần như chắc chắn sai. Việc đang diễn ra: must be + V-ing.",
+  "examples": [
+   "He must be joking.",
+   "It can't be midnight already."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e223-v08",
+   "say": "clothesline",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "không tài nào",
+    "dây phơi",
+    "manh mối"
+   ],
+   "answer": "dây phơi",
+   "show": "clothesline: dây phơi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e223-v09",
+   "say": "visitor",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mệt rã rời",
+    "khách đến chơi",
+    "đói meo"
+   ],
+   "answer": "khách đến chơi",
+   "show": "visitor: khách đến chơi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e223-v10",
+   "say": "worn out",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "visitor",
+    "obviously",
+    "worn out"
+   ],
+   "answer": "worn out",
+   "show": "worn out: mệt rã rời"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e223-v02",
+   "say": "obviously",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "visitor",
+    "worn out",
+    "obviously"
+   ],
+   "answer": "obviously",
+   "show": "obviously: rõ ràng là"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "starving",
+     "đói meo"
+    ],
+    [
+     "clue",
+     "manh mối"
+    ],
+    [
+     "delighted",
+     "mừng rơn"
+    ],
+    [
+     "obviously",
+     "rõ ràng là"
+    ],
+    [
+     "worn out",
+     "mệt rã rời"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "không tài nào",
+   "options": [
+    "worn out",
+    "impossible",
+    "clue"
+   ],
+   "answer": "impossible"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lạnh cóng",
+   "options": [
+    "upset",
+    "worn out",
+    "freezing"
+   ],
+   "answer": "freezing"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Listen to that music. They must be ___ a party.",
+   "options": [
+    "to have",
+    "have",
+    "having"
+   ],
+   "answer": "having",
+   "show": "Listen to that music. They must be having a party."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You've just had a huge lunch. You ___ be hungry!",
+   "options": [
+    "can't",
+    "mustn't",
+    "must"
+   ],
+   "answer": "can't",
+   "show": "You've just had a huge lunch. You can't be hungry!"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That ___ be Nam. He's in Japan this week.",
+   "options": [
+    "should",
+    "can't",
+    "must"
+   ],
+   "answer": "can't",
+   "show": "That can't be Nam. He's in Japan this week."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He's been working for twelve hours. He ___ be tired.",
+   "options": [
+    "mustn't",
+    "must",
+    "can't"
+   ],
+   "answer": "must",
+   "show": "He's been working for twelve hours. He must be tired."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chắc bạn mệt lắm.",
+   "words": [
+    "exhausted",
+    "must",
+    "be",
+    "you"
+   ],
+   "answer": "you must be exhausted",
+   "show": "You must be exhausted."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy không thể đói được, vừa ăn xong.",
+   "words": [
+    "hungry.",
+    "be",
+    "just",
+    "She's",
+    "eaten",
+    "can't",
+    "she"
+   ],
+   "answer": "she can't be hungry. She's just eaten",
+   "show": "She can't be hungry. She's just eaten."
+  },
+  {
+   "type": "type",
+   "audio_id": "e223-p01",
+   "say": "You must be exhausted.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "You must be exhausted."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e223-d01",
+     "who": "A",
+     "en": "Look at Mr. Phu's house. Something's going on.",
+     "vi": ""
+    },
+    {
+     "id": "e223-d02",
+     "who": "B",
+     "en": "There are shoes all over the step. He must have visitors.",
+     "vi": ""
+    },
+    {
+     "id": "e223-d03",
+     "who": "A",
+     "en": "It can't be a party. It's only ten in the morning.",
+     "vi": ""
+    },
+    {
+     "id": "e223-d04",
+     "who": "B",
+     "en": "Listen. Somebody's crying.",
+     "vi": ""
+    },
+    {
+     "id": "e223-d05",
+     "who": "A",
+     "en": "Oh dear. Do you think it's bad news?",
+     "vi": ""
+    },
+    {
+     "id": "e223-d06",
+     "who": "B",
+     "en": "Wait, now they're laughing.",
+     "vi": ""
+    },
+    {
+     "id": "e223-d07",
+     "who": "A",
+     "en": "There's a tiny pink hat on the clothesline.",
+     "vi": ""
+    },
+    {
+     "id": "e223-d08",
+     "who": "B",
+     "en": "Then it must be the new granddaughter!",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is on the step?",
+     "options": [
+      "Flowers",
+      "Many shoes",
+      "A big box"
+     ],
+     "answer": "Many shoes"
+    },
+    {
+     "q": "What is the news probably?",
+     "options": [
+      "A new granddaughter has arrived",
+      "Someone has a new job",
+      "A wedding is planned"
+     ],
+     "answer": "A new granddaughter has arrived"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r223",
+   "text": "My neighbor has become a mystery. He leaves home at midnight and returns at four with wet shoes. He can't be going to work, because he is retired. He might be fishing, but he has no rod. My mother says he must be in love. My father says nobody is in love at that hour. Yesterday I discovered the truth: he waters the young trees in the park, because nobody else does. Last night I got up too, took a bucket, and walked over there. He didn't look surprised. I told him that my whole family had been guessing for weeks. He laughed so hard that he dropped his hose. \"In love!\" he said. \"At my age!\" Then he looked at the smallest tree for a moment. \"Well,\" he said, \"maybe your mother is right.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What does the neighbor do at night?",
+     "options": [
+      "Goes fishing",
+      "Waters trees in the park",
+      "Works a night shift"
+     ],
+     "answer": "Waters trees in the park"
+    },
+    {
+     "q": "Why can't he be going to work?",
+     "options": [
+      "He is in love",
+      "He has no shoes",
+      "He is retired"
+     ],
+     "answer": "He is retired"
+    },
+    {
+     "q": "What did the writer take to the park last night?",
+     "options": [
+      "A camera",
+      "A fishing rod",
+      "A bucket"
+     ],
+     "answer": "A bucket"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chắc bạn đói lắm.",
+    "answers": [
+     "You must be very hungry.",
+     "You must be starving.",
+     "You must be really hungry."
+    ]
+   },
+   {
+    "vi": "Điều đó không thể là sự thật.",
+    "answers": [
+     "That cannot be true.",
+     "It cannot be true."
+    ]
+   },
+   {
+    "audio_id": "e223-d01",
+    "answers": [
+     "Look at Mr. Phu's house. Something's going on."
+    ]
+   },
+   {
+    "audio_id": "e223-d07",
+    "answers": [
+     "There's a tiny pink hat on the clothesline."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Nhà hàng xóm tối đèn cả tuần. Viết suy đoán của bạn. Dùng \"must be\", \"can't be\".",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Đóng vai thám tử đoán chuyện từ dấu hiệu",
+  "role": "một người bạn chơi phá án"
+ },
+ "pron": {
+  "title": "Nối âm bằng /w/ và /j/",
+  "explain": "Giữa hai nguyên âm, người bản ngữ lướt thêm một âm: go out nghe như go-wout, I am nghe như I-yam.",
+  "words": [
+   {
+    "id": "w38-01",
+    "en": "go out",
+    "ipa": "ɡoʊ aʊt"
+   },
+   {
+    "id": "w38-02",
+    "en": "do it",
+    "ipa": "duː ɪt"
+   },
+   {
+    "id": "w38-03",
+    "en": "I am",
+    "ipa": "aɪ æm"
+   },
+   {
+    "id": "w38-04",
+    "en": "see us",
+    "ipa": "siː ʌs"
+   },
+   {
+    "id": "w38-05",
+    "en": "who is",
+    "ipa": "huː ɪz"
+   },
+   {
+    "id": "w38-06",
+    "en": "the end",
+    "ipa": "ðə ɛnd"
+   }
+  ]
+ }
+}

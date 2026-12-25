@@ -1,267 +1,460 @@
 {
-  "day": 58,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Mùa và việc theo thời tiết",
-  "hero": "🍂",
-  "goal": "Cuối ngày bạn có thể: nói về mùa yêu thích và việc làm theo thời tiết.",
-  "vocab": [
-    {
-      "id": "d058-v01",
-      "en": "spring",
-      "vi": "mùa xuân",
-      "pron_vi": "xờ-pring",
-      "emoji": "🌸"
-    },
-    {
-      "id": "d058-v02",
-      "en": "summer",
-      "vi": "mùa hè",
-      "pron_vi": "xăm-mơ",
-      "emoji": "🏖️"
-    },
-    {
-      "id": "d058-v03",
-      "en": "autumn",
-      "vi": "mùa thu",
-      "pron_vi": "ô-tầm",
-      "emoji": "🍂"
-    },
-    {
-      "id": "d058-v04",
-      "en": "winter",
-      "vi": "mùa đông",
-      "pron_vi": "guín-tơ",
-      "emoji": "❄️"
-    },
-    {
-      "id": "d058-v05",
-      "en": "rainy season",
-      "vi": "mùa mưa",
-      "pron_vi": "rây-ni xi-zần",
-      "emoji": "🌧️"
-    },
-    {
-      "id": "d058-v06",
-      "en": "dry season",
-      "vi": "mùa khô",
-      "pron_vi": "đrai xi-zần",
-      "emoji": "🌵"
-    },
-    {
-      "id": "d058-v07",
-      "en": "coat",
-      "vi": "áo khoác dày",
-      "pron_vi": "cốut",
-      "emoji": "🧥"
-    },
-    {
-      "id": "d058-v08",
-      "en": "stay home",
-      "vi": "ở nhà",
-      "pron_vi": "xtây hôm",
-      "emoji": "🏠"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d058-p01",
-      "en": "I like summer because it's warm.",
-      "vi": "Tôi thích mùa hè vì trời ấm.",
-      "reply_en": "Me too."
-    },
-    {
-      "id": "d058-p02",
-      "en": "In winter, I wear a coat.",
-      "vi": "Mùa đông tôi mặc áo khoác.",
-      "reply_en": "It's cold!"
-    },
-    {
-      "id": "d058-p03",
-      "en": "When it rains, I stay home.",
-      "vi": "Khi trời mưa, tôi ở nhà.",
-      "reply_en": "Same here."
-    },
-    {
-      "id": "d058-p04",
-      "en": "Which season do you like?",
-      "vi": "Bạn thích mùa nào?",
-      "reply_en": "I like autumn."
-    }
-  ],
-  "grammar_tip": {
-    "title": "When + mệnh đề",
-    "explain_vi": "When + chủ ngữ + động từ, chủ ngữ + động từ: When it rains, I stay home. Dùng để nói thói quen khi có điều kiện.",
-    "examples": [
-      "When it's hot, I drink water."
-    ]
+ "day": 58,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Việc nhà",
+ "hero": "🧹",
+ "goal": "Nói và chia việc trong nhà.",
+ "vocab": [
+  {
+   "id": "e058-v01",
+   "en": "do the laundry",
+   "vi": "giặt đồ",
+   "emoji": "🧺",
+   "ipa": "duː ðə ˈlɔːndri"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d058-v06",
-      "options": [
-        "summer",
-        "spring",
-        "dry season"
-      ],
-      "answer": "dry season"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d058-v05",
-      "options": [
-        "spring",
-        "dry season",
-        "rainy season"
-      ],
-      "answer": "rainy season"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d058-v08",
-      "options": [
-        "stay home",
-        "rainy season",
-        "autumn"
-      ],
-      "answer": "stay home"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d058-v03",
-      "options": [
-        "dry season",
-        "summer",
-        "autumn"
-      ],
-      "answer": "autumn"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "winter",
-          "mùa đông"
-        ],
-        [
-          "spring",
-          "mùa xuân"
-        ],
-        [
-          "stay home",
-          "ở nhà"
-        ],
-        [
-          "coat",
-          "áo khoác dày"
-        ],
-        [
-          "rainy season",
-          "mùa mưa"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "mùa xuân",
-      "options": [
-        "autumn",
-        "spring",
-        "stay home"
-      ],
-      "answer": "spring"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "ở nhà",
-      "options": [
-        "summer",
-        "spring",
-        "stay home"
-      ],
-      "answer": "stay home"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thích mùa hè vì trời ấm.",
-      "words": [
-        "summer",
-        "it's",
-        "I",
-        "because",
-        "like",
-        "warm."
-      ],
-      "answer": "I like summer because it's warm."
-    },
-    {
-      "type": "arrange",
-      "vi": "Mùa đông tôi mặc áo khoác.",
-      "words": [
-        "a",
-        "coat.",
-        "wear",
-        "In",
-        "winter,",
-        "I"
-      ],
-      "answer": "In winter, I wear a coat."
-    },
-    {
-      "type": "arrange",
-      "vi": "Khi trời mưa, tôi ở nhà.",
-      "words": [
-        "When",
-        "I",
-        "it",
-        "stay",
-        "rains,",
-        "home."
-      ],
-      "answer": "When it rains, I stay home."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn thích mùa nào?",
-      "words": [
-        "do",
-        "like?",
-        "season",
-        "Which",
-        "you"
-      ],
-      "answer": "Which season do you like?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I like summer because it's ____.",
-      "options": [
-        "warm",
-        "winter",
-        "coat"
-      ],
-      "answer": "warm"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "In winter, I ____ a coat.",
-      "options": [
-        "wear",
-        "winter",
-        "summer"
-      ],
-      "answer": "wear"
-    }
-  ],
-  "review_from": [
-    56,
-    57
-  ],
-  "speaking": {
-    "scenario_vi": "Nói về mùa yêu thích và việc làm theo thời tiết",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 58/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nói về mùa yêu thích và việc làm theo thời tiết\nTÌNH HUỐNG: Nói về mùa yêu thích và việc làm theo thời tiết. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I like summer because it's warm.; In winter, I wear a coat.; When it rains, I stay home.; Which season do you like?; spring; summer; autumn; winter\nCỤM CŨ CẦN GÀI LẠI: It's sunny today.; What's the weather like?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e058-v02",
+   "en": "do the dishes",
+   "vi": "rửa bát",
+   "emoji": "🍽️",
+   "ipa": "duː ðə ˈdɪʃɪz"
+  },
+  {
+   "id": "e058-v03",
+   "en": "sweep the floor",
+   "vi": "quét nhà",
+   "emoji": "🧹",
+   "ipa": "swiːp ðə flɔːr"
+  },
+  {
+   "id": "e058-v04",
+   "en": "mop",
+   "vi": "lau nhà",
+   "emoji": "🪣",
+   "ipa": "mɑːp"
+  },
+  {
+   "id": "e058-v05",
+   "en": "make the bed",
+   "vi": "dọn giường",
+   "emoji": "🛏️",
+   "ipa": "meɪk ðə bɛd"
+  },
+  {
+   "id": "e058-v06",
+   "en": "take out the trash",
+   "vi": "đổ rác",
+   "emoji": "🗑️",
+   "ipa": "teɪk aʊt ðə træʃ"
+  },
+  {
+   "id": "e058-v07",
+   "en": "water the plants",
+   "vi": "tưới cây",
+   "emoji": "🪴",
+   "ipa": "ˈwɔːtər ðə plænts"
+  },
+  {
+   "id": "e058-v08",
+   "en": "iron",
+   "vi": "là quần áo",
+   "emoji": "👔",
+   "ipa": "aɪərn"
+  },
+  {
+   "id": "e058-v09",
+   "en": "housework",
+   "vi": "việc nhà",
+   "emoji": "🏠",
+   "ipa": "ˈhaʊswɜːrk"
+  },
+  {
+   "id": "e058-v10",
+   "en": "help out",
+   "vi": "phụ giúp",
+   "emoji": "🤝",
+   "ipa": "hɛlp aʊt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e058-p01",
+   "en": "Who does the dishes in your family?",
+   "vi": "Nhà bạn ai rửa bát?",
+   "reply_en": "My husband does."
+  },
+  {
+   "id": "e058-p02",
+   "en": "Can you take out the trash, please?",
+   "vi": "Anh đổ rác giúp em được không?",
+   "reply_en": "Okay, in a minute."
+  },
+  {
+   "id": "e058-p03",
+   "en": "I'm doing the laundry.",
+   "vi": "Tôi đang giặt đồ.",
+   "reply_en": "Do you need help?"
+  },
+  {
+   "id": "e058-p04",
+   "en": "Don't forget to water the plants.",
+   "vi": "Đừng quên tưới cây.",
+   "reply_en": "I won't."
+  }
+ ],
+ "grammar_tip": {
+  "title": "do và make",
+  "explain_vi": "do đi với việc nhà: do the laundry, do the dishes, do the housework. make đi với tạo ra: make the bed, make dinner.",
+  "examples": [
+   "I do the dishes.",
+   "She makes breakfast."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e058-v05",
+   "say": "make the bed",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phụ giúp",
+    "rửa bát",
+    "dọn giường"
+   ],
+   "answer": "dọn giường",
+   "show": "make the bed: dọn giường"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e058-v03",
+   "say": "sweep the floor",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "rửa bát",
+    "quét nhà",
+    "phụ giúp"
+   ],
+   "answer": "quét nhà",
+   "show": "sweep the floor: quét nhà"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e058-v04",
+   "say": "mop",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "make the bed",
+    "iron",
+    "mop"
+   ],
+   "answer": "mop",
+   "show": "mop: lau nhà"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e058-v07",
+   "say": "water the plants",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "water the plants",
+    "make the bed",
+    "sweep the floor"
+   ],
+   "answer": "water the plants",
+   "show": "water the plants: tưới cây"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "water the plants",
+     "tưới cây"
+    ],
+    [
+     "do the laundry",
+     "giặt đồ"
+    ],
+    [
+     "take out the trash",
+     "đổ rác"
+    ],
+    [
+     "mop",
+     "lau nhà"
+    ],
+    [
+     "sweep the floor",
+     "quét nhà"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giặt đồ",
+   "options": [
+    "take out the trash",
+    "do the laundry",
+    "do the dishes"
+   ],
+   "answer": "do the laundry"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phụ giúp",
+   "options": [
+    "water the plants",
+    "help out",
+    "make the bed"
+   ],
+   "answer": "help out"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please ___ your bed.",
+   "options": [
+    "build",
+    "make",
+    "do"
+   ],
+   "answer": "make",
+   "show": "Please make your bed."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He is ___ out the trash.",
+   "options": [
+    "taking",
+    "take",
+    "takes"
+   ],
+   "answer": "taking",
+   "show": "He is taking out the trash."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Don't forget ___ the door.",
+   "options": [
+    "lock",
+    "locking",
+    "to lock"
+   ],
+   "answer": "to lock",
+   "show": "Don't forget to lock the door."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ the laundry on Sundays.",
+   "options": [
+    "play",
+    "make",
+    "do"
+   ],
+   "answer": "do",
+   "show": "I do the laundry on Sundays."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi đang giặt đồ.",
+   "words": [
+    "laundry",
+    "I'm",
+    "the",
+    "doing"
+   ],
+   "answer": "I'm doing the laundry",
+   "show": "I'm doing the laundry."
+  },
+  {
+   "type": "arrange",
+   "vi": "Anh đổ rác giúp em được không?",
+   "words": [
+    "out",
+    "Can",
+    "you",
+    "please",
+    "take",
+    "the",
+    "trash"
+   ],
+   "answer": "Can you take out the trash please",
+   "show": "Can you take out the trash, please?",
+   "also": [
+    "please can you take out the trash"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e058-p02",
+   "say": "Can you take out the trash, please?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Can you take out the trash, please?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e058-d01",
+     "who": "A",
+     "en": "Let's clean the house today.",
+     "vi": "Hôm nay mình dọn nhà đi."
+    },
+    {
+     "id": "e058-d02",
+     "who": "B",
+     "en": "Okay. I'll do the laundry.",
+     "vi": "Được. Em giặt đồ."
+    },
+    {
+     "id": "e058-d03",
+     "who": "A",
+     "en": "I can sweep and mop the floor.",
+     "vi": "Anh quét và lau nhà."
+    },
+    {
+     "id": "e058-d04",
+     "who": "B",
+     "en": "Good. Who's going to do the dishes?",
+     "vi": "Tốt. Ai rửa bát đây?"
+    },
+    {
+     "id": "e058-d05",
+     "who": "A",
+     "en": "How about the children?",
+     "vi": "Cho bọn trẻ rửa nhé?"
+    },
+    {
+     "id": "e058-d06",
+     "who": "B",
+     "en": "Great idea. They can water the plants, too.",
+     "vi": "Ý hay. Bọn nó tưới cây luôn."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người vợ làm gì?",
+     "options": [
+      "giặt đồ",
+      "rửa bát",
+      "lau nhà"
+     ],
+     "answer": "giặt đồ"
+    },
+    {
+     "q": "Bọn trẻ làm những gì?",
+     "options": [
+      "đổ rác",
+      "rửa bát và tưới cây",
+      "quét nhà"
+     ],
+     "answer": "rửa bát và tưới cây"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r058",
+   "text": "In our home, everyone helps out. I cook and my wife does the laundry. Our son takes out the trash every night. Our daughter waters the plants. Nobody likes ironing, so we don't iron very often!",
+   "vi": "Nhà tôi ai cũng phụ. Tôi nấu ăn, vợ giặt đồ. Con trai tối nào cũng đổ rác. Con gái tưới cây. Không ai thích là quần áo nên chúng tôi ít khi là!",
+   "questions": [
+    {
+     "q": "Ai nấu ăn?",
+     "options": [
+      "người vợ",
+      "người viết",
+      "con gái"
+     ],
+     "answer": "người viết"
+    },
+    {
+     "q": "Việc nào không ai thích?",
+     "options": [
+      "là quần áo",
+      "đổ rác",
+      "tưới cây"
+     ],
+     "answer": "là quần áo"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Ai rửa bát?",
+    "answers": [
+     "Who does the dishes?",
+     "Who is doing the dishes?"
+    ]
+   },
+   {
+    "vi": "Tôi đang quét nhà.",
+    "answers": [
+     "I am sweeping the floor."
+    ]
+   },
+   {
+    "audio_id": "e058-d04",
+    "answers": [
+     "Good. Who's going to do the dishes?"
+    ]
+   },
+   {
+    "audio_id": "e058-d02",
+    "answers": [
+     "Okay. I'll do the laundry."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I'm doing the laundry.",
+    "Don't forget to water the plants."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phân công việc nhà cuối tuần",
+  "role": "người nhà đang chia việc với tôi"
+ },
+ "pron": {
+  "title": "Âm dài /iː/ và âm ngắn /ɪ/",
+  "explain": "sheep đọc dài, miệng cười; ship đọc ngắn, miệng thả lỏng. Nhầm là đổi nghĩa: leave và live, feel và fill.",
+  "words": [
+   {
+    "id": "w10-01",
+    "en": "leave",
+    "ipa": "liːv"
+   },
+   {
+    "id": "w10-02",
+    "en": "live",
+    "ipa": "lɪv"
+   },
+   {
+    "id": "w10-03",
+    "en": "sheep",
+    "ipa": "ʃiːp"
+   },
+   {
+    "id": "w10-04",
+    "en": "ship",
+    "ipa": "ʃɪp"
+   },
+   {
+    "id": "w10-05",
+    "en": "feel",
+    "ipa": "fiːl"
+   },
+   {
+    "id": "w10-06",
+    "en": "fill",
+    "ipa": "fɪl"
+   }
+  ]
+ }
 }

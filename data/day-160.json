@@ -1,264 +1,465 @@
 {
-  "day": 160,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Nhờ nhắc lại, xác nhận đã hiểu",
-  "hero": "✅",
-  "goal": "Cuối ngày bạn có thể: xác nhận mình đã hiểu đúng.",
-  "vocab": [
-    {
-      "id": "d160-v01",
-      "en": "could you repeat",
-      "vi": "bạn nhắc lại được không",
-      "emoji": "✅"
-    },
-    {
-      "id": "d160-v02",
-      "en": "do you mean",
-      "vi": "ý bạn là",
-      "emoji": "✅"
-    },
-    {
-      "id": "d160-v03",
-      "en": "so you're saying",
-      "vi": "vậy là bạn đang nói",
-      "emoji": "✅"
-    },
-    {
-      "id": "d160-v04",
-      "en": "let me check",
-      "vi": "để tôi xác nhận",
-      "emoji": "✅"
-    },
-    {
-      "id": "d160-v05",
-      "en": "if I understand correctly",
-      "vi": "nếu tôi hiểu đúng",
-      "emoji": "✅"
-    },
-    {
-      "id": "d160-v06",
-      "en": "just to confirm",
-      "vi": "chỉ để xác nhận",
-      "emoji": "✅"
-    },
-    {
-      "id": "d160-v07",
-      "en": "I'm not sure I got that",
-      "vi": "tôi không chắc mình hiểu",
-      "emoji": "✅"
-    },
-    {
-      "id": "d160-v08",
-      "en": "exactly",
-      "vi": "chính xác",
-      "emoji": "✅"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d160-p01",
-      "en": "Could you repeat that, please?",
-      "vi": "Bạn nhắc lại được không?",
-      "reply_en": "Sure, the meeting is at ten."
-    },
-    {
-      "id": "d160-p02",
-      "en": "Do you mean we start at ten?",
-      "vi": "Ý bạn là chúng ta bắt đầu lúc mười giờ?",
-      "reply_en": "Exactly."
-    },
-    {
-      "id": "d160-p03",
-      "en": "If I understand correctly, I need to send the file today.",
-      "vi": "Nếu tôi hiểu đúng, tôi cần gửi file hôm nay.",
-      "reply_en": "That's right."
-    },
-    {
-      "id": "d160-p04",
-      "en": "Just to confirm, it's room 305, right?",
-      "vi": "Chỉ để xác nhận, là phòng 305 đúng không?",
-      "reply_en": "Yes."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Xác nhận lại",
-    "explain_vi": "Nhắc lại bằng lời của mình: So you're saying...? Do you mean...? If I understand correctly... Cách này giúp tránh hiểu nhầm và cho người kia cơ hội sửa.",
-    "examples": [
-      "So you mean it's free?"
-    ]
+ "day": 160,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Xin đổi lịch và hoàn tiền",
+ "hero": "🔁",
+ "goal": "Trình bày lý do, đề nghị phương án và đạt thỏa thuận.",
+ "vocab": [
+  {
+   "id": "e160-v01",
+   "en": "reschedule",
+   "vi": "dời lịch",
+   "emoji": "🗓️",
+   "ipa": "rɪˈskɛdʒuːl"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d160-v03",
-      "options": [
-        "just to confirm",
-        "let me check",
-        "so you're saying"
-      ],
-      "answer": "so you're saying"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d160-v02",
-      "options": [
-        "do you mean",
-        "just to confirm",
-        "let me check"
-      ],
-      "answer": "do you mean"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d160-v01",
-      "options": [
-        "could you repeat",
-        "so you're saying",
-        "if I understand correctly"
-      ],
-      "answer": "could you repeat"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d160-v06",
-      "options": [
-        "exactly",
-        "could you repeat",
-        "just to confirm"
-      ],
-      "answer": "just to confirm"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "exactly",
-          "chính xác"
-        ],
-        [
-          "could you repeat",
-          "bạn nhắc lại được không"
-        ],
-        [
-          "let me check",
-          "để tôi xác nhận"
-        ],
-        [
-          "if I understand correctly",
-          "nếu tôi hiểu đúng"
-        ],
-        [
-          "do you mean",
-          "ý bạn là"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chính xác",
-      "options": [
-        "if I understand correctly",
-        "could you repeat",
-        "exactly"
-      ],
-      "answer": "exactly"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chỉ để xác nhận",
-      "options": [
-        "if I understand correctly",
-        "exactly",
-        "just to confirm"
-      ],
-      "answer": "just to confirm"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn nhắc lại được không?",
-      "words": [
-        "Could",
-        "please?",
-        "repeat",
-        "that,",
-        "you"
-      ],
-      "answer": "Could you repeat that, please?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Ý bạn là chúng ta bắt đầu lúc mười giờ?",
-      "words": [
-        "mean",
-        "we",
-        "at",
-        "ten?",
-        "Do",
-        "start",
-        "you"
-      ],
-      "answer": "Do you mean we start at ten?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Nếu tôi hiểu đúng, tôi cần gửi file hôm nay.",
-      "words": [
-        "understand",
-        "to",
-        "file",
-        "If",
-        "I",
-        "send",
-        "the",
-        "correctly,",
-        "I",
-        "today.",
-        "need"
-      ],
-      "answer": "If I understand correctly, I need to send the file today."
-    },
-    {
-      "type": "arrange",
-      "vi": "Chỉ để xác nhận, là phòng 305 đúng không?",
-      "words": [
-        "to",
-        "Just",
-        "confirm,",
-        "right?",
-        "it's",
-        "room",
-        "305,"
-      ],
-      "answer": "Just to confirm, it's room 305, right?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Could you ____ that, please?",
-      "options": [
-        "exactly",
-        "repeat"
-      ],
-      "answer": "repeat"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Do you mean we start at ____?",
-      "options": [
-        "exactly",
-        "ten"
-      ],
-      "answer": "ten"
-    }
-  ],
-  "review_from": [
-    158,
-    159
-  ],
-  "speaking": {
-    "scenario_vi": "Xác nhận mình đã hiểu đúng",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 160/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Xác nhận mình đã hiểu đúng\nTÌNH HUỐNG: Xác nhận mình đã hiểu đúng. Bạn đóng vai người giao việc; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Could you repeat that, please?; Do you mean we start at ten?; If I understand correctly, I need to send the file today.; Just to confirm, it's room 305, right?; could you repeat; do you mean; so you're saying; let me check\nCỤM CŨ CẦN GÀI LẠI: How do you say this in English?; What's the word for a person who fixes cars?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e160-v02",
+   "en": "voucher",
+   "vi": "phiếu quy đổi",
+   "emoji": "🎟️",
+   "ipa": "ˈvaʊtʃər"
+  },
+  {
+   "id": "e160-v03",
+   "en": "policy",
+   "vi": "chính sách",
+   "emoji": "📜",
+   "ipa": "ˈpɑːlɪsi"
+  },
+  {
+   "id": "e160-v04",
+   "en": "extra fee",
+   "vi": "phụ phí",
+   "emoji": "💲",
+   "ipa": "ˈɛkstrə fiː"
+  },
+  {
+   "id": "e160-v05",
+   "en": "full refund",
+   "vi": "hoàn lại toàn bộ",
+   "emoji": "💯",
+   "ipa": "fʊl ˈriːfʌnd"
+  },
+  {
+   "id": "e160-v06",
+   "en": "partly",
+   "vi": "một phần",
+   "emoji": "➗",
+   "ipa": "ˈpɑːrtli"
+  },
+  {
+   "id": "e160-v07",
+   "en": "non-refundable",
+   "vi": "không được hoàn",
+   "emoji": "⛔",
+   "ipa": "nɑːn rɪˈfʌndəbəl"
+  },
+  {
+   "id": "e160-v08",
+   "en": "instead of",
+   "vi": "thay vì",
+   "emoji": "🔄",
+   "ipa": "ɪnˈstɛd ʌv"
+  },
+  {
+   "id": "e160-v09",
+   "en": "valid",
+   "vi": "còn hiệu lực",
+   "emoji": "✅",
+   "ipa": "ˈvælɪd"
+  },
+  {
+   "id": "e160-v10",
+   "en": "fair",
+   "vi": "công bằng",
+   "emoji": "⚖️",
+   "ipa": "fɛr"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e160-p01",
+   "en": "I need to reschedule my tour.",
+   "vi": "Tôi cần dời lịch tour.",
+   "reply_en": "What date would suit you?"
+  },
+  {
+   "id": "e160-p02",
+   "en": "Is the ticket refundable?",
+   "vi": "Vé này có được hoàn không?",
+   "reply_en": "Only partly, I'm afraid."
+  },
+  {
+   "id": "e160-p03",
+   "en": "Could I get a voucher instead?",
+   "vi": "Cho tôi nhận phiếu thay được không?",
+   "reply_en": "Yes, it's valid for a year."
+  },
+  {
+   "id": "e160-p04",
+   "en": "That doesn't seem fair.",
+   "vi": "Như vậy có vẻ không công bằng.",
+   "reply_en": "Let me ask my manager."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Thương lượng nhẹ nhàng",
+  "explain_vi": "Nêu lý do (because), đề nghị (Would it be possible to...?), phản đối mềm (That doesn't seem fair), chấp nhận (That would be fine).",
+  "examples": [
+   "Would it be possible to change the date?",
+   "That would be great."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e160-v08",
+   "say": "instead of",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thay vì",
+    "công bằng",
+    "phụ phí"
+   ],
+   "answer": "thay vì",
+   "show": "instead of: thay vì"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e160-v04",
+   "say": "extra fee",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "công bằng",
+    "hoàn lại toàn bộ",
+    "phụ phí"
+   ],
+   "answer": "phụ phí",
+   "show": "extra fee: phụ phí"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e160-v10",
+   "say": "fair",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "fair",
+    "non-refundable",
+    "valid"
+   ],
+   "answer": "fair",
+   "show": "fair: công bằng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e160-v09",
+   "say": "valid",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "policy",
+    "instead of",
+    "valid"
+   ],
+   "answer": "valid",
+   "show": "valid: còn hiệu lực"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "extra fee",
+     "phụ phí"
+    ],
+    [
+     "reschedule",
+     "dời lịch"
+    ],
+    [
+     "full refund",
+     "hoàn lại toàn bộ"
+    ],
+    [
+     "fair",
+     "công bằng"
+    ],
+    [
+     "policy",
+     "chính sách"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "không được hoàn",
+   "options": [
+    "voucher",
+    "non-refundable",
+    "extra fee"
+   ],
+   "answer": "non-refundable"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hoàn lại toàn bộ",
+   "options": [
+    "reschedule",
+    "full refund",
+    "non-refundable"
+   ],
+   "answer": "full refund"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would it be possible ___ the date?",
+   "options": [
+    "change",
+    "to change",
+    "changing"
+   ],
+   "answer": "to change",
+   "show": "Would it be possible to change the date?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The voucher is valid ___ one year.",
+   "options": [
+    "for",
+    "at",
+    "since"
+   ],
+   "answer": "for",
+   "show": "The voucher is valid for one year."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can I have a voucher instead ___ money?",
+   "options": [
+    "of",
+    "than",
+    "to"
+   ],
+   "answer": "of",
+   "show": "Can I have a voucher instead of money?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This fare is ___. You can't get your money back.",
+   "options": [
+    "refundable",
+    "valid",
+    "non-refundable"
+   ],
+   "answer": "non-refundable",
+   "show": "This fare is non-refundable. You can't get your money back."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cho tôi nhận phiếu thay được không?",
+   "words": [
+    "get",
+    "Could",
+    "voucher",
+    "instead",
+    "I",
+    "a"
+   ],
+   "answer": "Could I get a voucher instead",
+   "show": "Could I get a voucher instead?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi cần dời lịch tour.",
+   "words": [
+    "reschedule",
+    "I",
+    "need",
+    "my",
+    "to",
+    "tour"
+   ],
+   "answer": "I need to reschedule my tour",
+   "show": "I need to reschedule my tour."
+  },
+  {
+   "type": "type",
+   "audio_id": "e160-p01",
+   "say": "I need to reschedule my tour.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I need to reschedule my tour."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e160-d01",
+     "who": "A",
+     "en": "Sunny Travel. How can I help?",
+     "vi": "Công ty Sunny Travel xin nghe."
+    },
+    {
+     "id": "e160-d02",
+     "who": "B",
+     "en": "I booked the island tour for Friday, but my son is ill.",
+     "vi": "Tôi đặt tour đảo thứ Sáu nhưng con tôi bị ốm."
+    },
+    {
+     "id": "e160-d03",
+     "who": "A",
+     "en": "I'm sorry to hear that. The ticket is non-refundable.",
+     "vi": "Rất tiếc ạ. Vé này không được hoàn."
+    },
+    {
+     "id": "e160-d04",
+     "who": "B",
+     "en": "Would it be possible to go next week instead?",
+     "vi": "Thay vào đó đi tuần sau được không?"
+    },
+    {
+     "id": "e160-d05",
+     "who": "A",
+     "en": "Yes, but there's a small fee for changing.",
+     "vi": "Được ạ, nhưng có phí đổi ngày."
+    },
+    {
+     "id": "e160-d06",
+     "who": "B",
+     "en": "Could you do it for free? My son really is sick.",
+     "vi": "Miễn phí giúp được không? Con tôi ốm thật mà."
+    },
+    {
+     "id": "e160-d07",
+     "who": "A",
+     "en": "All right. Friday the twentieth, with no extra fee.",
+     "vi": "Vâng. Thứ Sáu ngày 20, không tính phụ phí."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why can't the caller go on Friday?",
+     "options": [
+      "The weather is bad",
+      "The son is ill",
+      "The tour is full"
+     ],
+     "answer": "The son is ill"
+    },
+    {
+     "q": "Is there an extra fee in the end?",
+     "options": [
+      "Yes, a big one",
+      "Yes, a small one",
+      "No"
+     ],
+     "answer": "No"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r160",
+   "text": "Our cancellation policy: cancel seven days before your trip and get a full refund. Cancel three to six days before and get half. Less than three days before, we cannot return money, but you may move your trip once, free of charge, within six months. If we cancel a tour because of bad weather, you can choose another date or get all your money back. Children under five travel free, but please tell us when you book, because we need to bring the right life jackets. Vouchers are valid for one year, and you can give them to a friend. To change your booking, call or write to us before 5 p.m. We do not answer messages at night. Even tour guides need to sleep.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What do you get if you cancel ten days before?",
+     "options": [
+      "Nothing",
+      "A full refund",
+      "Half"
+     ],
+     "answer": "A full refund"
+    },
+    {
+     "q": "What can you do if you cancel one day before?",
+     "options": [
+      "Nothing at all",
+      "Get all your money",
+      "Move the trip once"
+     ],
+     "answer": "Move the trip once"
+    },
+    {
+     "q": "What happens if the company cancels because of the weather?",
+     "options": [
+      "You must pay an extra fee",
+      "You lose your money",
+      "You get another date or your money back"
+     ],
+     "answer": "You get another date or your money back"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi đổi sang ngày khác được không?",
+    "answers": [
+     "Can I change to another day?",
+     "Can I change it to another day?",
+     "Could I change to another day?",
+     "Can I change to a different day?",
+     "Could I change to a different day?",
+     "Can I switch to another day?"
+    ]
+   },
+   {
+    "vi": "Tôi muốn được hoàn tiền.",
+    "answers": [
+     "I would like a refund.",
+     "I want a refund.",
+     "I would like to get a refund."
+    ]
+   },
+   {
+    "audio_id": "e160-d07",
+    "answers": [
+     "All right. Friday the twentieth, with no extra fee."
+    ]
+   },
+   {
+    "audio_id": "e160-d05",
+    "answers": [
+     "Yes, but there's a small fee for changing."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết xin dời ngày đi và hỏi về tiền hoàn lại.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Gọi công ty du lịch xin dời ngày đi",
+  "role": "nhân viên công ty du lịch"
+ },
+ "pron": {
+  "title": "want to, have to nói nhanh",
+  "explain": "Nói nhanh, want to thường thành wanna, have to thành hafta, has to thành hasta. Cần nghe ra, không bắt buộc phải nói như vậy.",
+  "words": [
+   {
+    "id": "w27-01",
+    "en": "want to",
+    "ipa": "wɑːnt tuː"
+   },
+   {
+    "id": "w27-02",
+    "en": "have to",
+    "ipa": "hæv tuː"
+   },
+   {
+    "id": "w27-03",
+    "en": "has to",
+    "ipa": "hæz tuː"
+   },
+   {
+    "id": "w27-04",
+    "en": "I want to go",
+    "ipa": "aɪ wɑːnt tuː ɡoʊ"
+   }
+  ]
+ }
 }

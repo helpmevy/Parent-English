@@ -1,294 +1,574 @@
 {
-  "day": 6,
-  "month": 1,
-  "type": "review",
-  "level": "A1",
-  "title": "Ôn tập ngày 1-5",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học, nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d001-v01",
-      "en": "Hello",
-      "vi": "Xin chào",
-      "pron_vi": "hê-lô",
-      "emoji": "👋"
-    },
-    {
-      "id": "d001-v02",
-      "en": "Hi",
-      "vi": "Chào (thân mật)",
-      "pron_vi": "hai",
-      "emoji": "🙋"
-    },
-    {
-      "id": "d002-v01",
-      "en": "name",
-      "vi": "tên",
-      "pron_vi": "nêm",
-      "emoji": "🏷️"
-    },
-    {
-      "id": "d002-v02",
-      "en": "my",
-      "vi": "của tôi",
-      "pron_vi": "mai",
-      "emoji": "🙋"
-    },
-    {
-      "id": "d003-v01",
-      "en": "Sorry?",
-      "vi": "Xin lỗi, bạn nói gì?",
-      "pron_vi": "xo-ri",
-      "emoji": "🙉"
-    },
-    {
-      "id": "d003-v02",
-      "en": "again",
-      "vi": "lại, lần nữa",
-      "pron_vi": "ơ-ghen",
-      "emoji": "🔁"
-    },
-    {
-      "id": "d004-v01",
-      "en": "spell",
-      "vi": "đánh vần",
-      "pron_vi": "xpel",
-      "emoji": "🔡"
-    },
-    {
-      "id": "d004-v02",
-      "en": "letter",
-      "vi": "chữ cái",
-      "pron_vi": "lét-tơ",
-      "emoji": "🅰️"
-    },
-    {
-      "id": "d005-v01",
-      "en": "ten",
-      "vi": "mười",
-      "pron_vi": "ten",
-      "emoji": "🔟"
-    },
-    {
-      "id": "d005-v02",
-      "en": "eleven",
-      "vi": "mười một",
-      "pron_vi": "i-lê-vần",
-      "emoji": "1️⃣"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d001-p01",
-      "en": "How are you?",
-      "vi": "Bạn khỏe không?",
-      "reply_en": "I'm fine, thank you. And you?"
-    },
-    {
-      "id": "d002-p01",
-      "en": "What's your name?",
-      "vi": "Tên bạn là gì?",
-      "reply_en": "My name is Linh."
-    },
-    {
-      "id": "d003-p01",
-      "en": "Could you say that again, please?",
-      "vi": "Bạn nói lại được không?",
-      "reply_en": "Sure. Hello!"
-    },
-    {
-      "id": "d004-p01",
-      "en": "How do you spell your name?",
-      "vi": "Bạn đánh vần tên thế nào?",
-      "reply_en": "L-I-N-H."
-    },
-    {
-      "id": "d005-p01",
-      "en": "How old are you?",
-      "vi": "Bạn bao nhiêu tuổi?",
-      "reply_en": "I'm thirty-five years old."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 6,
+ "month": 1,
+ "type": "review",
+ "level": "A1",
+ "title": "Ôn tuần 1: Chào hỏi, tên và con số",
+ "hero": "🍎",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: hoa quả.",
+ "vocab": [
+  {
+   "id": "e006-v01",
+   "en": "apple",
+   "vi": "quả táo",
+   "emoji": "🍎",
+   "ipa": "ˈæpəl"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d001-v01",
-      "options": [
-        "eleven",
-        "Hello",
-        "my"
-      ],
-      "answer": "Hello"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d005-v01",
-      "options": [
-        "spell",
-        "Hi",
-        "ten"
-      ],
-      "answer": "ten"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d003-v01",
-      "options": [
-        "eleven",
-        "Sorry?",
-        "again"
-      ],
-      "answer": "Sorry?"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d004-v02",
-      "options": [
-        "Sorry?",
-        "letter",
-        "ten"
-      ],
-      "answer": "letter"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "eleven",
-          "mười một"
-        ],
-        [
-          "letter",
-          "chữ cái"
-        ],
-        [
-          "Sorry?",
-          "Xin lỗi, bạn nói gì?"
-        ],
-        [
-          "Hello",
-          "Xin chào"
-        ],
-        [
-          "Hi",
-          "Chào (thân mật)"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "mười một",
-      "options": [
-        "name",
-        "eleven",
-        "letter"
-      ],
-      "answer": "eleven"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "Xin chào",
-      "options": [
-        "Hello",
-        "ten",
-        "Hi"
-      ],
-      "answer": "Hello"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn khỏe không?",
-      "words": [
-        "are",
-        "you?",
-        "How"
-      ],
-      "answer": "How are you?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tên bạn là gì?",
-      "words": [
-        "your",
-        "name?",
-        "What's"
-      ],
-      "answer": "What's your name?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn nói lại được không?",
-      "words": [
-        "that",
-        "Could",
-        "say",
-        "you",
-        "please?",
-        "again,"
-      ],
-      "answer": "Could you say that again, please?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn đánh vần tên thế nào?",
-      "words": [
-        "your",
-        "do",
-        "name?",
-        "spell",
-        "you",
-        "How"
-      ],
-      "answer": "How do you spell your name?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn bao nhiêu tuổi?",
-      "words": [
-        "How",
-        "old",
-        "you?",
-        "are"
-      ],
-      "answer": "How old are you?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How ____ you?",
-      "options": [
-        "are",
-        "name",
-        "ten"
-      ],
-      "answer": "are"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What's ____ name?",
-      "options": [
-        "your",
-        "name",
-        "letter"
-      ],
-      "answer": "your"
-    }
-  ],
-  "review_from": [
-    1,
-    2,
-    3,
-    4,
-    5
-  ],
-  "speaking": {
-    "scenario_vi": "Gộp lại: chào hỏi, tên, quê, xin nhắc lại, số điện thoại, tuổi",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 6/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Gộp lại: chào hỏi, tên, quê, xin nhắc lại, số điện thoại, tuổi. Bạn đóng vai một người bạn mới quen ở lớp học; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How are you?; What's your name?; Could you say that again, please?; How do you spell your name?; How old are you?\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Ôn tập ngày 1-5\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e006-v02",
+   "en": "banana",
+   "vi": "quả chuối",
+   "emoji": "🍌",
+   "ipa": "bəˈnænə"
+  },
+  {
+   "id": "e006-v03",
+   "en": "orange",
+   "vi": "quả cam, màu cam",
+   "emoji": "🍊",
+   "ipa": "ˈɔːrɪndʒ"
+  },
+  {
+   "id": "e006-v04",
+   "en": "mango",
+   "vi": "quả xoài",
+   "emoji": "🥭",
+   "ipa": "ˈmæŋɡoʊ"
+  },
+  {
+   "id": "e006-v05",
+   "en": "grapes",
+   "vi": "quả nho",
+   "emoji": "🍇",
+   "ipa": "ɡreɪps"
+  },
+  {
+   "id": "e006-v06",
+   "en": "watermelon",
+   "vi": "quả dưa hấu",
+   "emoji": "🍉",
+   "ipa": "ˈwɔːtərˌmɛlən"
+  },
+  {
+   "id": "e006-v07",
+   "en": "pineapple",
+   "vi": "quả dứa",
+   "emoji": "🍍",
+   "ipa": "ˈpaɪnæpəl"
+  },
+  {
+   "id": "e006-v08",
+   "en": "strawberry",
+   "vi": "quả dâu tây",
+   "emoji": "🍓",
+   "ipa": "ˈstrɔːbɛri"
+  },
+  {
+   "id": "e006-v09",
+   "en": "lemon",
+   "vi": "quả chanh vàng",
+   "emoji": "🍋",
+   "ipa": "ˈlɛmən"
+  },
+  {
+   "id": "e006-v10",
+   "en": "coconut",
+   "vi": "quả dừa",
+   "emoji": "🥥",
+   "ipa": "ˈkoʊkəˌnʌt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "d001-p01",
+   "en": "How are you?",
+   "vi": "Bạn khỏe không?",
+   "reply_en": "I'm fine, thank you. And you?"
+  },
+  {
+   "id": "d001-p03",
+   "en": "See you tomorrow.",
+   "vi": "Hẹn gặp lại ngày mai.",
+   "reply_en": "See you!"
+  },
+  {
+   "id": "d004-p03",
+   "en": "Can you spell that, please?",
+   "vi": "Bạn đánh vần giúp tôi được không?",
+   "reply_en": "Sure."
+  },
+  {
+   "id": "d001-p02",
+   "en": "Nice to meet you.",
+   "vi": "Rất vui được gặp bạn.",
+   "reply_en": "Nice to meet you, too."
+  },
+  {
+   "id": "d004-p02",
+   "en": "What's your phone number?",
+   "vi": "Số điện thoại của bạn là gì?",
+   "reply_en": "It's zero nine one ..."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Thank you và You're welcome • am / is / are • Can you...? / Could you...? • Đọc số điện thoại • -teen và -ty",
+  "examples": [
+   "Thank you. - You're welcome.",
+   "I am Linh. = I'm Linh.",
+   "Can you help me, please?",
+   "0-9-1 / 2-3-4 / 5-6-7-8",
+   "thirteen, thirty"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e006-v10",
+   "say": "coconut",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🍌",
+    "🍓",
+    "🥥",
+    "🍇"
+   ],
+   "answer": "🥥",
+   "show": "coconut: quả dừa"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e006-v02",
+   "say": "banana",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🍌",
+    "🥥",
+    "🍋",
+    "🍇"
+   ],
+   "answer": "🍌",
+   "show": "banana: quả chuối"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e006-v07",
+   "say": "pineapple",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🍎",
+    "🍉",
+    "🍇",
+    "🍍"
+   ],
+   "answer": "🍍",
+   "show": "pineapple: quả dứa"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "quả dâu tây",
+   "options": [
+    "strawberry",
+    "lemon",
+    "orange"
+   ],
+   "answer": "strawberry"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "banana",
+     "quả chuối"
+    ],
+    [
+     "mango",
+     "quả xoài"
+    ],
+    [
+     "coconut",
+     "quả dừa"
+    ],
+    [
+     "grapes",
+     "quả nho"
+    ],
+    [
+     "lemon",
+     "quả chanh vàng"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "d001-v04",
+   "say": "Good afternoon",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hiểu",
+    "bốn mươi",
+    "Chào buổi chiều"
+   ],
+   "answer": "Chào buổi chiều",
+   "show": "Good afternoon: Chào buổi chiều"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "d003-v07",
+   "say": "repeat",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hiểu",
+    "nhắc lại",
+    "bốn mươi"
+   ],
+   "answer": "nhắc lại",
+   "show": "repeat: nhắc lại"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "d003-v05",
+   "say": "understand",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "forty",
+    "understand",
+    "Good afternoon"
+   ],
+   "answer": "understand",
+   "show": "understand: hiểu"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "please",
+     "làm ơn"
+    ],
+    [
+     "live",
+     "sống, ở"
+    ],
+    [
+     "understand",
+     "hiểu"
+    ],
+    [
+     "repeat",
+     "nhắc lại"
+    ],
+    [
+     "one, two, three",
+     "một, hai, ba"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ba mươi",
+   "options": [
+    "speak",
+    "thirty",
+    "Good afternoon"
+   ],
+   "answer": "thirty"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bốn mươi",
+   "options": [
+    "twenty",
+    "speak",
+    "forty"
+   ],
+   "answer": "forty"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How ___ you?",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "are",
+   "show": "How are you?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How old is ___ daughter?",
+   "options": [
+    "I",
+    "you",
+    "your"
+   ],
+   "answer": "your",
+   "show": "How old is your daughter?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What does this word ___?",
+   "options": [
+    "meaning",
+    "mean",
+    "means"
+   ],
+   "answer": "mean",
+   "show": "What does this word mean?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How old ___ you?",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "are",
+   "show": "How old are you?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could you say that ___, please?",
+   "options": [
+    "mean",
+    "again",
+    "word"
+   ],
+   "answer": "again",
+   "show": "Could you say that again, please?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Số điện thoại của bạn là gì?",
+   "words": [
+    "phone",
+    "your",
+    "what's",
+    "number"
+   ],
+   "answer": "what's your phone number",
+   "show": "What's your phone number?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn khỏe không?",
+   "words": [
+    "how",
+    "you",
+    "are"
+   ],
+   "answer": "how are you",
+   "show": "How are you?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Rất vui được gặp bạn.",
+   "words": [
+    "you",
+    "nice",
+    "to",
+    "meet"
+   ],
+   "answer": "nice to meet you",
+   "show": "Nice to meet you."
+  },
+  {
+   "type": "type",
+   "audio_id": "d001-p03",
+   "say": "See you tomorrow.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "See you tomorrow."
+  }
+ ],
+ "review_from": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e003-d01",
+     "who": "A",
+     "en": "Please open your book.",
+     "vi": "Mời em mở sách ra."
+    },
+    {
+     "id": "e003-d02",
+     "who": "B",
+     "en": "Sorry? Could you say that again, please?",
+     "vi": "Dạ? Cô nói lại được không ạ?"
+    },
+    {
+     "id": "e003-d03",
+     "who": "A",
+     "en": "Sure. Open your book, please.",
+     "vi": "Được chứ. Em mở sách ra nhé."
+    },
+    {
+     "id": "e003-d04",
+     "who": "B",
+     "en": "Can you speak slowly, please?",
+     "vi": "Cô nói chậm được không ạ?"
+    },
+    {
+     "id": "e003-d05",
+     "who": "A",
+     "en": "Of course. What word don't you understand?",
+     "vi": "Được. Em không hiểu từ nào?"
+    },
+    {
+     "id": "e003-d06",
+     "who": "B",
+     "en": "What does \"book\" mean?",
+     "vi": "\"Book\" nghĩa là gì ạ?"
+    },
+    {
+     "id": "e003-d07",
+     "who": "A",
+     "en": "It means \"sách\".",
+     "vi": "Nghĩa là \"sách\"."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Người học nhờ làm gì đầu tiên?",
+     "options": [
+      "nói lại",
+      "dịch cả câu",
+      "viết ra"
+     ],
+     "answer": "nói lại"
+    },
+    {
+     "q": "Người học không hiểu từ nào?",
+     "options": [
+      "please",
+      "open",
+      "book"
+     ],
+     "answer": "book"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r006",
+   "text": "Today is a good day. Lan meets a new neighbor. \"Good morning! What's your name?\" she asks. \"My name is David,\" he says. \"I'm from England.\" \"Sorry? Can you speak slowly, please?\" \"Sure. I am from England.\" \"How do you spell your name?\" \"D, A, V, I, D.\" \"Nice to meet you, David.\" David is forty-two years old. Lan is thirty-nine.",
+   "vi": "Hôm nay là một ngày đẹp. Lan gặp một người hàng xóm mới. \"Chào buổi sáng! Anh tên gì?\" cô hỏi. \"Tôi tên David,\" anh nói. \"Tôi đến từ nước Anh.\" \"Xin lỗi? Anh nói chậm được không?\" \"Được. Tôi đến từ nước Anh.\" \"Tên anh đánh vần thế nào?\" \"D, A, V, I, D.\" \"Rất vui được gặp anh, David.\" David 42 tuổi. Lan 39 tuổi.",
+   "questions": [
+    {
+     "q": "David đến từ đâu?",
+     "options": [
+      "nước Anh",
+      "Việt Nam",
+      "nước Mỹ"
+     ],
+     "answer": "nước Anh"
+    },
+    {
+     "q": "Lan nhờ David làm gì?",
+     "options": [
+      "viết tên",
+      "gọi điện",
+      "nói chậm"
+     ],
+     "answer": "nói chậm"
+    },
+    {
+     "q": "David bao nhiêu tuổi?",
+     "options": [
+      "42",
+      "24",
+      "39"
+     ],
+     "answer": "42"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi bốn mươi tuổi.",
+    "answers": [
+     "I am forty years old.",
+     "I am forty."
+    ]
+   },
+   {
+    "vi": "Bạn nói chậm lại được không?",
+    "answers": [
+     "Can you speak slowly, please?",
+     "Could you speak slowly, please?"
+    ]
+   },
+   {
+    "vi": "Tên bạn là gì?",
+    "answers": [
+     "What is your name?"
+    ]
+   },
+   {
+    "vi": "Rất vui được gặp bạn.",
+    "answers": [
+     "Nice to meet you."
+    ]
+   },
+   {
+    "audio_id": "e003-d01",
+    "answers": [
+     "Please open your book."
+    ]
+   },
+   {
+    "audio_id": "e003-d04",
+    "answers": [
+     "Can you speak slowly, please?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Chào hỏi và cảm ơn, Giới thiệu tên và quê hương, Khi không hiểu: xin nhắc lại, Đánh vần và số điện thoại, Số từ 10 đến 100 và tuổi",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Hoa quả",
+ "pron": {
+  "title": "Đừng nuốt âm cuối",
+  "explain": "Người Việt hay bỏ âm cuối. Đọc đủ /t/, /d/, /k/, /s/ ở cuối từ: nhẹ nhưng phải có.",
+  "words": [
+   {
+    "id": "w01-01",
+    "en": "nice",
+    "ipa": "naɪs"
+   },
+   {
+    "id": "w01-02",
+    "en": "meet",
+    "ipa": "miːt"
+   },
+   {
+    "id": "w01-03",
+    "en": "good",
+    "ipa": "ɡʊd"
+   },
+   {
+    "id": "w01-04",
+    "en": "eight",
+    "ipa": "eɪt"
+   },
+   {
+    "id": "w01-05",
+    "en": "what",
+    "ipa": "wʌt"
+   },
+   {
+    "id": "w01-06",
+    "en": "thank",
+    "ipa": "θæŋk"
+   }
+  ]
+ }
 }

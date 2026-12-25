@@ -1,288 +1,596 @@
 {
-  "day": 138,
-  "month": 5,
-  "type": "review",
-  "level": "B1",
-  "title": "Ôn tập ngày 133-137",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d133-v01",
-      "en": "colleague",
-      "vi": "đồng nghiệp",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d133-v02",
-      "en": "boss",
-      "vi": "sếp",
-      "emoji": "🧑‍💼"
-    },
-    {
-      "id": "d134-v01",
-      "en": "meeting",
-      "vi": "cuộc họp",
-      "emoji": "📋"
-    },
-    {
-      "id": "d134-v02",
-      "en": "agenda",
-      "vi": "chương trình họp",
-      "emoji": "📋"
-    },
-    {
-      "id": "d135-v01",
-      "en": "introduce yourself",
-      "vi": "tự giới thiệu",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d135-v02",
-      "en": "tell me about",
-      "vi": "hãy kể cho tôi về",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d136-v01",
-      "en": "goal",
-      "vi": "mục tiêu",
-      "emoji": "🚀"
-    },
-    {
-      "id": "d136-v02",
-      "en": "career",
-      "vi": "sự nghiệp",
-      "emoji": "🚀"
-    },
-    {
-      "id": "d137-v01",
-      "en": "I'm good at",
-      "vi": "tôi giỏi",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d137-v02",
-      "en": "I'm not good at",
-      "vi": "tôi không giỏi",
-      "emoji": "⚖️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d133-p01",
-      "en": "I get along well with my colleagues.",
-      "vi": "Tôi hòa hợp với đồng nghiệp.",
-      "reply_en": "That's important."
-    },
-    {
-      "id": "d134-p01",
-      "en": "Let's get started.",
-      "vi": "Chúng ta bắt đầu nhé.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d135-p01",
-      "en": "Tell me about yourself.",
-      "vi": "Hãy kể cho tôi về bản thân bạn.",
-      "reply_en": "Sure, my name is Linh."
-    },
-    {
-      "id": "d136-p01",
-      "en": "What are your goals for the future?",
-      "vi": "Mục tiêu tương lai của bạn là gì?",
-      "reply_en": "I want to improve my English."
-    },
-    {
-      "id": "d137-p01",
-      "en": "I'm good at solving problems.",
-      "vi": "Tôi giỏi giải quyết vấn đề.",
-      "reply_en": "That's a useful skill."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 138,
+ "month": 5,
+ "type": "review",
+ "level": "A2",
+ "title": "Ôn tuần 3: Tả người và nơi chốn",
+ "hero": "🩳",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 12 từ có hình: quần áo và phụ kiện.",
+ "vocab": [
+  {
+   "id": "e138-v01",
+   "en": "shorts",
+   "vi": "quần đùi",
+   "emoji": "🩳",
+   "ipa": "ʃɔːrts"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d134-v02",
-      "options": [
-        "agenda",
-        "I'm good at",
-        "tell me about"
-      ],
-      "answer": "agenda"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d134-v01",
-      "options": [
-        "I'm good at",
-        "goal",
-        "meeting"
-      ],
-      "answer": "meeting"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d137-v02",
-      "options": [
-        "goal",
-        "career",
-        "I'm not good at"
-      ],
-      "answer": "I'm not good at"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d133-v01",
-      "options": [
-        "agenda",
-        "colleague",
-        "career"
-      ],
-      "answer": "colleague"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "meeting",
-          "cuộc họp"
-        ],
-        [
-          "agenda",
-          "chương trình họp"
-        ],
-        [
-          "boss",
-          "sếp"
-        ],
-        [
-          "I'm good at",
-          "tôi giỏi"
-        ],
-        [
-          "tell me about",
-          "hãy kể cho tôi về"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tôi giỏi",
-      "options": [
-        "I'm good at",
-        "tell me about",
-        "goal"
-      ],
-      "answer": "I'm good at"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đồng nghiệp",
-      "options": [
-        "I'm good at",
-        "colleague",
-        "agenda"
-      ],
-      "answer": "colleague"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi hòa hợp với đồng nghiệp.",
-      "words": [
-        "colleagues.",
-        "get",
-        "with",
-        "my",
-        "I",
-        "along",
-        "well"
-      ],
-      "answer": "I get along well with my colleagues."
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúng ta bắt đầu nhé.",
-      "words": [
-        "Let's",
-        "started.",
-        "get"
-      ],
-      "answer": "Let's get started."
-    },
-    {
-      "type": "arrange",
-      "vi": "Hãy kể cho tôi về bản thân bạn.",
-      "words": [
-        "yourself.",
-        "me",
-        "about",
-        "Tell"
-      ],
-      "answer": "Tell me about yourself."
-    },
-    {
-      "type": "arrange",
-      "vi": "Mục tiêu tương lai của bạn là gì?",
-      "words": [
-        "are",
-        "for",
-        "the",
-        "goals",
-        "your",
-        "future?",
-        "What"
-      ],
-      "answer": "What are your goals for the future?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi giỏi giải quyết vấn đề.",
-      "words": [
-        "good",
-        "at",
-        "solving",
-        "problems.",
-        "I'm"
-      ],
-      "answer": "I'm good at solving problems."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I get ____ well with my colleagues.",
-      "options": [
-        "meeting",
-        "along",
-        "agenda"
-      ],
-      "answer": "along"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Let's get ____.",
-      "options": [
-        "boss",
-        "colleague",
-        "started"
-      ],
-      "answer": "started"
-    }
-  ],
-  "review_from": [
-    133,
-    134,
-    135,
-    136,
-    137
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Công việc hằng ngày, đồng nghiệp; Họp, nhờ báo cáo; Phỏng vấn đơn giản; Kế hoạch nghề nghiệp; Điểm mạnh, điểm yếu",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 138/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Công việc hằng ngày, đồng nghiệp; Họp, nhờ báo cáo; Phỏng vấn đơn giản; Kế hoạch nghề nghiệp; Điểm mạnh, điểm yếu. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I get along well with my colleagues.; Let's get started.; Tell me about yourself.; What are your goals for the future?; I'm good at solving problems.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Công việc hằng ngày, đồng nghiệp, Họp, nhờ báo cáo, Phỏng vấn đơn giản, Kế hoạch nghề nghiệp, Điểm mạnh, điểm yếu\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e138-v02",
+   "en": "sneakers",
+   "vi": "giày thể thao",
+   "emoji": "👟",
+   "ipa": "ˈsniːkərz"
+  },
+  {
+   "id": "e138-v03",
+   "en": "sandals",
+   "vi": "dép quai hậu",
+   "emoji": "👡",
+   "ipa": "ˈsændəlz"
+  },
+  {
+   "id": "e138-v04",
+   "en": "boots",
+   "vi": "giày bốt, ủng",
+   "emoji": "👢",
+   "ipa": "buːts"
+  },
+  {
+   "id": "e138-v05",
+   "en": "cap",
+   "vi": "mũ lưỡi trai",
+   "emoji": "🧢",
+   "ipa": "kæp"
+  },
+  {
+   "id": "e138-v06",
+   "en": "belt",
+   "vi": "thắt lưng",
+   "emoji": "~belt",
+   "ipa": "bɛlt"
+  },
+  {
+   "id": "e138-v07",
+   "en": "scarf",
+   "vi": "khăn quàng cổ",
+   "emoji": "🧣",
+   "ipa": "skɑːrf"
+  },
+  {
+   "id": "e138-v08",
+   "en": "handbag",
+   "vi": "túi xách tay",
+   "emoji": "👜",
+   "ipa": "ˈhændbæɡ"
+  },
+  {
+   "id": "e138-v09",
+   "en": "watch",
+   "vi": "đồng hồ đeo tay",
+   "emoji": "⌚",
+   "ipa": "wɑːtʃ"
+  },
+  {
+   "id": "e138-v10",
+   "en": "sunglasses",
+   "vi": "kính râm",
+   "emoji": "🕶️",
+   "ipa": "ˈsʌŋɡlæsɪz"
+  },
+  {
+   "id": "e138-v11",
+   "en": "ring",
+   "vi": "cái nhẫn",
+   "emoji": "💍",
+   "ipa": "rɪŋ"
+  },
+  {
+   "id": "e138-v12",
+   "en": "necklace",
+   "vi": "dây chuyền",
+   "emoji": "📿",
+   "ipa": "ˈnɛkləs"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e134-p03",
+   "en": "He's so patient with children.",
+   "vi": "Anh ấy rất kiên nhẫn với trẻ con.",
+   "reply_en": "That's a gift."
+  },
+  {
+   "id": "e136-p02",
+   "en": "It's a place where you can buy bread.",
+   "vi": "Đó là nơi mua được bánh mì.",
+   "reply_en": "A bakery!"
+  },
+  {
+   "id": "e134-p01",
+   "en": "What's she like?",
+   "vi": "Tính cô ấy thế nào?",
+   "reply_en": "She's cheerful and very kind."
+  },
+  {
+   "id": "e136-p04",
+   "en": "That's the school where my children study.",
+   "vi": "Đó là trường các con tôi học.",
+   "reply_en": "Is it a good one?"
+  },
+  {
+   "id": "e133-p04",
+   "en": "She looks like her mother.",
+   "vi": "Cô ấy giống mẹ.",
+   "reply_en": "Yes, the same smile."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Tả ngoại hình • What's he like? khác look like • who, which, that • where nối với nơi chốn • Mẫu nói vòng",
+  "examples": [
+   "She has brown eyes.",
+   "What's your boss like?",
+   "the girl who sings",
+   "a shop where they sell flowers",
+   "It's used for cutting paper."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e138-v05",
+   "say": "cap",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🕶️",
+    "🧢",
+    "👟",
+    "🩳"
+   ],
+   "answer": "🧢",
+   "show": "cap: mũ lưỡi trai"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e138-v07",
+   "say": "scarf",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🕶️",
+    "🩳",
+    "👜",
+    "🧣"
+   ],
+   "answer": "🧣",
+   "show": "scarf: khăn quàng cổ"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e138-v06",
+   "say": "belt",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "👟",
+    "👡",
+    "📿",
+    "~belt"
+   ],
+   "answer": "~belt",
+   "show": "belt: thắt lưng"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "kính râm",
+   "options": [
+    "cap",
+    "sunglasses",
+    "ring"
+   ],
+   "answer": "sunglasses"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "sneakers",
+     "giày thể thao"
+    ],
+    [
+     "ring",
+     "cái nhẫn"
+    ],
+    [
+     "belt",
+     "thắt lưng"
+    ],
+    [
+     "sunglasses",
+     "kính râm"
+    ],
+    [
+     "cap",
+     "mũ lưỡi trai"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e137-v01",
+   "say": "a kind of",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "một loại",
+    "được dùng để",
+    "trường mẫu giáo"
+   ],
+   "answer": "một loại",
+   "show": "a kind of: một loại"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e134-v08",
+   "say": "talkative",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hay nói",
+    "đeo kính",
+    "bên tay phải"
+   ],
+   "answer": "hay nói",
+   "show": "talkative: hay nói"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e136-v04",
+   "say": "factory",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "plastic",
+    "used for",
+    "factory"
+   ],
+   "answer": "factory",
+   "show": "factory: nhà máy"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "on the right",
+     "bên tay phải"
+    ],
+    [
+     "wear glasses",
+     "đeo kính"
+    ],
+    [
+     "plastic",
+     "chất nhựa"
+    ],
+    [
+     "thing",
+     "đồ vật, cái"
+    ],
+    [
+     "used for",
+     "được dùng để"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chăm chỉ",
+   "options": [
+    "thing",
+    "hard-working",
+    "talkative"
+   ],
+   "answer": "hard-working"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chất nhựa",
+   "options": [
+    "hard-working",
+    "plastic",
+    "factory"
+   ],
+   "answer": "plastic"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "A preschool is a place ___ small children learn and play.",
+   "options": [
+    "where",
+    "which",
+    "who"
+   ],
+   "answer": "where",
+   "show": "A preschool is a place where small children learn and play."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's a ___ of fruit.",
+   "options": [
+    "kind",
+    "kinds",
+    "kindly"
+   ],
+   "answer": "kind",
+   "show": "It's a kind of fruit."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This table is made ___ wood.",
+   "options": [
+    "at",
+    "by",
+    "of"
+   ],
+   "answer": "of",
+   "show": "This table is made of wood."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I know a shop ___ sells fresh bread.",
+   "options": [
+    "what",
+    "which",
+    "who"
+   ],
+   "answer": "which",
+   "show": "I know a shop which sells fresh bread."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This is the cake ___ my daughter made.",
+   "options": [
+    "that",
+    "what",
+    "who"
+   ],
+   "answer": "that",
+   "show": "This is the cake that my daughter made."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đó là trường các con tôi học.",
+   "words": [
+    "children",
+    "That's",
+    "the",
+    "my",
+    "study",
+    "school",
+    "where"
+   ],
+   "answer": "That's the school where my children study",
+   "show": "That's the school where my children study."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đó là nơi mua được bánh mì.",
+   "words": [
+    "can",
+    "bread",
+    "a",
+    "where",
+    "buy",
+    "you",
+    "it's",
+    "place"
+   ],
+   "answer": "it's a place where you can buy bread",
+   "show": "It's a place where you can buy bread."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy giống mẹ.",
+   "words": [
+    "looks",
+    "she",
+    "her",
+    "mother",
+    "like"
+   ],
+   "answer": "she looks like her mother",
+   "show": "She looks like her mother."
+  },
+  {
+   "type": "type",
+   "audio_id": "e133-p04",
+   "say": "She looks like her mother.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She looks like her mother."
+  }
+ ],
+ "review_from": [
+  133,
+  134,
+  135,
+  136,
+  137
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e135-d01",
+     "who": "A",
+     "en": "Is this your school photo? Which one are you?",
+     "vi": "Ảnh thời đi học đây à? Bạn là người nào?"
+    },
+    {
+     "id": "e135-d02",
+     "who": "B",
+     "en": "I'm the girl who is standing at the back.",
+     "vi": "Mình là cô đứng phía sau."
+    },
+    {
+     "id": "e135-d03",
+     "who": "A",
+     "en": "And the boy who is holding the flag?",
+     "vi": "Thế cậu bé cầm cờ?"
+    },
+    {
+     "id": "e135-d04",
+     "who": "B",
+     "en": "That's the boy who became my husband!",
+     "vi": "Đó là cậu sau này thành chồng mình!"
+    },
+    {
+     "id": "e135-d05",
+     "who": "A",
+     "en": "No! The one that has big ears?",
+     "vi": "Không thể nào! Cậu tai to ấy?"
+    },
+    {
+     "id": "e135-d06",
+     "who": "B",
+     "en": "Shh. He's in the kitchen.",
+     "vi": "Suỵt. Anh ấy đang trong bếp."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where is the speaker in the photo?",
+     "options": [
+      "Standing at the back",
+      "Holding the flag",
+      "Sitting in the middle"
+     ],
+     "answer": "Standing at the back"
+    },
+    {
+     "q": "Who was holding the flag?",
+     "options": [
+      "The future husband",
+      "The teacher",
+      "A brother"
+     ],
+     "answer": "The future husband"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r138",
+   "text": "At a family party, my little nephew asked me to guess a word. \"It's a person,\" he said, \"who is very tall, has gray hair and wears glasses. He is patient, but he sometimes falls asleep in his chair. He lives in a house where there are many plants, and he has a dog that is older than me.\" I guessed the mail carrier, the doctor and the man who sells bananas. \"No!\" he shouted. Then he pointed at the chair in the corner. My father was there, sleeping with his mouth open. The dog was under the chair. We tried not to laugh, but my father woke up and asked what was so funny.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Who was the nephew describing?",
+     "options": [
+      "His grandfather",
+      "A mail carrier",
+      "A doctor"
+     ],
+     "answer": "His grandfather"
+    },
+    {
+     "q": "What does the man sometimes do?",
+     "options": [
+      "Falls asleep in his chair",
+      "Shouts at the dog",
+      "Sells bananas"
+     ],
+     "answer": "Falls asleep in his chair"
+    },
+    {
+     "q": "Where was the dog?",
+     "options": [
+      "Under the chair",
+      "In the garden",
+      "On the bed"
+     ],
+     "answer": "Under the chair"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đây là nơi tôi làm việc.",
+    "answers": [
+     "This is where I work.",
+     "This is the place where I work."
+    ]
+   },
+   {
+    "vi": "Tôi cần một chỗ yên tĩnh để đọc sách.",
+    "answers": [
+     "I need a quiet place where I can read.",
+     "I need a quiet place to read.",
+     "I need somewhere quiet to read."
+    ]
+   },
+   {
+    "vi": "Cô ấy có mái tóc ngắn màu đen.",
+    "answers": [
+     "She has short black hair.",
+     "Her hair is short and black."
+    ]
+   },
+   {
+    "vi": "Anh ấy rất chăm chỉ và thật thà.",
+    "answers": [
+     "He is very hard-working and honest.",
+     "He is very honest and hard-working.",
+     "He is very hardworking and honest.",
+     "He is very honest and hardworking."
+    ]
+   },
+   {
+    "audio_id": "e135-d02",
+    "answers": [
+     "I'm the girl who is standing at the back."
+    ]
+   },
+   {
+    "audio_id": "e135-d05",
+    "answers": [
+     "No! The one that has big ears?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Tả ngoại hình, Tả tính cách, Người mà, cái mà: who, which, that, Nơi mà: where, Quên từ thì nói vòng",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Quần áo và phụ kiện",
+ "pron": {
+  "title": "Phân biệt /v/, /w/, /b/",
+  "explain": "v: răng trên chạm nhẹ môi dưới rồi rung. w: chu tròn môi rồi mở. b: mím hai môi rồi bật.",
+  "words": [
+   {
+    "id": "w23-01",
+    "en": "vest",
+    "ipa": "vɛst"
+   },
+   {
+    "id": "w23-02",
+    "en": "west",
+    "ipa": "wɛst"
+   },
+   {
+    "id": "w23-03",
+    "en": "best",
+    "ipa": "bɛst"
+   },
+   {
+    "id": "w23-04",
+    "en": "vet",
+    "ipa": "vɛt"
+   },
+   {
+    "id": "w23-05",
+    "en": "wet",
+    "ipa": "wɛt"
+   },
+   {
+    "id": "w23-06",
+    "en": "bet",
+    "ipa": "bɛt"
+   }
+  ]
+ }
 }

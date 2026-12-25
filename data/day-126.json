@@ -1,295 +1,583 @@
 {
-  "day": 126,
-  "month": 5,
-  "type": "review",
-  "level": "B1",
-  "title": "Ôn tập ngày 121-125",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d121-v01",
-      "en": "in my opinion",
-      "vi": "theo ý kiến của tôi",
-      "emoji": "💭"
-    },
-    {
-      "id": "d121-v02",
-      "en": "I think that",
-      "vi": "tôi nghĩ rằng",
-      "emoji": "💭"
-    },
-    {
-      "id": "d122-v01",
-      "en": "I agree",
-      "vi": "tôi đồng ý",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d122-v02",
-      "en": "I totally agree",
-      "vi": "tôi hoàn toàn đồng ý",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d123-v01",
-      "en": "bigger than",
-      "vi": "lớn hơn",
-      "emoji": "📊"
-    },
-    {
-      "id": "d123-v02",
-      "en": "cheaper than",
-      "vi": "rẻ hơn",
-      "emoji": "📊"
-    },
-    {
-      "id": "d124-v01",
-      "en": "the biggest",
-      "vi": "lớn nhất",
-      "emoji": "🏆"
-    },
-    {
-      "id": "d124-v02",
-      "en": "the cheapest",
-      "vi": "rẻ nhất",
-      "emoji": "🏆"
-    },
-    {
-      "id": "d125-v01",
-      "en": "because",
-      "vi": "bởi vì",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d125-v02",
-      "en": "so",
-      "vi": "nên",
-      "emoji": "🧩"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d121-p01",
-      "en": "In my opinion, it's a good idea.",
-      "vi": "Theo tôi, đó là ý hay.",
-      "reply_en": "Why do you think so?"
-    },
-    {
-      "id": "d122-p01",
-      "en": "I totally agree with you.",
-      "vi": "Tôi hoàn toàn đồng ý với bạn.",
-      "reply_en": "Great minds think alike."
-    },
-    {
-      "id": "d123-p01",
-      "en": "This phone is cheaper than that one.",
-      "vi": "Chiếc điện thoại này rẻ hơn chiếc kia.",
-      "reply_en": "But is it better?"
-    },
-    {
-      "id": "d124-p01",
-      "en": "This is the best restaurant in town.",
-      "vi": "Đây là nhà hàng ngon nhất thành phố.",
-      "reply_en": "Really?"
-    },
-    {
-      "id": "d125-p01",
-      "en": "I like this city because it's quiet.",
-      "vi": "Tôi thích thành phố này vì nó yên tĩnh.",
-      "reply_en": "Me too."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 126,
+ "month": 5,
+ "type": "review",
+ "level": "A2",
+ "title": "Ôn tuần 1: Bạn đã bao giờ",
+ "hero": "⚽",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: thể thao.",
+ "vocab": [
+  {
+   "id": "e126-v01",
+   "en": "soccer",
+   "vi": "bóng đá",
+   "emoji": "⚽",
+   "ipa": "ˈsɑːkər"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d122-v01",
-      "options": [
-        "so",
-        "I totally agree",
-        "I agree"
-      ],
-      "answer": "I agree"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d123-v02",
-      "options": [
-        "in my opinion",
-        "so",
-        "cheaper than"
-      ],
-      "answer": "cheaper than"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d124-v02",
-      "options": [
-        "I think that",
-        "the cheapest",
-        "bigger than"
-      ],
-      "answer": "the cheapest"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d125-v02",
-      "options": [
-        "so",
-        "I think that",
-        "because"
-      ],
-      "answer": "so"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "the biggest",
-          "lớn nhất"
-        ],
-        [
-          "cheaper than",
-          "rẻ hơn"
-        ],
-        [
-          "in my opinion",
-          "theo ý kiến của tôi"
-        ],
-        [
-          "I totally agree",
-          "tôi hoàn toàn đồng ý"
-        ],
-        [
-          "I think that",
-          "tôi nghĩ rằng"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "rẻ hơn",
-      "options": [
-        "the biggest",
-        "bigger than",
-        "cheaper than"
-      ],
-      "answer": "cheaper than"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tôi hoàn toàn đồng ý",
-      "options": [
-        "I agree",
-        "I totally agree",
-        "I think that"
-      ],
-      "answer": "I totally agree"
-    },
-    {
-      "type": "arrange",
-      "vi": "Theo tôi, đó là ý hay.",
-      "words": [
-        "opinion,",
-        "In",
-        "idea.",
-        "a",
-        "good",
-        "it's",
-        "my"
-      ],
-      "answer": "In my opinion, it's a good idea."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi hoàn toàn đồng ý với bạn.",
-      "words": [
-        "agree",
-        "totally",
-        "I",
-        "with",
-        "you."
-      ],
-      "answer": "I totally agree with you."
-    },
-    {
-      "type": "arrange",
-      "vi": "Chiếc điện thoại này rẻ hơn chiếc kia.",
-      "words": [
-        "than",
-        "one.",
-        "is",
-        "that",
-        "cheaper",
-        "This",
-        "phone"
-      ],
-      "answer": "This phone is cheaper than that one."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đây là nhà hàng ngon nhất thành phố.",
-      "words": [
-        "is",
-        "the",
-        "in",
-        "town.",
-        "This",
-        "best",
-        "restaurant"
-      ],
-      "answer": "This is the best restaurant in town."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thích thành phố này vì nó yên tĩnh.",
-      "words": [
-        "this",
-        "I",
-        "like",
-        "city",
-        "because",
-        "it's",
-        "quiet."
-      ],
-      "answer": "I like this city because it's quiet."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "In my opinion, it's a good ____.",
-      "options": [
-        "idea",
-        "because",
-        "so"
-      ],
-      "answer": "idea"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I totally agree with ____.",
-      "options": [
-        "because",
-        "so",
-        "you"
-      ],
-      "answer": "you"
-    }
-  ],
-  "review_from": [
-    121,
-    122,
-    123,
-    124,
-    125
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Nêu ý kiến; Đồng ý, không đồng ý lịch sự; So sánh hơn; So sánh nhất; Nêu lý do",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 126/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Nêu ý kiến; Đồng ý, không đồng ý lịch sự; So sánh hơn; So sánh nhất; Nêu lý do. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): In my opinion, it's a good idea.; I totally agree with you.; This phone is cheaper than that one.; This is the best restaurant in town.; I like this city because it's quiet.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Nêu ý kiến, Đồng ý, không đồng ý lịch sự, So sánh hơn, So sánh nhất, Nêu lý do\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e126-v02",
+   "en": "basketball",
+   "vi": "bóng rổ",
+   "emoji": "🏀",
+   "ipa": "ˈbæskɪtˌbɔːl"
+  },
+  {
+   "id": "e126-v03",
+   "en": "volleyball",
+   "vi": "bóng chuyền",
+   "emoji": "🏐",
+   "ipa": "ˈvɑːlɪˌbɔːl"
+  },
+  {
+   "id": "e126-v04",
+   "en": "badminton",
+   "vi": "cầu lông",
+   "emoji": "🏸",
+   "ipa": "ˈbædmɪntən"
+  },
+  {
+   "id": "e126-v05",
+   "en": "tennis",
+   "vi": "quần vợt",
+   "emoji": "🎾",
+   "ipa": "ˈtɛnɪs"
+  },
+  {
+   "id": "e126-v06",
+   "en": "table tennis",
+   "vi": "bóng bàn",
+   "emoji": "🏓",
+   "ipa": "ˈteɪbəl ˈtɛnɪs"
+  },
+  {
+   "id": "e126-v07",
+   "en": "run",
+   "vi": "chạy",
+   "emoji": "🏃",
+   "ipa": "rʌn"
+  },
+  {
+   "id": "e126-v08",
+   "en": "jump",
+   "vi": "nhảy lên",
+   "emoji": "🦘",
+   "ipa": "dʒʌmp"
+  },
+  {
+   "id": "e126-v09",
+   "en": "throw",
+   "vi": "ném",
+   "emoji": "🤾",
+   "ipa": "θroʊ"
+  },
+  {
+   "id": "e126-v10",
+   "en": "kick",
+   "vi": "đá bằng chân",
+   "emoji": "🦵",
+   "scene": [
+    "⚽"
+   ],
+   "ipa": "kɪk"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e124-p01",
+   "en": "I've been to Japan. I went in 2019.",
+   "vi": "Tôi đã đến Nhật. Tôi đi năm 2019.",
+   "reply_en": "What did you like best?"
+  },
+  {
+   "id": "e124-p04",
+   "en": "It was amazing. I've never forgotten it.",
+   "vi": "Tuyệt vời. Tôi chưa bao giờ quên.",
+   "reply_en": "I can imagine."
+  },
+  {
+   "id": "e121-p04",
+   "en": "I've never ridden a horse.",
+   "vi": "Tôi chưa bao giờ cưỡi ngựa.",
+   "reply_en": "You should try it."
+  },
+  {
+   "id": "e124-p03",
+   "en": "When did you first try pho?",
+   "vi": "Lần đầu bạn ăn phở là khi nào?",
+   "reply_en": "When I was about four."
+  },
+  {
+   "id": "e121-p02",
+   "en": "Have you ever tried sushi?",
+   "vi": "Bạn ăn sushi bao giờ chưa?",
+   "reply_en": "No, I haven't. Is it good?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "have + quá khứ phân từ • Ba dạng của động từ • been to và gone to • Khi nào dùng thì nào • So sánh nhất + I've ever",
+  "examples": [
+   "Have you ever seen the sea?",
+   "I saw it yesterday.",
+   "I've been to Hue.",
+   "I've met her.",
+   "the most beautiful place I've ever seen"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e126-v03",
+   "say": "volleyball",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🏐",
+    "🏸",
+    "🤾",
+    "🦵 ⚽"
+   ],
+   "answer": "🏐",
+   "show": "volleyball: bóng chuyền"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e126-v04",
+   "say": "badminton",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🏃",
+    "🏀",
+    "🏸",
+    "🦘"
+   ],
+   "answer": "🏸",
+   "show": "badminton: cầu lông"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e126-v07",
+   "say": "run",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🤾",
+    "🦘",
+    "🏸",
+    "🏃"
+   ],
+   "answer": "🏃",
+   "show": "run: chạy"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bóng rổ",
+   "options": [
+    "table tennis",
+    "basketball",
+    "run"
+   ],
+   "answer": "basketball"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "badminton",
+     "cầu lông"
+    ],
+    [
+     "table tennis",
+     "bóng bàn"
+    ],
+    [
+     "basketball",
+     "bóng rổ"
+    ],
+    [
+     "throw",
+     "ném"
+    ],
+    [
+     "volleyball",
+     "bóng chuyền"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e122-v06",
+   "say": "written",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cá heo",
+    "đã viết (phân từ)",
+    "đã ăn (phân từ)"
+   ],
+   "answer": "đã viết (phân từ)",
+   "show": "written: đã viết (phân từ)"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e123-v09",
+   "say": "around here",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đã lái (phân từ)",
+    "quanh đây",
+    "cá heo"
+   ],
+   "answer": "quanh đây",
+   "show": "around here: quanh đây"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e123-v07",
+   "say": "island",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "island",
+    "eaten",
+    "driven"
+   ],
+   "answer": "island",
+   "show": "island: hòn đảo"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "snow",
+     "tuyết"
+    ],
+    [
+     "island",
+     "hòn đảo"
+    ],
+    [
+     "around here",
+     "quanh đây"
+    ],
+    [
+     "ever",
+     "đã từng"
+    ],
+    [
+     "would love to",
+     "rất muốn được"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đã từng",
+   "options": [
+    "snow",
+    "ever",
+    "zoo"
+   ],
+   "answer": "ever"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "leo núi",
+   "options": [
+    "eaten",
+    "written",
+    "climbing"
+   ],
+   "answer": "climbing"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I have ___ to Nha Trang three times. I love it.",
+   "options": [
+    "go",
+    "gone",
+    "been"
+   ],
+   "answer": "been",
+   "show": "I have been to Nha Trang three times. I love it."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Have you ever ___ in a plane?",
+   "options": [
+    "flown",
+    "flew",
+    "fly"
+   ],
+   "answer": "flown",
+   "show": "Have you ever flown in a plane?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It was one of the best ___ of my life.",
+   "options": [
+    "daily",
+    "days",
+    "day"
+   ],
+   "answer": "days",
+   "show": "It was one of the best days of my life."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "No, I ___. I've never done it.",
+   "options": [
+    "don't",
+    "haven't",
+    "didn't"
+   ],
+   "answer": "haven't",
+   "show": "No, I haven't. I've never done it."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I have ___ that movie twice.",
+   "options": [
+    "saw",
+    "see",
+    "seen"
+   ],
+   "answer": "seen",
+   "show": "I have seen that movie twice."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi đã đến Nhật. Tôi đi năm 2019.",
+   "words": [
+    "went",
+    "2019",
+    "Japan.",
+    "been",
+    "in",
+    "to",
+    "I've",
+    "I"
+   ],
+   "answer": "I've been to Japan. I went in 2019",
+   "show": "I've been to Japan. I went in 2019."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi chưa bao giờ cưỡi ngựa.",
+   "words": [
+    "I've",
+    "never",
+    "a",
+    "horse",
+    "ridden"
+   ],
+   "answer": "I've never ridden a horse",
+   "show": "I've never ridden a horse."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tuyệt vời. Tôi chưa bao giờ quên.",
+   "words": [
+    "I've",
+    "was",
+    "it",
+    "forgotten",
+    "it",
+    "never",
+    "amazing."
+   ],
+   "answer": "it was amazing. I've never forgotten it",
+   "show": "It was amazing. I've never forgotten it."
+  },
+  {
+   "type": "type",
+   "audio_id": "e121-p04",
+   "say": "I've never ridden a horse.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I've never ridden a horse."
+  }
+ ],
+ "review_from": [
+  121,
+  122,
+  123,
+  124,
+  125
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e124-d01",
+     "who": "A",
+     "en": "Have you ever been to a big festival?",
+     "vi": "Bạn từng dự lễ hội lớn nào chưa?"
+    },
+    {
+     "id": "e124-d02",
+     "who": "B",
+     "en": "Yes, I've been to the Hue Festival.",
+     "vi": "Rồi, mình đã đi Festival Huế."
+    },
+    {
+     "id": "e124-d03",
+     "who": "A",
+     "en": "Really? When did you go?",
+     "vi": "Thật à? Đi hồi nào?"
+    },
+    {
+     "id": "e124-d04",
+     "who": "B",
+     "en": "I went in 2018, during the summer break.",
+     "vi": "Năm 2018, vào kỳ nghỉ hè."
+    },
+    {
+     "id": "e124-d05",
+     "who": "A",
+     "en": "What did you see?",
+     "vi": "Bạn xem gì ở đó?"
+    },
+    {
+     "id": "e124-d06",
+     "who": "B",
+     "en": "We saw a parade with beautiful costumes. It was amazing.",
+     "vi": "Xem diễu hành với trang phục rất đẹp. Tuyệt vời."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which festival did the second speaker visit?",
+     "options": [
+      "The Hue Festival",
+      "A flower festival",
+      "A music festival"
+     ],
+     "answer": "The Hue Festival"
+    },
+    {
+     "q": "When did they go?",
+     "options": [
+      "In 2018",
+      "Last month",
+      "In 2019"
+     ],
+     "answer": "In 2018"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r126",
+   "text": "\"Have you ever done something really brave?\" my granddaughter asked. I thought for a long time. I have never climbed a high mountain. I have never flown in a balloon. I have been abroad only once. Then I remembered. In 1999, there was a big flood in our village. The water came into the house at night. I put my two children on the table and went outside to call for help. I couldn't swim well. I have never been so scared in my life. A neighbor came with a small boat. My granddaughter was quiet. Then she said, \"That's braver than a balloon.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How many times has the writer been abroad?",
+     "options": [
+      "Never",
+      "Once",
+      "Many times"
+     ],
+     "answer": "Once"
+    },
+    {
+     "q": "What happened in 1999?",
+     "options": [
+      "The family moved",
+      "There was a flood",
+      "There was a fire"
+     ],
+     "answer": "There was a flood"
+    },
+    {
+     "q": "Who helped the family?",
+     "options": [
+      "A neighbor with a boat",
+      "The police",
+      "The granddaughter"
+     ],
+     "answer": "A neighbor with a boat"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi rất muốn đến đó lần nữa.",
+    "answers": [
+     "I would love to go there again.",
+     "I would love to go back there.",
+     "I would love to visit it again."
+    ]
+   },
+   {
+    "vi": "Anh ấy đi chợ rồi.",
+    "answers": [
+     "He has gone to the market.",
+     "He went to the market."
+    ]
+   },
+   {
+    "vi": "Bạn đã bao giờ đến Huế chưa?",
+    "answers": [
+     "Have you ever been to Hue?",
+     "Have you ever visited Hue?"
+    ]
+   },
+   {
+    "vi": "Bạn đến Đà Lạt mấy lần rồi?",
+    "answers": [
+     "How many times have you been to Da Lat?",
+     "How many times have you visited Da Lat?"
+    ]
+   },
+   {
+    "audio_id": "e124-d04",
+    "answers": [
+     "I went in 2018, during the summer break."
+    ]
+   },
+   {
+    "audio_id": "e124-d02",
+    "answers": [
+     "Yes, I've been to the Hue Festival."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Bạn đã bao giờ...?, Quá khứ phân từ hay gặp, Đã từng đến hay đang đi: been và gone, Hỏi chi tiết: hoàn thành rồi quá khứ đơn, Kể một trải nghiệm khó quên",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Thể thao",
+ "pron": {
+  "title": "Rút gọn 've và 's",
+  "explain": "I've, we've: thêm âm /v/ thật nhẹ sau đại từ. he's, she's: thêm âm /z/. Bỏ mất âm này là người nghe tưởng bạn nói thì khác.",
+  "words": [
+   {
+    "id": "w21-01",
+    "en": "I've",
+    "ipa": "aɪv"
+   },
+   {
+    "id": "w21-02",
+    "en": "you've",
+    "ipa": "juːv"
+   },
+   {
+    "id": "w21-03",
+    "en": "we've",
+    "ipa": "wiːv"
+   },
+   {
+    "id": "w21-04",
+    "en": "he's",
+    "ipa": "hiːz"
+   },
+   {
+    "id": "w21-05",
+    "en": "she's",
+    "ipa": "ʃiːz"
+   },
+   {
+    "id": "w21-06",
+    "en": "they've",
+    "ipa": "ðeɪv"
+   }
+  ]
+ }
 }

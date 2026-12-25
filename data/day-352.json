@@ -1,0 +1,467 @@
+{
+ "day": 352,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Buổi tối giao lưu",
+ "hero": "🥂",
+ "goal": "Làm quen, nhận và đáp lời mời ở bữa tối.",
+ "vocab": [
+  {
+   "id": "e352-v01",
+   "en": "mingle",
+   "vi": "đi quanh làm quen",
+   "emoji": "🚶",
+   "ipa": "ˈmɪŋɡəl"
+  },
+  {
+   "id": "e352-v02",
+   "en": "cheers",
+   "vi": "cạn ly chúc mừng",
+   "emoji": "🥂",
+   "ipa": "tʃɪrz"
+  },
+  {
+   "id": "e352-v03",
+   "en": "appetizer",
+   "vi": "món khai vị",
+   "emoji": "🫒",
+   "ipa": "ˈæpɪˌtaɪzər"
+  },
+  {
+   "id": "e352-v04",
+   "en": "split the bill",
+   "vi": "chia đều tiền ăn",
+   "emoji": "🧾",
+   "ipa": "splɪt ðə bɪl"
+  },
+  {
+   "id": "e352-v05",
+   "en": "get acquainted",
+   "vi": "làm quen với nhau",
+   "emoji": "🤝",
+   "ipa": "ɡɛt əˈkweɪntɪd"
+  },
+  {
+   "id": "e352-v06",
+   "en": "sip",
+   "vi": "nhấp từng ngụm",
+   "emoji": "🍵",
+   "ipa": "sɪp"
+  },
+  {
+   "id": "e352-v07",
+   "en": "soft drink",
+   "vi": "nước ngọt",
+   "emoji": "🥤",
+   "ipa": "sɔːft drɪŋk"
+  },
+  {
+   "id": "e352-v08",
+   "en": "my treat",
+   "vi": "để tôi đãi",
+   "emoji": "🎁",
+   "ipa": "maɪ triːt"
+  },
+  {
+   "id": "e352-v09",
+   "en": "icebreaker",
+   "vi": "câu mở lời cho đỡ ngại",
+   "emoji": "🧊",
+   "ipa": "ˈaɪsbreɪkər"
+  },
+  {
+   "id": "e352-v10",
+   "en": "tipsy",
+   "vi": "ngà ngà say",
+   "emoji": "🥴",
+   "ipa": "ˈtɪpsi"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e352-p01",
+   "en": "Is this your first time here?",
+   "vi": "Bạn mới tới đây lần đầu à?",
+   "reply_en": "No, I'm a regular."
+  },
+  {
+   "id": "e352-p02",
+   "en": "I'll just have a soft drink, thanks.",
+   "vi": "Tôi uống nước ngọt thôi, cảm ơn.",
+   "reply_en": "Not even one beer?"
+  },
+  {
+   "id": "e352-p03",
+   "en": "Dinner is my treat tonight.",
+   "vi": "Tối nay để tôi mời.",
+   "reply_en": "Absolutely not."
+  },
+  {
+   "id": "e352-p04",
+   "en": "Shall we split the bill?",
+   "vi": "Mình chia tiền nhé?",
+   "reply_en": "Good idea."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Rủ và đáp lời mời",
+  "explain_vi": "Do you feel like...? Would you like to join us? How about...? Nhận: I'd love to. Từ chối: That's kind, but...",
+  "examples": [
+   "Do you feel like going for a walk?",
+   "Why don't you join us?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e352-v05",
+   "say": "get acquainted",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhấp từng ngụm",
+    "làm quen với nhau",
+    "món khai vị"
+   ],
+   "answer": "làm quen với nhau",
+   "show": "get acquainted: làm quen với nhau"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e352-v08",
+   "say": "my treat",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nước ngọt",
+    "để tôi đãi",
+    "câu mở lời cho đỡ ngại"
+   ],
+   "answer": "để tôi đãi",
+   "show": "my treat: để tôi đãi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e352-v01",
+   "say": "mingle",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "my treat",
+    "mingle",
+    "appetizer"
+   ],
+   "answer": "mingle",
+   "show": "mingle: đi quanh làm quen"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e352-v07",
+   "say": "soft drink",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "get acquainted",
+    "split the bill",
+    "soft drink"
+   ],
+   "answer": "soft drink",
+   "show": "soft drink: nước ngọt"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "appetizer",
+     "món khai vị"
+    ],
+    [
+     "icebreaker",
+     "câu mở lời cho đỡ ngại"
+    ],
+    [
+     "my treat",
+     "để tôi đãi"
+    ],
+    [
+     "tipsy",
+     "ngà ngà say"
+    ],
+    [
+     "soft drink",
+     "nước ngọt"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ngà ngà say",
+   "options": [
+    "tipsy",
+    "soft drink",
+    "mingle"
+   ],
+   "answer": "tipsy"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "câu mở lời cho đỡ ngại",
+   "options": [
+    "tipsy",
+    "icebreaker",
+    "sip"
+   ],
+   "answer": "icebreaker"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This one's ___ me. Put your money away.",
+   "options": [
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": "on",
+   "show": "This one's on me. Put your money away."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Do you feel like ___ a drink?",
+   "options": [
+    "to have",
+    "having",
+    "have"
+   ],
+   "answer": "having",
+   "show": "Do you feel like having a drink?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It was nice ___ to you.",
+   "options": [
+    "talking",
+    "to talking",
+    "talk"
+   ],
+   "answer": "talking",
+   "show": "It was nice talking to you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would you like to join us ___ dinner?",
+   "options": [
+    "on",
+    "to",
+    "for"
+   ],
+   "answer": "for",
+   "show": "Would you like to join us for dinner?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Mình chia tiền nhé?",
+   "words": [
+    "split",
+    "bill",
+    "the",
+    "shall",
+    "we"
+   ],
+   "answer": "shall we split the bill",
+   "show": "Shall we split the bill?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tối nay để tôi mời.",
+   "words": [
+    "treat",
+    "tonight",
+    "is",
+    "my",
+    "dinner"
+   ],
+   "answer": "dinner is my treat tonight",
+   "show": "Dinner is my treat tonight.",
+   "also": [
+    "tonight dinner is my treat"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e352-p03",
+   "say": "Dinner is my treat tonight.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Dinner is my treat tonight."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e352-d01",
+     "who": "A",
+     "en": "You're the visitor from Vietnam, aren't you? I'm Sofia.",
+     "vi": ""
+    },
+    {
+     "id": "e352-d02",
+     "who": "B",
+     "en": "Nice to meet you. How did you guess?",
+     "vi": ""
+    },
+    {
+     "id": "e352-d03",
+     "who": "A",
+     "en": "You're the only one who took your shoes off.",
+     "vi": ""
+    },
+    {
+     "id": "e352-d04",
+     "who": "B",
+     "en": "Oh. Should I put them back on?",
+     "vi": ""
+    },
+    {
+     "id": "e352-d05",
+     "who": "A",
+     "en": "Please don't. I've been longing to take mine off all evening.",
+     "vi": ""
+    },
+    {
+     "id": "e352-d06",
+     "who": "B",
+     "en": "What's this on the little plates?",
+     "vi": ""
+    },
+    {
+     "id": "e352-d07",
+     "who": "A",
+     "en": "Olives and cheese. Try some.",
+     "vi": ""
+    },
+    {
+     "id": "e352-d08",
+     "who": "B",
+     "en": "I'll be brave if you'll try the dried squid in my bag.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How did Sofia know who the visitor was?",
+     "options": [
+      "The visitor had taken off their shoes",
+      "The visitor wore a hat",
+      "The visitor spoke Vietnamese"
+     ],
+     "answer": "The visitor had taken off their shoes"
+    },
+    {
+     "q": "What does the visitor offer to share?",
+     "options": [
+      "Cheese",
+      "Olives",
+      "Dried squid"
+     ],
+     "answer": "Dried squid"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r352",
+   "text": "The hardest English of the trip was not at the airport or the bank. It was at a dinner, after nine o'clock, when everybody had relaxed. People stopped speaking to me and began speaking to one another, quickly and all together, about a television program from their childhood. I smiled until my face ached. I laughed a little late at each joke, which is worse than not laughing. At last I gave up pretending. I turned to the quietest person at the table, an old woman at the end, and asked what the program was. She told me, slowly, and sang some of the song, rather flat. Others corrected her tune. In a minute the whole table was explaining it to me at once, and one of them asked what we had watched in Vietnam. I had a great deal to say about that.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why was the dinner difficult?",
+     "options": [
+      "Nobody came",
+      "The food was strange",
+      "People talked quickly to one another"
+     ],
+     "answer": "People talked quickly to one another"
+    },
+    {
+     "q": "How did the writer get back into the talk?",
+     "options": [
+      "By asking one quiet person a question",
+      "By leaving the table",
+      "By pretending to laugh"
+     ],
+     "answer": "By asking one quiet person a question"
+    },
+    {
+     "q": "What were the people talking about?",
+     "options": [
+      "A television program from childhood",
+      "Airports and banks",
+      "The dried squid"
+     ],
+     "answer": "A television program from childhood"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi chỉ uống nước ngọt thôi, cảm ơn.",
+    "answers": [
+     "I will just have a soft drink, thanks.",
+     "Just a soft drink for me, thank you.",
+     "I will just have a soft drink, thank you.",
+     "Just a soft drink, thanks."
+    ]
+   },
+   {
+    "vi": "Tối nay để tôi mời.",
+    "answers": [
+     "Tonight is my treat.",
+     "It is my treat tonight.",
+     "Dinner is on me tonight.",
+     "Let me treat you tonight.",
+     "Dinner is my treat tonight."
+    ]
+   },
+   {
+    "audio_id": "e352-d07",
+    "answers": [
+     "Olives and cheese. Try some."
+    ]
+   },
+   {
+    "audio_id": "e352-d02",
+    "answers": [
+     "Nice to meet you. How did you guess?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể về một bữa tiệc tối bạn gặp nhiều người mới.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Dự tiệc tối với người bản xứ",
+  "role": "một người cùng bàn thân thiện"
+ },
+ "pron": {
+  "title": "Tự ghi âm để chữa lỗi",
+  "explain": "Đọc một đoạn, ghi âm, nghe lại rồi so với giọng mẫu. Mỗi lần chỉ sửa một điều, ví dụ âm cuối. Tai mình sẽ thính dần lên.",
+  "words": [
+   {
+    "id": "w59-01",
+    "en": "I booked a room online",
+    "ipa": "aɪ bʊkt ə ruːm ˈɑːnlaɪn"
+   },
+   {
+    "id": "w59-02",
+    "en": "could you tell me where it is",
+    "ipa": "kʊd juː tɛl miː wɛr ɪt ɪz"
+   },
+   {
+    "id": "w59-03",
+    "en": "I'd like to change my seat",
+    "ipa": "aɪd laɪk tuː tʃeɪndʒ maɪ siːt"
+   }
+  ]
+ }
+}

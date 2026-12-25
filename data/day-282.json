@@ -1,0 +1,587 @@
+{
+ "day": 282,
+ "month": 10,
+ "type": "review",
+ "level": "B1",
+ "title": "Ôn tuần 2: Nhìn lại chuyện đã qua",
+ "hero": "👥",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: xã hội.",
+ "vocab": [
+  {
+   "id": "e282-v01",
+   "en": "society",
+   "vi": "xã hội",
+   "emoji": "👥",
+   "ipa": "səˈsaɪəti"
+  },
+  {
+   "id": "e282-v02",
+   "en": "education",
+   "vi": "nền giáo dục",
+   "emoji": "🎓",
+   "ipa": "ˌɛdʒuːˈkeɪʃən"
+  },
+  {
+   "id": "e282-v03",
+   "en": "religion",
+   "vi": "tôn giáo",
+   "emoji": "🛕",
+   "ipa": "rɪˈlɪdʒən"
+  },
+  {
+   "id": "e282-v04",
+   "en": "nationality",
+   "vi": "quốc tịch",
+   "emoji": "🛂",
+   "ipa": "ˌnæʃəˈnælɪti"
+  },
+  {
+   "id": "e282-v05",
+   "en": "peace",
+   "vi": "hòa bình",
+   "emoji": "🕊️",
+   "ipa": "piːs"
+  },
+  {
+   "id": "e282-v06",
+   "en": "war",
+   "vi": "chiến tranh",
+   "emoji": "⚔️",
+   "ipa": "wɔːr"
+  },
+  {
+   "id": "e282-v07",
+   "en": "soldier",
+   "vi": "người lính",
+   "emoji": "🪖",
+   "ipa": "ˈsoʊldʒər"
+  },
+  {
+   "id": "e282-v08",
+   "en": "election",
+   "vi": "cuộc bầu cử",
+   "emoji": "🗳️",
+   "ipa": "ɪˈlɛkʃən"
+  },
+  {
+   "id": "e282-v09",
+   "en": "court",
+   "vi": "tòa án",
+   "emoji": "🏛️",
+   "ipa": "kɔːrt"
+  },
+  {
+   "id": "e282-v10",
+   "en": "prison",
+   "vi": "nhà tù",
+   "emoji": "⛓️",
+   "ipa": "ˈprɪzən"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e278-p02",
+   "en": "It could have been much worse.",
+   "vi": "Đáng ra đã có thể tệ hơn nhiều.",
+   "reply_en": "That's true."
+  },
+  {
+   "id": "e280-p01",
+   "en": "Someone must have borrowed it.",
+   "vi": "Chắc có ai đã mượn rồi.",
+   "reply_en": "Without asking?"
+  },
+  {
+   "id": "e277-p04",
+   "en": "I shouldn't have said that.",
+   "vi": "Lẽ ra tôi không nên nói câu đó.",
+   "reply_en": "You can still apologize."
+  },
+  {
+   "id": "e281-p04",
+   "en": "I'm glad I stuck with it.",
+   "vi": "Tôi mừng vì đã kiên trì đến cùng.",
+   "reply_en": "It paid off."
+  },
+  {
+   "id": "e281-p02",
+   "en": "I had second thoughts the night before.",
+   "vi": "Đêm trước đó tôi đã đắn đo lại.",
+   "reply_en": "But you still went?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "should have + phân từ • could have + phân từ • If + had done, would have done • must, might, can't + have + phân từ • Nhìn lại và đánh giá",
+  "examples": [
+   "I should have asked.",
+   "We could have taken a taxi.",
+   "If you had asked, I would have helped.",
+   "She must have left.",
+   "I wish I had started earlier."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e282-v01",
+   "say": "society",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🪖",
+    "🎓",
+    "👥",
+    "🛕"
+   ],
+   "answer": "👥",
+   "show": "society: xã hội"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e282-v06",
+   "say": "war",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "⚔️",
+    "🕊️",
+    "🏛️",
+    "👥"
+   ],
+   "answer": "⚔️",
+   "show": "war: chiến tranh"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e282-v02",
+   "say": "education",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🛕",
+    "🗳️",
+    "🏛️",
+    "🎓"
+   ],
+   "answer": "🎓",
+   "show": "education: nền giáo dục"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tôn giáo",
+   "options": [
+    "religion",
+    "court",
+    "war"
+   ],
+   "answer": "religion"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "nationality",
+     "quốc tịch"
+    ],
+    [
+     "war",
+     "chiến tranh"
+    ],
+    [
+     "prison",
+     "nhà tù"
+    ],
+    [
+     "society",
+     "xã hội"
+    ],
+    [
+     "education",
+     "nền giáo dục"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e277-v04",
+   "say": "set a reminder",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đành chấp nhận",
+    "sự nhìn lại về sau",
+    "đặt lời nhắc"
+   ],
+   "answer": "đặt lời nhắc",
+   "show": "set a reminder: đặt lời nhắc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e280-v08",
+   "say": "overhear",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bước ngoặt",
+    "nhờ có",
+    "nghe lỏm được"
+   ],
+   "answer": "nghe lỏm được",
+   "show": "overhear: nghe lỏm được"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e279-v01",
+   "say": "turning point",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "thanks to",
+    "end up",
+    "turning point"
+   ],
+   "answer": "turning point",
+   "show": "turning point: bước ngoặt"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "set a reminder",
+     "đặt lời nhắc"
+    ],
+    [
+     "disaster",
+     "thảm họa"
+    ],
+    [
+     "end up",
+     "rốt cuộc thành ra"
+    ],
+    [
+     "turning point",
+     "bước ngoặt"
+    ],
+    [
+     "hindsight",
+     "sự nhìn lại về sau"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "rốt cuộc thành ra",
+   "options": [
+    "settle for",
+    "end up",
+    "lucky break"
+   ],
+   "answer": "end up"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đành chấp nhận",
+   "options": [
+    "set a reminder",
+    "fall off",
+    "settle for"
+   ],
+   "answer": "settle for"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ have left her bag on the bus. Now it's gone.",
+   "options": [
+    "doesn't",
+    "hasn't",
+    "shouldn't"
+   ],
+   "answer": "shouldn't",
+   "show": "She shouldn't have left her bag on the bus. Now it's gone."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If I ___ the alarm, I would have woken up.",
+   "options": [
+    "have heard",
+    "would hear",
+    "had heard"
+   ],
+   "answer": "had heard",
+   "show": "If I had heard the alarm, I would have woken up."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I wish I ___ learned English earlier.",
+   "options": [
+    "had",
+    "have",
+    "would"
+   ],
+   "answer": "had",
+   "show": "I wish I had learned English earlier."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You ___ have asked me. I'd have helped with pleasure.",
+   "options": [
+    "could",
+    "can",
+    "will"
+   ],
+   "answer": "could",
+   "show": "You could have asked me. I'd have helped with pleasure."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I can't make ___ my mind.",
+   "options": [
+    "on",
+    "out",
+    "up"
+   ],
+   "answer": "up",
+   "show": "I can't make up my mind."
+  },
+  {
+   "type": "arrange",
+   "vi": "Lẽ ra tôi không nên nói câu đó.",
+   "words": [
+    "shouldn't",
+    "have",
+    "said",
+    "that",
+    "I"
+   ],
+   "answer": "I shouldn't have said that",
+   "show": "I shouldn't have said that."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi mừng vì đã kiên trì đến cùng.",
+   "words": [
+    "I'm",
+    "stuck",
+    "I",
+    "it",
+    "glad",
+    "with"
+   ],
+   "answer": "I'm glad I stuck with it",
+   "show": "I'm glad I stuck with it."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chắc có ai đã mượn rồi.",
+   "words": [
+    "must",
+    "have",
+    "someone",
+    "borrowed",
+    "it"
+   ],
+   "answer": "someone must have borrowed it",
+   "show": "Someone must have borrowed it."
+  },
+  {
+   "type": "type",
+   "audio_id": "e280-p01",
+   "say": "Someone must have borrowed it.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Someone must have borrowed it."
+  }
+ ],
+ "review_from": [
+  277,
+  278,
+  279,
+  280,
+  281
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e278-d01",
+     "who": "A",
+     "en": "You're shaking. What happened?",
+     "vi": ""
+    },
+    {
+     "id": "e278-d02",
+     "who": "B",
+     "en": "A pan of oil caught fire in the kitchen.",
+     "vi": ""
+    },
+    {
+     "id": "e278-d03",
+     "who": "A",
+     "en": "Oh no! Is everyone all right?",
+     "vi": ""
+    },
+    {
+     "id": "e278-d04",
+     "who": "B",
+     "en": "Yes. I put the lid on it, but I nearly used water.",
+     "vi": ""
+    },
+    {
+     "id": "e278-d05",
+     "who": "A",
+     "en": "That could have burned the whole house down.",
+     "vi": ""
+    },
+    {
+     "id": "e278-d06",
+     "who": "B",
+     "en": "I know. I only remembered because of a video I watched last week.",
+     "vi": ""
+    },
+    {
+     "id": "e278-d07",
+     "who": "A",
+     "en": "So your phone habit saved us.",
+     "vi": ""
+    },
+    {
+     "id": "e278-d08",
+     "who": "B",
+     "en": "I've been telling you that for months.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What caught fire?",
+     "options": [
+      "A motorbike",
+      "A pan of oil",
+      "A curtain"
+     ],
+     "answer": "A pan of oil"
+    },
+    {
+     "q": "What helped the speaker do the right thing?",
+     "options": [
+      "A video watched the week before",
+      "A cooking class",
+      "A neighbor's shout"
+     ],
+     "answer": "A video watched the week before"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r282",
+   "text": "Two sisters have been arguing about a house for thirty years. In 1994 their parents offered it to whichever daughter would stay in the village. Ha, the elder, wanted to stay. Yen wanted to go to the city. Then Ha fell in love with a man from the coast and left, and Yen, who could not bear to see their mother alone, remained. \"If you hadn't run off with that fisherman,\" says Yen, \"I would have been a singer.\" \"If you had kept quiet for one more week,\" says Ha, \"I would have brought him here.\" This Tet their daughters, who had heard it all many times, asked a new question: if you could go back, would you change it? The sisters were silent for a long time. Yen looked at her grandson. Ha looked at her husband, who was asleep. \"I would change one thing,\" said Yen. \"I would have sung anyway.\" On the second night of Tet, she did.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the parents offer?",
+     "options": [
+      "A fishing boat",
+      "Money to study in the city",
+      "A house to the daughter who stayed"
+     ],
+     "answer": "A house to the daughter who stayed"
+    },
+    {
+     "q": "Why did Yen remain in the village?",
+     "options": [
+      "She married a fisherman",
+      "She disliked singing",
+      "She didn't want their mother to be alone"
+     ],
+     "answer": "She didn't want their mother to be alone"
+    },
+    {
+     "q": "What did Yen finally do?",
+     "options": [
+      "Moved to the coast",
+      "Sold the house",
+      "Sang at Tet"
+     ],
+     "answer": "Sang at Tet"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn đã có thể gọi cho tôi mà.",
+    "answers": [
+     "You could have called me.",
+     "You could have given me a call.",
+     "You could have phoned me."
+    ]
+   },
+   {
+    "vi": "Chuyện đã có thể tệ hơn.",
+    "answers": [
+     "It could have been worse.",
+     "Things could have been worse."
+    ]
+   },
+   {
+    "vi": "Nếu trời không mưa, chúng tôi đã đi biển.",
+    "answers": [
+     "If it had not rained, we would have gone to the beach.",
+     "We would have gone to the beach if it had not rained."
+    ]
+   },
+   {
+    "vi": "Chắc anh ấy đã quên.",
+    "answers": [
+     "He must have forgotten."
+    ]
+   },
+   {
+    "audio_id": "e278-d07",
+    "answers": [
+     "So your phone habit saved us."
+    ]
+   },
+   {
+    "audio_id": "e278-d08",
+    "answers": [
+     "I've been telling you that for months."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Lẽ ra nên: should have, Suýt nữa: could have, Giá mà hồi đó: câu điều kiện loại 3, Chắc là đã: must have, Nhìn lại một quyết định",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Xã hội",
+ "pron": {
+  "title": "should have nghe như should've",
+  "explain": "Trong lời nói, have sau should, could, would, must đọc rất nhẹ thành /əv/. Đừng đọc rõ thành \"háp\", cũng đừng viết nhầm thành of.",
+  "words": [
+   {
+    "id": "w47-01",
+    "en": "should have",
+    "ipa": "ʃʊd hæv"
+   },
+   {
+    "id": "w47-02",
+    "en": "could have",
+    "ipa": "kʊd hæv"
+   },
+   {
+    "id": "w47-03",
+    "en": "would have",
+    "ipa": "wʊd hæv"
+   },
+   {
+    "id": "w47-04",
+    "en": "must have",
+    "ipa": "mʌst hæv"
+   },
+   {
+    "id": "w47-05",
+    "en": "might have",
+    "ipa": "maɪt hæv"
+   },
+   {
+    "id": "w47-06",
+    "en": "I should have known",
+    "ipa": "aɪ ʃʊd hæv noʊn"
+   }
+  ]
+ }
+}

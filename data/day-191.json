@@ -1,0 +1,477 @@
+{
+ "day": 191,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Chuyện phiếm mở đầu",
+ "hero": "🌦️",
+ "goal": "Bắt chuyện, nối chuyện và chào rút lui tự nhiên.",
+ "vocab": [
+  {
+   "id": "e191-v01",
+   "en": "humid",
+   "vi": "oi ẩm",
+   "emoji": "🥵",
+   "ipa": "ˈhjuːmɪd"
+  },
+  {
+   "id": "e191-v02",
+   "en": "chilly",
+   "vi": "se se lạnh",
+   "emoji": "🧣",
+   "ipa": "ˈtʃɪli"
+  },
+  {
+   "id": "e191-v03",
+   "en": "by the way",
+   "vi": "à mà này",
+   "emoji": "👉",
+   "ipa": "baɪ ðə weɪ"
+  },
+  {
+   "id": "e191-v04",
+   "en": "anyway",
+   "vi": "thôi thì",
+   "emoji": "↪️",
+   "ipa": "ˈɛnɪˌweɪ"
+  },
+  {
+   "id": "e191-v05",
+   "en": "nice talking to you",
+   "vi": "nói chuyện rất vui",
+   "emoji": "😊",
+   "ipa": "naɪs ˈtɔːkɪŋ tuː juː"
+  },
+  {
+   "id": "e191-v06",
+   "en": "apparently",
+   "vi": "nghe đâu là",
+   "emoji": "👂",
+   "ipa": "əˈpærəntli"
+  },
+  {
+   "id": "e191-v07",
+   "en": "have a good one",
+   "vi": "chúc một ngày vui",
+   "emoji": "👋",
+   "ipa": "hæv ə ɡʊd wʌn"
+  },
+  {
+   "id": "e191-v08",
+   "en": "newcomer",
+   "vi": "người mới đến",
+   "emoji": "🆕",
+   "ipa": "ˈnuːkʌmər"
+  },
+  {
+   "id": "e191-v09",
+   "en": "shelter",
+   "vi": "chỗ trú",
+   "emoji": "⛱️",
+   "ipa": "ˈʃɛltər"
+  },
+  {
+   "id": "e191-v10",
+   "en": "pour",
+   "vi": "mưa như trút",
+   "emoji": "🌧️",
+   "ipa": "pɔːr"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e191-p01",
+   "en": "It's a bit humid today, isn't it?",
+   "vi": "Hôm nay hơi oi nhỉ?",
+   "reply_en": "Yes, I hope it rains."
+  },
+  {
+   "id": "e191-p02",
+   "en": "How was your trip here?",
+   "vi": "Đường đến đây thế nào?",
+   "reply_en": "Not too bad, thanks."
+  },
+  {
+   "id": "e191-p03",
+   "en": "By the way, have you been here before?",
+   "vi": "À này, bạn đến đây bao giờ chưa?",
+   "reply_en": "No, it's my first time."
+  },
+  {
+   "id": "e191-p04",
+   "en": "Anyway, I'd better get back. Nice talking to you.",
+   "vi": "Thôi, tôi phải quay lại đây. Rất vui được trò chuyện.",
+   "reply_en": "You too."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Câu hỏi đuôi",
+  "explain_vi": "Vế khẳng định thêm đuôi phủ định: It's hot, isn't it? Vế phủ định thêm đuôi khẳng định: You don't work here, do you? Xuống giọng khi chỉ mời đồng tình.",
+  "examples": [
+   "Nice party, isn't it?",
+   "You're Tom, aren't you?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e191-v07",
+   "say": "have a good one",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chúc một ngày vui",
+    "chỗ trú",
+    "mưa như trút"
+   ],
+   "answer": "chúc một ngày vui",
+   "show": "have a good one: chúc một ngày vui"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e191-v05",
+   "say": "nice talking to you",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "người mới đến",
+    "nói chuyện rất vui",
+    "mưa như trút"
+   ],
+   "answer": "nói chuyện rất vui",
+   "show": "nice talking to you: nói chuyện rất vui"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e191-v06",
+   "say": "apparently",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "apparently",
+    "chilly",
+    "anyway"
+   ],
+   "answer": "apparently",
+   "show": "apparently: nghe đâu là"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e191-v08",
+   "say": "newcomer",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "shelter",
+    "pour",
+    "newcomer"
+   ],
+   "answer": "newcomer",
+   "show": "newcomer: người mới đến"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "newcomer",
+     "người mới đến"
+    ],
+    [
+     "pour",
+     "mưa như trút"
+    ],
+    [
+     "apparently",
+     "nghe đâu là"
+    ],
+    [
+     "chilly",
+     "se se lạnh"
+    ],
+    [
+     "by the way",
+     "à mà này"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chỗ trú",
+   "options": [
+    "have a good one",
+    "shelter",
+    "pour"
+   ],
+   "answer": "shelter"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "oi ẩm",
+   "options": [
+    "apparently",
+    "have a good one",
+    "humid"
+   ],
+   "answer": "humid"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's a lovely day, ___?",
+   "options": [
+    "is it",
+    "doesn't it",
+    "isn't it"
+   ],
+   "answer": "isn't it",
+   "show": "It's a lovely day, isn't it?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You work upstairs, ___ you?",
+   "options": [
+    "isn't",
+    "don't",
+    "aren't"
+   ],
+   "answer": "don't",
+   "show": "You work upstairs, don't you?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You haven't been waiting long, ___ you?",
+   "options": [
+    "haven't",
+    "did",
+    "have"
+   ],
+   "answer": "have",
+   "show": "You haven't been waiting long, have you?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd ___ get back to work.",
+   "options": [
+    "want",
+    "like",
+    "better"
+   ],
+   "answer": "better",
+   "show": "I'd better get back to work."
+  },
+  {
+   "type": "arrange",
+   "vi": "Hôm nay hơi oi nhỉ?",
+   "words": [
+    "a",
+    "bit",
+    "humid",
+    "today",
+    "isn't",
+    "it's",
+    "it"
+   ],
+   "answer": "it's a bit humid today isn't it",
+   "show": "It's a bit humid today, isn't it?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Đường đến đây thế nào?",
+   "words": [
+    "your",
+    "how",
+    "was",
+    "trip",
+    "here"
+   ],
+   "answer": "how was your trip here",
+   "show": "How was your trip here?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e191-p02",
+   "say": "How was your trip here?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "How was your trip here?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e191-d01",
+     "who": "A",
+     "en": "Terrible rain, isn't it?",
+     "vi": ""
+    },
+    {
+     "id": "e191-d02",
+     "who": "B",
+     "en": "Terrible! I've been waiting for a taxi for ages.",
+     "vi": ""
+    },
+    {
+     "id": "e191-d03",
+     "who": "A",
+     "en": "Apparently the roads near the bridge are flooded.",
+     "vi": ""
+    },
+    {
+     "id": "e191-d04",
+     "who": "B",
+     "en": "That explains it. Do you work in this building?",
+     "vi": ""
+    },
+    {
+     "id": "e191-d05",
+     "who": "A",
+     "en": "On the third floor. And you?",
+     "vi": ""
+    },
+    {
+     "id": "e191-d06",
+     "who": "B",
+     "en": "I'm just visiting. It's my first time here.",
+     "vi": ""
+    },
+    {
+     "id": "e191-d07",
+     "who": "A",
+     "en": "In that case, try the coffee shop downstairs while you wait.",
+     "vi": ""
+    },
+    {
+     "id": "e191-d08",
+     "who": "B",
+     "en": "Good idea. Nice talking to you.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the second speaker waiting for?",
+     "options": [
+      "A meeting",
+      "A taxi",
+      "A colleague"
+     ],
+     "answer": "A taxi"
+    },
+    {
+     "q": "What does the first speaker recommend?",
+     "options": [
+      "Calling the office",
+      "The coffee shop downstairs",
+      "Walking home"
+     ],
+     "answer": "The coffee shop downstairs"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r191",
+   "text": "In England, people talk about the weather. In our village, my aunt asks strangers whether they have eaten, how old they are and why they are not married. When our English guest arrived, she asked him all three. He turned red, looked at the sky and said, \"Lovely day, isn't it?\" It was pouring. Somehow they are now good friends. He came back the next summer. This time he was ready. When my aunt opened the door, he spoke first, in careful Vietnamese: \"Good morning. I have eaten, I am forty-one, and I am still not married.\" She laughed until she had to sit down. Then she told him about her neighbor's daughter. He looked at the sky again.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What does the aunt ask strangers about?",
+     "options": [
+      "Food, age and marriage",
+      "Only the weather",
+      "Their salary"
+     ],
+     "answer": "Food, age and marriage"
+    },
+    {
+     "q": "What did the guest talk about?",
+     "options": [
+      "His wife",
+      "His age",
+      "The weather"
+     ],
+     "answer": "The weather"
+    },
+    {
+     "q": "What was different the next summer?",
+     "options": [
+      "He was married",
+      "He answered her questions first",
+      "He didn't speak to her"
+     ],
+     "answer": "He answered her questions first"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Hôm nay trời oi nhỉ?",
+    "answers": [
+     "It is humid today, isn't it?",
+     "It is a bit humid today, isn't it?",
+     "It is a little humid today, isn't it?"
+    ]
+   },
+   {
+    "vi": "Rất vui được nói chuyện với bạn.",
+    "answers": [
+     "Nice talking to you.",
+     "It was nice talking to you."
+    ]
+   },
+   {
+    "audio_id": "e191-d03",
+    "answers": [
+     "Apparently the roads near the bridge are flooded."
+    ]
+   },
+   {
+    "audio_id": "e191-d05",
+    "answers": [
+     "On the third floor. And you?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết đoạn trò chuyện ngắn giữa bạn và một người lạ lúc trú mưa.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Đứng trú mưa và bắt chuyện với người lạ",
+  "role": "một người làm ở công ty tầng trên"
+ },
+ "pron": {
+  "title": "Đuôi -tion và -sion",
+  "explain": "-tion đọc /ʃən/. -sion đọc /ʒən/ khi đứng sau nguyên âm (decision), đọc /ʃən/ khi đứng sau phụ âm (extension). Riêng question đọc /tʃən/. Trọng âm rơi ngay trước đuôi: inforMAtion, deCIsion.",
+  "words": [
+   {
+    "id": "w32-01",
+    "en": "information",
+    "ipa": "ˌɪnfərˈmeɪʃən"
+   },
+   {
+    "id": "w32-02",
+    "en": "decision",
+    "ipa": "dɪˈsɪʒən"
+   },
+   {
+    "id": "w32-03",
+    "en": "position",
+    "ipa": "pəˈzɪʃən"
+   },
+   {
+    "id": "w32-04",
+    "en": "extension",
+    "ipa": "ɪkˈstɛnʃən"
+   },
+   {
+    "id": "w32-05",
+    "en": "question",
+    "ipa": "ˈkwɛstʃən"
+   },
+   {
+    "id": "w32-06",
+    "en": "attention",
+    "ipa": "əˈtɛnʃən"
+   }
+  ]
+ }
+}

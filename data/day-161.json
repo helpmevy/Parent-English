@@ -1,230 +1,449 @@
 {
-  "day": 161,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Nghe điện thoại nhanh",
-  "hero": "📞",
-  "goal": "Cuối ngày bạn có thể: nghe và hiểu điện thoại tốc độ thật.",
-  "vocab": [
-    {
-      "id": "d161-v01",
-      "en": "could you speak up",
-      "vi": "bạn nói to hơn được không",
-      "emoji": "📞"
-    },
-    {
-      "id": "d161-v02",
-      "en": "the line is bad",
-      "vi": "đường truyền kém",
-      "emoji": "📞"
-    },
-    {
-      "id": "d161-v03",
-      "en": "you're breaking up",
-      "vi": "tiếng bị đứt",
-      "emoji": "📞"
-    },
-    {
-      "id": "d161-v04",
-      "en": "I'll call you back",
-      "vi": "tôi gọi lại bạn",
-      "emoji": "📞"
-    },
-    {
-      "id": "d161-v05",
-      "en": "can you hear me",
-      "vi": "bạn nghe thấy không",
-      "emoji": "📞"
-    },
-    {
-      "id": "d161-v06",
-      "en": "let me write that down",
-      "vi": "để tôi ghi lại",
-      "emoji": "📞"
-    },
-    {
-      "id": "d161-v07",
-      "en": "one moment",
-      "vi": "chờ một chút",
-      "emoji": "📞"
-    },
-    {
-      "id": "d161-v08",
-      "en": "is that right",
-      "vi": "như vậy đúng không",
-      "emoji": "📞"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d161-p01",
-      "en": "Sorry, the line is bad. Could you speak up?",
-      "vi": "Xin lỗi, đường truyền kém. Bạn nói to hơn được không?",
-      "reply_en": "Can you hear me now?"
-    },
-    {
-      "id": "d161-p02",
-      "en": "You're breaking up. I'll call you back.",
-      "vi": "Tiếng bị đứt. Tôi gọi lại bạn nhé.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d161-p03",
-      "en": "Let me write that down.",
-      "vi": "Để tôi ghi lại.",
-      "reply_en": "Sure, take your time."
-    },
-    {
-      "id": "d161-p04",
-      "en": "So the number is 0912... Is that right?",
-      "vi": "Vậy số là 0912... đúng không?",
-      "reply_en": "Yes, that's right."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Nghe điện thoại",
-    "explain_vi": "Khi nghe không rõ: Could you speak up? Could you say that again more slowly? Ghi lại số và tên rồi đọc lại để xác nhận.",
-    "examples": [
-      "Could you say that again?"
-    ]
+ "day": 161,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Viết tin nhắn và email ngắn",
+ "hero": "✉️",
+ "goal": "Viết lời nhắn rõ ràng, lịch sự.",
+ "vocab": [
+  {
+   "id": "e161-v01",
+   "en": "subject line",
+   "vi": "dòng tiêu đề",
+   "emoji": "🏷️",
+   "ipa": "ˈsʌbdʒɛkt laɪn"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d161-v07",
-      "options": [
-        "let me write that down",
-        "the line is bad",
-        "one moment"
-      ],
-      "answer": "one moment"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d161-v05",
-      "options": [
-        "let me write that down",
-        "can you hear me",
-        "one moment"
-      ],
-      "answer": "can you hear me"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d161-v06",
-      "options": [
-        "could you speak up",
-        "one moment",
-        "let me write that down"
-      ],
-      "answer": "let me write that down"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d161-v02",
-      "options": [
-        "is that right",
-        "the line is bad",
-        "one moment"
-      ],
-      "answer": "the line is bad"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "let me write that down",
-          "để tôi ghi lại"
-        ],
-        [
-          "could you speak up",
-          "bạn nói to hơn được không"
-        ],
-        [
-          "one moment",
-          "chờ một chút"
-        ],
-        [
-          "you're breaking up",
-          "tiếng bị đứt"
-        ],
-        [
-          "can you hear me",
-          "bạn nghe thấy không"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "như vậy đúng không",
-      "options": [
-        "the line is bad",
-        "could you speak up",
-        "is that right"
-      ],
-      "answer": "is that right"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tôi gọi lại bạn",
-      "options": [
-        "one moment",
-        "let me write that down",
-        "I'll call you back"
-      ],
-      "answer": "I'll call you back"
-    },
-    {
-      "type": "arrange",
-      "vi": "Xin lỗi, đường truyền kém. Bạn nói to hơn được không?",
-      "words": [
-        "bad.",
-        "Could",
-        "up?",
-        "speak",
-        "you",
-        "the",
-        "Sorry,",
-        "line",
-        "is"
-      ],
-      "answer": "Sorry, the line is bad. Could you speak up?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tiếng bị đứt. Tôi gọi lại bạn nhé.",
-      "words": [
-        "up.",
-        "you",
-        "I'll",
-        "breaking",
-        "back.",
-        "You're",
-        "call"
-      ],
-      "answer": "You're breaking up. I'll call you back."
-    },
-    {
-      "type": "arrange",
-      "vi": "Để tôi ghi lại.",
-      "words": [
-        "down.",
-        "me",
-        "Let",
-        "that",
-        "write"
-      ],
-      "answer": "Let me write that down."
-    }
-  ],
-  "review_from": [
-    159,
-    160
-  ],
-  "speaking": {
-    "scenario_vi": "Nghe và hiểu điện thoại tốc độ thật",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 161/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nghe và hiểu điện thoại tốc độ thật\nTÌNH HUỐNG: Nghe và hiểu điện thoại tốc độ thật. Bạn đóng vai người gọi điện nói nhanh; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Sorry, the line is bad. Could you speak up?; You're breaking up. I'll call you back.; Let me write that down.; So the number is 0912... Is that right?; could you speak up; the line is bad; you're breaking up; I'll call you back\nCỤM CŨ CẦN GÀI LẠI: Could you repeat that, please?; Do you mean we start at ten?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e161-v02",
+   "en": "dear",
+   "vi": "kính gửi",
+   "emoji": "💌",
+   "ipa": "dɪr"
+  },
+  {
+   "id": "e161-v03",
+   "en": "attach",
+   "vi": "đính kèm",
+   "emoji": "📎",
+   "ipa": "əˈtætʃ"
+  },
+  {
+   "id": "e161-v04",
+   "en": "reply",
+   "vi": "hồi âm",
+   "emoji": "↩️",
+   "ipa": "rɪˈplaɪ"
+  },
+  {
+   "id": "e161-v05",
+   "en": "forward",
+   "vi": "chuyển tiếp",
+   "emoji": "➡️",
+   "ipa": "ˈfɔːrwərd"
+  },
+  {
+   "id": "e161-v06",
+   "en": "kind regards",
+   "vi": "trân trọng",
+   "emoji": "🙇",
+   "ipa": "kaɪnd rɪˈɡɑːrdz"
+  },
+  {
+   "id": "e161-v07",
+   "en": "as soon as possible",
+   "vi": "càng sớm càng tốt",
+   "emoji": "⚡",
+   "ipa": "æz suːn æz ˈpɑːsɪbəl"
+  },
+  {
+   "id": "e161-v08",
+   "en": "look forward to",
+   "vi": "mong đợi",
+   "emoji": "🤗",
+   "ipa": "lʊk ˈfɔːrwərd tuː"
+  },
+  {
+   "id": "e161-v09",
+   "en": "let me know",
+   "vi": "hãy báo tôi biết",
+   "emoji": "🔔",
+   "ipa": "lɛt miː noʊ"
+  },
+  {
+   "id": "e161-v10",
+   "en": "hand in",
+   "vi": "nộp bài",
+   "emoji": "📤",
+   "ipa": "hænd ɪn"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e161-p01",
+   "en": "I'm writing to ask about your course.",
+   "vi": "Tôi viết thư để hỏi về khóa học.",
+   "reply_en": "What would you like to know?"
+  },
+  {
+   "id": "e161-p02",
+   "en": "Please find the form attached.",
+   "vi": "Tôi xin gửi kèm tờ đơn.",
+   "reply_en": "Thank you, I got it."
+  },
+  {
+   "id": "e161-p03",
+   "en": "Could you let me know by Friday?",
+   "vi": "Bạn báo tôi trước thứ Sáu được không?",
+   "reply_en": "Of course."
+  },
+  {
+   "id": "e161-p04",
+   "en": "I look forward to hearing from you.",
+   "vi": "Mong sớm nhận được hồi âm.",
+   "reply_en": "You'll hear from us soon."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Khung email ngắn",
+  "explain_vi": "Lời chào (Dear...), lý do viết (I'm writing to...), nội dung, đề nghị (Could you...?), lời kết (Kind regards). Nhắn bạn bè thì ngắn hơn.",
+  "examples": [
+   "Hi Tom, just to say thanks.",
+   "Dear Sir or Madam,"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e161-v09",
+   "say": "let me know",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mong đợi",
+    "hãy báo tôi biết",
+    "trân trọng"
+   ],
+   "answer": "hãy báo tôi biết",
+   "show": "let me know: hãy báo tôi biết"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e161-v06",
+   "say": "kind regards",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "kính gửi",
+    "trân trọng",
+    "chuyển tiếp"
+   ],
+   "answer": "trân trọng",
+   "show": "kind regards: trân trọng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e161-v01",
+   "say": "subject line",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "hand in",
+    "reply",
+    "subject line"
+   ],
+   "answer": "subject line",
+   "show": "subject line: dòng tiêu đề"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e161-v02",
+   "say": "dear",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "kind regards",
+    "dear",
+    "look forward to"
+   ],
+   "answer": "dear",
+   "show": "dear: kính gửi"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "kind regards",
+     "trân trọng"
+    ],
+    [
+     "subject line",
+     "dòng tiêu đề"
+    ],
+    [
+     "as soon as possible",
+     "càng sớm càng tốt"
+    ],
+    [
+     "dear",
+     "kính gửi"
+    ],
+    [
+     "hand in",
+     "nộp bài"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hồi âm",
+   "options": [
+    "dear",
+    "reply",
+    "hand in"
+   ],
+   "answer": "reply"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "càng sớm càng tốt",
+   "options": [
+    "as soon as possible",
+    "let me know",
+    "look forward to"
+   ],
+   "answer": "as soon as possible"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I look forward to ___ you.",
+   "options": [
+    "saw",
+    "seeing",
+    "see"
+   ],
+   "answer": "seeing",
+   "show": "I look forward to seeing you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please ___ me know if you can come.",
+   "options": [
+    "make",
+    "let",
+    "allow"
+   ],
+   "answer": "let",
+   "show": "Please let me know if you can come."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've ___ the photo to this email.",
+   "options": [
+    "attach",
+    "attached",
+    "attachment"
+   ],
+   "answer": "attached",
+   "show": "I've attached the photo to this email."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm writing ___ ask about the price.",
+   "options": [
+    "at",
+    "for",
+    "to"
+   ],
+   "answer": "to",
+   "show": "I'm writing to ask about the price."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn báo tôi trước thứ Sáu được không?",
+   "words": [
+    "know",
+    "by",
+    "you",
+    "me",
+    "Could",
+    "Friday",
+    "let"
+   ],
+   "answer": "Could you let me know by Friday",
+   "show": "Could you let me know by Friday?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Mong sớm nhận được hồi âm.",
+   "words": [
+    "I",
+    "to",
+    "hearing",
+    "forward",
+    "you",
+    "look",
+    "from"
+   ],
+   "answer": "I look forward to hearing from you",
+   "show": "I look forward to hearing from you."
+  },
+  {
+   "type": "type",
+   "audio_id": "e161-p02",
+   "say": "Please find the form attached.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Please find the form attached."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e161-d01",
+     "who": "A",
+     "en": "Can you check my email? It's to my son's new teacher.",
+     "vi": "Xem giúp mình cái email gửi cô giáo mới của con nhé?"
+    },
+    {
+     "id": "e161-d02",
+     "who": "B",
+     "en": "Sure. \"Dear Ms. Clark, I'm writing about Minh.\" Good start.",
+     "vi": "Được. \"Kính gửi cô Clark, tôi viết về cháu Minh.\" Mở đầu tốt."
+    },
+    {
+     "id": "e161-d03",
+     "who": "A",
+     "en": "Is \"He is sick, I want he stay home\" okay?",
+     "vi": "Câu \"He is sick, I want he stay home\" ổn không?"
+    },
+    {
+     "id": "e161-d04",
+     "who": "B",
+     "en": "Try this: \"He is sick, so he will stay at home today.\"",
+     "vi": "Thử thế này: \"He is sick, so he will stay at home today.\""
+    },
+    {
+     "id": "e161-d05",
+     "who": "A",
+     "en": "And the ending?",
+     "vi": "Còn câu kết?"
+    },
+    {
+     "id": "e161-d06",
+     "who": "B",
+     "en": "\"Could you let me know about the homework? Kind regards.\"",
+     "vi": "\"Cô cho tôi biết bài tập nhé. Trân trọng.\""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Who is the email for?",
+     "options": [
+      "The son's doctor",
+      "The speaker's boss",
+      "The son's teacher"
+     ],
+     "answer": "The son's teacher"
+    },
+    {
+     "q": "Why will Minh stay at home?",
+     "options": [
+      "He is late",
+      "He is sick",
+      "He lost his homework"
+     ],
+     "answer": "He is sick"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r161",
+   "text": "Subject: Saturday's class. Dear Mr. Duc, I'm writing to let you know that I cannot come to class this Saturday because my mother is coming from the countryside. Could you send me the homework? I will hand it in next week. Thank you for your help. Kind regards, Hanh Reply: Dear Hanh, thank you for letting me know. The homework is on page forty-two: write ten sentences about your mother. You can hand it in on Wednesday. Please don't ask her to write it for you! On Saturday we are going to practice phone calls, so I have attached two short recordings. Listen to them when you have time. Enjoy your weekend together. Best wishes, Duc",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why can't Hanh come to class?",
+     "options": [
+      "She has to work",
+      "Her mother is visiting",
+      "She is ill"
+     ],
+     "answer": "Her mother is visiting"
+    },
+    {
+     "q": "What does Hanh ask for?",
+     "options": [
+      "A new class",
+      "The homework",
+      "Her money back"
+     ],
+     "answer": "The homework"
+    },
+    {
+     "q": "What is the homework about?",
+     "options": [
+      "Phone calls",
+      "Hanh's mother",
+      "The countryside"
+     ],
+     "answer": "Hanh's mother"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi viết thư để hỏi về giá.",
+    "answers": [
+     "I am writing to ask about the price."
+    ]
+   },
+   {
+    "vi": "Mong sớm nhận được hồi âm của bạn.",
+    "answers": [
+     "I look forward to hearing from you.",
+     "I am looking forward to hearing from you."
+    ]
+   },
+   {
+    "audio_id": "e161-d05",
+    "answers": [
+     "And the ending?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết email ngắn cho sếp xin nghỉ một ngày: lý do và ai làm thay bạn.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Đọc thử email xin phép và được góp ý",
+  "role": "một người bạn giỏi tiếng Anh góp ý thư"
+ },
+ "pron": {
+  "title": "want to, have to nói nhanh",
+  "explain": "Nói nhanh, want to thường thành wanna, have to thành hafta, has to thành hasta. Cần nghe ra, không bắt buộc phải nói như vậy.",
+  "words": [
+   {
+    "id": "w27-01",
+    "en": "want to",
+    "ipa": "wɑːnt tuː"
+   },
+   {
+    "id": "w27-02",
+    "en": "have to",
+    "ipa": "hæv tuː"
+   },
+   {
+    "id": "w27-03",
+    "en": "has to",
+    "ipa": "hæz tuː"
+   },
+   {
+    "id": "w27-04",
+    "en": "I want to go",
+    "ipa": "aɪ wɑːnt tuː ɡoʊ"
+   }
+  ]
+ }
 }

@@ -1,259 +1,454 @@
 {
-  "day": 166,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Chuyến bay trễ",
-  "hero": "🛫",
-  "goal": "Cuối ngày bạn có thể: xử lý khi chuyến bay bị trễ hoặc hủy.",
-  "vocab": [
-    {
-      "id": "d166-v01",
-      "en": "delayed",
-      "vi": "bị trễ",
-      "emoji": "🛫"
-    },
-    {
-      "id": "d166-v02",
-      "en": "cancelled",
-      "vi": "bị hủy",
-      "emoji": "🛫"
-    },
-    {
-      "id": "d166-v03",
-      "en": "rebook",
-      "vi": "đổi chuyến",
-      "emoji": "🛫"
-    },
-    {
-      "id": "d166-v04",
-      "en": "compensation",
-      "vi": "bồi thường",
-      "emoji": "🛫"
-    },
-    {
-      "id": "d166-v05",
-      "en": "connecting flight",
-      "vi": "chuyến nối",
-      "emoji": "🛫"
-    },
-    {
-      "id": "d166-v06",
-      "en": "gate change",
-      "vi": "đổi cửa",
-      "emoji": "🛫"
-    },
-    {
-      "id": "d166-v07",
-      "en": "announcement",
-      "vi": "thông báo",
-      "emoji": "🛫"
-    },
-    {
-      "id": "d166-v08",
-      "en": "voucher",
-      "vi": "phiếu ăn, phiếu giảm giá",
-      "emoji": "🛫"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d166-p01",
-      "en": "My flight has been delayed. What should I do?",
-      "vi": "Chuyến bay của tôi bị trễ. Tôi nên làm gì?",
-      "reply_en": "Let me check for you."
-    },
-    {
-      "id": "d166-p02",
-      "en": "I'll miss my connecting flight.",
-      "vi": "Tôi sẽ lỡ chuyến nối.",
-      "reply_en": "We can rebook you."
-    },
-    {
-      "id": "d166-p03",
-      "en": "Is there any compensation?",
-      "vi": "Có bồi thường gì không?",
-      "reply_en": "We can offer a meal voucher."
-    },
-    {
-      "id": "d166-p04",
-      "en": "When is the next flight?",
-      "vi": "Chuyến tiếp theo là khi nào?",
-      "reply_en": "At six this evening."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Thương lượng lịch sự",
-    "explain_vi": "Nêu vấn đề, hỏi lựa chọn, và đề nghị: Could you rebook me on the next flight? Is there any compensation? Giữ giọng lịch sự nhưng kiên định.",
-    "examples": [
-      "Could you rebook me, please?"
-    ]
+ "day": 166,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Chuyển đến thành phố khác",
+ "hero": "🚚",
+ "goal": "Tả sự khác nhau giữa nơi cũ và nơi mới.",
+ "vocab": [
+  {
+   "id": "e166-v01",
+   "en": "settle in",
+   "vi": "ổn định chỗ ở mới",
+   "emoji": "🏡",
+   "ipa": "ˈsɛtəl ɪn"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d166-v03",
-      "options": [
-        "delayed",
-        "gate change",
-        "rebook"
-      ],
-      "answer": "rebook"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d166-v07",
-      "options": [
-        "rebook",
-        "announcement",
-        "connecting flight"
-      ],
-      "answer": "announcement"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d166-v05",
-      "options": [
-        "connecting flight",
-        "compensation",
-        "rebook"
-      ],
-      "answer": "connecting flight"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d166-v04",
-      "options": [
-        "rebook",
-        "announcement",
-        "compensation"
-      ],
-      "answer": "compensation"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "delayed",
-          "bị trễ"
-        ],
-        [
-          "voucher",
-          "phiếu ăn, phiếu giảm giá"
-        ],
-        [
-          "rebook",
-          "đổi chuyến"
-        ],
-        [
-          "connecting flight",
-          "chuyến nối"
-        ],
-        [
-          "gate change",
-          "đổi cửa"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đổi chuyến",
-      "options": [
-        "compensation",
-        "gate change",
-        "rebook"
-      ],
-      "answer": "rebook"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "thông báo",
-      "options": [
-        "gate change",
-        "voucher",
-        "announcement"
-      ],
-      "answer": "announcement"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chuyến bay của tôi bị trễ. Tôi nên làm gì?",
-      "words": [
-        "I",
-        "My",
-        "What",
-        "been",
-        "should",
-        "delayed.",
-        "do?",
-        "flight",
-        "has"
-      ],
-      "answer": "My flight has been delayed. What should I do?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi sẽ lỡ chuyến nối.",
-      "words": [
-        "I'll",
-        "miss",
-        "flight.",
-        "connecting",
-        "my"
-      ],
-      "answer": "I'll miss my connecting flight."
-    },
-    {
-      "type": "arrange",
-      "vi": "Có bồi thường gì không?",
-      "words": [
-        "any",
-        "Is",
-        "compensation?",
-        "there"
-      ],
-      "answer": "Is there any compensation?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chuyến tiếp theo là khi nào?",
-      "words": [
-        "flight?",
-        "the",
-        "is",
-        "When",
-        "next"
-      ],
-      "answer": "When is the next flight?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "My flight ____ been delayed. What should I do?",
-      "options": [
-        "has",
-        "delayed",
-        "voucher"
-      ],
-      "answer": "has"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'll ____ my connecting flight.",
-      "options": [
-        "delayed",
-        "voucher",
-        "miss"
-      ],
-      "answer": "miss"
-    }
-  ],
-  "review_from": [
-    164,
-    165
-  ],
-  "speaking": {
-    "scenario_vi": "Xử lý khi chuyến bay bị trễ hoặc hủy",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 166/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Xử lý khi chuyến bay bị trễ hoặc hủy\nTÌNH HUỐNG: Xử lý khi chuyến bay bị trễ hoặc hủy. Bạn đóng vai nhân viên hãng bay; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): My flight has been delayed. What should I do?; I'll miss my connecting flight.; Is there any compensation?; When is the next flight?; delayed; cancelled; rebook; compensation\nCỤM CŨ CẦN GÀI LẠI: There's a power cut in my house.; The sink is blocked and water is coming out.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e166-v02",
+   "en": "miss my family",
+   "vi": "nhớ gia đình",
+   "emoji": "🥺",
+   "ipa": "mɪs maɪ ˈfæmɪli"
+  },
+  {
+   "id": "e166-v03",
+   "en": "cost of living",
+   "vi": "chi phí sinh hoạt",
+   "emoji": "💸",
+   "ipa": "kɔːst ʌv ˈlɪvɪŋ"
+  },
+  {
+   "id": "e166-v04",
+   "en": "traffic",
+   "vi": "giao thông",
+   "emoji": "🚦",
+   "ipa": "ˈtræfɪk"
+  },
+  {
+   "id": "e166-v05",
+   "en": "pollution",
+   "vi": "ô nhiễm",
+   "emoji": "🏭",
+   "ipa": "pəˈluːʃən"
+  },
+  {
+   "id": "e166-v06",
+   "en": "community",
+   "vi": "cộng đồng",
+   "emoji": "🤝",
+   "ipa": "kəˈmjuːnɪti"
+  },
+  {
+   "id": "e166-v07",
+   "en": "lonely",
+   "vi": "cô đơn",
+   "emoji": "🥀",
+   "ipa": "ˈloʊnli"
+  },
+  {
+   "id": "e166-v08",
+   "en": "convenient",
+   "vi": "tiện lợi",
+   "emoji": "🏪",
+   "ipa": "kənˈviːniənt"
+  },
+  {
+   "id": "e166-v09",
+   "en": "opportunity",
+   "vi": "cơ hội",
+   "emoji": "🚪",
+   "ipa": "ɑːpərˈtuːnɪti"
+  },
+  {
+   "id": "e166-v10",
+   "en": "accent",
+   "vi": "giọng vùng miền",
+   "emoji": "🗣️",
+   "ipa": "ˈæksənt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e166-p01",
+   "en": "I moved here for work.",
+   "vi": "Tôi chuyển đến đây để làm việc.",
+   "reply_en": "How do you like it?"
+  },
+  {
+   "id": "e166-p02",
+   "en": "It took me months to settle in.",
+   "vi": "Tôi mất mấy tháng mới ổn định.",
+   "reply_en": "Are you happy now?"
+  },
+  {
+   "id": "e166-p03",
+   "en": "I miss my mother's cooking.",
+   "vi": "Tôi nhớ cơm mẹ nấu.",
+   "reply_en": "Of course you do."
+  },
+  {
+   "id": "e166-p04",
+   "en": "It's more convenient, but less friendly.",
+   "vi": "Tiện hơn nhưng kém thân thiện hơn.",
+   "reply_en": "You'll make friends."
+  }
+ ],
+ "grammar_tip": {
+  "title": "more, less, not as... as",
+  "explain_vi": "more hoặc less + tính từ. not as + tính từ + as: không bằng. It isn't as quiet as my village.",
+  "examples": [
+   "less expensive",
+   "not as friendly as before"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e166-v01",
+   "say": "settle in",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cộng đồng",
+    "tiện lợi",
+    "ổn định chỗ ở mới"
+   ],
+   "answer": "ổn định chỗ ở mới",
+   "show": "settle in: ổn định chỗ ở mới"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e166-v09",
+   "say": "opportunity",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giao thông",
+    "tiện lợi",
+    "cơ hội"
+   ],
+   "answer": "cơ hội",
+   "show": "opportunity: cơ hội"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e166-v05",
+   "say": "pollution",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "cost of living",
+    "pollution",
+    "lonely"
+   ],
+   "answer": "pollution",
+   "show": "pollution: ô nhiễm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e166-v10",
+   "say": "accent",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "community",
+    "traffic",
+    "accent"
+   ],
+   "answer": "accent",
+   "show": "accent: giọng vùng miền"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "miss my family",
+     "nhớ gia đình"
+    ],
+    [
+     "opportunity",
+     "cơ hội"
+    ],
+    [
+     "settle in",
+     "ổn định chỗ ở mới"
+    ],
+    [
+     "convenient",
+     "tiện lợi"
+    ],
+    [
+     "accent",
+     "giọng vùng miền"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giao thông",
+   "options": [
+    "accent",
+    "traffic",
+    "miss my family"
+   ],
+   "answer": "traffic"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chi phí sinh hoạt",
+   "options": [
+    "opportunity",
+    "settle in",
+    "cost of living"
+   ],
+   "answer": "cost of living"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The city isn't ___ quiet as my village.",
+   "options": [
+    "more",
+    "than",
+    "as"
+   ],
+   "answer": "as",
+   "show": "The city isn't as quiet as my village."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I miss ___ with my parents.",
+   "options": [
+    "live",
+    "to live",
+    "living"
+   ],
+   "answer": "living",
+   "show": "I miss living with my parents."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's ___ convenient here. Everything is near.",
+   "options": [
+    "more",
+    "most",
+    "much"
+   ],
+   "answer": "more",
+   "show": "It's more convenient here. Everything is near."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It took me a year ___ settle in.",
+   "options": [
+    "to",
+    "for",
+    "that"
+   ],
+   "answer": "to",
+   "show": "It took me a year to settle in."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi nhớ cơm mẹ nấu.",
+   "words": [
+    "mother's",
+    "cooking",
+    "miss",
+    "I",
+    "my"
+   ],
+   "answer": "I miss my mother's cooking",
+   "show": "I miss my mother's cooking."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tiện hơn nhưng kém thân thiện hơn.",
+   "words": [
+    "but",
+    "more",
+    "it's",
+    "less",
+    "friendly",
+    "convenient"
+   ],
+   "answer": "it's more convenient but less friendly",
+   "show": "It's more convenient, but less friendly."
+  },
+  {
+   "type": "type",
+   "audio_id": "e166-p04",
+   "say": "It's more convenient, but less friendly.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It's more convenient, but less friendly."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e166-d01",
+     "who": "A",
+     "en": "I'm moving to Ho Chi Minh City next month.",
+     "vi": "Tháng sau mình chuyển vào Sài Gòn."
+    },
+    {
+     "id": "e166-d02",
+     "who": "B",
+     "en": "I did that ten years ago. Are you excited?",
+     "vi": "Mình chuyển vào đó mười năm trước. Háo hức không?"
+    },
+    {
+     "id": "e166-d03",
+     "who": "A",
+     "en": "Excited and scared. Is it very expensive?",
+     "vi": "Vừa háo hức vừa lo. Đắt đỏ lắm không?"
+    },
+    {
+     "id": "e166-d04",
+     "who": "B",
+     "en": "The rent is high, but street food is cheap.",
+     "vi": "Tiền nhà cao nhưng đồ ăn vỉa hè rẻ."
+    },
+    {
+     "id": "e166-d05",
+     "who": "A",
+     "en": "Did you feel lonely?",
+     "vi": "Bạn có thấy cô đơn không?"
+    },
+    {
+     "id": "e166-d06",
+     "who": "B",
+     "en": "At first. Then my neighbor brought me soup, and I felt at home.",
+     "vi": "Lúc đầu có. Rồi hàng xóm mang canh sang, thấy như ở nhà."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "When did the second speaker move?",
+     "options": [
+      "Five years ago",
+      "Last month",
+      "Ten years ago"
+     ],
+     "answer": "Ten years ago"
+    },
+    {
+     "q": "What helped them feel at home?",
+     "options": [
+      "A neighbor's soup",
+      "A phone call",
+      "A new job"
+     ],
+     "answer": "A neighbor's soup"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r166",
+   "text": "Dear Mom, I've been here for six weeks now. The city is noisy and the traffic is crazy, but there are opportunities everywhere. My room is tiny. I'm not used to the food yet. People speak fast, and their accent is different. Don't worry: I'm eating well. Please send dried fish anyway. I've made one friend already. Her name is Nhi, and she sits next to me at work. On my first day I got on the wrong bus, and she waited for me at the gate for an hour. Now we go to work together. On Sundays we cook in her kitchen, because mine is also my bedroom. She wants to learn your fish recipe, so please write it down for us. I'll call on Saturday. Love, Tam",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How long has the writer been there?",
+     "options": [
+      "One week",
+      "Six weeks",
+      "Six months"
+     ],
+     "answer": "Six weeks"
+    },
+    {
+     "q": "What does the writer ask for?",
+     "options": [
+      "Dried fish",
+      "Money",
+      "A new phone"
+     ],
+     "answer": "Dried fish"
+    },
+    {
+     "q": "Where do the two friends cook on Sundays?",
+     "options": [
+      "In the writer's bedroom",
+      "In Nhi's kitchen",
+      "In a restaurant"
+     ],
+     "answer": "In Nhi's kitchen"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi nhớ gia đình.",
+    "answers": [
+     "I miss my family."
+    ]
+   },
+   {
+    "vi": "Ở đây không yên tĩnh bằng quê tôi.",
+    "answers": [
+     "It is not as quiet here as in my hometown.",
+     "It is not as quiet here as my hometown.",
+     "This place is not as quiet as my hometown.",
+     "It is less quiet here than in my hometown."
+    ]
+   },
+   {
+    "audio_id": "e166-d01",
+    "answers": [
+     "I'm moving to Ho Chi Minh City next month."
+    ]
+   },
+   {
+    "audio_id": "e166-d02",
+    "answers": [
+     "I did that ten years ago. Are you excited?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "So sánh nơi bạn đang ở với nơi bạn lớn lên.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chia sẻ kinh nghiệm với người sắp chuyển thành phố",
+  "role": "một đồng nghiệp sắp chuyển đi"
+ },
+ "pron": {
+  "title": "Âm t vỗ kiểu Mỹ",
+  "explain": "t đứng giữa hai nguyên âm và không nhấn đọc lướt gần như âm đ: water, city, better. Người Mỹ nói vậy rất thường xuyên.",
+  "words": [
+   {
+    "id": "w28-01",
+    "en": "water",
+    "ipa": "ˈwɔːtər"
+   },
+   {
+    "id": "w28-02",
+    "en": "city",
+    "ipa": "ˈsɪti"
+   },
+   {
+    "id": "w28-03",
+    "en": "better",
+    "ipa": "ˈbɛtər"
+   },
+   {
+    "id": "w28-04",
+    "en": "a lot of",
+    "ipa": "ə lɑːt ʌv"
+   }
+  ]
+ }
 }

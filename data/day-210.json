@@ -1,0 +1,832 @@
+{
+ "day": 210,
+ "month": 7,
+ "type": "test",
+ "level": "A2+",
+ "title": "Kiểm tra tháng 7",
+ "hero": "🎯",
+ "goal": "Kiểm tra từ, ngữ pháp, nghe, đọc, viết và nói của cả tháng.",
+ "vocab": [
+  {
+   "id": "e206-v01",
+   "en": "by the time",
+   "vi": "cho đến khi... thì",
+   "emoji": "⌛",
+   "ipa": "baɪ ðə taɪm"
+  },
+  {
+   "id": "e183-v01",
+   "en": "since when",
+   "vi": "từ bao giờ",
+   "emoji": "📌",
+   "ipa": "sɪns wɛn"
+  },
+  {
+   "id": "e186-v04",
+   "en": "lift",
+   "vi": "nhấc lên",
+   "emoji": "🏋️",
+   "ipa": "lɪft"
+  },
+  {
+   "id": "e203-v05",
+   "en": "write it down",
+   "vi": "chép nó ra giấy",
+   "emoji": "📝",
+   "ipa": "raɪt ɪt daʊn"
+  },
+  {
+   "id": "e182-v08",
+   "en": "train for",
+   "vi": "tập luyện cho",
+   "emoji": "🏃",
+   "ipa": "treɪn fɔːr"
+  },
+  {
+   "id": "e201-v06",
+   "en": "pass on a message",
+   "vi": "nhắn lại lời",
+   "emoji": "📨",
+   "ipa": "pæs ɔːn ə ˈmɛsɪdʒ"
+  },
+  {
+   "id": "e197-v06",
+   "en": "delivery fee",
+   "vi": "phí giao hàng",
+   "emoji": "🚚",
+   "ipa": "dɪˈlɪvəri fiː"
+  },
+  {
+   "id": "e199-v03",
+   "en": "fill up",
+   "vi": "đổ cho đầy",
+   "emoji": "🫗",
+   "ipa": "fɪl ʌp"
+  },
+  {
+   "id": "e204-v01",
+   "en": "lion",
+   "vi": "sư tử",
+   "emoji": "🦁",
+   "ipa": "laɪən"
+  },
+  {
+   "id": "e199-v01",
+   "en": "tidy up",
+   "vi": "dọn cho gọn",
+   "emoji": "🧺",
+   "ipa": "ˈtaɪdi ʌp"
+  },
+  {
+   "id": "e204-v03",
+   "en": "elephant",
+   "vi": "con voi",
+   "emoji": "🐘",
+   "ipa": "ˈɛlɪfənt"
+  },
+  {
+   "id": "e185-v07",
+   "en": "teamwork",
+   "vi": "tinh thần đồng đội",
+   "emoji": "🤜",
+   "ipa": "ˈtiːmwɜːrk"
+  },
+  {
+   "id": "e201-v09",
+   "en": "note down",
+   "vi": "ghi vào sổ",
+   "emoji": "📝",
+   "ipa": "noʊt daʊn"
+  },
+  {
+   "id": "e198-v08",
+   "en": "thread",
+   "vi": "sợi chỉ",
+   "emoji": "🧵",
+   "ipa": "θrɛd"
+  },
+  {
+   "id": "e186-v05",
+   "en": "hide",
+   "vi": "trốn, giấu đi",
+   "emoji": "🙈",
+   "ipa": "haɪd"
+  },
+  {
+   "id": "e200-v09",
+   "en": "hand out",
+   "vi": "phát cho mọi người",
+   "emoji": "📤",
+   "ipa": "hænd aʊt"
+  },
+  {
+   "id": "e186-v02",
+   "en": "pull",
+   "vi": "kéo",
+   "emoji": "~act:pull",
+   "ipa": "pʊl"
+  },
+  {
+   "id": "e205-v09",
+   "en": "cancellation",
+   "vi": "việc hủy chuyến",
+   "emoji": "🚫",
+   "ipa": "ˌkænsɪˈleɪʃən"
+  },
+  {
+   "id": "e191-v04",
+   "en": "anyway",
+   "vi": "thôi thì",
+   "emoji": "↪️",
+   "ipa": "ˈɛnɪˌweɪ"
+  },
+  {
+   "id": "e191-v06",
+   "en": "apparently",
+   "vi": "nghe đâu là",
+   "emoji": "👂",
+   "ipa": "əˈpærəntli"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e187-p03",
+   "en": "Could you send us a quote?",
+   "vi": "Quý công ty gửi giúp bảng báo giá được không?",
+   "reply_en": "You'll have it today."
+  },
+  {
+   "id": "e200-p03",
+   "en": "Let's not put it off any longer.",
+   "vi": "Đừng lùi thêm nữa.",
+   "reply_en": "Agreed."
+  },
+  {
+   "id": "e208-p03",
+   "en": "I won't spoil the ending for you.",
+   "vi": "Tôi không làm lộ đoạn kết đâu.",
+   "reply_en": "Thank you."
+  },
+  {
+   "id": "e194-p03",
+   "en": "Once you've entered the amount, press OK.",
+   "vi": "Nhập số tiền xong thì bấm OK.",
+   "reply_en": "Like this?"
+  },
+  {
+   "id": "e208-p04",
+   "en": "You should definitely see it.",
+   "vi": "Bạn nhất định nên xem.",
+   "reply_en": "Where can I watch it?"
+  },
+  {
+   "id": "e202-p01",
+   "en": "My son takes after his grandfather.",
+   "vi": "Con trai tôi giống nết ông nội.",
+   "reply_en": "Stubborn too?"
+  },
+  {
+   "id": "e205-p01",
+   "en": "When I arrived, the train had already left.",
+   "vi": "Khi tôi đến, tàu đã chạy mất.",
+   "reply_en": "What did you do?"
+  },
+  {
+   "id": "e196-p01",
+   "en": "Don't click on that link.",
+   "vi": "Đừng bấm vào đường link đó.",
+   "reply_en": "But it says I've won!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Những điểm đã học tháng này",
+  "explain_vi": "Cụm động từ là gì • Vị trí tân ngữ • Cụm ba từ không tách • take after, look after, look up to • Danh từ và đại từ • had + phân từ • by the time + quá khứ đơn • Tường thuật tin • Kể cốt truyện bằng hiện tại • Phối hợp các thì",
+  "examples": [
+   "She had eaten before I came.",
+   "By the time I woke up, she had gone.",
+   "A fire has broken out. It started last night.",
+   "The story follows a young doctor.",
+   "We were driving when it started to snow. I had forgotten the map."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e204-v03",
+   "say": "elephant",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🐘",
+    "🦁",
+    "🧵",
+    "🏋️"
+   ],
+   "answer": "🐘",
+   "show": "elephant: con voi"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e186-v02",
+   "say": "pull",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🦁",
+    "🐘",
+    "~act:pull",
+    "🙈"
+   ],
+   "answer": "~act:pull",
+   "show": "pull: kéo"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e191-v06",
+   "say": "apparently",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "việc hủy chuyến",
+    "tập luyện cho",
+    "nghe đâu là"
+   ],
+   "answer": "nghe đâu là",
+   "show": "apparently: nghe đâu là"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e185-v07",
+   "say": "teamwork",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phí giao hàng",
+    "tinh thần đồng đội",
+    "dọn cho gọn"
+   ],
+   "answer": "tinh thần đồng đội",
+   "show": "teamwork: tinh thần đồng đội"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e199-v01",
+   "say": "tidy up",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "dọn cho gọn",
+    "tinh thần đồng đội",
+    "đổ cho đầy"
+   ],
+   "answer": "dọn cho gọn",
+   "show": "tidy up: dọn cho gọn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e183-v01",
+   "say": "since when",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "delivery fee",
+    "note down",
+    "since when"
+   ],
+   "answer": "since when",
+   "show": "since when: từ bao giờ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e186-v05",
+   "say": "hide",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "hide",
+    "hand out",
+    "thread"
+   ],
+   "answer": "hide",
+   "show": "hide: trốn, giấu đi"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "apparently",
+     "nghe đâu là"
+    ],
+    [
+     "teamwork",
+     "tinh thần đồng đội"
+    ],
+    [
+     "write it down",
+     "chép nó ra giấy"
+    ],
+    [
+     "train for",
+     "tập luyện cho"
+    ],
+    [
+     "hand out",
+     "phát cho mọi người"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "by the time",
+     "cho đến khi... thì"
+    ],
+    [
+     "pull",
+     "kéo"
+    ],
+    [
+     "pass on a message",
+     "nhắn lại lời"
+    ],
+    [
+     "lion",
+     "sư tử"
+    ],
+    [
+     "write it down",
+     "chép nó ra giấy"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sư tử",
+   "options": [
+    "lion",
+    "teamwork",
+    "train for"
+   ],
+   "answer": "lion"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thôi thì",
+   "options": [
+    "elephant",
+    "anyway",
+    "note down"
+   ],
+   "answer": "anyway"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ghi vào sổ",
+   "options": [
+    "note down",
+    "write it down",
+    "thread"
+   ],
+   "answer": "note down"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Part of my job ___ answering emails.",
+   "options": [
+    "is",
+    "are",
+    "be"
+   ],
+   "answer": "is",
+   "show": "Part of my job is answering emails."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Sorry, we got cut ___.",
+   "options": [
+    "down",
+    "out",
+    "off"
+   ],
+   "answer": "off",
+   "show": "Sorry, we got cut off."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I am writing ___ your recent inquiry.",
+   "options": [
+    "regard",
+    "regarding",
+    "regards"
+   ],
+   "answer": "regarding",
+   "show": "I am writing regarding your recent inquiry."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I would be grateful if you ___ reply by Friday.",
+   "options": [
+    "are",
+    "could",
+    "to"
+   ],
+   "answer": "could",
+   "show": "I would be grateful if you could reply by Friday."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's ___ on a true story.",
+   "options": [
+    "base",
+    "basing",
+    "based"
+   ],
+   "answer": "based",
+   "show": "It's based on a true story."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What do you mean ___ \"later\"?",
+   "options": [
+    "of",
+    "with",
+    "by"
+   ],
+   "answer": "by",
+   "show": "What do you mean by \"later\"?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Once you've ___ your PIN, press the green button.",
+   "options": [
+    "entered",
+    "enter",
+    "entering"
+   ],
+   "answer": "entered",
+   "show": "Once you've entered your PIN, press the green button."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "These old newspapers? Throw ___.",
+   "options": [
+    "it away",
+    "them away",
+    "away them"
+   ],
+   "answer": "them away",
+   "show": "These old newspapers? Throw them away."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm in charge ___ the new staff.",
+   "options": [
+    "for",
+    "about",
+    "of"
+   ],
+   "answer": "of",
+   "show": "I'm in charge of the new staff."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I found the book really ___.",
+   "options": [
+    "moving",
+    "moved",
+    "move"
+   ],
+   "answer": "moving",
+   "show": "I found the book really moving."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi không làm lộ đoạn kết đâu.",
+   "words": [
+    "spoil",
+    "the",
+    "you",
+    "for",
+    "won't",
+    "I",
+    "ending"
+   ],
+   "answer": "I won't spoil the ending for you",
+   "show": "I won't spoil the ending for you."
+  },
+  {
+   "type": "arrange",
+   "vi": "Khi tôi đến, tàu đã chạy mất.",
+   "words": [
+    "train",
+    "left",
+    "When",
+    "I",
+    "had",
+    "already",
+    "arrived",
+    "the"
+   ],
+   "answer": "When I arrived the train had already left",
+   "show": "When I arrived, the train had already left."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đừng bấm vào đường link đó.",
+   "words": [
+    "Don't",
+    "on",
+    "that",
+    "link",
+    "click"
+   ],
+   "answer": "Don't click on that link",
+   "show": "Don't click on that link."
+  },
+  {
+   "type": "type",
+   "audio_id": "e208-p04",
+   "say": "You should definitely see it.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "You should definitely see it."
+  }
+ ],
+ "review_from": [
+  205,
+  206,
+  207,
+  208,
+  209
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e197-d01",
+     "who": "A",
+     "en": "Hello, I'm interested in the rice cooker. Is it still available?",
+     "vi": ""
+    },
+    {
+     "id": "e197-d02",
+     "who": "B",
+     "en": "Yes, it is. We've sold more than two hundred this month.",
+     "vi": ""
+    },
+    {
+     "id": "e197-d03",
+     "who": "A",
+     "en": "Some reviews say the lid is weak.",
+     "vi": ""
+    },
+    {
+     "id": "e197-d04",
+     "who": "B",
+     "en": "That was the old model. This one has a metal joint.",
+     "vi": ""
+    },
+    {
+     "id": "e197-d05",
+     "who": "A",
+     "en": "What's the delivery fee to Can Tho?",
+     "vi": ""
+    },
+    {
+     "id": "e197-d06",
+     "who": "B",
+     "en": "It's free for orders over three hundred thousand dong.",
+     "vi": ""
+    },
+    {
+     "id": "e197-d07",
+     "who": "A",
+     "en": "And if it arrives broken?",
+     "vi": ""
+    },
+    {
+     "id": "e197-d08",
+     "who": "B",
+     "en": "Send us a photo within three days and we'll replace it.",
+     "vi": ""
+    },
+    {
+     "id": "e183-d01",
+     "who": "A",
+     "en": "These bowls are beautiful. Did you make them?",
+     "vi": ""
+    },
+    {
+     "id": "e183-d02",
+     "who": "B",
+     "en": "I did. I've been doing pottery for about three years.",
+     "vi": ""
+    },
+    {
+     "id": "e183-d03",
+     "who": "A",
+     "en": "Did you take a course?",
+     "vi": ""
+    },
+    {
+     "id": "e183-d04",
+     "who": "B",
+     "en": "At first. Since then I've been teaching myself.",
+     "vi": ""
+    },
+    {
+     "id": "e183-d05",
+     "who": "A",
+     "en": "How long does one bowl take?",
+     "vi": ""
+    },
+    {
+     "id": "e183-d06",
+     "who": "B",
+     "en": "The making takes an hour. The learning took much longer!",
+     "vi": ""
+    },
+    {
+     "id": "e183-d07",
+     "who": "A",
+     "en": "Have you ever sold any?",
+     "vi": ""
+    },
+    {
+     "id": "e183-d08",
+     "who": "B",
+     "en": "I've been selling a few at the Sunday market since June.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is the buyer worried about?",
+     "options": [
+      "The color",
+      "The size",
+      "A weak lid"
+     ],
+     "answer": "A weak lid"
+    },
+    {
+     "q": "When should a photo be sent if it arrives broken?",
+     "options": [
+      "Within three days",
+      "Never",
+      "After a week"
+     ],
+     "answer": "Within three days"
+    },
+    {
+     "q": "How did the second speaker learn pottery?",
+     "options": [
+      "A course first, then alone",
+      "In college",
+      "Only from a parent"
+     ],
+     "answer": "A course first, then alone"
+    },
+    {
+     "q": "Where are the bowls sold?",
+     "options": [
+      "In a museum",
+      "Only online",
+      "At the Sunday market"
+     ],
+     "answer": "At the Sunday market"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r210",
+   "text": "For thirty years, my mother sold sticky rice outside the same school. When she got sick in March, I took her place for two weeks. I thought it would be easy. I had watched her a thousand times. On the first morning I got up at four. By the time the rice was ready, the children had already gone into class. On the second day I was early, but I had forgotten the peanuts. A little boy looked into my pot and then at me. \"Where's Auntie?\" he asked. \"She's sick. I'm filling in for her.\" He thought about this. \"She puts two spoons of coconut. You put one.\" By the end of the two weeks, the children had taught me everything: who doesn't like sesame, who pays on Fridays, and who never has any breakfast money. My mother had never told anyone about that last one. She had been feeding him for a year.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did the writer sell sticky rice?",
+     "options": [
+      "To earn extra money",
+      "The mother was sick",
+      "The writer had lost a job"
+     ],
+     "answer": "The mother was sick"
+    },
+    {
+     "q": "What went wrong on the second day?",
+     "options": [
+      "The rice burned",
+      "No children came",
+      "The writer forgot the peanuts"
+     ],
+     "answer": "The writer forgot the peanuts"
+    },
+    {
+     "q": "What had the mother been doing quietly?",
+     "options": [
+      "Selling at another school",
+      "Saving money for a shop",
+      "Feeding a child who couldn't pay"
+     ],
+     "answer": "Feeding a child who couldn't pay"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi không thích ngồi lê đôi mách.",
+    "answers": [
+     "I do not like gossiping.",
+     "I do not like to gossip.",
+     "I do not like gossip."
+    ]
+   },
+   {
+    "vi": "Tôi xin bổ sung một ý được không?",
+    "answers": [
+     "Can I add something?",
+     "May I add something?",
+     "Could I add something?"
+    ]
+   },
+   {
+    "vi": "Đừng chia sẻ mã xác thực của bạn.",
+    "answers": [
+     "Do not share your verification code.",
+     "Never share your verification code."
+    ]
+   },
+   {
+    "vi": "Con gái tôi giống tính mẹ.",
+    "answers": [
+     "My daughter takes after her mother."
+    ]
+   },
+   {
+    "vi": "Khi tôi đến, họ đã về rồi.",
+    "answers": [
+     "When I arrived, they had already left.",
+     "When I got there, they had already gone home.",
+     "When I arrived, they had already gone."
+    ]
+   },
+   {
+    "vi": "Đầu tiên, bạn đút thẻ vào.",
+    "answers": [
+     "First, insert your card.",
+     "First, you insert your card."
+    ]
+   },
+   {
+    "audio_id": "e183-d03",
+    "answers": [
+     "Did you take a course?"
+    ]
+   },
+   {
+    "audio_id": "e197-d03",
+    "answers": [
+     "Some reviews say the lid is weak."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một việc ở chỗ làm hoặc ở nhà từng gặp trục trặc và cách bạn xử lý.",
+   "size": "7–8 câu",
+   "words": 60
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phỏng vấn kiểm tra tháng 7: Cụm động từ khi gọi điện, Cụm động từ chuyện chăm sóc, Đặt đại từ vào giữa cụm động từ, Việc xảy ra trước đó: had done, Đến lúc... thì đã: by the time, Nghe và kể lại tin tức, Kể về phim và sách, Kể một chuyện dài cho mạch lạc",
+  "role": "giám khảo thân thiện"
+ },
+ "pron": {
+  "title": "Âm /ŋ/ cuối",
+  "explain": "sing, long, going: cuống lưỡi chạm ngạc mềm, không bật thêm g hay k và đừng đọc thành n.",
+  "words": [
+   {
+    "id": "w35-01",
+    "en": "sing",
+    "ipa": "sɪŋ"
+   },
+   {
+    "id": "w35-02",
+    "en": "long",
+    "ipa": "lɔːŋ"
+   },
+   {
+    "id": "w35-03",
+    "en": "going",
+    "ipa": "ɡoʊɪŋ"
+   },
+   {
+    "id": "w35-04",
+    "en": "morning",
+    "ipa": "ˈmɔːrnɪŋ"
+   },
+   {
+    "id": "w35-05",
+    "en": "thing",
+    "ipa": "θɪŋ"
+   },
+   {
+    "id": "w35-06",
+    "en": "wrong",
+    "ipa": "rɔːŋ"
+   }
+  ]
+ }
+}

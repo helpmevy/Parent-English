@@ -1,261 +1,468 @@
 {
-  "day": 137,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Điểm mạnh, điểm yếu",
-  "hero": "⚖️",
-  "goal": "Cuối ngày bạn có thể: mô tả điểm mạnh và điểm yếu của bản thân.",
-  "vocab": [
-    {
-      "id": "d137-v01",
-      "en": "I'm good at",
-      "vi": "tôi giỏi",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d137-v02",
-      "en": "I'm not good at",
-      "vi": "tôi không giỏi",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d137-v03",
-      "en": "hardworking",
-      "vi": "chăm chỉ",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d137-v04",
-      "en": "patient",
-      "vi": "kiên nhẫn",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d137-v05",
-      "en": "shy",
-      "vi": "nhút nhát",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d137-v06",
-      "en": "improve",
-      "vi": "cải thiện",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d137-v07",
-      "en": "I'm working on",
-      "vi": "tôi đang cố cải thiện",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d137-v08",
-      "en": "sometimes",
-      "vi": "thỉnh thoảng",
-      "emoji": "⚖️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d137-p01",
-      "en": "I'm good at solving problems.",
-      "vi": "Tôi giỏi giải quyết vấn đề.",
-      "reply_en": "That's a useful skill."
-    },
-    {
-      "id": "d137-p02",
-      "en": "I'm not good at speaking in public.",
-      "vi": "Tôi không giỏi nói trước đám đông.",
-      "reply_en": "Many people feel the same."
-    },
-    {
-      "id": "d137-p03",
-      "en": "I'm a bit shy, but I'm working on it.",
-      "vi": "Tôi hơi nhút nhát nhưng đang cố cải thiện.",
-      "reply_en": "Good attitude."
-    },
-    {
-      "id": "d137-p04",
-      "en": "I'm patient and hardworking.",
-      "vi": "Tôi kiên nhẫn và chăm chỉ.",
-      "reply_en": "Great."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Nói điểm yếu khéo léo",
-    "explain_vi": "Nêu điểm yếu thật + việc bạn đang làm để cải thiện: I'm not good at..., but I'm working on it. Tránh nói điểm yếu chí mạng với nghề.",
-    "examples": [
-      "I'm learning to be more confident."
-    ]
+ "day": 137,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Quên từ thì nói vòng",
+ "hero": "🧠",
+ "goal": "Tả đồ vật khi không biết tên gọi.",
+ "vocab": [
+  {
+   "id": "e137-v01",
+   "en": "a kind of",
+   "vi": "một loại",
+   "emoji": "🔤",
+   "ipa": "ə kaɪnd ʌv"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d137-v08",
-      "options": [
-        "sometimes",
-        "patient",
-        "I'm not good at"
-      ],
-      "answer": "sometimes"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d137-v04",
-      "options": [
-        "shy",
-        "patient",
-        "I'm good at"
-      ],
-      "answer": "patient"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d137-v03",
-      "options": [
-        "patient",
-        "hardworking",
-        "improve"
-      ],
-      "answer": "hardworking"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d137-v07",
-      "options": [
-        "I'm working on",
-        "I'm not good at",
-        "hardworking"
-      ],
-      "answer": "I'm working on"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "I'm good at",
-          "tôi giỏi"
-        ],
-        [
-          "I'm not good at",
-          "tôi không giỏi"
-        ],
-        [
-          "sometimes",
-          "thỉnh thoảng"
-        ],
-        [
-          "shy",
-          "nhút nhát"
-        ],
-        [
-          "hardworking",
-          "chăm chỉ"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tôi không giỏi",
-      "options": [
-        "I'm not good at",
-        "patient",
-        "I'm good at"
-      ],
-      "answer": "I'm not good at"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "cải thiện",
-      "options": [
-        "I'm working on",
-        "improve",
-        "I'm good at"
-      ],
-      "answer": "improve"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi giỏi giải quyết vấn đề.",
-      "words": [
-        "good",
-        "at",
-        "solving",
-        "problems.",
-        "I'm"
-      ],
-      "answer": "I'm good at solving problems."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi không giỏi nói trước đám đông.",
-      "words": [
-        "in",
-        "not",
-        "at",
-        "good",
-        "speaking",
-        "public.",
-        "I'm"
-      ],
-      "answer": "I'm not good at speaking in public."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi hơi nhút nhát nhưng đang cố cải thiện.",
-      "words": [
-        "working",
-        "shy,",
-        "a",
-        "on",
-        "it.",
-        "I'm",
-        "bit",
-        "I'm",
-        "but"
-      ],
-      "answer": "I'm a bit shy, but I'm working on it."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi kiên nhẫn và chăm chỉ.",
-      "words": [
-        "I'm",
-        "hardworking.",
-        "and",
-        "patient"
-      ],
-      "answer": "I'm patient and hardworking."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'm ____ at solving problems.",
-      "options": [
-        "improve",
-        "patient",
-        "good"
-      ],
-      "answer": "good"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'm not good at speaking in ____.",
-      "options": [
-        "sometimes",
-        "hardworking",
-        "public"
-      ],
-      "answer": "public"
-    }
-  ],
-  "review_from": [
-    135,
-    136
-  ],
-  "speaking": {
-    "scenario_vi": "Mô tả điểm mạnh và điểm yếu của bản thân",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 137/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Mô tả điểm mạnh và điểm yếu của bản thân\nTÌNH HUỐNG: Mô tả điểm mạnh và điểm yếu của bản thân. Bạn đóng vai người phỏng vấn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'm good at solving problems.; I'm not good at speaking in public.; I'm a bit shy, but I'm working on it.; I'm patient and hardworking.; I'm good at; I'm not good at; hardworking; patient\nCỤM CŨ CẦN GÀI LẠI: What are your goals for the future?; I'm planning to change jobs.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e137-v02",
+   "en": "thing",
+   "vi": "đồ vật, cái",
+   "emoji": "📦",
+   "ipa": "θɪŋ"
+  },
+  {
+   "id": "e137-v03",
+   "en": "used for",
+   "vi": "được dùng để",
+   "emoji": "🔧",
+   "ipa": "juːzd fɔːr"
+  },
+  {
+   "id": "e137-v04",
+   "en": "made of",
+   "vi": "được làm bằng",
+   "emoji": "🧱",
+   "ipa": "meɪd ʌv"
+  },
+  {
+   "id": "e137-v05",
+   "en": "shape",
+   "vi": "hình dạng",
+   "emoji": "🔷",
+   "ipa": "ʃeɪp"
+  },
+  {
+   "id": "e137-v06",
+   "en": "circle",
+   "vi": "hình tròn",
+   "emoji": "⭕",
+   "ipa": "ˈsɜːrkəl"
+  },
+  {
+   "id": "e137-v07",
+   "en": "square",
+   "vi": "hình vuông",
+   "emoji": "🟦",
+   "ipa": "skwɛr"
+  },
+  {
+   "id": "e137-v08",
+   "en": "plastic",
+   "vi": "chất nhựa",
+   "emoji": "🧴",
+   "ipa": "ˈplæstɪk"
+  },
+  {
+   "id": "e137-v09",
+   "en": "metal",
+   "vi": "kim loại",
+   "emoji": "⚙️",
+   "ipa": "ˈmɛtəl"
+  },
+  {
+   "id": "e137-v10",
+   "en": "sponge",
+   "vi": "miếng bọt biển",
+   "emoji": "🧽",
+   "ipa": "spʌndʒ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e137-p01",
+   "en": "I don't know the word. It's a kind of tool.",
+   "vi": "Tôi không biết từ đó. Nó là một loại dụng cụ.",
+   "reply_en": "What is it used for?"
+  },
+  {
+   "id": "e137-p02",
+   "en": "It's used for opening bottles.",
+   "vi": "Nó dùng để mở chai.",
+   "reply_en": "You mean a bottle opener?"
+  },
+  {
+   "id": "e137-p03",
+   "en": "It's made of plastic and it's round.",
+   "vi": "Nó làm bằng nhựa, hình tròn.",
+   "reply_en": "Show me with your hands."
+  },
+  {
+   "id": "e137-p04",
+   "en": "It's something you put on your bed.",
+   "vi": "Là thứ người ta đặt trên giường.",
+   "reply_en": "A pillow?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Mẫu nói vòng",
+  "explain_vi": "It's a kind of..., It's used for + V-ing, It's made of..., It looks like... Đừng dừng lại chỉ vì thiếu một từ.",
+  "examples": [
+   "It's used for cutting paper.",
+   "It looks like a small box."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e137-v07",
+   "say": "square",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hình vuông",
+    "được làm bằng",
+    "được dùng để"
+   ],
+   "answer": "hình vuông",
+   "show": "square: hình vuông"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e137-v04",
+   "say": "made of",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "miếng bọt biển",
+    "được dùng để",
+    "được làm bằng"
+   ],
+   "answer": "được làm bằng",
+   "show": "made of: được làm bằng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e137-v05",
+   "say": "shape",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sponge",
+    "used for",
+    "shape"
+   ],
+   "answer": "shape",
+   "show": "shape: hình dạng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e137-v06",
+   "say": "circle",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "thing",
+    "circle",
+    "metal"
+   ],
+   "answer": "circle",
+   "show": "circle: hình tròn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "shape",
+     "hình dạng"
+    ],
+    [
+     "circle",
+     "hình tròn"
+    ],
+    [
+     "a kind of",
+     "một loại"
+    ],
+    [
+     "plastic",
+     "chất nhựa"
+    ],
+    [
+     "square",
+     "hình vuông"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "kim loại",
+   "options": [
+    "a kind of",
+    "metal",
+    "shape"
+   ],
+   "answer": "metal"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đồ vật, cái",
+   "options": [
+    "metal",
+    "plastic",
+    "thing"
+   ],
+   "answer": "thing"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's a ___ of fruit.",
+   "options": [
+    "kinds",
+    "kindly",
+    "kind"
+   ],
+   "answer": "kind",
+   "show": "It's a kind of fruit."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's used ___ cooking rice.",
+   "options": [
+    "for",
+    "at",
+    "of"
+   ],
+   "answer": "for",
+   "show": "It's used for cooking rice."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's the thing that you use ___ open a door.",
+   "options": [
+    "with",
+    "to",
+    "for"
+   ],
+   "answer": "to",
+   "show": "It's the thing that you use to open a door."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This table is made ___ wood.",
+   "options": [
+    "at",
+    "of",
+    "by"
+   ],
+   "answer": "of",
+   "show": "This table is made of wood."
+  },
+  {
+   "type": "arrange",
+   "vi": "Là thứ người ta đặt trên giường.",
+   "words": [
+    "something",
+    "on",
+    "you",
+    "it's",
+    "bed",
+    "your",
+    "put"
+   ],
+   "answer": "it's something you put on your bed",
+   "show": "It's something you put on your bed."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nó dùng để mở chai.",
+   "words": [
+    "it's",
+    "for",
+    "opening",
+    "used",
+    "bottles"
+   ],
+   "answer": "it's used for opening bottles",
+   "show": "It's used for opening bottles."
+  },
+  {
+   "type": "type",
+   "audio_id": "e137-p04",
+   "say": "It's something you put on your bed.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It's something you put on your bed."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e137-d01",
+     "who": "A",
+     "en": "Hello. Can I help you?",
+     "vi": "Chào chị. Chị cần gì ạ?"
+    },
+    {
+     "id": "e137-d02",
+     "who": "B",
+     "en": "Yes, but I don't know the name. It's for the kitchen.",
+     "vi": "Vâng, nhưng tôi không biết tên. Đồ nhà bếp."
+    },
+    {
+     "id": "e137-d03",
+     "who": "A",
+     "en": "What is it used for?",
+     "vi": "Dùng để làm gì ạ?"
+    },
+    {
+     "id": "e137-d04",
+     "who": "B",
+     "en": "For taking the skin off vegetables.",
+     "vi": "Để gọt vỏ rau củ."
+    },
+    {
+     "id": "e137-d05",
+     "who": "A",
+     "en": "Is it small? Made of metal?",
+     "vi": "Nhỏ không ạ? Bằng kim loại?"
+    },
+    {
+     "id": "e137-d06",
+     "who": "B",
+     "en": "Yes! About this long.",
+     "vi": "Đúng! Dài cỡ này."
+    },
+    {
+     "id": "e137-d07",
+     "who": "A",
+     "en": "Ah, a peeler. Third shelf.",
+     "vi": "À, cái nạo vỏ. Kệ thứ ba ạ."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the customer want?",
+     "options": [
+      "A knife set",
+      "A pot",
+      "A peeler"
+     ],
+     "answer": "A peeler"
+    },
+    {
+     "q": "Where is it?",
+     "options": [
+      "At the counter",
+      "In another shop",
+      "On the third shelf"
+     ],
+     "answer": "On the third shelf"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r137",
+   "text": "When I first lived abroad, I didn't know many words. Once I needed a plunger for the sink. I told the man at the store, \"It's a stick with a round rubber head, and it's used for angry toilets.\" He laughed for a minute and then brought me exactly the right thing. After that day, I wasn't afraid of missing words anymore. At the pharmacy, I pointed at my knee and jumped on one foot. At the market, I asked for \"the green vegetable that looks like a small tree.\" The woman smiled and gave me broccoli. You don't need every word. You need a few simple words, your hands, and a good sense of humor.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the writer need?",
+     "options": [
+      "A plunger",
+      "A broom",
+      "A sponge"
+     ],
+     "answer": "A plunger"
+    },
+    {
+     "q": "What did the man do after laughing?",
+     "options": [
+      "Called a plumber",
+      "Asked the writer to leave",
+      "Brought the right thing"
+     ],
+     "answer": "Brought the right thing"
+    },
+    {
+     "q": "What did the writer want at the market?",
+     "options": [
+      "Onions",
+      "A small tree",
+      "Broccoli"
+     ],
+     "answer": "Broccoli"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Nó dùng để làm gì?",
+    "answers": [
+     "What is it used for?"
+    ]
+   },
+   {
+    "vi": "Cái bàn này làm bằng gỗ.",
+    "answers": [
+     "This table is made of wood."
+    ]
+   },
+   {
+    "audio_id": "e137-d04",
+    "answers": [
+     "For taking the skin off vegetables."
+    ]
+   },
+   {
+    "audio_id": "e137-d06",
+    "answers": [
+     "Yes! About this long."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Chọn một món đồ, tả mà không nói tên: nó làm bằng gì, dùng để làm gì.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Đến cửa hàng mua món đồ mà không biết tên tiếng Anh",
+  "role": "người bán đồ gia dụng"
+ },
+ "pron": {
+  "title": "Phân biệt /v/, /w/, /b/",
+  "explain": "v: răng trên chạm nhẹ môi dưới rồi rung. w: chu tròn môi rồi mở. b: mím hai môi rồi bật.",
+  "words": [
+   {
+    "id": "w23-01",
+    "en": "vest",
+    "ipa": "vɛst"
+   },
+   {
+    "id": "w23-02",
+    "en": "west",
+    "ipa": "wɛst"
+   },
+   {
+    "id": "w23-03",
+    "en": "best",
+    "ipa": "bɛst"
+   },
+   {
+    "id": "w23-04",
+    "en": "vet",
+    "ipa": "vɛt"
+   },
+   {
+    "id": "w23-05",
+    "en": "wet",
+    "ipa": "wɛt"
+   },
+   {
+    "id": "w23-06",
+    "en": "bet",
+    "ipa": "bɛt"
+   }
+  ]
+ }
 }

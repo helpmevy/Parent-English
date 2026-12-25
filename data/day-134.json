@@ -1,262 +1,461 @@
 {
-  "day": 134,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Họp, nhờ báo cáo",
-  "hero": "📋",
-  "goal": "Cuối ngày bạn có thể: tham gia họp và nhờ đồng nghiệp báo cáo.",
-  "vocab": [
-    {
-      "id": "d134-v01",
-      "en": "meeting",
-      "vi": "cuộc họp",
-      "emoji": "📋"
-    },
-    {
-      "id": "d134-v02",
-      "en": "agenda",
-      "vi": "chương trình họp",
-      "emoji": "📋"
-    },
-    {
-      "id": "d134-v03",
-      "en": "update",
-      "vi": "cập nhật",
-      "emoji": "📋"
-    },
-    {
-      "id": "d134-v04",
-      "en": "progress",
-      "vi": "tiến độ",
-      "emoji": "📋"
-    },
-    {
-      "id": "d134-v05",
-      "en": "could you send me",
-      "vi": "bạn gửi cho tôi được không",
-      "emoji": "📋"
-    },
-    {
-      "id": "d134-v06",
-      "en": "by the end of the day",
-      "vi": "trước cuối ngày",
-      "emoji": "📋"
-    },
-    {
-      "id": "d134-v07",
-      "en": "let's get started",
-      "vi": "bắt đầu nhé",
-      "emoji": "📋"
-    },
-    {
-      "id": "d134-v08",
-      "en": "any questions",
-      "vi": "có câu hỏi nào không",
-      "emoji": "📋"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d134-p01",
-      "en": "Let's get started.",
-      "vi": "Chúng ta bắt đầu nhé.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d134-p02",
-      "en": "Could you give us an update on the project?",
-      "vi": "Bạn cập nhật cho chúng tôi về dự án được không?",
-      "reply_en": "Sure."
-    },
-    {
-      "id": "d134-p03",
-      "en": "Could you send me the report by the end of the day?",
-      "vi": "Bạn gửi tôi báo cáo trước cuối ngày được không?",
-      "reply_en": "No problem."
-    },
-    {
-      "id": "d134-p04",
-      "en": "Any questions?",
-      "vi": "Có câu hỏi nào không?",
-      "reply_en": "No, that's clear."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Nhờ vả trong công việc",
-    "explain_vi": "Could you + động từ + thời hạn? Could you send me the file by Friday? Trả lời: Sure, no problem. / I'll do my best.",
-    "examples": [
-      "Could you finish it by Monday?"
-    ]
+ "day": 134,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Tả tính cách",
+ "hero": "😊",
+ "goal": "Nói tính người và đưa ví dụ.",
+ "vocab": [
+  {
+   "id": "e134-v01",
+   "en": "generous",
+   "vi": "hào phóng",
+   "emoji": "🎁",
+   "ipa": "ˈdʒɛnərəs"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d134-v08",
-      "options": [
-        "let's get started",
-        "progress",
-        "any questions"
-      ],
-      "answer": "any questions"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d134-v05",
-      "options": [
-        "update",
-        "agenda",
-        "could you send me"
-      ],
-      "answer": "could you send me"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d134-v03",
-      "options": [
-        "meeting",
-        "by the end of the day",
-        "update"
-      ],
-      "answer": "update"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d134-v04",
-      "options": [
-        "by the end of the day",
-        "update",
-        "progress"
-      ],
-      "answer": "progress"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "any questions",
-          "có câu hỏi nào không"
-        ],
-        [
-          "update",
-          "cập nhật"
-        ],
-        [
-          "progress",
-          "tiến độ"
-        ],
-        [
-          "let's get started",
-          "bắt đầu nhé"
-        ],
-        [
-          "could you send me",
-          "bạn gửi cho tôi được không"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tiến độ",
-      "options": [
-        "any questions",
-        "progress",
-        "meeting"
-      ],
-      "answer": "progress"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "trước cuối ngày",
-      "options": [
-        "meeting",
-        "update",
-        "by the end of the day"
-      ],
-      "answer": "by the end of the day"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúng ta bắt đầu nhé.",
-      "words": [
-        "get",
-        "Let's",
-        "started."
-      ],
-      "answer": "Let's get started."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn cập nhật cho chúng tôi về dự án được không?",
-      "words": [
-        "the",
-        "you",
-        "project?",
-        "Could",
-        "us",
-        "on",
-        "give",
-        "update",
-        "an"
-      ],
-      "answer": "Could you give us an update on the project?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn gửi tôi báo cáo trước cuối ngày được không?",
-      "words": [
-        "end",
-        "the",
-        "Could",
-        "by",
-        "day?",
-        "send",
-        "the",
-        "the",
-        "you",
-        "report",
-        "me",
-        "of"
-      ],
-      "answer": "Could you send me the report by the end of the day?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Có câu hỏi nào không?",
-      "words": [
-        "questions?",
-        "Any"
-      ],
-      "answer": "Any questions?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Let's ____ started.",
-      "options": [
-        "agenda",
-        "progress",
-        "get"
-      ],
-      "answer": "get"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Could you give us an update on the ____?",
-      "options": [
-        "agenda",
-        "project",
-        "update"
-      ],
-      "answer": "project"
-    }
-  ],
-  "review_from": [
-    131,
-    133
-  ],
-  "speaking": {
-    "scenario_vi": "Tham gia họp và nhờ đồng nghiệp báo cáo",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 134/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Tham gia họp và nhờ đồng nghiệp báo cáo\nTÌNH HUỐNG: Tham gia họp và nhờ đồng nghiệp báo cáo. Bạn đóng vai đồng nghiệp trong cuộc họp; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Let's get started.; Could you give us an update on the project?; Could you send me the report by the end of the day?; Any questions?; meeting; agenda; update; progress\nCỤM CŨ CẦN GÀI LẠI: I get along well with my colleagues.; I have a deadline on Friday.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e134-v02",
+   "en": "patient",
+   "vi": "kiên nhẫn",
+   "emoji": "🐢",
+   "ipa": "ˈpeɪʃənt"
+  },
+  {
+   "id": "e134-v03",
+   "en": "cheerful",
+   "vi": "vui tươi",
+   "emoji": "😄",
+   "ipa": "ˈtʃɪrfəl"
+  },
+  {
+   "id": "e134-v04",
+   "en": "honest",
+   "vi": "thật thà",
+   "emoji": "😇",
+   "ipa": "ˈɑːnɪst"
+  },
+  {
+   "id": "e134-v05",
+   "en": "stubborn",
+   "vi": "bướng bỉnh",
+   "emoji": "🐂",
+   "ipa": "ˈstʌbərn"
+  },
+  {
+   "id": "e134-v06",
+   "en": "easygoing",
+   "vi": "dễ tính",
+   "emoji": "😌",
+   "ipa": "ˈiːzɪˌɡoʊɪŋ"
+  },
+  {
+   "id": "e134-v07",
+   "en": "hard-working",
+   "vi": "chăm chỉ",
+   "emoji": "🐝",
+   "ipa": "hɑːrd ˈwɜːrkɪŋ"
+  },
+  {
+   "id": "e134-v08",
+   "en": "talkative",
+   "vi": "hay nói",
+   "emoji": "🗣️",
+   "ipa": "ˈtɔːkəˌtɪv"
+  },
+  {
+   "id": "e134-v09",
+   "en": "thoughtful",
+   "vi": "chu đáo",
+   "emoji": "💝",
+   "ipa": "ˈθɔːtfəl"
+  },
+  {
+   "id": "e134-v10",
+   "en": "sense of humor",
+   "vi": "khiếu hài hước",
+   "emoji": "🤣",
+   "ipa": "sɛns ʌv ˈhjuːmər"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e134-p01",
+   "en": "What's she like?",
+   "vi": "Tính cô ấy thế nào?",
+   "reply_en": "She's cheerful and very kind."
+  },
+  {
+   "id": "e134-p02",
+   "en": "My father is a bit stubborn.",
+   "vi": "Bố tôi hơi bướng.",
+   "reply_en": "Aren't all fathers?"
+  },
+  {
+   "id": "e134-p03",
+   "en": "He's so patient with children.",
+   "vi": "Anh ấy rất kiên nhẫn với trẻ con.",
+   "reply_en": "That's a gift."
+  },
+  {
+   "id": "e134-p04",
+   "en": "She has a great sense of humor.",
+   "vi": "Cô ấy rất hài hước.",
+   "reply_en": "I like her already."
+  }
+ ],
+ "grammar_tip": {
+  "title": "What's he like? khác look like",
+  "explain_vi": "What's he like? hỏi tính cách. What does he look like? hỏi ngoại hình. Nêu tính cách rồi thêm ví dụ bằng always.",
+  "examples": [
+   "What's your boss like?",
+   "She's generous. She always shares."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e134-v01",
+   "say": "generous",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bướng bỉnh",
+    "hào phóng",
+    "vui tươi"
+   ],
+   "answer": "hào phóng",
+   "show": "generous: hào phóng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e134-v04",
+   "say": "honest",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khiếu hài hước",
+    "hay nói",
+    "thật thà"
+   ],
+   "answer": "thật thà",
+   "show": "honest: thật thà"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e134-v06",
+   "say": "easygoing",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "easygoing",
+    "hard-working",
+    "stubborn"
+   ],
+   "answer": "easygoing",
+   "show": "easygoing: dễ tính"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e134-v05",
+   "say": "stubborn",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "honest",
+    "stubborn",
+    "sense of humor"
+   ],
+   "answer": "stubborn",
+   "show": "stubborn: bướng bỉnh"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "stubborn",
+     "bướng bỉnh"
+    ],
+    [
+     "hard-working",
+     "chăm chỉ"
+    ],
+    [
+     "thoughtful",
+     "chu đáo"
+    ],
+    [
+     "generous",
+     "hào phóng"
+    ],
+    [
+     "easygoing",
+     "dễ tính"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "kiên nhẫn",
+   "options": [
+    "patient",
+    "easygoing",
+    "thoughtful"
+   ],
+   "answer": "patient"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hay nói",
+   "options": [
+    "talkative",
+    "sense of humor",
+    "generous"
+   ],
+   "answer": "talkative"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He never tells lies. He's very ___.",
+   "options": [
+    "honest",
+    "lazy",
+    "talkative"
+   ],
+   "answer": "honest",
+   "show": "He never tells lies. He's very honest."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My son is good ___ making people laugh.",
+   "options": [
+    "at",
+    "for",
+    "in"
+   ],
+   "answer": "at",
+   "show": "My son is good at making people laugh."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What is your new neighbor ___? Very friendly.",
+   "options": [
+    "look",
+    "as",
+    "like"
+   ],
+   "answer": "like",
+   "show": "What is your new neighbor like? Very friendly."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She always thinks about other people. She's very ___.",
+   "options": [
+    "thoughtful",
+    "bald",
+    "stubborn"
+   ],
+   "answer": "thoughtful",
+   "show": "She always thinks about other people. She's very thoughtful."
+  },
+  {
+   "type": "arrange",
+   "vi": "Anh ấy rất kiên nhẫn với trẻ con.",
+   "words": [
+    "children",
+    "patient",
+    "so",
+    "with",
+    "he's"
+   ],
+   "answer": "he's so patient with children",
+   "show": "He's so patient with children."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tính cô ấy thế nào?",
+   "words": [
+    "like",
+    "she",
+    "what's"
+   ],
+   "answer": "what's she like",
+   "show": "What's she like?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e134-p01",
+   "say": "What's she like?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "What's she like?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e134-d01",
+     "who": "A",
+     "en": "What's your new boss like?",
+     "vi": "Sếp mới của bạn thế nào?"
+    },
+    {
+     "id": "e134-d02",
+     "who": "B",
+     "en": "She's strict, but she's fair.",
+     "vi": "Nghiêm, nhưng công bằng."
+    },
+    {
+     "id": "e134-d03",
+     "who": "A",
+     "en": "Is she friendly?",
+     "vi": "Có thân thiện không?"
+    },
+    {
+     "id": "e134-d04",
+     "who": "B",
+     "en": "Yes. Yesterday she brought cakes for everyone.",
+     "vi": "Có. Hôm qua chị ấy mang bánh cho cả phòng."
+    },
+    {
+     "id": "e134-d05",
+     "who": "A",
+     "en": "How generous! And your old boss?",
+     "vi": "Hào phóng thế! Còn sếp cũ?"
+    },
+    {
+     "id": "e134-d06",
+     "who": "B",
+     "en": "He was cheerful, but a bit lazy.",
+     "vi": "Vui tính, nhưng hơi lười."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the new boss like?",
+     "options": [
+      "Quiet and shy",
+      "Lazy but funny",
+      "Strict but fair"
+     ],
+     "answer": "Strict but fair"
+    },
+    {
+     "q": "What did the new boss bring?",
+     "options": [
+      "Cakes",
+      "Fruit",
+      "Flowers"
+     ],
+     "answer": "Cakes"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r134",
+   "text": "Three words for my mother: hard-working, stubborn and generous. She gets up before the sun and never says she is tired. She won't see a doctor until we force her. And if you say that you like something in her kitchen, she will give it to you. Be careful what you say! My sister is like her, but my brother and I are like our father. He is patient and quiet, and he has a great sense of humor. When Mom gets angry about something small, he doesn't argue. He makes her a cup of tea and sings an old song very badly. She tries to stay angry for about one minute. It has never worked.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What won't the mother do easily?",
+     "options": [
+      "Give things away",
+      "See a doctor",
+      "Get up early"
+     ],
+     "answer": "See a doctor"
+    },
+    {
+     "q": "Why should visitors be careful?",
+     "options": [
+      "She talks all day",
+      "She may give them things",
+      "She gets angry fast"
+     ],
+     "answer": "She may give them things"
+    },
+    {
+     "q": "What does the father do when the mother is angry?",
+     "options": [
+      "Argues with her",
+      "Goes outside",
+      "Makes tea and sings"
+     ],
+     "answer": "Makes tea and sings"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn trai cô ấy tính tình thế nào?",
+    "answers": [
+     "What is her boyfriend like?"
+    ]
+   },
+   {
+    "vi": "Anh ấy rất chăm chỉ và thật thà.",
+    "answers": [
+     "He is very hard-working and honest.",
+     "He is very honest and hard-working.",
+     "He is very hardworking and honest.",
+     "He is very honest and hardworking."
+    ]
+   },
+   {
+    "audio_id": "e134-d05",
+    "answers": [
+     "How generous! And your old boss?"
+    ]
+   },
+   {
+    "audio_id": "e134-d01",
+    "answers": [
+     "What's your new boss like?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Tả tính cách một người bạn quý và kể một việc cho thấy điều đó.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Giới thiệu người thân qua tính cách",
+  "role": "một người bạn muốn nghe về gia đình tôi"
+ },
+ "pron": {
+  "title": "Phân biệt /v/, /w/, /b/",
+  "explain": "v: răng trên chạm nhẹ môi dưới rồi rung. w: chu tròn môi rồi mở. b: mím hai môi rồi bật.",
+  "words": [
+   {
+    "id": "w23-01",
+    "en": "vest",
+    "ipa": "vɛst"
+   },
+   {
+    "id": "w23-02",
+    "en": "west",
+    "ipa": "wɛst"
+   },
+   {
+    "id": "w23-03",
+    "en": "best",
+    "ipa": "bɛst"
+   },
+   {
+    "id": "w23-04",
+    "en": "vet",
+    "ipa": "vɛt"
+   },
+   {
+    "id": "w23-05",
+    "en": "wet",
+    "ipa": "wɛt"
+   },
+   {
+    "id": "w23-06",
+    "en": "bet",
+    "ipa": "bɛt"
+   }
+  ]
+ }
 }

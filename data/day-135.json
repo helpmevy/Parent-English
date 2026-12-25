@@ -1,254 +1,470 @@
 {
-  "day": 135,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Phỏng vấn đơn giản",
-  "hero": "🎤",
-  "goal": "Cuối ngày bạn có thể: trả lời câu hỏi phỏng vấn cơ bản.",
-  "vocab": [
-    {
-      "id": "d135-v01",
-      "en": "introduce yourself",
-      "vi": "tự giới thiệu",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d135-v02",
-      "en": "tell me about",
-      "vi": "hãy kể cho tôi về",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d135-v03",
-      "en": "strength",
-      "vi": "điểm mạnh",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d135-v04",
-      "en": "weakness",
-      "vi": "điểm yếu",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d135-v05",
-      "en": "why do you want",
-      "vi": "vì sao bạn muốn",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d135-v06",
-      "en": "salary",
-      "vi": "lương",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d135-v07",
-      "en": "available",
-      "vi": "có thể bắt đầu",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d135-v08",
-      "en": "thank you for your time",
-      "vi": "cảm ơn vì thời gian của bạn",
-      "emoji": "🎤"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d135-p01",
-      "en": "Tell me about yourself.",
-      "vi": "Hãy kể cho tôi về bản thân bạn.",
-      "reply_en": "Sure, my name is Linh."
-    },
-    {
-      "id": "d135-p02",
-      "en": "Why do you want this job?",
-      "vi": "Tại sao bạn muốn công việc này?",
-      "reply_en": "Because I enjoy working with people."
-    },
-    {
-      "id": "d135-p03",
-      "en": "What are your strengths?",
-      "vi": "Điểm mạnh của bạn là gì?",
-      "reply_en": "I'm hardworking and honest."
-    },
-    {
-      "id": "d135-p04",
-      "en": "When can you start?",
-      "vi": "Khi nào bạn có thể bắt đầu?",
-      "reply_en": "I can start next Monday."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Trả lời phỏng vấn",
-    "explain_vi": "Công thức: câu trả lời trực tiếp + lý do + ví dụ ngắn. Nói chậm, rõ, mỉm cười. Kết thúc: Thank you for your time.",
-    "examples": [
-      "I'm hardworking. For example, ..."
-    ]
+ "day": 135,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Người mà, cái mà: who, which, that",
+ "hero": "🔗",
+ "goal": "Nối thông tin để nói rõ đang nói ai, cái nào.",
+ "vocab": [
+  {
+   "id": "e135-v01",
+   "en": "who",
+   "vi": "người mà",
+   "emoji": "🧑",
+   "ipa": "huː"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d135-v03",
-      "options": [
-        "why do you want",
-        "strength",
-        "available"
-      ],
-      "answer": "strength"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d135-v06",
-      "options": [
-        "weakness",
-        "introduce yourself",
-        "salary"
-      ],
-      "answer": "salary"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d135-v05",
-      "options": [
-        "why do you want",
-        "introduce yourself",
-        "strength"
-      ],
-      "answer": "why do you want"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d135-v04",
-      "options": [
-        "thank you for your time",
-        "salary",
-        "weakness"
-      ],
-      "answer": "weakness"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "salary",
-          "lương"
-        ],
-        [
-          "tell me about",
-          "hãy kể cho tôi về"
-        ],
-        [
-          "why do you want",
-          "vì sao bạn muốn"
-        ],
-        [
-          "weakness",
-          "điểm yếu"
-        ],
-        [
-          "strength",
-          "điểm mạnh"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "cảm ơn vì thời gian của bạn",
-      "options": [
-        "introduce yourself",
-        "thank you for your time",
-        "why do you want"
-      ],
-      "answer": "thank you for your time"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "điểm yếu",
-      "options": [
-        "weakness",
-        "strength",
-        "introduce yourself"
-      ],
-      "answer": "weakness"
-    },
-    {
-      "type": "arrange",
-      "vi": "Hãy kể cho tôi về bản thân bạn.",
-      "words": [
-        "yourself.",
-        "me",
-        "about",
-        "Tell"
-      ],
-      "answer": "Tell me about yourself."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tại sao bạn muốn công việc này?",
-      "words": [
-        "Why",
-        "want",
-        "you",
-        "job?",
-        "this",
-        "do"
-      ],
-      "answer": "Why do you want this job?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Điểm mạnh của bạn là gì?",
-      "words": [
-        "strengths?",
-        "your",
-        "What",
-        "are"
-      ],
-      "answer": "What are your strengths?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Khi nào bạn có thể bắt đầu?",
-      "words": [
-        "can",
-        "When",
-        "you",
-        "start?"
-      ],
-      "answer": "When can you start?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Tell me ____ yourself.",
-      "options": [
-        "about",
-        "weakness",
-        "available"
-      ],
-      "answer": "about"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Why do ____ want this job?",
-      "options": [
-        "strength",
-        "salary",
-        "you"
-      ],
-      "answer": "you"
-    }
-  ],
-  "review_from": [
-    133,
-    134
-  ],
-  "speaking": {
-    "scenario_vi": "Trả lời câu hỏi phỏng vấn cơ bản",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 135/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Trả lời câu hỏi phỏng vấn cơ bản\nTÌNH HUỐNG: Trả lời câu hỏi phỏng vấn cơ bản. Bạn đóng vai nhà tuyển dụng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Tell me about yourself.; Why do you want this job?; What are your strengths?; When can you start?; introduce yourself; tell me about; strength; weakness\nCỤM CŨ CẦN GÀI LẠI: Let's get started.; Could you give us an update on the project?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e135-v02",
+   "en": "which",
+   "vi": "cái mà",
+   "emoji": "📦",
+   "ipa": "wɪtʃ"
+  },
+  {
+   "id": "e135-v03",
+   "en": "photo album",
+   "vi": "cuốn ảnh",
+   "emoji": "📔",
+   "ipa": "ˈfoʊtoʊ ˈælbəm"
+  },
+  {
+   "id": "e135-v04",
+   "en": "group photo",
+   "vi": "ảnh tập thể",
+   "emoji": "👨‍👩‍👧‍👦",
+   "ipa": "ɡruːp ˈfoʊtoʊ"
+  },
+  {
+   "id": "e135-v05",
+   "en": "in the middle",
+   "vi": "ở chính giữa",
+   "emoji": "🎯",
+   "ipa": "ɪn ðə ˈmɪdəl"
+  },
+  {
+   "id": "e135-v06",
+   "en": "on the left",
+   "vi": "bên tay trái",
+   "emoji": "⬅️",
+   "ipa": "ɔːn ðə lɛft"
+  },
+  {
+   "id": "e135-v07",
+   "en": "on the right",
+   "vi": "bên tay phải",
+   "emoji": "➡️",
+   "ipa": "ɔːn ðə raɪt"
+  },
+  {
+   "id": "e135-v08",
+   "en": "at the back",
+   "vi": "ở phía sau",
+   "emoji": "🔙",
+   "ipa": "æt ðə bæk"
+  },
+  {
+   "id": "e135-v09",
+   "en": "flag",
+   "vi": "lá cờ",
+   "emoji": "🚩",
+   "ipa": "flæɡ"
+  },
+  {
+   "id": "e135-v10",
+   "en": "groom",
+   "vi": "chú rể",
+   "emoji": "🤵",
+   "ipa": "ɡruːm"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e135-p01",
+   "en": "The woman who is sitting in the middle is my aunt.",
+   "vi": "Người phụ nữ ngồi giữa là dì tôi.",
+   "reply_en": "She looks kind."
+  },
+  {
+   "id": "e135-p02",
+   "en": "That's the house that my grandfather built.",
+   "vi": "Đó là căn nhà ông tôi xây.",
+   "reply_en": "It's still beautiful."
+  },
+  {
+   "id": "e135-p03",
+   "en": "He's the man who taught me to drive.",
+   "vi": "Ông ấy là người dạy tôi lái xe.",
+   "reply_en": "Lucky you."
+  },
+  {
+   "id": "e135-p04",
+   "en": "I like the dress that you're wearing.",
+   "vi": "Tôi thích cái váy bạn đang mặc.",
+   "reply_en": "Thank you!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "who, which, that",
+  "explain_vi": "who cho người, which cho vật, that dùng được cho cả hai. Người Mỹ thường dùng that cho đồ vật. Đặt ngay sau danh từ cần nói rõ.",
+  "examples": [
+   "the girl who sings",
+   "the phone that I lost",
+   "the movie that we saw"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e135-v09",
+   "say": "flag",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "người mà",
+    "lá cờ",
+    "chú rể"
+   ],
+   "answer": "lá cờ",
+   "show": "flag: lá cờ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e135-v08",
+   "say": "at the back",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lá cờ",
+    "ở phía sau",
+    "bên tay phải"
+   ],
+   "answer": "ở phía sau",
+   "show": "at the back: ở phía sau"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e135-v03",
+   "say": "photo album",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "photo album",
+    "group photo",
+    "who"
+   ],
+   "answer": "photo album",
+   "show": "photo album: cuốn ảnh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e135-v02",
+   "say": "which",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "which",
+    "at the back",
+    "on the right"
+   ],
+   "answer": "which",
+   "show": "which: cái mà"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "on the left",
+     "bên tay trái"
+    ],
+    [
+     "in the middle",
+     "ở chính giữa"
+    ],
+    [
+     "at the back",
+     "ở phía sau"
+    ],
+    [
+     "who",
+     "người mà"
+    ],
+    [
+     "on the right",
+     "bên tay phải"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ở chính giữa",
+   "options": [
+    "which",
+    "photo album",
+    "in the middle"
+   ],
+   "answer": "in the middle"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bên tay trái",
+   "options": [
+    "which",
+    "on the left",
+    "group photo"
+   ],
+   "answer": "on the left"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The man ___ lives next door is a doctor.",
+   "options": [
+    "which",
+    "what",
+    "who"
+   ],
+   "answer": "who",
+   "show": "The man who lives next door is a doctor."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She's the teacher ___ helped me.",
+   "options": [
+    "who",
+    "which",
+    "what"
+   ],
+   "answer": "who",
+   "show": "She's the teacher who helped me."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I know a shop ___ sells fresh bread.",
+   "options": [
+    "which",
+    "what",
+    "who"
+   ],
+   "answer": "which",
+   "show": "I know a shop which sells fresh bread."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This is the cake ___ my daughter made.",
+   "options": [
+    "that",
+    "what",
+    "who"
+   ],
+   "answer": "that",
+   "show": "This is the cake that my daughter made."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi thích cái váy bạn đang mặc.",
+   "words": [
+    "I",
+    "dress",
+    "you're",
+    "that",
+    "wearing",
+    "like",
+    "the"
+   ],
+   "answer": "I like the dress that you're wearing",
+   "show": "I like the dress that you're wearing."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đó là căn nhà ông tôi xây.",
+   "words": [
+    "the",
+    "That's",
+    "built",
+    "house",
+    "grandfather",
+    "my",
+    "that"
+   ],
+   "answer": "That's the house that my grandfather built",
+   "show": "That's the house that my grandfather built."
+  },
+  {
+   "type": "type",
+   "audio_id": "e135-p02",
+   "say": "That's the house that my grandfather built.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "That's the house that my grandfather built."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e135-d01",
+     "who": "A",
+     "en": "Is this your school photo? Which one are you?",
+     "vi": "Ảnh thời đi học đây à? Bạn là người nào?"
+    },
+    {
+     "id": "e135-d02",
+     "who": "B",
+     "en": "I'm the girl who is standing at the back.",
+     "vi": "Mình là cô đứng phía sau."
+    },
+    {
+     "id": "e135-d03",
+     "who": "A",
+     "en": "And the boy who is holding the flag?",
+     "vi": "Thế cậu bé cầm cờ?"
+    },
+    {
+     "id": "e135-d04",
+     "who": "B",
+     "en": "That's the boy who became my husband!",
+     "vi": "Đó là cậu sau này thành chồng mình!"
+    },
+    {
+     "id": "e135-d05",
+     "who": "A",
+     "en": "No! The one that has big ears?",
+     "vi": "Không thể nào! Cậu tai to ấy?"
+    },
+    {
+     "id": "e135-d06",
+     "who": "B",
+     "en": "Shh. He's in the kitchen.",
+     "vi": "Suỵt. Anh ấy đang trong bếp."
+    }
+   ],
+   "cast": "MF",
+   "questions": [
+    {
+     "q": "Where is the speaker in the photo?",
+     "options": [
+      "Standing at the back",
+      "Holding the flag",
+      "Sitting in the middle"
+     ],
+     "answer": "Standing at the back"
+    },
+    {
+     "q": "Who was holding the flag?",
+     "options": [
+      "The future husband",
+      "The teacher",
+      "A brother"
+     ],
+     "answer": "The future husband"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r135",
+   "text": "This is a photo that I love. The old man who is sitting on the chair is my great-grandfather. The baby that he is holding is my mother. Behind them there is a tree that is still in our garden today. Many things in the photo have gone, but the tree remains. On the back of the photo, there are a few words that my grandmother wrote in pencil: \"Summer 1955. Too many mangoes.\" I have shown it to my daughter, who is seven. She looked at the photo, then at the tree outside. \"So the tree knew Grandma when she was a baby!\" she said. Now she says good morning to it every day.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Who is sitting on the chair?",
+     "options": [
+      "The great-grandfather",
+      "The mother",
+      "The writer"
+     ],
+     "answer": "The great-grandfather"
+    },
+    {
+     "q": "What is still there today?",
+     "options": [
+      "The tree",
+      "The chair",
+      "The old house"
+     ],
+     "answer": "The tree"
+    },
+    {
+     "q": "What does the daughter do every day now?",
+     "options": [
+      "Writes a letter",
+      "Says good morning to the tree",
+      "Takes a photo"
+     ],
+     "answer": "Says good morning to the tree"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Người đàn ông đang nói là thầy tôi.",
+    "answers": [
+     "The man who is speaking is my teacher.",
+     "The man who is talking is my teacher."
+    ]
+   },
+   {
+    "vi": "Đây là quyển sách tôi thích nhất.",
+    "answers": [
+     "This is my favorite book.",
+     "This is the book that I like best.",
+     "This is the book which I like best.",
+     "This is the book I like best.",
+     "This is the book that I like the most."
+    ]
+   },
+   {
+    "audio_id": "e135-d03",
+    "answers": [
+     "And the boy who is holding the flag?"
+    ]
+   },
+   {
+    "audio_id": "e135-d05",
+    "answers": [
+     "No! The one that has big ears?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Giới thiệu ba người quan trọng với bạn. Dùng \"the person who...\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chỉ từng người trong ảnh cũ cho bạn xem",
+  "role": "một người bạn xem ảnh cùng tôi"
+ },
+ "pron": {
+  "title": "Phân biệt /v/, /w/, /b/",
+  "explain": "v: răng trên chạm nhẹ môi dưới rồi rung. w: chu tròn môi rồi mở. b: mím hai môi rồi bật.",
+  "words": [
+   {
+    "id": "w23-01",
+    "en": "vest",
+    "ipa": "vɛst"
+   },
+   {
+    "id": "w23-02",
+    "en": "west",
+    "ipa": "wɛst"
+   },
+   {
+    "id": "w23-03",
+    "en": "best",
+    "ipa": "bɛst"
+   },
+   {
+    "id": "w23-04",
+    "en": "vet",
+    "ipa": "vɛt"
+   },
+   {
+    "id": "w23-05",
+    "en": "wet",
+    "ipa": "wɛt"
+   },
+   {
+    "id": "w23-06",
+    "en": "bet",
+    "ipa": "bɛt"
+   }
+  ]
+ }
 }

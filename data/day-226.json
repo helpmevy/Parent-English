@@ -1,0 +1,475 @@
+{
+ "day": 226,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Giải thích một cảnh lạ",
+ "hero": "🔎",
+ "goal": "Đưa ra các cách giải thích và chọn cách hợp lý.",
+ "vocab": [
+  {
+   "id": "e226-v01",
+   "en": "mess",
+   "vi": "cảnh bừa bộn",
+   "emoji": "🌪️",
+   "ipa": "mɛs"
+  },
+  {
+   "id": "e226-v02",
+   "en": "footprints",
+   "vi": "những dấu chân",
+   "emoji": "👣",
+   "ipa": "ˈfʊtprɪnts"
+  },
+  {
+   "id": "e226-v03",
+   "en": "flour",
+   "vi": "bột mì",
+   "emoji": "🌾",
+   "ipa": "flaʊər"
+  },
+  {
+   "id": "e226-v04",
+   "en": "cupboard",
+   "vi": "tủ bếp",
+   "emoji": "🚪",
+   "ipa": "ˈkʌbəd"
+  },
+  {
+   "id": "e226-v05",
+   "en": "intruder",
+   "vi": "kẻ đột nhập",
+   "emoji": "🥷",
+   "ipa": "ɪnˈtruːdər"
+  },
+  {
+   "id": "e226-v06",
+   "en": "evidence",
+   "vi": "bằng chứng",
+   "emoji": "🧾",
+   "ipa": "ˈɛvɪdəns"
+  },
+  {
+   "id": "e226-v07",
+   "en": "suspect",
+   "vi": "kẻ tình nghi",
+   "emoji": "🕵️",
+   "ipa": "ˈsʌspɛkt"
+  },
+  {
+   "id": "e226-v08",
+   "en": "innocent",
+   "vi": "vô can",
+   "emoji": "😇",
+   "ipa": "ˈɪnəsənt"
+  },
+  {
+   "id": "e226-v09",
+   "en": "guilty",
+   "vi": "có tội",
+   "emoji": "😳",
+   "ipa": "ˈɡɪlti"
+  },
+  {
+   "id": "e226-v10",
+   "en": "chew",
+   "vi": "gặm, nhai",
+   "emoji": "🦷",
+   "ipa": "tʃuː"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e226-p01",
+   "en": "There must be a simple explanation.",
+   "vi": "Chắc hẳn có lời giải thích đơn giản thôi.",
+   "reply_en": "I hope so."
+  },
+  {
+   "id": "e226-p02",
+   "en": "Someone might have left the window open.",
+   "vi": "Có thể ai đó đã quên đóng cửa sổ.",
+   "reply_en": "It wasn't me."
+  },
+  {
+   "id": "e226-p03",
+   "en": "It can't be a thief. Nothing's missing.",
+   "vi": "Không thể là trộm, chẳng mất gì cả.",
+   "reply_en": "Then what?"
+  },
+  {
+   "id": "e226-p04",
+   "en": "The cat looks very guilty.",
+   "vi": "Con mèo trông đầy vẻ tội lỗi.",
+   "reply_en": "She has a feather on her nose."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Đoán chuyện đã qua",
+  "explain_vi": "must have + phân từ: chắc là đã; might have: có lẽ đã; can't have: không thể đã. Tháng 10 sẽ học kỹ, giờ tập nghe và dùng vài câu.",
+  "examples": [
+   "Someone must have come in.",
+   "He can't have gone far."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e226-v08",
+   "say": "innocent",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bằng chứng",
+    "vô can",
+    "kẻ đột nhập"
+   ],
+   "answer": "vô can",
+   "show": "innocent: vô can"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e226-v04",
+   "say": "cupboard",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bằng chứng",
+    "vô can",
+    "tủ bếp"
+   ],
+   "answer": "tủ bếp",
+   "show": "cupboard: tủ bếp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e226-v05",
+   "say": "intruder",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "guilty",
+    "intruder",
+    "innocent"
+   ],
+   "answer": "intruder",
+   "show": "intruder: kẻ đột nhập"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e226-v03",
+   "say": "flour",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "footprints",
+    "flour",
+    "intruder"
+   ],
+   "answer": "flour",
+   "show": "flour: bột mì"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "innocent",
+     "vô can"
+    ],
+    [
+     "suspect",
+     "kẻ tình nghi"
+    ],
+    [
+     "intruder",
+     "kẻ đột nhập"
+    ],
+    [
+     "flour",
+     "bột mì"
+    ],
+    [
+     "guilty",
+     "có tội"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "có tội",
+   "options": [
+    "guilty",
+    "chew",
+    "mess"
+   ],
+   "answer": "guilty"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "gặm, nhai",
+   "options": [
+    "guilty",
+    "chew",
+    "cupboard"
+   ],
+   "answer": "chew"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There ___ be a good reason for this.",
+   "options": [
+    "must to",
+    "must",
+    "has"
+   ],
+   "answer": "must",
+   "show": "There must be a good reason for this."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The dog is hiding. He looks ___.",
+   "options": [
+    "guiltily",
+    "guilt",
+    "guilty"
+   ],
+   "answer": "guilty",
+   "show": "The dog is hiding. He looks guilty."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The ground is wet. It must have ___.",
+   "options": [
+    "raining",
+    "rained",
+    "rain"
+   ],
+   "answer": "rained",
+   "show": "The ground is wet. It must have rained."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Nothing is missing, so it can't ___ a thief.",
+   "options": [
+    "be",
+    "being",
+    "to be"
+   ],
+   "answer": "be",
+   "show": "Nothing is missing, so it can't be a thief."
+  },
+  {
+   "type": "arrange",
+   "vi": "Không thể là trộm, chẳng mất gì cả.",
+   "words": [
+    "it",
+    "Nothing's",
+    "missing",
+    "can't",
+    "a",
+    "thief.",
+    "be"
+   ],
+   "answer": "it can't be a thief. Nothing's missing",
+   "show": "It can't be a thief. Nothing's missing."
+  },
+  {
+   "type": "arrange",
+   "vi": "Con mèo trông đầy vẻ tội lỗi.",
+   "words": [
+    "guilty",
+    "looks",
+    "very",
+    "the",
+    "cat"
+   ],
+   "answer": "the cat looks very guilty",
+   "show": "The cat looks very guilty."
+  },
+  {
+   "type": "type",
+   "audio_id": "e226-p03",
+   "say": "It can't be a thief. Nothing's missing.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It can't be a thief. Nothing's missing."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e226-d01",
+     "who": "A",
+     "en": "What on earth happened in the kitchen?",
+     "vi": ""
+    },
+    {
+     "id": "e226-d02",
+     "who": "B",
+     "en": "I don't know. I just got home, too.",
+     "vi": ""
+    },
+    {
+     "id": "e226-d03",
+     "who": "A",
+     "en": "There's flour everywhere and the window's open.",
+     "vi": ""
+    },
+    {
+     "id": "e226-d04",
+     "who": "B",
+     "en": "Somebody must have come in.",
+     "vi": ""
+    },
+    {
+     "id": "e226-d05",
+     "who": "A",
+     "en": "A thief who bakes? Look, small footprints.",
+     "vi": ""
+    },
+    {
+     "id": "e226-d06",
+     "who": "B",
+     "en": "Those can't be from the cat. They're too big.",
+     "vi": ""
+    },
+    {
+     "id": "e226-d07",
+     "who": "A",
+     "en": "And the chair is next to the cupboard where we keep the cookies.",
+     "vi": ""
+    },
+    {
+     "id": "e226-d08",
+     "who": "B",
+     "en": "Then our suspect is five years old and hiding under the bed.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is all over the kitchen?",
+     "options": [
+      "Flour",
+      "Broken glass",
+      "Water"
+     ],
+     "answer": "Flour"
+    },
+    {
+     "q": "Who is probably to blame?",
+     "options": [
+      "A real thief",
+      "A young child",
+      "The cat"
+     ],
+     "answer": "A young child"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r226",
+   "text": "One night the bell of our village temple rang at three o'clock. The keeper found nobody there. Some people said it must have been the wind, but there was no wind. Others believed it was a sign. The keeper took a chair and waited the following night. At three, a goat walked in, took the bell rope in its mouth and began, very seriously, to chew. The next day the keeper hung the rope higher. That night it was quiet, and the whole village slept well. The night after, the bell rang again. This time the goat was standing on the chair. The keeper gave up. He gave the old rope to the goat and bought a metal one. Now some people miss the sound. They say they slept better when somebody was on duty.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "When did the bell ring?",
+     "options": [
+      "Early in the evening",
+      "At three in the morning",
+      "At noon"
+     ],
+     "answer": "At three in the morning"
+    },
+    {
+     "q": "What caused it?",
+     "options": [
+      "The wind",
+      "A child playing",
+      "A goat chewing the rope"
+     ],
+     "answer": "A goat chewing the rope"
+    },
+    {
+     "q": "How did the goat reach the rope the second time?",
+     "options": [
+      "The keeper helped it",
+      "It climbed a tree",
+      "It stood on the chair"
+     ],
+     "answer": "It stood on the chair"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chắc phải có lời giải thích.",
+    "answers": [
+     "There must be an explanation."
+    ]
+   },
+   {
+    "vi": "Đó không thể là trộm được.",
+    "answers": [
+     "It cannot be a thief.",
+     "It cannot have been a thief."
+    ]
+   },
+   {
+    "audio_id": "e226-d01",
+    "answers": [
+     "What on earth happened in the kitchen?"
+    ]
+   },
+   {
+    "audio_id": "e226-d05",
+    "answers": [
+     "A thief who bakes? Look, small footprints."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Sáng dậy bạn thấy bếp bừa bộn. Viết chuyện gì có thể đã xảy ra.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Về nhà thấy bếp tan hoang và cùng tìm thủ phạm",
+  "role": "người cùng nhà"
+ },
+ "pron": {
+  "title": "Nối âm bằng /w/ và /j/",
+  "explain": "Giữa hai nguyên âm, người bản ngữ lướt thêm một âm: go out nghe như go-wout, I am nghe như I-yam.",
+  "words": [
+   {
+    "id": "w38-01",
+    "en": "go out",
+    "ipa": "ɡoʊ aʊt"
+   },
+   {
+    "id": "w38-02",
+    "en": "do it",
+    "ipa": "duː ɪt"
+   },
+   {
+    "id": "w38-03",
+    "en": "I am",
+    "ipa": "aɪ æm"
+   },
+   {
+    "id": "w38-04",
+    "en": "see us",
+    "ipa": "siː ʌs"
+   },
+   {
+    "id": "w38-05",
+    "en": "who is",
+    "ipa": "huː ɪz"
+   },
+   {
+    "id": "w38-06",
+    "en": "the end",
+    "ipa": "ðə ɛnd"
+   }
+  ]
+ }
+}

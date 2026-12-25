@@ -210,8 +210,13 @@
       if (!b) continue
       const parts = {...b.parts, ...a.parts}
       const item = days[n] = {...a, ...b, parts, steps: {...a.steps, ...b.steps}}
+      if (a.score || b.score) item.score = {...b.score, ...a.score}
+      if ((a.text || '').length > (b.text || '').length) item.text = a.text
       if (parts[2]) delete item.queue
-      if (Object.keys(parts).length === 4) item.date = a.date || b.date || Math.max(...Object.values(parts))
+      for (const i in parts) delete item.steps[i]
+      // A day has five parts. Days finished with four, before the one-year plan, already carry a date.
+      const date = a.date || b.date || (Object.keys(parts).length >= 5 ? Math.max(...Object.values(parts)) : 0)
+      if (date) item.date = date
     }
     const activity = {...remote.activity}
     for (const [d, level] of Object.entries(local.activity || {})) activity[d] = Math.max(activity[d] || 0, level)

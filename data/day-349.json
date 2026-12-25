@@ -1,0 +1,466 @@
+{
+ "day": 349,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Buổi sáng ở khách sạn",
+ "hero": "🏨",
+ "goal": "Nhận phòng, hỏi giờ giấc và nhờ vả ở khách sạn.",
+ "vocab": [
+  {
+   "id": "e349-v01",
+   "en": "front desk",
+   "vi": "quầy lễ tân",
+   "emoji": "🛎️",
+   "ipa": "frʌnt dɛsk"
+  },
+  {
+   "id": "e349-v02",
+   "en": "buffet",
+   "vi": "tiệc đứng tự chọn",
+   "emoji": "🍱",
+   "ipa": "bəˈfeɪ"
+  },
+  {
+   "id": "e349-v03",
+   "en": "luggage storage",
+   "vi": "chỗ gửi hành lý",
+   "emoji": "🧳",
+   "ipa": "ˈlʌɡɪdʒ ˈstɔːrɪdʒ"
+  },
+  {
+   "id": "e349-v04",
+   "en": "wake-up call",
+   "vi": "cuộc gọi báo thức",
+   "emoji": "⏰",
+   "ipa": "weɪk ʌp kɔːl"
+  },
+  {
+   "id": "e349-v05",
+   "en": "check-out time",
+   "vi": "giờ trả phòng",
+   "emoji": "🕛",
+   "ipa": "tʃɛk aʊt taɪm"
+  },
+  {
+   "id": "e349-v06",
+   "en": "lobby",
+   "vi": "sảnh chờ",
+   "emoji": "🛋️",
+   "ipa": "ˈlɑːbi"
+  },
+  {
+   "id": "e349-v07",
+   "en": "adapter",
+   "vi": "phích chuyển điện",
+   "emoji": "🔌",
+   "ipa": "əˈdæptər"
+  },
+  {
+   "id": "e349-v08",
+   "en": "room service",
+   "vi": "phục vụ tại phòng",
+   "emoji": "🍽️",
+   "ipa": "ruːm ˈsɜːrvɪs"
+  },
+  {
+   "id": "e349-v09",
+   "en": "do not disturb",
+   "vi": "xin đừng làm phiền",
+   "emoji": "🚫",
+   "ipa": "duː nɑːt dɪˈstɜːrb"
+  },
+  {
+   "id": "e349-v10",
+   "en": "safe",
+   "vi": "két sắt trong phòng",
+   "emoji": "🔒",
+   "ipa": "seɪf"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e349-p01",
+   "en": "I have a reservation under the name Tran.",
+   "vi": "Tôi có đặt phòng tên Trần.",
+   "reply_en": "May I see your passport?"
+  },
+  {
+   "id": "e349-p02",
+   "en": "What time is breakfast served?",
+   "vi": "Bữa sáng phục vụ lúc mấy giờ?",
+   "reply_en": "From six to ten."
+  },
+  {
+   "id": "e349-p03",
+   "en": "My key card isn't working.",
+   "vi": "Thẻ phòng của tôi không mở được.",
+   "reply_en": "I'll fix it for you."
+  },
+  {
+   "id": "e349-p04",
+   "en": "Could you lend me an adapter?",
+   "vi": "Cho tôi mượn cái phích chuyển được không?",
+   "reply_en": "Of course."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Nhờ vả ở khách sạn",
+  "explain_vi": "Could I...? Could you...? Would it be possible to...? Báo hỏng: ... isn't working. Thiếu gì: There's no... / There aren't any...",
+  "examples": [
+   "Would it be possible to check out late?",
+   "There's no hot water."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e349-v01",
+   "say": "front desk",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giờ trả phòng",
+    "quầy lễ tân",
+    "két sắt trong phòng"
+   ],
+   "answer": "quầy lễ tân",
+   "show": "front desk: quầy lễ tân"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e349-v05",
+   "say": "check-out time",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chỗ gửi hành lý",
+    "giờ trả phòng",
+    "xin đừng làm phiền"
+   ],
+   "answer": "giờ trả phòng",
+   "show": "check-out time: giờ trả phòng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e349-v06",
+   "say": "lobby",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "lobby",
+    "front desk",
+    "do not disturb"
+   ],
+   "answer": "lobby",
+   "show": "lobby: sảnh chờ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e349-v03",
+   "say": "luggage storage",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "do not disturb",
+    "luggage storage",
+    "buffet"
+   ],
+   "answer": "luggage storage",
+   "show": "luggage storage: chỗ gửi hành lý"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "do not disturb",
+     "xin đừng làm phiền"
+    ],
+    [
+     "buffet",
+     "tiệc đứng tự chọn"
+    ],
+    [
+     "wake-up call",
+     "cuộc gọi báo thức"
+    ],
+    [
+     "check-out time",
+     "giờ trả phòng"
+    ],
+    [
+     "luggage storage",
+     "chỗ gửi hành lý"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phích chuyển điện",
+   "options": [
+    "lobby",
+    "room service",
+    "adapter"
+   ],
+   "answer": "adapter"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phục vụ tại phòng",
+   "options": [
+    "check-out time",
+    "room service",
+    "adapter"
+   ],
+   "answer": "room service"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I have a reservation ___ the name of Le.",
+   "options": [
+    "at",
+    "on",
+    "under"
+   ],
+   "answer": "under",
+   "show": "I have a reservation under the name of Le."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What time do we have to check ___?",
+   "options": [
+    "out",
+    "away",
+    "off"
+   ],
+   "answer": "out",
+   "show": "What time do we have to check out?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There ___ no towels in my room.",
+   "options": [
+    "has",
+    "are",
+    "is"
+   ],
+   "answer": "are",
+   "show": "There are no towels in my room."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would it be possible ___ out late?",
+   "options": [
+    "check",
+    "to check",
+    "checking"
+   ],
+   "answer": "to check",
+   "show": "Would it be possible to check out late?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi có đặt phòng tên Trần.",
+   "words": [
+    "have",
+    "I",
+    "a",
+    "Tran",
+    "reservation",
+    "the",
+    "under",
+    "name"
+   ],
+   "answer": "I have a reservation under the name Tran",
+   "show": "I have a reservation under the name Tran."
+  },
+  {
+   "type": "arrange",
+   "vi": "Thẻ phòng của tôi không mở được.",
+   "words": [
+    "my",
+    "card",
+    "working",
+    "key",
+    "isn't"
+   ],
+   "answer": "my key card isn't working",
+   "show": "My key card isn't working."
+  },
+  {
+   "type": "type",
+   "audio_id": "e349-p03",
+   "say": "My key card isn't working.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "My key card isn't working."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e349-d01",
+     "who": "A",
+     "en": "Good morning. You're up early.",
+     "vi": ""
+    },
+    {
+     "id": "e349-d02",
+     "who": "B",
+     "en": "My body thinks it's lunchtime.",
+     "vi": ""
+    },
+    {
+     "id": "e349-d03",
+     "who": "A",
+     "en": "Breakfast opens in a few minutes, on the second floor.",
+     "vi": ""
+    },
+    {
+     "id": "e349-d04",
+     "who": "B",
+     "en": "Is it included with my room?",
+     "vi": ""
+    },
+    {
+     "id": "e349-d05",
+     "who": "A",
+     "en": "Yes, until ten. Just show your key card.",
+     "vi": ""
+    },
+    {
+     "id": "e349-d06",
+     "who": "B",
+     "en": "Could I also get some laundry done today?",
+     "vi": ""
+    },
+    {
+     "id": "e349-d07",
+     "who": "A",
+     "en": "If it's at the desk by nine, it'll be back tonight.",
+     "vi": ""
+    },
+    {
+     "id": "e349-d08",
+     "who": "B",
+     "en": "Then I'll run. Everything I own is on the bed.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why is the guest awake early?",
+     "options": [
+      "A wake-up call rang",
+      "The body clock is on home time",
+      "The room is noisy"
+     ],
+     "answer": "The body clock is on home time"
+    },
+    {
+     "q": "When must the laundry be handed in?",
+     "options": [
+      "By nine",
+      "Tonight",
+      "By ten"
+     ],
+     "answer": "By nine"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r349",
+   "text": "My first morning abroad began at three, when I woke up completely ready for lunch. I waited. At six I went down to breakfast and stood in front of a machine that made coffee in nine ways, all of them written in a language that was supposed to be English. \"Flat white\" meant nothing to me. Neither did \"long black\". I pressed a button and received a very small cup containing something like medicine. An old man beside me, who was not staying at the hotel but came in every day to read, observed this with sympathy. He took my cup, pressed two buttons and returned it full, pale and sweet. He did not ask where I was from. He said that it takes everyone a week, and that he had been coming for four years and still could not work the toaster.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did the writer wake so early?",
+     "options": [
+      "A wake-up call",
+      "Jet lag",
+      "Noise from the street"
+     ],
+     "answer": "Jet lag"
+    },
+    {
+     "q": "Who helped with the coffee machine?",
+     "options": [
+      "Another Vietnamese guest",
+      "The hotel manager",
+      "An old man who came to read"
+     ],
+     "answer": "An old man who came to read"
+    },
+    {
+     "q": "What can the old man still not work?",
+     "options": [
+      "The elevator",
+      "The toaster",
+      "The coffee machine"
+     ],
+     "answer": "The toaster"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi đã đặt phòng qua mạng.",
+    "answers": [
+     "I booked a room online.",
+     "I have booked a room online.",
+     "I made a reservation online."
+    ]
+   },
+   {
+    "vi": "Bữa sáng phục vụ đến mấy giờ?",
+    "answers": [
+     "What time does breakfast end?",
+     "What time does breakfast finish?",
+     "When does breakfast end?",
+     "Until what time is breakfast served?",
+     "How late is breakfast served?"
+    ]
+   },
+   {
+    "audio_id": "e349-d05",
+    "answers": [
+     "Yes, until ten. Just show your key card."
+    ]
+   },
+   {
+    "audio_id": "e349-d01",
+    "answers": [
+     "Good morning. You're up early."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể buổi sáng đầu tiên ở một khách sạn nước ngoài (thật hoặc tưởng tượng).",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Buổi sáng đầu tiên ở nước ngoài tại quầy lễ tân",
+  "role": "nhân viên lễ tân nói nhanh"
+ },
+ "pron": {
+  "title": "Tự ghi âm để chữa lỗi",
+  "explain": "Đọc một đoạn, ghi âm, nghe lại rồi so với giọng mẫu. Mỗi lần chỉ sửa một điều, ví dụ âm cuối. Tai mình sẽ thính dần lên.",
+  "words": [
+   {
+    "id": "w59-01",
+    "en": "I booked a room online",
+    "ipa": "aɪ bʊkt ə ruːm ˈɑːnlaɪn"
+   },
+   {
+    "id": "w59-02",
+    "en": "could you tell me where it is",
+    "ipa": "kʊd juː tɛl miː wɛr ɪt ɪz"
+   },
+   {
+    "id": "w59-03",
+    "en": "I'd like to change my seat",
+    "ipa": "aɪd laɪk tuː tʃeɪndʒ maɪ siːt"
+   }
+  ]
+ }
+}

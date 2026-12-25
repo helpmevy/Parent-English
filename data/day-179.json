@@ -1,245 +1,476 @@
 {
-  "day": 179,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Tự chọn chủ đề",
-  "hero": "🎯",
-  "goal": "Cuối ngày bạn có thể: chọn chủ đề mình muốn luyện và nói tự tin.",
-  "vocab": [
-    {
-      "id": "d179-v01",
-      "en": "I'd like to talk about",
-      "vi": "tôi muốn nói về",
-      "emoji": "🎯"
-    },
-    {
-      "id": "d179-v02",
-      "en": "my topic is",
-      "vi": "chủ đề của tôi là",
-      "emoji": "🎯"
-    },
-    {
-      "id": "d179-v03",
-      "en": "let me explain",
-      "vi": "để tôi giải thích",
-      "emoji": "🎯"
-    },
-    {
-      "id": "d179-v04",
-      "en": "for instance",
-      "vi": "ví dụ",
-      "emoji": "🎯"
-    },
-    {
-      "id": "d179-v05",
-      "en": "that's why",
-      "vi": "đó là lý do",
-      "emoji": "🎯"
-    },
-    {
-      "id": "d179-v06",
-      "en": "in conclusion",
-      "vi": "kết luận",
-      "emoji": "🎯"
-    },
-    {
-      "id": "d179-v07",
-      "en": "thank you for listening",
-      "vi": "cảm ơn đã lắng nghe",
-      "emoji": "🎯"
-    },
-    {
-      "id": "d179-v08",
-      "en": "any feedback",
-      "vi": "có góp ý nào không",
-      "emoji": "🎯"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d179-p01",
-      "en": "I'd like to talk about my daily routine.",
-      "vi": "Tôi muốn nói về thói quen hằng ngày.",
-      "reply_en": "Please go ahead."
-    },
-    {
-      "id": "d179-p02",
-      "en": "Let me explain why it's important to me.",
-      "vi": "Để tôi giải thích vì sao nó quan trọng với tôi.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d179-p03",
-      "en": "For instance, I exercise every morning.",
-      "vi": "Ví dụ, tôi tập thể dục mỗi sáng.",
-      "reply_en": "That's great."
-    },
-    {
-      "id": "d179-p04",
-      "en": "Do you have any feedback for me?",
-      "vi": "Bạn có góp ý gì cho tôi không?",
-      "reply_en": "Yes, you spoke very clearly."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Tự quyết chủ đề",
-    "explain_vi": "Chọn chủ đề bạn thật sự muốn nói (gia đình, công việc, sở thích). Chuẩn bị 5 cụm quan trọng rồi nói không giấy. Xin phản hồi: Any feedback?",
-    "examples": [
-      "Any feedback for me?"
-    ]
+ "day": 179,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Đón khách nước ngoài đến nhà",
+ "hero": "🍲",
+ "goal": "Mời vào, giới thiệu món ăn và tiễn khách.",
+ "vocab": [
+  {
+   "id": "e179-v01",
+   "en": "host",
+   "vi": "chủ nhà",
+   "emoji": "🧑‍🍳",
+   "ipa": "hoʊst"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d179-v05",
-      "options": [
-        "let me explain",
-        "any feedback",
-        "that's why"
-      ],
-      "answer": "that's why"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d179-v03",
-      "options": [
-        "let me explain",
-        "I'd like to talk about",
-        "that's why"
-      ],
-      "answer": "let me explain"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d179-v04",
-      "options": [
-        "in conclusion",
-        "for instance",
-        "that's why"
-      ],
-      "answer": "for instance"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d179-v01",
-      "options": [
-        "for instance",
-        "that's why",
-        "I'd like to talk about"
-      ],
-      "answer": "I'd like to talk about"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "for instance",
-          "ví dụ"
-        ],
-        [
-          "that's why",
-          "đó là lý do"
-        ],
-        [
-          "any feedback",
-          "có góp ý nào không"
-        ],
-        [
-          "thank you for listening",
-          "cảm ơn đã lắng nghe"
-        ],
-        [
-          "my topic is",
-          "chủ đề của tôi là"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "ví dụ",
-      "options": [
-        "for instance",
-        "in conclusion",
-        "thank you for listening"
-      ],
-      "answer": "for instance"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đó là lý do",
-      "options": [
-        "for instance",
-        "that's why",
-        "any feedback"
-      ],
-      "answer": "that's why"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn nói về thói quen hằng ngày.",
-      "words": [
-        "daily",
-        "about",
-        "talk",
-        "I'd",
-        "to",
-        "like",
-        "my",
-        "routine."
-      ],
-      "answer": "I'd like to talk about my daily routine."
-    },
-    {
-      "type": "arrange",
-      "vi": "Để tôi giải thích vì sao nó quan trọng với tôi.",
-      "words": [
-        "important",
-        "me.",
-        "Let",
-        "why",
-        "it's",
-        "to",
-        "me",
-        "explain"
-      ],
-      "answer": "Let me explain why it's important to me."
-    },
-    {
-      "type": "arrange",
-      "vi": "Ví dụ, tôi tập thể dục mỗi sáng.",
-      "words": [
-        "For",
-        "every",
-        "I",
-        "instance,",
-        "exercise",
-        "morning."
-      ],
-      "answer": "For instance, I exercise every morning."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn có góp ý gì cho tôi không?",
-      "words": [
-        "for",
-        "you",
-        "me?",
-        "Do",
-        "any",
-        "have",
-        "feedback"
-      ],
-      "answer": "Do you have any feedback for me?"
-    }
-  ],
-  "review_from": [
-    177,
-    178
-  ],
-  "speaking": {
-    "scenario_vi": "Chọn chủ đề mình muốn luyện và nói tự tin",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 179/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Chọn chủ đề mình muốn luyện và nói tự tin\nTÌNH HUỐNG: Chọn chủ đề mình muốn luyện và nói tự tin. Bạn đóng vai giáo viên thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like to talk about my daily routine.; Let me explain why it's important to me.; For instance, I exercise every morning.; Do you have any feedback for me?; I'd like to talk about; my topic is; let me explain; for instance\nCỤM CŨ CẦN GÀI LẠI: I keep saying he go instead of he goes.; My pronunciation of this word is wrong.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e179-v02",
+   "en": "make yourself at home",
+   "vi": "cứ tự nhiên như ở nhà",
+   "emoji": "🛋️",
+   "ipa": "meɪk jɔːrˈsɛlf æt hoʊm"
+  },
+  {
+   "id": "e179-v03",
+   "en": "take off your shoes",
+   "vi": "cởi giày ra",
+   "emoji": "👟",
+   "ipa": "teɪk ɔːf jʊr ʃuːz"
+  },
+  {
+   "id": "e179-v04",
+   "en": "chopsticks",
+   "vi": "đôi đũa",
+   "emoji": "🥢",
+   "ipa": "ˈtʃɑːpstɪks"
+  },
+  {
+   "id": "e179-v05",
+   "en": "dipping sauce",
+   "vi": "bát nước chấm",
+   "emoji": "🥣",
+   "ipa": "ˈdɪpɪŋ sɔːs"
+  },
+  {
+   "id": "e179-v06",
+   "en": "help yourself",
+   "vi": "mời dùng tự nhiên",
+   "emoji": "🍽️",
+   "ipa": "hɛlp jɔːrˈsɛlf"
+  },
+  {
+   "id": "e179-v07",
+   "en": "second helping",
+   "vi": "phần ăn thêm",
+   "emoji": "➕",
+   "ipa": "ˈsɛkənd ˈhɛlpɪŋ"
+  },
+  {
+   "id": "e179-v08",
+   "en": "stuffed",
+   "vi": "no căng",
+   "emoji": "😌",
+   "ipa": "stʌft"
+  },
+  {
+   "id": "e179-v09",
+   "en": "see someone off",
+   "vi": "tiễn ai đó",
+   "emoji": "👋",
+   "ipa": "siː ˈsʌmwʌn ɔːf"
+  },
+  {
+   "id": "e179-v10",
+   "en": "plenty",
+   "vi": "còn nhiều",
+   "emoji": "🍚",
+   "ipa": "ˈplɛnti"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e179-p01",
+   "en": "Come in and make yourself at home.",
+   "vi": "Mời vào, cứ tự nhiên như ở nhà.",
+   "reply_en": "Thank you. What a lovely house!"
+  },
+  {
+   "id": "e179-p02",
+   "en": "Help yourself to the spring rolls.",
+   "vi": "Mời bạn dùng nem.",
+   "reply_en": "They look delicious."
+  },
+  {
+   "id": "e179-p03",
+   "en": "Would you like some more rice?",
+   "vi": "Bạn dùng thêm cơm không?",
+   "reply_en": "No, thanks. I'm stuffed."
+  },
+  {
+   "id": "e179-p04",
+   "en": "Please come and visit us again.",
+   "vi": "Lần sau lại ghé chơi nhé.",
+   "reply_en": "I'd love to."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Mời và từ chối lịch sự",
+  "explain_vi": "Mời: Would you like...?, Help yourself to... Từ chối: No, thank you, I'm full. Khen: This is delicious. Did you make it?",
+  "examples": [
+   "Can I get you a drink?",
+   "That was a lovely meal."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e179-v10",
+   "say": "plenty",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mời dùng tự nhiên",
+    "bát nước chấm",
+    "còn nhiều"
+   ],
+   "answer": "còn nhiều",
+   "show": "plenty: còn nhiều"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e179-v01",
+   "say": "host",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chủ nhà",
+    "đôi đũa",
+    "cởi giày ra"
+   ],
+   "answer": "chủ nhà",
+   "show": "host: chủ nhà"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e179-v02",
+   "say": "make yourself at home",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "take off your shoes",
+    "make yourself at home",
+    "see someone off"
+   ],
+   "answer": "make yourself at home",
+   "show": "make yourself at home: cứ tự nhiên như ở nhà"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e179-v06",
+   "say": "help yourself",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "help yourself",
+    "second helping",
+    "take off your shoes"
+   ],
+   "answer": "help yourself",
+   "show": "help yourself: mời dùng tự nhiên"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "second helping",
+     "phần ăn thêm"
+    ],
+    [
+     "take off your shoes",
+     "cởi giày ra"
+    ],
+    [
+     "plenty",
+     "còn nhiều"
+    ],
+    [
+     "stuffed",
+     "no căng"
+    ],
+    [
+     "chopsticks",
+     "đôi đũa"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bát nước chấm",
+   "options": [
+    "make yourself at home",
+    "see someone off",
+    "dipping sauce"
+   ],
+   "answer": "dipping sauce"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "no căng",
+   "options": [
+    "stuffed",
+    "make yourself at home",
+    "take off your shoes"
+   ],
+   "answer": "stuffed"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Thank you ___ having me.",
+   "options": [
+    "to",
+    "for",
+    "of"
+   ],
+   "answer": "for",
+   "show": "Thank you for having me."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Make yourself ___ home.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "at",
+   "show": "Make yourself at home."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please ___ yourself to the fruit.",
+   "options": [
+    "serve",
+    "take",
+    "help"
+   ],
+   "answer": "help",
+   "show": "Please help yourself to the fruit."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would you like ___ more soup?",
+   "options": [
+    "many",
+    "some",
+    "a"
+   ],
+   "answer": "some",
+   "show": "Would you like some more soup?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Mời bạn dùng nem.",
+   "words": [
+    "to",
+    "rolls",
+    "spring",
+    "help",
+    "the",
+    "yourself"
+   ],
+   "answer": "help yourself to the spring rolls",
+   "show": "Help yourself to the spring rolls."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mời vào, cứ tự nhiên như ở nhà.",
+   "words": [
+    "in",
+    "at",
+    "yourself",
+    "come",
+    "make",
+    "and",
+    "home"
+   ],
+   "answer": "come in and make yourself at home",
+   "show": "Come in and make yourself at home.",
+   "also": [
+    "at home come in and make yourself"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e179-p01",
+   "say": "Come in and make yourself at home.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Come in and make yourself at home."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e179-d01",
+     "who": "A",
+     "en": "Welcome! Please come in. You can leave your shoes here.",
+     "vi": "Chào mừng! Mời vào. Bạn để giày ở đây nhé."
+    },
+    {
+     "id": "e179-d02",
+     "who": "B",
+     "en": "Thank you. Something smells wonderful.",
+     "vi": "Cảm ơn. Thơm quá."
+    },
+    {
+     "id": "e179-d03",
+     "who": "A",
+     "en": "It's fish cooked with pineapple. Have you tried it?",
+     "vi": "Cá kho dứa đấy. Bạn ăn bao giờ chưa?"
+    },
+    {
+     "id": "e179-d04",
+     "who": "B",
+     "en": "Never. How do I eat this?",
+     "vi": "Chưa bao giờ. Món này ăn thế nào?"
+    },
+    {
+     "id": "e179-d05",
+     "who": "A",
+     "en": "Dip it in this sauce. Be careful, it's spicy.",
+     "vi": "Chấm vào bát này. Cẩn thận, cay đấy."
+    },
+    {
+     "id": "e179-d06",
+     "who": "B",
+     "en": "Wow. It's hot, but I can't stop!",
+     "vi": "Ôi. Cay mà không dừng được!"
+    },
+    {
+     "id": "e179-d07",
+     "who": "A",
+     "en": "Then have a second helping. There's plenty.",
+     "vi": "Thế ăn thêm đi. Còn nhiều lắm."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the host serve?",
+     "options": [
+      "Beef noodles",
+      "Fish with pineapple",
+      "Chicken soup"
+     ],
+     "answer": "Fish with pineapple"
+    },
+    {
+     "q": "What does the guest think?",
+     "options": [
+      "It is too salty",
+      "It is spicy but very good",
+      "It is cold"
+     ],
+     "answer": "It is spicy but very good"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r179",
+   "text": "Dear Hoa, thank you for a wonderful evening. I still think about your fish and your mother's stories, even the ones I didn't understand. Everyone was so kind to me. Your uncle kept filling my bowl, and I was too polite to say no, so I didn't need breakfast the next day. Or lunch! I have tried to make the dipping sauce twice. It is not the same. I think you forgot to tell me one secret. My husband is learning to use chopsticks, but he still loses every peanut. Please come to my house when you visit Scotland. It will be cold, and the food won't be as good as yours, but you can keep your shoes on. Love, Fiona",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What has Fiona tried to make?",
+     "options": [
+      "The dipping sauce",
+      "A card",
+      "The fish"
+     ],
+     "answer": "The dipping sauce"
+    },
+    {
+     "q": "Where does Fiona live?",
+     "options": [
+      "Australia",
+      "Vietnam",
+      "Scotland"
+     ],
+     "answer": "Scotland"
+    },
+    {
+     "q": "What does Fiona think about the dipping sauce recipe?",
+     "options": [
+      "It is too spicy",
+      "It is very easy",
+      "Something is missing"
+     ],
+     "answer": "Something is missing"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Mời bạn dùng tự nhiên.",
+    "answers": [
+     "Please help yourself.",
+     "Help yourself."
+    ]
+   },
+   {
+    "vi": "Cảm ơn bạn đã mời tôi đến.",
+    "answers": [
+     "Thank you for inviting me.",
+     "Thank you for having me.",
+     "Thanks for inviting me.",
+     "Thanks for having me."
+    ]
+   },
+   {
+    "audio_id": "e179-d06",
+    "answers": [
+     "Wow. It's hot, but I can't stop!"
+    ]
+   },
+   {
+    "audio_id": "e179-d07",
+    "answers": [
+     "Then have a second helping. There's plenty."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết lời mời một người bạn nước ngoài đến nhà ăn cơm: ngày, giờ, món gì.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Đón một người bạn nước ngoài đến nhà ăn cơm",
+  "role": "vị khách nước ngoài đến nhà lần đầu"
+ },
+ "pron": {
+  "title": "Ôn âm cuối -s và -ed",
+  "explain": "-s đọc /s/, /z/ hoặc /ɪz/; -ed đọc /t/, /d/ hoặc /ɪd/. Đây là hai lỗi người Việt hay mắc nhất, hãy đọc chậm và đủ.",
+  "words": [
+   {
+    "id": "w30-01",
+    "en": "books",
+    "ipa": "bʊks"
+   },
+   {
+    "id": "w30-02",
+    "en": "dogs",
+    "ipa": "dɑːɡz"
+   },
+   {
+    "id": "w30-03",
+    "en": "buses",
+    "ipa": "ˈbʌsɪz"
+   },
+   {
+    "id": "w30-04",
+    "en": "walked",
+    "ipa": "wɔːkt"
+   },
+   {
+    "id": "w30-05",
+    "en": "played",
+    "ipa": "pleɪd"
+   },
+   {
+    "id": "w30-06",
+    "en": "wanted",
+    "ipa": "ˈwɑːntɪd"
+   }
+  ]
+ }
 }

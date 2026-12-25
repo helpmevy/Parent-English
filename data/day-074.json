@@ -1,266 +1,464 @@
 {
-  "day": 74,
-  "month": 3,
-  "type": "learn",
-  "level": "A2",
-  "title": "Kỳ nghỉ, chuyến đi",
-  "hero": "🏖️",
-  "goal": "Cuối ngày bạn có thể: kể về một chuyến đi, kỳ nghỉ.",
-  "vocab": [
-    {
-      "id": "d074-v01",
-      "en": "trip",
-      "vi": "chuyến đi",
-      "pron_vi": "trip",
-      "emoji": "🧳"
-    },
-    {
-      "id": "d074-v02",
-      "en": "holiday",
-      "vi": "kỳ nghỉ",
-      "pron_vi": "hó-lơ-đây",
-      "emoji": "🏖️"
-    },
-    {
-      "id": "d074-v03",
-      "en": "beach",
-      "vi": "bãi biển",
-      "pron_vi": "bích",
-      "emoji": "🏝️"
-    },
-    {
-      "id": "d074-v04",
-      "en": "hotel",
-      "vi": "khách sạn",
-      "pron_vi": "hô-tel",
-      "emoji": "🏨"
-    },
-    {
-      "id": "d074-v05",
-      "en": "sightseeing",
-      "vi": "tham quan",
-      "pron_vi": "xai-xi-inh",
-      "emoji": "🗺️"
-    },
-    {
-      "id": "d074-v06",
-      "en": "souvenir",
-      "vi": "quà lưu niệm",
-      "pron_vi": "xu-vơ-ni-ơ",
-      "emoji": "🎁"
-    },
-    {
-      "id": "d074-v07",
-      "en": "photo",
-      "vi": "bức ảnh",
-      "pron_vi": "phô-tô",
-      "emoji": "📷"
-    },
-    {
-      "id": "d074-v08",
-      "en": "crowded",
-      "vi": "đông đúc",
-      "pron_vi": "crao-địd",
-      "emoji": "👥"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d074-p01",
-      "en": "Where did you go on holiday?",
-      "vi": "Kỳ nghỉ bạn đã đi đâu?",
-      "reply_en": "I went to Da Nang."
-    },
-    {
-      "id": "d074-p02",
-      "en": "We stayed in a small hotel.",
-      "vi": "Chúng tôi ở một khách sạn nhỏ.",
-      "reply_en": "Was it nice?"
-    },
-    {
-      "id": "d074-p03",
-      "en": "I took a lot of photos.",
-      "vi": "Tôi đã chụp rất nhiều ảnh.",
-      "reply_en": "Can I see them?"
-    },
-    {
-      "id": "d074-p04",
-      "en": "The beach was crowded.",
-      "vi": "Bãi biển rất đông.",
-      "reply_en": "It's the holiday season."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Kể chuyến đi",
-    "explain_vi": "Dùng quá khứ đơn và tính từ cảm nhận: The food was delicious. The hotel was clean. The beach was crowded.",
-    "examples": [
-      "The trip was great."
-    ]
+ "day": 74,
+ "month": 3,
+ "type": "learn",
+ "level": "A1+",
+ "title": "Tuổi thơ của tôi",
+ "hero": "🪁",
+ "goal": "Kể về thời nhỏ: thích gì, hay làm gì.",
+ "vocab": [
+  {
+   "id": "e074-v01",
+   "en": "child",
+   "vi": "đứa trẻ",
+   "emoji": "🧒",
+   "ipa": "tʃaɪld"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d074-v02",
-      "options": [
-        "souvenir",
-        "holiday",
-        "crowded"
-      ],
-      "answer": "holiday"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d074-v04",
-      "options": [
-        "holiday",
-        "hotel",
-        "crowded"
-      ],
-      "answer": "hotel"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d074-v01",
-      "options": [
-        "trip",
-        "photo",
-        "beach"
-      ],
-      "answer": "trip"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d074-v06",
-      "options": [
-        "souvenir",
-        "beach",
-        "sightseeing"
-      ],
-      "answer": "souvenir"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "souvenir",
-          "quà lưu niệm"
-        ],
-        [
-          "beach",
-          "bãi biển"
-        ],
-        [
-          "photo",
-          "bức ảnh"
-        ],
-        [
-          "crowded",
-          "đông đúc"
-        ],
-        [
-          "hotel",
-          "khách sạn"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "kỳ nghỉ",
-      "options": [
-        "holiday",
-        "hotel",
-        "beach"
-      ],
-      "answer": "holiday"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chuyến đi",
-      "options": [
-        "crowded",
-        "trip",
-        "sightseeing"
-      ],
-      "answer": "trip"
-    },
-    {
-      "type": "arrange",
-      "vi": "Kỳ nghỉ bạn đã đi đâu?",
-      "words": [
-        "you",
-        "go",
-        "holiday?",
-        "on",
-        "Where",
-        "did"
-      ],
-      "answer": "Where did you go on holiday?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúng tôi ở một khách sạn nhỏ.",
-      "words": [
-        "stayed",
-        "We",
-        "a",
-        "small",
-        "in",
-        "hotel."
-      ],
-      "answer": "We stayed in a small hotel."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đã chụp rất nhiều ảnh.",
-      "words": [
-        "of",
-        "lot",
-        "I",
-        "a",
-        "photos.",
-        "took"
-      ],
-      "answer": "I took a lot of photos."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bãi biển rất đông.",
-      "words": [
-        "crowded.",
-        "The",
-        "beach",
-        "was"
-      ],
-      "answer": "The beach was crowded."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Where did you go on ____?",
-      "options": [
-        "sightseeing",
-        "holiday",
-        "souvenir"
-      ],
-      "answer": "holiday"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "We ____ in a small hotel.",
-      "options": [
-        "crowded",
-        "stayed",
-        "souvenir"
-      ],
-      "answer": "stayed"
-    }
-  ],
-  "review_from": [
-    71,
-    73
-  ],
-  "speaking": {
-    "scenario_vi": "Kể về một chuyến đi, kỳ nghỉ",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 74/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Kể về một chuyến đi, kỳ nghỉ\nTÌNH HUỐNG: Kể về một chuyến đi, kỳ nghỉ. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Where did you go on holiday?; We stayed in a small hotel.; I took a lot of photos.; The beach was crowded.; trip; holiday; beach; hotel\nCỤM CŨ CẦN GÀI LẠI: How was your weekend?; I went shopping with my family.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e074-v02",
+   "en": "kite",
+   "vi": "con diều",
+   "emoji": "🪁",
+   "ipa": "kaɪt"
+  },
+  {
+   "id": "e074-v03",
+   "en": "toy",
+   "vi": "đồ chơi",
+   "emoji": "🧸",
+   "ipa": "tɔɪ"
+  },
+  {
+   "id": "e074-v04",
+   "en": "climb trees",
+   "vi": "trèo cây",
+   "emoji": "🌳",
+   "ipa": "klaɪm triːz"
+  },
+  {
+   "id": "e074-v05",
+   "en": "hide-and-seek",
+   "vi": "trốn tìm",
+   "emoji": "🙈",
+   "ipa": "haɪd ænd siːk"
+  },
+  {
+   "id": "e074-v06",
+   "en": "classmate",
+   "vi": "bạn cùng lớp",
+   "emoji": "🎒",
+   "ipa": "ˈklæsmeɪt"
+  },
+  {
+   "id": "e074-v07",
+   "en": "walk to school",
+   "vi": "đi bộ đến trường",
+   "emoji": "🚶",
+   "ipa": "wɔːk tuː skuːl"
+  },
+  {
+   "id": "e074-v08",
+   "en": "naughty",
+   "vi": "nghịch ngợm",
+   "emoji": "😜",
+   "ipa": "ˈnɔːti"
+  },
+  {
+   "id": "e074-v09",
+   "en": "shy",
+   "vi": "nhút nhát",
+   "emoji": "☺️",
+   "ipa": "ʃaɪ"
+  },
+  {
+   "id": "e074-v10",
+   "en": "memory",
+   "vi": "kỷ niệm",
+   "emoji": "📷",
+   "ipa": "ˈmɛməri"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e074-p01",
+   "en": "When I was a child, I was very shy.",
+   "vi": "Hồi nhỏ tôi rất nhút nhát.",
+   "reply_en": "Really? Not now!"
+  },
+  {
+   "id": "e074-p02",
+   "en": "We played hide-and-seek every evening.",
+   "vi": "Tối nào chúng tôi cũng chơi trốn tìm.",
+   "reply_en": "I played that too."
+  },
+  {
+   "id": "e074-p03",
+   "en": "My favorite toy was a small kite.",
+   "vi": "Đồ chơi tôi thích nhất là con diều nhỏ.",
+   "reply_en": "Did you make it?"
+  },
+  {
+   "id": "e074-p04",
+   "en": "What did you want to be?",
+   "vi": "Hồi đó bạn muốn làm nghề gì?",
+   "reply_en": "I wanted to be a singer."
+  }
+ ],
+ "grammar_tip": {
+  "title": "When I was... và could",
+  "explain_vi": "When I was a child, When I was ten: nêu thời điểm rồi kể bằng quá khứ. Hồi đó biết làm gì thì dùng could, không biết thì couldn't. want to be + nghề: muốn trở thành.",
+  "examples": [
+   "I could swim when I was six.",
+   "I couldn't ride a bike.",
+   "I wanted to be a pilot."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e074-v07",
+   "say": "walk to school",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đi bộ đến trường",
+    "đồ chơi",
+    "nhút nhát"
+   ],
+   "answer": "đi bộ đến trường",
+   "show": "walk to school: đi bộ đến trường"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e074-v06",
+   "say": "classmate",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bạn cùng lớp",
+    "đồ chơi",
+    "nghịch ngợm"
+   ],
+   "answer": "bạn cùng lớp",
+   "show": "classmate: bạn cùng lớp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e074-v03",
+   "say": "toy",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "toy",
+    "kite",
+    "shy"
+   ],
+   "answer": "toy",
+   "show": "toy: đồ chơi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e074-v01",
+   "say": "child",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "climb trees",
+    "child",
+    "hide-and-seek"
+   ],
+   "answer": "child",
+   "show": "child: đứa trẻ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "climb trees",
+     "trèo cây"
+    ],
+    [
+     "classmate",
+     "bạn cùng lớp"
+    ],
+    [
+     "naughty",
+     "nghịch ngợm"
+    ],
+    [
+     "walk to school",
+     "đi bộ đến trường"
+    ],
+    [
+     "hide-and-seek",
+     "trốn tìm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhút nhát",
+   "options": [
+    "classmate",
+    "naughty",
+    "shy"
+   ],
+   "answer": "shy"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "con diều",
+   "options": [
+    "walk to school",
+    "classmate",
+    "kite"
+   ],
+   "answer": "kite"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I wanted ___ a teacher.",
+   "options": [
+    "being",
+    "be",
+    "to be"
+   ],
+   "answer": "to be",
+   "show": "I wanted to be a teacher."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "When I ___ a child, I lived in Vinh.",
+   "options": [
+    "was",
+    "am",
+    "did"
+   ],
+   "answer": "was",
+   "show": "When I was a child, I lived in Vinh."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "When I was five, I ___ swim, but I couldn't read.",
+   "options": [
+    "did",
+    "can",
+    "could"
+   ],
+   "answer": "could",
+   "show": "When I was five, I could swim, but I couldn't read."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My brother ___ very naughty.",
+   "options": [
+    "did",
+    "was",
+    "were"
+   ],
+   "answer": "was",
+   "show": "My brother was very naughty."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tối nào chúng tôi cũng chơi trốn tìm.",
+   "words": [
+    "hide-and-seek",
+    "we",
+    "every",
+    "played",
+    "evening"
+   ],
+   "answer": "we played hide-and-seek every evening",
+   "show": "We played hide-and-seek every evening.",
+   "also": [
+    "every evening we played hide-and-seek"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Hồi đó bạn muốn làm nghề gì?",
+   "words": [
+    "to",
+    "be",
+    "did",
+    "what",
+    "you",
+    "want"
+   ],
+   "answer": "what did you want to be",
+   "show": "What did you want to be?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e074-p04",
+   "say": "What did you want to be?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "What did you want to be?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e074-d01",
+     "who": "A",
+     "en": "What were you like as a child?",
+     "vi": "Hồi nhỏ bạn thế nào?"
+    },
+    {
+     "id": "e074-d02",
+     "who": "B",
+     "en": "I was quiet. I loved books.",
+     "vi": "Mình ít nói. Mê sách."
+    },
+    {
+     "id": "e074-d03",
+     "who": "A",
+     "en": "Not me. I was very naughty!",
+     "vi": "Mình thì không. Nghịch lắm!"
+    },
+    {
+     "id": "e074-d04",
+     "who": "B",
+     "en": "What did you do?",
+     "vi": "Bạn làm gì?"
+    },
+    {
+     "id": "e074-d05",
+     "who": "A",
+     "en": "I climbed trees and took mangoes from our neighbor.",
+     "vi": "Trèo cây hái trộm xoài nhà hàng xóm."
+    },
+    {
+     "id": "e074-d06",
+     "who": "B",
+     "en": "Did your mother know?",
+     "vi": "Mẹ bạn có biết không?"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người thứ hai hồi nhỏ thích gì?",
+     "options": [
+      "diều",
+      "sách",
+      "đá bóng"
+     ],
+     "answer": "sách"
+    },
+    {
+     "q": "Người thứ nhất lấy trộm gì?",
+     "options": [
+      "cam",
+      "xoài",
+      "ổi"
+     ],
+     "answer": "xoài"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r074",
+   "text": "When I was ten, my best classmate was Lien. We walked to school together and shared our lunch. After school we flew kites in the rice fields. She wanted to be a doctor, and I wanted to be a singer. Today she is a doctor. I only sing in the shower.",
+   "vi": "Hồi mười tuổi, bạn thân nhất của tôi là Liên. Chúng tôi cùng đi bộ đến trường, chia nhau cơm trưa. Tan học thì thả diều ngoài đồng. Nó muốn làm bác sĩ, tôi muốn làm ca sĩ. Giờ nó là bác sĩ. Tôi chỉ hát trong nhà tắm.",
+   "questions": [
+    {
+     "q": "Liên bây giờ làm gì?",
+     "options": [
+      "bác sĩ",
+      "ca sĩ",
+      "giáo viên"
+     ],
+     "answer": "bác sĩ"
+    },
+    {
+     "q": "Tan học hai bạn làm gì?",
+     "options": [
+      "bơi sông",
+      "thả diều",
+      "trèo cây"
+     ],
+     "answer": "thả diều"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Hồi nhỏ tôi rất nhút nhát.",
+    "answers": [
+     "When I was a child, I was very shy.",
+     "I was very shy when I was a child."
+    ]
+   },
+   {
+    "vi": "Hồi nhỏ bạn muốn làm nghề gì?",
+    "answers": [
+     "What did you want to be when you were a child?",
+     "What did you want to be as a child?",
+     "What did you want to be when you were little?",
+     "What did you want to be?"
+    ]
+   },
+   {
+    "audio_id": "e074-d03",
+    "answers": [
+     "Not me. I was very naughty!"
+    ]
+   },
+   {
+    "audio_id": "e074-d01",
+    "answers": [
+     "What were you like as a child?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "When I was a child, I was very shy.",
+    "We played hide-and-seek every evening."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể chuyện tuổi thơ cho bạn nghe và hỏi lại",
+  "role": "một người bạn cùng tuổi đến từ nước khác"
+ },
+ "pron": {
+  "title": "Âm /ʊ/ và /uː/",
+  "explain": "look, good đọc ngắn, môi hơi tròn; food, two đọc dài, môi tròn và đưa ra trước.",
+  "words": [
+   {
+    "id": "w13-01",
+    "en": "look",
+    "ipa": "lʊk"
+   },
+   {
+    "id": "w13-02",
+    "en": "good",
+    "ipa": "ɡʊd"
+   },
+   {
+    "id": "w13-03",
+    "en": "book",
+    "ipa": "bʊk"
+   },
+   {
+    "id": "w13-04",
+    "en": "food",
+    "ipa": "fuːd"
+   },
+   {
+    "id": "w13-05",
+    "en": "two",
+    "ipa": "tuː"
+   },
+   {
+    "id": "w13-06",
+    "en": "school",
+    "ipa": "skuːl"
+   }
+  ]
+ }
 }

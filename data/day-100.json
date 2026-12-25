@@ -1,256 +1,473 @@
 {
-  "day": 100,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Điểm tham quan, mua vé",
-  "hero": "🏛️",
-  "goal": "Cuối ngày bạn có thể: hỏi thông tin và mua vé tham quan.",
-  "vocab": [
-    {
-      "id": "d100-v01",
-      "en": "museum",
-      "vi": "bảo tàng",
-      "emoji": "🏛️"
-    },
-    {
-      "id": "d100-v02",
-      "en": "temple",
-      "vi": "chùa, đền",
-      "emoji": "⛩️"
-    },
-    {
-      "id": "d100-v03",
-      "en": "entrance fee",
-      "vi": "phí vào cửa",
-      "emoji": "🎟️"
-    },
-    {
-      "id": "d100-v04",
-      "en": "opening hours",
-      "vi": "giờ mở cửa",
-      "emoji": "🕘"
-    },
-    {
-      "id": "d100-v05",
-      "en": "guide",
-      "vi": "hướng dẫn viên",
-      "emoji": "🧑‍🏫"
-    },
-    {
-      "id": "d100-v06",
-      "en": "tour",
-      "vi": "chuyến tham quan",
-      "emoji": "🚌"
-    },
-    {
-      "id": "d100-v07",
-      "en": "student ticket",
-      "vi": "vé sinh viên",
-      "emoji": "🎓"
-    },
-    {
-      "id": "d100-v08",
-      "en": "audio guide",
-      "vi": "thuyết minh tự động",
-      "emoji": "🎧"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d100-p01",
-      "en": "What are the opening hours?",
-      "vi": "Giờ mở cửa là khi nào?",
-      "reply_en": "From eight to five."
-    },
-    {
-      "id": "d100-p02",
-      "en": "How much is the entrance fee?",
-      "vi": "Phí vào cửa là bao nhiêu?",
-      "reply_en": "Fifty thousand per person."
-    },
-    {
-      "id": "d100-p03",
-      "en": "Two adult tickets, please.",
-      "vi": "Cho tôi hai vé người lớn.",
-      "reply_en": "Here you go."
-    },
-    {
-      "id": "d100-p04",
-      "en": "Is there a guided tour?",
-      "vi": "Có tour có hướng dẫn viên không?",
-      "reply_en": "Yes, at ten o'clock."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Số lượng và loại vé",
-    "explain_vi": "Two adult tickets, one child ticket. Dùng please để lịch sự. Hỏi: Is there a discount for students/children?",
-    "examples": [
-      "Two tickets, please."
-    ]
+ "day": 100,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Đi taxi và xe công nghệ",
+ "hero": "🚕",
+ "goal": "Gọi xe, nói điểm đến và trả tiền.",
+ "vocab": [
+  {
+   "id": "e100-v01",
+   "en": "destination",
+   "vi": "điểm đến",
+   "emoji": "📍",
+   "ipa": "ˌdɛstɪˈneɪʃən"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d100-v01",
-      "options": [
-        "student ticket",
-        "museum",
-        "entrance fee"
-      ],
-      "answer": "museum"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d100-v02",
-      "options": [
-        "entrance fee",
-        "temple",
-        "guide"
-      ],
-      "answer": "temple"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d100-v03",
-      "options": [
-        "student ticket",
-        "entrance fee",
-        "opening hours"
-      ],
-      "answer": "entrance fee"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d100-v07",
-      "options": [
-        "museum",
-        "student ticket",
-        "entrance fee"
-      ],
-      "answer": "student ticket"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "audio guide",
-          "thuyết minh tự động"
-        ],
-        [
-          "temple",
-          "chùa, đền"
-        ],
-        [
-          "opening hours",
-          "giờ mở cửa"
-        ],
-        [
-          "guide",
-          "hướng dẫn viên"
-        ],
-        [
-          "tour",
-          "chuyến tham quan"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "vé sinh viên",
-      "options": [
-        "student ticket",
-        "museum",
-        "guide"
-      ],
-      "answer": "student ticket"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "giờ mở cửa",
-      "options": [
-        "student ticket",
-        "audio guide",
-        "opening hours"
-      ],
-      "answer": "opening hours"
-    },
-    {
-      "type": "arrange",
-      "vi": "Giờ mở cửa là khi nào?",
-      "words": [
-        "What",
-        "the",
-        "hours?",
-        "are",
-        "opening"
-      ],
-      "answer": "What are the opening hours?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Phí vào cửa là bao nhiêu?",
-      "words": [
-        "How",
-        "is",
-        "the",
-        "entrance",
-        "fee?",
-        "much"
-      ],
-      "answer": "How much is the entrance fee?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cho tôi hai vé người lớn.",
-      "words": [
-        "please.",
-        "adult",
-        "Two",
-        "tickets,"
-      ],
-      "answer": "Two adult tickets, please."
-    },
-    {
-      "type": "arrange",
-      "vi": "Có tour có hướng dẫn viên không?",
-      "words": [
-        "tour?",
-        "there",
-        "Is",
-        "a",
-        "guided"
-      ],
-      "answer": "Is there a guided tour?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What are the opening ____?",
-      "options": [
-        "guide",
-        "hours",
-        "museum"
-      ],
-      "answer": "hours"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How much is the ____ fee?",
-      "options": [
-        "guide",
-        "entrance",
-        "museum"
-      ],
-      "answer": "entrance"
-    }
-  ],
-  "review_from": [
-    98,
-    99
-  ],
-  "speaking": {
-    "scenario_vi": "Hỏi thông tin và mua vé tham quan",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 100/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Hỏi thông tin và mua vé tham quan\nTÌNH HUỐNG: Hỏi thông tin và mua vé tham quan. Bạn đóng vai nhân viên bán vé; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What are the opening hours?; How much is the entrance fee?; Two adult tickets, please.; Is there a guided tour?; museum; temple; entrance fee; opening hours\nCỤM CŨ CẦN GÀI LẠI: What is the local specialty?; What do you recommend?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e100-v02",
+   "en": "surcharge",
+   "vi": "phụ phí",
+   "emoji": "➕",
+   "ipa": "ˈsɜːrtʃɑːrdʒ"
+  },
+  {
+   "id": "e100-v03",
+   "en": "fare",
+   "vi": "tiền cước",
+   "emoji": "💵",
+   "ipa": "fɛr"
+  },
+  {
+   "id": "e100-v04",
+   "en": "meter",
+   "vi": "đồng hồ tính tiền",
+   "emoji": "🔢",
+   "ipa": "ˈmiːtər"
+  },
+  {
+   "id": "e100-v05",
+   "en": "trunk",
+   "vi": "cốp xe",
+   "emoji": "🧳",
+   "ipa": "trʌŋk"
+  },
+  {
+   "id": "e100-v06",
+   "en": "seat belt",
+   "vi": "dây an toàn",
+   "emoji": "🦺",
+   "ipa": "siːt bɛlt"
+  },
+  {
+   "id": "e100-v07",
+   "en": "drop me off",
+   "vi": "cho tôi xuống",
+   "emoji": "⏹️",
+   "ipa": "drɑːp miː ɔːf"
+  },
+  {
+   "id": "e100-v08",
+   "en": "keep the change",
+   "vi": "không cần trả lại tiền thừa",
+   "emoji": "🪙",
+   "ipa": "kiːp ðə tʃeɪndʒ"
+  },
+  {
+   "id": "e100-v09",
+   "en": "rush hour",
+   "vi": "giờ cao điểm",
+   "emoji": "🚦",
+   "ipa": "rʌʃ aʊər"
+  },
+  {
+   "id": "e100-v10",
+   "en": "shortcut",
+   "vi": "đường tắt",
+   "emoji": "↗️",
+   "ipa": "ˈʃɔːrtkʌt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e100-p01",
+   "en": "Could you take me to this address?",
+   "vi": "Chở tôi đến địa chỉ này được không?",
+   "reply_en": "Sure. Get in."
+  },
+  {
+   "id": "e100-p02",
+   "en": "How long will it take to get there?",
+   "vi": "Đến đó mất bao lâu?",
+   "reply_en": "About twenty minutes, if the traffic is okay."
+  },
+  {
+   "id": "e100-p03",
+   "en": "Please drop me off at the corner.",
+   "vi": "Cho tôi xuống ở góc đường.",
+   "reply_en": "Here?"
+  },
+  {
+   "id": "e100-p04",
+   "en": "Here's two hundred. Keep the change.",
+   "vi": "Gửi anh hai trăm, anh cứ giữ tiền thừa.",
+   "reply_en": "Thank you very much!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Câu với xe",
+  "explain_vi": "Could you take me to...? Can you open the trunk? get in, get out với ô tô; get on, get off với xe buýt, máy bay.",
+  "examples": [
+   "Get in the taxi.",
+   "Get off the bus here."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e100-v01",
+   "say": "destination",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phụ phí",
+    "điểm đến",
+    "giờ cao điểm"
+   ],
+   "answer": "điểm đến",
+   "show": "destination: điểm đến"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e100-v04",
+   "say": "meter",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đồng hồ tính tiền",
+    "điểm đến",
+    "đường tắt"
+   ],
+   "answer": "đồng hồ tính tiền",
+   "show": "meter: đồng hồ tính tiền"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e100-v03",
+   "say": "fare",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "seat belt",
+    "fare",
+    "meter"
+   ],
+   "answer": "fare",
+   "show": "fare: tiền cước"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e100-v10",
+   "say": "shortcut",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "rush hour",
+    "seat belt",
+    "shortcut"
+   ],
+   "answer": "shortcut",
+   "show": "shortcut: đường tắt"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "shortcut",
+     "đường tắt"
+    ],
+    [
+     "trunk",
+     "cốp xe"
+    ],
+    [
+     "drop me off",
+     "cho tôi xuống"
+    ],
+    [
+     "surcharge",
+     "phụ phí"
+    ],
+    [
+     "rush hour",
+     "giờ cao điểm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giờ cao điểm",
+   "options": [
+    "rush hour",
+    "surcharge",
+    "fare"
+   ],
+   "answer": "rush hour"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phụ phí",
+   "options": [
+    "trunk",
+    "surcharge",
+    "seat belt"
+   ],
+   "answer": "surcharge"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could you ___ me to the airport?",
+   "options": [
+    "come",
+    "take",
+    "go"
+   ],
+   "answer": "take",
+   "show": "Could you take me to the airport?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We get ___ the bus at the next stop.",
+   "options": [
+    "out",
+    "off",
+    "down"
+   ],
+   "answer": "off",
+   "show": "We get off the bus at the next stop."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please ___ your seat belt.",
+   "options": [
+    "tie",
+    "fasten",
+    "close"
+   ],
+   "answer": "fasten",
+   "show": "Please fasten your seat belt."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's very busy during ___ hour.",
+   "options": [
+    "run",
+    "hurry",
+    "rush"
+   ],
+   "answer": "rush",
+   "show": "It's very busy during rush hour."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chở tôi đến địa chỉ này được không?",
+   "words": [
+    "you",
+    "this",
+    "address",
+    "Could",
+    "me",
+    "take",
+    "to"
+   ],
+   "answer": "Could you take me to this address",
+   "show": "Could you take me to this address?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Đến đó mất bao lâu?",
+   "words": [
+    "how",
+    "it",
+    "will",
+    "long",
+    "there",
+    "take",
+    "to",
+    "get"
+   ],
+   "answer": "how long will it take to get there",
+   "show": "How long will it take to get there?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e100-p03",
+   "say": "Please drop me off at the corner.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Please drop me off at the corner."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e100-d01",
+     "who": "A",
+     "en": "Where to, ma'am?",
+     "vi": "Chị đi đâu ạ?"
+    },
+    {
+     "id": "e100-d02",
+     "who": "B",
+     "en": "The Old Quarter, please. Here's the address.",
+     "vi": "Cho tôi ra Phố Cổ. Địa chỉ đây."
+    },
+    {
+     "id": "e100-d03",
+     "who": "A",
+     "en": "No problem. Please fasten your seat belt.",
+     "vi": "Được ạ. Chị thắt dây an toàn nhé."
+    },
+    {
+     "id": "e100-d04",
+     "who": "B",
+     "en": "Is it far? How much will it be?",
+     "vi": "Xa không anh? Hết khoảng bao nhiêu?"
+    },
+    {
+     "id": "e100-d05",
+     "who": "A",
+     "en": "About ten kilometers. The meter will tell us.",
+     "vi": "Khoảng mười cây. Tính theo đồng hồ ạ."
+    },
+    {
+     "id": "e100-d06",
+     "who": "B",
+     "en": "Can we stop at an ATM on the way?",
+     "vi": "Trên đường ghé cây ATM được không?"
+    },
+    {
+     "id": "e100-d07",
+     "who": "A",
+     "en": "Of course. There's one near the bridge.",
+     "vi": "Được. Gần cầu có một cái."
+    }
+   ],
+   "cast": "MF",
+   "questions": [
+    {
+     "q": "Where is the passenger going?",
+     "options": [
+      "The bridge",
+      "The airport",
+      "The Old Quarter"
+     ],
+     "answer": "The Old Quarter"
+    },
+    {
+     "q": "Where is the ATM?",
+     "options": [
+      "At the hotel",
+      "In the Old Quarter",
+      "Near the bridge"
+     ],
+     "answer": "Near the bridge"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r100",
+   "text": "When I travel, I like to talk with taxi drivers. They know the best places to eat and the shortest way home. One driver in Bangkok told me, \"Don't take a taxi at five o'clock. Take the train.\" He was right. But then he lost a customer! Last month a driver in my city saw that I was sad. I was going to the hospital to see my father. He didn't say much. He took a shortcut, and he turned off the meter before we got there. \"Go quickly,\" he said. \"Your father is waiting.\" I never saw that driver again, but I still think about him.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What do taxi drivers know?",
+     "options": [
+      "Flight times",
+      "Good places to eat",
+      "The price of houses"
+     ],
+     "answer": "Good places to eat"
+    },
+    {
+     "q": "What did the driver advise?",
+     "options": [
+      "Take the train at rush hour",
+      "Take a taxi at five",
+      "Walk everywhere"
+     ],
+     "answer": "Take the train at rush hour"
+    },
+    {
+     "q": "Why was the writer going to the hospital?",
+     "options": [
+      "To see their father",
+      "To visit the driver",
+      "To see a doctor"
+     ],
+     "answer": "To see their father"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chở tôi đến địa chỉ này được không?",
+    "answers": [
+     "Can you take me to this address?",
+     "Could you take me to this address?"
+    ]
+   },
+   {
+    "vi": "Cho tôi xuống ở đây.",
+    "answers": [
+     "Please drop me off here.",
+     "Drop me off here, please."
+    ]
+   },
+   {
+    "audio_id": "e100-d05",
+    "answers": [
+     "About ten kilometers. The meter will tell us."
+    ]
+   },
+   {
+    "audio_id": "e100-d03",
+    "answers": [
+     "No problem. Please fasten your seat belt."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể chuyến xe gần nhất của bạn: đi đâu, mất bao lâu, nói chuyện gì.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Đi taxi từ sân bay về khách sạn, trò chuyện với tài xế",
+  "role": "tài xế taxi vui tính"
+ },
+ "pron": {
+  "title": "Âm /l/ cuối",
+  "explain": "call, well, hotel: đầu lưỡi chạm lợi trên và giữ. Đừng bỏ âm l hoặc đọc thành n.",
+  "words": [
+   {
+    "id": "w17-01",
+    "en": "call",
+    "ipa": "kɔːl"
+   },
+   {
+    "id": "w17-02",
+    "en": "well",
+    "ipa": "wɛl"
+   },
+   {
+    "id": "w17-03",
+    "en": "hotel",
+    "ipa": "hoʊˈtɛl"
+   },
+   {
+    "id": "w17-04",
+    "en": "bill",
+    "ipa": "bɪl"
+   },
+   {
+    "id": "w17-05",
+    "en": "small",
+    "ipa": "smɔːl"
+   },
+   {
+    "id": "w17-06",
+    "en": "people",
+    "ipa": "ˈpiːpəl"
+   }
+  ]
+ }
 }

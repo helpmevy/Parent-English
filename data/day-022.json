@@ -1,267 +1,452 @@
 {
-  "day": 22,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Tần suất: luôn, thường, không bao giờ",
-  "hero": "🔁",
-  "goal": "Cuối ngày bạn có thể: Nói mức độ thường xuyên của thói quen.",
-  "vocab": [
-    {
-      "id": "d022-v01",
-      "en": "always",
-      "vi": "luôn luôn",
-      "pron_vi": "ôn-guêyz",
-      "emoji": "💯"
-    },
-    {
-      "id": "d022-v02",
-      "en": "usually",
-      "vi": "thường thường",
-      "pron_vi": "iu-giu-ờ-li",
-      "emoji": "🔂"
-    },
-    {
-      "id": "d022-v03",
-      "en": "often",
-      "vi": "thường",
-      "pron_vi": "óp-phần",
-      "emoji": "🔁"
-    },
-    {
-      "id": "d022-v04",
-      "en": "sometimes",
-      "vi": "thỉnh thoảng",
-      "pron_vi": "xăm-taimz",
-      "emoji": "🔀"
-    },
-    {
-      "id": "d022-v05",
-      "en": "never",
-      "vi": "không bao giờ",
-      "pron_vi": "ne-vơ",
-      "emoji": "🚫"
-    },
-    {
-      "id": "d022-v06",
-      "en": "every day",
-      "vi": "mỗi ngày",
-      "pron_vi": "ép-vri đây",
-      "emoji": "📆"
-    },
-    {
-      "id": "d022-v07",
-      "en": "once a week",
-      "vi": "một lần một tuần",
-      "pron_vi": "oăn-x ờ uýc",
-      "emoji": "1️⃣"
-    },
-    {
-      "id": "d022-v08",
-      "en": "twice a week",
-      "vi": "hai lần một tuần",
-      "pron_vi": "tuai-x ờ uýc",
-      "emoji": "2️⃣"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d022-p01",
-      "en": "I always drink coffee in the morning.",
-      "vi": "Tôi luôn uống cà phê vào buổi sáng.",
-      "reply_en": "Me too!"
-    },
-    {
-      "id": "d022-p02",
-      "en": "She usually cooks dinner.",
-      "vi": "Cô ấy thường nấu bữa tối.",
-      "reply_en": "That's nice."
-    },
-    {
-      "id": "d022-p03",
-      "en": "I never watch TV at night.",
-      "vi": "Tôi không bao giờ xem ti vi buổi tối.",
-      "reply_en": "Really?"
-    },
-    {
-      "id": "d022-p04",
-      "en": "How often do you exercise?",
-      "vi": "Bạn tập thể dục thường xuyên không?",
-      "reply_en": "I exercise twice a week."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Vị trí của trạng từ tần suất",
-    "explain_vi": "Đứng trước động từ thường: I always drink. Đứng sau am/is/are: She is always happy. Với he/she/it thêm s: She usually cooks.",
-    "examples": [
-      "I never eat meat.",
-      "He is always late."
-    ]
+ "day": 22,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Mấy giờ rồi?",
+ "hero": "⏰",
+ "goal": "Hỏi giờ và nói giờ hẹn.",
+ "vocab": [
+  {
+   "id": "e022-v01",
+   "en": "time",
+   "vi": "thời gian, giờ",
+   "emoji": "⌛",
+   "ipa": "taɪm"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d022-v05",
-      "options": [
-        "once a week",
-        "usually",
-        "never"
-      ],
-      "answer": "never"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d022-v01",
-      "options": [
-        "always",
-        "often",
-        "usually"
-      ],
-      "answer": "always"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d022-v02",
-      "options": [
-        "never",
-        "every day",
-        "usually"
-      ],
-      "answer": "usually"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d022-v04",
-      "options": [
-        "twice a week",
-        "sometimes",
-        "often"
-      ],
-      "answer": "sometimes"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "never",
-          "không bao giờ"
-        ],
-        [
-          "sometimes",
-          "thỉnh thoảng"
-        ],
-        [
-          "every day",
-          "mỗi ngày"
-        ],
-        [
-          "always",
-          "luôn luôn"
-        ],
-        [
-          "often",
-          "thường"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "thường thường",
-      "options": [
-        "usually",
-        "often",
-        "always"
-      ],
-      "answer": "usually"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "mỗi ngày",
-      "options": [
-        "once a week",
-        "every day",
-        "sometimes"
-      ],
-      "answer": "every day"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi luôn uống cà phê vào buổi sáng.",
-      "words": [
-        "in",
-        "always",
-        "drink",
-        "morning.",
-        "I",
-        "coffee",
-        "the"
-      ],
-      "answer": "I always drink coffee in the morning."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cô ấy thường nấu bữa tối.",
-      "words": [
-        "cooks",
-        "She",
-        "dinner.",
-        "usually"
-      ],
-      "answer": "She usually cooks dinner."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi không bao giờ xem ti vi buổi tối.",
-      "words": [
-        "night.",
-        "at",
-        "watch",
-        "never",
-        "I",
-        "TV"
-      ],
-      "answer": "I never watch TV at night."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn tập thể dục thường xuyên không?",
-      "words": [
-        "How",
-        "often",
-        "exercise?",
-        "you",
-        "do"
-      ],
-      "answer": "How often do you exercise?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I always drink ____ in the morning.",
-      "options": [
-        "always",
-        "coffee",
-        "sometimes"
-      ],
-      "answer": "coffee"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "She ____ cooks dinner.",
-      "options": [
-        "sometimes",
-        "never",
-        "usually"
-      ],
-      "answer": "usually"
-    }
-  ],
-  "review_from": [
-    20,
-    21
-  ],
-  "speaking": {
-    "scenario_vi": "Hỏi và nói tần suất làm các việc thường ngày",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 22/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Nói mức độ thường xuyên của thói quen.\nTÌNH HUỐNG: Hỏi và nói tần suất làm các việc thường ngày. Bạn đóng vai một người bạn tò mò; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I always drink coffee in the morning.; She usually cooks dinner.; I never watch TV at night.; How often do you exercise?; always; usually; often; sometimes\nCỤM CŨ CẦN GÀI LẠI: I wake up at six.; I brush my teeth and take a shower.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e022-v02",
+   "en": "o'clock",
+   "vi": "giờ đúng",
+   "emoji": "~clock:3:00",
+   "ipa": "əˈklɑːk"
+  },
+  {
+   "id": "e022-v03",
+   "en": "half past",
+   "vi": "giờ rưỡi",
+   "emoji": "~clock:7:30",
+   "ipa": "hæf pæst"
+  },
+  {
+   "id": "e022-v04",
+   "en": "quarter past",
+   "vi": "hơn 15 phút",
+   "emoji": "~clock:4:15",
+   "ipa": "ˈkwɔːrtər pæst"
+  },
+  {
+   "id": "e022-v05",
+   "en": "quarter to",
+   "vi": "kém 15 phút",
+   "emoji": "~clock:7:45",
+   "ipa": "ˈkwɔːrtər tuː"
+  },
+  {
+   "id": "e022-v06",
+   "en": "morning",
+   "vi": "buổi sáng",
+   "emoji": "🌅",
+   "ipa": "ˈmɔːrnɪŋ"
+  },
+  {
+   "id": "e022-v07",
+   "en": "afternoon",
+   "vi": "buổi chiều",
+   "emoji": "🌇",
+   "ipa": "ˌæftərˈnuːn"
+  },
+  {
+   "id": "e022-v08",
+   "en": "evening",
+   "vi": "buổi tối",
+   "emoji": "🌆",
+   "ipa": "ˈiːvnɪŋ"
+  },
+  {
+   "id": "e022-v09",
+   "en": "night",
+   "vi": "ban đêm",
+   "emoji": "🌙",
+   "ipa": "naɪt"
+  },
+  {
+   "id": "e022-v10",
+   "en": "noon",
+   "vi": "12 giờ trưa",
+   "emoji": "~clock:12:00",
+   "ipa": "nuːn"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e022-p01",
+   "en": "What time is it?",
+   "vi": "Mấy giờ rồi?",
+   "reply_en": "It's half past seven."
+  },
+  {
+   "id": "e022-p02",
+   "en": "The class starts at eight.",
+   "vi": "Lớp bắt đầu lúc tám giờ.",
+   "reply_en": "Don't be late!"
+  },
+  {
+   "id": "e022-p03",
+   "en": "What time do you finish work?",
+   "vi": "Mấy giờ bạn tan làm?",
+   "reply_en": "At a quarter past five."
+  },
+  {
+   "id": "e022-p04",
+   "en": "See you at seven in the evening.",
+   "vi": "Hẹn bảy giờ tối.",
+   "reply_en": "See you then."
+  }
+ ],
+ "grammar_tip": {
+  "title": "at, in với thời gian",
+  "explain_vi": "at + giờ: at seven. in + buổi: in the morning. Riêng at night và at noon. 7:30 là seven thirty hoặc half past seven.",
+  "examples": [
+   "at six o'clock",
+   "in the afternoon",
+   "at night"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e022-v03",
+   "say": "half past",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giờ rưỡi",
+    "giờ đúng",
+    "ban đêm"
+   ],
+   "answer": "giờ rưỡi",
+   "show": "half past: giờ rưỡi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e022-v07",
+   "say": "afternoon",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "buổi tối",
+    "buổi chiều",
+    "kém 15 phút"
+   ],
+   "answer": "buổi chiều",
+   "show": "afternoon: buổi chiều"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e022-v06",
+   "say": "morning",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "morning",
+    "night",
+    "noon"
+   ],
+   "answer": "morning",
+   "show": "morning: buổi sáng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e022-v01",
+   "say": "time",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "afternoon",
+    "time",
+    "night"
+   ],
+   "answer": "time",
+   "show": "time: thời gian, giờ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "time",
+     "thời gian, giờ"
+    ],
+    [
+     "morning",
+     "buổi sáng"
+    ],
+    [
+     "night",
+     "ban đêm"
+    ],
+    [
+     "quarter to",
+     "kém 15 phút"
+    ],
+    [
+     "evening",
+     "buổi tối"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hơn 15 phút",
+   "options": [
+    "noon",
+    "quarter past",
+    "night"
+   ],
+   "answer": "quarter past"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "kém 15 phút",
+   "options": [
+    "o'clock",
+    "noon",
+    "quarter to"
+   ],
+   "answer": "quarter to"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I study ___ the evening.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "in",
+   "show": "I study in the evening."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "A quarter to eight is ___.",
+   "options": [
+    "7:45",
+    "8:15",
+    "8:45"
+   ],
+   "answer": "7:45",
+   "show": "A quarter to eight is 7:45."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The shop opens ___ nine o'clock.",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "at",
+   "show": "The shop opens at nine o'clock."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "6:30 is half ___ six.",
+   "options": [
+    "past",
+    "of",
+    "to"
+   ],
+   "answer": "past",
+   "show": "6:30 is half past six."
+  },
+  {
+   "type": "arrange",
+   "vi": "Lớp bắt đầu lúc tám giờ.",
+   "words": [
+    "eight",
+    "at",
+    "the",
+    "starts",
+    "class"
+   ],
+   "answer": "the class starts at eight",
+   "show": "The class starts at eight."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mấy giờ bạn tan làm?",
+   "words": [
+    "you",
+    "work",
+    "what",
+    "time",
+    "finish",
+    "do"
+   ],
+   "answer": "what time do you finish work",
+   "show": "What time do you finish work?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e022-p04",
+   "say": "See you at seven in the evening.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "See you at seven in the evening."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e022-d01",
+     "who": "A",
+     "en": "What time is it?",
+     "vi": "Mấy giờ rồi em?"
+    },
+    {
+     "id": "e022-d02",
+     "who": "B",
+     "en": "It's a quarter past four.",
+     "vi": "Bốn giờ mười lăm."
+    },
+    {
+     "id": "e022-d03",
+     "who": "A",
+     "en": "Oh no! Our son's class finishes at half past four.",
+     "vi": "Chết! Lớp con tan lúc bốn rưỡi."
+    },
+    {
+     "id": "e022-d04",
+     "who": "B",
+     "en": "No problem. The school is near.",
+     "vi": "Không sao. Trường gần mà."
+    },
+    {
+     "id": "e022-d05",
+     "who": "A",
+     "en": "Okay. Dinner is at seven tonight.",
+     "vi": "Được. Tối nay bảy giờ ăn cơm."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Lớp con tan lúc mấy giờ?",
+     "options": [
+      "4:15",
+      "7:00",
+      "4:30"
+     ],
+     "answer": "4:30"
+    },
+    {
+     "q": "Bữa tối lúc mấy giờ?",
+     "options": [
+      "7 giờ",
+      "6 giờ",
+      "4 rưỡi"
+     ],
+     "answer": "7 giờ"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r022",
+   "text": "The library opens at eight o'clock in the morning. It closes for lunch at noon. In the afternoon, it opens at half past one and closes at a quarter to five.",
+   "vi": "Thư viện mở lúc 8 giờ sáng. Đóng cửa ăn trưa lúc 12 giờ. Buổi chiều mở lúc 1 rưỡi và đóng lúc 5 giờ kém 15.",
+   "questions": [
+    {
+     "q": "Thư viện đóng cửa ăn trưa lúc nào?",
+     "options": [
+      "8 giờ",
+      "12 giờ",
+      "1 rưỡi"
+     ],
+     "answer": "12 giờ"
+    },
+    {
+     "q": "Buổi chiều đóng cửa lúc mấy giờ?",
+     "options": [
+      "1:30",
+      "5:15",
+      "4:45"
+     ],
+     "answer": "4:45"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Mấy giờ rồi?",
+    "answers": [
+     "What time is it?"
+    ]
+   },
+   {
+    "vi": "Bây giờ là bảy giờ rưỡi.",
+    "answers": [
+     "It is half past seven.",
+     "It is seven thirty."
+    ]
+   },
+   {
+    "audio_id": "e022-d02",
+    "answers": [
+     "It's a quarter past four."
+    ]
+   },
+   {
+    "audio_id": "e022-d05",
+    "answers": [
+     "Okay. Dinner is at seven tonight."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "The class starts at eight.",
+    "See you at seven in the evening."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi giờ và sắp xếp giờ đón con",
+  "role": "vợ hoặc chồng đang bàn giờ đón con"
+ },
+ "pron": {
+  "title": "Âm /θ/ và /ð/",
+  "explain": "Đặt đầu lưỡi giữa hai hàm răng rồi đẩy hơi. three, thank đọc không rung cổ; this, mother có rung. Đừng đọc thành t, đ, s hay d.",
+  "words": [
+   {
+    "id": "w04-01",
+    "en": "three",
+    "ipa": "θriː"
+   },
+   {
+    "id": "w04-02",
+    "en": "thank",
+    "ipa": "θæŋk"
+   },
+   {
+    "id": "w04-03",
+    "en": "Thursday",
+    "ipa": "ˈθɜːrzdeɪ"
+   },
+   {
+    "id": "w04-04",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w04-05",
+    "en": "that",
+    "ipa": "ðæt"
+   },
+   {
+    "id": "w04-06",
+    "en": "mother",
+    "ipa": "ˈmʌðər"
+   }
+  ]
+ }
 }

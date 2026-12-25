@@ -1,253 +1,463 @@
 {
-  "day": 157,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Giữ cuộc trò chuyện đi tiếp",
-  "hero": "🔄",
-  "goal": "Cuối ngày bạn có thể: duy trì cuộc trò chuyện bằng câu hỏi tiếp.",
-  "vocab": [
-    {
-      "id": "d157-v01",
-      "en": "really",
-      "vi": "thật à",
-      "emoji": "🔄"
-    },
-    {
-      "id": "d157-v02",
-      "en": "how come",
-      "vi": "sao lại vậy",
-      "emoji": "🔄"
-    },
-    {
-      "id": "d157-v03",
-      "en": "what happened next",
-      "vi": "rồi chuyện gì xảy ra",
-      "emoji": "🔄"
-    },
-    {
-      "id": "d157-v04",
-      "en": "tell me more",
-      "vi": "kể thêm đi",
-      "emoji": "🔄"
-    },
-    {
-      "id": "d157-v05",
-      "en": "that's interesting",
-      "vi": "thú vị đấy",
-      "emoji": "🔄"
-    },
-    {
-      "id": "d157-v06",
-      "en": "I see",
-      "vi": "tôi hiểu rồi",
-      "emoji": "🔄"
-    },
-    {
-      "id": "d157-v07",
-      "en": "and then",
-      "vi": "và rồi",
-      "emoji": "🔄"
-    },
-    {
-      "id": "d157-v08",
-      "en": "so what did you do",
-      "vi": "vậy bạn đã làm gì",
-      "emoji": "🔄"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d157-p01",
-      "en": "Really? Tell me more.",
-      "vi": "Thật à? Kể thêm đi.",
-      "reply_en": "Well, it was last summer."
-    },
-    {
-      "id": "d157-p02",
-      "en": "How come you moved here?",
-      "vi": "Sao bạn lại chuyển đến đây?",
-      "reply_en": "For my job."
-    },
-    {
-      "id": "d157-p03",
-      "en": "And what happened next?",
-      "vi": "Rồi chuyện gì xảy ra tiếp?",
-      "reply_en": "I got lost, of course."
-    },
-    {
-      "id": "d157-p04",
-      "en": "That's interesting. What did you do?",
-      "vi": "Thú vị đấy. Bạn đã làm gì?",
-      "reply_en": "I called a friend."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Câu hỏi nối tiếp",
-    "explain_vi": "Thay vì chỉ Yes/No, hỏi: How come...? What happened next? Tell me more. Cho thấy bạn quan tâm và giúp cuộc trò chuyện kéo dài.",
-    "examples": [
-      "Tell me more about it."
-    ]
+ "day": 157,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Nhờ và xin phép thật lịch sự",
+ "hero": "🙏",
+ "goal": "Dùng Would you mind...? và Do you mind if...?",
+ "vocab": [
+  {
+   "id": "e157-v01",
+   "en": "mind",
+   "vi": "thấy phiền",
+   "emoji": "😶",
+   "ipa": "maɪnd"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d157-v02",
-      "options": [
-        "how come",
-        "that's interesting",
-        "so what did you do"
-      ],
-      "answer": "how come"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d157-v07",
-      "options": [
-        "tell me more",
-        "what happened next",
-        "and then"
-      ],
-      "answer": "and then"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d157-v03",
-      "options": [
-        "what happened next",
-        "that's interesting",
-        "and then"
-      ],
-      "answer": "what happened next"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d157-v08",
-      "options": [
-        "how come",
-        "so what did you do",
-        "really"
-      ],
-      "answer": "so what did you do"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "really",
-          "thật à"
-        ],
-        [
-          "tell me more",
-          "kể thêm đi"
-        ],
-        [
-          "how come",
-          "sao lại vậy"
-        ],
-        [
-          "what happened next",
-          "rồi chuyện gì xảy ra"
-        ],
-        [
-          "I see",
-          "tôi hiểu rồi"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "thú vị đấy",
-      "options": [
-        "that's interesting",
-        "so what did you do",
-        "how come"
-      ],
-      "answer": "that's interesting"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "thật à",
-      "options": [
-        "I see",
-        "tell me more",
-        "really"
-      ],
-      "answer": "really"
-    },
-    {
-      "type": "arrange",
-      "vi": "Thật à? Kể thêm đi.",
-      "words": [
-        "more.",
-        "Really?",
-        "Tell",
-        "me"
-      ],
-      "answer": "Really? Tell me more."
-    },
-    {
-      "type": "arrange",
-      "vi": "Sao bạn lại chuyển đến đây?",
-      "words": [
-        "moved",
-        "How",
-        "you",
-        "come",
-        "here?"
-      ],
-      "answer": "How come you moved here?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Rồi chuyện gì xảy ra tiếp?",
-      "words": [
-        "next?",
-        "what",
-        "happened",
-        "And"
-      ],
-      "answer": "And what happened next?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Thú vị đấy. Bạn đã làm gì?",
-      "words": [
-        "did",
-        "That's",
-        "What",
-        "you",
-        "do?",
-        "interesting."
-      ],
-      "answer": "That's interesting. What did you do?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Really? Tell me ____.",
-      "options": [
-        "more",
-        "really"
-      ],
-      "answer": "more"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How come you moved ____?",
-      "options": [
-        "here",
-        "really"
-      ],
-      "answer": "here"
-    }
-  ],
-  "review_from": [
-    154,
-    155
-  ],
-  "speaking": {
-    "scenario_vi": "Duy trì cuộc trò chuyện bằng câu hỏi tiếp",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 157/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Duy trì cuộc trò chuyện bằng câu hỏi tiếp\nTÌNH HUỐNG: Duy trì cuộc trò chuyện bằng câu hỏi tiếp. Bạn đóng vai người mới quen; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Really? Tell me more.; How come you moved here?; And what happened next?; That's interesting. What did you do?; really; how come; what happened next; tell me more\nCỤM CŨ CẦN GÀI LẠI: First of all, make sure you have everything ready.; Once you've finished, check it again.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e157-v02",
+   "en": "favor",
+   "vi": "việc nhờ vả",
+   "emoji": "🤲",
+   "ipa": "ˈfeɪvər"
+  },
+  {
+   "id": "e157-v03",
+   "en": "give me a hand",
+   "vi": "giúp một tay",
+   "emoji": "✋",
+   "ipa": "ɡɪv miː ə hænd"
+  },
+  {
+   "id": "e157-v04",
+   "en": "make room",
+   "vi": "nhường chỗ",
+   "emoji": "🪑",
+   "ipa": "meɪk ruːm"
+  },
+  {
+   "id": "e157-v05",
+   "en": "move over",
+   "vi": "ngồi xích qua",
+   "emoji": "↔️",
+   "ipa": "muːv ˈoʊvər"
+  },
+  {
+   "id": "e157-v06",
+   "en": "volume",
+   "vi": "âm lượng",
+   "emoji": "🔊",
+   "ipa": "ˈvɑːljuːm"
+  },
+  {
+   "id": "e157-v07",
+   "en": "turn down",
+   "vi": "vặn nhỏ",
+   "emoji": "🔉",
+   "ipa": "tɜːrn daʊn"
+  },
+  {
+   "id": "e157-v08",
+   "en": "switch seats",
+   "vi": "đổi chỗ ngồi",
+   "emoji": "💺",
+   "ipa": "swɪtʃ siːts"
+  },
+  {
+   "id": "e157-v09",
+   "en": "go ahead",
+   "vi": "cứ làm đi",
+   "emoji": "👉",
+   "ipa": "ɡoʊ əˈhɛd"
+  },
+  {
+   "id": "e157-v10",
+   "en": "not at all",
+   "vi": "không phiền chút nào",
+   "emoji": "🙂",
+   "ipa": "nɑːt æt ɔːl"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e157-p01",
+   "en": "Would you mind turning the TV down?",
+   "vi": "Bạn vặn nhỏ ti vi giúp được không?",
+   "reply_en": "Not at all."
+  },
+  {
+   "id": "e157-p02",
+   "en": "Do you mind if I open the window?",
+   "vi": "Tôi mở cửa sổ bạn có phiền không?",
+   "reply_en": "No, go ahead."
+  },
+  {
+   "id": "e157-p03",
+   "en": "Could you do me a favor?",
+   "vi": "Bạn giúp tôi một việc được không?",
+   "reply_en": "Sure. What is it?"
+  },
+  {
+   "id": "e157-p04",
+   "en": "Could I borrow your charger for a minute?",
+   "vi": "Cho tôi mượn cục sạc một lát nhé?",
+   "reply_en": "Here you are."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Would you mind và Do you mind if",
+  "explain_vi": "Would you mind + V-ing: nhờ người kia làm. Do you mind if I + động từ: xin phép cho mình. Đồng ý thì trả lời No, not at all.",
+  "examples": [
+   "Would you mind waiting?",
+   "Do you mind if I sit here?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e157-v10",
+   "say": "not at all",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giúp một tay",
+    "ngồi xích qua",
+    "không phiền chút nào"
+   ],
+   "answer": "không phiền chút nào",
+   "show": "not at all: không phiền chút nào"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e157-v07",
+   "say": "turn down",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giúp một tay",
+    "vặn nhỏ",
+    "không phiền chút nào"
+   ],
+   "answer": "vặn nhỏ",
+   "show": "turn down: vặn nhỏ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e157-v04",
+   "say": "make room",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "move over",
+    "volume",
+    "make room"
+   ],
+   "answer": "make room",
+   "show": "make room: nhường chỗ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e157-v01",
+   "say": "mind",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "turn down",
+    "mind",
+    "go ahead"
+   ],
+   "answer": "mind",
+   "show": "mind: thấy phiền"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "favor",
+     "việc nhờ vả"
+    ],
+    [
+     "give me a hand",
+     "giúp một tay"
+    ],
+    [
+     "not at all",
+     "không phiền chút nào"
+    ],
+    [
+     "go ahead",
+     "cứ làm đi"
+    ],
+    [
+     "turn down",
+     "vặn nhỏ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đổi chỗ ngồi",
+   "options": [
+    "favor",
+    "switch seats",
+    "not at all"
+   ],
+   "answer": "switch seats"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ngồi xích qua",
+   "options": [
+    "switch seats",
+    "mind",
+    "move over"
+   ],
+   "answer": "move over"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would you mind ___ seats with me?",
+   "options": [
+    "switching",
+    "switch",
+    "to switch"
+   ],
+   "answer": "switching",
+   "show": "Would you mind switching seats with me?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "\"Do you mind if I sit here?\" \"No, ___ ahead.\"",
+   "options": [
+    "go",
+    "take",
+    "do"
+   ],
+   "answer": "go",
+   "show": "\"Do you mind if I sit here?\" \"No, go ahead.\""
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can you ___ me your umbrella?",
+   "options": [
+    "borrow",
+    "lend",
+    "lent"
+   ],
+   "answer": "lend",
+   "show": "Can you lend me your umbrella?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Do you mind if I ___ your pen?",
+   "options": [
+    "to borrow",
+    "borrowing",
+    "borrow"
+   ],
+   "answer": "borrow",
+   "show": "Do you mind if I borrow your pen?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi mở cửa sổ bạn có phiền không?",
+   "words": [
+    "if",
+    "you",
+    "do",
+    "mind",
+    "open",
+    "window",
+    "the",
+    "I"
+   ],
+   "answer": "do you mind if I open the window",
+   "show": "Do you mind if I open the window?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Cho tôi mượn cục sạc một lát nhé?",
+   "words": [
+    "a",
+    "borrow",
+    "charger",
+    "minute",
+    "for",
+    "your",
+    "I",
+    "Could"
+   ],
+   "answer": "Could I borrow your charger for a minute",
+   "show": "Could I borrow your charger for a minute?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e157-p03",
+   "say": "Could you do me a favor?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Could you do me a favor?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e157-d01",
+     "who": "A",
+     "en": "Excuse me, would you mind switching seats with me?",
+     "vi": "Xin lỗi, anh đổi chỗ cho tôi được không?"
+    },
+    {
+     "id": "e157-d02",
+     "who": "B",
+     "en": "Not at all. Which is your seat?",
+     "vi": "Được chứ. Chỗ chị ở đâu?"
+    },
+    {
+     "id": "e157-d03",
+     "who": "A",
+     "en": "14C. I'd like to sit next to my daughter.",
+     "vi": "14C. Tôi muốn ngồi cạnh con gái."
+    },
+    {
+     "id": "e157-d04",
+     "who": "B",
+     "en": "No problem. Do you mind if I get my bag first?",
+     "vi": "Không sao. Để tôi lấy túi trước nhé?"
+    },
+    {
+     "id": "e157-d05",
+     "who": "A",
+     "en": "Of course not. Thank you so much.",
+     "vi": "Tất nhiên rồi. Cảm ơn anh nhiều."
+    },
+    {
+     "id": "e157-d06",
+     "who": "B",
+     "en": "You're welcome. Enjoy the flight.",
+     "vi": "Không có gì. Chúc bay vui."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the first speaker ask?",
+     "options": [
+      "To open a window",
+      "To borrow a pen",
+      "To switch seats"
+     ],
+     "answer": "To switch seats"
+    },
+    {
+     "q": "Why does she ask that?",
+     "options": [
+      "To sit next to her daughter",
+      "Her seat is broken",
+      "To see the view"
+     ],
+     "answer": "To sit next to her daughter"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r157",
+   "text": "My neighbor is very polite. He says, \"Would you mind if I parked here for a minute?\" and leaves his car for three days. He asks, \"Could I borrow your ladder?\" and returns it at Tet. Yesterday I practiced in front of the mirror: \"Would you mind bringing it back?\" This morning I finally knocked on his door. Before I could say anything, he gave me a big smile and a bag of oranges from his mother's garden. \"You are the best neighbor on the street,\" he said. \"Would you mind lending me your drill, too?\" My wife was watching from the window. I wanted to say no. \"Not at all,\" I answered. I really have to practice more.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How long does the neighbor leave his car?",
+     "options": [
+      "One minute",
+      "All year",
+      "Three days"
+     ],
+     "answer": "Three days"
+    },
+    {
+     "q": "What did the writer practice saying?",
+     "options": [
+      "A request to bring things back",
+      "A request to park",
+      "A request for a ladder"
+     ],
+     "answer": "A request to bring things back"
+    },
+    {
+     "q": "What does the neighbor want to borrow next?",
+     "options": [
+      "A mirror",
+      "A bag of oranges",
+      "A drill"
+     ],
+     "answer": "A drill"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn vặn nhỏ nhạc được không?",
+    "answers": [
+     "Would you mind turning the music down?",
+     "Would you mind turning down the music?",
+     "Can you turn the music down?",
+     "Can you turn down the music?",
+     "Could you turn the music down?",
+     "Could you turn down the music?"
+    ]
+   },
+   {
+    "vi": "Tôi ngồi đây bạn có phiền không?",
+    "answers": [
+     "Do you mind if I sit here?",
+     "Would you mind if I sat here?",
+     "Is it okay if I sit here?"
+    ]
+   },
+   {
+    "audio_id": "e157-d05",
+    "answers": [
+     "Of course not. Thank you so much."
+    ]
+   },
+   {
+    "audio_id": "e157-d02",
+    "answers": [
+     "Not at all. Which is your seat?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Nhắn nhờ hàng xóm giúp một việc khó mở lời.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nhờ người lạ những việc khó mở lời",
+  "role": "hành khách ngồi ghế bên cạnh"
+ },
+ "pron": {
+  "title": "want to, have to nói nhanh",
+  "explain": "Nói nhanh, want to thường thành wanna, have to thành hafta, has to thành hasta. Cần nghe ra, không bắt buộc phải nói như vậy.",
+  "words": [
+   {
+    "id": "w27-01",
+    "en": "want to",
+    "ipa": "wɑːnt tuː"
+   },
+   {
+    "id": "w27-02",
+    "en": "have to",
+    "ipa": "hæv tuː"
+   },
+   {
+    "id": "w27-03",
+    "en": "has to",
+    "ipa": "hæz tuː"
+   },
+   {
+    "id": "w27-04",
+    "en": "I want to go",
+    "ipa": "aɪ wɑːnt tuː ɡoʊ"
+   }
+  ]
+ }
 }

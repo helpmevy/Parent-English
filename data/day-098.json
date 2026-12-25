@@ -1,257 +1,465 @@
 {
-  "day": 98,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Nhận phòng, sự cố",
-  "hero": "🔑",
-  "goal": "Cuối ngày bạn có thể: nhận phòng và báo sự cố trong phòng.",
-  "vocab": [
-    {
-      "id": "d098-v01",
-      "en": "reservation",
-      "vi": "đặt phòng",
-      "emoji": "📋"
-    },
-    {
-      "id": "d098-v02",
-      "en": "key card",
-      "vi": "thẻ phòng",
-      "emoji": "🔑"
-    },
-    {
-      "id": "d098-v03",
-      "en": "elevator",
-      "vi": "thang máy",
-      "emoji": "🛗"
-    },
-    {
-      "id": "d098-v04",
-      "en": "towel",
-      "vi": "khăn tắm",
-      "emoji": "🧺"
-    },
-    {
-      "id": "d098-v05",
-      "en": "air conditioner",
-      "vi": "máy lạnh",
-      "emoji": "❄️"
-    },
-    {
-      "id": "d098-v06",
-      "en": "hot water",
-      "vi": "nước nóng",
-      "emoji": "🚿"
-    },
-    {
-      "id": "d098-v07",
-      "en": "wifi password",
-      "vi": "mật khẩu wifi",
-      "emoji": "📶"
-    },
-    {
-      "id": "d098-v08",
-      "en": "noisy",
-      "vi": "ồn ào",
-      "emoji": "🔊"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d098-p01",
-      "en": "I have a reservation under Linh.",
-      "vi": "Tôi có đặt phòng tên Linh.",
-      "reply_en": "Let me check."
-    },
-    {
-      "id": "d098-p02",
-      "en": "The air conditioner doesn't work.",
-      "vi": "Máy lạnh không hoạt động.",
-      "reply_en": "I'll send someone."
-    },
-    {
-      "id": "d098-p03",
-      "en": "Could I have an extra towel?",
-      "vi": "Cho tôi thêm một cái khăn được không?",
-      "reply_en": "Of course."
-    },
-    {
-      "id": "d098-p04",
-      "en": "What's the wifi password?",
-      "vi": "Mật khẩu wifi là gì?",
-      "reply_en": "It's on the card."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Báo sự cố",
-    "explain_vi": "There's no hot water. The TV doesn't work. It's too noisy. Kết thúc bằng Could you help me? hoặc Could you fix it?",
-    "examples": [
-      "There's no hot water."
-    ]
+ "day": 98,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Nhận phòng khách sạn",
+ "hero": "🏨",
+ "goal": "Nhận phòng, hỏi giờ ăn sáng và dịch vụ.",
+ "vocab": [
+  {
+   "id": "e098-v01",
+   "en": "reservation",
+   "vi": "đặt phòng",
+   "emoji": "📒",
+   "ipa": "ˌrɛzərˈveɪʃən"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d098-v06",
-      "options": [
-        "air conditioner",
-        "hot water",
-        "towel"
-      ],
-      "answer": "hot water"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d098-v08",
-      "options": [
-        "noisy",
-        "wifi password",
-        "hot water"
-      ],
-      "answer": "noisy"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d098-v01",
-      "options": [
-        "wifi password",
-        "reservation",
-        "towel"
-      ],
-      "answer": "reservation"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d098-v02",
-      "options": [
-        "key card",
-        "air conditioner",
-        "elevator"
-      ],
-      "answer": "key card"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "elevator",
-          "thang máy"
-        ],
-        [
-          "reservation",
-          "đặt phòng"
-        ],
-        [
-          "noisy",
-          "ồn ào"
-        ],
-        [
-          "key card",
-          "thẻ phòng"
-        ],
-        [
-          "wifi password",
-          "mật khẩu wifi"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "ồn ào",
-      "options": [
-        "air conditioner",
-        "noisy",
-        "wifi password"
-      ],
-      "answer": "noisy"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "khăn tắm",
-      "options": [
-        "towel",
-        "wifi password",
-        "reservation"
-      ],
-      "answer": "towel"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi có đặt phòng tên Linh.",
-      "words": [
-        "Linh.",
-        "under",
-        "have",
-        "a",
-        "I",
-        "reservation"
-      ],
-      "answer": "I have a reservation under Linh."
-    },
-    {
-      "type": "arrange",
-      "vi": "Máy lạnh không hoạt động.",
-      "words": [
-        "doesn't",
-        "work.",
-        "The",
-        "conditioner",
-        "air"
-      ],
-      "answer": "The air conditioner doesn't work."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cho tôi thêm một cái khăn được không?",
-      "words": [
-        "I",
-        "Could",
-        "towel?",
-        "extra",
-        "have",
-        "an"
-      ],
-      "answer": "Could I have an extra towel?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Mật khẩu wifi là gì?",
-      "words": [
-        "What's",
-        "password?",
-        "the",
-        "wifi"
-      ],
-      "answer": "What's the wifi password?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I ____ a reservation under Linh.",
-      "options": [
-        "have",
-        "towel",
-        "reservation"
-      ],
-      "answer": "have"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "The air conditioner doesn't ____.",
-      "options": [
-        "elevator",
-        "work",
-        "reservation"
-      ],
-      "answer": "work"
-    }
-  ],
-  "review_from": [
-    95,
-    97
-  ],
-  "speaking": {
-    "scenario_vi": "Nhận phòng và báo sự cố trong phòng",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 98/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Nhận phòng và báo sự cố trong phòng\nTÌNH HUỐNG: Nhận phòng và báo sự cố trong phòng. Bạn đóng vai lễ tân khách sạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I have a reservation under Linh.; The air conditioner doesn't work.; Could I have an extra towel?; What's the wifi password?; reservation; key card; elevator; towel\nCỤM CŨ CẦN GÀI LẠI: I'd like to book a room for two nights.; Do you have any rooms available?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e098-v02",
+   "en": "single room",
+   "vi": "phòng đơn",
+   "emoji": "🛏️",
+   "ipa": "ˈsɪŋɡəl ruːm"
+  },
+  {
+   "id": "e098-v03",
+   "en": "double room",
+   "vi": "phòng đôi",
+   "emoji": "👫",
+   "ipa": "ˈdʌbəl ruːm"
+  },
+  {
+   "id": "e098-v04",
+   "en": "key card",
+   "vi": "thẻ phòng",
+   "emoji": "💳",
+   "ipa": "kiː kɑːrd"
+  },
+  {
+   "id": "e098-v05",
+   "en": "floor",
+   "vi": "tầng",
+   "emoji": "🏢",
+   "ipa": "flɔːr"
+  },
+  {
+   "id": "e098-v06",
+   "en": "elevator",
+   "vi": "thang máy",
+   "emoji": "🛗",
+   "ipa": "ˈɛlɪˌveɪtər"
+  },
+  {
+   "id": "e098-v07",
+   "en": "breakfast included",
+   "vi": "gồm bữa sáng",
+   "emoji": "🥐",
+   "ipa": "ˈbrɛkfəst ɪŋˈkluːdɪd"
+  },
+  {
+   "id": "e098-v08",
+   "en": "check out",
+   "vi": "trả phòng",
+   "emoji": "🚪",
+   "ipa": "tʃɛk aʊt"
+  },
+  {
+   "id": "e098-v09",
+   "en": "Wi-Fi password",
+   "vi": "mật khẩu Wi-Fi",
+   "emoji": "📶",
+   "ipa": "waɪ faɪ ˈpæswɜːrd"
+  },
+  {
+   "id": "e098-v10",
+   "en": "view",
+   "vi": "cảnh nhìn ra",
+   "emoji": "🌄",
+   "ipa": "vjuː"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e098-p01",
+   "en": "I have a reservation under Nguyen.",
+   "vi": "Tôi đã đặt phòng tên Nguyễn.",
+   "reply_en": "Let me check. Yes, two nights."
+  },
+  {
+   "id": "e098-p02",
+   "en": "Is breakfast included?",
+   "vi": "Giá có gồm bữa sáng không?",
+   "reply_en": "Yes, from six to ten."
+  },
+  {
+   "id": "e098-p03",
+   "en": "What's the Wi-Fi password?",
+   "vi": "Mật khẩu Wi-Fi là gì?",
+   "reply_en": "It's on your key card holder."
+  },
+  {
+   "id": "e098-p04",
+   "en": "What time do we check out?",
+   "vi": "Mấy giờ phải trả phòng?",
+   "reply_en": "Before twelve, please."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Số tầng và giờ",
+  "explain_vi": "Phòng ở tầng nào: on the third floor. Người Mỹ gọi tầng trệt là first floor, người Anh gọi là ground floor. Từ... đến...: from six to ten. Trước giờ nào: before noon.",
+  "examples": [
+   "Your room is on the fifth floor.",
+   "Breakfast is from six to ten."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e098-v03",
+   "say": "double room",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phòng đơn",
+    "phòng đôi",
+    "thang máy"
+   ],
+   "answer": "phòng đôi",
+   "show": "double room: phòng đôi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e098-v05",
+   "say": "floor",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phòng đơn",
+    "tầng",
+    "gồm bữa sáng"
+   ],
+   "answer": "tầng",
+   "show": "floor: tầng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e098-v09",
+   "say": "Wi-Fi password",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "Wi-Fi password",
+    "key card",
+    "breakfast included"
+   ],
+   "answer": "Wi-Fi password",
+   "show": "Wi-Fi password: mật khẩu Wi-Fi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e098-v08",
+   "say": "check out",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "reservation",
+    "double room",
+    "check out"
+   ],
+   "answer": "check out",
+   "show": "check out: trả phòng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "Wi-Fi password",
+     "mật khẩu Wi-Fi"
+    ],
+    [
+     "reservation",
+     "đặt phòng"
+    ],
+    [
+     "key card",
+     "thẻ phòng"
+    ],
+    [
+     "view",
+     "cảnh nhìn ra"
+    ],
+    [
+     "check out",
+     "trả phòng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "gồm bữa sáng",
+   "options": [
+    "view",
+    "breakfast included",
+    "floor"
+   ],
+   "answer": "breakfast included"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thang máy",
+   "options": [
+    "elevator",
+    "Wi-Fi password",
+    "view"
+   ],
+   "answer": "elevator"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd like to check ___, please.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "in",
+   "show": "I'd like to check in, please."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Breakfast is served from six ___ ten.",
+   "options": [
+    "at",
+    "to",
+    "between"
+   ],
+   "answer": "to",
+   "show": "Breakfast is served from six to ten."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I have a reservation ___ the name of Tran.",
+   "options": [
+    "on",
+    "below",
+    "under"
+   ],
+   "answer": "under",
+   "show": "I have a reservation under the name of Tran."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Your room is ___ the second floor.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": "on",
+   "show": "Your room is on the second floor."
+  },
+  {
+   "type": "arrange",
+   "vi": "Giá có gồm bữa sáng không?",
+   "words": [
+    "breakfast",
+    "included",
+    "is"
+   ],
+   "answer": "is breakfast included",
+   "show": "Is breakfast included?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Mấy giờ phải trả phòng?",
+   "words": [
+    "check",
+    "time",
+    "out",
+    "what",
+    "do",
+    "we"
+   ],
+   "answer": "what time do we check out",
+   "show": "What time do we check out?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e098-p03",
+   "say": "What's the Wi-Fi password?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "What's the Wi-Fi password?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e098-d01",
+     "who": "A",
+     "en": "Good evening. Welcome to Lotus Hotel.",
+     "vi": "Chào buổi tối. Chào mừng đến khách sạn Lotus."
+    },
+    {
+     "id": "e098-d02",
+     "who": "B",
+     "en": "Good evening. I have a reservation. My name is Le Minh.",
+     "vi": "Chào anh. Tôi đặt phòng rồi, tên Lê Minh."
+    },
+    {
+     "id": "e098-d03",
+     "who": "A",
+     "en": "A double room for three nights?",
+     "vi": "Phòng đôi, ba đêm ạ?"
+    },
+    {
+     "id": "e098-d04",
+     "who": "B",
+     "en": "That's right. Is there a view?",
+     "vi": "Đúng rồi. Phòng có cảnh đẹp không?"
+    },
+    {
+     "id": "e098-d05",
+     "who": "A",
+     "en": "Yes, you can see the river. Room 507, on the fifth floor.",
+     "vi": "Có, nhìn ra sông. Phòng 507, tầng năm."
+    },
+    {
+     "id": "e098-d06",
+     "who": "B",
+     "en": "And where do we have breakfast?",
+     "vi": "Ăn sáng ở đâu ạ?"
+    },
+    {
+     "id": "e098-d07",
+     "who": "A",
+     "en": "On the first floor, next to the elevator.",
+     "vi": "Tầng một, ngay tầng trệt, cạnh thang máy."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How many nights will he stay?",
+     "options": [
+      "Three",
+      "Five",
+      "Two"
+     ],
+     "answer": "Three"
+    },
+    {
+     "q": "Where is breakfast?",
+     "options": [
+      "By the river",
+      "On the first floor",
+      "On the fifth floor"
+     ],
+     "answer": "On the first floor"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r098",
+   "text": "Welcome to Sea Breeze Hotel! Check-in is from 2 p.m. and check-out is before 11 a.m. Breakfast is included and served on the top floor. The swimming pool closes at 9 p.m. Please do not use towels from your room at the beach. Beach towels are free at the front desk. Do you need a taxi? Please ask the front desk one hour before you leave. We can also keep your bags after check-out. Quiet hours are from 10 p.m. to 6 a.m. The Wi-Fi password is on your key card holder. If you lose your key card, a new one costs five dollars. Have a wonderful stay!",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Where is breakfast served?",
+     "options": [
+      "At the front desk",
+      "On the top floor",
+      "At the beach"
+     ],
+     "answer": "On the top floor"
+    },
+    {
+     "q": "What should guests not take to the beach?",
+     "options": [
+      "Key cards",
+      "Room towels",
+      "Children"
+     ],
+     "answer": "Room towels"
+    },
+    {
+     "q": "How much is a new key card?",
+     "options": [
+      "It is free",
+      "Ten dollars",
+      "Five dollars"
+     ],
+     "answer": "Five dollars"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Giá có bao gồm bữa sáng không?",
+    "answers": [
+     "Is breakfast included?"
+    ]
+   },
+   {
+    "vi": "Mật khẩu Wi-Fi là gì?",
+    "answers": [
+     "What is the Wi-Fi password?"
+    ]
+   },
+   {
+    "audio_id": "e098-d04",
+    "answers": [
+     "That's right. Is there a view?"
+    ]
+   },
+   {
+    "audio_id": "e098-d01",
+    "answers": [
+     "Good evening. Welcome to Lotus Hotel."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết cho khách sạn: bạn đến lúc mấy giờ, cần phòng thế nào, hỏi thêm một dịch vụ.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Đến khách sạn nhận phòng và hỏi dịch vụ",
+  "role": "lễ tân khách sạn"
+ },
+ "pron": {
+  "title": "Âm /l/ cuối",
+  "explain": "call, well, hotel: đầu lưỡi chạm lợi trên và giữ. Đừng bỏ âm l hoặc đọc thành n.",
+  "words": [
+   {
+    "id": "w17-01",
+    "en": "call",
+    "ipa": "kɔːl"
+   },
+   {
+    "id": "w17-02",
+    "en": "well",
+    "ipa": "wɛl"
+   },
+   {
+    "id": "w17-03",
+    "en": "hotel",
+    "ipa": "hoʊˈtɛl"
+   },
+   {
+    "id": "w17-04",
+    "en": "bill",
+    "ipa": "bɪl"
+   },
+   {
+    "id": "w17-05",
+    "en": "small",
+    "ipa": "smɔːl"
+   },
+   {
+    "id": "w17-06",
+    "en": "people",
+    "ipa": "ˈpiːpəl"
+   }
+  ]
+ }
 }

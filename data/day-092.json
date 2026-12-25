@@ -1,255 +1,461 @@
 {
-  "day": 92,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Chỉ đường",
-  "hero": "↪️",
-  "goal": "Cuối ngày bạn có thể: chỉ đường cho người khác.",
-  "vocab": [
-    {
-      "id": "d092-v01",
-      "en": "go straight",
-      "vi": "đi thẳng",
-      "emoji": "⬆️"
-    },
-    {
-      "id": "d092-v02",
-      "en": "turn left",
-      "vi": "rẽ trái",
-      "emoji": "⬅️"
-    },
-    {
-      "id": "d092-v03",
-      "en": "turn right",
-      "vi": "rẽ phải",
-      "emoji": "➡️"
-    },
-    {
-      "id": "d092-v04",
-      "en": "traffic light",
-      "vi": "đèn giao thông",
-      "emoji": "🚦"
-    },
-    {
-      "id": "d092-v05",
-      "en": "crossroad",
-      "vi": "ngã tư",
-      "emoji": "➕"
-    },
-    {
-      "id": "d092-v06",
-      "en": "opposite",
-      "vi": "đối diện",
-      "emoji": "↔️"
-    },
-    {
-      "id": "d092-v07",
-      "en": "behind",
-      "vi": "phía sau",
-      "emoji": "⏪"
-    },
-    {
-      "id": "d092-v08",
-      "en": "on your left",
-      "vi": "bên trái bạn",
-      "emoji": "👈"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d092-p01",
-      "en": "Go straight for two blocks.",
-      "vi": "Đi thẳng hai dãy nhà.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d092-p02",
-      "en": "Turn left at the traffic light.",
-      "vi": "Rẽ trái ở chỗ đèn giao thông.",
-      "reply_en": "Thank you."
-    },
-    {
-      "id": "d092-p03",
-      "en": "It's on your right.",
-      "vi": "Nó ở bên phải bạn.",
-      "reply_en": "I see it."
-    },
-    {
-      "id": "d092-p04",
-      "en": "It's opposite the market.",
-      "vi": "Nó đối diện cái chợ.",
-      "reply_en": "Great."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Câu mệnh lệnh khi chỉ đường",
-    "explain_vi": "Dùng động từ nguyên mẫu: Go straight. Turn left. Cross the street. Kết hợp: then, at the corner, after the bridge.",
-    "examples": [
-      "Turn left, then go straight."
-    ]
+ "day": 92,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "will: hứa, đề nghị, dự đoán",
+ "hero": "🔮",
+ "goal": "Hứa hẹn, đề nghị giúp và quyết định tại chỗ.",
+ "vocab": [
+  {
+   "id": "e092-v01",
+   "en": "will",
+   "vi": "sẽ",
+   "emoji": "🔜",
+   "ipa": "wɪl"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d092-v03",
-      "options": [
-        "go straight",
-        "turn right",
-        "on your left"
-      ],
-      "answer": "turn right"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d092-v06",
-      "options": [
-        "opposite",
-        "traffic light",
-        "behind"
-      ],
-      "answer": "opposite"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d092-v08",
-      "options": [
-        "crossroad",
-        "on your left",
-        "opposite"
-      ],
-      "answer": "on your left"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d092-v07",
-      "options": [
-        "turn left",
-        "behind",
-        "crossroad"
-      ],
-      "answer": "behind"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "opposite",
-          "đối diện"
-        ],
-        [
-          "crossroad",
-          "ngã tư"
-        ],
-        [
-          "on your left",
-          "bên trái bạn"
-        ],
-        [
-          "behind",
-          "phía sau"
-        ],
-        [
-          "traffic light",
-          "đèn giao thông"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "rẽ phải",
-      "options": [
-        "go straight",
-        "traffic light",
-        "turn right"
-      ],
-      "answer": "turn right"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đi thẳng",
-      "options": [
-        "on your left",
-        "go straight",
-        "crossroad"
-      ],
-      "answer": "go straight"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đi thẳng hai dãy nhà.",
-      "words": [
-        "Go",
-        "blocks.",
-        "straight",
-        "two",
-        "for"
-      ],
-      "answer": "Go straight for two blocks."
-    },
-    {
-      "type": "arrange",
-      "vi": "Rẽ trái ở chỗ đèn giao thông.",
-      "words": [
-        "left",
-        "light.",
-        "Turn",
-        "traffic",
-        "the",
-        "at"
-      ],
-      "answer": "Turn left at the traffic light."
-    },
-    {
-      "type": "arrange",
-      "vi": "Nó ở bên phải bạn.",
-      "words": [
-        "on",
-        "right.",
-        "your",
-        "It's"
-      ],
-      "answer": "It's on your right."
-    },
-    {
-      "type": "arrange",
-      "vi": "Nó đối diện cái chợ.",
-      "words": [
-        "opposite",
-        "the",
-        "market.",
-        "It's"
-      ],
-      "answer": "It's opposite the market."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Go straight for two ____.",
-      "options": [
-        "behind",
-        "blocks",
-        "crossroad"
-      ],
-      "answer": "blocks"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Turn ____ at the traffic light.",
-      "options": [
-        "behind",
-        "left",
-        "opposite"
-      ],
-      "answer": "left"
-    }
-  ],
-  "review_from": [
-    89,
-    91
-  ],
-  "speaking": {
-    "scenario_vi": "Chỉ đường cho người khác",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 92/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Chỉ đường cho người khác\nTÌNH HUỐNG: Chỉ đường cho người khác. Bạn đóng vai người hỏi đường; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Go straight for two blocks.; Turn left at the traffic light.; It's on your right.; It's opposite the market.; go straight; turn left; turn right; traffic light\nCỤM CŨ CẦN GÀI LẠI: Excuse me, where is the bank?; Is it far from here?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e092-v02",
+   "en": "won't",
+   "vi": "sẽ không",
+   "emoji": "🚫",
+   "ipa": "woʊnt"
+  },
+  {
+   "id": "e092-v03",
+   "en": "promise",
+   "vi": "hứa",
+   "emoji": "🤞",
+   "ipa": "ˈprɑːmɪs"
+  },
+  {
+   "id": "e092-v04",
+   "en": "offer",
+   "vi": "đề nghị giúp",
+   "emoji": "🤲",
+   "ipa": "ˈɔːfər"
+  },
+  {
+   "id": "e092-v05",
+   "en": "probably",
+   "vi": "có lẽ",
+   "emoji": "🤔",
+   "ipa": "ˈprɑːbəbli"
+  },
+  {
+   "id": "e092-v06",
+   "en": "maybe",
+   "vi": "có thể",
+   "emoji": "❓",
+   "ipa": "ˈmeɪbiː"
+  },
+  {
+   "id": "e092-v07",
+   "en": "future",
+   "vi": "tương lai",
+   "emoji": "🔮",
+   "ipa": "ˈfjuːtʃər"
+  },
+  {
+   "id": "e092-v08",
+   "en": "carry",
+   "vi": "mang, xách",
+   "emoji": "🎒",
+   "ipa": "ˈkæri"
+  },
+  {
+   "id": "e092-v09",
+   "en": "pick up",
+   "vi": "đón",
+   "emoji": "🚗",
+   "ipa": "pɪk ʌp"
+  },
+  {
+   "id": "e092-v10",
+   "en": "remind",
+   "vi": "nhắc",
+   "emoji": "⏰",
+   "ipa": "rɪˈmaɪnd"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e092-p01",
+   "en": "I'll carry that for you.",
+   "vi": "Để tôi xách giúp bạn.",
+   "reply_en": "Thank you, that's kind."
+  },
+  {
+   "id": "e092-p02",
+   "en": "Don't worry, I won't forget.",
+   "vi": "Đừng lo, tôi sẽ không quên.",
+   "reply_en": "Do you promise?"
+  },
+  {
+   "id": "e092-p03",
+   "en": "I think it will be a nice day.",
+   "vi": "Tôi nghĩ hôm đó sẽ đẹp trời.",
+   "reply_en": "I hope so."
+  },
+  {
+   "id": "e092-p04",
+   "en": "Will you remind me tomorrow?",
+   "vi": "Mai bạn nhắc tôi nhé?",
+   "reply_en": "Sure, I will."
+  }
+ ],
+ "grammar_tip": {
+  "title": "will + nguyên mẫu",
+  "explain_vi": "Dùng khi quyết định ngay lúc nói, đề nghị, hứa, hoặc đoán. Rút gọn: I'll, you'll. Phủ định: won't. Kế hoạch đã tính trước thì dùng going to.",
+  "examples": [
+   "The phone is ringing. I'll get it.",
+   "I won't be late."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e092-v10",
+   "say": "remind",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhắc",
+    "sẽ",
+    "tương lai"
+   ],
+   "answer": "nhắc",
+   "show": "remind: nhắc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e092-v09",
+   "say": "pick up",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hứa",
+    "sẽ",
+    "đón"
+   ],
+   "answer": "đón",
+   "show": "pick up: đón"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e092-v08",
+   "say": "carry",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "offer",
+    "probably",
+    "carry"
+   ],
+   "answer": "carry",
+   "show": "carry: mang, xách"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e092-v03",
+   "say": "promise",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "remind",
+    "future",
+    "promise"
+   ],
+   "answer": "promise",
+   "show": "promise: hứa"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "maybe",
+     "có thể"
+    ],
+    [
+     "pick up",
+     "đón"
+    ],
+    [
+     "probably",
+     "có lẽ"
+    ],
+    [
+     "future",
+     "tương lai"
+    ],
+    [
+     "offer",
+     "đề nghị giúp"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sẽ không",
+   "options": [
+    "won't",
+    "remind",
+    "offer"
+   ],
+   "answer": "won't"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "có thể",
+   "options": [
+    "maybe",
+    "promise",
+    "carry"
+   ],
+   "answer": "maybe"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I think she ___ come tomorrow.",
+   "options": [
+    "will to",
+    "will",
+    "is"
+   ],
+   "answer": "will",
+   "show": "I think she will come tomorrow."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The bag looks heavy. I ___ help you.",
+   "options": [
+    "am going",
+    "will",
+    "going"
+   ],
+   "answer": "will",
+   "show": "The bag looks heavy. I will help you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ you pick me up at six?",
+   "options": [
+    "Are",
+    "Will",
+    "Have"
+   ],
+   "answer": "Will",
+   "show": "Will you pick me up at six?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I promise I ___ tell anyone.",
+   "options": [
+    "won't",
+    "not",
+    "don't will"
+   ],
+   "answer": "won't",
+   "show": "I promise I won't tell anyone."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đừng lo, tôi sẽ không quên.",
+   "words": [
+    "Don't",
+    "worry",
+    "forget",
+    "I",
+    "won't"
+   ],
+   "answer": "Don't worry I won't forget",
+   "show": "Don't worry, I won't forget."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mai bạn nhắc tôi nhé?",
+   "words": [
+    "me",
+    "will",
+    "remind",
+    "you",
+    "tomorrow"
+   ],
+   "answer": "will you remind me tomorrow",
+   "show": "Will you remind me tomorrow?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e092-p01",
+   "say": "I'll carry that for you.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'll carry that for you."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e092-d01",
+     "who": "A",
+     "en": "We need food, drinks and music for Saturday.",
+     "vi": "Thứ Bảy cần đồ ăn, đồ uống và nhạc."
+    },
+    {
+     "id": "e092-d02",
+     "who": "B",
+     "en": "I'll make the spring rolls.",
+     "vi": "Để mình làm nem."
+    },
+    {
+     "id": "e092-d03",
+     "who": "A",
+     "en": "Great. I'll buy the drinks.",
+     "vi": "Tuyệt. Mình sẽ mua đồ uống."
+    },
+    {
+     "id": "e092-d04",
+     "who": "B",
+     "en": "Who will pick up Grandma?",
+     "vi": "Ai đón bà?"
+    },
+    {
+     "id": "e092-d05",
+     "who": "A",
+     "en": "I will. I won't be late, I promise.",
+     "vi": "Mình. Mình hứa không trễ."
+    },
+    {
+     "id": "e092-d06",
+     "who": "B",
+     "en": "I'll remind you anyway!",
+     "vi": "Mình vẫn sẽ nhắc cho chắc!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Who will make the spring rolls?",
+     "options": [
+      "Grandma",
+      "The first speaker",
+      "The second speaker"
+     ],
+     "answer": "The second speaker"
+    },
+    {
+     "q": "What does the first speaker promise?",
+     "options": [
+      "Not to be late",
+      "To cook dinner",
+      "To bring music"
+     ],
+     "answer": "Not to be late"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r092",
+   "text": "\"I will always be your friend,\" my daughter wrote in a letter when she was seven. \"When you are old, I will cook for you. I will drive you to the doctor. I won't let you feel lonely.\" I don't think she remembers it now, but I will never throw that letter away. Last week I had a bad cold. My daughter is thirty now, and she lives in another city. She got on a bus that same night. \"I'll stay for two days,\" she said. \"I'll cook, and you'll rest.\" So maybe she remembers after all.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How old was the daughter when she wrote the letter?",
+     "options": [
+      "Seven",
+      "Ten",
+      "Seventeen"
+     ],
+     "answer": "Seven"
+    },
+    {
+     "q": "What will the writer never do?",
+     "options": [
+      "Drive again",
+      "Throw the letter away",
+      "Forget to cook"
+     ],
+     "answer": "Throw the letter away"
+    },
+    {
+     "q": "What did the daughter do last week?",
+     "options": [
+      "She came to take care of her parent",
+      "She moved to another city",
+      "She wrote another letter"
+     ],
+     "answer": "She came to take care of her parent"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi sẽ gọi cho bạn tối nay.",
+    "answers": [
+     "I will call you tonight.",
+     "I am going to call you tonight."
+    ]
+   },
+   {
+    "vi": "Đừng lo, tôi sẽ giúp bạn.",
+    "answers": [
+     "Don't worry, I will help you."
+    ]
+   },
+   {
+    "audio_id": "e092-d05",
+    "answers": [
+     "I will. I won't be late, I promise."
+    ]
+   },
+   {
+    "audio_id": "e092-d02",
+    "answers": [
+     "I'll make the spring rolls."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Cuối tuần có tiệc. Viết ba việc bạn hứa làm và một lời đề nghị giúp. Dùng \"I'll\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chuẩn bị cho buổi tiệc, mỗi người nhận một việc",
+  "role": "người cùng tổ chức tiệc"
+ },
+ "pron": {
+  "title": "Cụm phụ âm cuối -nd, -st, -ks",
+  "explain": "and, last, thanks: đọc đủ cả hai âm cuối. Người Việt hay đọc thiếu một âm, ví dụ last thành las.",
+  "words": [
+   {
+    "id": "w16-01",
+    "en": "and",
+    "ipa": "ænd"
+   },
+   {
+    "id": "w16-02",
+    "en": "last",
+    "ipa": "læst"
+   },
+   {
+    "id": "w16-03",
+    "en": "next",
+    "ipa": "nɛkst"
+   },
+   {
+    "id": "w16-04",
+    "en": "thanks",
+    "ipa": "θæŋks"
+   },
+   {
+    "id": "w16-05",
+    "en": "friend",
+    "ipa": "frɛnd"
+   },
+   {
+    "id": "w16-06",
+    "en": "books",
+    "ipa": "bʊks"
+   }
+  ]
+ }
 }

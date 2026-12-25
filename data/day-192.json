@@ -1,0 +1,589 @@
+{
+ "day": 192,
+ "month": 7,
+ "type": "review",
+ "level": "A2+",
+ "title": "Ôn tuần 2: Email và họp",
+ "hero": "🌬️",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: thời tiết và thiên tai.",
+ "vocab": [
+  {
+   "id": "e192-v01",
+   "en": "wind",
+   "vi": "cơn gió",
+   "emoji": "🌬️",
+   "ipa": "wɪnd"
+  },
+  {
+   "id": "e192-v02",
+   "en": "fog",
+   "vi": "sương mù",
+   "emoji": "🌫️",
+   "ipa": "fɑːɡ"
+  },
+  {
+   "id": "e192-v03",
+   "en": "thunder",
+   "vi": "tiếng sấm",
+   "emoji": "⛈️",
+   "ipa": "ˈθʌndər"
+  },
+  {
+   "id": "e192-v04",
+   "en": "lightning",
+   "vi": "tia chớp",
+   "emoji": "⚡",
+   "ipa": "ˈlaɪtnɪŋ"
+  },
+  {
+   "id": "e192-v05",
+   "en": "rainbow",
+   "vi": "cầu vồng",
+   "emoji": "🌈",
+   "ipa": "ˈreɪnboʊ"
+  },
+  {
+   "id": "e192-v06",
+   "en": "degree",
+   "vi": "độ (nhiệt độ)",
+   "emoji": "🌡️",
+   "ipa": "dɪˈɡriː"
+  },
+  {
+   "id": "e192-v07",
+   "en": "snowman",
+   "vi": "người tuyết",
+   "emoji": "⛄",
+   "ipa": "ˈsnoʊmən"
+  },
+  {
+   "id": "e192-v08",
+   "en": "tornado",
+   "vi": "lốc xoáy",
+   "emoji": "🌪️",
+   "ipa": "tɔːrˈneɪdoʊ"
+  },
+  {
+   "id": "e192-v09",
+   "en": "volcano",
+   "vi": "núi lửa",
+   "emoji": "🌋",
+   "ipa": "vɑːlˈkeɪnoʊ"
+  },
+  {
+   "id": "e192-v10",
+   "en": "earthquake",
+   "vi": "động đất",
+   "emoji": "🏚️",
+   "ipa": "ˈɜːrθkweɪk"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e188-p03",
+   "en": "What if we held it in June?",
+   "vi": "Hay là mình tổ chức vào tháng Sáu?",
+   "reply_en": "That might work."
+  },
+  {
+   "id": "e191-p02",
+   "en": "How was your trip here?",
+   "vi": "Đường đến đây thế nào?",
+   "reply_en": "Not too bad, thanks."
+  },
+  {
+   "id": "e191-p01",
+   "en": "It's a bit humid today, isn't it?",
+   "vi": "Hôm nay hơi oi nhỉ?",
+   "reply_en": "Yes, I hope it rains."
+  },
+  {
+   "id": "e190-p01",
+   "en": "Sorry, I didn't catch that.",
+   "vi": "Xin lỗi, tôi không nghe kịp.",
+   "reply_en": "I said the thirteenth."
+  },
+  {
+   "id": "e189-p01",
+   "en": "We're a little behind schedule.",
+   "vi": "Chúng tôi hơi chậm tiến độ.",
+   "reply_en": "What's holding you up?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Giọng văn email công việc • Ngôn ngữ cuộc họp • by và until • Ba cách hỏi lại • Câu hỏi đuôi",
+  "examples": [
+   "I would be grateful for your reply.",
+   "How about Friday?",
+   "Send it by Friday.",
+   "So you want it in blue?",
+   "Nice party, isn't it?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e192-v03",
+   "say": "thunder",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🌫️",
+    "⛈️",
+    "⛄",
+    "⚡"
+   ],
+   "answer": "⛈️",
+   "show": "thunder: tiếng sấm"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e192-v08",
+   "say": "tornado",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🌬️",
+    "🌪️",
+    "⛈️",
+    "🏚️"
+   ],
+   "answer": "🌪️",
+   "show": "tornado: lốc xoáy"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e192-v04",
+   "say": "lightning",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "⚡",
+    "🌬️",
+    "🌈",
+    "🌡️"
+   ],
+   "answer": "⚡",
+   "show": "lightning: tia chớp"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cơn gió",
+   "options": [
+    "degree",
+    "rainbow",
+    "wind"
+   ],
+   "answer": "wind"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "fog",
+     "sương mù"
+    ],
+    [
+     "tornado",
+     "lốc xoáy"
+    ],
+    [
+     "lightning",
+     "tia chớp"
+    ],
+    [
+     "rainbow",
+     "cầu vồng"
+    ],
+    [
+     "volcano",
+     "núi lửa"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e189-v01",
+   "say": "due date",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ngày đến hạn",
+    "làm cho rõ",
+    "chậm tiến độ"
+   ],
+   "answer": "ngày đến hạn",
+   "show": "due date: ngày đến hạn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e191-v10",
+   "say": "pour",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ngày đến hạn",
+    "thư bị gửi trả",
+    "mưa như trút"
+   ],
+   "answer": "mưa như trút",
+   "show": "pour: mưa như trút"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e190-v01",
+   "say": "catch a word",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "bounce back",
+    "catch a word",
+    "newcomer"
+   ],
+   "answer": "catch a word",
+   "show": "catch a word: nghe kịp một từ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "in favor",
+     "tán thành"
+    ],
+    [
+     "shelter",
+     "chỗ trú"
+    ],
+    [
+     "behind schedule",
+     "chậm tiến độ"
+    ],
+    [
+     "newcomer",
+     "người mới đến"
+    ],
+    [
+     "clarify",
+     "làm cho rõ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thư bị gửi trả",
+   "options": [
+    "bounce back",
+    "catch a word",
+    "pour"
+   ],
+   "answer": "bounce back"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chậm tiến độ",
+   "options": [
+    "vote",
+    "behind schedule",
+    "pour"
+   ],
+   "answer": "behind schedule"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd ___ get back to work.",
+   "options": [
+    "better",
+    "like",
+    "want"
+   ],
+   "answer": "better",
+   "show": "I'd better get back to work."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That ___ sense. Thank you.",
+   "options": [
+    "takes",
+    "makes",
+    "does"
+   ],
+   "answer": "makes",
+   "show": "That makes sense. Thank you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You work upstairs, ___ you?",
+   "options": [
+    "don't",
+    "isn't",
+    "aren't"
+   ],
+   "answer": "don't",
+   "show": "You work upstairs, don't you?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What do you mean ___ \"later\"?",
+   "options": [
+    "of",
+    "with",
+    "by"
+   ],
+   "answer": "by",
+   "show": "What do you mean by \"later\"?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can you give me an ___ of the cost?",
+   "options": [
+    "estimated",
+    "estimating",
+    "estimate"
+   ],
+   "answer": "estimate",
+   "show": "Can you give me an estimate of the cost?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Đường đến đây thế nào?",
+   "words": [
+    "your",
+    "how",
+    "trip",
+    "was",
+    "here"
+   ],
+   "answer": "how was your trip here",
+   "show": "How was your trip here?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Hôm nay hơi oi nhỉ?",
+   "words": [
+    "isn't",
+    "a",
+    "today",
+    "it's",
+    "bit",
+    "humid",
+    "it"
+   ],
+   "answer": "it's a bit humid today isn't it",
+   "show": "It's a bit humid today, isn't it?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Hay là mình tổ chức vào tháng Sáu?",
+   "words": [
+    "June",
+    "what",
+    "held",
+    "in",
+    "it",
+    "if",
+    "we"
+   ],
+   "answer": "what if we held it in June",
+   "show": "What if we held it in June?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e188-p03",
+   "say": "What if we held it in June?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "What if we held it in June?"
+  }
+ ],
+ "review_from": [
+  187,
+  188,
+  189,
+  190,
+  191
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e190-d01",
+     "who": "A",
+     "en": "I need the thing for the Korean visitors before they come.",
+     "vi": ""
+    },
+    {
+     "id": "e190-d02",
+     "who": "B",
+     "en": "Sorry, which thing do you mean?",
+     "vi": ""
+    },
+    {
+     "id": "e190-d03",
+     "who": "A",
+     "en": "The price list. The new one.",
+     "vi": ""
+    },
+    {
+     "id": "e190-d04",
+     "who": "B",
+     "en": "Do you mean the list for the chairs or for the tables?",
+     "vi": ""
+    },
+    {
+     "id": "e190-d05",
+     "who": "A",
+     "en": "Both. Put them together.",
+     "vi": ""
+    },
+    {
+     "id": "e190-d06",
+     "who": "B",
+     "en": "So you want one document with all the new prices?",
+     "vi": ""
+    },
+    {
+     "id": "e190-d07",
+     "who": "A",
+     "en": "Exactly. And in English.",
+     "vi": ""
+    },
+    {
+     "id": "e190-d08",
+     "who": "B",
+     "en": "Got it. One English price list, chairs and tables, before the visit.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What does the boss want?",
+     "options": [
+      "A new table",
+      "A plane ticket",
+      "One English price list"
+     ],
+     "answer": "One English price list"
+    },
+    {
+     "q": "What does the worker do well?",
+     "options": [
+      "Refuses the job",
+      "Speaks very fast",
+      "Checks the meaning by repeating it"
+     ],
+     "answer": "Checks the meaning by repeating it"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r192",
+   "text": "Mr. Phong's first video meeting in English did not begin well. He prepared three sentences and wrote them on a card: \"Good morning. My name is Phong. I am responsible for quality.\" When the screen came on, eight faces appeared, and a woman from Denmark started talking very fast. Phong didn't catch anything. He could smile and say yes, or he could stop her. His heart was beating hard. \"Sorry,\" he said, \"I didn't catch that. Could you say it more slowly?\" There was a short silence. Then a man from Japan said, \"Thank you! I didn't catch it either.\" The woman laughed and started again, slowly. At the end she asked Phong to explain the quality problem. He used short sentences and showed a photo. The meeting finished ten minutes early.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did Phong do when he didn't understand?",
+     "options": [
+      "Left the meeting",
+      "Smiled and said yes",
+      "Asked the speaker to slow down"
+     ],
+     "answer": "Asked the speaker to slow down"
+    },
+    {
+     "q": "Who else didn't understand?",
+     "options": [
+      "Nobody",
+      "A man from Japan",
+      "A woman from Denmark"
+     ],
+     "answer": "A man from Japan"
+    },
+    {
+     "q": "How did Phong explain the problem?",
+     "options": [
+      "With short sentences and a photo",
+      "With a long report",
+      "In Vietnamese"
+     ],
+     "answer": "With short sentences and a photo"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Ý bạn là gì?",
+    "answers": [
+     "What do you mean?"
+    ]
+   },
+   {
+    "vi": "Chúng tôi xin lỗi vì sự chậm trễ.",
+    "answers": [
+     "We apologize for the delay.",
+     "We are sorry for the delay."
+    ]
+   },
+   {
+    "vi": "Hôm nay trời oi nhỉ?",
+    "answers": [
+     "It is humid today, isn't it?",
+     "It is a bit humid today, isn't it?",
+     "It is a little humid today, isn't it?"
+    ]
+   },
+   {
+    "vi": "Chúng tôi đang chậm tiến độ.",
+    "answers": [
+     "We are behind schedule."
+    ]
+   },
+   {
+    "audio_id": "e190-d05",
+    "answers": [
+     "Both. Put them together."
+    ]
+   },
+   {
+    "audio_id": "e190-d07",
+    "answers": [
+     "Exactly. And in English."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Email công việc, Trong cuộc họp, Lịch làm việc và hạn chót, Hỏi lại cho rõ, Chuyện phiếm mở đầu",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Thời tiết và thiên tai",
+ "pron": {
+  "title": "Đuôi -tion và -sion",
+  "explain": "-tion đọc /ʃən/. -sion đọc /ʒən/ khi đứng sau nguyên âm (decision), đọc /ʃən/ khi đứng sau phụ âm (extension). Riêng question đọc /tʃən/. Trọng âm rơi ngay trước đuôi: inforMAtion, deCIsion.",
+  "words": [
+   {
+    "id": "w32-01",
+    "en": "information",
+    "ipa": "ˌɪnfərˈmeɪʃən"
+   },
+   {
+    "id": "w32-02",
+    "en": "decision",
+    "ipa": "dɪˈsɪʒən"
+   },
+   {
+    "id": "w32-03",
+    "en": "position",
+    "ipa": "pəˈzɪʃən"
+   },
+   {
+    "id": "w32-04",
+    "en": "extension",
+    "ipa": "ɪkˈstɛnʃən"
+   },
+   {
+    "id": "w32-05",
+    "en": "question",
+    "ipa": "ˈkwɛstʃən"
+   },
+   {
+    "id": "w32-06",
+    "en": "attention",
+    "ipa": "əˈtɛnʃən"
+   }
+  ]
+ }
+}

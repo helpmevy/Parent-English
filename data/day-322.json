@@ -1,0 +1,471 @@
+{
+ "day": 322,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Đơn khiếu nại",
+ "hero": "📮",
+ "goal": "Trình bày sự việc, hậu quả và yêu cầu giải quyết.",
+ "vocab": [
+  {
+   "id": "e322-v01",
+   "en": "complaint",
+   "vi": "đơn khiếu nại",
+   "emoji": "📮",
+   "ipa": "kəmˈpleɪnt"
+  },
+  {
+   "id": "e322-v02",
+   "en": "dissatisfied",
+   "vi": "không hài lòng",
+   "emoji": "😒",
+   "ipa": "dɪˈsætɪˌsfaɪd"
+  },
+  {
+   "id": "e322-v03",
+   "en": "faulty",
+   "vi": "bị trục trặc",
+   "emoji": "⚙️",
+   "ipa": "ˈfɔːlti"
+  },
+  {
+   "id": "e322-v04",
+   "en": "rectify",
+   "vi": "chấn chỉnh",
+   "emoji": "🔧",
+   "ipa": "ˈrɛktɪˌfaɪ"
+  },
+  {
+   "id": "e322-v05",
+   "en": "escalate",
+   "vi": "chuyển lên cấp trên",
+   "emoji": "⏫",
+   "ipa": "ˈɛskəˌleɪt"
+  },
+  {
+   "id": "e322-v06",
+   "en": "reference number",
+   "vi": "mã số hồ sơ",
+   "emoji": "🔢",
+   "ipa": "ˈrɛfrəns ˈnʌmbər"
+  },
+  {
+   "id": "e322-v07",
+   "en": "outage",
+   "vi": "sự cố mất dịch vụ",
+   "emoji": "🔌",
+   "ipa": "ˈaʊtɪdʒ"
+  },
+  {
+   "id": "e322-v08",
+   "en": "on three occasions",
+   "vi": "đã ba lần",
+   "emoji": "3️⃣",
+   "ipa": "ɔːn θriː əˈkeɪʒənz"
+  },
+  {
+   "id": "e322-v09",
+   "en": "without further delay",
+   "vi": "không chậm trễ thêm",
+   "emoji": "⏱️",
+   "ipa": "wɪˈðaʊt ˈfɜːrðər dɪˈleɪ"
+  },
+  {
+   "id": "e322-v10",
+   "en": "apology",
+   "vi": "lời tạ lỗi",
+   "emoji": "🙇",
+   "ipa": "əˈpɑːlədʒi"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e322-p01",
+   "en": "I wish to make a complaint about my service.",
+   "vi": "Tôi muốn khiếu nại về dịch vụ đang dùng.",
+   "reply_en": "I'm sorry to hear that."
+  },
+  {
+   "id": "e322-p02",
+   "en": "I have contacted you on three occasions.",
+   "vi": "Tôi đã liên hệ ba lần rồi.",
+   "reply_en": "May I have your reference number?"
+  },
+  {
+   "id": "e322-p03",
+   "en": "This has caused serious inconvenience.",
+   "vi": "Việc này gây phiền toái rất lớn.",
+   "reply_en": "We do apologize."
+  },
+  {
+   "id": "e322-p04",
+   "en": "I expect a reply within seven days.",
+   "vi": "Tôi mong được trả lời trong bảy ngày.",
+   "reply_en": "We'll do our best."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Giọng trang trọng, bình tĩnh",
+  "explain_vi": "Nêu việc, thời gian, hậu quả, yêu cầu: I am writing to complain about... As a result... I would ask you to... Cứng rắn mà không xúc phạm.",
+  "examples": [
+   "I must ask you to resolve this.",
+   "Otherwise, I will have to take it further."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e322-v07",
+   "say": "outage",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "không chậm trễ thêm",
+    "sự cố mất dịch vụ",
+    "đơn khiếu nại"
+   ],
+   "answer": "sự cố mất dịch vụ",
+   "show": "outage: sự cố mất dịch vụ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e322-v05",
+   "say": "escalate",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "không hài lòng",
+    "lời tạ lỗi",
+    "chuyển lên cấp trên"
+   ],
+   "answer": "chuyển lên cấp trên",
+   "show": "escalate: chuyển lên cấp trên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e322-v06",
+   "say": "reference number",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "faulty",
+    "reference number",
+    "on three occasions"
+   ],
+   "answer": "reference number",
+   "show": "reference number: mã số hồ sơ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e322-v02",
+   "say": "dissatisfied",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "dissatisfied",
+    "faulty",
+    "escalate"
+   ],
+   "answer": "dissatisfied",
+   "show": "dissatisfied: không hài lòng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "faulty",
+     "bị trục trặc"
+    ],
+    [
+     "complaint",
+     "đơn khiếu nại"
+    ],
+    [
+     "rectify",
+     "chấn chỉnh"
+    ],
+    [
+     "escalate",
+     "chuyển lên cấp trên"
+    ],
+    [
+     "apology",
+     "lời tạ lỗi"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bị trục trặc",
+   "options": [
+    "without further delay",
+    "escalate",
+    "faulty"
+   ],
+   "answer": "faulty"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đơn khiếu nại",
+   "options": [
+    "reference number",
+    "apology",
+    "complaint"
+   ],
+   "answer": "complaint"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I am writing to complain ___ the noise.",
+   "options": [
+    "to",
+    "about",
+    "for"
+   ],
+   "answer": "about",
+   "show": "I am writing to complain about the noise."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please reply ___ seven days.",
+   "options": [
+    "since",
+    "until",
+    "within"
+   ],
+   "answer": "within",
+   "show": "Please reply within seven days."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I have called you ___ three occasions.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "on",
+   "show": "I have called you on three occasions."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We apologize ___ any inconvenience caused.",
+   "options": [
+    "of",
+    "for",
+    "to"
+   ],
+   "answer": "for",
+   "show": "We apologize for any inconvenience caused."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi mong được trả lời trong bảy ngày.",
+   "words": [
+    "expect",
+    "seven",
+    "within",
+    "I",
+    "reply",
+    "days",
+    "a"
+   ],
+   "answer": "I expect a reply within seven days",
+   "show": "I expect a reply within seven days."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi đã liên hệ ba lần rồi.",
+   "words": [
+    "contacted",
+    "occasions",
+    "I",
+    "you",
+    "three",
+    "have",
+    "on"
+   ],
+   "answer": "I have contacted you on three occasions",
+   "show": "I have contacted you on three occasions."
+  },
+  {
+   "type": "type",
+   "audio_id": "e322-p02",
+   "say": "I have contacted you on three occasions.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I have contacted you on three occasions."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e322-d01",
+     "who": "A",
+     "en": "Thank you for calling. How may I help?",
+     "vi": ""
+    },
+    {
+     "id": "e322-d02",
+     "who": "B",
+     "en": "My internet has been down for eight days.",
+     "vi": ""
+    },
+    {
+     "id": "e322-d03",
+     "who": "A",
+     "en": "Have you tried turning it off and on?",
+     "vi": ""
+    },
+    {
+     "id": "e322-d04",
+     "who": "B",
+     "en": "On three separate calls. My reference number is 5521.",
+     "vi": ""
+    },
+    {
+     "id": "e322-d05",
+     "who": "A",
+     "en": "I see. A technician can come next month.",
+     "vi": ""
+    },
+    {
+     "id": "e322-d06",
+     "who": "B",
+     "en": "I run an online shop. I'd like this to go to your manager.",
+     "vi": ""
+    },
+    {
+     "id": "e322-d07",
+     "who": "A",
+     "en": "One moment, please.",
+     "vi": ""
+    },
+    {
+     "id": "e322-d08",
+     "who": "B",
+     "en": "I've had many moments. I'll wait, though.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How long has the internet been down?",
+     "options": [
+      "Three days",
+      "A month",
+      "Eight days"
+     ],
+     "answer": "Eight days"
+    },
+    {
+     "q": "What does the caller ask for?",
+     "options": [
+      "A new phone",
+      "To take it to a manager",
+      "Cheaper calls"
+     ],
+     "answer": "To take it to a manager"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r322",
+   "text": "Dear Sir or Madam, I am writing to complain about the loss of internet service at 42 Canal Road, which began on the third of this month and has not yet been resolved. I have called on three occasions and was promised a visit each time. Nobody has come. As I sell dried fruit online, I have been unable to receive orders and have lost a considerable amount of business, in addition to the good opinion of a customer in Hanoi. I would ask you to restore the service within three days, to refund this month's charge and to confirm in writing what compensation you offer. If I do not hear from you, I will take the matter to the consumer protection office. I am attaching a record of my calls. Sincerely, Le Van Phuc",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why has the writer lost business?",
+     "options": [
+      "Orders could not be received",
+      "The fruit went bad",
+      "The shop was closed"
+     ],
+     "answer": "Orders could not be received"
+    },
+    {
+     "q": "What will happen if there is no reply?",
+     "options": [
+      "The writer will move away",
+      "Nothing at all",
+      "The writer will go to a consumer office"
+     ],
+     "answer": "The writer will go to a consumer office"
+    },
+    {
+     "q": "What does the writer want confirmed in writing?",
+     "options": [
+      "The price of fruit",
+      "The compensation",
+      "The new address"
+     ],
+     "answer": "The compensation"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi muốn khiếu nại về dịch vụ của các bạn.",
+    "answers": [
+     "I would like to complain about your service.",
+     "I want to make a complaint about your service.",
+     "I would like to make a complaint about your service.",
+     "I want to complain about your service."
+    ]
+   },
+   {
+    "vi": "Mạng nhà tôi mất đã một tuần.",
+    "answers": [
+     "My internet has been down for a week.",
+     "Our internet has been down for a week.",
+     "My internet connection has been down for a week."
+    ]
+   },
+   {
+    "audio_id": "e322-d04",
+    "answers": [
+     "On three separate calls. My reference number is 5521."
+    ]
+   },
+   {
+    "audio_id": "e322-d01",
+    "answers": [
+     "Thank you for calling. How may I help?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết đơn khiếu nại gửi nhà mạng: sự việc, mốc thời gian, điều bạn yêu cầu.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Khiếu nại nhà mạng vì mất kết nối cả tuần",
+  "role": "nhân viên tiếp nhận khiếu nại"
+ },
+ "pron": {
+  "title": "Ngữ điệu câu hỏi đuôi",
+  "explain": "Xuống giọng ở đuôi khi chỉ mong người nghe đồng tình, lên giọng khi thật sự muốn hỏi. Cùng một câu mà thành hai ý khác nhau.",
+  "words": [
+   {
+    "id": "w54-01",
+    "en": "it's cold, isn't it",
+    "ipa": "ɪts koʊld ˈɪzənt ɪt"
+   },
+   {
+    "id": "w54-02",
+    "en": "you are coming, aren't you",
+    "ipa": "juː ɑːr ˈkʌmɪŋ ɑːrnt juː"
+   },
+   {
+    "id": "w54-03",
+    "en": "he didn't call, did he",
+    "ipa": "hiː dɪdnt kɔːl dɪd hiː"
+   },
+   {
+    "id": "w54-04",
+    "en": "we have met, haven't we",
+    "ipa": "wiː hæv mɛt ˈhævənt wiː"
+   }
+  ]
+ }
+}

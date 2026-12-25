@@ -1,0 +1,610 @@
+{
+ "day": 342,
+ "month": 12,
+ "type": "review",
+ "level": "B1+",
+ "title": "Ôn tuần 2: Nhìn rộng ra",
+ "hero": "⛺",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 12 từ có hình: cắm trại và cây cỏ.",
+ "vocab": [
+  {
+   "id": "e342-v01",
+   "en": "tent",
+   "vi": "cái lều",
+   "emoji": "⛺",
+   "ipa": "tɛnt"
+  },
+  {
+   "id": "e342-v02",
+   "en": "campfire",
+   "vi": "lửa trại",
+   "emoji": "🔥",
+   "ipa": "ˈkæmpfaɪər"
+  },
+  {
+   "id": "e342-v03",
+   "en": "compass",
+   "vi": "la bàn",
+   "emoji": "🧭",
+   "ipa": "ˈkʌmpəs"
+  },
+  {
+   "id": "e342-v04",
+   "en": "log",
+   "vi": "khúc gỗ",
+   "emoji": "🪵",
+   "ipa": "lɔːɡ"
+  },
+  {
+   "id": "e342-v05",
+   "en": "path",
+   "vi": "lối mòn",
+   "emoji": "👣",
+   "ipa": "pæθ"
+  },
+  {
+   "id": "e342-v06",
+   "en": "lake",
+   "vi": "cái hồ",
+   "emoji": "🏞️",
+   "ipa": "leɪk"
+  },
+  {
+   "id": "e342-v07",
+   "en": "hill",
+   "vi": "ngọn đồi",
+   "emoji": "⛰️",
+   "ipa": "hɪl"
+  },
+  {
+   "id": "e342-v08",
+   "en": "sand",
+   "vi": "cát",
+   "emoji": "🏖️",
+   "ipa": "sænd"
+  },
+  {
+   "id": "e342-v09",
+   "en": "shell",
+   "vi": "vỏ sò",
+   "emoji": "🐚",
+   "ipa": "ʃɛl"
+  },
+  {
+   "id": "e342-v10",
+   "en": "bamboo",
+   "vi": "cây tre",
+   "emoji": "🎋",
+   "ipa": "bæmˈbuː"
+  },
+  {
+   "id": "e342-v11",
+   "en": "lotus",
+   "vi": "hoa sen",
+   "emoji": "🪷",
+   "ipa": "ˈloʊtəs"
+  },
+  {
+   "id": "e342-v12",
+   "en": "cactus",
+   "vi": "cây xương rồng",
+   "emoji": "🌵",
+   "ipa": "ˈkæktəs"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e341-p03",
+   "en": "I'm taking a course to upskill.",
+   "vi": "Tôi đang theo một khóa nâng tay nghề.",
+   "reply_en": "Good timing."
+  },
+  {
+   "id": "e337-p04",
+   "en": "The main thing is to keep active.",
+   "vi": "Cốt nhất là chịu khó vận động.",
+   "reply_en": "I couldn't agree more."
+  },
+  {
+   "id": "e337-p02",
+   "en": "My father refuses to slow down.",
+   "vi": "Bố tôi nhất định không chịu chậm lại.",
+   "reply_en": "Good for him."
+  },
+  {
+   "id": "e337-p01",
+   "en": "What will you do when you retire?",
+   "vi": "Về hưu rồi bạn sẽ làm gì?",
+   "reply_en": "Grow orchids."
+  },
+  {
+   "id": "e339-p01",
+   "en": "The pace of life is much slower here.",
+   "vi": "Nhịp sống ở đây chậm hơn hẳn.",
+   "reply_en": "Do you like that?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "will be doing, will have done • Ý kiến có điều kiện • So sánh có mức độ • Tranh luận có sắc thái • Dự đoán có lý lẽ",
+  "examples": [
+   "This time next year I'll be resting.",
+   "It depends on the job.",
+   "far more expensive",
+   "It's not so much the money as the freedom.",
+   "Chances are prices will rise."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e342-v08",
+   "say": "sand",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "⛺",
+    "⛰️",
+    "🏖️",
+    "🪷"
+   ],
+   "answer": "🏖️",
+   "show": "sand: cát"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e342-v04",
+   "say": "log",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🪵",
+    "🏖️",
+    "🎋",
+    "🪷"
+   ],
+   "answer": "🪵",
+   "show": "log: khúc gỗ"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e342-v10",
+   "say": "bamboo",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🐚",
+    "🎋",
+    "🔥",
+    "👣"
+   ],
+   "answer": "🎋",
+   "show": "bamboo: cây tre"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cái lều",
+   "options": [
+    "cactus",
+    "tent",
+    "sand"
+   ],
+   "answer": "tent"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "hill",
+     "ngọn đồi"
+    ],
+    [
+     "shell",
+     "vỏ sò"
+    ],
+    [
+     "sand",
+     "cát"
+    ],
+    [
+     "path",
+     "lối mòn"
+    ],
+    [
+     "tent",
+     "cái lều"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e339-v04",
+   "say": "amenities",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "học suốt đời",
+    "tiện nghi công cộng",
+    "trọng vật chất"
+   ],
+   "answer": "tiện nghi công cộng",
+   "show": "amenities: tiện nghi công cộng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e340-v03",
+   "say": "greed",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khăng khít với nhau",
+    "thì giờ trọn vẹn bên nhau",
+    "lòng tham"
+   ],
+   "answer": "lòng tham",
+   "show": "greed: lòng tham"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e340-v04",
+   "say": "materialistic",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "frail",
+    "materialistic",
+    "amenities"
+   ],
+   "answer": "materialistic",
+   "show": "materialistic: trọng vật chất"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "amenities",
+     "tiện nghi công cộng"
+    ],
+    [
+     "automation",
+     "sự tự động hóa"
+    ],
+    [
+     "materialistic",
+     "trọng vật chất"
+    ],
+    [
+     "frail",
+     "già yếu"
+    ],
+    [
+     "grandchildren",
+     "các cháu nội ngoại"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thì giờ trọn vẹn bên nhau",
+   "options": [
+    "job market",
+    "quality time",
+    "greed"
+   ],
+   "answer": "quality time"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "khăng khít với nhau",
+   "options": [
+    "close-knit",
+    "job market",
+    "automation"
+   ],
+   "answer": "close-knit"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "These skills are very much ___ demand.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": "in",
+   "show": "These skills are very much in demand."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I wouldn't trade it ___ anything.",
+   "options": [
+    "with",
+    "to",
+    "for"
+   ],
+   "answer": "for",
+   "show": "I wouldn't trade it for anything."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She's not used to ___ at home all day.",
+   "options": [
+    "been",
+    "be",
+    "being"
+   ],
+   "answer": "being",
+   "show": "She's not used to being at home all day."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Money matters, but I put my family ___.",
+   "options": [
+    "at first",
+    "first",
+    "firstly"
+   ],
+   "answer": "first",
+   "show": "Money matters, but I put my family first."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He's ___ a workaholic that he never takes a vacation.",
+   "options": [
+    "so",
+    "such",
+    "too"
+   ],
+   "answer": "such",
+   "show": "He's such a workaholic that he never takes a vacation."
+  },
+  {
+   "type": "arrange",
+   "vi": "Về hưu rồi bạn sẽ làm gì?",
+   "words": [
+    "when",
+    "you",
+    "will",
+    "retire",
+    "what",
+    "you",
+    "do"
+   ],
+   "answer": "what will you do when you retire",
+   "show": "What will you do when you retire?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi đang theo một khóa nâng tay nghề.",
+   "words": [
+    "to",
+    "a",
+    "upskill",
+    "taking",
+    "I'm",
+    "course"
+   ],
+   "answer": "I'm taking a course to upskill",
+   "show": "I'm taking a course to upskill."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bố tôi nhất định không chịu chậm lại.",
+   "words": [
+    "father",
+    "my",
+    "slow",
+    "to",
+    "refuses",
+    "down"
+   ],
+   "answer": "my father refuses to slow down",
+   "show": "My father refuses to slow down."
+  },
+  {
+   "type": "type",
+   "audio_id": "e337-p04",
+   "say": "The main thing is to keep active.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The main thing is to keep active."
+  }
+ ],
+ "review_from": [
+  337,
+  338,
+  339,
+  340,
+  341
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e338-d01",
+     "who": "A",
+     "en": "You answered my message at midnight.",
+     "vi": ""
+    },
+    {
+     "id": "e338-d02",
+     "who": "B",
+     "en": "I couldn't sleep, so I thought I'd clear a few things.",
+     "vi": ""
+    },
+    {
+     "id": "e338-d03",
+     "who": "A",
+     "en": "That's exactly how I ended up in the hospital two years ago.",
+     "vi": ""
+    },
+    {
+     "id": "e338-d04",
+     "who": "B",
+     "en": "Seriously?",
+     "vi": ""
+    },
+    {
+     "id": "e338-d05",
+     "who": "A",
+     "en": "Exhaustion. I'd convinced myself that nobody else could do my job.",
+     "vi": ""
+    },
+    {
+     "id": "e338-d06",
+     "who": "B",
+     "en": "Could they?",
+     "vi": ""
+    },
+    {
+     "id": "e338-d07",
+     "who": "A",
+     "en": "Immediately. Slightly better, in fact.",
+     "vi": ""
+    },
+    {
+     "id": "e338-d08",
+     "who": "B",
+     "en": "All right. I'll turn it off at eight. Starting tomorrow.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What happened to the first speaker two years ago?",
+     "options": [
+      "Moving abroad",
+      "Losing the job",
+      "A stay in the hospital from exhaustion"
+     ],
+     "answer": "A stay in the hospital from exhaustion"
+    },
+    {
+     "q": "What did the first speaker discover?",
+     "options": [
+      "Others could do the job well",
+      "Nobody else could do it",
+      "The job was very easy"
+     ],
+     "answer": "Others could do the job well"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r342",
+   "text": "The village had a meeting about the new factory, and the old people and the young people sat, without planning to, on opposite sides. The young wanted wages. The old wanted the river to stay the color that it was. The argument went around until nearly ten o'clock, when the chairman asked whether anyone present had seen both. There was a silence. Then Mrs. Vo, who had only come to sell peanuts, said that she had. She was born beside a factory in the north and had left it for a place with no work at all. \"Where the river was black,\" she said, \"we ate meat and I coughed. Where it was clean, I sold my bed.\" She did not say which was better. She said that a factory could be asked, before it was built, where its pipe would go, and that nobody yet had asked. The chairman wrote that down. Then he bought some peanuts.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What divided the villagers?",
+     "options": [
+      "Wages against a clean river",
+      "The price of peanuts",
+      "The place for a school"
+     ],
+     "answer": "Wages against a clean river"
+    },
+    {
+     "q": "What was special about Mrs. Vo?",
+     "options": [
+      "She had lived in both kinds of place",
+      "She led the meeting",
+      "She owned the factory"
+     ],
+     "answer": "She had lived in both kinds of place"
+    },
+    {
+     "q": "What did she suggest?",
+     "options": [
+      "Moving the village",
+      "Refusing the factory",
+      "Asking about the pipe before building"
+     ],
+     "answer": "Asking about the pipe before building"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Không hẳn là vì lương mà là vì đồng nghiệp.",
+    "answers": [
+     "It is not so much the salary as the colleagues.",
+     "It is not so much the pay as the people.",
+     "It is not so much the salary as the people."
+    ]
+   },
+   {
+    "vi": "Tôi cần nghỉ ngơi để lấy lại sức.",
+    "answers": [
+     "I need a rest to recharge.",
+     "I need to rest to recharge.",
+     "I need some rest to recharge my batteries.",
+     "I need to rest and recharge."
+    ]
+   },
+   {
+    "vi": "Khi về hưu, tôi sẽ đi du lịch.",
+    "answers": [
+     "When I retire, I will travel.",
+     "After I retire, I will travel.",
+     "When I retire, I am going to travel."
+    ]
+   },
+   {
+    "vi": "Tôi đang học để nâng cao tay nghề.",
+    "answers": [
+     "I am studying to improve my skills.",
+     "I am learning to improve my skills.",
+     "I am taking a course to upskill.",
+     "I am taking a course to improve my skills."
+    ]
+   },
+   {
+    "audio_id": "e338-d07",
+    "answers": [
+     "Immediately. Slightly better, in fact."
+    ]
+   },
+   {
+    "audio_id": "e338-d01",
+    "answers": [
+     "You answered my message at midnight."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Tuổi già và nghỉ hưu, Cân bằng việc và đời, Thành thị và nông thôn, Tiền và hạnh phúc, Việc làm ngày mai",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Cắm trại và cây cỏ",
+ "pron": {
+  "title": "Giữ âm cuối khi nói nhanh",
+  "explain": "Nói nhanh vẫn phải giữ âm cuối vì đó là thứ phân biệt nghĩa. Người bản ngữ có thể lướt /t/ kẹp giữa hai phụ âm như last night, nhưng -s, -ed và âm cuối đứng trước nguyên âm thì luôn giữ.",
+  "words": [
+   {
+    "id": "w57-01",
+    "en": "last night",
+    "ipa": "læst naɪt"
+   },
+   {
+    "id": "w57-02",
+    "en": "next week",
+    "ipa": "nɛkst wiːk"
+   },
+   {
+    "id": "w57-03",
+    "en": "cold drink",
+    "ipa": "koʊld drɪŋk"
+   },
+   {
+    "id": "w57-04",
+    "en": "asked for",
+    "ipa": "æskt fɔːr"
+   },
+   {
+    "id": "w57-05",
+    "en": "hold the door",
+    "ipa": "hoʊld ðə dɔːr"
+   },
+   {
+    "id": "w57-06",
+    "en": "helped me",
+    "ipa": "hɛlpt miː"
+   }
+  ]
+ }
+}

@@ -1,0 +1,488 @@
+{
+ "day": 310,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Chốt thỏa thuận",
+ "hero": "📝",
+ "goal": "Nhắc lại điều đã thống nhất và bước tiếp theo.",
+ "vocab": [
+  {
+   "id": "e310-v01",
+   "en": "agreement",
+   "vi": "bản thỏa thuận",
+   "emoji": "📃",
+   "ipa": "əˈɡriːmənt"
+  },
+  {
+   "id": "e310-v02",
+   "en": "finalize",
+   "vi": "chốt cho xong",
+   "emoji": "🔒",
+   "ipa": "ˈfaɪnəˌlaɪz"
+  },
+  {
+   "id": "e310-v03",
+   "en": "in writing",
+   "vi": "bằng văn bản",
+   "emoji": "🖊️",
+   "ipa": "ɪn ˈraɪtɪŋ"
+  },
+  {
+   "id": "e310-v04",
+   "en": "signature",
+   "vi": "chữ ký",
+   "emoji": "✍️",
+   "ipa": "ˈsɪɡnɪtʃər"
+  },
+  {
+   "id": "e310-v05",
+   "en": "clause",
+   "vi": "điều khoản hợp đồng",
+   "emoji": "📑",
+   "ipa": "klɔːz"
+  },
+  {
+   "id": "e310-v06",
+   "en": "penalty",
+   "vi": "khoản phạt",
+   "emoji": "⚠️",
+   "ipa": "ˈpɛnəlti"
+  },
+  {
+   "id": "e310-v07",
+   "en": "binding",
+   "vi": "có giá trị ràng buộc",
+   "emoji": "⛓️",
+   "ipa": "ˈbaɪndɪŋ"
+  },
+  {
+   "id": "e310-v08",
+   "en": "next step",
+   "vi": "việc làm tiếp theo",
+   "emoji": "👣",
+   "ipa": "nɛkst stɛp"
+  },
+  {
+   "id": "e310-v09",
+   "en": "mutual",
+   "vi": "từ cả hai phía",
+   "emoji": "🔄",
+   "ipa": "ˈmjuːtʃuːəl"
+  },
+  {
+   "id": "e310-v10",
+   "en": "shake on it",
+   "vi": "bắt tay chốt kèo",
+   "emoji": "🤝",
+   "ipa": "ʃeɪk ɔːn ɪt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e310-p01",
+   "en": "So, just to confirm what we've agreed.",
+   "vi": "Vậy xin xác nhận lại điều ta đã thống nhất.",
+   "reply_en": "Please."
+  },
+  {
+   "id": "e310-p02",
+   "en": "Could we put that in writing?",
+   "vi": "Mình ghi lại thành văn bản được không?",
+   "reply_en": "I'll email it today."
+  },
+  {
+   "id": "e310-p03",
+   "en": "What happens if the delivery is late?",
+   "vi": "Nếu giao trễ thì sao?",
+   "reply_en": "There's a five percent penalty."
+  },
+  {
+   "id": "e310-p04",
+   "en": "Then it's a deal.",
+   "vi": "Vậy là thống nhất nhé.",
+   "reply_en": "Deal."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Chốt cho chắc",
+  "explain_vi": "So we've agreed that..., Just to confirm..., Can I check...? Nêu đủ số lượng, giá, ngày và ai làm gì tiếp. Gửi lại bằng văn bản.",
+  "examples": [
+   "As agreed, we'll deliver on the fifth.",
+   "I'll send you a summary."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e310-v04",
+   "say": "signature",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khoản phạt",
+    "chữ ký",
+    "bằng văn bản"
+   ],
+   "answer": "chữ ký",
+   "show": "signature: chữ ký"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e310-v09",
+   "say": "mutual",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bắt tay chốt kèo",
+    "khoản phạt",
+    "từ cả hai phía"
+   ],
+   "answer": "từ cả hai phía",
+   "show": "mutual: từ cả hai phía"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e310-v05",
+   "say": "clause",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "finalize",
+    "clause",
+    "next step"
+   ],
+   "answer": "clause",
+   "show": "clause: điều khoản hợp đồng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e310-v01",
+   "say": "agreement",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "signature",
+    "agreement",
+    "penalty"
+   ],
+   "answer": "agreement",
+   "show": "agreement: bản thỏa thuận"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "signature",
+     "chữ ký"
+    ],
+    [
+     "next step",
+     "việc làm tiếp theo"
+    ],
+    [
+     "shake on it",
+     "bắt tay chốt kèo"
+    ],
+    [
+     "in writing",
+     "bằng văn bản"
+    ],
+    [
+     "penalty",
+     "khoản phạt"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "việc làm tiếp theo",
+   "options": [
+    "finalize",
+    "signature",
+    "next step"
+   ],
+   "answer": "next step"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bắt tay chốt kèo",
+   "options": [
+    "shake on it",
+    "agreement",
+    "finalize"
+   ],
+   "answer": "shake on it"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Just ___ confirm, the total is ten million.",
+   "options": [
+    "for",
+    "in",
+    "to"
+   ],
+   "answer": "to",
+   "show": "Just to confirm, the total is ten million."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please send it to us ___ writing.",
+   "options": [
+    "by",
+    "on",
+    "in"
+   ],
+   "answer": "in",
+   "show": "Please send it to us in writing."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "As ___, payment is due on the first.",
+   "options": [
+    "agreed",
+    "agreeing",
+    "agree"
+   ],
+   "answer": "agreed",
+   "show": "As agreed, payment is due on the first."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We've agreed ___ the price.",
+   "options": [
+    "on",
+    "in",
+    "of"
+   ],
+   "answer": "on",
+   "show": "We've agreed on the price."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mình ghi lại thành văn bản được không?",
+   "words": [
+    "we",
+    "writing",
+    "that",
+    "Could",
+    "put",
+    "in"
+   ],
+   "answer": "Could we put that in writing",
+   "show": "Could we put that in writing?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Vậy là thống nhất nhé.",
+   "words": [
+    "it's",
+    "Then",
+    "deal",
+    "a"
+   ],
+   "answer": "Then it's a deal",
+   "show": "Then it's a deal."
+  },
+  {
+   "type": "type",
+   "audio_id": "e310-p04",
+   "say": "Then it's a deal.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Then it's a deal."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e310-d01",
+     "who": "A",
+     "en": "I think we're done. Shall we shake on it?",
+     "vi": ""
+    },
+    {
+     "id": "e310-d02",
+     "who": "B",
+     "en": "One moment. Let me read back what I've written.",
+     "vi": ""
+    },
+    {
+     "id": "e310-d03",
+     "who": "A",
+     "en": "Go ahead.",
+     "vi": ""
+    },
+    {
+     "id": "e310-d04",
+     "who": "B",
+     "en": "Three hundred uniforms at a hundred and seventy thousand, with badges.",
+     "vi": ""
+    },
+    {
+     "id": "e310-d05",
+     "who": "A",
+     "en": "Delivered by August twentieth.",
+     "vi": ""
+    },
+    {
+     "id": "e310-d06",
+     "who": "B",
+     "en": "Half paid on signature, half on delivery.",
+     "vi": ""
+    },
+    {
+     "id": "e310-d07",
+     "who": "A",
+     "en": "And if some don't fit?",
+     "vi": ""
+    },
+    {
+     "id": "e310-d08",
+     "who": "B",
+     "en": "We alter them free within two weeks. I'll email that tonight, and you reply \"agreed\".",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "When must the uniforms be delivered?",
+     "options": [
+      "Within two weeks",
+      "By September 20th",
+      "By August 20th"
+     ],
+     "answer": "By August 20th"
+    },
+    {
+     "q": "What happens if some don't fit?",
+     "options": [
+      "Nothing can be done",
+      "The money is returned",
+      "They are altered free of charge"
+     ],
+     "answer": "They are altered free of charge"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r310",
+   "text": "Two neighbors agreed that one would keep ducks in the other's rice field after the harvest, and they settled it over a bottle of rice wine. Nothing was written. Both remember the evening warmly and quite differently. Mr. Khanh is certain that he was to receive thirty eggs a week. Mr. Sau is equally certain that he said thirty eggs a month, and that the word \"week\" appeared somewhere around the fourth glass. Neither of them is a dishonest man. Each has gone over the conversation so many times that his own version now has details, including the exact position of the cat. The village head refused to decide. He advised them that in future they should write down the number, the period and the date while still able to read, and that both should sign. They have agreed to this. They are not sure who is to buy the paper.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did they disagree about?",
+     "options": [
+      "Whether the eggs were weekly or monthly",
+      "Who owned the ducks",
+      "The price of rice"
+     ],
+     "answer": "Whether the eggs were weekly or monthly"
+    },
+    {
+     "q": "What did the village head advise?",
+     "options": [
+      "Going to court",
+      "Writing the details down and signing",
+      "Selling the ducks"
+     ],
+     "answer": "Writing the details down and signing"
+    },
+    {
+     "q": "What are the neighbors still not sure about?",
+     "options": [
+      "Who will buy the paper",
+      "Where the ducks are",
+      "When the harvest is"
+     ],
+     "answer": "Who will buy the paper"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Vậy là ta đã thống nhất giao hàng vào thứ Sáu.",
+    "answers": [
+     "So we have agreed to deliver on Friday.",
+     "So we have agreed on delivery on Friday.",
+     "So we have agreed that the goods will be delivered on Friday.",
+     "So we have agreed on Friday for delivery."
+    ]
+   },
+   {
+    "vi": "Bạn gửi cho tôi bằng văn bản được không?",
+    "answers": [
+     "Could you send it to me in writing?",
+     "Can you send it to me in writing?",
+     "Could you put it in writing for me?",
+     "Could you send me that in writing?"
+    ]
+   },
+   {
+    "audio_id": "e310-d06",
+    "answers": [
+     "Half paid on signature, half on delivery."
+    ]
+   },
+   {
+    "audio_id": "e310-d05",
+    "answers": [
+     "Delivered by August twentieth."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết email chốt thỏa thuận: số lượng, giá, ngày giao, cách trả tiền.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chốt đơn hàng qua điện thoại trước khi ký",
+  "role": "đối tác muốn mọi thứ rõ ràng"
+ },
+ "pron": {
+  "title": "Nguyên âm trượt /eɪ/ và /oʊ/",
+  "explain": "Đừng đọc cụt như ê và ô. /eɪ/ bắt đầu gần ê rồi trượt lên i: late khác let. /oʊ/ bắt đầu gần ô rồi chụm môi về u: coat, home. Trượt hết rồi mới khép âm cuối.",
+  "words": [
+   {
+    "id": "w52-01",
+    "en": "late",
+    "ipa": "leɪt"
+   },
+   {
+    "id": "w52-02",
+    "en": "let",
+    "ipa": "lɛt"
+   },
+   {
+    "id": "w52-03",
+    "en": "wait",
+    "ipa": "weɪt"
+   },
+   {
+    "id": "w52-04",
+    "en": "wet",
+    "ipa": "wɛt"
+   },
+   {
+    "id": "w52-05",
+    "en": "home",
+    "ipa": "hoʊm"
+   },
+   {
+    "id": "w52-06",
+    "en": "coat",
+    "ipa": "koʊt"
+   },
+   {
+    "id": "w52-07",
+    "en": "paper",
+    "ipa": "ˈpeɪpər"
+   },
+   {
+    "id": "w52-08",
+    "en": "open",
+    "ipa": "ˈoʊpən"
+   }
+  ]
+ }
+}

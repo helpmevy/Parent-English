@@ -1,0 +1,477 @@
+{
+ "day": 211,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Nếu... thì (giả định)",
+ "hero": "💭",
+ "goal": "Nói điều không có thật ở hiện tại bằng would.",
+ "vocab": [
+  {
+   "id": "e211-v01",
+   "en": "win the lottery",
+   "vi": "trúng xổ số",
+   "emoji": "🎰",
+   "ipa": "wɪn ðə ˈlɑːtəri"
+  },
+  {
+   "id": "e211-v02",
+   "en": "fortune",
+   "vi": "gia tài",
+   "emoji": "💰",
+   "ipa": "ˈfɔːrtʃʊn"
+  },
+  {
+   "id": "e211-v03",
+   "en": "mansion",
+   "vi": "tòa biệt thự",
+   "emoji": "🏰",
+   "ipa": "ˈmænʃən"
+  },
+  {
+   "id": "e211-v04",
+   "en": "quit my job",
+   "vi": "bỏ việc luôn",
+   "emoji": "🚪",
+   "ipa": "kwɪt maɪ dʒɑːb"
+  },
+  {
+   "id": "e211-v05",
+   "en": "charity",
+   "vi": "quỹ từ thiện",
+   "emoji": "🤲",
+   "ipa": "ˈtʃærɪti"
+  },
+  {
+   "id": "e211-v06",
+   "en": "invest",
+   "vi": "đem đầu tư",
+   "emoji": "📈",
+   "ipa": "ɪnˈvɛst"
+  },
+  {
+   "id": "e211-v07",
+   "en": "share it with",
+   "vi": "chia sẻ với",
+   "emoji": "🤝",
+   "ipa": "ʃɛr ɪt wɪð"
+  },
+  {
+   "id": "e211-v08",
+   "en": "imagine if",
+   "vi": "giả sử mà",
+   "emoji": "💭",
+   "ipa": "ɪˈmædʒɪn ɪf"
+  },
+  {
+   "id": "e211-v09",
+   "en": "spend it on",
+   "vi": "tiêu vào việc",
+   "emoji": "🛍️",
+   "ipa": "spɛnd ɪt ɔːn"
+  },
+  {
+   "id": "e211-v10",
+   "en": "around the world",
+   "vi": "vòng quanh thế giới",
+   "emoji": "🌍",
+   "ipa": "əˈraʊnd ðə wɜːrld"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e211-p01",
+   "en": "If I won the lottery, I'd build a library.",
+   "vi": "Nếu trúng số, tôi sẽ xây một thư viện.",
+   "reply_en": "Where would you build it?"
+  },
+  {
+   "id": "e211-p02",
+   "en": "What would you do if you had a year off?",
+   "vi": "Nếu được nghỉ một năm thì bạn làm gì?",
+   "reply_en": "I'd walk from north to south."
+  },
+  {
+   "id": "e211-p03",
+   "en": "I wouldn't quit my job, even if I were rich.",
+   "vi": "Dù giàu tôi cũng không bỏ việc.",
+   "reply_en": "Really? Why not?"
+  },
+  {
+   "id": "e211-p04",
+   "en": "If we lived closer, we'd see you more often.",
+   "vi": "Nếu ở gần hơn, chúng tôi sẽ gặp bạn thường hơn.",
+   "reply_en": "That would be lovely."
+  }
+ ],
+ "grammar_tip": {
+  "title": "If + quá khứ, would + nguyên mẫu",
+  "explain_vi": "Điều kiện loại 2: tưởng tượng điều không thật hoặc khó xảy ra. Động từ sau if ở quá khứ nhưng nói về hiện tại, tương lai. would rút gọn thành 'd.",
+  "examples": [
+   "If I had wings, I'd fly home.",
+   "I'd help if I could."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e211-v05",
+   "say": "charity",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "quỹ từ thiện",
+    "chia sẻ với",
+    "trúng xổ số"
+   ],
+   "answer": "quỹ từ thiện",
+   "show": "charity: quỹ từ thiện"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e211-v08",
+   "say": "imagine if",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giả sử mà",
+    "quỹ từ thiện",
+    "tòa biệt thự"
+   ],
+   "answer": "giả sử mà",
+   "show": "imagine if: giả sử mà"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e211-v09",
+   "say": "spend it on",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "quit my job",
+    "mansion",
+    "spend it on"
+   ],
+   "answer": "spend it on",
+   "show": "spend it on: tiêu vào việc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e211-v10",
+   "say": "around the world",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "spend it on",
+    "fortune",
+    "around the world"
+   ],
+   "answer": "around the world",
+   "show": "around the world: vòng quanh thế giới"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "spend it on",
+     "tiêu vào việc"
+    ],
+    [
+     "mansion",
+     "tòa biệt thự"
+    ],
+    [
+     "charity",
+     "quỹ từ thiện"
+    ],
+    [
+     "fortune",
+     "gia tài"
+    ],
+    [
+     "invest",
+     "đem đầu tư"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tòa biệt thự",
+   "options": [
+    "around the world",
+    "mansion",
+    "spend it on"
+   ],
+   "answer": "mansion"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đem đầu tư",
+   "options": [
+    "quit my job",
+    "invest",
+    "spend it on"
+   ],
+   "answer": "invest"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What would you do if you ___ your job?",
+   "options": [
+    "lost",
+    "will lose",
+    "would lose"
+   ],
+   "answer": "lost",
+   "show": "What would you do if you lost your job?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If I ___ a lot of money, I'd travel.",
+   "options": [
+    "have",
+    "had",
+    "will have"
+   ],
+   "answer": "had",
+   "show": "If I had a lot of money, I'd travel."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If we had a garden, we ___ vegetables.",
+   "options": [
+    "will grow",
+    "grew",
+    "would grow"
+   ],
+   "answer": "would grow",
+   "show": "If we had a garden, we would grow vegetables."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She would call if she ___ your number.",
+   "options": [
+    "will know",
+    "knew",
+    "knows"
+   ],
+   "answer": "knew",
+   "show": "She would call if she knew your number."
+  },
+  {
+   "type": "arrange",
+   "vi": "Dù giàu tôi cũng không bỏ việc.",
+   "words": [
+    "my",
+    "job",
+    "even",
+    "if",
+    "wouldn't",
+    "were",
+    "I",
+    "I",
+    "rich",
+    "quit"
+   ],
+   "answer": "I wouldn't quit my job even if I were rich",
+   "show": "I wouldn't quit my job, even if I were rich."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nếu ở gần hơn, chúng tôi sẽ gặp bạn thường hơn.",
+   "words": [
+    "we",
+    "you",
+    "we'd",
+    "lived",
+    "If",
+    "see",
+    "more",
+    "closer",
+    "often"
+   ],
+   "answer": "If we lived closer we'd see you more often",
+   "show": "If we lived closer, we'd see you more often."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e211-d01",
+     "who": "A",
+     "en": "What would you do if you won the lottery?",
+     "vi": ""
+    },
+    {
+     "id": "e211-d02",
+     "who": "B",
+     "en": "First, I'd pay for a new roof for my parents.",
+     "vi": ""
+    },
+    {
+     "id": "e211-d03",
+     "who": "A",
+     "en": "Very sensible. And after that?",
+     "vi": ""
+    },
+    {
+     "id": "e211-d04",
+     "who": "B",
+     "en": "I'd take a year off and learn to make furniture.",
+     "vi": ""
+    },
+    {
+     "id": "e211-d05",
+     "who": "A",
+     "en": "Wouldn't you buy a big house?",
+     "vi": ""
+    },
+    {
+     "id": "e211-d06",
+     "who": "B",
+     "en": "No. If I had a big house, I'd have to clean it.",
+     "vi": ""
+    },
+    {
+     "id": "e211-d07",
+     "who": "A",
+     "en": "You could pay someone to clean it.",
+     "vi": ""
+    },
+    {
+     "id": "e211-d08",
+     "who": "B",
+     "en": "Then I'd feel bad and clean it before they came.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What would the second speaker do first?",
+     "options": [
+      "Pay for the parents' new roof",
+      "Travel around the world",
+      "Buy a big house"
+     ],
+     "answer": "Pay for the parents' new roof"
+    },
+    {
+     "q": "Why wouldn't the speaker buy a big house?",
+     "options": [
+      "The apartment is perfect",
+      "It costs too much",
+      "It would need cleaning"
+     ],
+     "answer": "It would need cleaning"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r211",
+   "text": "If I were the mayor of our town for one week, I would make three changes. On Monday I would plant trees along the main road, because nobody can walk there in summer. On Wednesday I would open the school yard in the evenings so children could play. On Friday I would ban loudspeakers after nine. By Saturday, half the town would be angry with me, and I would be very glad that the job lasted only a week. On Sunday morning I would give back the keys, clean my desk, and go home to sleep. But I think a few people would knock on my door the next year and ask, \"When are we going to plant more trees?\" That would be enough for me. Of course, nobody has asked me to be the mayor. At home I can't even choose the color of the gate.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why would the writer plant trees?",
+     "options": [
+      "To stop the floods",
+      "It is too hot to walk there in summer",
+      "To sell the wood"
+     ],
+     "answer": "It is too hot to walk there in summer"
+    },
+    {
+     "q": "How would many people feel by Saturday?",
+     "options": [
+      "Bored",
+      "Delighted",
+      "Angry"
+     ],
+     "answer": "Angry"
+    },
+    {
+     "q": "What can't the writer choose at home?",
+     "options": [
+      "The color of the gate",
+      "The music",
+      "The time for dinner"
+     ],
+     "answer": "The color of the gate"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Nếu tôi giàu, tôi sẽ đi khắp thế giới.",
+    "answers": [
+     "If I were rich, I would travel the world.",
+     "If I were rich, I would travel around the world.",
+     "If I was rich, I would travel around the world."
+    ]
+   },
+   {
+    "vi": "Bạn sẽ làm gì nếu mất việc?",
+    "answers": [
+     "What would you do if you lost your job?",
+     "If you lost your job, what would you do?"
+    ]
+   },
+   {
+    "audio_id": "e211-d03",
+    "answers": [
+     "Very sensible. And after that?"
+    ]
+   },
+   {
+    "audio_id": "e211-d05",
+    "answers": [
+     "Wouldn't you buy a big house?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Nếu trúng số, bạn sẽ làm gì trước, làm gì sau, không làm gì?",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chơi trò \"nếu trúng số thì làm gì\"",
+  "role": "một người bạn thích mơ mộng"
+ },
+ "pron": {
+  "title": "Rút gọn 'd",
+  "explain": "would rút thành 'd, chỉ còn một âm /d/ rất nhẹ sau đại từ. Nghe kỹ để không nhầm I like với I'd like.",
+  "words": [
+   {
+    "id": "w36-01",
+    "en": "I'd",
+    "ipa": "aɪd"
+   },
+   {
+    "id": "w36-02",
+    "en": "you'd",
+    "ipa": "juːd"
+   },
+   {
+    "id": "w36-03",
+    "en": "she'd",
+    "ipa": "ʃiːd"
+   },
+   {
+    "id": "w36-04",
+    "en": "we'd",
+    "ipa": "wiːd"
+   },
+   {
+    "id": "w36-05",
+    "en": "they'd",
+    "ipa": "ðeɪd"
+   },
+   {
+    "id": "w36-06",
+    "en": "I'd like",
+    "ipa": "aɪd laɪk"
+   }
+  ]
+ }
+}

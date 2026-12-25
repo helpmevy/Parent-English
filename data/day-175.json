@@ -1,271 +1,470 @@
 {
-  "day": 175,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Tự giới thiệu 3 phút",
-  "hero": "🎤",
-  "goal": "Cuối ngày bạn có thể: tự giới thiệu liền mạch trong 3 phút.",
-  "vocab": [
-    {
-      "id": "d175-v01",
-      "en": "let me start by",
-      "vi": "để tôi bắt đầu bằng",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d175-v02",
-      "en": "background",
-      "vi": "xuất thân, nền tảng",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d175-v03",
-      "en": "experience",
-      "vi": "kinh nghiệm",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d175-v04",
-      "en": "what I enjoy",
-      "vi": "điều tôi thích",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d175-v05",
-      "en": "looking forward to",
-      "vi": "mong chờ",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d175-v06",
-      "en": "to sum up",
-      "vi": "tóm lại",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d175-v07",
-      "en": "in my free time",
-      "vi": "lúc rảnh",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d175-v08",
-      "en": "one of my goals",
-      "vi": "một trong những mục tiêu",
-      "emoji": "🎤"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d175-p01",
-      "en": "Let me start by telling you about my background.",
-      "vi": "Để tôi bắt đầu bằng nền tảng của mình.",
-      "reply_en": "Please go ahead."
-    },
-    {
-      "id": "d175-p02",
-      "en": "I come from a small family and I work as a driver.",
-      "vi": "Tôi đến từ gia đình nhỏ và tôi làm tài xế.",
-      "reply_en": "Interesting."
-    },
-    {
-      "id": "d175-p03",
-      "en": "In my free time, I enjoy learning English.",
-      "vi": "Lúc rảnh tôi thích học tiếng Anh.",
-      "reply_en": "That's great."
-    },
-    {
-      "id": "d175-p04",
-      "en": "To sum up, I'm hardworking and friendly.",
-      "vi": "Tóm lại tôi chăm chỉ và thân thiện.",
-      "reply_en": "Thank you for sharing."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Bài nói 3 phút",
-    "explain_vi": "Chia ba phần: giới thiệu (tên, quê), phần chính (công việc, gia đình, sở thích), kết (mục tiêu). Mỗi phần 3-4 câu. Luyện cho tự nhiên chứ không cần thuộc lòng.",
-    "examples": [
-      "Let me tell you about myself."
-    ]
+ "day": 175,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Giới thiệu bản thân thật đầy đủ",
+ "hero": "🙋",
+ "goal": "Nói về mình hai, ba phút: hiện tại, quá khứ, trải nghiệm, dự định.",
+ "vocab": [
+  {
+   "id": "e175-v01",
+   "en": "introduce",
+   "vi": "giới thiệu",
+   "emoji": "🤝",
+   "ipa": "ˌɪntrəˈduːs"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d175-v02",
-      "options": [
-        "background",
-        "let me start by",
-        "to sum up"
-      ],
-      "answer": "background"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d175-v06",
-      "options": [
-        "one of my goals",
-        "in my free time",
-        "to sum up"
-      ],
-      "answer": "to sum up"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d175-v07",
-      "options": [
-        "looking forward to",
-        "one of my goals",
-        "in my free time"
-      ],
-      "answer": "in my free time"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d175-v04",
-      "options": [
-        "background",
-        "what I enjoy",
-        "let me start by"
-      ],
-      "answer": "what I enjoy"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "experience",
-          "kinh nghiệm"
-        ],
-        [
-          "one of my goals",
-          "một trong những mục tiêu"
-        ],
-        [
-          "to sum up",
-          "tóm lại"
-        ],
-        [
-          "in my free time",
-          "lúc rảnh"
-        ],
-        [
-          "looking forward to",
-          "mong chờ"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "điều tôi thích",
-      "options": [
-        "let me start by",
-        "background",
-        "what I enjoy"
-      ],
-      "answer": "what I enjoy"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "kinh nghiệm",
-      "options": [
-        "looking forward to",
-        "one of my goals",
-        "experience"
-      ],
-      "answer": "experience"
-    },
-    {
-      "type": "arrange",
-      "vi": "Để tôi bắt đầu bằng nền tảng của mình.",
-      "words": [
-        "about",
-        "me",
-        "background.",
-        "Let",
-        "by",
-        "telling",
-        "start",
-        "you",
-        "my"
-      ],
-      "answer": "Let me start by telling you about my background."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đến từ gia đình nhỏ và tôi làm tài xế.",
-      "words": [
-        "as",
-        "work",
-        "driver.",
-        "I",
-        "and",
-        "a",
-        "come",
-        "a",
-        "family",
-        "from",
-        "I",
-        "small"
-      ],
-      "answer": "I come from a small family and I work as a driver."
-    },
-    {
-      "type": "arrange",
-      "vi": "Lúc rảnh tôi thích học tiếng Anh.",
-      "words": [
-        "English.",
-        "In",
-        "learning",
-        "I",
-        "time,",
-        "my",
-        "free",
-        "enjoy"
-      ],
-      "answer": "In my free time, I enjoy learning English."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tóm lại tôi chăm chỉ và thân thiện.",
-      "words": [
-        "I'm",
-        "and",
-        "sum",
-        "friendly.",
-        "To",
-        "hardworking",
-        "up,"
-      ],
-      "answer": "To sum up, I'm hardworking and friendly."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Let me start by telling you about my ____.",
-      "options": [
-        "experience",
-        "background"
-      ],
-      "answer": "background"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I come ____ a small family and I work as a driver.",
-      "options": [
-        "background",
-        "experience",
-        "from"
-      ],
-      "answer": "from"
-    }
-  ],
-  "review_from": [
-    172,
-    173
-  ],
-  "speaking": {
-    "scenario_vi": "Tự giới thiệu liền mạch trong 3 phút",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 175/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Tự giới thiệu liền mạch trong 3 phút\nTÌNH HUỐNG: Tự giới thiệu liền mạch trong 3 phút. Bạn đóng vai giám khảo thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Let me start by telling you about my background.; I come from a small family and I work as a driver.; In my free time, I enjoy learning English.; To sum up, I'm hardworking and friendly.; let me start by; background; experience; what I enjoy\nCỤM CŨ CẦN GÀI LẠI: I have five years of experience in sales.; One challenge was working under pressure.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e175-v02",
+   "en": "life story",
+   "vi": "chuyện đời mình",
+   "emoji": "📖",
+   "ipa": "laɪf ˈstɔːri"
+  },
+  {
+   "id": "e175-v03",
+   "en": "occupation",
+   "vi": "nghề nghiệp",
+   "emoji": "💼",
+   "ipa": "ˌɑːkjʊˈpeɪʃən"
+  },
+  {
+   "id": "e175-v04",
+   "en": "originally",
+   "vi": "quê gốc ở",
+   "emoji": "🏡",
+   "ipa": "əˈrɪdʒɪnəli"
+  },
+  {
+   "id": "e175-v05",
+   "en": "currently",
+   "vi": "hiện giờ",
+   "emoji": "📍",
+   "ipa": "ˈkɜːrəntli"
+  },
+  {
+   "id": "e175-v06",
+   "en": "spare time",
+   "vi": "thời gian rảnh",
+   "emoji": "🎨",
+   "ipa": "spɛr taɪm"
+  },
+  {
+   "id": "e175-v07",
+   "en": "achievement",
+   "vi": "thành tựu",
+   "emoji": "🏅",
+   "ipa": "əˈtʃiːvmənt"
+  },
+  {
+   "id": "e175-v08",
+   "en": "ambition",
+   "vi": "hoài bão",
+   "emoji": "🚀",
+   "ipa": "æmˈbɪʃən"
+  },
+  {
+   "id": "e175-v09",
+   "en": "gathering",
+   "vi": "buổi gặp mặt",
+   "emoji": "👥",
+   "ipa": "ˈɡæðərɪŋ"
+  },
+  {
+   "id": "e175-v10",
+   "en": "orchid",
+   "vi": "hoa lan",
+   "emoji": "🌺",
+   "ipa": "ˈɔːrkɪd"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e175-p01",
+   "en": "Let me tell you a bit about myself.",
+   "vi": "Để tôi kể một chút về mình.",
+   "reply_en": "Please do."
+  },
+  {
+   "id": "e175-p02",
+   "en": "I'm originally from Thanh Hoa, but I live in Hanoi.",
+   "vi": "Quê tôi ở Thanh Hóa, hiện sống ở Hà Nội.",
+   "reply_en": "How long have you lived there?"
+  },
+  {
+   "id": "e175-p03",
+   "en": "In my spare time, I grow orchids.",
+   "vi": "Lúc rảnh tôi trồng lan.",
+   "reply_en": "That takes patience!"
+  },
+  {
+   "id": "e175-p04",
+   "en": "My biggest achievement is raising two children.",
+   "vi": "Thành tựu lớn nhất của tôi là nuôi hai con.",
+   "reply_en": "Something to be proud of."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Sắp xếp phần giới thiệu",
+  "explain_vi": "Hiện tại (I work..., I live...), quá khứ (I grew up..., I used to...), trải nghiệm (I've been...), tương lai (I'm going to..., I hope to...).",
+  "examples": [
+   "I've worked there for ten years.",
+   "One day I hope to travel."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e175-v07",
+   "say": "achievement",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thời gian rảnh",
+    "hiện giờ",
+    "thành tựu"
+   ],
+   "answer": "thành tựu",
+   "show": "achievement: thành tựu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e175-v06",
+   "say": "spare time",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thời gian rảnh",
+    "hiện giờ",
+    "thành tựu"
+   ],
+   "answer": "thời gian rảnh",
+   "show": "spare time: thời gian rảnh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e175-v05",
+   "say": "currently",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "occupation",
+    "originally",
+    "currently"
+   ],
+   "answer": "currently",
+   "show": "currently: hiện giờ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e175-v04",
+   "say": "originally",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "gathering",
+    "originally",
+    "life story"
+   ],
+   "answer": "originally",
+   "show": "originally: quê gốc ở"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "introduce",
+     "giới thiệu"
+    ],
+    [
+     "life story",
+     "chuyện đời mình"
+    ],
+    [
+     "currently",
+     "hiện giờ"
+    ],
+    [
+     "orchid",
+     "hoa lan"
+    ],
+    [
+     "ambition",
+     "hoài bão"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giới thiệu",
+   "options": [
+    "introduce",
+    "occupation",
+    "spare time"
+   ],
+   "answer": "introduce"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chuyện đời mình",
+   "options": [
+    "introduce",
+    "originally",
+    "life story"
+   ],
+   "answer": "life story"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "One day I hope ___ Europe.",
+   "options": [
+    "visit",
+    "to visit",
+    "visiting"
+   ],
+   "answer": "to visit",
+   "show": "One day I hope to visit Europe."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've lived in this city ___ 2008.",
+   "options": [
+    "since",
+    "from",
+    "for"
+   ],
+   "answer": "since",
+   "show": "I've lived in this city since 2008."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ to be a nurse, but now I sell flowers.",
+   "options": [
+    "was",
+    "use",
+    "used"
+   ],
+   "answer": "used",
+   "show": "I used to be a nurse, but now I sell flowers."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm ___ from a small town in Nghe An.",
+   "options": [
+    "origin",
+    "original",
+    "originally"
+   ],
+   "answer": "originally",
+   "show": "I'm originally from a small town in Nghe An."
+  },
+  {
+   "type": "arrange",
+   "vi": "Thành tựu lớn nhất của tôi là nuôi hai con.",
+   "words": [
+    "two",
+    "children",
+    "my",
+    "is",
+    "achievement",
+    "biggest",
+    "raising"
+   ],
+   "answer": "my biggest achievement is raising two children",
+   "show": "My biggest achievement is raising two children."
+  },
+  {
+   "type": "arrange",
+   "vi": "Lúc rảnh tôi trồng lan.",
+   "words": [
+    "orchids",
+    "In",
+    "my",
+    "grow",
+    "time",
+    "spare",
+    "I"
+   ],
+   "answer": "In my spare time I grow orchids",
+   "show": "In my spare time, I grow orchids."
+  },
+  {
+   "type": "type",
+   "audio_id": "e175-p03",
+   "say": "In my spare time, I grow orchids.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "In my spare time, I grow orchids."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e175-d01",
+     "who": "A",
+     "en": "Could you introduce yourself to the group?",
+     "vi": "Chị giới thiệu với mọi người được không ạ?"
+    },
+    {
+     "id": "e175-d02",
+     "who": "B",
+     "en": "Of course. I'm Nga. I'm originally from Nam Dinh.",
+     "vi": "Được ạ. Tôi là Nga, quê Nam Định."
+    },
+    {
+     "id": "e175-d03",
+     "who": "A",
+     "en": "And what do you do?",
+     "vi": "Chị làm nghề gì?"
+    },
+    {
+     "id": "e175-d04",
+     "who": "B",
+     "en": "I used to teach math. Now I run a small bookstore.",
+     "vi": "Trước tôi dạy toán. Giờ tôi mở hiệu sách nhỏ."
+    },
+    {
+     "id": "e175-d05",
+     "who": "A",
+     "en": "What do you hope to get from this course?",
+     "vi": "Chị mong gì ở khóa này?"
+    },
+    {
+     "id": "e175-d06",
+     "who": "B",
+     "en": "I've never chatted with a foreign customer. I'd like to change that.",
+     "vi": "Tôi chưa trò chuyện được với khách nước ngoài nào. Tôi muốn thay đổi điều đó."
+    }
+   ],
+   "cast": "MF",
+   "questions": [
+    {
+     "q": "What did Nga use to do?",
+     "options": [
+      "Work as a nurse",
+      "Sell books abroad",
+      "Teach math"
+     ],
+     "answer": "Teach math"
+    },
+    {
+     "q": "Why is she learning English?",
+     "options": [
+      "To chat with foreign customers",
+      "To move abroad",
+      "To pass an exam"
+     ],
+     "answer": "To chat with foreign customers"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r175",
+   "text": "Hello, everyone. My name is Tran Van Loc, but please call me Loc. I'm sixty, and I've just retired from the railway, where I worked for thirty-three years. I've never been abroad. My daughter lives in Norway, so next spring I'm going to visit her. I'm nervous about the cold and excited about everything else. In my spare time, I repair old clocks. I have forty-one of them, and my wife has asked me to stop at fifty. My dream is simple. I want to sit in my daughter's kitchen in Oslo and talk with her husband's parents. They don't speak Vietnamese, and I don't speak Norwegian, so English is our bridge. I've already repaired a clock for them as a present.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Where did Loc work?",
+     "options": [
+      "In a shop",
+      "On the railway",
+      "At a school"
+     ],
+     "answer": "On the railway"
+    },
+    {
+     "q": "Where is he going next spring?",
+     "options": [
+      "To Australia",
+      "To Norway",
+      "To Japan"
+     ],
+     "answer": "To Norway"
+    },
+    {
+     "q": "Why does Loc need English?",
+     "options": [
+      "To sell his clocks",
+      "To talk with his son-in-law's parents",
+      "To get a new job"
+     ],
+     "answer": "To talk with his son-in-law's parents"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Để tôi giới thiệu về bản thân.",
+    "answers": [
+     "Let me introduce myself.",
+     "Let me tell you about myself."
+    ]
+   },
+   {
+    "vi": "Lúc rảnh tôi thích làm vườn.",
+    "answers": [
+     "In my spare time, I like gardening.",
+     "In my free time, I like gardening.",
+     "I like gardening in my spare time.",
+     "I like gardening in my free time.",
+     "I enjoy gardening in my free time.",
+     "I enjoy gardening in my spare time."
+    ]
+   },
+   {
+    "audio_id": "e175-d03",
+    "answers": [
+     "And what do you do?"
+    ]
+   },
+   {
+    "audio_id": "e175-d02",
+    "answers": [
+     "Of course. I'm Nga. I'm originally from Nam Dinh."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết phần giới thiệu bản thân thật đầy đủ, như khi gặp một nhóm bạn mới.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tự giới thiệu ở buổi giao lưu quốc tế và trả lời câu hỏi",
+  "role": "người chủ trì buổi giao lưu"
+ },
+ "pron": {
+  "title": "Ôn âm cuối -s và -ed",
+  "explain": "-s đọc /s/, /z/ hoặc /ɪz/; -ed đọc /t/, /d/ hoặc /ɪd/. Đây là hai lỗi người Việt hay mắc nhất, hãy đọc chậm và đủ.",
+  "words": [
+   {
+    "id": "w30-01",
+    "en": "books",
+    "ipa": "bʊks"
+   },
+   {
+    "id": "w30-02",
+    "en": "dogs",
+    "ipa": "dɑːɡz"
+   },
+   {
+    "id": "w30-03",
+    "en": "buses",
+    "ipa": "ˈbʌsɪz"
+   },
+   {
+    "id": "w30-04",
+    "en": "walked",
+    "ipa": "wɔːkt"
+   },
+   {
+    "id": "w30-05",
+    "en": "played",
+    "ipa": "pleɪd"
+   },
+   {
+    "id": "w30-06",
+    "en": "wanted",
+    "ipa": "ˈwɑːntɪd"
+   }
+  ]
+ }
 }

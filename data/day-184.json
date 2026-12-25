@@ -1,0 +1,481 @@
+{
+ "day": 184,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Trách nhiệm trong công việc",
+ "hero": "📋",
+ "goal": "Nói mình lo việc gì và quy trình ra sao.",
+ "vocab": [
+  {
+   "id": "e184-v01",
+   "en": "task",
+   "vi": "đầu việc",
+   "emoji": "✅",
+   "ipa": "tæsk"
+  },
+  {
+   "id": "e184-v02",
+   "en": "handle",
+   "vi": "xử lý",
+   "emoji": "🧰",
+   "ipa": "ˈhændəl"
+  },
+  {
+   "id": "e184-v03",
+   "en": "deal with",
+   "vi": "đứng ra lo",
+   "emoji": "⚖️",
+   "ipa": "diːl wɪð"
+  },
+  {
+   "id": "e184-v04",
+   "en": "make sure",
+   "vi": "bảo đảm rằng",
+   "emoji": "✔️",
+   "ipa": "meɪk ʃʊr"
+  },
+  {
+   "id": "e184-v05",
+   "en": "report to",
+   "vi": "báo cáo cho",
+   "emoji": "📊",
+   "ipa": "rɪˈpɔːrt tuː"
+  },
+  {
+   "id": "e184-v06",
+   "en": "supervise",
+   "vi": "giám sát",
+   "emoji": "👀",
+   "ipa": "ˈsuːpərˌvaɪz"
+  },
+  {
+   "id": "e184-v07",
+   "en": "supplies",
+   "vi": "vật tư",
+   "emoji": "📦",
+   "ipa": "səˈplaɪz"
+  },
+  {
+   "id": "e184-v08",
+   "en": "keep records",
+   "vi": "lưu sổ sách",
+   "emoji": "📝",
+   "ipa": "kiːp ˈrɛkərdz"
+  },
+  {
+   "id": "e184-v09",
+   "en": "priority",
+   "vi": "việc ưu tiên",
+   "emoji": "🥇",
+   "ipa": "praɪˈɔːrɪti"
+  },
+  {
+   "id": "e184-v10",
+   "en": "supplier",
+   "vi": "nhà cung cấp",
+   "emoji": "🚚",
+   "ipa": "səˈplaɪər"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e184-p01",
+   "en": "I'm responsible for ordering supplies.",
+   "vi": "Tôi lo việc đặt vật tư.",
+   "reply_en": "How often do you do that?"
+  },
+  {
+   "id": "e184-p02",
+   "en": "Part of my job is dealing with complaints.",
+   "vi": "Một phần việc của tôi là giải quyết phàn nàn.",
+   "reply_en": "That can't be easy."
+  },
+  {
+   "id": "e184-p03",
+   "en": "I report to the branch manager.",
+   "vi": "Tôi báo cáo cho quản lý chi nhánh.",
+   "reply_en": "Is she strict?"
+  },
+  {
+   "id": "e184-p04",
+   "en": "Make sure you record every payment.",
+   "vi": "Nhớ ghi lại mọi khoản thanh toán.",
+   "reply_en": "Got it."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Nói về trách nhiệm",
+  "explain_vi": "I'm responsible for + V-ing. I deal with... Part of my job is + V-ing. My main task is to + động từ.",
+  "examples": [
+   "My main task is to train people.",
+   "I deal with suppliers."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e184-v09",
+   "say": "priority",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đầu việc",
+    "việc ưu tiên",
+    "lưu sổ sách"
+   ],
+   "answer": "việc ưu tiên",
+   "show": "priority: việc ưu tiên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e184-v03",
+   "say": "deal with",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đứng ra lo",
+    "lưu sổ sách",
+    "nhà cung cấp"
+   ],
+   "answer": "đứng ra lo",
+   "show": "deal with: đứng ra lo"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e184-v05",
+   "say": "report to",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "keep records",
+    "priority",
+    "report to"
+   ],
+   "answer": "report to",
+   "show": "report to: báo cáo cho"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e184-v01",
+   "say": "task",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "supplies",
+    "task",
+    "priority"
+   ],
+   "answer": "task",
+   "show": "task: đầu việc"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "deal with",
+     "đứng ra lo"
+    ],
+    [
+     "handle",
+     "xử lý"
+    ],
+    [
+     "supplier",
+     "nhà cung cấp"
+    ],
+    [
+     "priority",
+     "việc ưu tiên"
+    ],
+    [
+     "supervise",
+     "giám sát"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "vật tư",
+   "options": [
+    "task",
+    "supplies",
+    "keep records"
+   ],
+   "answer": "supplies"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhà cung cấp",
+   "options": [
+    "supplies",
+    "priority",
+    "supplier"
+   ],
+   "answer": "supplier"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm responsible for ___ the shop.",
+   "options": [
+    "opening",
+    "open",
+    "to open"
+   ],
+   "answer": "opening",
+   "show": "I'm responsible for opening the shop."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Who do you report ___?",
+   "options": [
+    "for",
+    "at",
+    "to"
+   ],
+   "answer": "to",
+   "show": "Who do you report to?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Part of my job ___ answering emails.",
+   "options": [
+    "be",
+    "is",
+    "are"
+   ],
+   "answer": "is",
+   "show": "Part of my job is answering emails."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please make ___ the door is locked.",
+   "options": [
+    "certainly",
+    "sure",
+    "surely"
+   ],
+   "answer": "sure",
+   "show": "Please make sure the door is locked."
+  },
+  {
+   "type": "arrange",
+   "vi": "Một phần việc của tôi là giải quyết phàn nàn.",
+   "words": [
+    "dealing",
+    "of",
+    "part",
+    "complaints",
+    "my",
+    "is",
+    "with",
+    "job"
+   ],
+   "answer": "part of my job is dealing with complaints",
+   "show": "Part of my job is dealing with complaints."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nhớ ghi lại mọi khoản thanh toán.",
+   "words": [
+    "every",
+    "make",
+    "you",
+    "payment",
+    "record",
+    "sure"
+   ],
+   "answer": "make sure you record every payment",
+   "show": "Make sure you record every payment."
+  },
+  {
+   "type": "type",
+   "audio_id": "e184-p03",
+   "say": "I report to the branch manager.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I report to the branch manager."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e184-d01",
+     "who": "A",
+     "en": "Welcome to your first day. Let me show you what you'll be doing.",
+     "vi": ""
+    },
+    {
+     "id": "e184-d02",
+     "who": "B",
+     "en": "Thank you. I've been looking forward to it.",
+     "vi": ""
+    },
+    {
+     "id": "e184-d03",
+     "who": "A",
+     "en": "Your main task is to handle the morning orders.",
+     "vi": ""
+    },
+    {
+     "id": "e184-d04",
+     "who": "B",
+     "en": "What should I do if a customer isn't happy?",
+     "vi": ""
+    },
+    {
+     "id": "e184-d05",
+     "who": "A",
+     "en": "Stay calm, listen, and write everything down.",
+     "vi": ""
+    },
+    {
+     "id": "e184-d06",
+     "who": "B",
+     "en": "And if I can't solve the problem?",
+     "vi": ""
+    },
+    {
+     "id": "e184-d07",
+     "who": "A",
+     "en": "Then ask me. I want you to ask, not guess.",
+     "vi": ""
+    },
+    {
+     "id": "e184-d08",
+     "who": "B",
+     "en": "Good. Who do I report to when you're away?",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the new worker's main task?",
+     "options": [
+      "Handling the morning orders",
+      "Driving the van",
+      "Cleaning the floor"
+     ],
+     "answer": "Handling the morning orders"
+    },
+    {
+     "q": "What should the worker do with a hard problem?",
+     "options": [
+      "Ignore it",
+      "Ask the trainer",
+      "Guess an answer"
+     ],
+     "answer": "Ask the trainer"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r184",
+   "text": "In our family restaurant everyone has a job. My mother is responsible for the soup, and nobody else is allowed to touch it. My father deals with suppliers and complaints. My brother handles the money, mainly because he is slow and never makes mistakes. I'm supposed to serve the tables. In practice, I also wash the dishes, answer the phone and find my father's glasses. Last month my mother had a cold and stayed in bed for three days, so we tried to make the soup ourselves. My father added sugar, my brother counted the onions, and I stirred. A regular customer tasted it, put down his spoon, and asked, \"How is your mother?\" We told him she was sick. \"I know,\" he said. \"Tell her we miss her.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Who handles the money?",
+     "options": [
+      "The father",
+      "The mother",
+      "The brother"
+     ],
+     "answer": "The brother"
+    },
+    {
+     "q": "What is the writer's official job?",
+     "options": [
+      "Making the soup",
+      "Serving the tables",
+      "Dealing with suppliers"
+     ],
+     "answer": "Serving the tables"
+    },
+    {
+     "q": "How did the customer know the mother was sick?",
+     "options": [
+      "The soup tasted different",
+      "The restaurant was closed",
+      "The brother told him"
+     ],
+     "answer": "The soup tasted different"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi phụ trách trả lời điện thoại.",
+    "answers": [
+     "I am responsible for answering the phone.",
+     "I am in charge of answering the phone."
+    ]
+   },
+   {
+    "vi": "Nhớ khóa cửa nhé.",
+    "answers": [
+     "Make sure you lock the door.",
+     "Make sure the door is locked.",
+     "Please make sure the door is locked.",
+     "Remember to lock the door.",
+     "Don't forget to lock the door."
+    ]
+   },
+   {
+    "audio_id": "e184-d05",
+    "answers": [
+     "Stay calm, listen, and write everything down."
+    ]
+   },
+   {
+    "audio_id": "e184-d08",
+    "answers": [
+     "Good. Who do I report to when you're away?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Bàn giao việc của bạn cho người mới: việc gì, khi nào, điều gì cần nhớ.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bàn giao công việc cho người mới vào",
+  "role": "nhân viên mới nhận việc"
+ },
+ "pron": {
+  "title": "Trọng âm đổi theo từ",
+  "explain": "PHOtograph, phoTOgrapher. REcord là danh từ, reCORD là động từ. Sai trọng âm khiến người nghe khó hiểu hơn sai một âm.",
+  "words": [
+   {
+    "id": "w31-01",
+    "en": "photograph",
+    "ipa": "ˈfoʊtəˌɡræf"
+   },
+   {
+    "id": "w31-02",
+    "en": "photographer",
+    "ipa": "fəˈtɑːɡrəfər"
+   },
+   {
+    "id": "w31-03",
+    "en": "a record",
+    "ipa": "ə ˈrɛkərd"
+   },
+   {
+    "id": "w31-04",
+    "en": "to record",
+    "ipa": "tuː ˈrɛkərd"
+   },
+   {
+    "id": "w31-05",
+    "en": "a present",
+    "ipa": "ə ˈprɛzənt"
+   },
+   {
+    "id": "w31-06",
+    "en": "to present",
+    "ipa": "tuː ˈprɛzənt"
+   }
+  ]
+ }
+}

@@ -1,0 +1,847 @@
+{
+ "day": 270,
+ "month": 9,
+ "type": "test",
+ "level": "B1",
+ "title": "Kiểm tra tháng 9",
+ "hero": "🎯",
+ "goal": "Kiểm tra từ, ngữ pháp, nghe, đọc, viết và nói của cả tháng.",
+ "vocab": [
+  {
+   "id": "e256-v03",
+   "en": "interest rate",
+   "vi": "lãi suất",
+   "emoji": "📊",
+   "ipa": "ˈɪntrɛst reɪt"
+  },
+  {
+   "id": "e264-v04",
+   "en": "playing cards",
+   "vi": "bộ bài",
+   "emoji": "🃏",
+   "ipa": "pleɪɪŋ kɑːrdz"
+  },
+  {
+   "id": "e258-v01",
+   "en": "hug",
+   "vi": "ôm",
+   "emoji": "🤗",
+   "ipa": "hʌɡ"
+  },
+  {
+   "id": "e241-v05",
+   "en": "reunion",
+   "vi": "buổi họp mặt",
+   "emoji": "🎉",
+   "ipa": "ˌriːˈjuːniən"
+  },
+  {
+   "id": "e250-v07",
+   "en": "wooden beam",
+   "vi": "xà gỗ",
+   "emoji": "🪵",
+   "ipa": "ˈwʊdən biːm"
+  },
+  {
+   "id": "e264-v02",
+   "en": "yo-yo",
+   "vi": "con quay yo-yo",
+   "emoji": "🪀",
+   "ipa": "joʊ joʊ"
+  },
+  {
+   "id": "e246-v02",
+   "en": "bacon",
+   "vi": "thịt xông khói",
+   "emoji": "🥓",
+   "ipa": "ˈbeɪkən"
+  },
+  {
+   "id": "e258-v05",
+   "en": "point at",
+   "vi": "chỉ tay vào",
+   "emoji": "👉",
+   "ipa": "pɔɪnt æt"
+  },
+  {
+   "id": "e266-v06",
+   "en": "punctual",
+   "vi": "đúng giờ",
+   "emoji": "⏰",
+   "ipa": "ˈpʌŋktʃuːəl"
+  },
+  {
+   "id": "e243-v09",
+   "en": "humble",
+   "vi": "khiêm nhường",
+   "emoji": "🙇",
+   "ipa": "ˈhʌmbəl"
+  },
+  {
+   "id": "e260-v05",
+   "en": "surprisingly",
+   "vi": "đáng ngạc nhiên là",
+   "emoji": "😲",
+   "ipa": "sərˈpraɪzɪŋli"
+  },
+  {
+   "id": "e269-v09",
+   "en": "terraced fields",
+   "vi": "ruộng bậc thang",
+   "emoji": "🌾",
+   "ipa": "ˈtɛrɪst fiːldz"
+  },
+  {
+   "id": "e245-v08",
+   "en": "lantern",
+   "vi": "đèn lồng",
+   "emoji": "🏮",
+   "ipa": "ˈlæntərn"
+  },
+  {
+   "id": "e243-v10",
+   "en": "hardship",
+   "vi": "cảnh gian khó",
+   "emoji": "🌧️",
+   "ipa": "ˈhɑːrdʃɪp"
+  },
+  {
+   "id": "e255-v06",
+   "en": "mold",
+   "vi": "nấm mốc",
+   "emoji": "🍄",
+   "ipa": "moʊld"
+  },
+  {
+   "id": "e252-v04",
+   "en": "cockroach",
+   "vi": "con gián",
+   "emoji": "🪳",
+   "ipa": "ˈkɑːkroʊtʃ"
+  },
+  {
+   "id": "e268-v04",
+   "en": "replacement",
+   "vi": "giấy tờ cấp lại",
+   "emoji": "🔄",
+   "ipa": "rɪˈpleɪsmənt"
+  },
+  {
+   "id": "e257-v04",
+   "en": "coverage",
+   "vi": "phạm vi chi trả",
+   "emoji": "☂️",
+   "ipa": "ˈkʌvərɪdʒ"
+  },
+  {
+   "id": "e269-v08",
+   "en": "look back on",
+   "vi": "nhớ lại",
+   "emoji": "🔙",
+   "ipa": "lʊk bæk ɔːn"
+  },
+  {
+   "id": "e242-v06",
+   "en": "engraved",
+   "vi": "được khắc chữ",
+   "emoji": "✒️",
+   "ipa": "ɪnˈɡreɪvd"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e242-p04",
+   "en": "It has my initials on the strap.",
+   "vi": "Trên dây đeo có chữ cái tên tôi.",
+   "reply_en": "Then it's yours."
+  },
+  {
+   "id": "e267-p01",
+   "en": "Is it all right to bring wine?",
+   "vi": "Mang rượu đến có được không?",
+   "reply_en": "Fruit is better."
+  },
+  {
+   "id": "e261-p01",
+   "en": "Despite the rain, thousands of people came.",
+   "vi": "Bất chấp mưa, hàng ngàn người vẫn đến.",
+   "reply_en": "Really?"
+  },
+  {
+   "id": "e241-p04",
+   "en": "We meet at the reunion, which is held every Tet.",
+   "vi": "Cả họ gặp nhau ở buổi họp mặt tổ chức mỗi dịp Tết.",
+   "reply_en": "Where is it held?"
+  },
+  {
+   "id": "e261-p02",
+   "en": "In spite of his age, he still cycles to work.",
+   "vi": "Tuổi cao mà ông vẫn đạp xe đi làm.",
+   "reply_en": "Good for him."
+  },
+  {
+   "id": "e251-p03",
+   "en": "We need to have the roof repaired.",
+   "vi": "Nhà tôi cần thuê người sửa mái.",
+   "reply_en": "Before the rain!"
+  },
+  {
+   "id": "e256-p01",
+   "en": "Can I pay in installments?",
+   "vi": "Tôi trả góp được không?",
+   "reply_en": "Yes, over twelve months."
+  },
+  {
+   "id": "e251-p02",
+   "en": "She had her hair cut yesterday.",
+   "vi": "Hôm qua cô ấy đi cắt tóc.",
+   "reply_en": "It suits her."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Những điểm đã học tháng này",
+  "explain_vi": "Từ nối trang trọng • although + mệnh đề • despite + danh từ hoặc V-ing • to, in order to, so that • Khung cân nhắc hai mặt • So do I, Neither do I • get used to, be used to, used to • be supposed to, be expected to • Kể sự cố cho rõ • So sánh nhất với ever",
+  "examples": [
+   "\"I love hills.\" \"So do I.\"",
+   "I'm getting used to the food.",
+   "You're supposed to knock.",
+   "I was getting off when it happened.",
+   "It's the longest walk I've ever done."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e252-v04",
+   "say": "cockroach",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🪀",
+    "🤗",
+    "🪳",
+    "🥓"
+   ],
+   "answer": "🪳",
+   "show": "cockroach: con gián"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e258-v05",
+   "say": "point at",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🪳",
+    "👉",
+    "🤗",
+    "🪀"
+   ],
+   "answer": "👉",
+   "show": "point at: chỉ tay vào"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e258-v01",
+   "say": "hug",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ôm",
+    "buổi họp mặt",
+    "đúng giờ"
+   ],
+   "answer": "ôm",
+   "show": "hug: ôm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e241-v05",
+   "say": "reunion",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lãi suất",
+    "buổi họp mặt",
+    "ôm"
+   ],
+   "answer": "buổi họp mặt",
+   "show": "reunion: buổi họp mặt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e258-v05",
+   "say": "point at",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đèn lồng",
+    "đúng giờ",
+    "chỉ tay vào"
+   ],
+   "answer": "chỉ tay vào",
+   "show": "point at: chỉ tay vào"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e256-v03",
+   "say": "interest rate",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "lantern",
+    "interest rate",
+    "terraced fields"
+   ],
+   "answer": "interest rate",
+   "show": "interest rate: lãi suất"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e264-v02",
+   "say": "yo-yo",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "wooden beam",
+    "mold",
+    "yo-yo"
+   ],
+   "answer": "yo-yo",
+   "show": "yo-yo: con quay yo-yo"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "look back on",
+     "nhớ lại"
+    ],
+    [
+     "interest rate",
+     "lãi suất"
+    ],
+    [
+     "mold",
+     "nấm mốc"
+    ],
+    [
+     "punctual",
+     "đúng giờ"
+    ],
+    [
+     "point at",
+     "chỉ tay vào"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "hardship",
+     "cảnh gian khó"
+    ],
+    [
+     "coverage",
+     "phạm vi chi trả"
+    ],
+    [
+     "look back on",
+     "nhớ lại"
+    ],
+    [
+     "hug",
+     "ôm"
+    ],
+    [
+     "cockroach",
+     "con gián"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "được khắc chữ",
+   "options": [
+    "mold",
+    "playing cards",
+    "engraved"
+   ],
+   "answer": "engraved"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ruộng bậc thang",
+   "options": [
+    "coverage",
+    "terraced fields",
+    "engraved"
+   ],
+   "answer": "terraced fields"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phạm vi chi trả",
+   "options": [
+    "coverage",
+    "humble",
+    "lantern"
+   ],
+   "answer": "coverage"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "\"I'm hungry.\" \"So ___ I.\"",
+   "options": [
+    "am",
+    "have",
+    "do"
+   ],
+   "answer": "am",
+   "show": "\"I'm hungry.\" \"So am I.\""
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's the best coffee I've ___ tasted.",
+   "options": [
+    "ever",
+    "never",
+    "always"
+   ],
+   "answer": "ever",
+   "show": "It's the best coffee I've ever tasted."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She's the neighbor ___ dog sings at night.",
+   "options": [
+    "whose",
+    "which",
+    "who"
+   ],
+   "answer": "whose",
+   "show": "She's the neighbor whose dog sings at night."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We have to cut ___ on coffee.",
+   "options": [
+    "away",
+    "back",
+    "off"
+   ],
+   "answer": "back",
+   "show": "We have to cut back on coffee."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She soon got used ___ the heat.",
+   "options": [
+    "with",
+    "of",
+    "to"
+   ],
+   "answer": "to",
+   "show": "She soon got used to the heat."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ that you tell us within a week, it's fine.",
+   "options": [
+    "Despite",
+    "Unless",
+    "Provided"
+   ],
+   "answer": "Provided",
+   "show": "Provided that you tell us within a week, it's fine."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ I admire about him is his honesty.",
+   "options": [
+    "That",
+    "Which",
+    "What"
+   ],
+   "answer": "What",
+   "show": "What I admire about him is his honesty."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ coming to dinner tonight?",
+   "options": [
+    "Who's",
+    "Whom",
+    "Whose"
+   ],
+   "answer": "Who's",
+   "show": "Who's coming to dinner tonight?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We visited Hoi An, ___ is famous for its lanterns.",
+   "options": [
+    "what",
+    "who",
+    "which"
+   ],
+   "answer": "which",
+   "show": "We visited Hoi An, which is famous for its lanterns."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The plan sounds good. ___, it is very expensive.",
+   "options": [
+    "Moreover",
+    "Therefore",
+    "However"
+   ],
+   "answer": "However",
+   "show": "The plan sounds good. However, it is very expensive."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nhà tôi cần thuê người sửa mái.",
+   "words": [
+    "have",
+    "repaired",
+    "roof",
+    "to",
+    "we",
+    "need",
+    "the"
+   ],
+   "answer": "we need to have the roof repaired",
+   "show": "We need to have the roof repaired."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi trả góp được không?",
+   "words": [
+    "installments",
+    "in",
+    "Can",
+    "I",
+    "pay"
+   ],
+   "answer": "Can I pay in installments",
+   "show": "Can I pay in installments?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Trên dây đeo có chữ cái tên tôi.",
+   "words": [
+    "it",
+    "on",
+    "my",
+    "initials",
+    "has",
+    "the",
+    "strap"
+   ],
+   "answer": "it has my initials on the strap",
+   "show": "It has my initials on the strap."
+  },
+  {
+   "type": "type",
+   "audio_id": "e251-p02",
+   "say": "She had her hair cut yesterday.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She had her hair cut yesterday."
+  }
+ ],
+ "review_from": [
+  265,
+  266,
+  267,
+  268,
+  269
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e245-d01",
+     "who": "A",
+     "en": "Close your eyes. Which place do you remember best?",
+     "vi": ""
+    },
+    {
+     "id": "e245-d02",
+     "who": "B",
+     "en": "My grandfather's fish pond.",
+     "vi": ""
+    },
+    {
+     "id": "e245-d03",
+     "who": "A",
+     "en": "What can you see?",
+     "vi": ""
+    },
+    {
+     "id": "e245-d04",
+     "who": "B",
+     "en": "Green water, a wooden bridge and ducks that never behave.",
+     "vi": ""
+    },
+    {
+     "id": "e245-d05",
+     "who": "A",
+     "en": "And what can you hear?",
+     "vi": ""
+    },
+    {
+     "id": "e245-d06",
+     "who": "B",
+     "en": "Frogs in the evening, and my grandmother calling us to eat.",
+     "vi": ""
+    },
+    {
+     "id": "e245-d07",
+     "who": "A",
+     "en": "Can you still go there?",
+     "vi": ""
+    },
+    {
+     "id": "e245-d08",
+     "who": "B",
+     "en": "The pond's gone. There's a gas station where the bridge used to be.",
+     "vi": ""
+    },
+    {
+     "id": "e255-d01",
+     "who": "A",
+     "en": "Come in. This is the room. It's furnished, as you can see.",
+     "vi": ""
+    },
+    {
+     "id": "e255-d02",
+     "who": "B",
+     "en": "It's bright. Could you tell me how much the rent is?",
+     "vi": ""
+    },
+    {
+     "id": "e255-d03",
+     "who": "A",
+     "en": "Three million a month, not including electricity and water.",
+     "vi": ""
+    },
+    {
+     "id": "e255-d04",
+     "who": "B",
+     "en": "Is there a deposit?",
+     "vi": ""
+    },
+    {
+     "id": "e255-d05",
+     "who": "A",
+     "en": "One month. You get it back when you leave, if nothing's broken.",
+     "vi": ""
+    },
+    {
+     "id": "e255-d06",
+     "who": "B",
+     "en": "What's that stain on the ceiling?",
+     "vi": ""
+    },
+    {
+     "id": "e255-d07",
+     "who": "A",
+     "en": "That? It was a small leak. It's been fixed.",
+     "vi": ""
+    },
+    {
+     "id": "e255-d08",
+     "who": "B",
+     "en": "Then why is it dripping on my shoe?",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "Which place does the speaker remember?",
+     "options": [
+      "A mountain temple",
+      "A beach",
+      "A grandfather's fish pond"
+     ],
+     "answer": "A grandfather's fish pond"
+    },
+    {
+     "q": "What is there now?",
+     "options": [
+      "A gas station",
+      "A school",
+      "A new bridge"
+     ],
+     "answer": "A gas station"
+    },
+    {
+     "q": "What is not included in the rent?",
+     "options": [
+      "The furniture",
+      "The bed",
+      "Electricity and water"
+     ],
+     "answer": "Electricity and water"
+    },
+    {
+     "q": "What is wrong with the room?",
+     "options": [
+      "The bed is broken",
+      "The ceiling is leaking",
+      "There are no windows"
+     ],
+     "answer": "The ceiling is leaking"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r270",
+   "text": "My grandfather had not been back to the village of his birth for fifty years. He said that there was nothing left to see. Nevertheless, when my father offered to drive him, he was ready at five in the morning, in the shirt that he saves for weddings. The road, which he remembered as mud, was now wide and smooth. The river, which he had always described as enormous, could be crossed by a bridge in ten seconds. He said very little. At the place where his house had been, there was a phone shop. We thought that he would be upset, so we suggested lunch. But he walked around behind the shop and stood by an old tree. \"I was sitting under this,\" he said, \"when my mother called me to leave.\" We waited in the car. After an hour he came back and asked, very cheerfully, whether the shop sold batteries.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What surprised us about the river?",
+     "options": [
+      "It had disappeared",
+      "It was in flood",
+      "It was far smaller than in the stories"
+     ],
+     "answer": "It was far smaller than in the stories"
+    },
+    {
+     "q": "What stood where his house had been?",
+     "options": [
+      "A phone shop",
+      "A school",
+      "A new temple"
+     ],
+     "answer": "A phone shop"
+    },
+    {
+     "q": "What did the old tree remind him of?",
+     "options": [
+      "A big flood",
+      "The day he had to leave",
+      "His wedding day"
+     ],
+     "answer": "The day he had to leave"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Điều tôi thích ở anh ấy là sự trung thực.",
+    "answers": [
+     "What I like about him is his honesty."
+    ]
+   },
+   {
+    "vi": "Chúng ta cần bớt ăn ngoài.",
+    "answers": [
+     "We need to cut back on eating out.",
+     "We need to eat out less.",
+     "We should cut back on eating out.",
+     "We should eat out less."
+    ]
+   },
+   {
+    "vi": "Ngôi nhà này ban đầu là một trường học.",
+    "answers": [
+     "This house was originally a school.",
+     "This building was originally a school."
+    ]
+   },
+   {
+    "vi": "Dù mệt, cô ấy vẫn làm xong.",
+    "answers": [
+     "Although she was tired, she still finished.",
+     "Even though she was tired, she still finished.",
+     "Although she was tired, she finished it.",
+     "Even though she was tired, she finished it.",
+     "Despite being tired, she finished it.",
+     "Despite being tired, she still finished.",
+     "Despite being tired, she finished the work.",
+     "She still finished despite being tired."
+    ]
+   },
+   {
+    "vi": "Tôi vẫn còn nhớ ngày chúng ta gặp nhau.",
+    "answers": [
+     "I still remember the day we met.",
+     "I still remember the day when we met."
+    ]
+   },
+   {
+    "vi": "Vì vậy, tôi đề nghị thay thang máy.",
+    "answers": [
+     "Therefore, I suggest replacing the elevator.",
+     "Therefore, I suggest that we replace the elevator.",
+     "Therefore, I suggest replacing the lift."
+    ]
+   },
+   {
+    "audio_id": "e255-d03",
+    "answers": [
+     "Three million a month, not including electricity and water."
+    ]
+   },
+   {
+    "audio_id": "e245-d01",
+    "answers": [
+     "Close your eyes. Which place do you remember best?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết thư cho một người bạn nước ngoài về gia đình, tiền nong và phong tục ở nơi bạn sống.",
+   "size": "7–8 câu",
+   "words": 60
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phỏng vấn kiểm tra tháng 9: Bất chấp: despite, Để mà: so that, in order to, Được và mất, Lên kế hoạch chuyến đi, Khác biệt văn hóa, Phép lịch sự khi làm khách, Sự cố khi ở nước ngoài, Chuyến đi để đời",
+  "role": "giám khảo thân thiện"
+ },
+ "pron": {
+  "title": "Âm cuối làm nguyên âm dài hay ngắn",
+  "explain": "Trước âm cuối rung như /b/, /d/, /g/, /v/, /z/, nguyên âm đọc dài hơn: bag dài, back ngắn. Người nghe phân biệt hai từ nhờ độ dài đó, và âm cuối vẫn phải đọc.",
+  "words": [
+   {
+    "id": "w45-01",
+    "en": "bag",
+    "ipa": "bæɡ"
+   },
+   {
+    "id": "w45-02",
+    "en": "back",
+    "ipa": "bæk"
+   },
+   {
+    "id": "w45-03",
+    "en": "bad",
+    "ipa": "bæd"
+   },
+   {
+    "id": "w45-04",
+    "en": "bat",
+    "ipa": "bæt"
+   },
+   {
+    "id": "w45-05",
+    "en": "eyes",
+    "ipa": "aɪz"
+   },
+   {
+    "id": "w45-06",
+    "en": "ice",
+    "ipa": "aɪs"
+   },
+   {
+    "id": "w45-07",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w45-08",
+    "en": "safe",
+    "ipa": "seɪf"
+   }
+  ]
+ }
+}

@@ -1,0 +1,481 @@
+{
+ "day": 358,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Ôn: nêu ý kiến",
+ "hero": "💭",
+ "goal": "Trình bày một quan điểm đủ lý lẽ và đáp ý trái.",
+ "vocab": [
+  {
+   "id": "e358-v01",
+   "en": "justify",
+   "vi": "đưa lý lẽ bênh vực",
+   "emoji": "🛡️",
+   "ipa": "ˈdʒʌstɪˌfaɪ"
+  },
+  {
+   "id": "e358-v02",
+   "en": "nuance",
+   "vi": "sắc thái tinh tế",
+   "emoji": "🎨",
+   "ipa": "nuːɑːns"
+  },
+  {
+   "id": "e358-v03",
+   "en": "open-minded",
+   "vi": "cởi mở đón ý khác",
+   "emoji": "🪟",
+   "ipa": "ˈoʊpən ˈmaɪndɪd"
+  },
+  {
+   "id": "e358-v04",
+   "en": "prejudice",
+   "vi": "định kiến",
+   "emoji": "🕶️",
+   "ipa": "ˈprɛdʒuːdɪs"
+  },
+  {
+   "id": "e358-v05",
+   "en": "consensus",
+   "vi": "sự đồng thuận chung",
+   "emoji": "🤝",
+   "ipa": "kənˈsɛnsəs"
+  },
+  {
+   "id": "e358-v06",
+   "en": "controversial",
+   "vi": "gây tranh cãi",
+   "emoji": "🔥",
+   "ipa": "ˌkɑːntrəˈvɜːrʃəl"
+  },
+  {
+   "id": "e358-v07",
+   "en": "weigh in",
+   "vi": "góp thêm tiếng nói",
+   "emoji": "🗣️",
+   "ipa": "weɪ ɪn"
+  },
+  {
+   "id": "e358-v08",
+   "en": "agree to disagree",
+   "vi": "ai giữ ý nấy",
+   "emoji": "🫱",
+   "ipa": "əˈɡriː tuː ˌdɪsəˈɡriː"
+  },
+  {
+   "id": "e358-v09",
+   "en": "beside the point",
+   "vi": "không ăn nhập gì",
+   "emoji": "🧭",
+   "ipa": "bɪˈsaɪd ðə pɔɪnt"
+  },
+  {
+   "id": "e358-v10",
+   "en": "change your mind",
+   "vi": "đổi ý kiến",
+   "emoji": "🔄",
+   "ipa": "tʃeɪndʒ jʊr maɪnd"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e358-p01",
+   "en": "I used to think so, but I've changed my mind.",
+   "vi": "Trước tôi nghĩ vậy nhưng giờ đổi ý rồi.",
+   "reply_en": "What changed it?"
+  },
+  {
+   "id": "e358-p02",
+   "en": "That's a controversial question.",
+   "vi": "Câu đó dễ cãi nhau đấy.",
+   "reply_en": "So what do you think?"
+  },
+  {
+   "id": "e358-p03",
+   "en": "I can see it from both sides.",
+   "vi": "Tôi hiểu được cả hai phía.",
+   "reply_en": "But choose one."
+  },
+  {
+   "id": "e358-p04",
+   "en": "Let's agree to disagree.",
+   "vi": "Thôi ta ai giữ ý nấy.",
+   "reply_en": "Fine by me."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn: một ý kiến trọn vẹn",
+  "explain_vi": "Nêu ý (In my view), lý do (because), ví dụ (For instance), ý ngược (Admittedly), kết (So on balance). Đủ năm bước là thành lời phát biểu chắc chắn.",
+  "examples": [
+   "Admittedly, it is expensive.",
+   "On balance, I'm in favor."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e358-v01",
+   "say": "justify",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "định kiến",
+    "đưa lý lẽ bênh vực",
+    "ai giữ ý nấy"
+   ],
+   "answer": "đưa lý lẽ bênh vực",
+   "show": "justify: đưa lý lẽ bênh vực"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e358-v02",
+   "say": "nuance",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sắc thái tinh tế",
+    "góp thêm tiếng nói",
+    "đổi ý kiến"
+   ],
+   "answer": "sắc thái tinh tế",
+   "show": "nuance: sắc thái tinh tế"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e358-v08",
+   "say": "agree to disagree",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "agree to disagree",
+    "change your mind",
+    "weigh in"
+   ],
+   "answer": "agree to disagree",
+   "show": "agree to disagree: ai giữ ý nấy"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e358-v07",
+   "say": "weigh in",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "weigh in",
+    "beside the point",
+    "open-minded"
+   ],
+   "answer": "weigh in",
+   "show": "weigh in: góp thêm tiếng nói"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "change your mind",
+     "đổi ý kiến"
+    ],
+    [
+     "beside the point",
+     "không ăn nhập gì"
+    ],
+    [
+     "prejudice",
+     "định kiến"
+    ],
+    [
+     "consensus",
+     "sự đồng thuận chung"
+    ],
+    [
+     "nuance",
+     "sắc thái tinh tế"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sự đồng thuận chung",
+   "options": [
+    "beside the point",
+    "agree to disagree",
+    "consensus"
+   ],
+   "answer": "consensus"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đổi ý kiến",
+   "options": [
+    "change your mind",
+    "controversial",
+    "nuance"
+   ],
+   "answer": "change your mind"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ balance, I think it's a good idea.",
+   "options": [
+    "At",
+    "In",
+    "On"
+   ],
+   "answer": "On",
+   "show": "On balance, I think it's a good idea."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That's beside the ___.",
+   "options": [
+    "point",
+    "place",
+    "line"
+   ],
+   "answer": "point",
+   "show": "That's beside the point."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've changed my ___.",
+   "options": [
+    "head",
+    "brain",
+    "mind"
+   ],
+   "answer": "mind",
+   "show": "I've changed my mind."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm open ___ suggestions.",
+   "options": [
+    "for",
+    "of",
+    "to"
+   ],
+   "answer": "to",
+   "show": "I'm open to suggestions."
+  },
+  {
+   "type": "arrange",
+   "vi": "Thôi ta ai giữ ý nấy.",
+   "words": [
+    "disagree",
+    "to",
+    "let's",
+    "agree"
+   ],
+   "answer": "let's agree to disagree",
+   "show": "Let's agree to disagree."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi hiểu được cả hai phía.",
+   "words": [
+    "I",
+    "can",
+    "see",
+    "it",
+    "sides",
+    "both",
+    "from"
+   ],
+   "answer": "I can see it from both sides",
+   "show": "I can see it from both sides."
+  },
+  {
+   "type": "type",
+   "audio_id": "e358-p03",
+   "say": "I can see it from both sides.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I can see it from both sides."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e358-d01",
+     "who": "A",
+     "en": "Should children learn to cook at school?",
+     "vi": ""
+    },
+    {
+     "id": "e358-d02",
+     "who": "B",
+     "en": "Definitely. It's a skill they'll use every day.",
+     "vi": ""
+    },
+    {
+     "id": "e358-d03",
+     "who": "A",
+     "en": "Isn't that the family's job?",
+     "vi": ""
+    },
+    {
+     "id": "e358-d04",
+     "who": "B",
+     "en": "In theory. But not every family has the time.",
+     "vi": ""
+    },
+    {
+     "id": "e358-d05",
+     "who": "A",
+     "en": "Schools don't have time either.",
+     "vi": ""
+    },
+    {
+     "id": "e358-d06",
+     "who": "B",
+     "en": "Admittedly. Something would have to go.",
+     "vi": ""
+    },
+    {
+     "id": "e358-d07",
+     "who": "A",
+     "en": "What would you remove?",
+     "vi": ""
+    },
+    {
+     "id": "e358-d08",
+     "who": "B",
+     "en": "Nothing that I'd say aloud in front of a math teacher.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the second speaker support?",
+     "options": [
+      "Longer school days",
+      "Cooking lessons at school",
+      "More math"
+     ],
+     "answer": "Cooking lessons at school"
+    },
+    {
+     "q": "What does the speaker admit?",
+     "options": [
+      "Families always have time",
+      "Cooking is not useful",
+      "Something else would have to be dropped"
+     ],
+     "answer": "Something else would have to be dropped"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r358",
+   "text": "I have a friend with whom I have never agreed about anything. She thinks that young people should live with their parents until they marry; I think that a year alone teaches them where soup comes from. She would ban motorbikes from the town center; I sell helmets there. We have been arguing every Thursday for nine years, and people who overhear us assume that we dislike each other. In fact I trust her more than anyone. When I have a bad idea, everyone else says that it is interesting. She says that it is bad and gives three reasons, and she is right about two. Last month, for the first time, she announced that on one point I had persuaded her. I was so alarmed that I immediately began to argue the other side. She noticed. We were both greatly relieved.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How often do the two friends argue?",
+     "options": [
+      "Every Thursday",
+      "Once a year",
+      "Every day"
+     ],
+     "answer": "Every Thursday"
+    },
+    {
+     "q": "Why was the writer alarmed?",
+     "options": [
+      "The friend stopped coming",
+      "The friend suddenly agreed",
+      "The friend was angry"
+     ],
+     "answer": "The friend suddenly agreed"
+    },
+    {
+     "q": "What does the friend do when the writer has a bad idea?",
+     "options": [
+      "Says nothing",
+      "Says so and gives reasons",
+      "Says it is interesting"
+     ],
+     "answer": "Says so and gives reasons"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi đã đổi ý rồi.",
+    "answers": [
+     "I have changed my mind.",
+     "I changed my mind."
+    ]
+   },
+   {
+    "vi": "Tôi hiểu được cả hai phía.",
+    "answers": [
+     "I can see both sides.",
+     "I can understand both sides.",
+     "I can see it from both sides."
+    ]
+   },
+   {
+    "audio_id": "e358-d04",
+    "answers": [
+     "In theory. But not every family has the time."
+    ]
+   },
+   {
+    "audio_id": "e358-d03",
+    "answers": [
+     "Isn't that the family's job?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Trường học có nên dạy nấu ăn không? Viết ý kiến trọn vẹn của bạn.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tranh luận xem trường có nên dạy nấu ăn",
+  "role": "một người luôn hỏi ngược lại"
+ },
+ "pron": {
+  "title": "Ôn lại những âm khó",
+  "explain": "Đọc lại những thứ đã luyện: âm cuối, /θ/ và /ð/, /ɪ/ và /iː/, /ʃ/ và /ʒ/. Chậm mà rõ vẫn hơn nhanh mà rơi âm.",
+  "words": [
+   {
+    "id": "w60-01",
+    "en": "think",
+    "ipa": "θɪŋk"
+   },
+   {
+    "id": "w60-02",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w60-03",
+    "en": "ship",
+    "ipa": "ʃɪp"
+   },
+   {
+    "id": "w60-04",
+    "en": "sheep",
+    "ipa": "ʃiːp"
+   },
+   {
+    "id": "w60-05",
+    "en": "last night",
+    "ipa": "læst naɪt"
+   },
+   {
+    "id": "w60-06",
+    "en": "usually",
+    "ipa": "ˈjuːʒuːəli"
+   },
+   {
+    "id": "w60-07",
+    "en": "walked",
+    "ipa": "wɔːkt"
+   }
+  ]
+ }
+}

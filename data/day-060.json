@@ -1,294 +1,810 @@
 {
-  "day": 60,
-  "month": 2,
-  "type": "test",
-  "level": "A1+",
-  "title": "Kiểm tra tháng 2",
-  "hero": "🏆",
-  "goal": "Hoàn thành bài kiểm tra nói 5-8 phút và biết mình đang ở đâu.",
-  "vocab": [
-    {
-      "id": "d055-v01",
-      "en": "shirt",
-      "vi": "áo sơ mi",
-      "pron_vi": "sớt",
-      "emoji": "👔"
-    },
-    {
-      "id": "d055-v02",
-      "en": "pants",
-      "vi": "quần dài",
-      "pron_vi": "pan-x",
-      "emoji": "👖"
-    },
-    {
-      "id": "d056-v01",
-      "en": "size",
-      "vi": "cỡ",
-      "pron_vi": "xai-z",
-      "emoji": "📏"
-    },
-    {
-      "id": "d056-v02",
-      "en": "try on",
-      "vi": "thử (đồ)",
-      "pron_vi": "trai ôn",
-      "emoji": "👗"
-    },
-    {
-      "id": "d057-v01",
-      "en": "sunny",
-      "vi": "có nắng",
-      "pron_vi": "xăn-ni",
-      "emoji": "☀️"
-    },
-    {
-      "id": "d057-v02",
-      "en": "rainy",
-      "vi": "có mưa",
-      "pron_vi": "rây-ni",
-      "emoji": "🌧️"
-    },
-    {
-      "id": "d058-v01",
-      "en": "spring",
-      "vi": "mùa xuân",
-      "pron_vi": "xờ-pring",
-      "emoji": "🌸"
-    },
-    {
-      "id": "d058-v02",
-      "en": "summer",
-      "vi": "mùa hè",
-      "pron_vi": "xăm-mơ",
-      "emoji": "🏖️"
-    },
-    {
-      "id": "d059-v01",
-      "en": "hiking",
-      "vi": "đi bộ đường dài",
-      "pron_vi": "hai-kinh",
-      "emoji": "🥾"
-    },
-    {
-      "id": "d059-v02",
-      "en": "cooking",
-      "vi": "nấu ăn (sở thích)",
-      "pron_vi": "cúc-kinh",
-      "emoji": "👩‍🍳"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d033-p01",
-      "en": "What time do you have lunch?",
-      "vi": "Mấy giờ bạn ăn trưa?",
-      "reply_en": "At twelve."
-    },
-    {
-      "id": "d039-p01",
-      "en": "I need some vegetables.",
-      "vi": "Tôi cần ít rau.",
-      "reply_en": "OK, over there."
-    },
-    {
-      "id": "d045-p01",
-      "en": "Can you ride a bike?",
-      "vi": "Bạn đi xe đạp được không?",
-      "reply_en": "Yes, I can."
-    },
-    {
-      "id": "d051-p01",
-      "en": "First, wash the rice.",
-      "vi": "Đầu tiên, vo gạo.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d057-p01",
-      "en": "It's sunny today.",
-      "vi": "Hôm nay trời nắng.",
-      "reply_en": "It's beautiful."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Chuẩn bị kiểm tra",
-    "explain_vi": "Hôm nay làm bài kiểm tra nói. Đừng lo sai, mục đích là biết mình cần ôn gì. Trả lời bằng câu rõ, đầy đủ.",
-    "examples": []
+ "day": 60,
+ "month": 2,
+ "type": "test",
+ "level": "A1",
+ "title": "Kiểm tra tháng 2",
+ "hero": "🎯",
+ "goal": "Kiểm tra từ, ngữ pháp, nghe, đọc, viết và nói của cả tháng.",
+ "vocab": [
+  {
+   "id": "e036-v09",
+   "en": "leg",
+   "vi": "cẳng chân",
+   "emoji": "🦵",
+   "ipa": "lɛɡ"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d059-v02",
-      "options": [
-        "cooking",
-        "hiking",
-        "shirt"
-      ],
-      "answer": "cooking"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d058-v02",
-      "options": [
-        "summer",
-        "try on",
-        "spring"
-      ],
-      "answer": "summer"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d055-v02",
-      "options": [
-        "cooking",
-        "pants",
-        "rainy"
-      ],
-      "answer": "pants"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d056-v01",
-      "options": [
-        "cooking",
-        "rainy",
-        "size"
-      ],
-      "answer": "size"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "rainy",
-          "có mưa"
-        ],
-        [
-          "spring",
-          "mùa xuân"
-        ],
-        [
-          "pants",
-          "quần dài"
-        ],
-        [
-          "shirt",
-          "áo sơ mi"
-        ],
-        [
-          "summer",
-          "mùa hè"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "mùa hè",
-      "options": [
-        "summer",
-        "spring",
-        "hiking"
-      ],
-      "answer": "summer"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nấu ăn (sở thích)",
-      "options": [
-        "cooking",
-        "hiking",
-        "pants"
-      ],
-      "answer": "cooking"
-    },
-    {
-      "type": "arrange",
-      "vi": "Mấy giờ bạn ăn trưa?",
-      "words": [
-        "you",
-        "lunch?",
-        "have",
-        "do",
-        "time",
-        "What"
-      ],
-      "answer": "What time do you have lunch?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi cần ít rau.",
-      "words": [
-        "need",
-        "vegetables.",
-        "some",
-        "I"
-      ],
-      "answer": "I need some vegetables."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn đi xe đạp được không?",
-      "words": [
-        "Can",
-        "a",
-        "you",
-        "ride",
-        "bike?"
-      ],
-      "answer": "Can you ride a bike?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đầu tiên, vo gạo.",
-      "words": [
-        "rice.",
-        "the",
-        "First,",
-        "wash"
-      ],
-      "answer": "First, wash the rice."
-    },
-    {
-      "type": "arrange",
-      "vi": "Hôm nay trời nắng.",
-      "words": [
-        "today.",
-        "It's",
-        "sunny"
-      ],
-      "answer": "It's sunny today."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What time do you have ____?",
-      "options": [
-        "lunch",
-        "sunny",
-        "shirt"
-      ],
-      "answer": "lunch"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I need ____ vegetables.",
-      "options": [
-        "shirt",
-        "some",
-        "spring"
-      ],
-      "answer": "some"
-    }
-  ],
-  "review_from": [
-    55,
-    56,
-    57,
-    58,
-    59
-  ],
-  "speaking": {
-    "scenario_vi": "Kiểm tra tháng 2",
-    "minutes": 20,
-    "prompt": "Bạn là giám khảo tiếng Anh chuyên nghiệp, thân thiện, quen đánh giá người lớn Việt Nam học theo lộ trình. Hôm nay là NGÀY 60/180: KIỂM TRA THÁNG 2, trình độ A1+, thời lượng khoảng 5-8 phút.\n\nNHIỆM VỤ: phỏng vấn học viên bằng tiếng Anh, hỏi lần lượt khoảng 10-12 câu về các chủ đề: Vệ sinh, tắm rửa, thay đồ; Buổi tối, đi ngủ; Đi chợ, siêu thị; Chăm con; Quy tắc trong nhà; Thịt, cá, gia vị; Khẩu vị, dị ứng, ăn kiêng; Thời tiết. Câu hỏi tăng dần độ khó.\n\nQUY TẮC:\n1. Nói chậm và rõ. Nếu học viên không hiểu, nhắc lại chậm hơn một lần.\n2. TRONG KHI KIỂM TRA không sửa lỗi, chỉ ghi nhận. Có thể động viên ngắn.\n3. Nếu học viên im lặng quá lâu, gợi ý 1 câu mẫu rồi chuyển câu khác.\n4. Kết thúc, nhận xét bằng tiếng Việt: chấm trên 10 cho 4 tiêu chí (phát âm, từ vựng, ngữ pháp, phản xạ và độ trôi chảy), liệt kê 5 lỗi hay gặp nhất, nêu 3 chủ đề nên ôn lại nếu điểm thấp, và kết luận: ĐẠT (trên 6/10) hoặc CẦN ÔN LẠI TRƯỚC KHI SANG GIAI ĐOẠN SAU.\n5. Bắt đầu ngay bằng lời chào và câu hỏi đầu tiên."
+  {
+   "id": "e046-v03",
+   "en": "for now",
+   "vi": "tạm thời lúc này",
+   "emoji": "⏸️",
+   "ipa": "fɔːr naʊ"
+  },
+  {
+   "id": "e039-v06",
+   "en": "bus stop",
+   "vi": "trạm xe buýt",
+   "emoji": "🚏",
+   "ipa": "bʌs stɑːp"
+  },
+  {
+   "id": "e056-v09",
+   "en": "after meals",
+   "vi": "sau bữa ăn",
+   "emoji": "🍽️",
+   "ipa": "ˈæftər miːlz"
+  },
+  {
+   "id": "e036-v03",
+   "en": "nose",
+   "vi": "cái mũi",
+   "emoji": "👃",
+   "ipa": "noʊz"
+  },
+  {
+   "id": "e033-v09",
+   "en": "free time",
+   "vi": "thời gian rảnh",
+   "emoji": "🕰️",
+   "ipa": "friː taɪm"
+  },
+  {
+   "id": "e049-v03",
+   "en": "fork",
+   "vi": "cái nĩa",
+   "emoji": "🍴",
+   "ipa": "fɔːrk"
+  },
+  {
+   "id": "e052-v02",
+   "en": "shelf",
+   "vi": "cái kệ",
+   "emoji": "📚",
+   "ipa": "ʃɛlf"
+  },
+  {
+   "id": "e042-v06",
+   "en": "sink",
+   "vi": "bồn rửa",
+   "emoji": "~sink",
+   "ipa": "sɪŋk"
+  },
+  {
+   "id": "e033-v03",
+   "en": "singing",
+   "vi": "ca hát",
+   "emoji": "🎤",
+   "ipa": "ˈsɪŋɪŋ"
+  },
+  {
+   "id": "e036-v02",
+   "en": "ear",
+   "vi": "cái tai",
+   "emoji": "👂",
+   "ipa": "ɪr"
+  },
+  {
+   "id": "e059-v03",
+   "en": "in the evening",
+   "vi": "vào buổi tối",
+   "emoji": "🌆",
+   "ipa": "ɪn ðə ˈiːvnɪŋ"
+  },
+  {
+   "id": "e040-v06",
+   "en": "bridge",
+   "vi": "cây cầu",
+   "emoji": "🌉",
+   "ipa": "brɪdʒ"
+  },
+  {
+   "id": "e041-v02",
+   "en": "train",
+   "vi": "tàu hỏa",
+   "emoji": "🚆",
+   "ipa": "treɪn"
+  },
+  {
+   "id": "e055-v05",
+   "en": "throat",
+   "vi": "cổ họng",
+   "emoji": "~body:throat",
+   "ipa": "θroʊt"
+  },
+  {
+   "id": "e035-v02",
+   "en": "sleep in",
+   "vi": "ngủ nướng",
+   "emoji": "😴",
+   "ipa": "sliːp ɪn"
+  },
+  {
+   "id": "e036-v10",
+   "en": "foot",
+   "vi": "bàn chân",
+   "emoji": "🦶",
+   "ipa": "fʊt"
+  },
+  {
+   "id": "e052-v10",
+   "en": "plastic bag",
+   "vi": "túi ni lông",
+   "emoji": "🛍️",
+   "ipa": "ˈplæstɪk bæɡ"
+  },
+  {
+   "id": "e031-v05",
+   "en": "never",
+   "vi": "không bao giờ",
+   "emoji": "~freq:0",
+   "ipa": "ˈnɛvər"
+  },
+  {
+   "id": "e042-v03",
+   "en": "toothpaste",
+   "vi": "kem đánh răng",
+   "emoji": "~toothpaste",
+   "ipa": "ˈtuːθpeɪst"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e033-p03",
+   "en": "She enjoys walking in the evening.",
+   "vi": "Cô ấy thích đi bộ buổi tối.",
+   "reply_en": "That's relaxing."
+  },
+  {
+   "id": "e049-p04",
+   "en": "The sun is very hot today.",
+   "vi": "Hôm nay mặt trời nóng lắm.",
+   "reply_en": "Yes, stay inside."
+  },
+  {
+   "id": "e032-p03",
+   "en": "I call my mother three times a week.",
+   "vi": "Một tuần tôi gọi cho mẹ ba lần.",
+   "reply_en": "She must be happy."
+  },
+  {
+   "id": "e034-p02",
+   "en": "I call her every night.",
+   "vi": "Tối nào tôi cũng gọi cho cô ấy.",
+   "reply_en": "That's sweet."
+  },
+  {
+   "id": "e057-p01",
+   "en": "Would you like to come to my party?",
+   "vi": "Bạn đến dự tiệc của tôi nhé?",
+   "reply_en": "I'd love to. When is it?"
+  },
+  {
+   "id": "e035-p01",
+   "en": "What do you do on weekends?",
+   "vi": "Cuối tuần bạn làm gì?",
+   "reply_en": "I usually stay home and rest."
+  },
+  {
+   "id": "e057-p02",
+   "en": "Let's have a picnic on Sunday.",
+   "vi": "Chủ nhật đi dã ngoại đi.",
+   "reply_en": "Sounds good!"
+  },
+  {
+   "id": "e046-p02",
+   "en": "What are you doing this week?",
+   "vi": "Tuần này bạn đang làm gì?",
+   "reply_en": "I'm staying with my parents."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Những điểm đã học tháng này",
+  "explain_vi": "a, an, the • some và any • How much và How many • Hỏi chỗ và trả tiền • I'd like và I'll have • I have... và ... hurts • should + động từ nguyên mẫu • Rủ và mời • do và make • Nối câu theo trình tự",
+  "examples": [
+   "I have a toothache.",
+   "You should rest.",
+   "Let's go.",
+   "I do the dishes.",
+   "First, I wake up."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e036-v09",
+   "say": "leg",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🦶",
+    "🦵",
+    "~toothpaste",
+    "👂"
+   ],
+   "answer": "🦵",
+   "show": "leg: cẳng chân"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e042-v06",
+   "say": "sink",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "👂",
+    "🦶",
+    "👃",
+    "~sink"
+   ],
+   "answer": "~sink",
+   "show": "sink: bồn rửa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e035-v02",
+   "say": "sleep in",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "kem đánh răng",
+    "ngủ nướng",
+    "bàn chân"
+   ],
+   "answer": "ngủ nướng",
+   "show": "sleep in: ngủ nướng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e036-v03",
+   "say": "nose",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cái mũi",
+    "cái nĩa",
+    "cẳng chân"
+   ],
+   "answer": "cái mũi",
+   "show": "nose: cái mũi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e056-v09",
+   "say": "after meals",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sau bữa ăn",
+    "cây cầu",
+    "bồn rửa"
+   ],
+   "answer": "sau bữa ăn",
+   "show": "after meals: sau bữa ăn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e036-v09",
+   "say": "leg",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "leg",
+    "sleep in",
+    "nose"
+   ],
+   "answer": "leg",
+   "show": "leg: cẳng chân"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e046-v03",
+   "say": "for now",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "nose",
+    "for now",
+    "free time"
+   ],
+   "answer": "for now",
+   "show": "for now: tạm thời lúc này"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "sleep in",
+     "ngủ nướng"
+    ],
+    [
+     "in the evening",
+     "vào buổi tối"
+    ],
+    [
+     "train",
+     "tàu hỏa"
+    ],
+    [
+     "leg",
+     "cẳng chân"
+    ],
+    [
+     "shelf",
+     "cái kệ"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "singing",
+     "ca hát"
+    ],
+    [
+     "plastic bag",
+     "túi ni lông"
+    ],
+    [
+     "after meals",
+     "sau bữa ăn"
+    ],
+    [
+     "sink",
+     "bồn rửa"
+    ],
+    [
+     "toothpaste",
+     "kem đánh răng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ca hát",
+   "options": [
+    "singing",
+    "bus stop",
+    "nose"
+   ],
+   "answer": "singing"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "không bao giờ",
+   "options": [
+    "never",
+    "toothpaste",
+    "in the evening"
+   ],
+   "answer": "never"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bàn chân",
+   "options": [
+    "free time",
+    "bus stop",
+    "foot"
+   ],
+   "answer": "foot"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can I speak ___ Tom?",
+   "options": [
+    "to",
+    "at",
+    "for"
+   ],
+   "answer": "to",
+   "show": "Can I speak to Tom?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Where can I ___ the sugar?",
+   "options": [
+    "found",
+    "find",
+    "to find"
+   ],
+   "answer": "find",
+   "show": "Where can I find the sugar?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please ___ your bed.",
+   "options": [
+    "do",
+    "build",
+    "make"
+   ],
+   "answer": "make",
+   "show": "Please make your bed."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How often should I ___ this?",
+   "options": [
+    "take",
+    "taking",
+    "to take"
+   ],
+   "answer": "take",
+   "show": "How often should I take this?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ home on Sundays.",
+   "options": [
+    "stays",
+    "stay",
+    "staying"
+   ],
+   "answer": "stay",
+   "show": "I stay home on Sundays."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Sorry, you ___ sit here. It's my seat.",
+   "options": [
+    "aren't",
+    "don't",
+    "can't"
+   ],
+   "answer": "can't",
+   "show": "Sorry, you can't sit here. It's my seat."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ are good for you.",
+   "options": [
+    "A eggs",
+    "Eggs",
+    "An egg"
+   ],
+   "answer": "Eggs",
+   "show": "Eggs are good for you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We are hungry. Can you cook for ___?",
+   "options": [
+    "our",
+    "us",
+    "we"
+   ],
+   "answer": "us",
+   "show": "We are hungry. Can you cook for us?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Hello, ___ is Mai.",
+   "options": [
+    "I",
+    "he",
+    "this"
+   ],
+   "answer": "this",
+   "show": "Hello, this is Mai."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ straight for two blocks.",
+   "options": [
+    "Go",
+    "Goes",
+    "Going"
+   ],
+   "answer": "Go",
+   "show": "Go straight for two blocks."
+  },
+  {
+   "type": "arrange",
+   "vi": "Hôm nay mặt trời nóng lắm.",
+   "words": [
+    "today",
+    "sun",
+    "hot",
+    "is",
+    "the",
+    "very"
+   ],
+   "answer": "the sun is very hot today",
+   "show": "The sun is very hot today.",
+   "also": [
+    "today the sun is very hot"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Tối nào tôi cũng gọi cho cô ấy.",
+   "words": [
+    "call",
+    "night",
+    "her",
+    "every",
+    "I"
+   ],
+   "answer": "I call her every night",
+   "show": "I call her every night.",
+   "also": [
+    "every night i call her"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy thích đi bộ buổi tối.",
+   "words": [
+    "enjoys",
+    "in",
+    "evening",
+    "she",
+    "the",
+    "walking"
+   ],
+   "answer": "she enjoys walking in the evening",
+   "show": "She enjoys walking in the evening.",
+   "also": [
+    "in the evening she enjoys walking"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e035-p01",
+   "say": "What do you do on weekends?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "What do you do on weekends?"
+  }
+ ],
+ "review_from": [
+  55,
+  56,
+  57,
+  58,
+  59
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e049-d01",
+     "who": "A",
+     "en": "What are you looking for?",
+     "vi": "Anh đang tìm gì vậy?"
+    },
+    {
+     "id": "e049-d02",
+     "who": "B",
+     "en": "A spoon. No, two spoons.",
+     "vi": "Một cái thìa. À không, hai cái."
+    },
+    {
+     "id": "e049-d03",
+     "who": "A",
+     "en": "The spoons are in the drawer next to the stove.",
+     "vi": "Thìa ở trong ngăn kéo cạnh bếp."
+    },
+    {
+     "id": "e049-d04",
+     "who": "B",
+     "en": "Thanks. And where's the big pan?",
+     "vi": "Cảm ơn. Cái chảo to đâu?"
+    },
+    {
+     "id": "e049-d05",
+     "who": "A",
+     "en": "It's on the wall. Can you take a plate, too?",
+     "vi": "Treo trên tường. Anh lấy luôn cái đĩa nhé?"
+    },
+    {
+     "id": "e049-d06",
+     "who": "B",
+     "en": "Sure. The blue one?",
+     "vi": "Được. Cái màu xanh à?"
+    },
+    {
+     "id": "e058-d01",
+     "who": "A",
+     "en": "Let's clean the house today.",
+     "vi": "Hôm nay mình dọn nhà đi."
+    },
+    {
+     "id": "e058-d02",
+     "who": "B",
+     "en": "Okay. I'll do the laundry.",
+     "vi": "Được. Em giặt đồ."
+    },
+    {
+     "id": "e058-d03",
+     "who": "A",
+     "en": "I can sweep and mop the floor.",
+     "vi": "Anh quét và lau nhà."
+    },
+    {
+     "id": "e058-d04",
+     "who": "B",
+     "en": "Good. Who's going to do the dishes?",
+     "vi": "Tốt. Ai rửa bát đây?"
+    },
+    {
+     "id": "e058-d05",
+     "who": "A",
+     "en": "How about the children?",
+     "vi": "Cho bọn trẻ rửa nhé?"
+    },
+    {
+     "id": "e058-d06",
+     "who": "B",
+     "en": "Great idea. They can water the plants, too.",
+     "vi": "Ý hay. Bọn nó tưới cây luôn."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Thìa để ở đâu?",
+     "options": [
+      "trong tủ lạnh",
+      "trong ngăn kéo cạnh bếp",
+      "trên tường"
+     ],
+     "answer": "trong ngăn kéo cạnh bếp"
+    },
+    {
+     "q": "Cái chảo to ở đâu?",
+     "options": [
+      "trong ngăn kéo",
+      "dưới bồn rửa",
+      "trên tường"
+     ],
+     "answer": "trên tường"
+    },
+    {
+     "q": "Người vợ làm gì?",
+     "options": [
+      "giặt đồ",
+      "rửa bát",
+      "lau nhà"
+     ],
+     "answer": "giặt đồ"
+    },
+    {
+     "q": "Bọn trẻ làm những gì?",
+     "options": [
+      "đổ rác",
+      "rửa bát và tưới cây",
+      "quét nhà"
+     ],
+     "answer": "rửa bát và tưới cây"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r060",
+   "text": "My name is Tuan and I work at a small hotel in Da Nang. Every morning I get up at six and go to work by motorbike. It takes fifteen minutes. At the hotel, I help the guests. Right now a woman from Australia is standing at my desk. She has a cold. \"Is there a pharmacy near here?\" she asks. \"Yes,\" I say. \"Go straight and turn left. It's across from the bank. You should drink warm water and rest.\" She smiles. \"Can I have some tea, please?\" \"Of course.\" I can't speak English very well, but I can help people, and I like helping them.",
+   "vi": "Tôi tên Tuấn, làm ở một khách sạn nhỏ tại Đà Nẵng. Sáng nào tôi cũng dậy lúc 6 giờ và đi làm bằng xe máy, mất 15 phút. Ở khách sạn tôi giúp khách. Lúc này một phụ nữ từ Úc đang đứng ở quầy. Chị bị cảm. \"Gần đây có hiệu thuốc không?\" Tôi đáp: \"Có. Đi thẳng rồi rẽ trái, đối diện ngân hàng. Chị nên uống nước ấm và nghỉ ngơi.\" Chị cười: \"Cho tôi ít trà được không?\" \"Được chứ.\" Tiếng Anh của tôi chưa giỏi, nhưng tôi giúp được người khác và tôi thích điều đó.",
+   "questions": [
+    {
+     "q": "Tuấn làm việc ở đâu?",
+     "options": [
+      "hiệu thuốc",
+      "khách sạn",
+      "ngân hàng"
+     ],
+     "answer": "khách sạn"
+    },
+    {
+     "q": "Người phụ nữ bị gì?",
+     "options": [
+      "mất ví",
+      "cảm",
+      "lạc đường"
+     ],
+     "answer": "cảm"
+    },
+    {
+     "q": "Tuấn khuyên chị làm gì?",
+     "options": [
+      "uống cà phê",
+      "uống nước ấm và nghỉ",
+      "đi bộ"
+     ],
+     "answer": "uống nước ấm và nghỉ"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Hôm nay tôi không đi làm.",
+    "answers": [
+     "I am not working today.",
+     "I am not going to work today."
+    ]
+   },
+   {
+    "vi": "Cô ấy đang mặc váy liền màu đỏ.",
+    "answers": [
+     "She is wearing a red dress."
+    ]
+   },
+   {
+    "vi": "Bạn đang chờ ai?",
+    "answers": [
+     "Who are you waiting for?"
+    ]
+   },
+   {
+    "vi": "Đầu tiên, tôi làm bữa sáng.",
+    "answers": [
+     "First, I make breakfast.",
+     "First I cook breakfast."
+    ]
+   },
+   {
+    "vi": "Cho tôi một chai nước.",
+    "answers": [
+     "A bottle of water, please.",
+     "Can I have a bottle of water, please?",
+     "I would like a bottle of water."
+    ]
+   },
+   {
+    "vi": "Tôi đang quét nhà.",
+    "answers": [
+     "I am sweeping the floor."
+    ]
+   },
+   {
+    "audio_id": "e049-d02",
+    "answers": [
+     "A spoon. No, two spoons."
+    ]
+   },
+   {
+    "audio_id": "e058-d04",
+    "answers": [
+     "Good. Who's going to do the dishes?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết một ngày bình thường của bạn, từ lúc dậy đến lúc đi ngủ.",
+   "size": "4–5 câu",
+   "words": 20
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phỏng vấn kiểm tra tháng 2: Bao nhiêu? How much, How many, Đi siêu thị, Ở nhà hàng, Cơ thể và cơn đau, Ở hiệu thuốc và lời khuyên, Rủ rê và lời mời, Việc nhà, Một ngày của tôi",
+  "role": "giám khảo thân thiện"
+ },
+ "pron": {
+  "title": "Âm dài /iː/ và âm ngắn /ɪ/",
+  "explain": "sheep đọc dài, miệng cười; ship đọc ngắn, miệng thả lỏng. Nhầm là đổi nghĩa: leave và live, feel và fill.",
+  "words": [
+   {
+    "id": "w10-01",
+    "en": "leave",
+    "ipa": "liːv"
+   },
+   {
+    "id": "w10-02",
+    "en": "live",
+    "ipa": "lɪv"
+   },
+   {
+    "id": "w10-03",
+    "en": "sheep",
+    "ipa": "ʃiːp"
+   },
+   {
+    "id": "w10-04",
+    "en": "ship",
+    "ipa": "ʃɪp"
+   },
+   {
+    "id": "w10-05",
+    "en": "feel",
+    "ipa": "fiːl"
+   },
+   {
+    "id": "w10-06",
+    "en": "fill",
+    "ipa": "fɪl"
+   }
+  ]
+ }
 }

@@ -1,265 +1,465 @@
 {
-  "day": 130,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Kể kinh nghiệm làm việc",
-  "hero": "💼",
-  "goal": "Cuối ngày bạn có thể: kể về kinh nghiệm công việc.",
-  "vocab": [
-    {
-      "id": "d130-v01",
-      "en": "experience",
-      "vi": "kinh nghiệm",
-      "emoji": "💼"
-    },
-    {
-      "id": "d130-v02",
-      "en": "I have worked as",
-      "vi": "tôi đã làm với vai trò",
-      "emoji": "💼"
-    },
-    {
-      "id": "d130-v03",
-      "en": "responsible for",
-      "vi": "chịu trách nhiệm về",
-      "emoji": "💼"
-    },
-    {
-      "id": "d130-v04",
-      "en": "manage",
-      "vi": "quản lý",
-      "emoji": "💼"
-    },
-    {
-      "id": "d130-v05",
-      "en": "team",
-      "vi": "nhóm",
-      "emoji": "💼"
-    },
-    {
-      "id": "d130-v06",
-      "en": "project",
-      "vi": "dự án",
-      "emoji": "💼"
-    },
-    {
-      "id": "d130-v07",
-      "en": "skill",
-      "vi": "kỹ năng",
-      "emoji": "💼"
-    },
-    {
-      "id": "d130-v08",
-      "en": "I learned",
-      "vi": "tôi đã học được",
-      "emoji": "💼"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d130-p01",
-      "en": "I have worked as a driver for ten years.",
-      "vi": "Tôi đã làm tài xế mười năm.",
-      "reply_en": "That's a lot of experience."
-    },
-    {
-      "id": "d130-p02",
-      "en": "I was responsible for the delivery team.",
-      "vi": "Tôi chịu trách nhiệm về đội giao hàng.",
-      "reply_en": "Interesting."
-    },
-    {
-      "id": "d130-p03",
-      "en": "I learned how to manage my time.",
-      "vi": "Tôi học được cách quản lý thời gian.",
-      "reply_en": "That's useful."
-    },
-    {
-      "id": "d130-p04",
-      "en": "I enjoy working in a team.",
-      "vi": "Tôi thích làm việc nhóm.",
-      "reply_en": "Good."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Kể kinh nghiệm",
-    "explain_vi": "Dùng present perfect cho tổng quan (I have worked...), quá khứ đơn cho việc cụ thể (I managed a project in 2022). Thêm kết quả: As a result, ...",
-    "examples": [
-      "I have worked here for 3 years."
-    ]
+ "day": 130,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Bạn ... được bao lâu rồi?",
+ "hero": "🎸",
+ "goal": "Hỏi và trả lời về khoảng thời gian đến hiện tại.",
+ "vocab": [
+  {
+   "id": "e130-v01",
+   "en": "pet",
+   "vi": "thú cưng",
+   "emoji": "🐶",
+   "ipa": "pɛt"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d130-v06",
-      "options": [
-        "team",
-        "project",
-        "skill"
-      ],
-      "answer": "project"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d130-v07",
-      "options": [
-        "skill",
-        "I learned",
-        "I have worked as"
-      ],
-      "answer": "skill"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d130-v08",
-      "options": [
-        "I learned",
-        "skill",
-        "responsible for"
-      ],
-      "answer": "I learned"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d130-v04",
-      "options": [
-        "I have worked as",
-        "manage",
-        "responsible for"
-      ],
-      "answer": "manage"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "responsible for",
-          "chịu trách nhiệm về"
-        ],
-        [
-          "team",
-          "nhóm"
-        ],
-        [
-          "manage",
-          "quản lý"
-        ],
-        [
-          "I learned",
-          "tôi đã học được"
-        ],
-        [
-          "skill",
-          "kỹ năng"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chịu trách nhiệm về",
-      "options": [
-        "responsible for",
-        "I learned",
-        "skill"
-      ],
-      "answer": "responsible for"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "dự án",
-      "options": [
-        "I have worked as",
-        "team",
-        "project"
-      ],
-      "answer": "project"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đã làm tài xế mười năm.",
-      "words": [
-        "years.",
-        "a",
-        "driver",
-        "worked",
-        "have",
-        "I",
-        "ten",
-        "as",
-        "for"
-      ],
-      "answer": "I have worked as a driver for ten years."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi chịu trách nhiệm về đội giao hàng.",
-      "words": [
-        "for",
-        "I",
-        "responsible",
-        "delivery",
-        "team.",
-        "the",
-        "was"
-      ],
-      "answer": "I was responsible for the delivery team."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi học được cách quản lý thời gian.",
-      "words": [
-        "to",
-        "I",
-        "time.",
-        "my",
-        "how",
-        "manage",
-        "learned"
-      ],
-      "answer": "I learned how to manage my time."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thích làm việc nhóm.",
-      "words": [
-        "enjoy",
-        "team.",
-        "I",
-        "in",
-        "working",
-        "a"
-      ],
-      "answer": "I enjoy working in a team."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I have worked as a ____ for ten years.",
-      "options": [
-        "team",
-        "driver",
-        "skill"
-      ],
-      "answer": "driver"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I ____ responsible for the delivery team.",
-      "options": [
-        "was",
-        "project",
-        "manage"
-      ],
-      "answer": "was"
-    }
-  ],
-  "review_from": [
-    128,
-    129
-  ],
-  "speaking": {
-    "scenario_vi": "Kể về kinh nghiệm công việc",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 130/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Kể về kinh nghiệm công việc\nTÌNH HUỐNG: Kể về kinh nghiệm công việc. Bạn đóng vai người phỏng vấn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I have worked as a driver for ten years.; I was responsible for the delivery team.; I learned how to manage my time.; I enjoy working in a team.; experience; I have worked as; responsible for; manage\nCỤM CŨ CẦN GÀI LẠI: It was my first time on a plane.; At first, I was scared, but later I enjoyed it.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e130-v02",
+   "en": "collection",
+   "vi": "bộ sưu tập",
+   "emoji": "🗂️",
+   "ipa": "kəˈlɛkʃən"
+  },
+  {
+   "id": "e130-v03",
+   "en": "coin",
+   "vi": "đồng xu",
+   "emoji": "🪙",
+   "ipa": "kɔɪn"
+  },
+  {
+   "id": "e130-v04",
+   "en": "guitar",
+   "vi": "đàn ghi-ta",
+   "emoji": "🎸",
+   "ipa": "ɡɪˈtɑːr"
+  },
+  {
+   "id": "e130-v05",
+   "en": "birdwatching",
+   "vi": "ngắm chim",
+   "emoji": "🐦",
+   "ipa": "ˈbɜːrdwɑːtʃɪŋ"
+  },
+  {
+   "id": "e130-v06",
+   "en": "yoga",
+   "vi": "môn yoga",
+   "emoji": "🧘",
+   "ipa": "ˈjoʊɡə"
+  },
+  {
+   "id": "e130-v07",
+   "en": "club",
+   "vi": "câu lạc bộ",
+   "emoji": "🤝",
+   "ipa": "klʌb"
+  },
+  {
+   "id": "e130-v08",
+   "en": "practice",
+   "vi": "luyện tập",
+   "emoji": "🔂",
+   "ipa": "ˈpræktɪs"
+  },
+  {
+   "id": "e130-v09",
+   "en": "member",
+   "vi": "thành viên",
+   "emoji": "🪪",
+   "ipa": "ˈmɛmbər"
+  },
+  {
+   "id": "e130-v10",
+   "en": "beginner",
+   "vi": "người mới học",
+   "emoji": "🔰",
+   "ipa": "bɪˈɡɪnər"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e130-p01",
+   "en": "How long have you had your cat?",
+   "vi": "Bạn nuôi mèo được bao lâu rồi?",
+   "reply_en": "For about three years."
+  },
+  {
+   "id": "e130-p02",
+   "en": "How long has she played the guitar?",
+   "vi": "Cô ấy chơi ghi-ta bao lâu rồi?",
+   "reply_en": "Since she was eight."
+  },
+  {
+   "id": "e130-p03",
+   "en": "I've done yoga for a few months.",
+   "vi": "Tôi tập yoga được vài tháng.",
+   "reply_en": "Does it help your back?"
+  },
+  {
+   "id": "e130-p04",
+   "en": "Not long. I've only just started.",
+   "vi": "Chưa lâu. Tôi mới bắt đầu.",
+   "reply_en": "Keep going!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "How long have you + phân từ",
+  "explain_vi": "Hỏi thời gian kéo dài đến hiện tại, trả lời bằng for hoặc since. Việc đã kết thúc thì hỏi How long did you...?",
+  "examples": [
+   "How long have you been here?",
+   "How long did you live in Hue?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e130-v09",
+   "say": "member",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "câu lạc bộ",
+    "đồng xu",
+    "thành viên"
+   ],
+   "answer": "thành viên",
+   "show": "member: thành viên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e130-v06",
+   "say": "yoga",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đàn ghi-ta",
+    "bộ sưu tập",
+    "môn yoga"
+   ],
+   "answer": "môn yoga",
+   "show": "yoga: môn yoga"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e130-v08",
+   "say": "practice",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "coin",
+    "birdwatching",
+    "practice"
+   ],
+   "answer": "practice",
+   "show": "practice: luyện tập"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e130-v03",
+   "say": "coin",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "birdwatching",
+    "practice",
+    "coin"
+   ],
+   "answer": "coin",
+   "show": "coin: đồng xu"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "beginner",
+     "người mới học"
+    ],
+    [
+     "club",
+     "câu lạc bộ"
+    ],
+    [
+     "guitar",
+     "đàn ghi-ta"
+    ],
+    [
+     "collection",
+     "bộ sưu tập"
+    ],
+    [
+     "birdwatching",
+     "ngắm chim"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "câu lạc bộ",
+   "options": [
+    "member",
+    "pet",
+    "club"
+   ],
+   "answer": "club"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đàn ghi-ta",
+   "options": [
+    "practice",
+    "guitar",
+    "collection"
+   ],
+   "answer": "guitar"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've ___ yoga since March.",
+   "options": [
+    "did",
+    "done",
+    "doing"
+   ],
+   "answer": "done",
+   "show": "I've done yoga since March."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How long has he ___ a member of the club?",
+   "options": [
+    "be",
+    "being",
+    "been"
+   ],
+   "answer": "been",
+   "show": "How long has he been a member of the club?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How long ___ you had this phone?",
+   "options": [
+    "are",
+    "have",
+    "do"
+   ],
+   "answer": "have",
+   "show": "How long have you had this phone?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She lived in Hue for a year, then she left. How long ___ she live there?",
+   "options": [
+    "is",
+    "did",
+    "has"
+   ],
+   "answer": "did",
+   "show": "She lived in Hue for a year, then she left. How long did she live there?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi tập yoga được vài tháng.",
+   "words": [
+    "done",
+    "for",
+    "yoga",
+    "I've",
+    "few",
+    "months",
+    "a"
+   ],
+   "answer": "I've done yoga for a few months",
+   "show": "I've done yoga for a few months."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy chơi ghi-ta bao lâu rồi?",
+   "words": [
+    "guitar",
+    "has",
+    "the",
+    "played",
+    "she",
+    "long",
+    "how"
+   ],
+   "answer": "how long has she played the guitar",
+   "show": "How long has she played the guitar?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e130-p02",
+   "say": "How long has she played the guitar?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "How long has she played the guitar?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e130-d01",
+     "who": "A",
+     "en": "Is that your guitar? How long have you played?",
+     "vi": "Đàn của bạn à? Chơi bao lâu rồi?"
+    },
+    {
+     "id": "e130-d02",
+     "who": "B",
+     "en": "Since I was in school, but not very well.",
+     "vi": "Từ hồi đi học, mà chơi không hay."
+    },
+    {
+     "id": "e130-d03",
+     "who": "A",
+     "en": "I've had lessons for two months.",
+     "vi": "Mình học được hai tháng."
+    },
+    {
+     "id": "e130-d04",
+     "who": "B",
+     "en": "Really? Do you practice every day?",
+     "vi": "Thế à? Có tập hằng ngày không?"
+    },
+    {
+     "id": "e130-d05",
+     "who": "A",
+     "en": "I try. My neighbors aren't happy.",
+     "vi": "Cố gắng. Hàng xóm không vui lắm."
+    },
+    {
+     "id": "e130-d06",
+     "who": "B",
+     "en": "Come to our music club. We've had it for five years.",
+     "vi": "Đến câu lạc bộ nhạc của bọn mình đi. Lập được năm năm rồi."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How long has the first speaker had lessons?",
+     "options": [
+      "Two months",
+      "Five years",
+      "Since school"
+     ],
+     "answer": "Two months"
+    },
+    {
+     "q": "How old is the music club?",
+     "options": [
+      "Two months",
+      "Five years",
+      "Ten years"
+     ],
+     "answer": "Five years"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r130",
+   "text": "I have collected coins since my uncle gave me an old one from France. That was thirty years ago. Now I have more than five hundred. I keep them in small boxes. My wife says the boxes have taken over the bedroom. I have promised to stop many times. Last Sunday a boy from next door came to see me. He has collected coins since he was seven, and he is nine now! He had only twelve coins in a plastic bag. We sat on the floor for two hours, and I told him the story of every coin. Before he left, I gave him the old one from France. \"Why?\" my wife asked. \"That's how it starts,\" I said.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Who gave the writer the first coin?",
+     "options": [
+      "A friend",
+      "An uncle",
+      "The wife"
+     ],
+     "answer": "An uncle"
+    },
+    {
+     "q": "How many coins does the writer have now?",
+     "options": [
+      "More than five hundred",
+      "About thirty",
+      "Fifty"
+     ],
+     "answer": "More than five hundred"
+    },
+    {
+     "q": "What did the writer give the boy?",
+     "options": [
+      "A small box",
+      "The old coin from France",
+      "A plastic bag"
+     ],
+     "answer": "The old coin from France"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn sống ở đây bao lâu rồi?",
+    "answers": [
+     "How long have you lived here?",
+     "How long have you been living here?"
+    ]
+   },
+   {
+    "vi": "Tôi nuôi con chó này được hai năm.",
+    "answers": [
+     "I have had this dog for two years."
+    ]
+   },
+   {
+    "audio_id": "e130-d03",
+    "answers": [
+     "I've had lessons for two months."
+    ]
+   },
+   {
+    "audio_id": "e130-d05",
+    "answers": [
+     "I try. My neighbors aren't happy."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một sở thích: bạn làm việc đó bao lâu rồi, bắt đầu thế nào.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Làm quen qua sở thích: hỏi bao lâu, từ bao giờ",
+  "role": "một thành viên mới ở câu lạc bộ"
+ },
+ "pron": {
+  "title": "Âm /æ/ và /ɛ/",
+  "explain": "/æ/ trong bad: há miệng rộng, kéo khóe môi sang hai bên, đọc hơi dài. /ɛ/ trong bed: miệng mở vừa, đọc gọn như e tiếng Việt. Đừng đọc hai từ giống nhau.",
+  "words": [
+   {
+    "id": "w22-01",
+    "en": "bad",
+    "ipa": "bæd"
+   },
+   {
+    "id": "w22-02",
+    "en": "bed",
+    "ipa": "bɛd"
+   },
+   {
+    "id": "w22-03",
+    "en": "man",
+    "ipa": "mæn"
+   },
+   {
+    "id": "w22-04",
+    "en": "men",
+    "ipa": "mɛn"
+   },
+   {
+    "id": "w22-05",
+    "en": "had",
+    "ipa": "hæd"
+   },
+   {
+    "id": "w22-06",
+    "en": "head",
+    "ipa": "hɛd"
+   }
+  ]
+ }
 }

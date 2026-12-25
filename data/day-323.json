@@ -1,0 +1,474 @@
+{
+ "day": 323,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Phát biểu quan điểm",
+ "hero": "📢",
+ "goal": "Nêu luận điểm, dẫn lý lẽ, đáp ý trái và kêu gọi.",
+ "vocab": [
+  {
+   "id": "e323-v01",
+   "en": "in my view",
+   "vi": "theo chỗ tôi thấy",
+   "emoji": "👁️",
+   "ipa": "ɪn maɪ vjuː"
+  },
+  {
+   "id": "e323-v02",
+   "en": "stance",
+   "vi": "lập trường",
+   "emoji": "🧍",
+   "ipa": "stæns"
+  },
+  {
+   "id": "e323-v03",
+   "en": "counterargument",
+   "vi": "lý lẽ phía ngược lại",
+   "emoji": "↔️",
+   "ipa": "ˈkaʊntəˌrɑːrɡjuːmənt"
+  },
+  {
+   "id": "e323-v04",
+   "en": "preserve",
+   "vi": "gìn giữ",
+   "emoji": "🏺",
+   "ipa": "prɪˈzɜːrv"
+  },
+  {
+   "id": "e323-v05",
+   "en": "widen",
+   "vi": "mở rộng ra",
+   "emoji": "🛣️",
+   "ipa": "ˈwaɪdən"
+  },
+  {
+   "id": "e323-v06",
+   "en": "call on",
+   "vi": "kêu gọi",
+   "emoji": "📣",
+   "ipa": "kɔːl ɔːn"
+  },
+  {
+   "id": "e323-v07",
+   "en": "passionate",
+   "vi": "đầy tâm huyết",
+   "emoji": "❤️‍🔥",
+   "ipa": "ˈpæʃənət"
+  },
+  {
+   "id": "e323-v08",
+   "en": "convincing",
+   "vi": "thuyết phục được người nghe",
+   "emoji": "🎯",
+   "ipa": "kənˈvɪnsɪŋ"
+  },
+  {
+   "id": "e323-v09",
+   "en": "irreplaceable",
+   "vi": "không gì thay được",
+   "emoji": "💎",
+   "ipa": "ɪrɪˈpleɪsəbəl"
+  },
+  {
+   "id": "e323-v10",
+   "en": "shade",
+   "vi": "bóng mát",
+   "emoji": "🌳",
+   "ipa": "ʃeɪd"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e323-p01",
+   "en": "In my view, the tree should stay.",
+   "vi": "Theo tôi, nên giữ lại cái cây.",
+   "reply_en": "And the traffic?"
+  },
+  {
+   "id": "e323-p02",
+   "en": "Let me give you three reasons.",
+   "vi": "Cho tôi nêu ba lý do.",
+   "reply_en": "We're listening."
+  },
+  {
+   "id": "e323-p03",
+   "en": "Some of you will say the road is too narrow.",
+   "vi": "Có người sẽ bảo đường quá hẹp.",
+   "reply_en": "It is."
+  },
+  {
+   "id": "e323-p04",
+   "en": "I call on you to vote against it.",
+   "vi": "Tôi kêu gọi bà con bỏ phiếu phản đối.",
+   "reply_en": "Let's hear the others first."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Bài nêu quan điểm",
+  "explain_vi": "Luận điểm, ba lý do kèm ví dụ, ghi nhận ý ngược (Some may say...), đáp lại (but...), rồi kêu gọi. Câu càng ngắn càng dễ lọt tai.",
+  "examples": [
+   "Admittedly, it costs more.",
+   "But ask yourselves this."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e323-v08",
+   "say": "convincing",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "theo chỗ tôi thấy",
+    "lý lẽ phía ngược lại",
+    "thuyết phục được người nghe"
+   ],
+   "answer": "thuyết phục được người nghe",
+   "show": "convincing: thuyết phục được người nghe"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e323-v10",
+   "say": "shade",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "gìn giữ",
+    "mở rộng ra",
+    "bóng mát"
+   ],
+   "answer": "bóng mát",
+   "show": "shade: bóng mát"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e323-v06",
+   "say": "call on",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "irreplaceable",
+    "call on",
+    "convincing"
+   ],
+   "answer": "call on",
+   "show": "call on: kêu gọi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e323-v01",
+   "say": "in my view",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "widen",
+    "in my view",
+    "passionate"
+   ],
+   "answer": "in my view",
+   "show": "in my view: theo chỗ tôi thấy"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "counterargument",
+     "lý lẽ phía ngược lại"
+    ],
+    [
+     "stance",
+     "lập trường"
+    ],
+    [
+     "convincing",
+     "thuyết phục được người nghe"
+    ],
+    [
+     "widen",
+     "mở rộng ra"
+    ],
+    [
+     "preserve",
+     "gìn giữ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "gìn giữ",
+   "options": [
+    "preserve",
+    "stance",
+    "irreplaceable"
+   ],
+   "answer": "preserve"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mở rộng ra",
+   "options": [
+    "widen",
+    "counterargument",
+    "passionate"
+   ],
+   "answer": "widen"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm strongly ___ favor of the plan.",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "in",
+   "show": "I'm strongly in favor of the plan."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ my view, we should wait.",
+   "options": [
+    "At",
+    "On",
+    "In"
+   ],
+   "answer": "In",
+   "show": "In my view, we should wait."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We must preserve it ___ our grandchildren.",
+   "options": [
+    "at",
+    "for",
+    "to"
+   ],
+   "answer": "for",
+   "show": "We must preserve it for our grandchildren."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Some people may argue ___ it's too expensive.",
+   "options": [
+    "for",
+    "that",
+    "about"
+   ],
+   "answer": "that",
+   "show": "Some people may argue that it's too expensive."
+  },
+  {
+   "type": "arrange",
+   "vi": "Theo tôi, nên giữ lại cái cây.",
+   "words": [
+    "should",
+    "In",
+    "stay",
+    "tree",
+    "the",
+    "my",
+    "view"
+   ],
+   "answer": "In my view the tree should stay",
+   "show": "In my view, the tree should stay."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi kêu gọi bà con bỏ phiếu phản đối.",
+   "words": [
+    "on",
+    "you",
+    "it",
+    "against",
+    "vote",
+    "to",
+    "call",
+    "I"
+   ],
+   "answer": "I call on you to vote against it",
+   "show": "I call on you to vote against it."
+  },
+  {
+   "type": "type",
+   "audio_id": "e323-p02",
+   "say": "Let me give you three reasons.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Let me give you three reasons."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e323-d01",
+     "who": "A",
+     "en": "So you're against widening the road?",
+     "vi": ""
+    },
+    {
+     "id": "e323-d02",
+     "who": "B",
+     "en": "I'm against cutting down the banyan to do it.",
+     "vi": ""
+    },
+    {
+     "id": "e323-d03",
+     "who": "A",
+     "en": "It's only a tree.",
+     "vi": ""
+    },
+    {
+     "id": "e323-d04",
+     "who": "B",
+     "en": "It's where the bus stops, where the old men play chess and where my husband proposed.",
+     "vi": ""
+    },
+    {
+     "id": "e323-d05",
+     "who": "A",
+     "en": "Feelings won't get ambulances through.",
+     "vi": ""
+    },
+    {
+     "id": "e323-d06",
+     "who": "B",
+     "en": "Agreed. So move the road two meters onto the empty lot.",
+     "vi": ""
+    },
+    {
+     "id": "e323-d07",
+     "who": "A",
+     "en": "That land costs money.",
+     "vi": ""
+    },
+    {
+     "id": "e323-d08",
+     "who": "B",
+     "en": "So would two hundred years of shade, if you had to buy it.",
+     "vi": ""
+    }
+   ],
+   "cast": "MF",
+   "questions": [
+    {
+     "q": "What does the second speaker suggest?",
+     "options": [
+      "Cutting only some branches",
+      "Moving the road onto empty land",
+      "Closing the road"
+     ],
+     "answer": "Moving the road onto empty land"
+    },
+    {
+     "q": "Which reason is not given for keeping the tree?",
+     "options": [
+      "The bus stops there",
+      "Old men play chess there",
+      "It gives fruit to sell"
+     ],
+     "answer": "It gives fruit to sell"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r323",
+   "text": "Friends and neighbors, I will be brief, because the meeting is long and the room is hot. We have been asked to approve the removal of the banyan at the intersection. In my view we should refuse, for three reasons. First, it is the only shade between the school and the market. Second, a road can be moved, but a tree of two hundred years cannot be grown again in our lifetime or our children's. Third, the wider road would let trucks pass our school at twice the speed. Some of you will say that the corner is dangerous, and you are right. I have nearly been hit there myself. But the danger is speed, not the tree. Put in two low bumps and a mirror. They cost less than the saw. I ask you to vote against the proposal tonight. Thank you.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How many reasons does the speaker give?",
+     "options": [
+      "Three",
+      "Five",
+      "Two"
+     ],
+     "answer": "Three"
+    },
+    {
+     "q": "What does the speaker say the real danger is?",
+     "options": [
+      "The tree",
+      "The market",
+      "Speed"
+     ],
+     "answer": "Speed"
+    },
+    {
+     "q": "What does the speaker suggest instead?",
+     "options": [
+      "Two bumps and a mirror",
+      "A bigger road",
+      "A new school"
+     ],
+     "answer": "Two bumps and a mirror"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Theo quan điểm của tôi, chúng ta nên giữ lại cái cây.",
+    "answers": [
+     "In my view, we should keep the tree.",
+     "In my opinion, we should keep the tree.",
+     "In my view, we should save the tree.",
+     "In my opinion, we should save the tree."
+    ]
+   },
+   {
+    "vi": "Tôi hoàn toàn ủng hộ đề xuất này.",
+    "answers": [
+     "I am strongly in favor of this proposal.",
+     "I am completely in favor of this proposal.",
+     "I fully support this proposal.",
+     "I am strongly in favour of this proposal.",
+     "I completely support this proposal."
+    ]
+   },
+   {
+    "audio_id": "e323-d05",
+    "answers": [
+     "Feelings won't get ambulances through."
+    ]
+   },
+   {
+    "audio_id": "e323-d02",
+    "answers": [
+     "I'm against cutting down the banyan to do it."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Nêu quan điểm về một việc ở khu bạn: ý chính, hai lý do, lời kêu gọi.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phát biểu ở họp tổ dân phố để giữ cây đa",
+  "role": "một người muốn đốn cây để mở đường"
+ },
+ "pron": {
+  "title": "Ngữ điệu câu hỏi đuôi",
+  "explain": "Xuống giọng ở đuôi khi chỉ mong người nghe đồng tình, lên giọng khi thật sự muốn hỏi. Cùng một câu mà thành hai ý khác nhau.",
+  "words": [
+   {
+    "id": "w54-01",
+    "en": "it's cold, isn't it",
+    "ipa": "ɪts koʊld ˈɪzənt ɪt"
+   },
+   {
+    "id": "w54-02",
+    "en": "you are coming, aren't you",
+    "ipa": "juː ɑːr ˈkʌmɪŋ ɑːrnt juː"
+   },
+   {
+    "id": "w54-03",
+    "en": "he didn't call, did he",
+    "ipa": "hiː dɪdnt kɔːl dɪd hiː"
+   },
+   {
+    "id": "w54-04",
+    "en": "we have met, haven't we",
+    "ipa": "wiː hæv mɛt ˈhævənt wiː"
+   }
+  ]
+ }
+}

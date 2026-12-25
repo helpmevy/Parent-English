@@ -1,254 +1,469 @@
 {
-  "day": 99,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Ăn uống khi du lịch",
-  "hero": "🥘",
-  "goal": "Cuối ngày bạn có thể: gọi món và hỏi gợi ý khi đi du lịch.",
-  "vocab": [
-    {
-      "id": "d099-v01",
-      "en": "local food",
-      "vi": "món địa phương",
-      "emoji": "🍲"
-    },
-    {
-      "id": "d099-v02",
-      "en": "specialty",
-      "vi": "món đặc sản",
-      "emoji": "⭐"
-    },
-    {
-      "id": "d099-v03",
-      "en": "recommend",
-      "vi": "gợi ý",
-      "emoji": "👍"
-    },
-    {
-      "id": "d099-v04",
-      "en": "street food",
-      "vi": "đồ ăn đường phố",
-      "emoji": "🍢"
-    },
-    {
-      "id": "d099-v05",
-      "en": "vegetarian",
-      "vi": "chay",
-      "emoji": "🥬"
-    },
-    {
-      "id": "d099-v06",
-      "en": "mild",
-      "vi": "nhẹ (không cay)",
-      "emoji": "🙂"
-    },
-    {
-      "id": "d099-v07",
-      "en": "share",
-      "vi": "ăn chung",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d099-v08",
-      "en": "bill",
-      "vi": "hóa đơn",
-      "emoji": "🧾"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d099-p01",
-      "en": "What is the local specialty?",
-      "vi": "Món đặc sản của vùng này là gì?",
-      "reply_en": "Try the grilled fish."
-    },
-    {
-      "id": "d099-p02",
-      "en": "What do you recommend?",
-      "vi": "Bạn gợi ý món nào?",
-      "reply_en": "The noodle soup is popular."
-    },
-    {
-      "id": "d099-p03",
-      "en": "Is it very spicy?",
-      "vi": "Món này có cay không?",
-      "reply_en": "Not too spicy."
-    },
-    {
-      "id": "d099-p04",
-      "en": "Can we share this dish?",
-      "vi": "Chúng tôi ăn chung món này được không?",
-      "reply_en": "Of course."
-    }
-  ],
-  "grammar_tip": {
-    "title": "What do you recommend?",
-    "explain_vi": "Hỏi gợi ý: What do you recommend? What's popular here? What's your favorite? Dùng ở nhà hàng, cửa hàng, quán cà phê.",
-    "examples": [
-      "What's popular here?"
-    ]
+ "day": 99,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Phòng có vấn đề",
+ "hero": "🚿",
+ "goal": "Báo hỏng và xin đổi phòng lịch sự.",
+ "vocab": [
+  {
+   "id": "e099-v01",
+   "en": "air conditioner",
+   "vi": "máy lạnh",
+   "emoji": "❄️",
+   "ipa": "ɛr kənˈdɪʃənər"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d099-v05",
-      "options": [
-        "street food",
-        "vegetarian",
-        "mild"
-      ],
-      "answer": "vegetarian"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d099-v06",
-      "options": [
-        "mild",
-        "share",
-        "bill"
-      ],
-      "answer": "mild"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d099-v04",
-      "options": [
-        "street food",
-        "mild",
-        "recommend"
-      ],
-      "answer": "street food"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d099-v01",
-      "options": [
-        "local food",
-        "mild",
-        "specialty"
-      ],
-      "answer": "local food"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "street food",
-          "đồ ăn đường phố"
-        ],
-        [
-          "vegetarian",
-          "chay"
-        ],
-        [
-          "recommend",
-          "gợi ý"
-        ],
-        [
-          "local food",
-          "món địa phương"
-        ],
-        [
-          "bill",
-          "hóa đơn"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "gợi ý",
-      "options": [
-        "recommend",
-        "bill",
-        "vegetarian"
-      ],
-      "answer": "recommend"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "món đặc sản",
-      "options": [
-        "recommend",
-        "share",
-        "specialty"
-      ],
-      "answer": "specialty"
-    },
-    {
-      "type": "arrange",
-      "vi": "Món đặc sản của vùng này là gì?",
-      "words": [
-        "is",
-        "local",
-        "the",
-        "What",
-        "specialty?"
-      ],
-      "answer": "What is the local specialty?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn gợi ý món nào?",
-      "words": [
-        "What",
-        "recommend?",
-        "do",
-        "you"
-      ],
-      "answer": "What do you recommend?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Món này có cay không?",
-      "words": [
-        "it",
-        "very",
-        "spicy?",
-        "Is"
-      ],
-      "answer": "Is it very spicy?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúng tôi ăn chung món này được không?",
-      "words": [
-        "Can",
-        "this",
-        "dish?",
-        "we",
-        "share"
-      ],
-      "answer": "Can we share this dish?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What is the local ____?",
-      "options": [
-        "mild",
-        "bill",
-        "specialty"
-      ],
-      "answer": "specialty"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What do ____ recommend?",
-      "options": [
-        "you",
-        "specialty",
-        "bill"
-      ],
-      "answer": "you"
-    }
-  ],
-  "review_from": [
-    97,
-    98
-  ],
-  "speaking": {
-    "scenario_vi": "Gọi món và hỏi gợi ý khi đi du lịch",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 99/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Gọi món và hỏi gợi ý khi đi du lịch\nTÌNH HUỐNG: Gọi món và hỏi gợi ý khi đi du lịch. Bạn đóng vai nhân viên nhà hàng địa phương; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What is the local specialty?; What do you recommend?; Is it very spicy?; Can we share this dish?; local food; specialty; recommend; street food\nCỤM CŨ CẦN GÀI LẠI: I have a reservation under Linh.; The air conditioner doesn't work.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e099-v02",
+   "en": "hot water",
+   "vi": "nước nóng",
+   "emoji": "♨️",
+   "ipa": "hɑːt ˈwɔːtər"
+  },
+  {
+   "id": "e099-v03",
+   "en": "towel",
+   "vi": "khăn tắm",
+   "emoji": "🧖",
+   "ipa": "taʊəl"
+  },
+  {
+   "id": "e099-v04",
+   "en": "toilet",
+   "vi": "bồn cầu",
+   "emoji": "🚽",
+   "ipa": "ˈtɔɪlɪt"
+  },
+  {
+   "id": "e099-v05",
+   "en": "light",
+   "vi": "đèn",
+   "emoji": "💡",
+   "ipa": "laɪt"
+  },
+  {
+   "id": "e099-v06",
+   "en": "shower",
+   "vi": "vòi hoa sen",
+   "emoji": "🚿",
+   "ipa": "ʃaʊər"
+  },
+  {
+   "id": "e099-v07",
+   "en": "dirty",
+   "vi": "bẩn",
+   "emoji": "🧽",
+   "ipa": "ˈdɜːrti"
+  },
+  {
+   "id": "e099-v08",
+   "en": "doesn't work",
+   "vi": "không hoạt động",
+   "emoji": "🚫",
+   "ipa": "ˈdʌzənt wɜːrk"
+  },
+  {
+   "id": "e099-v09",
+   "en": "mosquito",
+   "vi": "con muỗi",
+   "emoji": "🦟",
+   "ipa": "məˈskiːtoʊ"
+  },
+  {
+   "id": "e099-v10",
+   "en": "change rooms",
+   "vi": "đổi phòng",
+   "emoji": "🔄",
+   "ipa": "tʃeɪndʒ ruːmz"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e099-p01",
+   "en": "The air conditioner doesn't work.",
+   "vi": "Máy lạnh không chạy.",
+   "reply_en": "I'll send someone up right away."
+  },
+  {
+   "id": "e099-p02",
+   "en": "There isn't any hot water.",
+   "vi": "Không có nước nóng.",
+   "reply_en": "I'm very sorry about that."
+  },
+  {
+   "id": "e099-p03",
+   "en": "Could you bring us two more towels?",
+   "vi": "Cho chúng tôi thêm hai cái khăn.",
+   "reply_en": "Certainly, sir."
+  },
+  {
+   "id": "e099-p04",
+   "en": "Is it possible to change rooms?",
+   "vi": "Có đổi phòng được không?",
+   "reply_en": "Let me check for you."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Phàn nàn lịch sự",
+  "explain_vi": "Mở bằng I'm sorry to bother you, but... Nêu vấn đề: There's no..., ... doesn't work. Xin giải quyết: Could you...? Is it possible to...?",
+  "examples": [
+   "I'm sorry to bother you, but the light is broken."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e099-v07",
+   "say": "dirty",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bẩn",
+    "nước nóng",
+    "đổi phòng"
+   ],
+   "answer": "bẩn",
+   "show": "dirty: bẩn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e099-v04",
+   "say": "toilet",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đổi phòng",
+    "không hoạt động",
+    "bồn cầu"
+   ],
+   "answer": "bồn cầu",
+   "show": "toilet: bồn cầu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e099-v09",
+   "say": "mosquito",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "mosquito",
+    "light",
+    "doesn't work"
+   ],
+   "answer": "mosquito",
+   "show": "mosquito: con muỗi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e099-v06",
+   "say": "shower",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "doesn't work",
+    "towel",
+    "shower"
+   ],
+   "answer": "shower",
+   "show": "shower: vòi hoa sen"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "toilet",
+     "bồn cầu"
+    ],
+    [
+     "doesn't work",
+     "không hoạt động"
+    ],
+    [
+     "mosquito",
+     "con muỗi"
+    ],
+    [
+     "shower",
+     "vòi hoa sen"
+    ],
+    [
+     "dirty",
+     "bẩn"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đổi phòng",
+   "options": [
+    "towel",
+    "air conditioner",
+    "change rooms"
+   ],
+   "answer": "change rooms"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nước nóng",
+   "options": [
+    "toilet",
+    "change rooms",
+    "hot water"
+   ],
+   "answer": "hot water"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There ___ any towels in the bathroom.",
+   "options": [
+    "aren't",
+    "don't",
+    "isn't"
+   ],
+   "answer": "aren't",
+   "show": "There aren't any towels in the bathroom."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The room next door is very ___. I can't sleep.",
+   "options": [
+    "noisy",
+    "noise",
+    "quietly"
+   ],
+   "answer": "noisy",
+   "show": "The room next door is very noisy. I can't sleep."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The shower ___ work.",
+   "options": [
+    "isn't",
+    "don't",
+    "doesn't"
+   ],
+   "answer": "doesn't",
+   "show": "The shower doesn't work."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could you send someone to ___ it?",
+   "options": [
+    "fixed",
+    "fixing",
+    "fix"
+   ],
+   "answer": "fix",
+   "show": "Could you send someone to fix it?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Không có nước nóng.",
+   "words": [
+    "any",
+    "isn't",
+    "hot",
+    "water",
+    "There"
+   ],
+   "answer": "There isn't any hot water",
+   "show": "There isn't any hot water."
+  },
+  {
+   "type": "arrange",
+   "vi": "Có đổi phòng được không?",
+   "words": [
+    "possible",
+    "change",
+    "it",
+    "to",
+    "rooms",
+    "is"
+   ],
+   "answer": "is it possible to change rooms",
+   "show": "Is it possible to change rooms?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e099-p01",
+   "say": "The air conditioner doesn't work.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The air conditioner doesn't work."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e099-d01",
+     "who": "A",
+     "en": "Front desk. How can I help?",
+     "vi": "Lễ tân xin nghe."
+    },
+    {
+     "id": "e099-d02",
+     "who": "B",
+     "en": "Hi, this is room 302. I'm sorry to bother you.",
+     "vi": "Chào anh, phòng 302. Xin lỗi làm phiền."
+    },
+    {
+     "id": "e099-d03",
+     "who": "A",
+     "en": "Not at all. What's wrong?",
+     "vi": "Không sao ạ. Có chuyện gì?"
+    },
+    {
+     "id": "e099-d04",
+     "who": "B",
+     "en": "The air conditioner doesn't work, and it's very hot.",
+     "vi": "Máy lạnh không chạy, nóng quá."
+    },
+    {
+     "id": "e099-d05",
+     "who": "A",
+     "en": "I'll send someone to check it.",
+     "vi": "Tôi cho người lên kiểm tra."
+    },
+    {
+     "id": "e099-d06",
+     "who": "B",
+     "en": "Also, it's quite noisy here. Could we change rooms?",
+     "vi": "Với lại ở đây ồn lắm. Đổi phòng được không?"
+    },
+    {
+     "id": "e099-d07",
+     "who": "A",
+     "en": "We have a quiet room on the sixth floor.",
+     "vi": "Chúng tôi còn một phòng yên tĩnh ở tầng sáu."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Which room is calling?",
+     "options": [
+      "302",
+      "203",
+      "602"
+     ],
+     "answer": "302"
+    },
+    {
+     "q": "What is offered in the end?",
+     "options": [
+      "Money back",
+      "A quiet room on the sixth floor",
+      "A free dinner"
+     ],
+     "answer": "A quiet room on the sixth floor"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r099",
+   "text": "I want to tell you about our room in that cheap hotel. The door didn't close, the shower had only cold water, and the TV showed one channel. At midnight, somebody started singing karaoke below us. We didn't complain. We went downstairs and sang with them. The next morning, the owner came to our table with two cups of coffee. \"I'm sorry about the shower and the noise,\" she said. \"The coffee is free today.\" Then she asked us, \"Are you going to sing again tonight?\" We laughed. The room was terrible, but it is the only hotel from that trip that I remember.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was wrong with the shower?",
+     "options": [
+      "It only had cold water",
+      "It was dirty",
+      "It was broken"
+     ],
+     "answer": "It only had cold water"
+    },
+    {
+     "q": "What did the guests do about the karaoke?",
+     "options": [
+      "Joined in",
+      "Left the hotel",
+      "Called the front desk"
+     ],
+     "answer": "Joined in"
+    },
+    {
+     "q": "What did the owner give them?",
+     "options": [
+      "Free coffee",
+      "Their money back",
+      "A new room"
+     ],
+     "answer": "Free coffee"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Máy lạnh không hoạt động.",
+    "answers": [
+     "The air conditioner does not work.",
+     "The air conditioning does not work."
+    ]
+   },
+   {
+    "vi": "Cho tôi thêm một cái khăn được không?",
+    "answers": [
+     "Could I have another towel?",
+     "Can I have another towel?",
+     "Can I have one more towel?"
+    ]
+   },
+   {
+    "audio_id": "e099-d03",
+    "answers": [
+     "Not at all. What's wrong?"
+    ]
+   },
+   {
+    "audio_id": "e099-d01",
+    "answers": [
+     "Front desk. How can I help?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Nhắn cho lễ tân về hai thứ hỏng trong phòng và điều bạn muốn.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Gọi xuống lễ tân vì phòng có vấn đề",
+  "role": "lễ tân đang trực đêm"
+ },
+ "pron": {
+  "title": "Âm /l/ cuối",
+  "explain": "call, well, hotel: đầu lưỡi chạm lợi trên và giữ. Đừng bỏ âm l hoặc đọc thành n.",
+  "words": [
+   {
+    "id": "w17-01",
+    "en": "call",
+    "ipa": "kɔːl"
+   },
+   {
+    "id": "w17-02",
+    "en": "well",
+    "ipa": "wɛl"
+   },
+   {
+    "id": "w17-03",
+    "en": "hotel",
+    "ipa": "hoʊˈtɛl"
+   },
+   {
+    "id": "w17-04",
+    "en": "bill",
+    "ipa": "bɪl"
+   },
+   {
+    "id": "w17-05",
+    "en": "small",
+    "ipa": "smɔːl"
+   },
+   {
+    "id": "w17-06",
+    "en": "people",
+    "ipa": "ˈpiːpəl"
+   }
+  ]
+ }
 }

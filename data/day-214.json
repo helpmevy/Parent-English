@@ -1,0 +1,478 @@
+{
+ "day": 214,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Giả định trong công việc",
+ "hero": "🧩",
+ "goal": "Bàn phương án \"nhỡ như\" khi lên kế hoạch.",
+ "vocab": [
+  {
+   "id": "e214-v01",
+   "en": "risk",
+   "vi": "rủi ro",
+   "emoji": "⚠️",
+   "ipa": "rɪsk"
+  },
+  {
+   "id": "e214-v02",
+   "en": "prevent",
+   "vi": "ngăn ngừa",
+   "emoji": "🛑",
+   "ipa": "prɪˈvɛnt"
+  },
+  {
+   "id": "e214-v03",
+   "en": "spare",
+   "vi": "đồ dự phòng",
+   "emoji": "🧰",
+   "ipa": "spɛr"
+  },
+  {
+   "id": "e214-v04",
+   "en": "run short of",
+   "vi": "bị thiếu",
+   "emoji": "📉",
+   "ipa": "rʌn ʃɔːrt ʌv"
+  },
+  {
+   "id": "e214-v05",
+   "en": "generator",
+   "vi": "máy phát điện",
+   "emoji": "⚡",
+   "ipa": "ˈdʒɛnəˌreɪtər"
+  },
+  {
+   "id": "e214-v06",
+   "en": "stall",
+   "vi": "gian hàng",
+   "emoji": "🏪",
+   "ipa": "stɔːl"
+  },
+  {
+   "id": "e214-v07",
+   "en": "in case of",
+   "vi": "trong trường hợp xảy ra",
+   "emoji": "🧯",
+   "ipa": "ɪn keɪs ʌv"
+  },
+  {
+   "id": "e214-v08",
+   "en": "cope",
+   "vi": "xoay xở nổi",
+   "emoji": "💪",
+   "ipa": "koʊp"
+  },
+  {
+   "id": "e214-v09",
+   "en": "drummer",
+   "vi": "người đánh trống",
+   "emoji": "🥁",
+   "ipa": "ˈdrʌmər"
+  },
+  {
+   "id": "e214-v10",
+   "en": "festival ground",
+   "vi": "bãi tổ chức hội",
+   "emoji": "🎪",
+   "ipa": "ˈfɛstɪvəl ɡraʊnd"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e214-p01",
+   "en": "What would we do if the singer canceled?",
+   "vi": "Nhỡ ca sĩ hủy thì ta làm gì?",
+   "reply_en": "We'd play recorded music."
+  },
+  {
+   "id": "e214-p02",
+   "en": "We could rent a generator, just in case.",
+   "vi": "Ta thuê máy phát phòng hờ cũng được.",
+   "reply_en": "How much would it cost?"
+  },
+  {
+   "id": "e214-p03",
+   "en": "If it rained, where would we put the guests?",
+   "vi": "Nếu mưa thì xếp khách vào đâu?",
+   "reply_en": "In the school hall."
+  },
+  {
+   "id": "e214-p04",
+   "en": "Suppose only twenty people came?",
+   "vi": "Giả sử chỉ có hai mươi người đến thì sao?",
+   "reply_en": "We'd still make it fun."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Suppose và What if",
+  "explain_vi": "Suppose hoặc What if + quá khứ để nêu tình huống giả định: What if the truck broke down? Trả lời bằng would, could.",
+  "examples": [
+   "Suppose we lost the client?",
+   "We could borrow one."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e214-v05",
+   "say": "generator",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "máy phát điện",
+    "rủi ro",
+    "bãi tổ chức hội"
+   ],
+   "answer": "máy phát điện",
+   "show": "generator: máy phát điện"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e214-v02",
+   "say": "prevent",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ngăn ngừa",
+    "bị thiếu",
+    "xoay xở nổi"
+   ],
+   "answer": "ngăn ngừa",
+   "show": "prevent: ngăn ngừa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e214-v09",
+   "say": "drummer",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "spare",
+    "drummer",
+    "prevent"
+   ],
+   "answer": "drummer",
+   "show": "drummer: người đánh trống"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e214-v04",
+   "say": "run short of",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "drummer",
+    "prevent",
+    "run short of"
+   ],
+   "answer": "run short of",
+   "show": "run short of: bị thiếu"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "prevent",
+     "ngăn ngừa"
+    ],
+    [
+     "risk",
+     "rủi ro"
+    ],
+    [
+     "in case of",
+     "trong trường hợp xảy ra"
+    ],
+    [
+     "spare",
+     "đồ dự phòng"
+    ],
+    [
+     "drummer",
+     "người đánh trống"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "gian hàng",
+   "options": [
+    "stall",
+    "risk",
+    "spare"
+   ],
+   "answer": "stall"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trong trường hợp xảy ra",
+   "options": [
+    "in case of",
+    "prevent",
+    "spare"
+   ],
+   "answer": "in case of"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What if the power ___ out during the show?",
+   "options": [
+    "would went",
+    "went",
+    "will go"
+   ],
+   "answer": "went",
+   "show": "What if the power went out during the show?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If the van broke down, we ___ a taxi.",
+   "options": [
+    "could take",
+    "can took",
+    "could took"
+   ],
+   "answer": "could take",
+   "show": "If the van broke down, we could take a taxi."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Suppose nobody ___. What would we do?",
+   "options": [
+    "coming",
+    "would came",
+    "came"
+   ],
+   "answer": "came",
+   "show": "Suppose nobody came. What would we do?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We need a spare, just in ___.",
+   "options": [
+    "fact",
+    "case",
+    "order"
+   ],
+   "answer": "case",
+   "show": "We need a spare, just in case."
+  },
+  {
+   "type": "arrange",
+   "vi": "Giả sử chỉ có hai mươi người đến thì sao?",
+   "words": [
+    "came",
+    "twenty",
+    "people",
+    "suppose",
+    "only"
+   ],
+   "answer": "suppose only twenty people came",
+   "show": "Suppose only twenty people came?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Nhỡ ca sĩ hủy thì ta làm gì?",
+   "words": [
+    "canceled",
+    "we",
+    "what",
+    "singer",
+    "the",
+    "would",
+    "if",
+    "do"
+   ],
+   "answer": "what would we do if the singer canceled",
+   "show": "What would we do if the singer canceled?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e214-p04",
+   "say": "Suppose only twenty people came?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Suppose only twenty people came?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e214-d01",
+     "who": "A",
+     "en": "The festival is in two weeks. Let's think about problems.",
+     "vi": ""
+    },
+    {
+     "id": "e214-d02",
+     "who": "B",
+     "en": "What would we do if it rained all day?",
+     "vi": ""
+    },
+    {
+     "id": "e214-d03",
+     "who": "A",
+     "en": "We could move the food stalls under the market roof.",
+     "vi": ""
+    },
+    {
+     "id": "e214-d04",
+     "who": "B",
+     "en": "And if the power failed?",
+     "vi": ""
+    },
+    {
+     "id": "e214-d05",
+     "who": "A",
+     "en": "My cousin has a generator that we could borrow.",
+     "vi": ""
+    },
+    {
+     "id": "e214-d06",
+     "who": "B",
+     "en": "Suppose the drummers didn't turn up?",
+     "vi": ""
+    },
+    {
+     "id": "e214-d07",
+     "who": "A",
+     "en": "Then you'd have to drum.",
+     "vi": ""
+    },
+    {
+     "id": "e214-d08",
+     "who": "B",
+     "en": "If I drummed, everyone would go home. Let's call the drummers today.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Where could the food stalls go in the rain?",
+     "options": [
+      "Into the school",
+      "Behind the temple",
+      "Under the market roof"
+     ],
+     "answer": "Under the market roof"
+    },
+    {
+     "q": "Why shouldn't the second speaker drum?",
+     "options": [
+      "There is no drum",
+      "Everyone would leave",
+      "The speaker is too busy"
+     ],
+     "answer": "Everyone would leave"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r214",
+   "text": "A good planner is a person who enjoys bad news in advance. Before our last village fair, my aunt asked what we would do if a pig escaped. Everyone laughed. There was no pig on the program. She asked again, so we made a plan. On the morning of the fair, a neighbor's pig walked into the middle of the opening speech. We were the only calm people there. My aunt finished her tea, took a bucket of sweet potatoes from under the table, and walked slowly toward the gate. The pig followed her. The man on the stage found his place again and went on with his speech. At the next meeting she asked what we would do if a cow came. This time nobody laughed, and somebody wrote it down.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the aunt ask about?",
+     "options": [
+      "What to do if a pig escaped",
+      "Who would give the speech",
+      "What to cook"
+     ],
+     "answer": "What to do if a pig escaped"
+    },
+    {
+     "q": "Why were the planners calm?",
+     "options": [
+      "They already had a plan",
+      "The speech was over",
+      "The pig was tiny"
+     ],
+     "answer": "They already had a plan"
+    },
+    {
+     "q": "How did the aunt get the pig out?",
+     "options": [
+      "With a loud drum",
+      "With a bucket of sweet potatoes",
+      "With a long rope"
+     ],
+     "answer": "With a bucket of sweet potatoes"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Nếu trời mưa thì chúng ta sẽ làm gì?",
+    "answers": [
+     "What would we do if it rained?",
+     "If it rained, what would we do?"
+    ]
+   },
+   {
+    "vi": "Giả sử không ai đến thì sao?",
+    "answers": [
+     "Suppose nobody came?",
+     "What if nobody came?",
+     "What if no one came?"
+    ]
+   },
+   {
+    "audio_id": "e214-d02",
+    "answers": [
+     "What would we do if it rained all day?"
+    ]
+   },
+   {
+    "audio_id": "e214-d05",
+    "answers": [
+     "My cousin has a generator that we could borrow."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Bạn tổ chức một sự kiện ngoài trời. Viết ba rủi ro và cách xử lý.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Họp bàn rủi ro cho một sự kiện ngoài trời",
+  "role": "đồng nghiệp hay lo xa"
+ },
+ "pron": {
+  "title": "Rút gọn 'd",
+  "explain": "would rút thành 'd, chỉ còn một âm /d/ rất nhẹ sau đại từ. Nghe kỹ để không nhầm I like với I'd like.",
+  "words": [
+   {
+    "id": "w36-01",
+    "en": "I'd",
+    "ipa": "aɪd"
+   },
+   {
+    "id": "w36-02",
+    "en": "you'd",
+    "ipa": "juːd"
+   },
+   {
+    "id": "w36-03",
+    "en": "she'd",
+    "ipa": "ʃiːd"
+   },
+   {
+    "id": "w36-04",
+    "en": "we'd",
+    "ipa": "wiːd"
+   },
+   {
+    "id": "w36-05",
+    "en": "they'd",
+    "ipa": "ðeɪd"
+   },
+   {
+    "id": "w36-06",
+    "en": "I'd like",
+    "ipa": "aɪd laɪk"
+   }
+  ]
+ }
+}

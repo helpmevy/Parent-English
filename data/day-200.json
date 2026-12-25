@@ -1,0 +1,480 @@
+{
+ "day": 200,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Cụm động từ công sở",
+ "hero": "🗂️",
+ "goal": "Dùng cụm động từ khi trao đổi công việc.",
+ "vocab": [
+  {
+   "id": "e200-v01",
+   "en": "set up",
+   "vi": "thiết lập sẵn",
+   "emoji": "🛠️",
+   "ipa": "sɛt ʌp"
+  },
+  {
+   "id": "e200-v02",
+   "en": "fill in for",
+   "vi": "làm thay cho",
+   "emoji": "🔁",
+   "ipa": "fɪl ɪn fɔːr"
+  },
+  {
+   "id": "e200-v03",
+   "en": "carry on",
+   "vi": "cứ tiếp tục",
+   "emoji": "▶️",
+   "ipa": "ˈkæri ɔːn"
+  },
+  {
+   "id": "e200-v04",
+   "en": "put off",
+   "vi": "lùi lại sau",
+   "emoji": "⏸️",
+   "ipa": "pʊt ɔːf"
+  },
+  {
+   "id": "e200-v05",
+   "en": "call off",
+   "vi": "hủy bỏ",
+   "emoji": "🚫",
+   "ipa": "kɔːl ɔːf"
+  },
+  {
+   "id": "e200-v06",
+   "en": "come up with",
+   "vi": "nghĩ ra",
+   "emoji": "💡",
+   "ipa": "kʌm ʌp wɪð"
+  },
+  {
+   "id": "e200-v07",
+   "en": "take over",
+   "vi": "tiếp quản",
+   "emoji": "🤝",
+   "ipa": "teɪk ˈoʊvər"
+  },
+  {
+   "id": "e200-v08",
+   "en": "work out",
+   "vi": "tính ra cách",
+   "emoji": "🧮",
+   "ipa": "wɜːrk aʊt"
+  },
+  {
+   "id": "e200-v09",
+   "en": "hand out",
+   "vi": "phát cho mọi người",
+   "emoji": "📤",
+   "ipa": "hænd aʊt"
+  },
+  {
+   "id": "e200-v10",
+   "en": "catch up on",
+   "vi": "làm bù phần tồn",
+   "emoji": "📚",
+   "ipa": "kætʃ ʌp ɔːn"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e200-p01",
+   "en": "Can you fill in for me on Monday?",
+   "vi": "Thứ Hai bạn làm thay tôi được không?",
+   "reply_en": "What time?"
+  },
+  {
+   "id": "e200-p02",
+   "en": "They've called off the event.",
+   "vi": "Người ta đã hủy sự kiện.",
+   "reply_en": "Because of the storm?"
+  },
+  {
+   "id": "e200-p03",
+   "en": "Let's not put it off any longer.",
+   "vi": "Đừng lùi thêm nữa.",
+   "reply_en": "Agreed."
+  },
+  {
+   "id": "e200-p04",
+   "en": "She came up with a brilliant idea.",
+   "vi": "Cô ấy nghĩ ra một ý rất hay.",
+   "reply_en": "What was it?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Vị trí tân ngữ",
+  "explain_vi": "Cụm hai từ thường tách được: call off the meeting hoặc call the meeting off; đại từ thì bắt buộc tách: call it off. Cụm ba từ không tách: come up with it.",
+  "examples": [
+   "Set it up.",
+   "I came up with it."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e200-v05",
+   "say": "call off",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phát cho mọi người",
+    "làm bù phần tồn",
+    "hủy bỏ"
+   ],
+   "answer": "hủy bỏ",
+   "show": "call off: hủy bỏ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e200-v06",
+   "say": "come up with",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phát cho mọi người",
+    "lùi lại sau",
+    "nghĩ ra"
+   ],
+   "answer": "nghĩ ra",
+   "show": "come up with: nghĩ ra"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e200-v02",
+   "say": "fill in for",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "carry on",
+    "put off",
+    "fill in for"
+   ],
+   "answer": "fill in for",
+   "show": "fill in for: làm thay cho"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e200-v07",
+   "say": "take over",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "work out",
+    "call off",
+    "take over"
+   ],
+   "answer": "take over",
+   "show": "take over: tiếp quản"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "take over",
+     "tiếp quản"
+    ],
+    [
+     "carry on",
+     "cứ tiếp tục"
+    ],
+    [
+     "hand out",
+     "phát cho mọi người"
+    ],
+    [
+     "fill in for",
+     "làm thay cho"
+    ],
+    [
+     "call off",
+     "hủy bỏ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phát cho mọi người",
+   "options": [
+    "work out",
+    "hand out",
+    "fill in for"
+   ],
+   "answer": "hand out"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thiết lập sẵn",
+   "options": [
+    "set up",
+    "put off",
+    "work out"
+   ],
+   "answer": "set up"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We can't finish today. Let's put ___ until Friday.",
+   "options": [
+    "it out",
+    "it off",
+    "off it"
+   ],
+   "answer": "it off",
+   "show": "We can't finish today. Let's put it off until Friday."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please carry ___ with your work.",
+   "options": [
+    "off",
+    "on",
+    "up"
+   ],
+   "answer": "on",
+   "show": "Please carry on with your work."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The boss is sick, so I'm filling in ___ her.",
+   "options": [
+    "for",
+    "to",
+    "up"
+   ],
+   "answer": "for",
+   "show": "The boss is sick, so I'm filling in for her."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Who came up ___ this plan?",
+   "options": [
+    "on",
+    "to",
+    "with"
+   ],
+   "answer": "with",
+   "show": "Who came up with this plan?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Người ta đã hủy sự kiện.",
+   "words": [
+    "they've",
+    "the",
+    "called",
+    "event",
+    "off"
+   ],
+   "answer": "they've called off the event",
+   "show": "They've called off the event."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy nghĩ ra một ý rất hay.",
+   "words": [
+    "with",
+    "brilliant",
+    "she",
+    "up",
+    "a",
+    "came",
+    "idea"
+   ],
+   "answer": "she came up with a brilliant idea",
+   "show": "She came up with a brilliant idea."
+  },
+  {
+   "type": "type",
+   "audio_id": "e200-p04",
+   "say": "She came up with a brilliant idea.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She came up with a brilliant idea."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e200-d01",
+     "who": "A",
+     "en": "How's the school order going?",
+     "vi": ""
+    },
+    {
+     "id": "e200-d02",
+     "who": "B",
+     "en": "We've had a problem. The red cloth hasn't arrived.",
+     "vi": ""
+    },
+    {
+     "id": "e200-d03",
+     "who": "A",
+     "en": "Are you telling me we have to call off the delivery?",
+     "vi": ""
+    },
+    {
+     "id": "e200-d04",
+     "who": "B",
+     "en": "No, just put it off for two days.",
+     "vi": ""
+    },
+    {
+     "id": "e200-d05",
+     "who": "A",
+     "en": "The principal won't like that.",
+     "vi": ""
+    },
+    {
+     "id": "e200-d06",
+     "who": "B",
+     "en": "Duc came up with a solution: we send the blue uniforms first.",
+     "vi": ""
+    },
+    {
+     "id": "e200-d07",
+     "who": "A",
+     "en": "Clever. Who's going to explain it to the school?",
+     "vi": ""
+    },
+    {
+     "id": "e200-d08",
+     "who": "B",
+     "en": "I am. Unless you'd like to take over.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What hasn't arrived?",
+     "options": [
+      "The money",
+      "The blue uniforms",
+      "The red cloth"
+     ],
+     "answer": "The red cloth"
+    },
+    {
+     "q": "What is Duc's solution?",
+     "options": [
+      "Cancel the order",
+      "Send the blue uniforms first",
+      "Use a different color"
+     ],
+     "answer": "Send the blue uniforms first"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r200",
+   "text": "Mondays in our office always follow the same pattern. First, somebody calls in sick, and I fill in for them. Then the ten o'clock meeting is put off until two. At two, it is called off. Around four, our manager comes up with a new idea and wants it set up by Friday. At five, I finally start catching up on the work from last Friday. My coworker Linh has found a better way. Every Monday morning she turns off her phone and hides in the smallest meeting room with a cup of coffee. For two hours nobody can find her, and she finishes half of her week. Last Monday I decided to do the same. I opened the door of the small room very quietly. Linh was there, and so was our manager. \"Sit down,\" he whispered. \"Don't tell anyone.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What happens to the ten o'clock meeting?",
+     "options": [
+      "It lasts all day",
+      "It is moved and then canceled",
+      "It starts early"
+     ],
+     "answer": "It is moved and then canceled"
+    },
+    {
+     "q": "When does the writer start last Friday's work?",
+     "options": [
+      "At ten",
+      "At five",
+      "At two"
+     ],
+     "answer": "At five"
+    },
+    {
+     "q": "Who else was hiding in the small room?",
+     "options": [
+      "A client",
+      "The manager",
+      "Nobody"
+     ],
+     "answer": "The manager"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Họ đã hủy cuộc họp.",
+    "answers": [
+     "They have called off the meeting.",
+     "They called off the meeting.",
+     "They have called the meeting off.",
+     "They called the meeting off.",
+     "They canceled the meeting.",
+     "They have canceled the meeting."
+    ]
+   },
+   {
+    "vi": "Bạn làm thay tôi được không?",
+    "answers": [
+     "Can you fill in for me?",
+     "Could you fill in for me?"
+    ]
+   },
+   {
+    "audio_id": "e200-d01",
+    "answers": [
+     "How's the school order going?"
+    ]
+   },
+   {
+    "audio_id": "e200-d02",
+    "answers": [
+     "We've had a problem. The red cloth hasn't arrived."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết báo cáo nhanh cho sếp: việc nào xong, việc nào hoãn, việc nào đang lo.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Báo nhanh tiến độ đơn hàng cho sếp",
+  "role": "sếp muốn nghe ngắn gọn"
+ },
+ "pron": {
+  "title": "Nối phụ âm cuối với nguyên âm",
+  "explain": "Từ trước hết bằng phụ âm, từ sau bắt đầu bằng nguyên âm thì đọc dính liền: turn it off nghe như tur-ni-toff, pick it up nghe như pi-ki-tup. Đọc rời từng từ nghe rất cứng.",
+  "words": [
+   {
+    "id": "w34-01",
+    "en": "turn it off",
+    "ipa": "tɜːrn ɪt ɔːf"
+   },
+   {
+    "id": "w34-02",
+    "en": "pick it up",
+    "ipa": "pɪk ɪt ʌp"
+   },
+   {
+    "id": "w34-03",
+    "en": "put it on",
+    "ipa": "pʊt ɪt ɔːn"
+   },
+   {
+    "id": "w34-04",
+    "en": "look it up",
+    "ipa": "lʊk ɪt ʌp"
+   },
+   {
+    "id": "w34-05",
+    "en": "think about it",
+    "ipa": "θɪŋk əˈbaʊt ɪt"
+   },
+   {
+    "id": "w34-06",
+    "en": "run out of it",
+    "ipa": "rʌn aʊt ʌv ɪt"
+   }
+  ]
+ }
+}

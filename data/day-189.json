@@ -1,0 +1,474 @@
+{
+ "day": 189,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Lịch làm việc và hạn chót",
+ "hero": "⏰",
+ "goal": "Thương lượng thời gian và báo tiến độ.",
+ "vocab": [
+  {
+   "id": "e189-v01",
+   "en": "due date",
+   "vi": "ngày đến hạn",
+   "emoji": "📆",
+   "ipa": "duː deɪt"
+  },
+  {
+   "id": "e189-v02",
+   "en": "extension",
+   "vi": "việc gia hạn",
+   "emoji": "➕",
+   "ipa": "ɪkˈstɛnʃən"
+  },
+  {
+   "id": "e189-v03",
+   "en": "on schedule",
+   "vi": "đúng tiến độ",
+   "emoji": "🚄",
+   "ipa": "ɔːn ˈskɛdʒuːl"
+  },
+  {
+   "id": "e189-v04",
+   "en": "behind schedule",
+   "vi": "chậm tiến độ",
+   "emoji": "🐢",
+   "ipa": "bɪˈhaɪnd ˈskɛdʒuːl"
+  },
+  {
+   "id": "e189-v05",
+   "en": "ahead of time",
+   "vi": "trước thời hạn",
+   "emoji": "⏩",
+   "ipa": "əˈhɛd ʌv taɪm"
+  },
+  {
+   "id": "e189-v06",
+   "en": "estimate",
+   "vi": "bản ước tính",
+   "emoji": "📐",
+   "ipa": "ˈɛstɪmət"
+  },
+  {
+   "id": "e189-v07",
+   "en": "half done",
+   "vi": "xong một nửa",
+   "emoji": "🌓",
+   "ipa": "hæf dʌn"
+  },
+  {
+   "id": "e189-v08",
+   "en": "urgent",
+   "vi": "khẩn cấp, gấp",
+   "emoji": "🚨",
+   "ipa": "ˈɜːrdʒənt"
+  },
+  {
+   "id": "e189-v09",
+   "en": "draft",
+   "vi": "bản nháp",
+   "emoji": "✏️",
+   "ipa": "dræft"
+  },
+  {
+   "id": "e189-v10",
+   "en": "brochure",
+   "vi": "tờ giới thiệu",
+   "emoji": "📰",
+   "ipa": "broʊˈʃʊr"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e189-p01",
+   "en": "We're a little behind schedule.",
+   "vi": "Chúng tôi hơi chậm tiến độ.",
+   "reply_en": "What's holding you up?"
+  },
+  {
+   "id": "e189-p02",
+   "en": "Could I have an extension until Monday?",
+   "vi": "Cho tôi gia hạn đến thứ Hai được không?",
+   "reply_en": "If you send a draft on Friday."
+  },
+  {
+   "id": "e189-p03",
+   "en": "I should be finished by four.",
+   "vi": "Chắc bốn giờ tôi xong.",
+   "reply_en": "Perfect."
+  },
+  {
+   "id": "e189-p04",
+   "en": "It's urgent. Can you do it today?",
+   "vi": "Gấp lắm. Hôm nay làm được không?",
+   "reply_en": "I'll do my best."
+  }
+ ],
+ "grammar_tip": {
+  "title": "by và until",
+  "explain_vi": "by: chậm nhất là lúc đó (xong trước hoặc đúng lúc). until: kéo dài liên tục đến lúc đó.",
+  "examples": [
+   "Send it by Friday.",
+   "I'll be here until Friday."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e189-v10",
+   "say": "brochure",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tờ giới thiệu",
+    "bản nháp",
+    "chậm tiến độ"
+   ],
+   "answer": "tờ giới thiệu",
+   "show": "brochure: tờ giới thiệu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e189-v09",
+   "say": "draft",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trước thời hạn",
+    "bản nháp",
+    "chậm tiến độ"
+   ],
+   "answer": "bản nháp",
+   "show": "draft: bản nháp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e189-v06",
+   "say": "estimate",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "estimate",
+    "extension",
+    "urgent"
+   ],
+   "answer": "estimate",
+   "show": "estimate: bản ước tính"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e189-v04",
+   "say": "behind schedule",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "due date",
+    "ahead of time",
+    "behind schedule"
+   ],
+   "answer": "behind schedule",
+   "show": "behind schedule: chậm tiến độ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "ahead of time",
+     "trước thời hạn"
+    ],
+    [
+     "half done",
+     "xong một nửa"
+    ],
+    [
+     "urgent",
+     "khẩn cấp, gấp"
+    ],
+    [
+     "estimate",
+     "bản ước tính"
+    ],
+    [
+     "brochure",
+     "tờ giới thiệu"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "khẩn cấp, gấp",
+   "options": [
+    "urgent",
+    "on schedule",
+    "extension"
+   ],
+   "answer": "urgent"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trước thời hạn",
+   "options": [
+    "behind schedule",
+    "ahead of time",
+    "on schedule"
+   ],
+   "answer": "ahead of time"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can you give me an ___ of the cost?",
+   "options": [
+    "estimated",
+    "estimate",
+    "estimating"
+   ],
+   "answer": "estimate",
+   "show": "Can you give me an estimate of the cost?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We're two days ___ schedule.",
+   "options": [
+    "after",
+    "back",
+    "behind"
+   ],
+   "answer": "behind",
+   "show": "We're two days behind schedule."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The shop stays open ___ ten at night.",
+   "options": [
+    "by",
+    "at",
+    "until"
+   ],
+   "answer": "until",
+   "show": "The shop stays open until ten at night."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please finish the report ___ five o'clock.",
+   "options": [
+    "since",
+    "until",
+    "by"
+   ],
+   "answer": "by",
+   "show": "Please finish the report by five o'clock."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chắc bốn giờ tôi xong.",
+   "words": [
+    "I",
+    "by",
+    "finished",
+    "four",
+    "should",
+    "be"
+   ],
+   "answer": "I should be finished by four",
+   "show": "I should be finished by four."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chúng tôi hơi chậm tiến độ.",
+   "words": [
+    "little",
+    "we're",
+    "a",
+    "schedule",
+    "behind"
+   ],
+   "answer": "we're a little behind schedule",
+   "show": "We're a little behind schedule."
+  },
+  {
+   "type": "type",
+   "audio_id": "e189-p02",
+   "say": "Could I have an extension until Monday?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Could I have an extension until Monday?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e189-d01",
+     "who": "A",
+     "en": "How is the brochure coming along?",
+     "vi": ""
+    },
+    {
+     "id": "e189-d02",
+     "who": "B",
+     "en": "It's about half done. I'm waiting for the photos.",
+     "vi": ""
+    },
+    {
+     "id": "e189-d03",
+     "who": "A",
+     "en": "The client wants it by Friday.",
+     "vi": ""
+    },
+    {
+     "id": "e189-d04",
+     "who": "B",
+     "en": "I can send a draft by then, but not the final version.",
+     "vi": ""
+    },
+    {
+     "id": "e189-d05",
+     "who": "A",
+     "en": "What's the problem exactly?",
+     "vi": ""
+    },
+    {
+     "id": "e189-d06",
+     "who": "B",
+     "en": "The photographer has been sick all week.",
+     "vi": ""
+    },
+    {
+     "id": "e189-d07",
+     "who": "A",
+     "en": "In that case, I'll ask for an extension until Tuesday.",
+     "vi": ""
+    },
+    {
+     "id": "e189-d08",
+     "who": "B",
+     "en": "Thank you. That gives us time to check it properly.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why is the brochure late?",
+     "options": [
+      "The printer broke",
+      "The photographer has been sick",
+      "The client changed the text"
+     ],
+     "answer": "The photographer has been sick"
+    },
+    {
+     "q": "What will the first speaker ask for?",
+     "options": [
+      "An extension until Tuesday",
+      "A new photographer",
+      "More money"
+     ],
+     "answer": "An extension until Tuesday"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r189",
+   "text": "My father was a builder, and he had one rule about dates. He never promised to finish a house \"by Tet\". He promised it \"before the Tet after next\". Customers laughed, then waited, and were delighted when he finished early. He said the secret was simple: work as fast as you can, but promise more slowly than you work. I have tried it on my boss. My boss did not laugh. My wife says my father and I are the same. When she asks what time I'll be home, I always say eight, and then I walk in at seven thirty. She pretends to be surprised. But last Friday I said eight, the traffic was terrible, and I arrived at nine. The soup was cold, and so was my wife. \"Your father never did this,\" she said.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What kind of date did the father promise?",
+     "options": [
+      "A later date than he needed",
+      "A very early date",
+      "No date at all"
+     ],
+     "answer": "A later date than he needed"
+    },
+    {
+     "q": "How did the writer's boss react?",
+     "options": [
+      "He laughed a lot",
+      "He was not amused",
+      "He gave an extension"
+     ],
+     "answer": "He was not amused"
+    },
+    {
+     "q": "What went wrong last Friday?",
+     "options": [
+      "The writer came home later than promised",
+      "The writer forgot to buy soup",
+      "The writer came home too early"
+     ],
+     "answer": "The writer came home later than promised"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chúng tôi đang chậm tiến độ.",
+    "answers": [
+     "We are behind schedule."
+    ]
+   },
+   {
+    "vi": "Bạn gửi cho tôi trước thứ Sáu được không?",
+    "answers": [
+     "Can you send it to me by Friday?",
+     "Could you send it to me by Friday?"
+    ]
+   },
+   {
+    "audio_id": "e189-d03",
+    "answers": [
+     "The client wants it by Friday."
+    ]
+   },
+   {
+    "audio_id": "e189-d02",
+    "answers": [
+     "It's about half done. I'm waiting for the photos."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết email xin lùi hạn: việc nào, lý do, khi nào xong. Dùng \"by\" và \"until\".",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Xin lùi hạn nộp việc",
+  "role": "người quản lý đang thúc tiến độ"
+ },
+ "pron": {
+  "title": "Đuôi -tion và -sion",
+  "explain": "-tion đọc /ʃən/. -sion đọc /ʒən/ khi đứng sau nguyên âm (decision), đọc /ʃən/ khi đứng sau phụ âm (extension). Riêng question đọc /tʃən/. Trọng âm rơi ngay trước đuôi: inforMAtion, deCIsion.",
+  "words": [
+   {
+    "id": "w32-01",
+    "en": "information",
+    "ipa": "ˌɪnfərˈmeɪʃən"
+   },
+   {
+    "id": "w32-02",
+    "en": "decision",
+    "ipa": "dɪˈsɪʒən"
+   },
+   {
+    "id": "w32-03",
+    "en": "position",
+    "ipa": "pəˈzɪʃən"
+   },
+   {
+    "id": "w32-04",
+    "en": "extension",
+    "ipa": "ɪkˈstɛnʃən"
+   },
+   {
+    "id": "w32-05",
+    "en": "question",
+    "ipa": "ˈkwɛstʃən"
+   },
+   {
+    "id": "w32-06",
+    "en": "attention",
+    "ipa": "əˈtɛnʃən"
+   }
+  ]
+ }
+}

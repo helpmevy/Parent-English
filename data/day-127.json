@@ -1,259 +1,468 @@
 {
-  "day": 127,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Have you ever...?",
-  "hero": "🌍",
-  "goal": "Cuối ngày bạn có thể: hỏi và kể về những trải nghiệm đã có.",
-  "vocab": [
-    {
-      "id": "d127-v01",
-      "en": "have you ever",
-      "vi": "bạn đã bao giờ",
-      "emoji": "🌍"
-    },
-    {
-      "id": "d127-v02",
-      "en": "I have never",
-      "vi": "tôi chưa từng",
-      "emoji": "🌍"
-    },
-    {
-      "id": "d127-v03",
-      "en": "I have been to",
-      "vi": "tôi đã từng đến",
-      "emoji": "🌍"
-    },
-    {
-      "id": "d127-v04",
-      "en": "I have tried",
-      "vi": "tôi đã thử",
-      "emoji": "🌍"
-    },
-    {
-      "id": "d127-v05",
-      "en": "once",
-      "vi": "một lần",
-      "emoji": "🌍"
-    },
-    {
-      "id": "d127-v06",
-      "en": "twice",
-      "vi": "hai lần",
-      "emoji": "🌍"
-    },
-    {
-      "id": "d127-v07",
-      "en": "many times",
-      "vi": "nhiều lần",
-      "emoji": "🌍"
-    },
-    {
-      "id": "d127-v08",
-      "en": "never",
-      "vi": "chưa bao giờ",
-      "emoji": "🌍"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d127-p01",
-      "en": "Have you ever been to Japan?",
-      "vi": "Bạn đã từng đến Nhật chưa?",
-      "reply_en": "No, I haven't."
-    },
-    {
-      "id": "d127-p02",
-      "en": "I have never eaten sushi.",
-      "vi": "Tôi chưa bao giờ ăn sushi.",
-      "reply_en": "You should try it."
-    },
-    {
-      "id": "d127-p03",
-      "en": "I've been to Da Nang twice.",
-      "vi": "Tôi đã đến Đà Nẵng hai lần.",
-      "reply_en": "How was it?"
-    },
-    {
-      "id": "d127-p04",
-      "en": "Have you ever tried durian?",
-      "vi": "Bạn đã bao giờ thử sầu riêng chưa?",
-      "reply_en": "Yes, once."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Present perfect: have + V3",
-    "explain_vi": "Kinh nghiệm sống: have/has + quá khứ phân từ (V3). Hỏi: Have you ever...? Trả lời: Yes, I have. / No, I haven't. been, eaten, seen là V3 của be, eat, see.",
-    "examples": [
-      "I have seen it.",
-      "She has been there."
-    ]
+ "day": 127,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Rồi và chưa: already, yet",
+ "hero": "✅",
+ "goal": "Nói việc đã xong và việc chưa xong.",
+ "vocab": [
+  {
+   "id": "e127-v01",
+   "en": "already",
+   "vi": "đã... rồi",
+   "emoji": "✔️",
+   "ipa": "ɔːlˈrɛdi"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d127-v06",
-      "options": [
-        "twice",
-        "I have been to",
-        "have you ever"
-      ],
-      "answer": "twice"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d127-v03",
-      "options": [
-        "I have tried",
-        "I have been to",
-        "I have never"
-      ],
-      "answer": "I have been to"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d127-v08",
-      "options": [
-        "many times",
-        "never",
-        "once"
-      ],
-      "answer": "never"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d127-v05",
-      "options": [
-        "I have been to",
-        "I have never",
-        "once"
-      ],
-      "answer": "once"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "I have been to",
-          "tôi đã từng đến"
-        ],
-        [
-          "twice",
-          "hai lần"
-        ],
-        [
-          "many times",
-          "nhiều lần"
-        ],
-        [
-          "I have tried",
-          "tôi đã thử"
-        ],
-        [
-          "have you ever",
-          "bạn đã bao giờ"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tôi chưa từng",
-      "options": [
-        "I have never",
-        "have you ever",
-        "twice"
-      ],
-      "answer": "I have never"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "một lần",
-      "options": [
-        "I have never",
-        "once",
-        "I have been to"
-      ],
-      "answer": "once"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn đã từng đến Nhật chưa?",
-      "words": [
-        "been",
-        "Have",
-        "ever",
-        "you",
-        "Japan?",
-        "to"
-      ],
-      "answer": "Have you ever been to Japan?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi chưa bao giờ ăn sushi.",
-      "words": [
-        "sushi.",
-        "eaten",
-        "I",
-        "have",
-        "never"
-      ],
-      "answer": "I have never eaten sushi."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đã đến Đà Nẵng hai lần.",
-      "words": [
-        "I've",
-        "Nang",
-        "Da",
-        "to",
-        "been",
-        "twice."
-      ],
-      "answer": "I've been to Da Nang twice."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn đã bao giờ thử sầu riêng chưa?",
-      "words": [
-        "Have",
-        "durian?",
-        "ever",
-        "tried",
-        "you"
-      ],
-      "answer": "Have you ever tried durian?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Have ____ ever been to Japan?",
-      "options": [
-        "you",
-        "twice",
-        "never"
-      ],
-      "answer": "you"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I have never ____ sushi.",
-      "options": [
-        "twice",
-        "never",
-        "eaten"
-      ],
-      "answer": "eaten"
-    }
-  ],
-  "review_from": [
-    124,
-    125
-  ],
-  "speaking": {
-    "scenario_vi": "Hỏi và kể về những trải nghiệm đã có",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 127/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Hỏi và kể về những trải nghiệm đã có\nTÌNH HUỐNG: Hỏi và kể về những trải nghiệm đã có. Bạn đóng vai một người bạn thích du lịch; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Have you ever been to Japan?; I have never eaten sushi.; I've been to Da Nang twice.; Have you ever tried durian?; have you ever; I have never; I have been to; I have tried\nCỤM CŨ CẦN GÀI LẠI: I like this city because it's quiet.; It was raining, so we stayed home.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e127-v02",
+   "en": "yet",
+   "vi": "chưa",
+   "emoji": "⏳",
+   "ipa": "jɛt"
+  },
+  {
+   "id": "e127-v03",
+   "en": "to-do list",
+   "vi": "danh sách việc cần làm",
+   "emoji": "📝",
+   "ipa": "tuː duː lɪst"
+  },
+  {
+   "id": "e127-v04",
+   "en": "pack the bags",
+   "vi": "xếp vali",
+   "emoji": "🧳",
+   "ipa": "pæk ðə bæɡz"
+  },
+  {
+   "id": "e127-v05",
+   "en": "charger",
+   "vi": "cục sạc",
+   "emoji": "🔌",
+   "ipa": "ˈtʃɑːrdʒər"
+  },
+  {
+   "id": "e127-v06",
+   "en": "print",
+   "vi": "in ra",
+   "emoji": "🖨️",
+   "ipa": "prɪnt"
+  },
+  {
+   "id": "e127-v07",
+   "en": "toothbrush",
+   "vi": "bàn chải đánh răng",
+   "emoji": "🪥",
+   "ipa": "ˈtuːθbrʌʃ"
+  },
+  {
+   "id": "e127-v08",
+   "en": "first aid kit",
+   "vi": "túi sơ cứu",
+   "emoji": "⛑️",
+   "ipa": "fɜːrst eɪd kɪt"
+  },
+  {
+   "id": "e127-v09",
+   "en": "house keys",
+   "vi": "chìa khóa nhà",
+   "emoji": "🔑",
+   "ipa": "haʊs kiːz"
+  },
+  {
+   "id": "e127-v10",
+   "en": "gas stove",
+   "vi": "bếp ga",
+   "emoji": "🔥",
+   "ipa": "ɡæs stoʊv"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e127-p01",
+   "en": "Have you packed your bags yet?",
+   "vi": "Bạn xếp vali chưa?",
+   "reply_en": "Not yet. I'll do it tonight."
+  },
+  {
+   "id": "e127-p02",
+   "en": "I've already booked the hotel.",
+   "vi": "Tôi đặt khách sạn rồi.",
+   "reply_en": "Well done!"
+  },
+  {
+   "id": "e127-p03",
+   "en": "She hasn't printed the tickets yet.",
+   "vi": "Cô ấy chưa in vé.",
+   "reply_en": "I can do that for her."
+  },
+  {
+   "id": "e127-p04",
+   "en": "Have you eaten already?",
+   "vi": "Bạn ăn rồi à?",
+   "reply_en": "Yes, I was hungry."
+  }
+ ],
+ "grammar_tip": {
+  "title": "already và yet",
+  "explain_vi": "already: đã rồi, đứng giữa have và phân từ. yet: chưa, dùng trong câu hỏi và phủ định, đứng cuối câu. Khi nói chuyện, người Mỹ hay dùng luôn quá khứ đơn: I already ate. Did you eat yet?",
+  "examples": [
+   "I've already done it.",
+   "Have you done it yet?",
+   "I haven't done it yet."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e127-v08",
+   "say": "first aid kit",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chìa khóa nhà",
+    "bếp ga",
+    "túi sơ cứu"
+   ],
+   "answer": "túi sơ cứu",
+   "show": "first aid kit: túi sơ cứu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e127-v03",
+   "say": "to-do list",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đã... rồi",
+    "danh sách việc cần làm",
+    "chìa khóa nhà"
+   ],
+   "answer": "danh sách việc cần làm",
+   "show": "to-do list: danh sách việc cần làm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e127-v05",
+   "say": "charger",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "gas stove",
+    "charger",
+    "already"
+   ],
+   "answer": "charger",
+   "show": "charger: cục sạc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e127-v01",
+   "say": "already",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "pack the bags",
+    "gas stove",
+    "already"
+   ],
+   "answer": "already",
+   "show": "already: đã... rồi"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "toothbrush",
+     "bàn chải đánh răng"
+    ],
+    [
+     "print",
+     "in ra"
+    ],
+    [
+     "gas stove",
+     "bếp ga"
+    ],
+    [
+     "to-do list",
+     "danh sách việc cần làm"
+    ],
+    [
+     "first aid kit",
+     "túi sơ cứu"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chưa",
+   "options": [
+    "print",
+    "yet",
+    "house keys"
+   ],
+   "answer": "yet"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "xếp vali",
+   "options": [
+    "to-do list",
+    "already",
+    "pack the bags"
+   ],
+   "answer": "pack the bags"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He hasn't arrived ___.",
+   "options": [
+    "just",
+    "yet",
+    "already"
+   ],
+   "answer": "yet",
+   "show": "He hasn't arrived yet."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We've already ___ breakfast.",
+   "options": [
+    "had",
+    "have",
+    "has"
+   ],
+   "answer": "had",
+   "show": "We've already had breakfast."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Have you called a taxi ___?",
+   "options": [
+    "yet",
+    "ago",
+    "ever"
+   ],
+   "answer": "yet",
+   "show": "Have you called a taxi yet?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've ___ paid the bill. Don't worry.",
+   "options": [
+    "yet",
+    "already",
+    "ago"
+   ],
+   "answer": "already",
+   "show": "I've already paid the bill. Don't worry."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn ăn rồi à?",
+   "words": [
+    "already",
+    "Have",
+    "eaten",
+    "you"
+   ],
+   "answer": "Have you eaten already",
+   "show": "Have you eaten already?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn xếp vali chưa?",
+   "words": [
+    "yet",
+    "your",
+    "bags",
+    "Have",
+    "packed",
+    "you"
+   ],
+   "answer": "Have you packed your bags yet",
+   "show": "Have you packed your bags yet?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e127-p04",
+   "say": "Have you eaten already?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Have you eaten already?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e127-d01",
+     "who": "A",
+     "en": "We leave in two hours. Have you packed?",
+     "vi": "Hai tiếng nữa đi rồi. Em xếp đồ chưa?"
+    },
+    {
+     "id": "e127-d02",
+     "who": "B",
+     "en": "Almost. I haven't found my charger yet.",
+     "vi": "Gần xong. Em chưa tìm thấy cục sạc."
+    },
+    {
+     "id": "e127-d03",
+     "who": "A",
+     "en": "I've already put it in my bag.",
+     "vi": "Anh bỏ vào túi anh rồi."
+    },
+    {
+     "id": "e127-d04",
+     "who": "B",
+     "en": "Oh, thanks. Have you turned off the gas stove?",
+     "vi": "Cảm ơn anh. Anh khóa bếp ga chưa?"
+    },
+    {
+     "id": "e127-d05",
+     "who": "A",
+     "en": "Not yet. I'll check now.",
+     "vi": "Chưa. Để anh xem."
+    },
+    {
+     "id": "e127-d06",
+     "who": "B",
+     "en": "And the tickets! Have you printed them?",
+     "vi": "Còn vé! Anh in chưa?"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What can't the second speaker find?",
+     "options": [
+      "The keys",
+      "The tickets",
+      "The charger"
+     ],
+     "answer": "The charger"
+    },
+    {
+     "q": "What hasn't the first speaker done yet?",
+     "options": [
+      "Put the charger in the bag",
+      "Packed anything",
+      "Turned off the gas stove"
+     ],
+     "answer": "Turned off the gas stove"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r127",
+   "text": "My to-do list for Friday: call the dentist (done!), pay the electricity bill (done), buy a present for Mai (not yet), return the library books (not yet), cook dinner (already too late). At six o'clock my husband arrived with noodles. He has already learned what a long list means. On Saturday morning, the library books were not on the shelf. I looked under the beds, behind the TV, and in the car. \"Have you seen them?\" I asked everyone. Nobody had an answer. Then my mother called. \"Are these your books?\" she said. \"I've just finished the second one. It's very good.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What hasn't the writer done yet?",
+     "options": [
+      "Paid the bill",
+      "Called the dentist",
+      "Bought Mai's present"
+     ],
+     "answer": "Bought Mai's present"
+    },
+    {
+     "q": "What did the husband bring?",
+     "options": [
+      "Flowers",
+      "Noodles",
+      "A cake"
+     ],
+     "answer": "Noodles"
+    },
+    {
+     "q": "Where were the library books?",
+     "options": [
+      "With the writer's mother",
+      "Under the bed",
+      "In the car"
+     ],
+     "answer": "With the writer's mother"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi ăn rồi.",
+    "answers": [
+     "I have already eaten.",
+     "I have eaten already.",
+     "I already ate.",
+     "I have already had my meal."
+    ]
+   },
+   {
+    "vi": "Bạn làm bài tập chưa?",
+    "answers": [
+     "Have you done your homework yet?",
+     "Have you done your homework?",
+     "Did you do your homework?",
+     "Have you finished your homework yet?",
+     "Did you do your homework yet?"
+    ]
+   },
+   {
+    "audio_id": "e127-d06",
+    "answers": [
+     "And the tickets! Have you printed them?"
+    ]
+   },
+   {
+    "audio_id": "e127-d05",
+    "answers": [
+     "Not yet. I'll check now."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Hôm nay bạn đã làm xong việc gì rồi, việc gì chưa? Dùng \"already\" và \"yet\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Rà lại việc chuẩn bị trước chuyến đi",
+  "role": "người đi cùng đang sốt ruột"
+ },
+ "pron": {
+  "title": "Âm /æ/ và /ɛ/",
+  "explain": "/æ/ trong bad: há miệng rộng, kéo khóe môi sang hai bên, đọc hơi dài. /ɛ/ trong bed: miệng mở vừa, đọc gọn như e tiếng Việt. Đừng đọc hai từ giống nhau.",
+  "words": [
+   {
+    "id": "w22-01",
+    "en": "bad",
+    "ipa": "bæd"
+   },
+   {
+    "id": "w22-02",
+    "en": "bed",
+    "ipa": "bɛd"
+   },
+   {
+    "id": "w22-03",
+    "en": "man",
+    "ipa": "mæn"
+   },
+   {
+    "id": "w22-04",
+    "en": "men",
+    "ipa": "mɛn"
+   },
+   {
+    "id": "w22-05",
+    "en": "had",
+    "ipa": "hæd"
+   },
+   {
+    "id": "w22-06",
+    "en": "head",
+    "ipa": "hɛd"
+   }
+  ]
+ }
 }

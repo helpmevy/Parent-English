@@ -1,264 +1,455 @@
 {
-  "day": 33,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Các bữa ăn trong ngày",
-  "hero": "🍽️",
-  "goal": "Cuối ngày bạn có thể: hỏi và kể về các bữa ăn của mình và gia đình.",
-  "vocab": [
-    {
-      "id": "d033-v01",
-      "en": "breakfast",
-      "vi": "bữa sáng",
-      "pron_vi": "brếch-phờ-xừ",
-      "emoji": "🍳"
-    },
-    {
-      "id": "d033-v02",
-      "en": "lunch",
-      "vi": "bữa trưa",
-      "pron_vi": "lăn-ch",
-      "emoji": "🍱"
-    },
-    {
-      "id": "d033-v03",
-      "en": "dinner",
-      "vi": "bữa tối",
-      "pron_vi": "đin-nơ",
-      "emoji": "🍽️"
-    },
-    {
-      "id": "d033-v04",
-      "en": "snack",
-      "vi": "đồ ăn vặt",
-      "pron_vi": "xnác",
-      "emoji": "🍪"
-    },
-    {
-      "id": "d033-v05",
-      "en": "hungry",
-      "vi": "đói",
-      "pron_vi": "hăng-gri",
-      "emoji": "😋"
-    },
-    {
-      "id": "d033-v06",
-      "en": "full",
-      "vi": "no",
-      "pron_vi": "phul",
-      "emoji": "😌"
-    },
-    {
-      "id": "d033-v07",
-      "en": "cook",
-      "vi": "nấu ăn",
-      "pron_vi": "cúc",
-      "emoji": "👩‍🍳"
-    },
-    {
-      "id": "d033-v08",
-      "en": "eat out",
-      "vi": "ăn ngoài",
-      "pron_vi": "ít aot",
-      "emoji": "🍴"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d033-p01",
-      "en": "What time do you have lunch?",
-      "vi": "Mấy giờ bạn ăn trưa?",
-      "reply_en": "At twelve."
-    },
-    {
-      "id": "d033-p02",
-      "en": "My mother cooks dinner.",
-      "vi": "Mẹ tôi nấu bữa tối.",
-      "reply_en": "She must be a good cook."
-    },
-    {
-      "id": "d033-p03",
-      "en": "Does he eat out often?",
-      "vi": "Anh ấy có hay ăn ngoài không?",
-      "reply_en": "No, he doesn't."
-    },
-    {
-      "id": "d033-p04",
-      "en": "We have dinner together.",
-      "vi": "Chúng tôi ăn tối cùng nhau.",
-      "reply_en": "That's nice."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Does he/she...?",
-    "explain_vi": "Hỏi với he/she/it: Does + chủ ngữ + động từ nguyên mẫu? Trả lời: Yes, he does. / No, she doesn't.",
-    "examples": [
-      "Does she cook?",
-      "Does he work here?"
-    ]
+ "day": 33,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Thích làm gì: like + V-ing",
+ "hero": "🏊",
+ "goal": "Nói về sở thích với động từ thêm -ing.",
+ "vocab": [
+  {
+   "id": "e033-v01",
+   "en": "walking",
+   "vi": "đi bộ",
+   "emoji": "🚶",
+   "ipa": "ˈwɔːkɪŋ"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d033-v03",
-      "options": [
-        "breakfast",
-        "dinner",
-        "cook"
-      ],
-      "answer": "dinner"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d033-v05",
-      "options": [
-        "hungry",
-        "dinner",
-        "full"
-      ],
-      "answer": "hungry"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d033-v06",
-      "options": [
-        "dinner",
-        "full",
-        "hungry"
-      ],
-      "answer": "full"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d033-v04",
-      "options": [
-        "eat out",
-        "dinner",
-        "snack"
-      ],
-      "answer": "snack"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "dinner",
-          "bữa tối"
-        ],
-        [
-          "eat out",
-          "ăn ngoài"
-        ],
-        [
-          "hungry",
-          "đói"
-        ],
-        [
-          "snack",
-          "đồ ăn vặt"
-        ],
-        [
-          "lunch",
-          "bữa trưa"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "bữa tối",
-      "options": [
-        "breakfast",
-        "dinner",
-        "snack"
-      ],
-      "answer": "dinner"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "no",
-      "options": [
-        "full",
-        "hungry",
-        "lunch"
-      ],
-      "answer": "full"
-    },
-    {
-      "type": "arrange",
-      "vi": "Mấy giờ bạn ăn trưa?",
-      "words": [
-        "you",
-        "have",
-        "time",
-        "What",
-        "do",
-        "lunch?"
-      ],
-      "answer": "What time do you have lunch?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Mẹ tôi nấu bữa tối.",
-      "words": [
-        "cooks",
-        "mother",
-        "dinner.",
-        "My"
-      ],
-      "answer": "My mother cooks dinner."
-    },
-    {
-      "type": "arrange",
-      "vi": "Anh ấy có hay ăn ngoài không?",
-      "words": [
-        "eat",
-        "often?",
-        "out",
-        "Does",
-        "he"
-      ],
-      "answer": "Does he eat out often?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúng tôi ăn tối cùng nhau.",
-      "words": [
-        "dinner",
-        "have",
-        "We",
-        "together."
-      ],
-      "answer": "We have dinner together."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What time do you ____ lunch?",
-      "options": [
-        "snack",
-        "have",
-        "hungry"
-      ],
-      "answer": "have"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "My mother cooks ____.",
-      "options": [
-        "snack",
-        "dinner",
-        "full"
-      ],
-      "answer": "dinner"
-    }
-  ],
-  "review_from": [
-    31,
-    32
-  ],
-  "speaking": {
-    "scenario_vi": "Hỏi và kể về các bữa ăn của mình và gia đình",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 33/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Hỏi và kể về các bữa ăn của mình và gia đình\nTÌNH HUỐNG: Hỏi và kể về các bữa ăn của mình và gia đình. Bạn đóng vai một người bạn tò mò; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What time do you have lunch?; My mother cooks dinner.; Does he eat out often?; We have dinner together.; breakfast; lunch; dinner; snack\nCỤM CŨ CẦN GÀI LẠI: I wash my face every morning.; She combs her hair before work.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e033-v02",
+   "en": "swimming",
+   "vi": "bơi",
+   "emoji": "🏊",
+   "ipa": "ˈswɪmɪŋ"
+  },
+  {
+   "id": "e033-v03",
+   "en": "singing",
+   "vi": "ca hát",
+   "emoji": "🎤",
+   "ipa": "ˈsɪŋɪŋ"
+  },
+  {
+   "id": "e033-v04",
+   "en": "dancing",
+   "vi": "khiêu vũ",
+   "emoji": "💃",
+   "ipa": "ˈdænsɪŋ"
+  },
+  {
+   "id": "e033-v05",
+   "en": "gardening",
+   "vi": "làm vườn",
+   "emoji": "🌻",
+   "ipa": "ˈɡɑːrdənɪŋ"
+  },
+  {
+   "id": "e033-v06",
+   "en": "fishing",
+   "vi": "câu cá",
+   "emoji": "🎣",
+   "ipa": "ˈfɪʃɪŋ"
+  },
+  {
+   "id": "e033-v07",
+   "en": "shopping",
+   "vi": "đi mua sắm",
+   "emoji": "🛍️",
+   "ipa": "ˈʃɑːpɪŋ"
+  },
+  {
+   "id": "e033-v08",
+   "en": "traveling",
+   "vi": "đi du lịch",
+   "emoji": "🧳",
+   "ipa": "ˈtrævəlɪŋ"
+  },
+  {
+   "id": "e033-v09",
+   "en": "free time",
+   "vi": "thời gian rảnh",
+   "emoji": "🕰️",
+   "ipa": "friː taɪm"
+  },
+  {
+   "id": "e033-v10",
+   "en": "enjoy",
+   "vi": "tận hưởng, thích",
+   "emoji": "🥰",
+   "ipa": "ɪnˈdʒɔɪ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e033-p01",
+   "en": "What do you like doing in your free time?",
+   "vi": "Lúc rảnh bạn thích làm gì?",
+   "reply_en": "I like gardening."
+  },
+  {
+   "id": "e033-p02",
+   "en": "I love singing.",
+   "vi": "Tôi rất thích hát.",
+   "reply_en": "Do you sing well?"
+  },
+  {
+   "id": "e033-p03",
+   "en": "She enjoys walking in the evening.",
+   "vi": "Cô ấy thích đi bộ buổi tối.",
+   "reply_en": "That's relaxing."
+  },
+  {
+   "id": "e033-p04",
+   "en": "I don't like shopping.",
+   "vi": "Tôi không thích đi mua sắm.",
+   "reply_en": "Really? I love it!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "like, love, enjoy + V-ing",
+  "explain_vi": "Sau like, love, enjoy, don't like dùng động từ thêm -ing. Chữ e cuối thì bỏ: dance thành dancing. Một số từ gấp đôi phụ âm: swim thành swimming.",
+  "examples": [
+   "I like cooking.",
+   "He loves dancing.",
+   "We enjoy swimming."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e033-v04",
+   "say": "dancing",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ca hát",
+    "tận hưởng, thích",
+    "khiêu vũ"
+   ],
+   "answer": "khiêu vũ",
+   "show": "dancing: khiêu vũ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e033-v05",
+   "say": "gardening",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đi bộ",
+    "đi du lịch",
+    "làm vườn"
+   ],
+   "answer": "làm vườn",
+   "show": "gardening: làm vườn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e033-v08",
+   "say": "traveling",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "traveling",
+    "singing",
+    "walking"
+   ],
+   "answer": "traveling",
+   "show": "traveling: đi du lịch"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e033-v01",
+   "say": "walking",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "swimming",
+    "gardening",
+    "walking"
+   ],
+   "answer": "walking",
+   "show": "walking: đi bộ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "fishing",
+     "câu cá"
+    ],
+    [
+     "gardening",
+     "làm vườn"
+    ],
+    [
+     "swimming",
+     "bơi"
+    ],
+    [
+     "singing",
+     "ca hát"
+    ],
+    [
+     "enjoy",
+     "tận hưởng, thích"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "câu cá",
+   "options": [
+    "walking",
+    "fishing",
+    "swimming"
+   ],
+   "answer": "fishing"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đi mua sắm",
+   "options": [
+    "shopping",
+    "walking",
+    "fishing"
+   ],
+   "answer": "shopping"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He doesn't like ___ up early.",
+   "options": [
+    "getting",
+    "get",
+    "gets"
+   ],
+   "answer": "getting",
+   "show": "He doesn't like getting up early."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She enjoys ___ in the sea.",
+   "options": [
+    "swim",
+    "swims",
+    "swimming"
+   ],
+   "answer": "swimming",
+   "show": "She enjoys swimming in the sea."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I love ___.",
+   "options": [
+    "dancing",
+    "to dancing",
+    "dance"
+   ],
+   "answer": "dancing",
+   "show": "I love dancing."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Do you like ___ photos?",
+   "options": [
+    "taking",
+    "take",
+    "takes"
+   ],
+   "answer": "taking",
+   "show": "Do you like taking photos?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi không thích đi mua sắm.",
+   "words": [
+    "I",
+    "like",
+    "shopping",
+    "don't"
+   ],
+   "answer": "I don't like shopping",
+   "show": "I don't like shopping."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi rất thích hát.",
+   "words": [
+    "singing",
+    "I",
+    "love"
+   ],
+   "answer": "I love singing",
+   "show": "I love singing."
+  },
+  {
+   "type": "type",
+   "audio_id": "e033-p04",
+   "say": "I don't like shopping.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I don't like shopping."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e033-d01",
+     "who": "A",
+     "en": "What do you do in your free time?",
+     "vi": "Lúc rảnh chị làm gì?"
+    },
+    {
+     "id": "e033-d02",
+     "who": "B",
+     "en": "I love gardening. I have many flowers.",
+     "vi": "Tôi mê làm vườn. Tôi trồng nhiều hoa."
+    },
+    {
+     "id": "e033-d03",
+     "who": "A",
+     "en": "That's nice. Do you like swimming?",
+     "vi": "Hay quá. Chị có thích bơi không?"
+    },
+    {
+     "id": "e033-d04",
+     "who": "B",
+     "en": "No, I don't. But I enjoy walking.",
+     "vi": "Không. Nhưng tôi thích đi bộ."
+    },
+    {
+     "id": "e033-d05",
+     "who": "A",
+     "en": "My husband likes fishing on Sundays.",
+     "vi": "Chồng tôi thích đi câu vào Chủ nhật."
+    },
+    {
+     "id": "e033-d06",
+     "who": "B",
+     "en": "Does he catch many fish?",
+     "vi": "Anh ấy có câu được nhiều không?"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người phụ nữ mê gì?",
+     "options": [
+      "làm vườn",
+      "câu cá",
+      "bơi lội"
+     ],
+     "answer": "làm vườn"
+    },
+    {
+     "q": "Ai thích câu cá?",
+     "options": [
+      "hàng xóm",
+      "người phụ nữ",
+      "chồng người hỏi"
+     ],
+     "answer": "chồng người hỏi"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r033",
+   "text": "Grandpa Tu is seventy, but he is very active. In the morning he likes swimming. In the afternoon he enjoys fishing with his friends. In the evening he loves singing old songs. He doesn't like watching TV.",
+   "vi": "Ông Tư 70 tuổi nhưng rất năng động. Buổi sáng ông thích bơi. Buổi chiều ông thích đi câu với bạn. Buổi tối ông mê hát nhạc xưa. Ông không thích xem ti vi.",
+   "questions": [
+    {
+     "q": "Buổi sáng ông thích làm gì?",
+     "options": [
+      "bơi",
+      "câu cá",
+      "hát"
+     ],
+     "answer": "bơi"
+    },
+    {
+     "q": "Ông không thích gì?",
+     "options": [
+      "hát nhạc xưa",
+      "xem ti vi",
+      "đi câu"
+     ],
+     "answer": "xem ti vi"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi thích đi bộ.",
+    "answers": [
+     "I like walking.",
+     "I love walking."
+    ]
+   },
+   {
+    "vi": "Lúc rảnh bạn thích làm gì?",
+    "answers": [
+     "What do you like doing in your free time?",
+     "What do you like to do in your free time?"
+    ]
+   },
+   {
+    "audio_id": "e033-d01",
+    "answers": [
+     "What do you do in your free time?"
+    ]
+   },
+   {
+    "audio_id": "e033-d03",
+    "answers": [
+     "That's nice. Do you like swimming?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I love singing.",
+    "She enjoys walking in the evening."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nói chuyện về thời gian rảnh",
+  "role": "một người hàng xóm trong công viên"
+ },
+ "pron": {
+  "title": "Đuôi -s của động từ",
+  "explain": "He works đọc /s/, she lives đọc /z/, he watches thêm âm /ɪz/. Đừng nuốt đuôi này, người nghe sẽ tưởng sai ngữ pháp.",
+  "words": [
+   {
+    "id": "w06-01",
+    "en": "works",
+    "ipa": "wɜːrks"
+   },
+   {
+    "id": "w06-02",
+    "en": "lives",
+    "ipa": "lɪvz"
+   },
+   {
+    "id": "w06-03",
+    "en": "watches",
+    "ipa": "ˈwɑːtʃɪz"
+   },
+   {
+    "id": "w06-04",
+    "en": "goes",
+    "ipa": "ɡoʊz"
+   },
+   {
+    "id": "w06-05",
+    "en": "likes",
+    "ipa": "laɪks"
+   },
+   {
+    "id": "w06-06",
+    "en": "washes",
+    "ipa": "ˈwɑːʃɪz"
+   }
+  ]
+ }
 }

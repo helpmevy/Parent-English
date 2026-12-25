@@ -1,0 +1,484 @@
+{
+ "day": 247,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Bị động quá khứ: was built",
+ "hero": "🏗️",
+ "goal": "Kể việc đã được làm khi người làm không phải điểm chính.",
+ "vocab": [
+  {
+   "id": "e247-v01",
+   "en": "foundation",
+   "vi": "nền móng",
+   "emoji": "🏗️",
+   "ipa": "faʊnˈdeɪʃən"
+  },
+  {
+   "id": "e247-v02",
+   "en": "ancient",
+   "vi": "cổ xưa",
+   "emoji": "🏺",
+   "ipa": "ˈeɪntʃənt"
+  },
+  {
+   "id": "e247-v03",
+   "en": "establish",
+   "vi": "thành lập",
+   "emoji": "🚩",
+   "ipa": "ɪˈstæblɪʃ"
+  },
+  {
+   "id": "e247-v04",
+   "en": "destroy",
+   "vi": "phá hủy",
+   "emoji": "💥",
+   "ipa": "dɪˈstrɔɪ"
+  },
+  {
+   "id": "e247-v05",
+   "en": "rebuild",
+   "vi": "xây dựng lại",
+   "emoji": "👷",
+   "ipa": "rɪˈbɪld"
+  },
+  {
+   "id": "e247-v06",
+   "en": "restore",
+   "vi": "trùng tu",
+   "emoji": "🛠️",
+   "ipa": "rɪˈstɔːr"
+  },
+  {
+   "id": "e247-v07",
+   "en": "monument",
+   "vi": "đài tưởng niệm",
+   "emoji": "🗿",
+   "ipa": "ˈmɑːnjuːmənt"
+  },
+  {
+   "id": "e247-v08",
+   "en": "brick",
+   "vi": "viên gạch",
+   "emoji": "🧱",
+   "ipa": "brɪk"
+  },
+  {
+   "id": "e247-v09",
+   "en": "archaeologist",
+   "vi": "nhà khảo cổ",
+   "emoji": "⛏️",
+   "ipa": "ˌɑːrkiːˈɑːləˌdʒɪst"
+  },
+  {
+   "id": "e247-v10",
+   "en": "damage",
+   "vi": "làm hư hại",
+   "emoji": "🏚️",
+   "ipa": "ˈdæmɪdʒ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e247-p01",
+   "en": "This temple was built in 1650.",
+   "vi": "Ngôi đền này được xây năm 1650.",
+   "reply_en": "Who built it?"
+  },
+  {
+   "id": "e247-p02",
+   "en": "The roof was destroyed in a storm.",
+   "vi": "Mái đền bị cơn bão phá hỏng.",
+   "reply_en": "When was that?"
+  },
+  {
+   "id": "e247-p03",
+   "en": "It was rebuilt by the villagers.",
+   "vi": "Dân làng đã xây dựng lại.",
+   "reply_en": "With their own money?"
+  },
+  {
+   "id": "e247-p04",
+   "en": "The market was moved twenty years ago.",
+   "vi": "Chợ được dời đi hai mươi năm trước.",
+   "reply_en": "Why was that?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "was, were + phân từ",
+  "explain_vi": "Bị động quá khứ: vật hay người chịu tác động đứng đầu câu. Nêu người làm bằng by. Câu hỏi: When was it built?",
+  "examples": [
+   "The bridge was opened in 1998.",
+   "Were you invited?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e247-v02",
+   "say": "ancient",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trùng tu",
+    "viên gạch",
+    "cổ xưa"
+   ],
+   "answer": "cổ xưa",
+   "show": "ancient: cổ xưa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e247-v10",
+   "say": "damage",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "làm hư hại",
+    "thành lập",
+    "cổ xưa"
+   ],
+   "answer": "làm hư hại",
+   "show": "damage: làm hư hại"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e247-v06",
+   "say": "restore",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "destroy",
+    "restore",
+    "establish"
+   ],
+   "answer": "restore",
+   "show": "restore: trùng tu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e247-v07",
+   "say": "monument",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "establish",
+    "monument",
+    "restore"
+   ],
+   "answer": "monument",
+   "show": "monument: đài tưởng niệm"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "foundation",
+     "nền móng"
+    ],
+    [
+     "archaeologist",
+     "nhà khảo cổ"
+    ],
+    [
+     "rebuild",
+     "xây dựng lại"
+    ],
+    [
+     "restore",
+     "trùng tu"
+    ],
+    [
+     "establish",
+     "thành lập"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "xây dựng lại",
+   "options": [
+    "rebuild",
+    "damage",
+    "archaeologist"
+   ],
+   "answer": "rebuild"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phá hủy",
+   "options": [
+    "ancient",
+    "destroy",
+    "monument"
+   ],
+   "answer": "destroy"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "These letters were written ___ my grandfather.",
+   "options": [
+    "from",
+    "of",
+    "by"
+   ],
+   "answer": "by",
+   "show": "These letters were written by my grandfather."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "When ___ these houses built?",
+   "options": [
+    "was",
+    "did",
+    "were"
+   ],
+   "answer": "were",
+   "show": "When were these houses built?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The old gate was ___ during the war.",
+   "options": [
+    "destroying",
+    "destroyed",
+    "destroy"
+   ],
+   "answer": "destroyed",
+   "show": "The old gate was destroyed during the war."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The bridge ___ built by French engineers.",
+   "options": [
+    "were",
+    "was",
+    "did"
+   ],
+   "answer": "was",
+   "show": "The bridge was built by French engineers."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ngôi đền này được xây năm 1650.",
+   "words": [
+    "built",
+    "1650",
+    "was",
+    "in",
+    "temple",
+    "This"
+   ],
+   "answer": "This temple was built in 1650",
+   "show": "This temple was built in 1650."
+  },
+  {
+   "type": "arrange",
+   "vi": "Dân làng đã xây dựng lại.",
+   "words": [
+    "rebuilt",
+    "it",
+    "villagers",
+    "was",
+    "by",
+    "the"
+   ],
+   "answer": "it was rebuilt by the villagers",
+   "show": "It was rebuilt by the villagers."
+  },
+  {
+   "type": "type",
+   "audio_id": "e247-p01",
+   "say": "This temple was built in 1650.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "This temple was built in 1650."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e247-d01",
+     "who": "A",
+     "en": "This is a lovely old building. What is it?",
+     "vi": ""
+    },
+    {
+     "id": "e247-d02",
+     "who": "B",
+     "en": "It's our village meeting house. It was built about two hundred years ago.",
+     "vi": ""
+    },
+    {
+     "id": "e247-d03",
+     "who": "A",
+     "en": "Was it always this color?",
+     "vi": ""
+    },
+    {
+     "id": "e247-d04",
+     "who": "B",
+     "en": "No. It was painted red when it was restored.",
+     "vi": ""
+    },
+    {
+     "id": "e247-d05",
+     "who": "A",
+     "en": "Was it ever damaged?",
+     "vi": ""
+    },
+    {
+     "id": "e247-d06",
+     "who": "B",
+     "en": "Half of the roof was blown off in a big storm.",
+     "vi": ""
+    },
+    {
+     "id": "e247-d07",
+     "who": "A",
+     "en": "Who paid for the repairs?",
+     "vi": ""
+    },
+    {
+     "id": "e247-d08",
+     "who": "B",
+     "en": "Everyone did. Even the children were asked to carry bricks.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the building?",
+     "options": [
+      "A village meeting house",
+      "A school",
+      "A private home"
+     ],
+     "answer": "A village meeting house"
+    },
+    {
+     "q": "What happened to the roof?",
+     "options": [
+      "It was blown off in a storm",
+      "It was stolen",
+      "It was burned"
+     ],
+     "answer": "It was blown off in a storm"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r247",
+   "text": "The iron bridge in our town was built more than a hundred years ago. It was designed abroad, and its pieces were brought up the river by boat. During the war it was hit twice. The first time, it was repaired in a week with wood and rope. The second time, the middle part fell into the water, where it stayed for six years. Today the bridge is used only by bicycles and walkers. A new one was opened next to it, but nobody takes wedding photos there.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How were the pieces brought to the town?",
+     "options": [
+      "By train",
+      "By boat up the river",
+      "By truck"
+     ],
+     "answer": "By boat up the river"
+    },
+    {
+     "q": "What is the old bridge used for now?",
+     "options": [
+      "Heavy trucks",
+      "Bicycles and walkers",
+      "Nothing at all"
+     ],
+     "answer": "Bicycles and walkers"
+    },
+    {
+     "q": "What happened the second time the bridge was hit?",
+     "options": [
+      "It was repaired in a week",
+      "The middle part fell into the water",
+      "It was closed for good"
+     ],
+     "answer": "The middle part fell into the water"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Ngôi nhà này được xây năm 1990.",
+    "answers": [
+     "This house was built in 1990."
+    ]
+   },
+   {
+    "vi": "Cửa sổ bị vỡ đêm qua.",
+    "answers": [
+     "The window was broken last night."
+    ]
+   },
+   {
+    "audio_id": "e247-d05",
+    "answers": [
+     "Was it ever damaged?"
+    ]
+   },
+   {
+    "audio_id": "e247-d03",
+    "answers": [
+     "Was it always this color?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể lịch sử một công trình gần nhà bạn: xây khi nào, dùng làm gì.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể lịch sử đình làng cho khách",
+  "role": "một du khách thích hỏi chuyện xưa"
+ },
+ "pron": {
+  "title": "Âm /s/ và /ʃ/",
+  "explain": "/s/ là tiếng xì sắc, đầu lưỡi sát răng. /ʃ/ hơi chu môi, như khi bảo ai giữ im lặng. Đọc lẫn hai âm sẽ đổi nghĩa.",
+  "words": [
+   {
+    "id": "w42-01",
+    "en": "see",
+    "ipa": "siː"
+   },
+   {
+    "id": "w42-02",
+    "en": "she",
+    "ipa": "ʃiː"
+   },
+   {
+    "id": "w42-03",
+    "en": "sip",
+    "ipa": "sɪp"
+   },
+   {
+    "id": "w42-04",
+    "en": "ship",
+    "ipa": "ʃɪp"
+   },
+   {
+    "id": "w42-05",
+    "en": "sell",
+    "ipa": "sɛl"
+   },
+   {
+    "id": "w42-06",
+    "en": "shell",
+    "ipa": "ʃɛl"
+   },
+   {
+    "id": "w42-07",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w42-08",
+    "en": "shave",
+    "ipa": "ʃeɪv"
+   }
+  ]
+ }
+}

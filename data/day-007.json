@@ -1,263 +1,453 @@
 {
-  "day": 7,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Thành viên gia đình",
-  "hero": "👨‍👩‍👧‍👦",
-  "goal": "Cuối ngày bạn có thể: Giới thiệu các thành viên trong gia đình.",
-  "vocab": [
-    {
-      "id": "d007-v01",
-      "en": "mother",
-      "vi": "mẹ",
-      "pron_vi": "mắ-đờ",
-      "emoji": "👩"
-    },
-    {
-      "id": "d007-v02",
-      "en": "father",
-      "vi": "bố",
-      "pron_vi": "pha-đờ",
-      "emoji": "👨"
-    },
-    {
-      "id": "d007-v03",
-      "en": "wife",
-      "vi": "vợ",
-      "pron_vi": "goai-ph",
-      "emoji": "👰"
-    },
-    {
-      "id": "d007-v04",
-      "en": "husband",
-      "vi": "chồng",
-      "pron_vi": "hắ-xờ-bần",
-      "emoji": "🤵"
-    },
-    {
-      "id": "d007-v05",
-      "en": "son",
-      "vi": "con trai",
-      "pron_vi": "xăn",
-      "emoji": "👦"
-    },
-    {
-      "id": "d007-v06",
-      "en": "daughter",
-      "vi": "con gái",
-      "pron_vi": "đo-tơ",
-      "emoji": "👧"
-    },
-    {
-      "id": "d007-v07",
-      "en": "brother",
-      "vi": "anh/em trai",
-      "pron_vi": "brắ-đờ",
-      "emoji": "👦"
-    },
-    {
-      "id": "d007-v08",
-      "en": "sister",
-      "vi": "chị/em gái",
-      "pron_vi": "xíc-tơ",
-      "emoji": "👧"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d007-p01",
-      "en": "This is my wife.",
-      "vi": "Đây là vợ tôi.",
-      "reply_en": "Nice to meet you."
-    },
-    {
-      "id": "d007-p02",
-      "en": "These are my children.",
-      "vi": "Đây là các con tôi.",
-      "reply_en": "They're so cute!"
-    },
-    {
-      "id": "d007-p03",
-      "en": "I have one son and one daughter.",
-      "vi": "Tôi có một con trai và một con gái.",
-      "reply_en": "That's nice."
-    },
-    {
-      "id": "d007-p04",
-      "en": "Who is this?",
-      "vi": "Đây là ai?",
-      "reply_en": "This is my mother."
-    }
-  ],
-  "grammar_tip": {
-    "title": "my / your",
-    "explain_vi": "my = của tôi, your = của bạn. Đặt trước danh từ: my mother, your father. Nhớ dùng this is (số ít) và these are (số nhiều).",
-    "examples": [
-      "This is my mother.",
-      "These are your sisters."
-    ]
+ "day": 7,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Hôm nay bạn thế nào? am, is, are",
+ "hero": "😊",
+ "goal": "Nói cảm giác của mình và người khác bằng am, is, are.",
+ "vocab": [
+  {
+   "id": "e007-v01",
+   "en": "happy",
+   "vi": "vui",
+   "emoji": "😊",
+   "ipa": "ˈhæpi"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d007-v04",
-      "options": [
-        "son",
-        "father",
-        "husband"
-      ],
-      "answer": "husband"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d007-v06",
-      "options": [
-        "sister",
-        "father",
-        "daughter"
-      ],
-      "answer": "daughter"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d007-v08",
-      "options": [
-        "wife",
-        "sister",
-        "mother"
-      ],
-      "answer": "sister"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d007-v02",
-      "options": [
-        "wife",
-        "husband",
-        "father"
-      ],
-      "answer": "father"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "sister",
-          "chị/em gái"
-        ],
-        [
-          "wife",
-          "vợ"
-        ],
-        [
-          "father",
-          "bố"
-        ],
-        [
-          "husband",
-          "chồng"
-        ],
-        [
-          "son",
-          "con trai"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chị/em gái",
-      "options": [
-        "sister",
-        "wife",
-        "daughter"
-      ],
-      "answer": "sister"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "con gái",
-      "options": [
-        "mother",
-        "wife",
-        "daughter"
-      ],
-      "answer": "daughter"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đây là vợ tôi.",
-      "words": [
-        "wife.",
-        "is",
-        "my",
-        "This"
-      ],
-      "answer": "This is my wife."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đây là các con tôi.",
-      "words": [
-        "children.",
-        "These",
-        "are",
-        "my"
-      ],
-      "answer": "These are my children."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi có một con trai và một con gái.",
-      "words": [
-        "daughter.",
-        "one",
-        "I",
-        "and",
-        "son",
-        "have",
-        "one"
-      ],
-      "answer": "I have one son and one daughter."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đây là ai?",
-      "words": [
-        "this?",
-        "Who",
-        "is"
-      ],
-      "answer": "Who is this?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "This is my ____.",
-      "options": [
-        "sister",
-        "wife",
-        "mother"
-      ],
-      "answer": "wife"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "These are my ____.",
-      "options": [
-        "children",
-        "father",
-        "daughter"
-      ],
-      "answer": "children"
-    }
-  ],
-  "review_from": [
-    4,
-    5
-  ],
-  "speaking": {
-    "scenario_vi": "Giới thiệu người thân qua ảnh gia đình",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 7/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Giới thiệu các thành viên trong gia đình.\nTÌNH HUỐNG: Giới thiệu người thân qua ảnh gia đình. Bạn đóng vai một người bạn đang xem ảnh gia đình của học viên; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): This is my wife.; These are my children.; I have one son and one daughter.; Who is this?; mother; father; wife; husband\nCỤM CŨ CẦN GÀI LẠI: How old are you?; I'm ... years old.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e007-v02",
+   "en": "tired",
+   "vi": "mệt",
+   "emoji": "😫",
+   "ipa": "taɪərd"
+  },
+  {
+   "id": "e007-v03",
+   "en": "hungry",
+   "vi": "đói",
+   "emoji": "🍽️",
+   "ipa": "ˈhʌŋɡri"
+  },
+  {
+   "id": "e007-v04",
+   "en": "thirsty",
+   "vi": "khát",
+   "emoji": "🥤",
+   "ipa": "ˈθɜːrsti"
+  },
+  {
+   "id": "e007-v05",
+   "en": "busy",
+   "vi": "bận",
+   "emoji": "🏃",
+   "ipa": "ˈbɪzi"
+  },
+  {
+   "id": "e007-v06",
+   "en": "sick",
+   "vi": "ốm",
+   "emoji": "🤒",
+   "ipa": "sɪk"
+  },
+  {
+   "id": "e007-v07",
+   "en": "hot",
+   "vi": "nóng",
+   "emoji": "🥵",
+   "ipa": "hɑːt"
+  },
+  {
+   "id": "e007-v08",
+   "en": "cold",
+   "vi": "lạnh",
+   "emoji": "🥶",
+   "ipa": "koʊld"
+  },
+  {
+   "id": "e007-v09",
+   "en": "ready",
+   "vi": "sẵn sàng",
+   "emoji": "✅",
+   "ipa": "ˈrɛdi"
+  },
+  {
+   "id": "e007-v10",
+   "en": "today",
+   "vi": "hôm nay",
+   "emoji": "📅",
+   "ipa": "təˈdeɪ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e007-p01",
+   "en": "Are you hungry?",
+   "vi": "Bạn đói không?",
+   "reply_en": "Yes, I am. I'm very hungry."
+  },
+  {
+   "id": "e007-p02",
+   "en": "He is tired today.",
+   "vi": "Hôm nay anh ấy mệt.",
+   "reply_en": "Oh, poor man."
+  },
+  {
+   "id": "e007-p03",
+   "en": "I am not busy.",
+   "vi": "Tôi không bận.",
+   "reply_en": "Great! Let's talk."
+  },
+  {
+   "id": "e007-p04",
+   "en": "How are you today?",
+   "vi": "Hôm nay bạn thế nào?",
+   "reply_en": "I'm happy, thank you."
+  }
+ ],
+ "grammar_tip": {
+  "title": "am, is, are",
+  "explain_vi": "I đi với am. He, she, it đi với is. You, we, they đi với are. Nói tắt: I'm, you're, he's, she's.",
+  "examples": [
+   "I'm tired.",
+   "She's happy.",
+   "We're ready."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e007-v01",
+   "say": "happy",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "vui",
+    "mệt",
+    "hôm nay"
+   ],
+   "answer": "vui",
+   "show": "happy: vui"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e007-v03",
+   "say": "hungry",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hôm nay",
+    "đói",
+    "vui"
+   ],
+   "answer": "đói",
+   "show": "hungry: đói"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e007-v05",
+   "say": "busy",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "thirsty",
+    "sick",
+    "busy"
+   ],
+   "answer": "busy",
+   "show": "busy: bận"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e007-v06",
+   "say": "sick",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sick",
+    "busy",
+    "cold"
+   ],
+   "answer": "sick",
+   "show": "sick: ốm"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "busy",
+     "bận"
+    ],
+    [
+     "today",
+     "hôm nay"
+    ],
+    [
+     "thirsty",
+     "khát"
+    ],
+    [
+     "sick",
+     "ốm"
+    ],
+    [
+     "happy",
+     "vui"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nóng",
+   "options": [
+    "ready",
+    "happy",
+    "hot"
+   ],
+   "answer": "hot"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mệt",
+   "options": [
+    "tired",
+    "sick",
+    "cold"
+   ],
+   "answer": "tired"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ hungry.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "answer": "am",
+   "show": "I am hungry."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ busy today.",
+   "options": [
+    "are",
+    "am",
+    "is"
+   ],
+   "answer": "is",
+   "show": "She is busy today."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We ___ ready.",
+   "options": [
+    "am",
+    "are",
+    "is"
+   ],
+   "answer": "are",
+   "show": "We are ready."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ you thirsty?",
+   "options": [
+    "Am",
+    "Are",
+    "Is"
+   ],
+   "answer": "Are",
+   "show": "Are you thirsty?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn đói không?",
+   "words": [
+    "hungry",
+    "you",
+    "Are"
+   ],
+   "answer": "Are you hungry",
+   "show": "Are you hungry?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Hôm nay bạn thế nào?",
+   "words": [
+    "today",
+    "how",
+    "are",
+    "you"
+   ],
+   "answer": "how are you today",
+   "show": "How are you today?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e007-p02",
+   "say": "He is tired today.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "He is tired today."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e007-d01",
+     "who": "A",
+     "en": "Hi Lan! How are you today?",
+     "vi": "Chào Lan! Hôm nay bạn thế nào?"
+    },
+    {
+     "id": "e007-d02",
+     "who": "B",
+     "en": "I'm tired and hungry.",
+     "vi": "Mình mệt và đói."
+    },
+    {
+     "id": "e007-d03",
+     "who": "A",
+     "en": "Are you sick?",
+     "vi": "Bạn ốm à?"
+    },
+    {
+     "id": "e007-d04",
+     "who": "B",
+     "en": "No, I'm not. I'm just busy.",
+     "vi": "Không. Mình chỉ bận thôi."
+    },
+    {
+     "id": "e007-d05",
+     "who": "A",
+     "en": "Are you thirsty? Here is some water.",
+     "vi": "Bạn khát không? Nước đây."
+    },
+    {
+     "id": "e007-d06",
+     "who": "B",
+     "en": "Yes, I am. Thank you!",
+     "vi": "Có. Cảm ơn bạn!"
+    }
+   ],
+   "cast": "MF",
+   "questions": [
+    {
+     "q": "Lan thấy thế nào?",
+     "options": [
+      "ốm nặng",
+      "mệt và đói",
+      "vui và no"
+     ],
+     "answer": "mệt và đói"
+    },
+    {
+     "q": "Người kia đưa cho Lan cái gì?",
+     "options": [
+      "nước",
+      "cơm",
+      "thuốc"
+     ],
+     "answer": "nước"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r007",
+   "text": "Today is a busy day. My mother is tired. My father is hungry. My little brother is happy. I am not tired. I am ready to help.",
+   "vi": "Hôm nay là một ngày bận rộn. Mẹ tôi mệt. Bố tôi đói. Em trai tôi vui. Tôi không mệt. Tôi sẵn sàng giúp.",
+   "questions": [
+    {
+     "q": "Ai đói?",
+     "options": [
+      "em trai",
+      "mẹ",
+      "bố"
+     ],
+     "answer": "bố"
+    },
+    {
+     "q": "Người viết thế nào?",
+     "options": [
+      "rất mệt",
+      "bị ốm",
+      "sẵn sàng giúp"
+     ],
+     "answer": "sẵn sàng giúp"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi mệt.",
+    "answers": [
+     "I am tired."
+    ]
+   },
+   {
+    "vi": "Cô ấy không bận.",
+    "answers": [
+     "She is not busy."
+    ]
+   },
+   {
+    "audio_id": "e007-d02",
+    "answers": [
+     "I'm tired and hungry."
+    ]
+   },
+   {
+    "audio_id": "e007-d03",
+    "answers": [
+     "Are you sick?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "He is tired today.",
+    "I am not busy."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi thăm nhau cuối ngày làm việc",
+  "role": "một đồng nghiệp thân thiện"
+ },
+ "pron": {
+  "title": "Âm /s/ và /z/ cuối từ",
+  "explain": "Is, his đọc /z/ (rung cổ); nice, yes đọc /s/ (chỉ có hơi). Đừng bỏ âm này.",
+  "words": [
+   {
+    "id": "w02-01",
+    "en": "is",
+    "ipa": "ɪz"
+   },
+   {
+    "id": "w02-02",
+    "en": "his",
+    "ipa": "hɪz"
+   },
+   {
+    "id": "w02-03",
+    "en": "yes",
+    "ipa": "jɛs"
+   },
+   {
+    "id": "w02-04",
+    "en": "nice",
+    "ipa": "naɪs"
+   },
+   {
+    "id": "w02-05",
+    "en": "nurse",
+    "ipa": "nɜːrs"
+   },
+   {
+    "id": "w02-06",
+    "en": "glasses",
+    "ipa": "ˈɡlæsɪz"
+   }
+  ]
+ }
 }

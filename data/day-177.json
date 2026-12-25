@@ -1,264 +1,466 @@
 {
-  "day": 177,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Hội thoại tự do 20 phút",
-  "hero": "💬",
-  "goal": "Cuối ngày bạn có thể: trò chuyện tự do 20 phút không kịch bản.",
-  "vocab": [
-    {
-      "id": "d177-v01",
-      "en": "by the way",
-      "vi": "nhân tiện",
-      "emoji": "💬"
-    },
-    {
-      "id": "d177-v02",
-      "en": "speaking of",
-      "vi": "nói đến",
-      "emoji": "💬"
-    },
-    {
-      "id": "d177-v03",
-      "en": "that reminds me",
-      "vi": "điều đó làm tôi nhớ",
-      "emoji": "💬"
-    },
-    {
-      "id": "d177-v04",
-      "en": "I was wondering",
-      "vi": "tôi đang tự hỏi",
-      "emoji": "💬"
-    },
-    {
-      "id": "d177-v05",
-      "en": "what do you mean",
-      "vi": "ý bạn là gì",
-      "emoji": "💬"
-    },
-    {
-      "id": "d177-v06",
-      "en": "guess what",
-      "vi": "đoán xem",
-      "emoji": "💬"
-    },
-    {
-      "id": "d177-v07",
-      "en": "anyway",
-      "vi": "dù sao đi nữa",
-      "emoji": "💬"
-    },
-    {
-      "id": "d177-v08",
-      "en": "to be honest",
-      "vi": "nói thật",
-      "emoji": "💬"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d177-p01",
-      "en": "By the way, how was your weekend?",
-      "vi": "Nhân tiện, cuối tuần của bạn thế nào?",
-      "reply_en": "It was great."
-    },
-    {
-      "id": "d177-p02",
-      "en": "Speaking of weekends, I went to the beach.",
-      "vi": "Nói đến cuối tuần, tôi đã đi biển.",
-      "reply_en": "Lucky you."
-    },
-    {
-      "id": "d177-p03",
-      "en": "That reminds me, I need to book a hotel.",
-      "vi": "Điều đó làm tôi nhớ, tôi cần đặt khách sạn.",
-      "reply_en": "Do you need help?"
-    },
-    {
-      "id": "d177-p04",
-      "en": "Anyway, what are you doing tomorrow?",
-      "vi": "Dù sao, ngày mai bạn làm gì?",
-      "reply_en": "I'm free."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Chuyển chủ đề tự nhiên",
-    "explain_vi": "By the way, Speaking of..., That reminds me... giúp chuyển chủ đề mượt như người bản xứ. Đừng im lặng quá lâu, bí thì hỏi lại.",
-    "examples": [
-      "By the way, ..."
-    ]
+ "day": 177,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Một sự kiện đáng nhớ",
+ "hero": "🎊",
+ "goal": "Tường thuật một dịp lớn với chi tiết và cảm xúc.",
+ "vocab": [
+  {
+   "id": "e177-v01",
+   "en": "event",
+   "vi": "sự kiện",
+   "emoji": "🎊",
+   "ipa": "ɪˈvɛnt"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d177-v04",
-      "options": [
-        "to be honest",
-        "by the way",
-        "I was wondering"
-      ],
-      "answer": "I was wondering"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d177-v08",
-      "options": [
-        "anyway",
-        "what do you mean",
-        "to be honest"
-      ],
-      "answer": "to be honest"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d177-v06",
-      "options": [
-        "guess what",
-        "anyway",
-        "to be honest"
-      ],
-      "answer": "guess what"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d177-v07",
-      "options": [
-        "to be honest",
-        "anyway",
-        "that reminds me"
-      ],
-      "answer": "anyway"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "to be honest",
-          "nói thật"
-        ],
-        [
-          "what do you mean",
-          "ý bạn là gì"
-        ],
-        [
-          "speaking of",
-          "nói đến"
-        ],
-        [
-          "I was wondering",
-          "tôi đang tự hỏi"
-        ],
-        [
-          "by the way",
-          "nhân tiện"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "điều đó làm tôi nhớ",
-      "options": [
-        "guess what",
-        "that reminds me",
-        "what do you mean"
-      ],
-      "answer": "that reminds me"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tôi đang tự hỏi",
-      "options": [
-        "anyway",
-        "by the way",
-        "I was wondering"
-      ],
-      "answer": "I was wondering"
-    },
-    {
-      "type": "arrange",
-      "vi": "Nhân tiện, cuối tuần của bạn thế nào?",
-      "words": [
-        "was",
-        "how",
-        "weekend?",
-        "By",
-        "way,",
-        "your",
-        "the"
-      ],
-      "answer": "By the way, how was your weekend?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Nói đến cuối tuần, tôi đã đi biển.",
-      "words": [
-        "to",
-        "the",
-        "I",
-        "weekends,",
-        "Speaking",
-        "of",
-        "beach.",
-        "went"
-      ],
-      "answer": "Speaking of weekends, I went to the beach."
-    },
-    {
-      "type": "arrange",
-      "vi": "Điều đó làm tôi nhớ, tôi cần đặt khách sạn.",
-      "words": [
-        "reminds",
-        "That",
-        "need",
-        "I",
-        "book",
-        "a",
-        "me,",
-        "to",
-        "hotel."
-      ],
-      "answer": "That reminds me, I need to book a hotel."
-    },
-    {
-      "type": "arrange",
-      "vi": "Dù sao, ngày mai bạn làm gì?",
-      "words": [
-        "what",
-        "are",
-        "you",
-        "Anyway,",
-        "doing",
-        "tomorrow?"
-      ],
-      "answer": "Anyway, what are you doing tomorrow?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "By the way, how was ____ weekend?",
-      "options": [
-        "your",
-        "anyway"
-      ],
-      "answer": "your"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Speaking of weekends, I went to ____ beach.",
-      "options": [
-        "the",
-        "anyway"
-      ],
-      "answer": "the"
-    }
-  ],
-  "review_from": [
-    175,
-    176
-  ],
-  "speaking": {
-    "scenario_vi": "Trò chuyện tự do 20 phút không kịch bản",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 177/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Trò chuyện tự do 20 phút không kịch bản\nTÌNH HUỐNG: Trò chuyện tự do 20 phút không kịch bản. Bạn đóng vai người bạn trò chuyện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): By the way, how was your weekend?; Speaking of weekends, I went to the beach.; That reminds me, I need to book a hotel.; Anyway, what are you doing tomorrow?; by the way; speaking of; that reminds me; I was wondering\nCỤM CŨ CẦN GÀI LẠI: On the one hand, it saves time. On the other hand, it costs more.; That's a good point, but I'd argue that it's worth it.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e177-v02",
+   "en": "ceremony",
+   "vi": "nghi lễ",
+   "emoji": "💒",
+   "ipa": "ˈsɛrɪməni"
+  },
+  {
+   "id": "e177-v03",
+   "en": "bouquet",
+   "vi": "bó hoa",
+   "emoji": "💐",
+   "ipa": "buːˈkeɪ"
+  },
+  {
+   "id": "e177-v04",
+   "en": "toast",
+   "vi": "lời chúc rượu",
+   "emoji": "🥂",
+   "ipa": "toʊst"
+  },
+  {
+   "id": "e177-v05",
+   "en": "speech",
+   "vi": "bài phát biểu",
+   "emoji": "🎤",
+   "ipa": "spiːtʃ"
+  },
+  {
+   "id": "e177-v06",
+   "en": "decoration",
+   "vi": "đồ trang trí",
+   "emoji": "🎀",
+   "ipa": "ˌdɛkəˈreɪʃən"
+  },
+  {
+   "id": "e177-v07",
+   "en": "crowd",
+   "vi": "đám đông",
+   "emoji": "👥",
+   "ipa": "kraʊd"
+  },
+  {
+   "id": "e177-v08",
+   "en": "tears",
+   "vi": "nước mắt",
+   "emoji": "😢",
+   "ipa": "tɪrz"
+  },
+  {
+   "id": "e177-v09",
+   "en": "applause",
+   "vi": "tràng pháo tay",
+   "emoji": "👏",
+   "ipa": "əˈplɔːz"
+  },
+  {
+   "id": "e177-v10",
+   "en": "go wrong",
+   "vi": "gặp trục trặc",
+   "emoji": "⚠️",
+   "ipa": "ɡoʊ rɔːŋ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e177-p01",
+   "en": "It was held in my parents' garden.",
+   "vi": "Buổi lễ tổ chức trong vườn nhà bố mẹ tôi.",
+   "reply_en": "How lovely."
+  },
+  {
+   "id": "e177-p02",
+   "en": "Everything went well until the rain came.",
+   "vi": "Mọi thứ suôn sẻ cho đến khi trời mưa.",
+   "reply_en": "Oh no!"
+  },
+  {
+   "id": "e177-p03",
+   "en": "My father gave a short speech and cried.",
+   "vi": "Bố tôi phát biểu ngắn rồi khóc.",
+   "reply_en": "How touching."
+  },
+  {
+   "id": "e177-p04",
+   "en": "I'll always remember the applause.",
+   "vi": "Tôi sẽ nhớ mãi tràng pháo tay.",
+   "reply_en": "What a day."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Tường thuật sự kiện",
+  "explain_vi": "Đặt bối cảnh (It was held in...), kể theo thứ tự, nêu một điều trục trặc, kết bằng cảm xúc. was held: được tổ chức.",
+  "examples": [
+   "The party was held outside.",
+   "Nothing went wrong."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e177-v07",
+   "say": "crowd",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bó hoa",
+    "tràng pháo tay",
+    "đám đông"
+   ],
+   "answer": "đám đông",
+   "show": "crowd: đám đông"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e177-v05",
+   "say": "speech",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bài phát biểu",
+    "đám đông",
+    "sự kiện"
+   ],
+   "answer": "bài phát biểu",
+   "show": "speech: bài phát biểu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e177-v08",
+   "say": "tears",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "toast",
+    "ceremony",
+    "tears"
+   ],
+   "answer": "tears",
+   "show": "tears: nước mắt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e177-v01",
+   "say": "event",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "event",
+    "bouquet",
+    "decoration"
+   ],
+   "answer": "event",
+   "show": "event: sự kiện"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "event",
+     "sự kiện"
+    ],
+    [
+     "toast",
+     "lời chúc rượu"
+    ],
+    [
+     "bouquet",
+     "bó hoa"
+    ],
+    [
+     "applause",
+     "tràng pháo tay"
+    ],
+    [
+     "crowd",
+     "đám đông"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nghi lễ",
+   "options": [
+    "decoration",
+    "ceremony",
+    "tears"
+   ],
+   "answer": "ceremony"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lời chúc rượu",
+   "options": [
+    "ceremony",
+    "toast",
+    "bouquet"
+   ],
+   "answer": "toast"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The wedding ___ held in a small garden.",
+   "options": [
+    "was",
+    "has",
+    "did"
+   ],
+   "answer": "was",
+   "show": "The wedding was held in a small garden."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Luckily, nothing went ___.",
+   "options": [
+    "mistake",
+    "false",
+    "wrong"
+   ],
+   "answer": "wrong",
+   "show": "Luckily, nothing went wrong."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Everything ___ well until lunch.",
+   "options": [
+    "went",
+    "going",
+    "go"
+   ],
+   "answer": "went",
+   "show": "Everything went well until lunch."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My uncle ___ a long speech.",
+   "options": [
+    "did",
+    "gave",
+    "said"
+   ],
+   "answer": "gave",
+   "show": "My uncle gave a long speech."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mọi thứ suôn sẻ cho đến khi trời mưa.",
+   "words": [
+    "everything",
+    "went",
+    "until",
+    "came",
+    "rain",
+    "well",
+    "the"
+   ],
+   "answer": "everything went well until the rain came",
+   "show": "Everything went well until the rain came."
+  },
+  {
+   "type": "arrange",
+   "vi": "Buổi lễ tổ chức trong vườn nhà bố mẹ tôi.",
+   "words": [
+    "was",
+    "in",
+    "garden",
+    "held",
+    "parents'",
+    "my",
+    "it"
+   ],
+   "answer": "it was held in my parents' garden",
+   "show": "It was held in my parents' garden."
+  },
+  {
+   "type": "type",
+   "audio_id": "e177-p02",
+   "say": "Everything went well until the rain came.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Everything went well until the rain came."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e177-d01",
+     "who": "A",
+     "en": "How was your parents' golden anniversary?",
+     "vi": "Lễ kỷ niệm 50 năm cưới của bố mẹ thế nào?"
+    },
+    {
+     "id": "e177-d02",
+     "who": "B",
+     "en": "Wonderful. Fifty years! We held it at home.",
+     "vi": "Tuyệt vời. Năm mươi năm! Nhà mình tổ chức tại gia."
+    },
+    {
+     "id": "e177-d03",
+     "who": "A",
+     "en": "Did anything go wrong?",
+     "vi": "Có gì trục trặc không?"
+    },
+    {
+     "id": "e177-d04",
+     "who": "B",
+     "en": "The cake fell just before the toast.",
+     "vi": "Bánh đổ ngay trước lúc nâng ly."
+    },
+    {
+     "id": "e177-d05",
+     "who": "A",
+     "en": "Oh no! What did your mother do?",
+     "vi": "Ôi! Mẹ bạn làm sao?"
+    },
+    {
+     "id": "e177-d06",
+     "who": "B",
+     "en": "She laughed and ate it from the table. Then everyone clapped.",
+     "vi": "Bà cười rồi ăn luôn trên bàn. Thế là mọi người vỗ tay."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What was the party for?",
+     "options": [
+      "A graduation",
+      "A fiftieth wedding anniversary",
+      "A birthday"
+     ],
+     "answer": "A fiftieth wedding anniversary"
+    },
+    {
+     "q": "What happened to the cake?",
+     "options": [
+      "It was lost",
+      "It fell",
+      "It was too sweet"
+     ],
+     "answer": "It fell"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r177",
+   "text": "I will never forget the night our soccer team won. The whole street came out with flags and pots. People who never speak to each other were hugging. My quiet neighbor, a dentist, was dancing on a chair. At two in the morning, he fell off it. He still says it was worth it. The next morning, the whole street was quiet again. There was one shoe on my roof and a drum in my garden, and nobody knew whose they were. The dentist was walking slowly with a stick. The old lady from number nine, who never says hello to anyone, brought him a pot of chicken soup. That is what I remember most. We won a game that night, but we also became neighbors.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did people bring into the street?",
+     "options": [
+      "Chairs",
+      "Flags and pots",
+      "Cakes"
+     ],
+     "answer": "Flags and pots"
+    },
+    {
+     "q": "What happened to the dentist?",
+     "options": [
+      "He went to work",
+      "He cried",
+      "He fell off a chair"
+     ],
+     "answer": "He fell off a chair"
+    },
+    {
+     "q": "What did the old lady bring the dentist?",
+     "options": [
+      "A drum",
+      "Chicken soup",
+      "A shoe"
+     ],
+     "answer": "Chicken soup"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đó là một ngày tôi sẽ không bao giờ quên.",
+    "answers": [
+     "It was a day I will never forget.",
+     "That was a day I will never forget."
+    ]
+   },
+   {
+    "vi": "Buổi tiệc được tổ chức ở nhà.",
+    "answers": [
+     "The party was held at home.",
+     "The party was held at my house."
+    ]
+   },
+   {
+    "audio_id": "e177-d02",
+    "answers": [
+     "Wonderful. Fifty years! We held it at home."
+    ]
+   },
+   {
+    "audio_id": "e177-d01",
+    "answers": [
+     "How was your parents' golden anniversary?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể về một đám cưới hoặc buổi lễ bạn nhớ mãi.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể về đám cưới hoặc lễ kỷ niệm đáng nhớ",
+  "role": "một người bạn thích nghe kể tỉ mỉ"
+ },
+ "pron": {
+  "title": "Ôn âm cuối -s và -ed",
+  "explain": "-s đọc /s/, /z/ hoặc /ɪz/; -ed đọc /t/, /d/ hoặc /ɪd/. Đây là hai lỗi người Việt hay mắc nhất, hãy đọc chậm và đủ.",
+  "words": [
+   {
+    "id": "w30-01",
+    "en": "books",
+    "ipa": "bʊks"
+   },
+   {
+    "id": "w30-02",
+    "en": "dogs",
+    "ipa": "dɑːɡz"
+   },
+   {
+    "id": "w30-03",
+    "en": "buses",
+    "ipa": "ˈbʌsɪz"
+   },
+   {
+    "id": "w30-04",
+    "en": "walked",
+    "ipa": "wɔːkt"
+   },
+   {
+    "id": "w30-05",
+    "en": "played",
+    "ipa": "pleɪd"
+   },
+   {
+    "id": "w30-06",
+    "en": "wanted",
+    "ipa": "ˈwɑːntɪd"
+   }
+  ]
+ }
 }

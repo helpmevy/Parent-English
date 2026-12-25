@@ -1,0 +1,481 @@
+{
+ "day": 208,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Kể về phim và sách",
+ "hero": "🎬",
+ "goal": "Tóm tắt cốt truyện và nêu cảm nhận mà không lộ kết.",
+ "vocab": [
+  {
+   "id": "e208-v01",
+   "en": "plot",
+   "vi": "cốt truyện",
+   "emoji": "🧵",
+   "ipa": "plɑːt"
+  },
+  {
+   "id": "e208-v02",
+   "en": "character",
+   "vi": "nhân vật",
+   "emoji": "🎭",
+   "ipa": "ˈkærɪktər"
+  },
+  {
+   "id": "e208-v03",
+   "en": "scene",
+   "vi": "phân cảnh",
+   "emoji": "🎞️",
+   "ipa": "siːn"
+  },
+  {
+   "id": "e208-v04",
+   "en": "ending",
+   "vi": "hồi kết",
+   "emoji": "🔚",
+   "ipa": "ˈɛndɪŋ"
+  },
+  {
+   "id": "e208-v05",
+   "en": "set in",
+   "vi": "lấy bối cảnh ở",
+   "emoji": "🗺️",
+   "ipa": "sɛt ɪn"
+  },
+  {
+   "id": "e208-v06",
+   "en": "true story",
+   "vi": "chuyện có thật",
+   "emoji": "📖",
+   "ipa": "truː ˈstɔːri"
+  },
+  {
+   "id": "e208-v07",
+   "en": "spoil",
+   "vi": "làm lộ mất",
+   "emoji": "🤫",
+   "ipa": "spɔɪl"
+  },
+  {
+   "id": "e208-v08",
+   "en": "moving",
+   "vi": "gây xúc động",
+   "emoji": "🥹",
+   "ipa": "ˈmuːvɪŋ"
+  },
+  {
+   "id": "e208-v09",
+   "en": "thrilling",
+   "vi": "gay cấn",
+   "emoji": "😱",
+   "ipa": "ˈθrɪlɪŋ"
+  },
+  {
+   "id": "e208-v10",
+   "en": "novel",
+   "vi": "cuốn tiểu thuyết",
+   "emoji": "📕",
+   "ipa": "ˈnɑːvəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e208-p01",
+   "en": "It's set in Hue in the 1960s.",
+   "vi": "Phim lấy bối cảnh Huế những năm 1960.",
+   "reply_en": "Is it sad?"
+  },
+  {
+   "id": "e208-p02",
+   "en": "It's about a mother who loses her memory.",
+   "vi": "Phim kể về một người mẹ mất trí nhớ.",
+   "reply_en": "That sounds moving."
+  },
+  {
+   "id": "e208-p03",
+   "en": "I won't spoil the ending for you.",
+   "vi": "Tôi không làm lộ đoạn kết đâu.",
+   "reply_en": "Thank you."
+  },
+  {
+   "id": "e208-p04",
+   "en": "You should definitely see it.",
+   "vi": "Bạn nhất định nên xem.",
+   "reply_en": "Where can I watch it?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Kể cốt truyện bằng hiện tại",
+  "explain_vi": "Tóm tắt phim, sách dùng hiện tại đơn: A girl leaves home and meets... Cảm nhận của mình dùng quá khứ: I cried at the end.",
+  "examples": [
+   "The story follows a young doctor.",
+   "I loved the music."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e208-v01",
+   "say": "plot",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cốt truyện",
+    "hồi kết",
+    "cuốn tiểu thuyết"
+   ],
+   "answer": "cốt truyện",
+   "show": "plot: cốt truyện"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e208-v02",
+   "say": "character",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhân vật",
+    "cốt truyện",
+    "làm lộ mất"
+   ],
+   "answer": "nhân vật",
+   "show": "character: nhân vật"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e208-v07",
+   "say": "spoil",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "spoil",
+    "novel",
+    "plot"
+   ],
+   "answer": "spoil",
+   "show": "spoil: làm lộ mất"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e208-v08",
+   "say": "moving",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "moving",
+    "spoil",
+    "thrilling"
+   ],
+   "answer": "moving",
+   "show": "moving: gây xúc động"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "novel",
+     "cuốn tiểu thuyết"
+    ],
+    [
+     "set in",
+     "lấy bối cảnh ở"
+    ],
+    [
+     "plot",
+     "cốt truyện"
+    ],
+    [
+     "spoil",
+     "làm lộ mất"
+    ],
+    [
+     "moving",
+     "gây xúc động"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hồi kết",
+   "options": [
+    "true story",
+    "thrilling",
+    "ending"
+   ],
+   "answer": "ending"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chuyện có thật",
+   "options": [
+    "true story",
+    "spoil",
+    "plot"
+   ],
+   "answer": "true story"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The movie ___ set in a small fishing village.",
+   "options": [
+    "does",
+    "is",
+    "has"
+   ],
+   "answer": "is",
+   "show": "The movie is set in a small fishing village."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I found the book really ___.",
+   "options": [
+    "moved",
+    "moving",
+    "move"
+   ],
+   "answer": "moving",
+   "show": "I found the book really moving."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's ___ on a true story.",
+   "options": [
+    "base",
+    "basing",
+    "based"
+   ],
+   "answer": "based",
+   "show": "It's based on a true story."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "In the story, a boy ___ his lost father.",
+   "options": [
+    "look for",
+    "looks for",
+    "looking for"
+   ],
+   "answer": "looks for",
+   "show": "In the story, a boy looks for his lost father."
+  },
+  {
+   "type": "arrange",
+   "vi": "Phim kể về một người mẹ mất trí nhớ.",
+   "words": [
+    "mother",
+    "memory",
+    "who",
+    "loses",
+    "her",
+    "it's",
+    "about",
+    "a"
+   ],
+   "answer": "it's about a mother who loses her memory",
+   "show": "It's about a mother who loses her memory."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi không làm lộ đoạn kết đâu.",
+   "words": [
+    "spoil",
+    "the",
+    "I",
+    "for",
+    "ending",
+    "you",
+    "won't"
+   ],
+   "answer": "I won't spoil the ending for you",
+   "show": "I won't spoil the ending for you."
+  },
+  {
+   "type": "type",
+   "audio_id": "e208-p03",
+   "say": "I won't spoil the ending for you.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I won't spoil the ending for you."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e208-d01",
+     "who": "A",
+     "en": "Have you seen anything good lately?",
+     "vi": ""
+    },
+    {
+     "id": "e208-d02",
+     "who": "B",
+     "en": "I watched a wonderful movie on Sunday, called \"The Rice Season\".",
+     "vi": ""
+    },
+    {
+     "id": "e208-d03",
+     "who": "A",
+     "en": "What's it about?",
+     "vi": ""
+    },
+    {
+     "id": "e208-d04",
+     "who": "B",
+     "en": "It follows a young woman who comes back to her village to run the family farm.",
+     "vi": ""
+    },
+    {
+     "id": "e208-d05",
+     "who": "A",
+     "en": "Is it a love story?",
+     "vi": ""
+    },
+    {
+     "id": "e208-d06",
+     "who": "B",
+     "en": "Partly. It's really about her and her grandmother.",
+     "vi": ""
+    },
+    {
+     "id": "e208-d07",
+     "who": "A",
+     "en": "Does it end happily?",
+     "vi": ""
+    },
+    {
+     "id": "e208-d08",
+     "who": "B",
+     "en": "I'm not going to tell you. Just bring tissues.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the movie mainly about?",
+     "options": [
+      "A school",
+      "A woman and her grandmother",
+      "A war"
+     ],
+     "answer": "A woman and her grandmother"
+    },
+    {
+     "q": "What should the viewer bring?",
+     "options": [
+      "A friend",
+      "Tissues",
+      "Snacks"
+     ],
+     "answer": "Tissues"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r208",
+   "text": "I've just finished a novel that kept me awake until two. It's set on a small island where the only doctor suddenly disappears. His wife, who knows nothing about medicine, has to look after the patients while she searches for him. The middle is a little slow, and one character talks far too much. But the last fifty pages are thrilling, and I didn't guess the ending at all. I finished it on the bus this morning, and I missed my stop. A woman next to me saw the cover and put her hand on my arm. \"Don't tell me anything,\" she said. \"I'm only on page ninety.\" We had coffee together at the end of the line, and we talked about everything except the book. Next Thursday, when she has finished it, we are meeting again.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Who looks after the patients?",
+     "options": [
+      "The doctor's wife",
+      "A nurse",
+      "A new doctor"
+     ],
+     "answer": "The doctor's wife"
+    },
+    {
+     "q": "What did the reader think of the ending?",
+     "options": [
+      "It was easy to guess",
+      "It was dull",
+      "It was a surprise"
+     ],
+     "answer": "It was a surprise"
+    },
+    {
+     "q": "Why didn't they talk about the book?",
+     "options": [
+      "The woman was still reading it",
+      "The writer didn't like it",
+      "The bus was too noisy"
+     ],
+     "answer": "The woman was still reading it"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bộ phim này dựa trên một chuyện có thật.",
+    "answers": [
+     "This movie is based on a true story.",
+     "The movie is based on a true story.",
+     "This film is based on a true story."
+    ]
+   },
+   {
+    "vi": "Đừng tiết lộ đoạn kết nhé.",
+    "answers": [
+     "Please do not spoil the ending.",
+     "Do not spoil the ending.",
+     "Do not tell me the ending."
+    ]
+   },
+   {
+    "audio_id": "e208-d07",
+    "answers": [
+     "Does it end happily?"
+    ]
+   },
+   {
+    "audio_id": "e208-d01",
+    "answers": [
+     "Have you seen anything good lately?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết về một bộ phim hoặc cuốn sách: chuyện gì, bạn thích gì, ai nên xem.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Giới thiệu một bộ phim cho bạn và được hỏi thêm",
+  "role": "một người bạn đang tìm phim để xem"
+ },
+ "pron": {
+  "title": "Âm /ŋ/ cuối",
+  "explain": "sing, long, going: cuống lưỡi chạm ngạc mềm, không bật thêm g hay k và đừng đọc thành n.",
+  "words": [
+   {
+    "id": "w35-01",
+    "en": "sing",
+    "ipa": "sɪŋ"
+   },
+   {
+    "id": "w35-02",
+    "en": "long",
+    "ipa": "lɔːŋ"
+   },
+   {
+    "id": "w35-03",
+    "en": "going",
+    "ipa": "ɡoʊɪŋ"
+   },
+   {
+    "id": "w35-04",
+    "en": "morning",
+    "ipa": "ˈmɔːrnɪŋ"
+   },
+   {
+    "id": "w35-05",
+    "en": "thing",
+    "ipa": "θɪŋ"
+   },
+   {
+    "id": "w35-06",
+    "en": "wrong",
+    "ipa": "rɔːŋ"
+   }
+  ]
+ }
+}

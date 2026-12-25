@@ -1,261 +1,469 @@
 {
-  "day": 131,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Kể về phim, sách, chương trình",
-  "hero": "🎬",
-  "goal": "Cuối ngày bạn có thể: tóm tắt phim, sách và nêu cảm nhận.",
-  "vocab": [
-    {
-      "id": "d131-v01",
-      "en": "it's about",
-      "vi": "nó nói về",
-      "emoji": "🎬"
-    },
-    {
-      "id": "d131-v02",
-      "en": "the main character",
-      "vi": "nhân vật chính",
-      "emoji": "🎬"
-    },
-    {
-      "id": "d131-v03",
-      "en": "the story",
-      "vi": "câu chuyện",
-      "emoji": "🎬"
-    },
-    {
-      "id": "d131-v04",
-      "en": "the ending",
-      "vi": "cái kết",
-      "emoji": "🎬"
-    },
-    {
-      "id": "d131-v05",
-      "en": "I recommend",
-      "vi": "tôi giới thiệu",
-      "emoji": "🎬"
-    },
-    {
-      "id": "d131-v06",
-      "en": "boring",
-      "vi": "nhàm chán",
-      "emoji": "🎬"
-    },
-    {
-      "id": "d131-v07",
-      "en": "exciting",
-      "vi": "hấp dẫn",
-      "emoji": "🎬"
-    },
-    {
-      "id": "d131-v08",
-      "en": "touching",
-      "vi": "cảm động",
-      "emoji": "🎬"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d131-p01",
-      "en": "It's about a family in the countryside.",
-      "vi": "Phim nói về một gia đình ở nông thôn.",
-      "reply_en": "Sounds nice."
-    },
-    {
-      "id": "d131-p02",
-      "en": "The main character is a kind woman.",
-      "vi": "Nhân vật chính là một người phụ nữ tốt bụng.",
-      "reply_en": "Who plays her?"
-    },
-    {
-      "id": "d131-p03",
-      "en": "I really liked the ending.",
-      "vi": "Tôi rất thích cái kết.",
-      "reply_en": "Did it make you cry?"
-    },
-    {
-      "id": "d131-p04",
-      "en": "I recommend this book to everyone.",
-      "vi": "Tôi giới thiệu cuốn sách này cho mọi người.",
-      "reply_en": "I'll read it."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Tóm tắt ngắn",
-    "explain_vi": "It's about + chủ đề. Giới thiệu nhân vật, 1-2 sự kiện chính, nêu cảm nhận (I found it + tính từ). Đừng tiết lộ cái kết nếu muốn giữ bất ngờ.",
-    "examples": [
-      "It's about a boy who..."
-    ]
+ "day": 131,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Hỏi thăm sau lâu ngày gặp lại",
+ "hero": "☕",
+ "goal": "Hỏi thăm và kể chuyện gần đây của gia đình.",
+ "vocab": [
+  {
+   "id": "e131-v01",
+   "en": "catch up",
+   "vi": "hàn huyên",
+   "emoji": "☕",
+   "ipa": "kætʃ ʌp"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d131-v07",
-      "options": [
-        "boring",
-        "exciting",
-        "it's about"
-      ],
-      "answer": "exciting"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d131-v02",
-      "options": [
-        "the main character",
-        "I recommend",
-        "the ending"
-      ],
-      "answer": "the main character"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d131-v01",
-      "options": [
-        "touching",
-        "it's about",
-        "the main character"
-      ],
-      "answer": "it's about"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d131-v08",
-      "options": [
-        "touching",
-        "the ending",
-        "the story"
-      ],
-      "answer": "touching"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "the ending",
-          "cái kết"
-        ],
-        [
-          "boring",
-          "nhàm chán"
-        ],
-        [
-          "the story",
-          "câu chuyện"
-        ],
-        [
-          "exciting",
-          "hấp dẫn"
-        ],
-        [
-          "touching",
-          "cảm động"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tôi giới thiệu",
-      "options": [
-        "I recommend",
-        "boring",
-        "it's about"
-      ],
-      "answer": "I recommend"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nhàm chán",
-      "options": [
-        "boring",
-        "it's about",
-        "the main character"
-      ],
-      "answer": "boring"
-    },
-    {
-      "type": "arrange",
-      "vi": "Phim nói về một gia đình ở nông thôn.",
-      "words": [
-        "the",
-        "a",
-        "It's",
-        "in",
-        "countryside.",
-        "about",
-        "family"
-      ],
-      "answer": "It's about a family in the countryside."
-    },
-    {
-      "type": "arrange",
-      "vi": "Nhân vật chính là một người phụ nữ tốt bụng.",
-      "words": [
-        "woman.",
-        "kind",
-        "The",
-        "character",
-        "main",
-        "a",
-        "is"
-      ],
-      "answer": "The main character is a kind woman."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi rất thích cái kết.",
-      "words": [
-        "liked",
-        "ending.",
-        "really",
-        "the",
-        "I"
-      ],
-      "answer": "I really liked the ending."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi giới thiệu cuốn sách này cho mọi người.",
-      "words": [
-        "to",
-        "I",
-        "this",
-        "everyone.",
-        "recommend",
-        "book"
-      ],
-      "answer": "I recommend this book to everyone."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "It's about a family in ____ countryside.",
-      "options": [
-        "boring",
-        "the",
-        "touching"
-      ],
-      "answer": "the"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "The main character is a ____ woman.",
-      "options": [
-        "exciting",
-        "kind",
-        "boring"
-      ],
-      "answer": "kind"
-    }
-  ],
-  "review_from": [
-    129,
-    130
-  ],
-  "speaking": {
-    "scenario_vi": "Tóm tắt phim, sách và nêu cảm nhận",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 131/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Tóm tắt phim, sách và nêu cảm nhận\nTÌNH HUỐNG: Tóm tắt phim, sách và nêu cảm nhận. Bạn đóng vai một người bạn thích phim; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): It's about a family in the countryside.; The main character is a kind woman.; I really liked the ending.; I recommend this book to everyone.; it's about; the main character; the story; the ending\nCỤM CŨ CẦN GÀI LẠI: I have worked as a driver for ten years.; I was responsible for the delivery team.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e131-v02",
+   "en": "long time no see",
+   "vi": "lâu quá không gặp",
+   "emoji": "👋",
+   "ipa": "lɔːŋ taɪm noʊ siː"
+  },
+  {
+   "id": "e131-v03",
+   "en": "grandchild",
+   "vi": "cháu nội, cháu ngoại",
+   "emoji": "👶",
+   "ipa": "ˈɡrændtʃaɪld"
+  },
+  {
+   "id": "e131-v04",
+   "en": "anniversary",
+   "vi": "ngày kỷ niệm",
+   "emoji": "💐",
+   "ipa": "ˌænɪˈvɜːrsəri"
+  },
+  {
+   "id": "e131-v05",
+   "en": "pass away",
+   "vi": "qua đời",
+   "emoji": "🕯️",
+   "ipa": "pæs əˈweɪ"
+  },
+  {
+   "id": "e131-v06",
+   "en": "recover",
+   "vi": "hồi phục",
+   "emoji": "🩹",
+   "ipa": "rɪˈkʌvər"
+  },
+  {
+   "id": "e131-v07",
+   "en": "settle down",
+   "vi": "ổn định cuộc sống",
+   "emoji": "🏡",
+   "ipa": "ˈsɛtəl daʊn"
+  },
+  {
+   "id": "e131-v08",
+   "en": "grow up fast",
+   "vi": "lớn nhanh",
+   "emoji": "🌱",
+   "ipa": "ɡroʊ ʌp fæst"
+  },
+  {
+   "id": "e131-v09",
+   "en": "keep in touch",
+   "vi": "giữ liên lạc",
+   "emoji": "📱",
+   "ipa": "kiːp ɪn tʌtʃ"
+  },
+  {
+   "id": "e131-v10",
+   "en": "send my love",
+   "vi": "gửi lời thăm",
+   "emoji": "💌",
+   "ipa": "sɛnd maɪ lʌv"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e131-p01",
+   "en": "Long time no see! How have you been?",
+   "vi": "Lâu quá không gặp! Dạo này sao rồi?",
+   "reply_en": "Not bad at all, thanks."
+  },
+  {
+   "id": "e131-p02",
+   "en": "Your son has grown so much!",
+   "vi": "Con trai bạn lớn quá!",
+   "reply_en": "Yes, he's taller than me now."
+  },
+  {
+   "id": "e131-p03",
+   "en": "Has your father recovered?",
+   "vi": "Bố bạn khỏe lại chưa?",
+   "reply_en": "He's much better, thanks."
+  },
+  {
+   "id": "e131-p04",
+   "en": "Let's keep in touch.",
+   "vi": "Giữ liên lạc nhé.",
+   "reply_en": "Definitely. Here's my number."
+  }
+ ],
+ "grammar_tip": {
+  "title": "still và not... anymore",
+  "explain_vi": "still: vẫn còn, đứng trước động từ chính (I still live here) hoặc sau be (She is still in Hue). not... anymore: không còn nữa, anymore đứng cuối câu (I don't work there anymore). Tin buồn thì nói nhẹ: pass away.",
+  "examples": [
+   "Do you still play tennis?",
+   "We don't live there anymore.",
+   "I'm sorry to hear that."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e131-v01",
+   "say": "catch up",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hàn huyên",
+    "qua đời",
+    "giữ liên lạc"
+   ],
+   "answer": "hàn huyên",
+   "show": "catch up: hàn huyên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e131-v09",
+   "say": "keep in touch",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hồi phục",
+    "giữ liên lạc",
+    "qua đời"
+   ],
+   "answer": "giữ liên lạc",
+   "show": "keep in touch: giữ liên lạc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e131-v10",
+   "say": "send my love",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "grandchild",
+    "keep in touch",
+    "send my love"
+   ],
+   "answer": "send my love",
+   "show": "send my love: gửi lời thăm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e131-v03",
+   "say": "grandchild",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "grandchild",
+    "grow up fast",
+    "catch up"
+   ],
+   "answer": "grandchild",
+   "show": "grandchild: cháu nội, cháu ngoại"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "pass away",
+     "qua đời"
+    ],
+    [
+     "send my love",
+     "gửi lời thăm"
+    ],
+    [
+     "catch up",
+     "hàn huyên"
+    ],
+    [
+     "settle down",
+     "ổn định cuộc sống"
+    ],
+    [
+     "anniversary",
+     "ngày kỷ niệm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "qua đời",
+   "options": [
+    "long time no see",
+    "keep in touch",
+    "pass away"
+   ],
+   "answer": "pass away"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ngày kỷ niệm",
+   "options": [
+    "keep in touch",
+    "recover",
+    "anniversary"
+   ],
+   "answer": "anniversary"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We've moved. We don't live on that street ___.",
+   "options": [
+    "anymore",
+    "yet",
+    "still"
+   ],
+   "answer": "anymore",
+   "show": "We've moved. We don't live on that street anymore."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How ___ you been?",
+   "options": [
+    "have",
+    "are",
+    "do"
+   ],
+   "answer": "have",
+   "show": "How have you been?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let's ___ in touch.",
+   "options": [
+    "make",
+    "keep",
+    "take"
+   ],
+   "answer": "keep",
+   "show": "Let's keep in touch."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Her grandfather passed ___ last year.",
+   "options": [
+    "down",
+    "away",
+    "off"
+   ],
+   "answer": "away",
+   "show": "Her grandfather passed away last year."
+  },
+  {
+   "type": "arrange",
+   "vi": "Giữ liên lạc nhé.",
+   "words": [
+    "keep",
+    "in",
+    "let's",
+    "touch"
+   ],
+   "answer": "let's keep in touch",
+   "show": "Let's keep in touch."
+  },
+  {
+   "type": "arrange",
+   "vi": "Con trai bạn lớn quá!",
+   "words": [
+    "so",
+    "Your",
+    "son",
+    "has",
+    "much",
+    "grown"
+   ],
+   "answer": "Your son has grown so much",
+   "show": "Your son has grown so much!"
+  },
+  {
+   "type": "type",
+   "audio_id": "e131-p03",
+   "say": "Has your father recovered?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Has your father recovered?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e131-d01",
+     "who": "A",
+     "en": "Lan! Long time no see! How have you been?",
+     "vi": "Lan! Lâu quá! Dạo này thế nào?"
+    },
+    {
+     "id": "e131-d02",
+     "who": "B",
+     "en": "Busy! I've become a grandmother.",
+     "vi": "Bận! Mình lên chức bà rồi."
+    },
+    {
+     "id": "e131-d03",
+     "who": "A",
+     "en": "Congratulations! A boy or a girl?",
+     "vi": "Chúc mừng! Trai hay gái?"
+    },
+    {
+     "id": "e131-d04",
+     "who": "B",
+     "en": "A girl. She's already three months old.",
+     "vi": "Cháu gái. Được ba tháng rồi."
+    },
+    {
+     "id": "e131-d05",
+     "who": "A",
+     "en": "And your mother? Is she well?",
+     "vi": "Còn mẹ bạn? Bà khỏe không?"
+    },
+    {
+     "id": "e131-d06",
+     "who": "B",
+     "en": "She had an operation, but she's recovered now.",
+     "vi": "Bà vừa mổ, giờ hồi phục rồi."
+    }
+   ],
+   "cast": "MF",
+   "questions": [
+    {
+     "q": "What news does Lan share first?",
+     "options": [
+      "She has moved",
+      "She is a grandmother",
+      "She has retired"
+     ],
+     "answer": "She is a grandmother"
+    },
+    {
+     "q": "How is her mother now?",
+     "options": [
+      "She has moved away",
+      "She has recovered",
+      "She is still in the hospital"
+     ],
+     "answer": "She has recovered"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r131",
+   "text": "Dear Uncle Bill, it's been a long time! A lot has happened here. Minh has finished university and found a job in Hanoi. Hoa has gotten married. Our old dog passed away in March, which made everyone sad. Dad has retired, and he has started growing vegetables. Please send my love to Aunt Sue. P.S. We don't live on Hang Bac Street anymore. We have moved to a quieter place with a small garden, so there is always a room for you. Mom still talks about your apple pie. She has tried to make it three times. We all said it was delicious, but nobody asked for more.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What has Dad started doing?",
+     "options": [
+      "Growing vegetables",
+      "Raising dogs",
+      "A new job"
+     ],
+     "answer": "Growing vegetables"
+    },
+    {
+     "q": "What sad news is there?",
+     "options": [
+      "Minh lost his job",
+      "The old dog died",
+      "Hoa moved away"
+     ],
+     "answer": "The old dog died"
+    },
+    {
+     "q": "Where does the family live now?",
+     "options": [
+      "Near Uncle Bill",
+      "In a quieter place with a garden",
+      "On Hang Bac Street"
+     ],
+     "answer": "In a quieter place with a garden"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Lâu quá không gặp!",
+    "answers": [
+     "Long time no see!",
+     "I haven't seen you for ages!",
+     "I haven't seen you in ages!",
+     "I haven't seen you for a long time!",
+     "I haven't seen you in a long time!",
+     "It has been a long time!"
+    ]
+   },
+   {
+    "vi": "Bà ấy đã khỏe hơn nhiều rồi.",
+    "answers": [
+     "She is much better now.",
+     "She is a lot better now.",
+     "She has recovered a lot.",
+     "She is much better."
+    ]
+   },
+   {
+    "audio_id": "e131-d06",
+    "answers": [
+     "She had an operation, but she's recovered now."
+    ]
+   },
+   {
+    "audio_id": "e131-d01",
+    "answers": [
+     "Lan! Long time no see! How have you been?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết cho một người bạn lâu ngày không gặp: hỏi thăm, kể điều gì vẫn thế, điều gì đã khác.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Gặp lại bạn cũ, hỏi thăm gia đình nhau",
+  "role": "một người bạn cũ lâu ngày gặp lại"
+ },
+ "pron": {
+  "title": "Âm /æ/ và /ɛ/",
+  "explain": "/æ/ trong bad: há miệng rộng, kéo khóe môi sang hai bên, đọc hơi dài. /ɛ/ trong bed: miệng mở vừa, đọc gọn như e tiếng Việt. Đừng đọc hai từ giống nhau.",
+  "words": [
+   {
+    "id": "w22-01",
+    "en": "bad",
+    "ipa": "bæd"
+   },
+   {
+    "id": "w22-02",
+    "en": "bed",
+    "ipa": "bɛd"
+   },
+   {
+    "id": "w22-03",
+    "en": "man",
+    "ipa": "mæn"
+   },
+   {
+    "id": "w22-04",
+    "en": "men",
+    "ipa": "mɛn"
+   },
+   {
+    "id": "w22-05",
+    "en": "had",
+    "ipa": "hæd"
+   },
+   {
+    "id": "w22-06",
+    "en": "head",
+    "ipa": "hɛd"
+   }
+  ]
+ }
 }

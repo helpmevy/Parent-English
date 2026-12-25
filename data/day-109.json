@@ -1,255 +1,467 @@
 {
-  "day": 109,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Làm quen, small talk",
-  "hero": "☕",
-  "goal": "Cuối ngày bạn có thể: làm quen và nói chuyện xã giao.",
-  "vocab": [
-    {
-      "id": "d109-v01",
-      "en": "introduce",
-      "vi": "giới thiệu",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d109-v02",
-      "en": "small talk",
-      "vi": "chuyện xã giao",
-      "emoji": "💬"
-    },
-    {
-      "id": "d109-v03",
-      "en": "by the way",
-      "vi": "nhân tiện",
-      "emoji": "➡️"
-    },
-    {
-      "id": "d109-v04",
-      "en": "really",
-      "vi": "thật à",
-      "emoji": "😮"
-    },
-    {
-      "id": "d109-v05",
-      "en": "what about you",
-      "vi": "còn bạn thì sao",
-      "emoji": "🙋"
-    },
-    {
-      "id": "d109-v06",
-      "en": "enjoy",
-      "vi": "thích, tận hưởng",
-      "emoji": "😊"
-    },
-    {
-      "id": "d109-v07",
-      "en": "interesting",
-      "vi": "thú vị",
-      "emoji": "✨"
-    },
-    {
-      "id": "d109-v08",
-      "en": "visit",
-      "vi": "thăm",
-      "emoji": "📍"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d109-p01",
-      "en": "Nice to meet you. I'm Linh.",
-      "vi": "Rất vui được gặp bạn. Tôi là Linh.",
-      "reply_en": "Nice to meet you, too."
-    },
-    {
-      "id": "d109-p02",
-      "en": "What do you do for fun?",
-      "vi": "Bạn làm gì để giải trí?",
-      "reply_en": "I like hiking. What about you?"
-    },
-    {
-      "id": "d109-p03",
-      "en": "Do you live around here?",
-      "vi": "Bạn sống quanh đây à?",
-      "reply_en": "Yes, just nearby."
-    },
-    {
-      "id": "d109-p04",
-      "en": "That's interesting!",
-      "vi": "Thú vị đấy!",
-      "reply_en": "Thank you."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Hỏi lại để nói chuyện",
-    "explain_vi": "Sau khi trả lời, hỏi lại: What about you? And you? How about you? Đây là bí quyết giữ cuộc trò chuyện.",
-    "examples": [
-      "I like music. How about you?"
-    ]
+ "day": 109,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Đặt bàn qua điện thoại",
+ "hero": "🍽️",
+ "goal": "Đặt bàn, nói số người, giờ và yêu cầu riêng.",
+ "vocab": [
+  {
+   "id": "e109-v01",
+   "en": "reserve a table",
+   "vi": "đặt bàn",
+   "emoji": "📖",
+   "ipa": "rɪˈzɜːrv ə ˈteɪbəl"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d109-v08",
-      "options": [
-        "enjoy",
-        "what about you",
-        "visit"
-      ],
-      "answer": "visit"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d109-v01",
-      "options": [
-        "introduce",
-        "what about you",
-        "small talk"
-      ],
-      "answer": "introduce"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d109-v02",
-      "options": [
-        "introduce",
-        "small talk",
-        "interesting"
-      ],
-      "answer": "small talk"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d109-v07",
-      "options": [
-        "by the way",
-        "interesting",
-        "visit"
-      ],
-      "answer": "interesting"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "introduce",
-          "giới thiệu"
-        ],
-        [
-          "really",
-          "thật à"
-        ],
-        [
-          "enjoy",
-          "thích, tận hưởng"
-        ],
-        [
-          "interesting",
-          "thú vị"
-        ],
-        [
-          "by the way",
-          "nhân tiện"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "giới thiệu",
-      "options": [
-        "introduce",
-        "interesting",
-        "really"
-      ],
-      "answer": "introduce"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "thú vị",
-      "options": [
-        "visit",
-        "interesting",
-        "small talk"
-      ],
-      "answer": "interesting"
-    },
-    {
-      "type": "arrange",
-      "vi": "Rất vui được gặp bạn. Tôi là Linh.",
-      "words": [
-        "I'm",
-        "Linh.",
-        "meet",
-        "Nice",
-        "to",
-        "you."
-      ],
-      "answer": "Nice to meet you. I'm Linh."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn làm gì để giải trí?",
-      "words": [
-        "for",
-        "do",
-        "fun?",
-        "you",
-        "do",
-        "What"
-      ],
-      "answer": "What do you do for fun?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn sống quanh đây à?",
-      "words": [
-        "Do",
-        "here?",
-        "live",
-        "around",
-        "you"
-      ],
-      "answer": "Do you live around here?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Thú vị đấy!",
-      "words": [
-        "interesting!",
-        "That's"
-      ],
-      "answer": "That's interesting!"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Nice to meet you. I'm ____.",
-      "options": [
-        "Linh",
-        "visit",
-        "interesting"
-      ],
-      "answer": "Linh"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What do you do for ____?",
-      "options": [
-        "visit",
-        "fun",
-        "really"
-      ],
-      "answer": "fun"
-    }
-  ],
-  "review_from": [
-    106,
-    107
-  ],
-  "speaking": {
-    "scenario_vi": "Làm quen và nói chuyện xã giao",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 109/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Làm quen và nói chuyện xã giao\nTÌNH HUỐNG: Làm quen và nói chuyện xã giao. Bạn đóng vai một người mới quen; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Nice to meet you. I'm Linh.; What do you do for fun?; Do you live around here?; That's interesting!; introduce; small talk; by the way; really\nCỤM CŨ CẦN GÀI LẠI: What shall we do this weekend?; How long are we going to stay?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e109-v02",
+   "en": "a party of",
+   "vi": "nhóm... người",
+   "emoji": "👨‍👩‍👧‍👦",
+   "ipa": "ə ˈpɑːrti ʌv"
+  },
+  {
+   "id": "e109-v03",
+   "en": "outdoor",
+   "vi": "ngoài trời",
+   "emoji": "🌳",
+   "ipa": "aʊtˈdɔːr"
+  },
+  {
+   "id": "e109-v04",
+   "en": "indoor",
+   "vi": "trong nhà",
+   "emoji": "🏠",
+   "ipa": "ˈɪndɔːr"
+  },
+  {
+   "id": "e109-v05",
+   "en": "private room",
+   "vi": "phòng riêng",
+   "emoji": "🚪",
+   "ipa": "ˈpraɪvət ruːm"
+  },
+  {
+   "id": "e109-v06",
+   "en": "vegetarian",
+   "vi": "người ăn chay",
+   "emoji": "🥦",
+   "ipa": "ˌvɛdʒɪˈtɛriən"
+  },
+  {
+   "id": "e109-v07",
+   "en": "allergic",
+   "vi": "bị dị ứng",
+   "emoji": "🤧",
+   "ipa": "əˈlɜːrdʒɪk"
+  },
+  {
+   "id": "e109-v08",
+   "en": "peanut",
+   "vi": "đậu phộng",
+   "emoji": "🥜",
+   "ipa": "ˈpiːnʌt"
+  },
+  {
+   "id": "e109-v09",
+   "en": "high chair",
+   "vi": "ghế cho bé",
+   "emoji": "🪑",
+   "ipa": "haɪ tʃɛr"
+  },
+  {
+   "id": "e109-v10",
+   "en": "by the window",
+   "vi": "cạnh cửa sổ",
+   "emoji": "🪟",
+   "ipa": "baɪ ðə ˈwɪndoʊ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e109-p01",
+   "en": "I'd like to reserve a table for six.",
+   "vi": "Tôi muốn đặt bàn sáu người.",
+   "reply_en": "For what time?"
+  },
+  {
+   "id": "e109-p02",
+   "en": "Do you have a private room?",
+   "vi": "Nhà hàng có phòng riêng không?",
+   "reply_en": "Yes, for up to twelve people."
+  },
+  {
+   "id": "e109-p03",
+   "en": "My son is allergic to peanuts.",
+   "vi": "Con trai tôi dị ứng đậu phộng.",
+   "reply_en": "We'll tell the chef."
+  },
+  {
+   "id": "e109-p04",
+   "en": "Could we have a high chair?",
+   "vi": "Cho chúng tôi một ghế em bé.",
+   "reply_en": "No problem at all."
+  }
+ ],
+ "grammar_tip": {
+  "title": "for + số người, at + giờ",
+  "explain_vi": "a table for four at seven on Saturday. be allergic to + món. Đọc lại thông tin bằng So that's... để xác nhận.",
+  "examples": [
+   "So that's a table for two at eight."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e109-v07",
+   "say": "allergic",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "người ăn chay",
+    "trong nhà",
+    "bị dị ứng"
+   ],
+   "answer": "bị dị ứng",
+   "show": "allergic: bị dị ứng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e109-v02",
+   "say": "a party of",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ghế cho bé",
+    "đậu phộng",
+    "nhóm... người"
+   ],
+   "answer": "nhóm... người",
+   "show": "a party of: nhóm... người"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e109-v08",
+   "say": "peanut",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "peanut",
+    "vegetarian",
+    "outdoor"
+   ],
+   "answer": "peanut",
+   "show": "peanut: đậu phộng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e109-v06",
+   "say": "vegetarian",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "high chair",
+    "vegetarian",
+    "reserve a table"
+   ],
+   "answer": "vegetarian",
+   "show": "vegetarian: người ăn chay"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "by the window",
+     "cạnh cửa sổ"
+    ],
+    [
+     "outdoor",
+     "ngoài trời"
+    ],
+    [
+     "a party of",
+     "nhóm... người"
+    ],
+    [
+     "peanut",
+     "đậu phộng"
+    ],
+    [
+     "private room",
+     "phòng riêng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đặt bàn",
+   "options": [
+    "indoor",
+    "by the window",
+    "reserve a table"
+   ],
+   "answer": "reserve a table"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phòng riêng",
+   "options": [
+    "peanut",
+    "private room",
+    "reserve a table"
+   ],
+   "answer": "private room"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could we sit ___ the window?",
+   "options": [
+    "by",
+    "in",
+    "to"
+   ],
+   "answer": "by",
+   "show": "Could we sit by the window?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd like a table ___ five people.",
+   "options": [
+    "for",
+    "to",
+    "of"
+   ],
+   "answer": "for",
+   "show": "I'd like a table for five people."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "So ___ a table for six at seven o'clock.",
+   "options": [
+    "there",
+    "that's",
+    "those"
+   ],
+   "answer": "that's",
+   "show": "So that's a table for six at seven o'clock."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She is allergic ___ seafood.",
+   "options": [
+    "with",
+    "to",
+    "of"
+   ],
+   "answer": "to",
+   "show": "She is allergic to seafood."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi muốn đặt bàn sáu người.",
+   "words": [
+    "a",
+    "to",
+    "I'd",
+    "table",
+    "reserve",
+    "six",
+    "like",
+    "for"
+   ],
+   "answer": "I'd like to reserve a table for six",
+   "show": "I'd like to reserve a table for six."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nhà hàng có phòng riêng không?",
+   "words": [
+    "do",
+    "a",
+    "you",
+    "private",
+    "room",
+    "have"
+   ],
+   "answer": "do you have a private room",
+   "show": "Do you have a private room?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e109-p02",
+   "say": "Do you have a private room?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Do you have a private room?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e109-d01",
+     "who": "A",
+     "en": "Golden Rice Restaurant. Good afternoon.",
+     "vi": "Nhà hàng Golden Rice xin chào."
+    },
+    {
+     "id": "e109-d02",
+     "who": "B",
+     "en": "Hello. I'd like to reserve a table for Saturday.",
+     "vi": "Chào anh. Tôi muốn đặt bàn thứ Bảy."
+    },
+    {
+     "id": "e109-d03",
+     "who": "A",
+     "en": "How many people are in your party?",
+     "vi": "Mình đi mấy người ạ?"
+    },
+    {
+     "id": "e109-d04",
+     "who": "B",
+     "en": "Eight adults and two children.",
+     "vi": "Tám người lớn, hai trẻ em."
+    },
+    {
+     "id": "e109-d05",
+     "who": "A",
+     "en": "Would you like indoor or outdoor seating?",
+     "vi": "Anh chị ngồi trong nhà hay ngoài trời?"
+    },
+    {
+     "id": "e109-d06",
+     "who": "B",
+     "en": "Indoor, please. Is there a private room?",
+     "vi": "Trong nhà. Có phòng riêng không?"
+    },
+    {
+     "id": "e109-d07",
+     "who": "A",
+     "en": "Yes. One more thing: any allergies?",
+     "vi": "Có ạ. Thêm một điều: có ai dị ứng gì không?"
+    },
+    {
+     "id": "e109-d08",
+     "who": "B",
+     "en": "My mother is allergic to shrimp.",
+     "vi": "Mẹ tôi dị ứng tôm."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How many people are coming?",
+     "options": [
+      "Two",
+      "Eight",
+      "Ten"
+     ],
+     "answer": "Ten"
+    },
+    {
+     "q": "Who is allergic to shrimp?",
+     "options": [
+      "A child",
+      "The caller",
+      "The caller's mother"
+     ],
+     "answer": "The caller's mother"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r109",
+   "text": "Green Leaf is a small vegetarian restaurant behind the temple. It is open every day except Tuesday. There is no meat on the menu, but the mushroom soup is amazing. It has only eight tables, so you should call before you go, especially on the first and fifteenth days of the lunar month. I went there last month with my aunt. She is a vegetarian, and I am not. I was a little worried, but I ordered the mushroom soup and fresh spring rolls, and I didn't miss meat at all. We sat by the window and talked for two hours. The bill was only eight dollars for two. I'm going to book a table there for her birthday.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "When is the restaurant closed?",
+     "options": [
+      "On Mondays",
+      "On Tuesdays",
+      "On weekends"
+     ],
+     "answer": "On Tuesdays"
+    },
+    {
+     "q": "Why should you call first?",
+     "options": [
+      "It is very expensive",
+      "It moves often",
+      "It has only eight tables"
+     ],
+     "answer": "It has only eight tables"
+    },
+    {
+     "q": "How did the writer feel about the food?",
+     "options": [
+      "It needed more meat",
+      "It was too expensive",
+      "It was good, even without meat"
+     ],
+     "answer": "It was good, even without meat"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi muốn đặt bàn cho bốn người.",
+    "answers": [
+     "I would like to reserve a table for four.",
+     "I want to book a table for four.",
+     "I would like to book a table for four."
+    ]
+   },
+   {
+    "vi": "Tôi bị dị ứng đậu phộng.",
+    "answers": [
+     "I am allergic to peanuts."
+    ]
+   },
+   {
+    "audio_id": "e109-d01",
+    "answers": [
+     "Golden Rice Restaurant. Good afternoon."
+    ]
+   },
+   {
+    "audio_id": "e109-d03",
+    "answers": [
+     "How many people are in your party?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Nhắn đặt bàn cho tiệc gia đình: ngày, giờ, mấy người, một yêu cầu riêng.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Gọi đặt bàn cho tiệc gia đình",
+  "role": "nhân viên nhà hàng nghe điện thoại"
+ },
+ "pron": {
+  "title": "Ngữ điệu câu hỏi",
+  "explain": "Câu hỏi có/không thường lên giọng ở cuối. Câu hỏi có từ để hỏi (what, where) thường xuống giọng.",
+  "words": [
+   {
+    "id": "w19-01",
+    "en": "Are you ready",
+    "ipa": "ɑːr juː ˈrɛdi"
+   },
+   {
+    "id": "w19-02",
+    "en": "Is it far",
+    "ipa": "ɪz ɪt fɑːr"
+   },
+   {
+    "id": "w19-03",
+    "en": "Where is it",
+    "ipa": "wɛr ɪz ɪt"
+   },
+   {
+    "id": "w19-04",
+    "en": "What time is it",
+    "ipa": "wʌt taɪm ɪz ɪt"
+   }
+  ]
+ }
 }

@@ -1,251 +1,464 @@
 {
-  "day": 111,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Tiệc tùng, chúc mừng",
-  "hero": "🎂",
-  "goal": "Cuối ngày bạn có thể: chúc mừng và nói chuyện ở buổi tiệc.",
-  "vocab": [
-    {
-      "id": "d111-v01",
-      "en": "birthday",
-      "vi": "sinh nhật",
-      "emoji": "🎂"
-    },
-    {
-      "id": "d111-v02",
-      "en": "wedding",
-      "vi": "đám cưới",
-      "emoji": "💒"
-    },
-    {
-      "id": "d111-v03",
-      "en": "congratulations",
-      "vi": "chúc mừng",
-      "emoji": "🎉"
-    },
-    {
-      "id": "d111-v04",
-      "en": "gift",
-      "vi": "quà",
-      "emoji": "🎁"
-    },
-    {
-      "id": "d111-v05",
-      "en": "cheers",
-      "vi": "cạn ly",
-      "emoji": "🥂"
-    },
-    {
-      "id": "d111-v06",
-      "en": "celebrate",
-      "vi": "ăn mừng",
-      "emoji": "🎊"
-    },
-    {
-      "id": "d111-v07",
-      "en": "invite",
-      "vi": "mời",
-      "emoji": "💌"
-    },
-    {
-      "id": "d111-v08",
-      "en": "have fun",
-      "vi": "vui vẻ nhé",
-      "emoji": "😄"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d111-p01",
-      "en": "Happy birthday!",
-      "vi": "Chúc mừng sinh nhật!",
-      "reply_en": "Thank you!"
-    },
-    {
-      "id": "d111-p02",
-      "en": "Congratulations on your new job!",
-      "vi": "Chúc mừng bạn có công việc mới!",
-      "reply_en": "Thanks a lot."
-    },
-    {
-      "id": "d111-p03",
-      "en": "This is a small gift for you.",
-      "vi": "Đây là món quà nhỏ cho bạn.",
-      "reply_en": "You shouldn't have!"
-    },
-    {
-      "id": "d111-p04",
-      "en": "Cheers!",
-      "vi": "Cạn ly!",
-      "reply_en": "Cheers!"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Chúc mừng",
-    "explain_vi": "Happy birthday! Congratulations on + danh từ/V-ing! Best wishes! Merry Christmas! Happy New Year! Nhận quà: Thank you, that's so thoughtful.",
-    "examples": [
-      "Congratulations on your wedding!"
-    ]
+ "day": 111,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Xin gợi ý",
+ "hero": "🗺️",
+ "goal": "Hỏi người bản địa nên đi đâu, ăn gì.",
+ "vocab": [
+  {
+   "id": "e111-v01",
+   "en": "recommend",
+   "vi": "gợi ý, giới thiệu",
+   "emoji": "👍",
+   "ipa": "ˌrɛkəˈmɛnd"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d111-v02",
-      "options": [
-        "wedding",
-        "congratulations",
-        "cheers"
-      ],
-      "answer": "wedding"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d111-v08",
-      "options": [
-        "cheers",
-        "invite",
-        "have fun"
-      ],
-      "answer": "have fun"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d111-v01",
-      "options": [
-        "congratulations",
-        "birthday",
-        "celebrate"
-      ],
-      "answer": "birthday"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d111-v03",
-      "options": [
-        "congratulations",
-        "birthday",
-        "have fun"
-      ],
-      "answer": "congratulations"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "gift",
-          "quà"
-        ],
-        [
-          "celebrate",
-          "ăn mừng"
-        ],
-        [
-          "congratulations",
-          "chúc mừng"
-        ],
-        [
-          "wedding",
-          "đám cưới"
-        ],
-        [
-          "have fun",
-          "vui vẻ nhé"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chúc mừng",
-      "options": [
-        "cheers",
-        "congratulations",
-        "gift"
-      ],
-      "answer": "congratulations"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "sinh nhật",
-      "options": [
-        "wedding",
-        "congratulations",
-        "birthday"
-      ],
-      "answer": "birthday"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúc mừng sinh nhật!",
-      "words": [
-        "birthday!",
-        "Happy"
-      ],
-      "answer": "Happy birthday!"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chúc mừng bạn có công việc mới!",
-      "words": [
-        "on",
-        "Congratulations",
-        "your",
-        "new",
-        "job!"
-      ],
-      "answer": "Congratulations on your new job!"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đây là món quà nhỏ cho bạn.",
-      "words": [
-        "This",
-        "you.",
-        "for",
-        "small",
-        "gift",
-        "a",
-        "is"
-      ],
-      "answer": "This is a small gift for you."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cạn ly!",
-      "words": [
-        "Cheers!"
-      ],
-      "answer": "Cheers!"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Happy ____!",
-      "options": [
-        "cheers",
-        "celebrate",
-        "birthday"
-      ],
-      "answer": "birthday"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Congratulations on ____ new job!",
-      "options": [
-        "your",
-        "congratulations",
-        "birthday"
-      ],
-      "answer": "your"
-    }
-  ],
-  "review_from": [
-    109,
-    110
-  ],
-  "speaking": {
-    "scenario_vi": "Chúc mừng và nói chuyện ở buổi tiệc",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 111/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Chúc mừng và nói chuyện ở buổi tiệc\nTÌNH HUỐNG: Chúc mừng và nói chuyện ở buổi tiệc. Bạn đóng vai người bạn ở buổi tiệc; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Happy birthday!; Congratulations on your new job!; This is a small gift for you.; Cheers!; birthday; wedding; congratulations; gift\nCỤM CŨ CẦN GÀI LẠI: How's it going?; You look great today.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e111-v02",
+   "en": "popular",
+   "vi": "được nhiều người thích",
+   "emoji": "🔥",
+   "ipa": "ˈpɑːpjʊlər"
+  },
+  {
+   "id": "e111-v03",
+   "en": "hidden gem",
+   "vi": "chỗ hay ít người biết",
+   "emoji": "🕵️",
+   "ipa": "ˈhɪdən dʒɛm"
+  },
+  {
+   "id": "e111-v04",
+   "en": "must-see",
+   "vi": "nơi nên đến",
+   "emoji": "⭐",
+   "ipa": "mʌst siː"
+  },
+  {
+   "id": "e111-v05",
+   "en": "worth",
+   "vi": "đáng",
+   "emoji": "💎",
+   "ipa": "wɜːrθ"
+  },
+  {
+   "id": "e111-v06",
+   "en": "atmosphere",
+   "vi": "không khí",
+   "emoji": "🎐",
+   "ipa": "ˈætməˌsfɪr"
+  },
+  {
+   "id": "e111-v07",
+   "en": "night market",
+   "vi": "chợ đêm",
+   "emoji": "🏮",
+   "ipa": "naɪt ˈmɑːrkɪt"
+  },
+  {
+   "id": "e111-v08",
+   "en": "rooftop",
+   "vi": "sân thượng",
+   "emoji": "🌆",
+   "ipa": "ˈruːftɑːp"
+  },
+  {
+   "id": "e111-v09",
+   "en": "reasonable",
+   "vi": "hợp lý",
+   "emoji": "⚖️",
+   "ipa": "ˈriːzənəbəl"
+  },
+  {
+   "id": "e111-v10",
+   "en": "try",
+   "vi": "thử",
+   "emoji": "🥢",
+   "ipa": "traɪ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e111-p01",
+   "en": "Could you recommend a good restaurant?",
+   "vi": "Bạn giới thiệu nhà hàng ngon được không?",
+   "reply_en": "What kind of food do you like?"
+  },
+  {
+   "id": "e111-p02",
+   "en": "Is it worth visiting?",
+   "vi": "Có đáng đi không?",
+   "reply_en": "Definitely. Go in the morning."
+  },
+  {
+   "id": "e111-p03",
+   "en": "What should I try here?",
+   "vi": "Ở đây nên thử món gì?",
+   "reply_en": "You have to try the crab noodle soup."
+  },
+  {
+   "id": "e111-p04",
+   "en": "Somewhere quiet, if possible.",
+   "vi": "Chỗ nào yên tĩnh thì tốt.",
+   "reply_en": "I know just the place."
+  }
+ ],
+ "grammar_tip": {
+  "title": "worth + V-ing, recommend + V-ing",
+  "explain_vi": "It's worth seeing. I recommend going early. Somewhere + tính từ: somewhere cheap, somewhere quiet.",
+  "examples": [
+   "The museum is worth visiting.",
+   "I recommend taking a boat."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e111-v04",
+   "say": "must-see",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "được nhiều người thích",
+    "nơi nên đến",
+    "chợ đêm"
+   ],
+   "answer": "nơi nên đến",
+   "show": "must-see: nơi nên đến"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e111-v10",
+   "say": "try",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sân thượng",
+    "thử",
+    "chỗ hay ít người biết"
+   ],
+   "answer": "thử",
+   "show": "try: thử"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e111-v06",
+   "say": "atmosphere",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "atmosphere",
+    "must-see",
+    "try"
+   ],
+   "answer": "atmosphere",
+   "show": "atmosphere: không khí"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e111-v07",
+   "say": "night market",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "atmosphere",
+    "night market",
+    "reasonable"
+   ],
+   "answer": "night market",
+   "show": "night market: chợ đêm"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "hidden gem",
+     "chỗ hay ít người biết"
+    ],
+    [
+     "reasonable",
+     "hợp lý"
+    ],
+    [
+     "rooftop",
+     "sân thượng"
+    ],
+    [
+     "try",
+     "thử"
+    ],
+    [
+     "must-see",
+     "nơi nên đến"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sân thượng",
+   "options": [
+    "reasonable",
+    "worth",
+    "rooftop"
+   ],
+   "answer": "rooftop"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "được nhiều người thích",
+   "options": [
+    "reasonable",
+    "popular",
+    "worth"
+   ],
+   "answer": "popular"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The temple is worth ___.",
+   "options": [
+    "to see",
+    "seeing",
+    "see"
+   ],
+   "answer": "seeing",
+   "show": "The temple is worth seeing."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ you recommend a hotel?",
+   "options": [
+    "Have",
+    "Could",
+    "Are"
+   ],
+   "answer": "Could",
+   "show": "Could you recommend a hotel?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We want to eat somewhere ___.",
+   "options": [
+    "cheaply",
+    "cheap",
+    "cheapest"
+   ],
+   "answer": "cheap",
+   "show": "We want to eat somewhere cheap."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I recommend ___ the night market.",
+   "options": [
+    "visiting",
+    "to visit",
+    "visited"
+   ],
+   "answer": "visiting",
+   "show": "I recommend visiting the night market."
+  },
+  {
+   "type": "arrange",
+   "vi": "Có đáng đi không?",
+   "words": [
+    "is",
+    "worth",
+    "it",
+    "visiting"
+   ],
+   "answer": "is it worth visiting",
+   "show": "Is it worth visiting?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Chỗ nào yên tĩnh thì tốt.",
+   "words": [
+    "if",
+    "quiet",
+    "somewhere",
+    "possible"
+   ],
+   "answer": "somewhere quiet if possible",
+   "show": "Somewhere quiet, if possible."
+  },
+  {
+   "type": "type",
+   "audio_id": "e111-p01",
+   "say": "Could you recommend a good restaurant?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Could you recommend a good restaurant?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e111-d01",
+     "who": "A",
+     "en": "Excuse me, can you recommend a place for dinner?",
+     "vi": "Anh giới thiệu giúp chỗ ăn tối được không?"
+    },
+    {
+     "id": "e111-d02",
+     "who": "B",
+     "en": "Sure. Do you want local food?",
+     "vi": "Được. Chị muốn ăn món địa phương không?"
+    },
+    {
+     "id": "e111-d03",
+     "who": "A",
+     "en": "Yes, somewhere not too expensive.",
+     "vi": "Vâng, chỗ nào đừng đắt quá."
+    },
+    {
+     "id": "e111-d04",
+     "who": "B",
+     "en": "Try Ba Tu's place. It's small but very popular.",
+     "vi": "Thử quán Bà Tư. Nhỏ mà đông lắm."
+    },
+    {
+     "id": "e111-d05",
+     "who": "A",
+     "en": "Is it far from here?",
+     "vi": "Có xa không?"
+    },
+    {
+     "id": "e111-d06",
+     "who": "B",
+     "en": "Ten minutes on foot. It's worth the walk.",
+     "vi": "Đi bộ mười phút. Đáng đi."
+    },
+    {
+     "id": "e111-d07",
+     "who": "A",
+     "en": "What should I order?",
+     "vi": "Nên gọi gì ạ?"
+    },
+    {
+     "id": "e111-d08",
+     "who": "B",
+     "en": "The crab noodle soup. You won't be sorry.",
+     "vi": "Bún riêu cua. Không hối hận đâu."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What kind of place does she want?",
+     "options": [
+      "Not too expensive",
+      "Open all night",
+      "Very fancy"
+     ],
+     "answer": "Not too expensive"
+    },
+    {
+     "q": "What does he recommend eating?",
+     "options": [
+      "Grilled beef",
+      "Crab noodle soup",
+      "Spring rolls"
+     ],
+     "answer": "Crab noodle soup"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r111",
+   "text": "If you have only one day in Hoi An, start early. Walk around the old town before it gets hot. Have cao lau for lunch. In the afternoon, rent a bike and ride to the rice fields. At night, the lanterns are a must-see. The boat ride costs a little, but it is worth it. Don't buy the first thing you see in the market. Walk around and compare prices first. If it rains, don't worry. Sit in a café by the river and watch the boats go by. And if you have two days? Do the same things again, but more slowly.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "When should you walk around the old town?",
+     "options": [
+      "At midnight",
+      "After lunch",
+      "Early in the day"
+     ],
+     "answer": "Early in the day"
+    },
+    {
+     "q": "What is a must-see at night?",
+     "options": [
+      "The rice fields",
+      "The bike shop",
+      "The lanterns"
+     ],
+     "answer": "The lanterns"
+    },
+    {
+     "q": "What should you do if it rains?",
+     "options": [
+      "Sit in a café by the river",
+      "Go back to the hotel",
+      "Take a boat ride"
+     ],
+     "answer": "Sit in a café by the river"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn gợi ý giúp tôi một quán cà phê được không?",
+    "answers": [
+     "Can you recommend a coffee shop?",
+     "Could you recommend a coffee shop?",
+     "Can you recommend a café?",
+     "Could you recommend a café?"
+    ]
+   },
+   {
+    "vi": "Nơi đó rất đáng đi.",
+    "answers": [
+     "It is worth visiting.",
+     "That place is worth visiting."
+    ]
+   },
+   {
+    "audio_id": "e111-d05",
+    "answers": [
+     "Is it far from here?"
+    ]
+   },
+   {
+    "audio_id": "e111-d08",
+    "answers": [
+     "The crab noodle soup. You won't be sorry."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Gợi ý cho du khách một nơi đáng đến ở quê bạn và nói lý do.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi chủ nhà trọ chỗ ăn chơi",
+  "role": "chủ nhà trọ nhiệt tình"
+ },
+ "pron": {
+  "title": "Ngữ điệu câu hỏi",
+  "explain": "Câu hỏi có/không thường lên giọng ở cuối. Câu hỏi có từ để hỏi (what, where) thường xuống giọng.",
+  "words": [
+   {
+    "id": "w19-01",
+    "en": "Are you ready",
+    "ipa": "ɑːr juː ˈrɛdi"
+   },
+   {
+    "id": "w19-02",
+    "en": "Is it far",
+    "ipa": "ɪz ɪt fɑːr"
+   },
+   {
+    "id": "w19-03",
+    "en": "Where is it",
+    "ipa": "wɛr ɪz ɪt"
+   },
+   {
+    "id": "w19-04",
+    "en": "What time is it",
+    "ipa": "wʌt taɪm ɪz ɪt"
+   }
+  ]
+ }
 }

@@ -1,252 +1,409 @@
 {
-  "day": 4,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Đánh vần và số điện thoại",
-  "hero": "📞",
-  "goal": "Cuối ngày bạn có thể: Đánh vần tên, đọc số điện thoại từng chữ số.",
-  "vocab": [
-    {
-      "id": "d004-v01",
-      "en": "spell",
-      "vi": "đánh vần",
-      "pron_vi": "xpel",
-      "emoji": "🔡"
-    },
-    {
-      "id": "d004-v02",
-      "en": "letter",
-      "vi": "chữ cái",
-      "pron_vi": "lét-tơ",
-      "emoji": "🅰️"
-    },
-    {
-      "id": "d004-v03",
-      "en": "phone number",
-      "vi": "số điện thoại",
-      "pron_vi": "phôn năm-bơ",
-      "emoji": "📞"
-    },
-    {
-      "id": "d004-v04",
-      "en": "zero",
-      "vi": "số 0",
-      "pron_vi": "di-rô",
-      "emoji": "0️⃣"
-    },
-    {
-      "id": "d004-v05",
-      "en": "one, two, three",
-      "vi": "một, hai, ba",
-      "pron_vi": "oăn, tu, thri",
-      "emoji": "1️⃣"
-    },
-    {
-      "id": "d004-v06",
-      "en": "four, five, six",
-      "vi": "bốn, năm, sáu",
-      "pron_vi": "pho, phai, xíc",
-      "emoji": "4️⃣"
-    },
-    {
-      "id": "d004-v07",
-      "en": "seven, eight, nine",
-      "vi": "bảy, tám, chín",
-      "pron_vi": "xe-vần, ết, nai",
-      "emoji": "7️⃣"
-    },
-    {
-      "id": "d004-v08",
-      "en": "number",
-      "vi": "con số",
-      "pron_vi": "năm-bơ",
-      "emoji": "🔢"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d004-p01",
-      "en": "How do you spell your name?",
-      "vi": "Bạn đánh vần tên thế nào?",
-      "reply_en": "L-I-N-H."
-    },
-    {
-      "id": "d004-p02",
-      "en": "What's your phone number?",
-      "vi": "Số điện thoại của bạn là gì?",
-      "reply_en": "It's zero nine one ..."
-    },
-    {
-      "id": "d004-p03",
-      "en": "Can you spell that, please?",
-      "vi": "Bạn đánh vần giúp tôi được không?",
-      "reply_en": "Sure."
-    },
-    {
-      "id": "d004-p04",
-      "en": "My phone number is ...",
-      "vi": "Số điện thoại của tôi là ...",
-      "reply_en": "Thank you."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Đọc số điện thoại",
-    "explain_vi": "Đọc từng chữ số một. Số 0 đọc là zero (hoặc oh). Dừng nhẹ giữa các nhóm số cho người nghe dễ ghi.",
-    "examples": [
-      "0-9-1 / 2-3-4 / 5-6-7-8"
-    ]
+ "day": 4,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Đánh vần và số điện thoại",
+ "hero": "📞",
+ "goal": "Cuối ngày bạn có thể: Đánh vần tên, đọc số điện thoại từng chữ số.",
+ "vocab": [
+  {
+   "id": "d004-v01",
+   "en": "spell",
+   "vi": "đánh vần",
+   "pron_vi": "xpel",
+   "emoji": "🔡",
+   "ipa": "spɛl"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d004-v03",
-      "options": [
-        "seven, eight, nine",
-        "phone number",
-        "four, five, six"
-      ],
-      "answer": "phone number"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d004-v02",
-      "options": [
-        "zero",
-        "phone number",
-        "letter"
-      ],
-      "answer": "letter"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d004-v04",
-      "options": [
-        "zero",
-        "phone number",
-        "spell"
-      ],
-      "answer": "zero"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d004-v05",
-      "options": [
-        "letter",
-        "spell",
-        "one, two, three"
-      ],
-      "answer": "one, two, three"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "one, two, three",
-          "một, hai, ba"
-        ],
-        [
-          "phone number",
-          "số điện thoại"
-        ],
-        [
-          "number",
-          "con số"
-        ],
-        [
-          "four, five, six",
-          "bốn, năm, sáu"
-        ],
-        [
-          "letter",
-          "chữ cái"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chữ cái",
-      "options": [
-        "one, two, three",
-        "letter",
-        "phone number"
-      ],
-      "answer": "letter"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "số điện thoại",
-      "options": [
-        "spell",
-        "four, five, six",
-        "phone number"
-      ],
-      "answer": "phone number"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn đánh vần tên thế nào?",
-      "words": [
-        "do",
-        "your",
-        "spell",
-        "How",
-        "name?",
-        "you"
-      ],
-      "answer": "How do you spell your name?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Số điện thoại của bạn là gì?",
-      "words": [
-        "phone",
-        "your",
-        "What's",
-        "number?"
-      ],
-      "answer": "What's your phone number?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn đánh vần giúp tôi được không?",
-      "words": [
-        "that,",
-        "please?",
-        "Can",
-        "you",
-        "spell"
-      ],
-      "answer": "Can you spell that, please?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How do you spell your ____?",
-      "options": [
-        "zero",
-        "number",
-        "name"
-      ],
-      "answer": "name"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What's your ____ number?",
-      "options": [
-        "phone",
-        "zero",
-        "spell"
-      ],
-      "answer": "phone"
-    }
-  ],
-  "review_from": [
-    2,
-    3
-  ],
-  "speaking": {
-    "scenario_vi": "Đăng ký lớp học: đánh vần tên và đọc số điện thoại",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 4/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Đánh vần tên, đọc số điện thoại từng chữ số.\nTÌNH HUỐNG: Đăng ký lớp học: đánh vần tên và đọc số điện thoại. Bạn đóng vai nhân viên lễ tân trung tâm; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How do you spell your name?; What's your phone number?; Can you spell that, please?; My phone number is ...; spell; letter; phone number; zero\nCỤM CŨ CẦN GÀI LẠI: Could you say that again, please?; Can you speak slowly, please?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "d004-v02",
+   "en": "letter",
+   "vi": "chữ cái",
+   "pron_vi": "lét-tơ",
+   "emoji": "🅰️",
+   "ipa": "ˈlɛtər"
+  },
+  {
+   "id": "d004-v03",
+   "en": "phone number",
+   "vi": "số điện thoại",
+   "pron_vi": "phôn năm-bơ",
+   "emoji": "📞",
+   "ipa": "foʊn ˈnʌmbər"
+  },
+  {
+   "id": "d004-v04",
+   "en": "zero",
+   "vi": "số 0",
+   "pron_vi": "di-rô",
+   "emoji": "0️⃣",
+   "ipa": "ˈzɪroʊ"
+  },
+  {
+   "id": "d004-v05",
+   "en": "one, two, three",
+   "vi": "một, hai, ba",
+   "pron_vi": "oăn, tu, thri",
+   "emoji": "1️⃣",
+   "ipa": "wʌn tuː θriː"
+  },
+  {
+   "id": "d004-v06",
+   "en": "four, five, six",
+   "vi": "bốn, năm, sáu",
+   "pron_vi": "pho, phai, xíc",
+   "emoji": "4️⃣",
+   "ipa": "fɔːr faɪv sɪks"
+  },
+  {
+   "id": "d004-v07",
+   "en": "seven, eight, nine",
+   "vi": "bảy, tám, chín",
+   "pron_vi": "xe-vần, ết, nai",
+   "emoji": "7️⃣",
+   "ipa": "ˈsɛvən eɪt naɪn"
+  },
+  {
+   "id": "d004-v08",
+   "en": "number",
+   "vi": "con số",
+   "pron_vi": "năm-bơ",
+   "emoji": "🔢",
+   "ipa": "ˈnʌmbər"
   }
+ ],
+ "patterns": [
+  {
+   "id": "d004-p01",
+   "en": "How do you spell your name?",
+   "vi": "Bạn đánh vần tên thế nào?",
+   "reply_en": "L-I-N-H."
+  },
+  {
+   "id": "d004-p02",
+   "en": "What's your phone number?",
+   "vi": "Số điện thoại của bạn là gì?",
+   "reply_en": "It's zero nine one ..."
+  },
+  {
+   "id": "d004-p03",
+   "en": "Can you spell that, please?",
+   "vi": "Bạn đánh vần giúp tôi được không?",
+   "reply_en": "Sure."
+  },
+  {
+   "id": "d004-p04",
+   "en": "My phone number is ...",
+   "vi": "Số điện thoại của tôi là ...",
+   "reply_en": "Thank you."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Đọc số điện thoại",
+  "explain_vi": "Đọc từng chữ số một. Số 0 đọc là zero (hoặc oh). Dừng nhẹ giữa các nhóm số cho người nghe dễ ghi.",
+  "examples": [
+   "0-9-1 / 2-3-4 / 5-6-7-8"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "d004-v03",
+   "options": [
+    "seven, eight, nine",
+    "phone number",
+    "four, five, six"
+   ],
+   "answer": "phone number"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "d004-v02",
+   "options": [
+    "zero",
+    "phone number",
+    "letter"
+   ],
+   "answer": "letter"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "d004-v04",
+   "options": [
+    "zero",
+    "phone number",
+    "spell"
+   ],
+   "answer": "zero"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "d004-v05",
+   "options": [
+    "letter",
+    "spell",
+    "one, two, three"
+   ],
+   "answer": "one, two, three"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "one, two, three",
+     "một, hai, ba"
+    ],
+    [
+     "phone number",
+     "số điện thoại"
+    ],
+    [
+     "number",
+     "con số"
+    ],
+    [
+     "four, five, six",
+     "bốn, năm, sáu"
+    ],
+    [
+     "letter",
+     "chữ cái"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chữ cái",
+   "options": [
+    "one, two, three",
+    "letter",
+    "phone number"
+   ],
+   "answer": "letter"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "số điện thoại",
+   "options": [
+    "spell",
+    "four, five, six",
+    "phone number"
+   ],
+   "answer": "phone number"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn đánh vần tên thế nào?",
+   "words": [
+    "do",
+    "your",
+    "spell",
+    "How",
+    "name?",
+    "you"
+   ],
+   "answer": "How do you spell your name?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Số điện thoại của bạn là gì?",
+   "words": [
+    "phone",
+    "your",
+    "What's",
+    "number?"
+   ],
+   "answer": "What's your phone number?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn đánh vần giúp tôi được không?",
+   "words": [
+    "that,",
+    "please?",
+    "Can",
+    "you",
+    "spell"
+   ],
+   "answer": "Can you spell that, please?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How do you spell your ____?",
+   "options": [
+    "zero",
+    "number",
+    "name"
+   ],
+   "answer": "name"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What's your ____ number?",
+   "options": [
+    "phone",
+    "zero",
+    "spell"
+   ],
+   "answer": "phone"
+  }
+ ],
+ "review_from": [
+  2,
+  3
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e004-d01",
+     "who": "A",
+     "en": "What's your name, please?",
+     "vi": "Cho tôi xin tên của anh."
+    },
+    {
+     "id": "e004-d02",
+     "who": "B",
+     "en": "It's Nam.",
+     "vi": "Tên tôi là Nam."
+    },
+    {
+     "id": "e004-d03",
+     "who": "A",
+     "en": "How do you spell that?",
+     "vi": "Đánh vần thế nào ạ?"
+    },
+    {
+     "id": "e004-d04",
+     "who": "B",
+     "en": "N, A, M.",
+     "vi": "N, A, M."
+    },
+    {
+     "id": "e004-d05",
+     "who": "A",
+     "en": "Thank you. What's your phone number?",
+     "vi": "Cảm ơn. Số điện thoại của anh là gì?"
+    },
+    {
+     "id": "e004-d06",
+     "who": "B",
+     "en": "It's zero nine one, two three four, five six seven.",
+     "vi": "Là 091 234 567."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người đàn ông tên gì?",
+     "options": [
+      "Minh",
+      "Nam",
+      "Lan"
+     ],
+     "answer": "Nam"
+    },
+    {
+     "q": "Số điện thoại bắt đầu bằng gì?",
+     "options": [
+      "093",
+      "091",
+      "901"
+     ],
+     "answer": "091"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r004",
+   "text": "My name is Hoa. You spell it H, O, A. My phone number is zero nine eight three, two one six, five four seven.",
+   "vi": "Mình tên Hoa, đánh vần H, O, A. Số điện thoại của mình là 0983 216 547.",
+   "questions": [
+    {
+     "q": "Tên Hoa đánh vần thế nào?",
+     "options": [
+      "O, H, A",
+      "H, A, O",
+      "H, O, A"
+     ],
+     "answer": "H, O, A"
+    },
+    {
+     "q": "Số của Hoa bắt đầu bằng gì?",
+     "options": [
+      "0912",
+      "0983",
+      "0938"
+     ],
+     "answer": "0983"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Số điện thoại của bạn là gì?",
+    "answers": [
+     "What is your phone number?"
+    ]
+   },
+   {
+    "vi": "Bạn đánh vần tên mình thế nào?",
+    "answers": [
+     "How do you spell your name?"
+    ]
+   },
+   {
+    "audio_id": "e004-d03",
+    "answers": [
+     "How do you spell that?"
+    ]
+   },
+   {
+    "audio_id": "e004-d04",
+    "answers": [
+     "N, A, M."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Đăng ký lớp học: đánh vần tên và đọc số điện thoại",
+  "role": "nhân viên ghi danh ở trung tâm"
+ },
+ "pron": {
+  "title": "Đừng nuốt âm cuối",
+  "explain": "Người Việt hay bỏ âm cuối. Đọc đủ /t/, /d/, /k/, /s/ ở cuối từ: nhẹ nhưng phải có.",
+  "words": [
+   {
+    "id": "w01-01",
+    "en": "nice",
+    "ipa": "naɪs"
+   },
+   {
+    "id": "w01-02",
+    "en": "meet",
+    "ipa": "miːt"
+   },
+   {
+    "id": "w01-03",
+    "en": "good",
+    "ipa": "ɡʊd"
+   },
+   {
+    "id": "w01-04",
+    "en": "eight",
+    "ipa": "eɪt"
+   },
+   {
+    "id": "w01-05",
+    "en": "what",
+    "ipa": "wʌt"
+   },
+   {
+    "id": "w01-06",
+    "en": "thank",
+    "ipa": "θæŋk"
+   }
+  ]
+ }
 }

@@ -1,266 +1,448 @@
 {
-  "day": 21,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Buổi sáng của tôi",
-  "hero": "🌅",
-  "goal": "Cuối ngày bạn có thể: Kể thói quen buổi sáng và hỏi lại người khác.",
-  "vocab": [
-    {
-      "id": "d021-v01",
-      "en": "wake up",
-      "vi": "thức dậy",
-      "pron_vi": "guêy-cắp",
-      "emoji": "⏰"
-    },
-    {
-      "id": "d021-v02",
-      "en": "get up",
-      "vi": "ra khỏi giường",
-      "pron_vi": "get ắp",
-      "emoji": "🛏️"
-    },
-    {
-      "id": "d021-v03",
-      "en": "brush my teeth",
-      "vi": "đánh răng",
-      "pron_vi": "brắs mai títh",
-      "emoji": "🪥"
-    },
-    {
-      "id": "d021-v04",
-      "en": "take a shower",
-      "vi": "tắm vòi sen",
-      "pron_vi": "teik ờ sao-ơ",
-      "emoji": "🚿"
-    },
-    {
-      "id": "d021-v05",
-      "en": "have breakfast",
-      "vi": "ăn sáng",
-      "pron_vi": "hav brếch-phờ-xừ",
-      "emoji": "🍳"
-    },
-    {
-      "id": "d021-v06",
-      "en": "get dressed",
-      "vi": "mặc quần áo",
-      "pron_vi": "get đrest",
-      "emoji": "👕"
-    },
-    {
-      "id": "d021-v07",
-      "en": "go to work",
-      "vi": "đi làm",
-      "pron_vi": "gô tu guớc",
-      "emoji": "💼"
-    },
-    {
-      "id": "d021-v08",
-      "en": "go to school",
-      "vi": "đi học",
-      "pron_vi": "gô tu xcun",
-      "emoji": "🏫"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d021-p01",
-      "en": "I wake up at six.",
-      "vi": "Tôi thức dậy lúc sáu giờ.",
-      "reply_en": "That's early!"
-    },
-    {
-      "id": "d021-p02",
-      "en": "I brush my teeth and take a shower.",
-      "vi": "Tôi đánh răng và tắm.",
-      "reply_en": "Me too."
-    },
-    {
-      "id": "d021-p03",
-      "en": "I have breakfast at seven.",
-      "vi": "Tôi ăn sáng lúc bảy giờ.",
-      "reply_en": "What do you eat?"
-    },
-    {
-      "id": "d021-p04",
-      "en": "What do you do in the morning?",
-      "vi": "Buổi sáng bạn làm gì?",
-      "reply_en": "I get up and have coffee."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Hiện tại đơn với I/you/we/they",
-    "explain_vi": "Nói thói quen: I + động từ nguyên mẫu, không đổi dạng. Câu hỏi: What do you do...? Trả lời: I + động từ.",
-    "examples": [
-      "I get up at six.",
-      "They go to school."
-    ]
+ "day": 21,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Tháng, ngày và sinh nhật",
+ "hero": "🎉",
+ "goal": "Nói ngày sinh và các tháng trong năm.",
+ "vocab": [
+  {
+   "id": "e021-v01",
+   "en": "January, February",
+   "vi": "tháng Một, tháng Hai",
+   "emoji": "~month:1-2",
+   "ipa": "ˈdʒænjuːˌɛri ˈfɛbruːˌɛri"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d021-v03",
-      "options": [
-        "brush my teeth",
-        "get dressed",
-        "go to school"
-      ],
-      "answer": "brush my teeth"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d021-v07",
-      "options": [
-        "go to school",
-        "go to work",
-        "take a shower"
-      ],
-      "answer": "go to work"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d021-v08",
-      "options": [
-        "get up",
-        "go to school",
-        "take a shower"
-      ],
-      "answer": "go to school"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d021-v05",
-      "options": [
-        "have breakfast",
-        "go to school",
-        "get up"
-      ],
-      "answer": "have breakfast"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "wake up",
-          "thức dậy"
-        ],
-        [
-          "get dressed",
-          "mặc quần áo"
-        ],
-        [
-          "get up",
-          "ra khỏi giường"
-        ],
-        [
-          "go to school",
-          "đi học"
-        ],
-        [
-          "take a shower",
-          "tắm vòi sen"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "mặc quần áo",
-      "options": [
-        "get dressed",
-        "go to school",
-        "get up"
-      ],
-      "answer": "get dressed"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tắm vòi sen",
-      "options": [
-        "get up",
-        "take a shower",
-        "get dressed"
-      ],
-      "answer": "take a shower"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thức dậy lúc sáu giờ.",
-      "words": [
-        "six.",
-        "I",
-        "at",
-        "wake",
-        "up"
-      ],
-      "answer": "I wake up at six."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đánh răng và tắm.",
-      "words": [
-        "teeth",
-        "take",
-        "my",
-        "brush",
-        "I",
-        "a",
-        "shower.",
-        "and"
-      ],
-      "answer": "I brush my teeth and take a shower."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi ăn sáng lúc bảy giờ.",
-      "words": [
-        "at",
-        "breakfast",
-        "seven.",
-        "have",
-        "I"
-      ],
-      "answer": "I have breakfast at seven."
-    },
-    {
-      "type": "arrange",
-      "vi": "Buổi sáng bạn làm gì?",
-      "words": [
-        "do",
-        "in",
-        "do",
-        "morning?",
-        "the",
-        "you",
-        "What"
-      ],
-      "answer": "What do you do in the morning?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I ____ up at six.",
-      "options": [
-        "wake"
-      ],
-      "answer": "wake"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I brush my teeth and take a ____.",
-      "options": [
-        "shower"
-      ],
-      "answer": "shower"
-    }
-  ],
-  "review_from": [
-    19,
-    20
-  ],
-  "speaking": {
-    "scenario_vi": "Kể thói quen buổi sáng và hỏi lại",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 21/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Kể thói quen buổi sáng và hỏi lại người khác.\nTÌNH HUỐNG: Kể thói quen buổi sáng và hỏi lại. Bạn đóng vai một người bạn cùng phòng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I wake up at six.; I brush my teeth and take a shower.; I have breakfast at seven.; What do you do in the morning?; wake up; get up; brush my teeth; take a shower\nCỤM CŨ CẦN GÀI LẠI: What day is it today?; My birthday is in May.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e021-v02",
+   "en": "March, April",
+   "vi": "tháng Ba, tháng Tư",
+   "emoji": "~month:3-4",
+   "ipa": "mɑːrtʃ ˈeɪprəl"
+  },
+  {
+   "id": "e021-v03",
+   "en": "May, June",
+   "vi": "tháng Năm, tháng Sáu",
+   "emoji": "~month:5-6",
+   "ipa": "meɪ dʒuːn"
+  },
+  {
+   "id": "e021-v04",
+   "en": "July, August",
+   "vi": "tháng Bảy, tháng Tám",
+   "emoji": "~month:7-8",
+   "ipa": "dʒuːˈlaɪ ˈɔːɡəst"
+  },
+  {
+   "id": "e021-v05",
+   "en": "September, October",
+   "vi": "tháng Chín, tháng Mười",
+   "emoji": "~month:9-10",
+   "ipa": "sɛpˈtɛmbər ɑːkˈtoʊbər"
+  },
+  {
+   "id": "e021-v06",
+   "en": "November, December",
+   "vi": "tháng Mười Một, tháng Mười Hai",
+   "emoji": "~month:11-12",
+   "ipa": "noʊˈvɛmbər dɪˈsɛmbər"
+  },
+  {
+   "id": "e021-v07",
+   "en": "month",
+   "vi": "tháng",
+   "emoji": "🗓️",
+   "ipa": "mʌnθ"
+  },
+  {
+   "id": "e021-v08",
+   "en": "date",
+   "vi": "ngày (trong tháng)",
+   "emoji": "📅",
+   "ipa": "deɪt"
+  },
+  {
+   "id": "e021-v09",
+   "en": "birthday",
+   "vi": "sinh nhật",
+   "emoji": "🎂",
+   "ipa": "ˈbɜːrθdeɪ"
+  },
+  {
+   "id": "e021-v10",
+   "en": "first, second, third",
+   "vi": "thứ nhất, thứ hai, thứ ba",
+   "emoji": "🏅",
+   "ipa": "fɜːrst ˈsɛkənd θɜːrd"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e021-p01",
+   "en": "When is your birthday?",
+   "vi": "Sinh nhật bạn khi nào?",
+   "reply_en": "It's on May the third."
+  },
+  {
+   "id": "e021-p02",
+   "en": "My birthday is in September.",
+   "vi": "Sinh nhật tôi vào tháng Chín.",
+   "reply_en": "That's next month!"
+  },
+  {
+   "id": "e021-p03",
+   "en": "Today is December first.",
+   "vi": "Hôm nay là ngày 1 tháng 12.",
+   "reply_en": "Time flies!"
+  },
+  {
+   "id": "e021-p04",
+   "en": "What month is it?",
+   "vi": "Bây giờ là tháng mấy?",
+   "reply_en": "It's January."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Tháng và số thứ tự",
+  "explain_vi": "Dùng in + tháng, on + ngày. Ngày trong tháng đọc bằng số thứ tự: first, second, third, fourth, fifth; từ đó thêm -th: sixth, tenth, twentieth. Tên tháng luôn viết hoa.",
+  "examples": [
+   "in June",
+   "on July second",
+   "on my birthday"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e021-v09",
+   "say": "birthday",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tháng Ba, tháng Tư",
+    "tháng Mười Một, tháng Mười Hai",
+    "sinh nhật"
+   ],
+   "answer": "sinh nhật",
+   "show": "birthday: sinh nhật"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e021-v10",
+   "say": "first, second, third",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tháng Năm, tháng Sáu",
+    "thứ nhất, thứ hai, thứ ba",
+    "tháng Chín, tháng Mười"
+   ],
+   "answer": "thứ nhất, thứ hai, thứ ba",
+   "show": "first, second, third: thứ nhất, thứ hai, thứ ba"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e021-v03",
+   "say": "May, June",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "July, August",
+    "date",
+    "May, June"
+   ],
+   "answer": "May, June",
+   "show": "May, June: tháng Năm, tháng Sáu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e021-v05",
+   "say": "September, October",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "first, second, third",
+    "September, October",
+    "January, February"
+   ],
+   "answer": "September, October",
+   "show": "September, October: tháng Chín, tháng Mười"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "July, August",
+     "tháng Bảy, tháng Tám"
+    ],
+    [
+     "November, December",
+     "tháng Mười Một, tháng Mười Hai"
+    ],
+    [
+     "birthday",
+     "sinh nhật"
+    ],
+    [
+     "first, second, third",
+     "thứ nhất, thứ hai, thứ ba"
+    ],
+    [
+     "date",
+     "ngày (trong tháng)"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tháng Ba, tháng Tư",
+   "options": [
+    "first, second, third",
+    "March, April",
+    "November, December"
+   ],
+   "answer": "March, April"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ngày (trong tháng)",
+   "options": [
+    "date",
+    "September, October",
+    "January, February"
+   ],
+   "answer": "date"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The party is ___ June first.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "on",
+   "show": "The party is on June first."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My birthday is ___ April.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "in",
+   "show": "My birthday is in April."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ is your birthday?",
+   "options": [
+    "When",
+    "Who",
+    "How"
+   ],
+   "answer": "When",
+   "show": "When is your birthday?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "February is the ___ month.",
+   "options": [
+    "second",
+    "two",
+    "twice"
+   ],
+   "answer": "second",
+   "show": "February is the second month."
+  },
+  {
+   "type": "arrange",
+   "vi": "Sinh nhật bạn khi nào?",
+   "words": [
+    "birthday",
+    "your",
+    "is",
+    "When"
+   ],
+   "answer": "When is your birthday",
+   "show": "When is your birthday?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bây giờ là tháng mấy?",
+   "words": [
+    "is",
+    "it",
+    "what",
+    "month"
+   ],
+   "answer": "what month is it",
+   "show": "What month is it?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e021-p02",
+   "say": "My birthday is in September.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "My birthday is in September."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e021-d01",
+     "who": "A",
+     "en": "When is your birthday, Nam?",
+     "vi": "Sinh nhật anh khi nào vậy Nam?"
+    },
+    {
+     "id": "e021-d02",
+     "who": "B",
+     "en": "It's on March third.",
+     "vi": "Ngày 3 tháng 3."
+    },
+    {
+     "id": "e021-d03",
+     "who": "A",
+     "en": "And your wife's birthday?",
+     "vi": "Còn sinh nhật vợ anh?"
+    },
+    {
+     "id": "e021-d04",
+     "who": "B",
+     "en": "Her birthday is on December first.",
+     "vi": "Sinh nhật cô ấy là ngày 1 tháng 12."
+    },
+    {
+     "id": "e021-d05",
+     "who": "A",
+     "en": "Oh! My birthday is in December, too.",
+     "vi": "Ồ! Sinh nhật tôi cũng tháng 12."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Sinh nhật Nam ngày nào?",
+     "options": [
+      "3 tháng 3",
+      "3 tháng 5",
+      "1 tháng 12"
+     ],
+     "answer": "3 tháng 3"
+    },
+    {
+     "q": "Sinh nhật vợ Nam tháng mấy?",
+     "options": [
+      "tháng 3",
+      "tháng 12",
+      "tháng 9"
+     ],
+     "answer": "tháng 12"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r021",
+   "text": "There are many birthdays in our family. My father's birthday is in January. My mother's birthday is in May. My sister's birthday is on September second. And my birthday? It is on December third!",
+   "vi": "Nhà tôi có nhiều sinh nhật. Sinh nhật bố vào tháng 1. Của mẹ tháng 5. Của chị là ngày 2 tháng 9. Còn của tôi? Ngày 3 tháng 12!",
+   "questions": [
+    {
+     "q": "Sinh nhật mẹ vào tháng nào?",
+     "options": [
+      "tháng 9",
+      "tháng 5",
+      "tháng 1"
+     ],
+     "answer": "tháng 5"
+    },
+    {
+     "q": "Sinh nhật chị ngày nào?",
+     "options": [
+      "2 tháng 9",
+      "3 tháng 12",
+      "9 tháng 2"
+     ],
+     "answer": "2 tháng 9"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Sinh nhật bạn khi nào?",
+    "answers": [
+     "When is your birthday?"
+    ]
+   },
+   {
+    "vi": "Sinh nhật tôi vào tháng Năm.",
+    "answers": [
+     "My birthday is in May."
+    ]
+   },
+   {
+    "audio_id": "e021-d02",
+    "answers": [
+     "It's on March third."
+    ]
+   },
+   {
+    "audio_id": "e021-d01",
+    "answers": [
+     "When is your birthday, Nam?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "My birthday is in September.",
+    "Today is December first."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi sinh nhật mọi người trong gia đình",
+  "role": "một người bạn đang ghi lịch sinh nhật"
+ },
+ "pron": {
+  "title": "Âm /θ/ và /ð/",
+  "explain": "Đặt đầu lưỡi giữa hai hàm răng rồi đẩy hơi. three, thank đọc không rung cổ; this, mother có rung. Đừng đọc thành t, đ, s hay d.",
+  "words": [
+   {
+    "id": "w04-01",
+    "en": "three",
+    "ipa": "θriː"
+   },
+   {
+    "id": "w04-02",
+    "en": "thank",
+    "ipa": "θæŋk"
+   },
+   {
+    "id": "w04-03",
+    "en": "Thursday",
+    "ipa": "ˈθɜːrzdeɪ"
+   },
+   {
+    "id": "w04-04",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w04-05",
+    "en": "that",
+    "ipa": "ðæt"
+   },
+   {
+    "id": "w04-06",
+    "en": "mother",
+    "ipa": "ˈmʌðər"
+   }
+  ]
+ }
 }

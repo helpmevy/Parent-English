@@ -1,304 +1,579 @@
 {
-  "day": 156,
-  "month": 6,
-  "type": "review",
-  "level": "B1",
-  "title": "Ôn tập ngày 151-155",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d151-v01",
-      "en": "to start with",
-      "vi": "đầu tiên",
-      "emoji": "🗣️"
-    },
-    {
-      "id": "d151-v02",
-      "en": "after that",
-      "vi": "sau đó",
-      "emoji": "🗣️"
-    },
-    {
-      "id": "d152-v01",
-      "en": "it all started when",
-      "vi": "mọi chuyện bắt đầu khi",
-      "emoji": "📖"
-    },
-    {
-      "id": "d152-v02",
-      "en": "suddenly",
-      "vi": "đột nhiên",
-      "emoji": "📖"
-    },
-    {
-      "id": "d153-v01",
-      "en": "surrounded by",
-      "vi": "được bao quanh bởi",
-      "emoji": "🏞️"
-    },
-    {
-      "id": "d153-v02",
-      "en": "view",
-      "vi": "cảnh quan",
-      "emoji": "🏞️"
-    },
-    {
-      "id": "d154-v01",
-      "en": "describe",
-      "vi": "mô tả",
-      "emoji": "🧑‍🤝‍🧑"
-    },
-    {
-      "id": "d154-v02",
-      "en": "personality",
-      "vi": "tính cách",
-      "emoji": "🧑‍🤝‍🧑"
-    },
-    {
-      "id": "d155-v01",
-      "en": "first of all",
-      "vi": "trước hết",
-      "emoji": "🛠️"
-    },
-    {
-      "id": "d155-v02",
-      "en": "make sure",
-      "vi": "đảm bảo",
-      "emoji": "🛠️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d151-p01",
-      "en": "To start with, I get up at six and have breakfast.",
-      "vi": "Đầu tiên tôi dậy lúc sáu giờ và ăn sáng.",
-      "reply_en": "Go on."
-    },
-    {
-      "id": "d152-p01",
-      "en": "It all started when I missed my flight.",
-      "vi": "Mọi chuyện bắt đầu khi tôi lỡ chuyến bay.",
-      "reply_en": "What happened next?"
-    },
-    {
-      "id": "d153-p01",
-      "en": "My hometown is surrounded by mountains.",
-      "vi": "Quê tôi được bao quanh bởi núi.",
-      "reply_en": "It sounds beautiful."
-    },
-    {
-      "id": "d154-p01",
-      "en": "My grandmother is the person I admire most.",
-      "vi": "Bà tôi là người tôi ngưỡng mộ nhất.",
-      "reply_en": "Why?"
-    },
-    {
-      "id": "d155-p01",
-      "en": "First of all, make sure you have everything ready.",
-      "vi": "Trước hết, hãy đảm bảo mọi thứ đã sẵn sàng.",
-      "reply_en": "OK."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 156,
+ "month": 6,
+ "type": "review",
+ "level": "A2+",
+ "title": "Ôn tuần 1: Chuyện bất ngờ và sự cố",
+ "hero": "🦴",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: cơ thể và cơn đau.",
+ "vocab": [
+  {
+   "id": "e156-v01",
+   "en": "neck",
+   "vi": "cái cổ",
+   "emoji": "~body:neck",
+   "ipa": "nɛk"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d152-v02",
-      "options": [
-        "to start with",
-        "suddenly",
-        "make sure"
-      ],
-      "answer": "suddenly"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d154-v01",
-      "options": [
-        "to start with",
-        "describe",
-        "personality"
-      ],
-      "answer": "describe"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d155-v02",
-      "options": [
-        "make sure",
-        "to start with",
-        "first of all"
-      ],
-      "answer": "make sure"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d153-v02",
-      "options": [
-        "make sure",
-        "view",
-        "after that"
-      ],
-      "answer": "view"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "surrounded by",
-          "được bao quanh bởi"
-        ],
-        [
-          "it all started when",
-          "mọi chuyện bắt đầu khi"
-        ],
-        [
-          "personality",
-          "tính cách"
-        ],
-        [
-          "suddenly",
-          "đột nhiên"
-        ],
-        [
-          "after that",
-          "sau đó"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tính cách",
-      "options": [
-        "personality",
-        "first of all",
-        "make sure"
-      ],
-      "answer": "personality"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "được bao quanh bởi",
-      "options": [
-        "after that",
-        "suddenly",
-        "surrounded by"
-      ],
-      "answer": "surrounded by"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đầu tiên tôi dậy lúc sáu giờ và ăn sáng.",
-      "words": [
-        "up",
-        "six",
-        "start",
-        "have",
-        "To",
-        "and",
-        "with,",
-        "get",
-        "I",
-        "breakfast.",
-        "at"
-      ],
-      "answer": "To start with, I get up at six and have breakfast."
-    },
-    {
-      "type": "arrange",
-      "vi": "Mọi chuyện bắt đầu khi tôi lỡ chuyến bay.",
-      "words": [
-        "all",
-        "missed",
-        "flight.",
-        "my",
-        "started",
-        "when",
-        "It",
-        "I"
-      ],
-      "answer": "It all started when I missed my flight."
-    },
-    {
-      "type": "arrange",
-      "vi": "Quê tôi được bao quanh bởi núi.",
-      "words": [
-        "surrounded",
-        "My",
-        "mountains.",
-        "by",
-        "is",
-        "hometown"
-      ],
-      "answer": "My hometown is surrounded by mountains."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bà tôi là người tôi ngưỡng mộ nhất.",
-      "words": [
-        "most.",
-        "the",
-        "person",
-        "admire",
-        "grandmother",
-        "My",
-        "I",
-        "is"
-      ],
-      "answer": "My grandmother is the person I admire most."
-    },
-    {
-      "type": "arrange",
-      "vi": "Trước hết, hãy đảm bảo mọi thứ đã sẵn sàng.",
-      "words": [
-        "of",
-        "ready.",
-        "everything",
-        "all,",
-        "sure",
-        "you",
-        "First",
-        "have",
-        "make"
-      ],
-      "answer": "First of all, make sure you have everything ready."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "To start with, I get up at ____ and have breakfast.",
-      "options": [
-        "six",
-        "suddenly",
-        "describe"
-      ],
-      "answer": "six"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "It all started ____ I missed my flight.",
-      "options": [
-        "when",
-        "view",
-        "describe"
-      ],
-      "answer": "when"
-    }
-  ],
-  "review_from": [
-    151,
-    152,
-    153,
-    154,
-    155
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Kể một ngày làm việc 3 phút; Kể chuyện có mốc thời gian; Mô tả một nơi; Mô tả người đáng nhớ; Giải thích cách làm một việc",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 156/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Kể một ngày làm việc 3 phút; Kể chuyện có mốc thời gian; Mô tả một nơi; Mô tả người đáng nhớ; Giải thích cách làm một việc. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): To start with, I get up at six and have breakfast.; It all started when I missed my flight.; My hometown is surrounded by mountains.; My grandmother is the person I admire most.; First of all, make sure you have everything ready.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Kể một ngày làm việc 3 phút, Kể chuyện có mốc thời gian, Mô tả một nơi, Mô tả người đáng nhớ, Giải thích cách làm một việc\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e156-v02",
+   "en": "shoulder",
+   "vi": "bả vai",
+   "emoji": "~body:shoulder",
+   "ipa": "ˈʃoʊldər"
+  },
+  {
+   "id": "e156-v03",
+   "en": "chest",
+   "vi": "lồng ngực",
+   "emoji": "~body:chest",
+   "ipa": "tʃɛst"
+  },
+  {
+   "id": "e156-v04",
+   "en": "elbow",
+   "vi": "khuỷu tay",
+   "emoji": "~body:elbow",
+   "ipa": "ˈɛlboʊ"
+  },
+  {
+   "id": "e156-v05",
+   "en": "skin",
+   "vi": "làn da",
+   "emoji": "~body:skin",
+   "ipa": "skɪn"
+  },
+  {
+   "id": "e156-v06",
+   "en": "bone",
+   "vi": "xương",
+   "emoji": "🦴",
+   "ipa": "boʊn"
+  },
+  {
+   "id": "e156-v07",
+   "en": "heart",
+   "vi": "trái tim",
+   "emoji": "🫀",
+   "ipa": "hɑːrt"
+  },
+  {
+   "id": "e156-v08",
+   "en": "brain",
+   "vi": "bộ não",
+   "emoji": "🧠",
+   "ipa": "breɪn"
+  },
+  {
+   "id": "e156-v09",
+   "en": "stomachache",
+   "vi": "đau bụng",
+   "emoji": "~body:stomachache",
+   "ipa": "ˈstʌməˌkeɪk"
+  },
+  {
+   "id": "e156-v10",
+   "en": "backache",
+   "vi": "đau lưng",
+   "emoji": "~body:backache",
+   "ipa": "ˈbækeɪk"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e154-p01",
+   "en": "Are you all right? Is anyone hurt?",
+   "vi": "Bạn có sao không? Có ai bị thương không?",
+   "reply_en": "I'm fine, just shocked."
+  },
+  {
+   "id": "e155-p03",
+   "en": "To my surprise, a stranger offered me a ride.",
+   "vi": "Bất ngờ thay, một người lạ cho tôi đi nhờ.",
+   "reply_en": "How kind!"
+  },
+  {
+   "id": "e153-p02",
+   "en": "It's a large red suitcase with four wheels.",
+   "vi": "Vali đỏ cỡ lớn, bốn bánh.",
+   "reply_en": "Is there a name tag?"
+  },
+  {
+   "id": "e154-p03",
+   "en": "I think it was my fault.",
+   "vi": "Tôi nghĩ đó là lỗi của tôi.",
+   "reply_en": "Thank you for saying that."
+  },
+  {
+   "id": "e153-p03",
+   "en": "Where will you deliver it?",
+   "vi": "Các anh sẽ giao đến đâu?",
+   "reply_en": "To your hotel, within two days."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Trả lời câu hỏi phủ định • Tả đồ bị mất • Thứ tự tính từ • Kể lại sự cố • Dàn ý kể chuyện",
+  "examples": [
+   "Didn't you know? No, I didn't.",
+   "It has my name on it.",
+   "a large black suitcase",
+   "I was slowing down when he hit me.",
+   "The lesson is simple."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e156-v03",
+   "say": "chest",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~body:neck",
+    "~body:chest",
+    "~body:stomachache",
+    "~body:elbow"
+   ],
+   "answer": "~body:chest",
+   "show": "chest: lồng ngực"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e156-v02",
+   "say": "shoulder",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🦴",
+    "🧠",
+    "~body:shoulder",
+    "~body:chest"
+   ],
+   "answer": "~body:shoulder",
+   "show": "shoulder: bả vai"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e156-v08",
+   "say": "brain",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "~body:elbow",
+    "🫀",
+    "🧠",
+    "~body:stomachache"
+   ],
+   "answer": "🧠",
+   "show": "brain: bộ não"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đau lưng",
+   "options": [
+    "bone",
+    "backache",
+    "heart"
+   ],
+   "answer": "backache"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "neck",
+     "cái cổ"
+    ],
+    [
+     "chest",
+     "lồng ngực"
+    ],
+    [
+     "skin",
+     "làn da"
+    ],
+    [
+     "backache",
+     "đau lưng"
+    ],
+    [
+     "elbow",
+     "khuỷu tay"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e154-v05",
+   "say": "injured",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bị thương",
+    "giao tận nơi",
+    "cười phá lên"
+   ],
+   "answer": "bị thương",
+   "show": "injured: bị thương"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e153-v10",
+   "say": "inconvenience",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sự phiền toái",
+    "đèn xi nhan",
+    "giao tận nơi"
+   ],
+   "answer": "sự phiền toái",
+   "show": "inconvenience: sự phiền toái"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e155-v08",
+   "say": "lesson",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "lesson",
+    "ever since",
+    "police station"
+   ],
+   "answer": "lesson",
+   "show": "lesson: bài học"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "ever since",
+     "kể từ đó đến nay"
+    ],
+    [
+     "witness",
+     "người chứng kiến"
+    ],
+    [
+     "solve",
+     "giải quyết"
+    ],
+    [
+     "wheels",
+     "mấy bánh xe"
+    ],
+    [
+     "handle",
+     "tay cầm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "người chứng kiến",
+   "options": [
+    "witness",
+    "lesson",
+    "ever since"
+   ],
+   "answer": "witness"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đồn công an",
+   "options": [
+    "ever since",
+    "witness",
+    "police station"
+   ],
+   "answer": "police station"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It wasn't my ___. The light was green.",
+   "options": [
+    "fault",
+    "false",
+    "wrong"
+   ],
+   "answer": "fault",
+   "show": "It wasn't my fault. The light was green."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We'll deliver it ___ two days.",
+   "options": [
+    "since",
+    "until",
+    "within"
+   ],
+   "answer": "within",
+   "show": "We'll deliver it within two days."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "To ___ things worse, it started to rain.",
+   "options": [
+    "get",
+    "make",
+    "do"
+   ],
+   "answer": "make",
+   "show": "To make things worse, it started to rain."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "\"Don't you like coffee?\" \"___. I drink it every day.\"",
+   "options": [
+    "Yes, I do",
+    "No, I do",
+    "No, I don't"
+   ],
+   "answer": "Yes, I do",
+   "show": "\"Don't you like coffee?\" \"Yes, I do. I drink it every day.\""
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We're sorry ___ the inconvenience.",
+   "options": [
+    "of",
+    "to",
+    "for"
+   ],
+   "answer": "for",
+   "show": "We're sorry for the inconvenience."
+  },
+  {
+   "type": "arrange",
+   "vi": "Vali đỏ cỡ lớn, bốn bánh.",
+   "words": [
+    "with",
+    "large",
+    "wheels",
+    "a",
+    "red",
+    "suitcase",
+    "it's",
+    "four"
+   ],
+   "answer": "it's a large red suitcase with four wheels",
+   "show": "It's a large red suitcase with four wheels."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn có sao không? Có ai bị thương không?",
+   "words": [
+    "all",
+    "right?",
+    "Are",
+    "hurt",
+    "anyone",
+    "you",
+    "Is"
+   ],
+   "answer": "Are you all right? Is anyone hurt",
+   "show": "Are you all right? Is anyone hurt?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Các anh sẽ giao đến đâu?",
+   "words": [
+    "it",
+    "deliver",
+    "will",
+    "you",
+    "Where"
+   ],
+   "answer": "Where will you deliver it",
+   "show": "Where will you deliver it?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e154-p03",
+   "say": "I think it was my fault.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I think it was my fault."
+  }
+ ],
+ "review_from": [
+  151,
+  152,
+  153,
+  154,
+  155
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e155-d01",
+     "who": "A",
+     "en": "Why are you so wet?",
+     "vi": "Sao bạn ướt sũng thế?"
+    },
+    {
+     "id": "e155-d02",
+     "who": "B",
+     "en": "Long story. To begin with, I missed the last bus.",
+     "vi": "Chuyện dài. Mở màn là lỡ chuyến xe cuối."
+    },
+    {
+     "id": "e155-d03",
+     "who": "A",
+     "en": "Couldn't you call someone?",
+     "vi": "Không gọi được ai à?"
+    },
+    {
+     "id": "e155-d04",
+     "who": "B",
+     "en": "My phone was dead. And to make things worse, it poured.",
+     "vi": "Điện thoại hết pin. Tệ hơn nữa là mưa như trút."
+    },
+    {
+     "id": "e155-d05",
+     "who": "A",
+     "en": "So how did you get here?",
+     "vi": "Thế làm sao về được?"
+    },
+    {
+     "id": "e155-d06",
+     "who": "B",
+     "en": "A kind grandmother took me on her motorbike.",
+     "vi": "Một bác gái tốt bụng chở mình bằng xe máy."
+    },
+    {
+     "id": "e155-d07",
+     "who": "A",
+     "en": "The lesson: carry an umbrella!",
+     "vi": "Bài học: mang ô đi!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "What did the speaker miss?",
+     "options": [
+      "The last bus",
+      "A phone call",
+      "Dinner"
+     ],
+     "answer": "The last bus"
+    },
+    {
+     "q": "Who helped the speaker?",
+     "options": [
+      "A taxi driver",
+      "A kind grandmother",
+      "A police officer"
+     ],
+     "answer": "A kind grandmother"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r156",
+   "text": "Grandma Tu is seventy-three, and she has just taken her first flight. Her son lives in Da Nang, and she wanted to see her new grandson. At the airport, everything was strange to her. She had a big bottle of fish sauce in her bag, and a security officer took it away. \"You're kidding!\" she said. \"That's the best fish sauce in my village!\" To make things worse, she waited at the wrong gate. A young man noticed her ticket and walked with her to gate nine. She got on the plane just in time. When she landed, she told her son, \"Flying is easy. But the airport owes me a bottle of fish sauce.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the officer take away?",
+     "options": [
+      "Her ticket",
+      "Her phone",
+      "A bottle of fish sauce"
+     ],
+     "answer": "A bottle of fish sauce"
+    },
+    {
+     "q": "Who helped her find the gate?",
+     "options": [
+      "Her son",
+      "A young man",
+      "A pilot"
+     ],
+     "answer": "A young man"
+    },
+    {
+     "q": "What does she say about flying?",
+     "options": [
+      "It is expensive",
+      "It is easy",
+      "It is terrible"
+     ],
+     "answer": "It is easy"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Có ai bị thương không?",
+    "answers": [
+     "Is anyone hurt?",
+     "Is anybody hurt?",
+     "Is anyone injured?",
+     "Is anybody injured?"
+    ]
+   },
+   {
+    "vi": "Hóa ra chúng tôi là họ hàng.",
+    "answers": [
+     "It turned out we are relatives.",
+     "It turned out that we were relatives.",
+     "It turned out we were relatives."
+    ]
+   },
+   {
+    "vi": "Có người lấy trộm ví của tôi.",
+    "answers": [
+     "Someone stole my wallet.",
+     "Somebody stole my wallet.",
+     "My wallet was stolen."
+    ]
+   },
+   {
+    "vi": "Tệ hơn nữa là trời bắt đầu mưa.",
+    "answers": [
+     "To make things worse, it started to rain.",
+     "To make things worse, it started raining."
+    ]
+   },
+   {
+    "audio_id": "e155-d07",
+    "answers": [
+     "The lesson: carry an umbrella!"
+    ]
+   },
+   {
+    "audio_id": "e155-d03",
+    "answers": [
+     "Couldn't you call someone?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Chuyện bất ngờ, Trình báo mất đồ, Thất lạc hành lý, Va chạm nhỏ và bảo hiểm, Kể trọn một câu chuyện",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Cơ thể và cơn đau",
+ "pron": {
+  "title": "going to nói nhanh: gonna",
+  "explain": "Khi nói nhanh, going to + động từ thường thành gonna. Cần nghe ra; khi viết vẫn viết going to.",
+  "words": [
+   {
+    "id": "w26-01",
+    "en": "I'm going to",
+    "ipa": "aɪm ɡoʊɪŋ tuː"
+   },
+   {
+    "id": "w26-02",
+    "en": "it's going to",
+    "ipa": "ɪts ɡoʊɪŋ tuː"
+   },
+   {
+    "id": "w26-03",
+    "en": "are you going to",
+    "ipa": "ɑːr juː ɡoʊɪŋ tuː"
+   },
+   {
+    "id": "w26-04",
+    "en": "we're going to",
+    "ipa": "wɪr ɡoʊɪŋ tuː"
+   }
+  ]
+ }
 }

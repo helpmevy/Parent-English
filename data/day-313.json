@@ -1,0 +1,483 @@
+{
+ "day": 313,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Điểm mạnh, điểm yếu",
+ "hero": "💪",
+ "goal": "Nói về mình trung thực mà vẫn ghi điểm.",
+ "vocab": [
+  {
+   "id": "e313-v01",
+   "en": "organized",
+   "vi": "có ngăn nắp, nề nếp",
+   "emoji": "🗂️",
+   "ipa": "ˈɔːrɡəˌnaɪzd"
+  },
+  {
+   "id": "e313-v02",
+   "en": "quick learner",
+   "vi": "người tiếp thu nhanh",
+   "emoji": "⚡",
+   "ipa": "kwɪk ˈlɜːrnər"
+  },
+  {
+   "id": "e313-v03",
+   "en": "perfectionist",
+   "vi": "người cầu toàn",
+   "emoji": "💎",
+   "ipa": "pərˈfɛkʃəˌnɪst"
+  },
+  {
+   "id": "e313-v04",
+   "en": "impatient",
+   "vi": "nóng vội",
+   "emoji": "⏳",
+   "ipa": "ɪmˈpeɪʃənt"
+  },
+  {
+   "id": "e313-v05",
+   "en": "detail-oriented",
+   "vi": "kỹ từng chi tiết",
+   "emoji": "🔬",
+   "ipa": "diːˈteɪl ˈɔːriəntɪd"
+  },
+  {
+   "id": "e313-v06",
+   "en": "self-motivated",
+   "vi": "tự giác làm",
+   "emoji": "🔥",
+   "ipa": "sɛlf ˈmoʊtɪˌveɪtɪd"
+  },
+  {
+   "id": "e313-v07",
+   "en": "delegate",
+   "vi": "giao bớt việc",
+   "emoji": "🤲",
+   "ipa": "ˈdɛlɪˌɡeɪt"
+  },
+  {
+   "id": "e313-v08",
+   "en": "work on",
+   "vi": "đang rèn giũa",
+   "emoji": "🛠️",
+   "ipa": "wɜːrk ɔːn"
+  },
+  {
+   "id": "e313-v09",
+   "en": "multitask",
+   "vi": "làm nhiều việc một lúc",
+   "emoji": "🐙",
+   "ipa": "ˈmʌltiˌtæsk"
+  },
+  {
+   "id": "e313-v10",
+   "en": "adaptable",
+   "vi": "dễ xoay theo hoàn cảnh",
+   "emoji": "🦎",
+   "ipa": "əˈdæptəbəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e313-p01",
+   "en": "I'd say I'm organized and calm under pressure.",
+   "vi": "Tôi nghĩ mình nề nếp và bình tĩnh khi bị ép.",
+   "reply_en": "Can you give an example?"
+  },
+  {
+   "id": "e313-p02",
+   "en": "I sometimes find it hard to delegate.",
+   "vi": "Đôi khi tôi khó giao việc cho người khác.",
+   "reply_en": "What are you doing about it?"
+  },
+  {
+   "id": "e313-p03",
+   "en": "It's something I've been working on.",
+   "vi": "Đó là điều tôi đang rèn.",
+   "reply_en": "Good."
+  },
+  {
+   "id": "e313-p04",
+   "en": "My colleagues would call me reliable.",
+   "vi": "Đồng nghiệp sẽ bảo tôi là người đáng tin.",
+   "reply_en": "Why is that?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Nói điểm yếu cho khéo",
+  "explain_vi": "Nêu điểm yếu thật nhưng sửa được, kèm việc đang làm: I used to..., so now I... Mỗi điểm mạnh kèm một ví dụ cụ thể.",
+  "examples": [
+   "I tend to rush, so I check twice.",
+   "For instance, last year I led the team."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e313-v10",
+   "say": "adaptable",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "làm nhiều việc một lúc",
+    "dễ xoay theo hoàn cảnh",
+    "người cầu toàn"
+   ],
+   "answer": "dễ xoay theo hoàn cảnh",
+   "show": "adaptable: dễ xoay theo hoàn cảnh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e313-v07",
+   "say": "delegate",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giao bớt việc",
+    "kỹ từng chi tiết",
+    "người tiếp thu nhanh"
+   ],
+   "answer": "giao bớt việc",
+   "show": "delegate: giao bớt việc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e313-v04",
+   "say": "impatient",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "impatient",
+    "multitask",
+    "delegate"
+   ],
+   "answer": "impatient",
+   "show": "impatient: nóng vội"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e313-v06",
+   "say": "self-motivated",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "delegate",
+    "perfectionist",
+    "self-motivated"
+   ],
+   "answer": "self-motivated",
+   "show": "self-motivated: tự giác làm"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "impatient",
+     "nóng vội"
+    ],
+    [
+     "self-motivated",
+     "tự giác làm"
+    ],
+    [
+     "detail-oriented",
+     "kỹ từng chi tiết"
+    ],
+    [
+     "adaptable",
+     "dễ xoay theo hoàn cảnh"
+    ],
+    [
+     "perfectionist",
+     "người cầu toàn"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "kỹ từng chi tiết",
+   "options": [
+    "detail-oriented",
+    "quick learner",
+    "multitask"
+   ],
+   "answer": "detail-oriented"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "người cầu toàn",
+   "options": [
+    "multitask",
+    "perfectionist",
+    "impatient"
+   ],
+   "answer": "perfectionist"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm good ___ solving problems.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "at",
+   "show": "I'm good at solving problems."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've been working ___ my English.",
+   "options": [
+    "of",
+    "to",
+    "on"
+   ],
+   "answer": "on",
+   "show": "I've been working on my English."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I find it difficult ___ say no.",
+   "options": [
+    "to",
+    "of",
+    "for"
+   ],
+   "answer": "to",
+   "show": "I find it difficult to say no."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My weakness is that I can be ___.",
+   "options": [
+    "impatient",
+    "impatience",
+    "impatiently"
+   ],
+   "answer": "impatient",
+   "show": "My weakness is that I can be impatient."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đôi khi tôi khó giao việc cho người khác.",
+   "words": [
+    "it",
+    "sometimes",
+    "I",
+    "find",
+    "to",
+    "delegate",
+    "hard"
+   ],
+   "answer": "I sometimes find it hard to delegate",
+   "show": "I sometimes find it hard to delegate.",
+   "also": [
+    "sometimes i find it hard to delegate"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Đó là điều tôi đang rèn.",
+   "words": [
+    "I've",
+    "it's",
+    "something",
+    "on",
+    "working",
+    "been"
+   ],
+   "answer": "it's something I've been working on",
+   "show": "It's something I've been working on."
+  },
+  {
+   "type": "type",
+   "audio_id": "e313-p02",
+   "say": "I sometimes find it hard to delegate.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I sometimes find it hard to delegate."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e313-d01",
+     "who": "A",
+     "en": "So, what would you say is your greatest strength?",
+     "vi": ""
+    },
+    {
+     "id": "e313-d02",
+     "who": "B",
+     "en": "I stay calm when things go wrong.",
+     "vi": ""
+    },
+    {
+     "id": "e313-d03",
+     "who": "A",
+     "en": "Give me an example.",
+     "vi": ""
+    },
+    {
+     "id": "e313-d04",
+     "who": "B",
+     "en": "Last year our generator died during a big order. We finished by hand.",
+     "vi": ""
+    },
+    {
+     "id": "e313-d05",
+     "who": "A",
+     "en": "And your weakness?",
+     "vi": ""
+    },
+    {
+     "id": "e313-d06",
+     "who": "B",
+     "en": "I used to do everything myself.",
+     "vi": ""
+    },
+    {
+     "id": "e313-d07",
+     "who": "A",
+     "en": "Used to?",
+     "vi": ""
+    },
+    {
+     "id": "e313-d08",
+     "who": "B",
+     "en": "I'm learning. Last week I let someone else cut the cloth, and I only watched for an hour.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What strength does the applicant give?",
+     "options": [
+      "Staying calm under pressure",
+      "Speaking many languages",
+      "Working very fast"
+     ],
+     "answer": "Staying calm under pressure"
+    },
+    {
+     "q": "What weakness is the applicant working on?",
+     "options": [
+      "Not trusting others with tasks",
+      "Talking too much",
+      "Arriving late"
+     ],
+     "answer": "Not trusting others with tasks"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r313",
+   "text": "An interviewer I know, who has hired drivers, cooks and accountants, says that she can guess the answer to \"What is your weakness?\" before it is spoken. Eight people out of ten say that they work too hard. The ninth says that he is a perfectionist. She writes nothing down. It is the tenth that she waits for. Last spring a young woman applying to keep the books of a fish company paused, turned slightly pink and said, \"I am afraid of the telephone. When it rings I hope that it is for someone else. I've started making one call every morning before I open my computer, and it's less bad than it was.\" My friend hired her. It was not because fear of the telephone is useful to a fish company. It was because someone who will tell you that will probably also tell you when the numbers do not add up.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What do most applicants say is their weakness?",
+     "options": [
+      "That they are always late",
+      "That they work too hard",
+      "That they dislike people"
+     ],
+     "answer": "That they work too hard"
+    },
+    {
+     "q": "Why was the young woman hired?",
+     "options": [
+      "She loved the telephone",
+      "She was honest",
+      "She knew a lot about fish"
+     ],
+     "answer": "She was honest"
+    },
+    {
+     "q": "What does the young woman do every morning?",
+     "options": [
+      "Counts the fish",
+      "Makes one phone call",
+      "Arrives before everyone"
+     ],
+     "answer": "Makes one phone call"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi học việc rất nhanh.",
+    "answers": [
+     "I am a quick learner.",
+     "I learn very quickly.",
+     "I learn new things quickly."
+    ]
+   },
+   {
+    "vi": "Tôi đang cố cải thiện kỹ năng nói.",
+    "answers": [
+     "I am working on my speaking skills.",
+     "I am trying to improve my speaking.",
+     "I am trying to improve my speaking skills.",
+     "I am working on my speaking."
+    ]
+   },
+   {
+    "audio_id": "e313-d03",
+    "answers": [
+     "Give me an example."
+    ]
+   },
+   {
+    "audio_id": "e313-d06",
+    "answers": [
+     "I used to do everything myself."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Trả lời câu hỏi phỏng vấn \"What are your strengths and weaknesses?\".",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trả lời phỏng vấn xin việc",
+  "role": "người phỏng vấn hỏi thẳng"
+ },
+ "pron": {
+  "title": "Nối âm với you",
+  "explain": "Khi nói nhanh, did you thành /ˈdɪdʒə/, would you thành /ˈwʊdʒə/. Nghe quen để không bị hụt; lúc nói thì nối nhẹ là đủ.",
+  "words": [
+   {
+    "id": "w53-01",
+    "en": "did you",
+    "ipa": "dɪd juː"
+   },
+   {
+    "id": "w53-02",
+    "en": "would you",
+    "ipa": "wʊd juː"
+   },
+   {
+    "id": "w53-03",
+    "en": "could you",
+    "ipa": "kʊd juː"
+   },
+   {
+    "id": "w53-04",
+    "en": "don't you",
+    "ipa": "doʊnt juː"
+   },
+   {
+    "id": "w53-05",
+    "en": "can't you",
+    "ipa": "kænt juː"
+   },
+   {
+    "id": "w53-06",
+    "en": "what did you do",
+    "ipa": "wʌt dɪd juː duː"
+   }
+  ]
+ }
+}

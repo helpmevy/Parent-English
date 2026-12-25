@@ -1,0 +1,481 @@
+{
+ "day": 260,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Mặc dù: although",
+ "hero": "🌧️",
+ "goal": "Nói hai ý trái ngược trong cùng một câu.",
+ "vocab": [
+  {
+   "id": "e260-v01",
+   "en": "even so",
+   "vi": "dù là vậy đi nữa",
+   "emoji": "🌦️",
+   "ipa": "ˈiːvən soʊ"
+  },
+  {
+   "id": "e260-v02",
+   "en": "even though",
+   "vi": "dù cho",
+   "emoji": "☂️",
+   "ipa": "ˈiːvən ðoʊ"
+  },
+  {
+   "id": "e260-v03",
+   "en": "whereas",
+   "vi": "còn ngược lại thì",
+   "emoji": "⚖️",
+   "ipa": "ˈwɛræz"
+  },
+  {
+   "id": "e260-v04",
+   "en": "unexpected",
+   "vi": "ngoài dự đoán",
+   "emoji": "⚡",
+   "ipa": "ˌʌnɛkˈspɛktɪd"
+  },
+  {
+   "id": "e260-v05",
+   "en": "surprisingly",
+   "vi": "đáng ngạc nhiên là",
+   "emoji": "😲",
+   "ipa": "sərˈpraɪzɪŋli"
+  },
+  {
+   "id": "e260-v06",
+   "en": "reluctant",
+   "vi": "miễn cưỡng",
+   "emoji": "😒",
+   "ipa": "rɪˈlʌktənt"
+  },
+  {
+   "id": "e260-v07",
+   "en": "doubt",
+   "vi": "nghi ngờ",
+   "emoji": "🤨",
+   "ipa": "daʊt"
+  },
+  {
+   "id": "e260-v08",
+   "en": "regret",
+   "vi": "hối tiếc",
+   "emoji": "😔",
+   "ipa": "rɪˈɡrɛt"
+  },
+  {
+   "id": "e260-v09",
+   "en": "worthwhile",
+   "vi": "đáng công sức",
+   "emoji": "💎",
+   "ipa": "wɜːrθˈwaɪl"
+  },
+  {
+   "id": "e260-v10",
+   "en": "risky",
+   "vi": "mạo hiểm",
+   "emoji": "🎲",
+   "ipa": "ˈrɪski"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e260-p01",
+   "en": "Although it was hard, I don't regret it.",
+   "vi": "Dù khó khăn nhưng tôi không hối tiếc.",
+   "reply_en": "I'm glad to hear it."
+  },
+  {
+   "id": "e260-p02",
+   "en": "Even though she was tired, she kept going.",
+   "vi": "Dù đã mệt, cô ấy vẫn làm tiếp.",
+   "reply_en": "She's tough."
+  },
+  {
+   "id": "e260-p03",
+   "en": "He likes the city, whereas I prefer the village.",
+   "vi": "Anh ấy thích phố, còn tôi lại thích làng.",
+   "reply_en": "Each to their own."
+  },
+  {
+   "id": "e260-p04",
+   "en": "It's risky, but I think it's worthwhile.",
+   "vi": "Mạo hiểm thật, nhưng tôi thấy đáng.",
+   "reply_en": "If you say so."
+  }
+ ],
+ "grammar_tip": {
+  "title": "although + mệnh đề",
+  "explain_vi": "although, even though + chủ ngữ + động từ. Đã dùng although thì không thêm but trong cùng câu. whereas đối chiếu hai bên.",
+  "examples": [
+   "Although he's rich, he lives simply.",
+   "Even though it rained, we danced."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e260-v02",
+   "say": "even though",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "dù cho",
+    "đáng ngạc nhiên là",
+    "dù là vậy đi nữa"
+   ],
+   "answer": "dù cho",
+   "show": "even though: dù cho"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e260-v03",
+   "say": "whereas",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đáng công sức",
+    "đáng ngạc nhiên là",
+    "còn ngược lại thì"
+   ],
+   "answer": "còn ngược lại thì",
+   "show": "whereas: còn ngược lại thì"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e260-v06",
+   "say": "reluctant",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "reluctant",
+    "whereas",
+    "doubt"
+   ],
+   "answer": "reluctant",
+   "show": "reluctant: miễn cưỡng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e260-v04",
+   "say": "unexpected",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "unexpected",
+    "whereas",
+    "doubt"
+   ],
+   "answer": "unexpected",
+   "show": "unexpected: ngoài dự đoán"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "even so",
+     "dù là vậy đi nữa"
+    ],
+    [
+     "unexpected",
+     "ngoài dự đoán"
+    ],
+    [
+     "risky",
+     "mạo hiểm"
+    ],
+    [
+     "doubt",
+     "nghi ngờ"
+    ],
+    [
+     "surprisingly",
+     "đáng ngạc nhiên là"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nghi ngờ",
+   "options": [
+    "whereas",
+    "doubt",
+    "risky"
+   ],
+   "answer": "doubt"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hối tiếc",
+   "options": [
+    "whereas",
+    "regret",
+    "even though"
+   ],
+   "answer": "regret"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I like tea, ___ my husband likes coffee.",
+   "options": [
+    "whereas",
+    "unless",
+    "despite"
+   ],
+   "answer": "whereas",
+   "show": "I like tea, whereas my husband likes coffee."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ it was raining, they kept playing.",
+   "options": [
+    "Despite",
+    "But",
+    "Although"
+   ],
+   "answer": "Although",
+   "show": "Although it was raining, they kept playing."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Although she is young, ___ very wise.",
+   "options": [
+    "but she is",
+    "she is",
+    "so she is"
+   ],
+   "answer": "she is",
+   "show": "Although she is young, she is very wise."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ though he studied hard, he failed.",
+   "options": [
+    "Even",
+    "So",
+    "Ever"
+   ],
+   "answer": "Even",
+   "show": "Even though he studied hard, he failed."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mạo hiểm thật, nhưng tôi thấy đáng.",
+   "words": [
+    "it's",
+    "I",
+    "risky",
+    "it's",
+    "think",
+    "but",
+    "worthwhile"
+   ],
+   "answer": "it's risky but I think it's worthwhile",
+   "show": "It's risky, but I think it's worthwhile."
+  },
+  {
+   "type": "arrange",
+   "vi": "Dù đã mệt, cô ấy vẫn làm tiếp.",
+   "words": [
+    "though",
+    "she",
+    "was",
+    "she",
+    "tired",
+    "kept",
+    "going",
+    "even"
+   ],
+   "answer": "even though she was tired she kept going",
+   "show": "Even though she was tired, she kept going."
+  },
+  {
+   "type": "type",
+   "audio_id": "e260-p04",
+   "say": "It's risky, but I think it's worthwhile.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It's risky, but I think it's worthwhile."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e260-d01",
+     "who": "A",
+     "en": "You left a good job to grow mushrooms?",
+     "vi": ""
+    },
+    {
+     "id": "e260-d02",
+     "who": "B",
+     "en": "I did, although everyone told me not to.",
+     "vi": ""
+    },
+    {
+     "id": "e260-d03",
+     "who": "A",
+     "en": "Even though you knew nothing about mushrooms?",
+     "vi": ""
+    },
+    {
+     "id": "e260-d04",
+     "who": "B",
+     "en": "I knew that I liked eating them.",
+     "vi": ""
+    },
+    {
+     "id": "e260-d05",
+     "who": "A",
+     "en": "And how's it going?",
+     "vi": ""
+    },
+    {
+     "id": "e260-d06",
+     "who": "B",
+     "en": "The first crop died. The second did quite well, although the buyer was late.",
+     "vi": ""
+    },
+    {
+     "id": "e260-d07",
+     "who": "A",
+     "en": "Do you regret it?",
+     "vi": ""
+    },
+    {
+     "id": "e260-d08",
+     "who": "B",
+     "en": "Not yet, whereas at the office I regretted it every Monday.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the second speaker grow now?",
+     "options": [
+      "Flowers",
+      "Mushrooms",
+      "Rice"
+     ],
+     "answer": "Mushrooms"
+    },
+    {
+     "q": "What happened to the first crop?",
+     "options": [
+      "It died",
+      "It was stolen",
+      "It sold quickly"
+     ],
+     "answer": "It died"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r260",
+   "text": "My uncle Tri learned to swim at sixty-two, although he had been afraid of water all his life. He had fished from a boat for forty years even though he could not swim a single meter. The family had often argued with him about it. He always answered that fish do not ask for certificates. Then his granddaughter started lessons and invited him. He could refuse his wife, his children and the village doctor, but he could not refuse a six-year-old with a spare swim ring. On the first day he held the side of the pool for an hour. On the tenth day he let go. He swam four meters, stood up, and looked around to see who had noticed. The whole pool had.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How old was Uncle Tri when he learned to swim?",
+     "options": [
+      "Forty",
+      "Sixty-two",
+      "Six"
+     ],
+     "answer": "Sixty-two"
+    },
+    {
+     "q": "Who persuaded him in the end?",
+     "options": [
+      "His granddaughter",
+      "The doctor",
+      "His wife"
+     ],
+     "answer": "His granddaughter"
+    },
+    {
+     "q": "What happened on the tenth day?",
+     "options": [
+      "He stopped the lessons",
+      "He taught his granddaughter",
+      "He swam four meters"
+     ],
+     "answer": "He swam four meters"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Mặc dù trời lạnh, chúng tôi vẫn đi bơi.",
+    "answers": [
+     "Although it was cold, we went swimming.",
+     "Even though it was cold, we went swimming.",
+     "Although it was cold, we still went swimming.",
+     "Even though it was cold, we still went swimming."
+    ]
+   },
+   {
+    "vi": "Dù anh ấy giàu, anh ấy sống rất giản dị.",
+    "answers": [
+     "Although he is rich, he lives very simply.",
+     "Even though he is rich, he lives very simply."
+    ]
+   },
+   {
+    "audio_id": "e260-d07",
+    "answers": [
+     "Do you regret it?"
+    ]
+   },
+   {
+    "audio_id": "e260-d04",
+    "answers": [
+     "I knew that I liked eating them."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một quyết định mà nhiều người không hiểu. Dùng \"although\".",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bảo vệ một quyết định lạ đời",
+  "role": "một người bạn hay phản biện"
+ },
+ "pron": {
+  "title": "Trọng âm với đuôi -ic và -ity",
+  "explain": "Trọng âm thường rơi ngay trước -ic và -ity: ecoNOMic, elecTRIcity. Thêm đuôi vào là trọng âm có thể nhảy sang chỗ khác.",
+  "words": [
+   {
+    "id": "w44-01",
+    "en": "economy",
+    "ipa": "ɪˈkɑːnəmi"
+   },
+   {
+    "id": "w44-02",
+    "en": "economic",
+    "ipa": "ˌiːkəˈnɑːmɪk"
+   },
+   {
+    "id": "w44-03",
+    "en": "electric",
+    "ipa": "ɪˈlɛktrɪk"
+   },
+   {
+    "id": "w44-04",
+    "en": "electricity",
+    "ipa": "ɪlɛkˈtrɪsɪti"
+   },
+   {
+    "id": "w44-05",
+    "en": "possible",
+    "ipa": "ˈpɑːsɪbəl"
+   },
+   {
+    "id": "w44-06",
+    "en": "possibility",
+    "ipa": "ˌpɑːsəˈbɪlɪti"
+   }
+  ]
+ }
+}

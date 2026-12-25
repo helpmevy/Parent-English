@@ -1,0 +1,481 @@
+{
+ "day": 339,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Thành thị và nông thôn",
+ "hero": "🏙️",
+ "goal": "So sánh hai lối sống một cách kỹ và công bằng.",
+ "vocab": [
+  {
+   "id": "e339-v01",
+   "en": "rural",
+   "vi": "thuộc vùng quê",
+   "emoji": "🌾",
+   "ipa": "ˈrʊrəl"
+  },
+  {
+   "id": "e339-v02",
+   "en": "urban",
+   "vi": "thuộc đô thị",
+   "emoji": "🏙️",
+   "ipa": "ˈɜːrbən"
+  },
+  {
+   "id": "e339-v03",
+   "en": "pace of life",
+   "vi": "nhịp sống",
+   "emoji": "🥁",
+   "ipa": "peɪs ʌv laɪf"
+  },
+  {
+   "id": "e339-v04",
+   "en": "amenities",
+   "vi": "tiện nghi công cộng",
+   "emoji": "🏬",
+   "ipa": "əˈmɛnɪtiz"
+  },
+  {
+   "id": "e339-v05",
+   "en": "skyscraper",
+   "vi": "nhà chọc trời",
+   "emoji": "🏢",
+   "ipa": "ˈskaɪskreɪpər"
+  },
+  {
+   "id": "e339-v06",
+   "en": "farmland",
+   "vi": "đất trồng trọt",
+   "emoji": "🚜",
+   "ipa": "ˈfɑːrmlənd"
+  },
+  {
+   "id": "e339-v07",
+   "en": "anonymous",
+   "vi": "không ai biết mình là ai",
+   "emoji": "👤",
+   "ipa": "əˈnɑːnəməs"
+  },
+  {
+   "id": "e339-v08",
+   "en": "close-knit",
+   "vi": "khăng khít với nhau",
+   "emoji": "🪢",
+   "ipa": "kloʊs nɪt"
+  },
+  {
+   "id": "e339-v09",
+   "en": "hustle and bustle",
+   "vi": "cảnh ồn ào tất bật",
+   "emoji": "🚦",
+   "ipa": "ˈhʌsəl ænd ˈbʌsəl"
+  },
+  {
+   "id": "e339-v10",
+   "en": "infrastructure",
+   "vi": "cơ sở hạ tầng",
+   "emoji": "🌉",
+   "ipa": "ˈɪnfrəˌstrʌktʃər"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e339-p01",
+   "en": "The pace of life is much slower here.",
+   "vi": "Nhịp sống ở đây chậm hơn hẳn.",
+   "reply_en": "Do you like that?"
+  },
+  {
+   "id": "e339-p02",
+   "en": "In a close-knit village, everyone knows your business.",
+   "vi": "Làng khăng khít thì chuyện nhà ai cũng tỏ.",
+   "reply_en": "That's the price."
+  },
+  {
+   "id": "e339-p03",
+   "en": "Cities have better amenities.",
+   "vi": "Thành phố có tiện nghi tốt hơn.",
+   "reply_en": "And more noise."
+  },
+  {
+   "id": "e339-p04",
+   "en": "I wouldn't trade it for anything.",
+   "vi": "Tôi không đổi nó lấy bất cứ thứ gì.",
+   "reply_en": "Fair enough."
+  }
+ ],
+ "grammar_tip": {
+  "title": "So sánh có mức độ",
+  "explain_vi": "much, far, a lot + so sánh hơn: chênh nhiều. slightly, a bit: chênh ít. not nearly as... as: thua xa.",
+  "examples": [
+   "far more expensive",
+   "not nearly as quiet as home"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e339-v04",
+   "say": "amenities",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tiện nghi công cộng",
+    "khăng khít với nhau",
+    "cơ sở hạ tầng"
+   ],
+   "answer": "tiện nghi công cộng",
+   "show": "amenities: tiện nghi công cộng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e339-v05",
+   "say": "skyscraper",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cảnh ồn ào tất bật",
+    "nhà chọc trời",
+    "khăng khít với nhau"
+   ],
+   "answer": "nhà chọc trời",
+   "show": "skyscraper: nhà chọc trời"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e339-v01",
+   "say": "rural",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "farmland",
+    "urban",
+    "rural"
+   ],
+   "answer": "rural",
+   "show": "rural: thuộc vùng quê"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e339-v08",
+   "say": "close-knit",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "amenities",
+    "hustle and bustle",
+    "close-knit"
+   ],
+   "answer": "close-knit",
+   "show": "close-knit: khăng khít với nhau"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "close-knit",
+     "khăng khít với nhau"
+    ],
+    [
+     "urban",
+     "thuộc đô thị"
+    ],
+    [
+     "pace of life",
+     "nhịp sống"
+    ],
+    [
+     "infrastructure",
+     "cơ sở hạ tầng"
+    ],
+    [
+     "hustle and bustle",
+     "cảnh ồn ào tất bật"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đất trồng trọt",
+   "options": [
+    "urban",
+    "farmland",
+    "close-knit"
+   ],
+   "answer": "farmland"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhịp sống",
+   "options": [
+    "urban",
+    "infrastructure",
+    "pace of life"
+   ],
+   "answer": "pace of life"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The air is much ___ in the hills.",
+   "options": [
+    "cleaner",
+    "cleanest",
+    "more clean"
+   ],
+   "answer": "cleaner",
+   "show": "The air is much cleaner in the hills."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The village isn't ___ as noisy as the town.",
+   "options": [
+    "nearly",
+    "near",
+    "almost"
+   ],
+   "answer": "nearly",
+   "show": "The village isn't nearly as noisy as the town."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "City life is ___ more expensive.",
+   "options": [
+    "very",
+    "far",
+    "too"
+   ],
+   "answer": "far",
+   "show": "City life is far more expensive."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I wouldn't trade it ___ anything.",
+   "options": [
+    "to",
+    "with",
+    "for"
+   ],
+   "answer": "for",
+   "show": "I wouldn't trade it for anything."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nhịp sống ở đây chậm hơn hẳn.",
+   "words": [
+    "pace",
+    "much",
+    "of",
+    "slower",
+    "here",
+    "life",
+    "is",
+    "the"
+   ],
+   "answer": "the pace of life is much slower here",
+   "show": "The pace of life is much slower here."
+  },
+  {
+   "type": "arrange",
+   "vi": "Làng khăng khít thì chuyện nhà ai cũng tỏ.",
+   "words": [
+    "knows",
+    "a",
+    "your",
+    "close-knit",
+    "village",
+    "everyone",
+    "In",
+    "business"
+   ],
+   "answer": "In a close-knit village everyone knows your business",
+   "show": "In a close-knit village, everyone knows your business."
+  },
+  {
+   "type": "type",
+   "audio_id": "e339-p04",
+   "say": "I wouldn't trade it for anything.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I wouldn't trade it for anything."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e339-d01",
+     "who": "A",
+     "en": "Would you ever move back to the village?",
+     "vi": ""
+    },
+    {
+     "id": "e339-d02",
+     "who": "B",
+     "en": "On Sundays I would. On Mondays I wouldn't.",
+     "vi": ""
+    },
+    {
+     "id": "e339-d03",
+     "who": "A",
+     "en": "What changes on Monday?",
+     "vi": ""
+    },
+    {
+     "id": "e339-d04",
+     "who": "B",
+     "en": "I remember that the nearest hospital is forty kilometers away.",
+     "vi": ""
+    },
+    {
+     "id": "e339-d05",
+     "who": "A",
+     "en": "They're building a new road.",
+     "vi": ""
+    },
+    {
+     "id": "e339-d06",
+     "who": "B",
+     "en": "They've been building it since I was in school.",
+     "vi": ""
+    },
+    {
+     "id": "e339-d07",
+     "who": "A",
+     "en": "Your parents seem happy there.",
+     "vi": ""
+    },
+    {
+     "id": "e339-d08",
+     "who": "B",
+     "en": "They are. They think a city is a place where people stand in line for coffee.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What worries the speaker about the village?",
+     "options": [
+      "The food is bad",
+      "The hospital is far away",
+      "The neighbors are rude"
+     ],
+     "answer": "The hospital is far away"
+    },
+    {
+     "q": "How long has the road been under construction?",
+     "options": [
+      "For one year",
+      "Since the speaker was in school",
+      "For a month"
+     ],
+     "answer": "Since the speaker was in school"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r339",
+   "text": "I left the village to escape my neighbors. There, if you coughed at night, somebody brought ginger in the morning and asked what you had been doing out so late. In the city I rented a room on the seventh floor and enjoyed the silence of people who did not care whether I lived. I could buy noodles in my pajamas. This happiness lasted almost two years. Then one week in July I had a high fever, and it was three days before anyone knocked, and that was about the electricity. When I recovered, I took some ginger to the woman across the hall, who had a cough. She opened the door just a crack and looked at me with deep suspicion. \"What have you been hearing?\" she asked. I have not given up. I think she is weakening.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did the writer leave the village?",
+     "options": [
+      "To find a doctor",
+      "To go to college",
+      "To get away from nosy neighbors"
+     ],
+     "answer": "To get away from nosy neighbors"
+    },
+    {
+     "q": "What does the writer do now?",
+     "options": [
+      "Moves back home",
+      "Tries to be a good neighbor in the city",
+      "Stops eating ginger"
+     ],
+     "answer": "Tries to be a good neighbor in the city"
+    },
+    {
+     "q": "What did the writer take to the woman across the hall?",
+     "options": [
+      "Medicine",
+      "Ginger",
+      "Noodles"
+     ],
+     "answer": "Ginger"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cuộc sống ở quê yên bình hơn nhiều.",
+    "answers": [
+     "Life in the countryside is much more peaceful.",
+     "Life in the country is much more peaceful.",
+     "Rural life is much more peaceful."
+    ]
+   },
+   {
+    "vi": "Thành phố không yên tĩnh bằng làng tôi.",
+    "answers": [
+     "The city is not as quiet as my village.",
+     "The city is not as quiet as my hometown."
+    ]
+   },
+   {
+    "audio_id": "e339-d06",
+    "answers": [
+     "They've been building it since I was in school."
+    ]
+   },
+   {
+    "audio_id": "e339-d05",
+    "answers": [
+     "They're building a new road."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết cho một người đang phân vân giữa về quê và ở lại thành phố.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Người phố và người quê cãi vui xem đâu sướng hơn",
+  "role": "một người bênh thành phố"
+ },
+ "pron": {
+  "title": "Giữ âm cuối khi nói nhanh",
+  "explain": "Nói nhanh vẫn phải giữ âm cuối vì đó là thứ phân biệt nghĩa. Người bản ngữ có thể lướt /t/ kẹp giữa hai phụ âm như last night, nhưng -s, -ed và âm cuối đứng trước nguyên âm thì luôn giữ.",
+  "words": [
+   {
+    "id": "w57-01",
+    "en": "last night",
+    "ipa": "læst naɪt"
+   },
+   {
+    "id": "w57-02",
+    "en": "next week",
+    "ipa": "nɛkst wiːk"
+   },
+   {
+    "id": "w57-03",
+    "en": "cold drink",
+    "ipa": "koʊld drɪŋk"
+   },
+   {
+    "id": "w57-04",
+    "en": "asked for",
+    "ipa": "æskt fɔːr"
+   },
+   {
+    "id": "w57-05",
+    "en": "hold the door",
+    "ipa": "hoʊld ðə dɔːr"
+   },
+   {
+    "id": "w57-06",
+    "en": "helped me",
+    "ipa": "hɛlpt miː"
+   }
+  ]
+ }
+}

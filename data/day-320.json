@@ -1,0 +1,466 @@
+{
+ "day": 320,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Làm việc thiện nguyện",
+ "hero": "🫱",
+ "goal": "Rủ người khác tham gia và nói ý nghĩa của việc làm.",
+ "vocab": [
+  {
+   "id": "e320-v01",
+   "en": "charity event",
+   "vi": "sự kiện từ thiện",
+   "emoji": "🎗️",
+   "ipa": "ˈtʃærɪti ɪˈvɛnt"
+  },
+  {
+   "id": "e320-v02",
+   "en": "sign up",
+   "vi": "ghi tên tham gia",
+   "emoji": "✍️",
+   "ipa": "saɪn ʌp"
+  },
+  {
+   "id": "e320-v03",
+   "en": "nursing home",
+   "vi": "viện dưỡng lão",
+   "emoji": "🧓",
+   "ipa": "ˈnɜːrsɪŋ hoʊm"
+  },
+  {
+   "id": "e320-v04",
+   "en": "literacy class",
+   "vi": "lớp xóa mù chữ",
+   "emoji": "🔤",
+   "ipa": "ˈlɪtərəsi klæs"
+  },
+  {
+   "id": "e320-v05",
+   "en": "donate blood",
+   "vi": "hiến máu",
+   "emoji": "🩸",
+   "ipa": "doʊˈneɪt blʌd"
+  },
+  {
+   "id": "e320-v06",
+   "en": "fundraising",
+   "vi": "việc gây quỹ",
+   "emoji": "🫙",
+   "ipa": "ˈfʌnˌdreɪzɪŋ"
+  },
+  {
+   "id": "e320-v07",
+   "en": "make a difference",
+   "vi": "tạo ra khác biệt",
+   "emoji": "🌱",
+   "ipa": "meɪk ə ˈdɪfrəns"
+  },
+  {
+   "id": "e320-v08",
+   "en": "commit to",
+   "vi": "nhận gắn bó với",
+   "emoji": "📌",
+   "ipa": "kəˈmɪt tuː"
+  },
+  {
+   "id": "e320-v09",
+   "en": "pitch in",
+   "vi": "xắn tay góp sức",
+   "emoji": "💪",
+   "ipa": "pɪtʃ ɪn"
+  },
+  {
+   "id": "e320-v10",
+   "en": "run a class",
+   "vi": "mở một lớp dạy",
+   "emoji": "🧑‍🏫",
+   "ipa": "rʌn ə klæs"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e320-p01",
+   "en": "Would you be interested in volunteering?",
+   "vi": "Bạn có muốn làm tình nguyện không?",
+   "reply_en": "What would I do?"
+  },
+  {
+   "id": "e320-p02",
+   "en": "You don't need any special skills.",
+   "vi": "Không cần tài cán gì đặc biệt đâu.",
+   "reply_en": "Are you sure?"
+  },
+  {
+   "id": "e320-p03",
+   "en": "Even one evening a month makes a difference.",
+   "vi": "Dù chỉ một tối mỗi tháng cũng có ích.",
+   "reply_en": "I can manage that."
+  },
+  {
+   "id": "e320-p04",
+   "en": "It's more rewarding than I expected.",
+   "vi": "Làm rồi mới thấy ấm lòng hơn mình tưởng.",
+   "reply_en": "In what way?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "V-ing làm chủ ngữ",
+  "explain_vi": "Volunteering makes me happy. Reading to old people takes patience. Động từ theo sau chia số ít.",
+  "examples": [
+   "Helping others feels good.",
+   "Teaching adults isn't easy."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e320-v03",
+   "say": "nursing home",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sự kiện từ thiện",
+    "viện dưỡng lão",
+    "nhận gắn bó với"
+   ],
+   "answer": "viện dưỡng lão",
+   "show": "nursing home: viện dưỡng lão"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e320-v10",
+   "say": "run a class",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tạo ra khác biệt",
+    "xắn tay góp sức",
+    "mở một lớp dạy"
+   ],
+   "answer": "mở một lớp dạy",
+   "show": "run a class: mở một lớp dạy"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e320-v09",
+   "say": "pitch in",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "pitch in",
+    "charity event",
+    "literacy class"
+   ],
+   "answer": "pitch in",
+   "show": "pitch in: xắn tay góp sức"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e320-v07",
+   "say": "make a difference",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "make a difference",
+    "donate blood",
+    "literacy class"
+   ],
+   "answer": "make a difference",
+   "show": "make a difference: tạo ra khác biệt"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "fundraising",
+     "việc gây quỹ"
+    ],
+    [
+     "make a difference",
+     "tạo ra khác biệt"
+    ],
+    [
+     "sign up",
+     "ghi tên tham gia"
+    ],
+    [
+     "pitch in",
+     "xắn tay góp sức"
+    ],
+    [
+     "nursing home",
+     "viện dưỡng lão"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "việc gây quỹ",
+   "options": [
+    "literacy class",
+    "fundraising",
+    "charity event"
+   ],
+   "answer": "fundraising"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lớp xóa mù chữ",
+   "options": [
+    "nursing home",
+    "pitch in",
+    "literacy class"
+   ],
+   "answer": "literacy class"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Volunteering ___ me meet new friends.",
+   "options": [
+    "helping",
+    "help",
+    "helps"
+   ],
+   "answer": "helps",
+   "show": "Volunteering helps me meet new friends."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ to old people takes patience.",
+   "options": [
+    "Listening",
+    "Listens",
+    "Listen"
+   ],
+   "answer": "Listening",
+   "show": "Listening to old people takes patience."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would you be interested ___ joining us?",
+   "options": [
+    "in",
+    "to",
+    "on"
+   ],
+   "answer": "in",
+   "show": "Would you be interested in joining us?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've signed ___ for the Saturday class.",
+   "options": [
+    "over",
+    "off",
+    "up"
+   ],
+   "answer": "up",
+   "show": "I've signed up for the Saturday class."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn có muốn làm tình nguyện không?",
+   "words": [
+    "be",
+    "volunteering",
+    "interested",
+    "Would",
+    "in",
+    "you"
+   ],
+   "answer": "Would you be interested in volunteering",
+   "show": "Would you be interested in volunteering?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Làm rồi mới thấy ấm lòng hơn mình tưởng.",
+   "words": [
+    "expected",
+    "more",
+    "I",
+    "rewarding",
+    "than",
+    "it's"
+   ],
+   "answer": "it's more rewarding than I expected",
+   "show": "It's more rewarding than I expected."
+  },
+  {
+   "type": "type",
+   "audio_id": "e320-p04",
+   "say": "It's more rewarding than I expected.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It's more rewarding than I expected."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e320-d01",
+     "who": "A",
+     "en": "We need help with the evening reading class.",
+     "vi": ""
+    },
+    {
+     "id": "e320-d02",
+     "who": "B",
+     "en": "I'd like to, but I only finished elementary school.",
+     "vi": ""
+    },
+    {
+     "id": "e320-d03",
+     "who": "A",
+     "en": "Can you read a bus schedule?",
+     "vi": ""
+    },
+    {
+     "id": "e320-d04",
+     "who": "B",
+     "en": "Of course.",
+     "vi": ""
+    },
+    {
+     "id": "e320-d05",
+     "who": "A",
+     "en": "A medicine label? A school letter?",
+     "vi": ""
+    },
+    {
+     "id": "e320-d06",
+     "who": "B",
+     "en": "Yes, although the school letters are badly written.",
+     "vi": ""
+    },
+    {
+     "id": "e320-d07",
+     "who": "A",
+     "en": "Then you can teach people who can't.",
+     "vi": ""
+    },
+    {
+     "id": "e320-d08",
+     "who": "B",
+     "en": "When you put it like that, I can come on Wednesdays.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why does the second speaker hesitate?",
+     "options": [
+      "Being too busy",
+      "Disliking children",
+      "Having had little schooling"
+     ],
+     "answer": "Having had little schooling"
+    },
+    {
+     "q": "When will the speaker come?",
+     "options": [
+      "On Sundays",
+      "Every evening",
+      "On Wednesdays"
+     ],
+     "answer": "On Wednesdays"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r320",
+   "text": "I started reading the newspaper to residents at the nursing home because my employer asked for volunteers and I could not think of an excuse fast enough. I expected to do someone a kindness. On the first Saturday six people sat in a row. I read an article about rice exports. Five fell asleep and the sixth, a former customs officer, told me that the figures were wrong. He was right. The next week he brought a pencil. By the third month we were no longer reading so much as arguing, and the sleepers had begun to stay awake in case there was a fight. The officer died in the spring. His daughter told me that on Fridays he used to ask the nurses for yesterday's paper, so that he could find the mistakes in advance. I still go. Nobody has yet replaced him.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did the writer start volunteering?",
+     "options": [
+      "An employer asked and no excuse came quickly",
+      "To practice reading aloud",
+      "A relative lived there"
+     ],
+     "answer": "An employer asked and no excuse came quickly"
+    },
+    {
+     "q": "What did the old officer do on Fridays?",
+     "options": [
+      "Wrote to his daughter",
+      "Prepared by reading the paper early",
+      "Slept all day"
+     ],
+     "answer": "Prepared by reading the paper early"
+    },
+    {
+     "q": "What did the former officer find in the article?",
+     "options": [
+      "Wrong figures",
+      "Bad spelling",
+      "A story about himself"
+     ],
+     "answer": "Wrong figures"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi làm tình nguyện hai lần một tháng.",
+    "answers": [
+     "I volunteer twice a month.",
+     "I do volunteer work twice a month."
+    ]
+   },
+   {
+    "vi": "Giúp đỡ người khác làm tôi vui.",
+    "answers": [
+     "Helping others makes me happy.",
+     "Helping other people makes me happy."
+    ]
+   },
+   {
+    "audio_id": "e320-d03",
+    "answers": [
+     "Can you read a bus schedule?"
+    ]
+   },
+   {
+    "audio_id": "e320-d02",
+    "answers": [
+     "I'd like to, but I only finished elementary school."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết lời kêu gọi người tham gia một việc thiện nguyện.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tìm thêm người cho lớp học miễn phí buổi tối",
+  "role": "một người muốn giúp nhưng sợ mình ít chữ"
+ },
+ "pron": {
+  "title": "Ngữ điệu câu hỏi đuôi",
+  "explain": "Xuống giọng ở đuôi khi chỉ mong người nghe đồng tình, lên giọng khi thật sự muốn hỏi. Cùng một câu mà thành hai ý khác nhau.",
+  "words": [
+   {
+    "id": "w54-01",
+    "en": "it's cold, isn't it",
+    "ipa": "ɪts koʊld ˈɪzənt ɪt"
+   },
+   {
+    "id": "w54-02",
+    "en": "you are coming, aren't you",
+    "ipa": "juː ɑːr ˈkʌmɪŋ ɑːrnt juː"
+   },
+   {
+    "id": "w54-03",
+    "en": "he didn't call, did he",
+    "ipa": "hiː dɪdnt kɔːl dɪd hiː"
+   },
+   {
+    "id": "w54-04",
+    "en": "we have met, haven't we",
+    "ipa": "wiː hæv mɛt ˈhævənt wiː"
+   }
+  ]
+ }
+}

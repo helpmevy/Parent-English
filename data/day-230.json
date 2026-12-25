@@ -1,0 +1,477 @@
+{
+ "day": 230,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Chuyện giao thông",
+ "hero": "🚸",
+ "goal": "Nêu vấn đề giao thông, nguyên nhân và hệ quả.",
+ "vocab": [
+  {
+   "id": "e230-v01",
+   "en": "congestion",
+   "vi": "nạn ùn tắc",
+   "emoji": "🚗",
+   "ipa": "kənˈdʒɛstʃən"
+  },
+  {
+   "id": "e230-v02",
+   "en": "public transport",
+   "vi": "giao thông công cộng",
+   "emoji": "🚌",
+   "ipa": "ˈpʌblɪk ˈtrænspɔːrt"
+  },
+  {
+   "id": "e230-v03",
+   "en": "sidewalk",
+   "vi": "vỉa hè",
+   "emoji": "🚶",
+   "ipa": "ˈsaɪdwɔːk"
+  },
+  {
+   "id": "e230-v04",
+   "en": "pedestrian",
+   "vi": "người đi bộ",
+   "emoji": "🚶‍♀️",
+   "ipa": "pəˈdɛstriən"
+  },
+  {
+   "id": "e230-v05",
+   "en": "cyclist",
+   "vi": "người đạp xe",
+   "emoji": "🚴",
+   "ipa": "ˈsaɪklɪst"
+  },
+  {
+   "id": "e230-v06",
+   "en": "speed limit",
+   "vi": "giới hạn tốc độ",
+   "emoji": "🛑",
+   "ipa": "spiːd ˈlɪmɪt"
+  },
+  {
+   "id": "e230-v07",
+   "en": "roadwork",
+   "vi": "công trình sửa đường",
+   "emoji": "🚧",
+   "ipa": "ˈroʊdwɜːrk"
+  },
+  {
+   "id": "e230-v08",
+   "en": "crosswalk",
+   "vi": "vạch sang đường",
+   "emoji": "🚸",
+   "ipa": "ˈkrɔːswɔːk"
+  },
+  {
+   "id": "e230-v09",
+   "en": "honk",
+   "vi": "bóp còi",
+   "emoji": "📯",
+   "ipa": "hɑːŋk"
+  },
+  {
+   "id": "e230-v10",
+   "en": "drop-off point",
+   "vi": "điểm trả khách",
+   "emoji": "📍",
+   "ipa": "drɑːp ɔːf pɔɪnt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e230-p01",
+   "en": "The traffic is terrible at rush hour.",
+   "vi": "Giờ cao điểm đường kẹt khủng khiếp.",
+   "reply_en": "It takes me an hour."
+  },
+  {
+   "id": "e230-p02",
+   "en": "There's nowhere to walk on the sidewalk.",
+   "vi": "Vỉa hè chẳng còn chỗ mà đi.",
+   "reply_en": "What's on it?"
+  },
+  {
+   "id": "e230-p03",
+   "en": "More buses would reduce congestion.",
+   "vi": "Thêm xe buýt sẽ giảm ùn tắc.",
+   "reply_en": "If people used them."
+  },
+  {
+   "id": "e230-p04",
+   "en": "The main cause is school drop-off time.",
+   "vi": "Nguyên nhân chính là giờ đưa con đi học.",
+   "reply_en": "I agree."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Nguyên nhân và kết quả",
+  "explain_vi": "because of hoặc due to + danh từ (due to trang trọng hơn). This leads to... As a result... Giải pháp nói bằng would.",
+  "examples": [
+   "The road is closed due to roadwork.",
+   "As a result, I was late."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e230-v09",
+   "say": "honk",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bóp còi",
+    "người đạp xe",
+    "giao thông công cộng"
+   ],
+   "answer": "bóp còi",
+   "show": "honk: bóp còi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e230-v08",
+   "say": "crosswalk",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giao thông công cộng",
+    "người đạp xe",
+    "vạch sang đường"
+   ],
+   "answer": "vạch sang đường",
+   "show": "crosswalk: vạch sang đường"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e230-v02",
+   "say": "public transport",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "public transport",
+    "drop-off point",
+    "roadwork"
+   ],
+   "answer": "public transport",
+   "show": "public transport: giao thông công cộng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e230-v06",
+   "say": "speed limit",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "speed limit",
+    "cyclist",
+    "pedestrian"
+   ],
+   "answer": "speed limit",
+   "show": "speed limit: giới hạn tốc độ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "congestion",
+     "nạn ùn tắc"
+    ],
+    [
+     "pedestrian",
+     "người đi bộ"
+    ],
+    [
+     "crosswalk",
+     "vạch sang đường"
+    ],
+    [
+     "roadwork",
+     "công trình sửa đường"
+    ],
+    [
+     "cyclist",
+     "người đạp xe"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "người đạp xe",
+   "options": [
+    "crosswalk",
+    "honk",
+    "cyclist"
+   ],
+   "answer": "cyclist"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "vỉa hè",
+   "options": [
+    "sidewalk",
+    "crosswalk",
+    "drop-off point"
+   ],
+   "answer": "sidewalk"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The flight was delayed due ___ fog.",
+   "options": [
+    "to",
+    "of",
+    "for"
+   ],
+   "answer": "to",
+   "show": "The flight was delayed due to fog."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Too many cars ___ to congestion.",
+   "options": [
+    "make",
+    "lead",
+    "result"
+   ],
+   "answer": "lead",
+   "show": "Too many cars lead to congestion."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I was late because ___ the roadwork.",
+   "options": [
+    "that",
+    "for",
+    "of"
+   ],
+   "answer": "of",
+   "show": "I was late because of the roadwork."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The road is narrow. As a ___, buses can't pass.",
+   "options": [
+    "reason",
+    "resulting",
+    "result"
+   ],
+   "answer": "result",
+   "show": "The road is narrow. As a result, buses can't pass."
+  },
+  {
+   "type": "arrange",
+   "vi": "Thêm xe buýt sẽ giảm ùn tắc.",
+   "words": [
+    "buses",
+    "congestion",
+    "would",
+    "reduce",
+    "more"
+   ],
+   "answer": "more buses would reduce congestion",
+   "show": "More buses would reduce congestion."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nguyên nhân chính là giờ đưa con đi học.",
+   "words": [
+    "school",
+    "is",
+    "the",
+    "drop-off",
+    "cause",
+    "time",
+    "main"
+   ],
+   "answer": "the main cause is school drop-off time",
+   "show": "The main cause is school drop-off time."
+  },
+  {
+   "type": "type",
+   "audio_id": "e230-p01",
+   "say": "The traffic is terrible at rush hour.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The traffic is terrible at rush hour."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e230-d01",
+     "who": "A",
+     "en": "We want to improve School Road. What's the main problem?",
+     "vi": ""
+    },
+    {
+     "id": "e230-d02",
+     "who": "B",
+     "en": "At seven o'clock it's completely blocked.",
+     "vi": ""
+    },
+    {
+     "id": "e230-d03",
+     "who": "A",
+     "en": "Why is that?",
+     "vi": ""
+    },
+    {
+     "id": "e230-d04",
+     "who": "B",
+     "en": "Parents stop right outside the gate to drop off their children.",
+     "vi": ""
+    },
+    {
+     "id": "e230-d05",
+     "who": "A",
+     "en": "Would a parking lot help?",
+     "vi": ""
+    },
+    {
+     "id": "e230-d06",
+     "who": "B",
+     "en": "Possibly, but there's no space. What about a drop-off point around the corner?",
+     "vi": ""
+    },
+    {
+     "id": "e230-d07",
+     "who": "A",
+     "en": "Would parents walk from there?",
+     "vi": ""
+    },
+    {
+     "id": "e230-d08",
+     "who": "B",
+     "en": "If there were a safe sidewalk and some shade, many would.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "When is School Road blocked?",
+     "options": [
+      "At noon",
+      "Late at night",
+      "At seven o'clock"
+     ],
+     "answer": "At seven o'clock"
+    },
+    {
+     "q": "What does the resident suggest?",
+     "options": [
+      "A wider gate",
+      "Closing the school",
+      "A drop-off point around the corner"
+     ],
+     "answer": "A drop-off point around the corner"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r230",
+   "text": "Letter to the newspaper. Sir, our street was designed for bicycles. It now holds cars, trucks, three coffee stalls and a man who repairs tires in the middle of the road. As a result, it takes twelve minutes to travel two hundred meters. I do not ask for a miracle. I ask for one painted line, one trash can and, if possible, a new place for the tire man, who is my cousin and will not listen to me. P.S. My cousin has just read this letter over my shoulder. He says he will move if the city plants a tree on the corner, because he likes to work in the shade. I have never heard a better idea from him, so please add one tree to my list. He has also asked me to tell your readers that he is open every day until nine.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How long does it take to go 200 meters?",
+     "options": [
+      "Two minutes",
+      "A whole hour",
+      "Twelve minutes"
+     ],
+     "answer": "Twelve minutes"
+    },
+    {
+     "q": "Who is the tire man?",
+     "options": [
+      "The writer's cousin",
+      "The editor",
+      "A police officer"
+     ],
+     "answer": "The writer's cousin"
+    },
+    {
+     "q": "When will the cousin move?",
+     "options": [
+      "If the city plants a tree",
+      "If the road gets wider",
+      "If the writer pays him"
+     ],
+     "answer": "If the city plants a tree"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi đến muộn vì kẹt xe.",
+    "answers": [
+     "I was late because of the traffic.",
+     "I was late because of traffic.",
+     "I was late because of a traffic jam.",
+     "I am late because of the traffic."
+    ]
+   },
+   {
+    "vi": "Thêm xe buýt sẽ giúp ích.",
+    "answers": [
+     "More buses would help."
+    ]
+   },
+   {
+    "audio_id": "e230-d03",
+    "answers": [
+     "Why is that?"
+    ]
+   },
+   {
+    "audio_id": "e230-d02",
+    "answers": [
+     "At seven o'clock it's completely blocked."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết cho phường về một đoạn đường hay kẹt xe: nguyên nhân, hậu quả, đề nghị.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Góp ý với phường về đoạn đường hay kẹt",
+  "role": "cán bộ phường đang lấy ý kiến"
+ },
+ "pron": {
+  "title": "Trọng âm từ ghép",
+  "explain": "Danh từ ghép thường nhấn vào từ đầu: BUS stop, TOOTHbrush, PARKing lot. Còn tính từ đi với danh từ thì nhấn từ sau.",
+  "words": [
+   {
+    "id": "w39-01",
+    "en": "bus stop",
+    "ipa": "bʌs stɑːp"
+   },
+   {
+    "id": "w39-02",
+    "en": "toothbrush",
+    "ipa": "ˈtuːθbrʌʃ"
+   },
+   {
+    "id": "w39-03",
+    "en": "greenhouse",
+    "ipa": "ˈɡriːnhaʊs"
+   },
+   {
+    "id": "w39-04",
+    "en": "trash can",
+    "ipa": "træʃ kæn"
+   },
+   {
+    "id": "w39-05",
+    "en": "parking lot",
+    "ipa": "ˈpɑːrkɪŋ lɑːt"
+   },
+   {
+    "id": "w39-06",
+    "en": "traffic light",
+    "ipa": "ˈtræfɪk laɪt"
+   }
+  ]
+ }
+}

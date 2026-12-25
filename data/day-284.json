@@ -1,0 +1,470 @@
+{
+ "day": 284,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Tăng, giảm và xu hướng",
+ "hero": "📈",
+ "goal": "Tả sự thay đổi theo thời gian.",
+ "vocab": [
+  {
+   "id": "e284-v01",
+   "en": "trend",
+   "vi": "xu hướng",
+   "emoji": "🌊",
+   "ipa": "trɛnd"
+  },
+  {
+   "id": "e284-v02",
+   "en": "rise",
+   "vi": "tăng lên",
+   "emoji": "⬆️",
+   "ipa": "raɪz"
+  },
+  {
+   "id": "e284-v03",
+   "en": "fall",
+   "vi": "tụt xuống",
+   "emoji": "⬇️",
+   "ipa": "fɔːl"
+  },
+  {
+   "id": "e284-v04",
+   "en": "steadily",
+   "vi": "một cách đều đặn",
+   "emoji": "🪜",
+   "ipa": "ˈstɛdili"
+  },
+  {
+   "id": "e284-v05",
+   "en": "sharply",
+   "vi": "đột ngột, rất mạnh",
+   "emoji": "⚡",
+   "ipa": "ˈʃɑːrpli"
+  },
+  {
+   "id": "e284-v06",
+   "en": "slightly",
+   "vi": "chỉ một chút",
+   "emoji": "🤏",
+   "ipa": "ˈslaɪtli"
+  },
+  {
+   "id": "e284-v07",
+   "en": "peak",
+   "vi": "đạt đỉnh",
+   "emoji": "🏔️",
+   "ipa": "piːk"
+  },
+  {
+   "id": "e284-v08",
+   "en": "decline",
+   "vi": "sự sụt giảm",
+   "emoji": "📉",
+   "ipa": "dɪˈklaɪn"
+  },
+  {
+   "id": "e284-v09",
+   "en": "level off",
+   "vi": "chững lại",
+   "emoji": "➖",
+   "ipa": "ˈlɛvəl ɔːf"
+  },
+  {
+   "id": "e284-v10",
+   "en": "remain stable",
+   "vi": "giữ ổn định",
+   "emoji": "⚖️",
+   "ipa": "rɪˈmeɪn ˈsteɪbəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e284-p01",
+   "en": "Sales rose steadily from May to August.",
+   "vi": "Doanh số tăng đều từ tháng Năm đến tháng Tám.",
+   "reply_en": "Why then?"
+  },
+  {
+   "id": "e284-p02",
+   "en": "There was a sharp fall in September.",
+   "vi": "Tháng Chín tụt mạnh.",
+   "reply_en": "What happened?"
+  },
+  {
+   "id": "e284-p03",
+   "en": "Prices have leveled off recently.",
+   "vi": "Gần đây giá đã chững lại.",
+   "reply_en": "For now."
+  },
+  {
+   "id": "e284-p04",
+   "en": "Demand peaks just before Tet.",
+   "vi": "Sức mua lên đỉnh ngay trước Tết.",
+   "reply_en": "As usual."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Tả xu hướng",
+  "explain_vi": "Động từ + trạng từ: rose sharply. Hoặc tính từ + danh từ: a sharp rise. Mức thay đổi dùng by: rose by ten percent.",
+  "examples": [
+   "a slight fall",
+   "fell by half"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e284-v08",
+   "say": "decline",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sự sụt giảm",
+    "xu hướng",
+    "tụt xuống"
+   ],
+   "answer": "sự sụt giảm",
+   "show": "decline: sự sụt giảm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e284-v10",
+   "say": "remain stable",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "một cách đều đặn",
+    "đạt đỉnh",
+    "giữ ổn định"
+   ],
+   "answer": "giữ ổn định",
+   "show": "remain stable: giữ ổn định"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e284-v03",
+   "say": "fall",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "fall",
+    "steadily",
+    "peak"
+   ],
+   "answer": "fall",
+   "show": "fall: tụt xuống"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e284-v02",
+   "say": "rise",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "decline",
+    "rise",
+    "peak"
+   ],
+   "answer": "rise",
+   "show": "rise: tăng lên"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "rise",
+     "tăng lên"
+    ],
+    [
+     "trend",
+     "xu hướng"
+    ],
+    [
+     "decline",
+     "sự sụt giảm"
+    ],
+    [
+     "level off",
+     "chững lại"
+    ],
+    [
+     "remain stable",
+     "giữ ổn định"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "xu hướng",
+   "options": [
+    "trend",
+    "slightly",
+    "level off"
+   ],
+   "answer": "trend"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chững lại",
+   "options": [
+    "rise",
+    "level off",
+    "trend"
+   ],
+   "answer": "level off"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Prices have ___ since last year.",
+   "options": [
+    "raised",
+    "risen",
+    "rose"
+   ],
+   "answer": "risen",
+   "show": "Prices have risen since last year."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There has been a ___ rise in costs.",
+   "options": [
+    "sharpness",
+    "sharply",
+    "sharp"
+   ],
+   "answer": "sharp",
+   "show": "There has been a sharp rise in costs."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Sales increased ___ ten percent.",
+   "options": [
+    "with",
+    "by",
+    "for"
+   ],
+   "answer": "by",
+   "show": "Sales increased by ten percent."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The number of customers fell ___ in June.",
+   "options": [
+    "slighter",
+    "slight",
+    "slightly"
+   ],
+   "answer": "slightly",
+   "show": "The number of customers fell slightly in June."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tháng Chín tụt mạnh.",
+   "words": [
+    "fall",
+    "in",
+    "September",
+    "a",
+    "sharp",
+    "There",
+    "was"
+   ],
+   "answer": "There was a sharp fall in September",
+   "show": "There was a sharp fall in September."
+  },
+  {
+   "type": "arrange",
+   "vi": "Gần đây giá đã chững lại.",
+   "words": [
+    "prices",
+    "off",
+    "leveled",
+    "have",
+    "recently"
+   ],
+   "answer": "prices have leveled off recently",
+   "show": "Prices have leveled off recently."
+  },
+  {
+   "type": "type",
+   "audio_id": "e284-p04",
+   "say": "Demand peaks just before Tet.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Demand peaks just before Tet."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e284-d01",
+     "who": "A",
+     "en": "Give me the short version. How are we doing?",
+     "vi": ""
+    },
+    {
+     "id": "e284-d02",
+     "who": "B",
+     "en": "Up, down and then flat.",
+     "vi": ""
+    },
+    {
+     "id": "e284-d03",
+     "who": "A",
+     "en": "I'll need slightly more than that.",
+     "vi": ""
+    },
+    {
+     "id": "e284-d04",
+     "who": "B",
+     "en": "Sales rose steadily until August and peaked at two hundred uniforms a week.",
+     "vi": ""
+    },
+    {
+     "id": "e284-d05",
+     "who": "A",
+     "en": "And September?",
+     "vi": ""
+    },
+    {
+     "id": "e284-d06",
+     "who": "B",
+     "en": "They fell sharply, as they always do after school starts.",
+     "vi": ""
+    },
+    {
+     "id": "e284-d07",
+     "who": "A",
+     "en": "And now?",
+     "vi": ""
+    },
+    {
+     "id": "e284-d08",
+     "who": "B",
+     "en": "They've leveled off. If we add office shirts, we could grow again.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "When did sales peak?",
+     "options": [
+      "In September",
+      "In August",
+      "In May"
+     ],
+     "answer": "In August"
+    },
+    {
+     "q": "What does the speaker suggest?",
+     "options": [
+      "Closing in September",
+      "Lowering wages",
+      "Adding office shirts"
+     ],
+     "answer": "Adding office shirts"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r284",
+   "text": "For three years I have kept a chart of my mother's egg sales, because she insists that business is always getting worse. The chart disagrees. Sales rose slightly in the first year and sharply in the second, after a factory opened nearby. There is a deep fall every February, when everyone has eaten too much over Tet, and a peak in August, for reasons that neither of us can explain. Since last spring the line has been almost flat. I showed her all of this with some pride. She studied it carefully and pointed to a tiny drop in one week in November. \"There,\" she said. \"Worse.\" That was the week she had a cold and stayed at home. I explained this. She said that it was exactly the sort of thing a chart would not know, and she is right.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What caused the sharp rise in the second year?",
+     "options": [
+      "A factory opened nearby",
+      "Tet came early",
+      "Prices fell"
+     ],
+     "answer": "A factory opened nearby"
+    },
+    {
+     "q": "Why did sales drop one week in November?",
+     "options": [
+      "There was a flood",
+      "The mother was sick at home",
+      "A factory closed"
+     ],
+     "answer": "The mother was sick at home"
+    },
+    {
+     "q": "When do egg sales peak every year?",
+     "options": [
+      "In November",
+      "In August",
+      "In February"
+     ],
+     "answer": "In August"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Giá xăng đã tăng mạnh.",
+    "answers": [
+     "Gas prices have risen sharply.",
+     "The price of gas has risen sharply.",
+     "Fuel prices have risen sharply.",
+     "Gas prices rose sharply.",
+     "Gas prices have gone up sharply."
+    ]
+   },
+   {
+    "vi": "Doanh số giảm nhẹ.",
+    "answers": [
+     "Sales fell slightly.",
+     "Sales have fallen slightly.",
+     "There was a slight fall in sales."
+    ]
+   },
+   {
+    "audio_id": "e284-d01",
+    "answers": [
+     "Give me the short version. How are we doing?"
+    ]
+   },
+   {
+    "audio_id": "e284-d02",
+    "answers": [
+     "Up, down and then flat."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Giá một món ở chợ tăng giảm thế nào mấy tháng qua? Viết báo cáo ngắn.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Báo cáo tình hình bán hàng cho chủ cửa hàng",
+  "role": "chủ cửa hàng muốn biết xu hướng"
+ },
+ "pron": {
+  "title": "Nhấn để đính chính",
+  "explain": "Muốn sửa thông tin sai, hãy nhấn đúng từ cần sửa: I said fifTEEN, not FIFty. Từ được nhấn đọc to hơn, cao hơn và dài hơn.",
+  "words": [
+   {
+    "id": "w48-01",
+    "en": "thirteen, thirty",
+    "ipa": "θɜːrˈtiːn ˈθɜːrti"
+   },
+   {
+    "id": "w48-02",
+    "en": "fifteen, fifty",
+    "ipa": "fɪfˈtiːn ˈfɪfti"
+   },
+   {
+    "id": "w48-03",
+    "en": "I said Tuesday, not Thursday",
+    "ipa": "aɪ sɛd ˈtuːzdeɪ nɑːt ˈθɜːrzdeɪ"
+   },
+   {
+    "id": "w48-04",
+    "en": "the red one, not the green one",
+    "ipa": "ðə rɛd wʌn nɑːt ðə ɡriːn wʌn"
+   }
+  ]
+ }
+}

@@ -1,293 +1,567 @@
 {
-  "day": 12,
-  "month": 1,
-  "type": "review",
-  "level": "A1",
-  "title": "Ôn tập ngày 7-11",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học, nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d007-v01",
-      "en": "mother",
-      "vi": "mẹ",
-      "pron_vi": "mắ-đờ",
-      "emoji": "👩"
-    },
-    {
-      "id": "d007-v02",
-      "en": "father",
-      "vi": "bố",
-      "pron_vi": "pha-đờ",
-      "emoji": "👨"
-    },
-    {
-      "id": "d008-v01",
-      "en": "grandfather",
-      "vi": "ông",
-      "pron_vi": "grăn-pha-đờ",
-      "emoji": "👴"
-    },
-    {
-      "id": "d008-v02",
-      "en": "grandmother",
-      "vi": "bà",
-      "pron_vi": "grăn-mắ-đờ",
-      "emoji": "👵"
-    },
-    {
-      "id": "d009-v01",
-      "en": "teacher",
-      "vi": "giáo viên",
-      "pron_vi": "ti-chơ",
-      "emoji": "👩‍🏫"
-    },
-    {
-      "id": "d009-v02",
-      "en": "doctor",
-      "vi": "bác sĩ",
-      "pron_vi": "đóc-tơ",
-      "emoji": "👨‍⚕️"
-    },
-    {
-      "id": "d010-v01",
-      "en": "tall",
-      "vi": "cao",
-      "pron_vi": "tồ",
-      "emoji": "📏"
-    },
-    {
-      "id": "d010-v02",
-      "en": "short",
-      "vi": "thấp, ngắn",
-      "pron_vi": "xoóc",
-      "emoji": "🧍"
-    },
-    {
-      "id": "d011-v01",
-      "en": "children",
-      "vi": "các con, trẻ em",
-      "pron_vi": "chiu-đrần",
-      "emoji": "🧒"
-    },
-    {
-      "id": "d011-v02",
-      "en": "married",
-      "vi": "đã kết hôn",
-      "pron_vi": "me-rịt",
-      "emoji": "💍"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d007-p01",
-      "en": "This is my wife.",
-      "vi": "Đây là vợ tôi.",
-      "reply_en": "Nice to meet you."
-    },
-    {
-      "id": "d008-p01",
-      "en": "He is my brother.",
-      "vi": "Anh ấy là anh trai tôi.",
-      "reply_en": "How old is he?"
-    },
-    {
-      "id": "d009-p01",
-      "en": "What do you do?",
-      "vi": "Bạn làm nghề gì?",
-      "reply_en": "I'm a driver."
-    },
-    {
-      "id": "d010-p01",
-      "en": "My father is tall.",
-      "vi": "Bố tôi cao.",
-      "reply_en": "Really?"
-    },
-    {
-      "id": "d011-p01",
-      "en": "Do you have any children?",
-      "vi": "Bạn có con chưa?",
-      "reply_en": "Yes, I have two."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 12,
+ "month": 1,
+ "type": "review",
+ "level": "A1",
+ "title": "Ôn tuần 2: Tôi là ai, gia đình tôi",
+ "hero": "👥",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: những người quanh ta.",
+ "vocab": [
+  {
+   "id": "e012-v01",
+   "en": "people",
+   "vi": "mọi người, người ta",
+   "emoji": "👥",
+   "ipa": "ˈpiːpəl"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d007-v01",
-      "options": [
-        "tall",
-        "mother",
-        "teacher"
-      ],
-      "answer": "mother"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d009-v02",
-      "options": [
-        "grandfather",
-        "doctor",
-        "children"
-      ],
-      "answer": "doctor"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d010-v01",
-      "options": [
-        "grandfather",
-        "tall",
-        "children"
-      ],
-      "answer": "tall"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d008-v02",
-      "options": [
-        "teacher",
-        "grandmother",
-        "mother"
-      ],
-      "answer": "grandmother"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "father",
-          "bố"
-        ],
-        [
-          "tall",
-          "cao"
-        ],
-        [
-          "teacher",
-          "giáo viên"
-        ],
-        [
-          "grandmother",
-          "bà"
-        ],
-        [
-          "children",
-          "các con, trẻ em"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "bố",
-      "options": [
-        "doctor",
-        "father",
-        "teacher"
-      ],
-      "answer": "father"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "mẹ",
-      "options": [
-        "mother",
-        "teacher",
-        "married"
-      ],
-      "answer": "mother"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đây là vợ tôi.",
-      "words": [
-        "my",
-        "is",
-        "wife.",
-        "This"
-      ],
-      "answer": "This is my wife."
-    },
-    {
-      "type": "arrange",
-      "vi": "Anh ấy là anh trai tôi.",
-      "words": [
-        "brother.",
-        "He",
-        "is",
-        "my"
-      ],
-      "answer": "He is my brother."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn làm nghề gì?",
-      "words": [
-        "you",
-        "do",
-        "do?",
-        "What"
-      ],
-      "answer": "What do you do?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bố tôi cao.",
-      "words": [
-        "tall.",
-        "father",
-        "is",
-        "My"
-      ],
-      "answer": "My father is tall."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn có con chưa?",
-      "words": [
-        "Do",
-        "have",
-        "any",
-        "you",
-        "children?"
-      ],
-      "answer": "Do you have any children?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "This is my ____.",
-      "options": [
-        "tall",
-        "married",
-        "wife"
-      ],
-      "answer": "wife"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "He is my ____.",
-      "options": [
-        "doctor",
-        "grandmother",
-        "brother"
-      ],
-      "answer": "brother"
-    }
-  ],
-  "review_from": [
-    7,
-    8,
-    9,
-    10,
-    11
-  ],
-  "speaking": {
-    "scenario_vi": "Giới thiệu gia đình: các thành viên, nghề nghiệp, tính cách, con cái",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 12/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Giới thiệu gia đình: các thành viên, nghề nghiệp, tính cách, con cái. Bạn đóng vai hàng xóm thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): This is my wife.; He is my brother.; What do you do?; My father is tall.; Do you have any children?\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Ôn tập ngày 7-11\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e012-v02",
+   "en": "man",
+   "vi": "người đàn ông",
+   "emoji": "👨",
+   "ipa": "mæn"
+  },
+  {
+   "id": "e012-v03",
+   "en": "woman",
+   "vi": "người phụ nữ",
+   "emoji": "👩",
+   "ipa": "ˈwʊmən"
+  },
+  {
+   "id": "e012-v04",
+   "en": "boy",
+   "vi": "bé trai",
+   "emoji": "👦",
+   "ipa": "bɔɪ"
+  },
+  {
+   "id": "e012-v05",
+   "en": "girl",
+   "vi": "bé gái",
+   "emoji": "👧",
+   "ipa": "ɡɜːrl"
+  },
+  {
+   "id": "e012-v06",
+   "en": "friend",
+   "vi": "người bạn",
+   "emoji": "🧑‍🤝‍🧑",
+   "ipa": "frɛnd"
+  },
+  {
+   "id": "e012-v07",
+   "en": "parents",
+   "vi": "bố mẹ",
+   "emoji": "👪",
+   "ipa": "ˈpɛrənts"
+  },
+  {
+   "id": "e012-v08",
+   "en": "uncle",
+   "vi": "chú, bác trai, cậu",
+   "emoji": "🧔",
+   "ipa": "ˈʌŋkəl"
+  },
+  {
+   "id": "e012-v09",
+   "en": "aunt",
+   "vi": "cô, dì, bác gái",
+   "emoji": "👩‍🦱",
+   "ipa": "ænt"
+  },
+  {
+   "id": "e012-v10",
+   "en": "cousin",
+   "vi": "anh chị em họ",
+   "emoji": "🧒",
+   "ipa": "ˈkʌzən"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e007-p04",
+   "en": "How are you today?",
+   "vi": "Hôm nay bạn thế nào?",
+   "reply_en": "I'm happy, thank you."
+  },
+  {
+   "id": "e009-p04",
+   "en": "Where do you work?",
+   "vi": "Bạn làm việc ở đâu?",
+   "reply_en": "I work in a hospital."
+  },
+  {
+   "id": "e011-p01",
+   "en": "This is my mother's house.",
+   "vi": "Đây là nhà của mẹ tôi.",
+   "reply_en": "It's lovely."
+  },
+  {
+   "id": "e008-p01",
+   "en": "Is he tall?",
+   "vi": "Anh ấy cao không?",
+   "reply_en": "Yes, he is."
+  },
+  {
+   "id": "e011-p03",
+   "en": "His eyes are brown.",
+   "vi": "Mắt anh ấy màu nâu.",
+   "reply_en": "Like his father's eyes."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "am, is, are • Hỏi và phủ định với be • a và an • my, your, his, her • 's chỉ sở hữu",
+  "examples": [
+   "I'm tired.",
+   "Is she kind? Yes, she is.",
+   "a teacher",
+   "my son",
+   "my father's car"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e012-v10",
+   "say": "cousin",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "👪",
+    "🧔",
+    "🧒",
+    "👨"
+   ],
+   "answer": "🧒",
+   "show": "cousin: anh chị em họ"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e012-v04",
+   "say": "boy",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "👨",
+    "👪",
+    "👦",
+    "👩‍🦱"
+   ],
+   "answer": "👦",
+   "show": "boy: bé trai"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e012-v03",
+   "say": "woman",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "👩‍🦱",
+    "👩",
+    "👨",
+    "🧒"
+   ],
+   "answer": "👩",
+   "show": "woman: người phụ nữ"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cô, dì, bác gái",
+   "options": [
+    "cousin",
+    "people",
+    "aunt"
+   ],
+   "answer": "aunt"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "friend",
+     "người bạn"
+    ],
+    [
+     "boy",
+     "bé trai"
+    ],
+    [
+     "aunt",
+     "cô, dì, bác gái"
+    ],
+    [
+     "parents",
+     "bố mẹ"
+    ],
+    [
+     "people",
+     "mọi người, người ta"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e009-v04",
+   "say": "farmer",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nông dân",
+    "cao",
+    "vợ"
+   ],
+   "answer": "nông dân",
+   "show": "farmer: nông dân"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e008-v12",
+   "say": "bad",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tệ, xấu",
+    "vợ",
+    "mẹ"
+   ],
+   "answer": "tệ, xấu",
+   "show": "bad: tệ, xấu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e008-v01",
+   "say": "tall",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "today",
+    "bad",
+    "tall"
+   ],
+   "answer": "tall",
+   "show": "tall: cao"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "teacher",
+     "giáo viên"
+    ],
+    [
+     "today",
+     "hôm nay"
+    ],
+    [
+     "small",
+     "nhỏ"
+    ],
+    [
+     "farmer",
+     "nông dân"
+    ],
+    [
+     "cook",
+     "đầu bếp"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đầu bếp",
+   "options": [
+    "bad",
+    "teacher",
+    "cook"
+   ],
+   "answer": "cook"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhỏ",
+   "options": [
+    "wife",
+    "tired",
+    "small"
+   ],
+   "answer": "small"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ he strong?",
+   "options": [
+    "Is",
+    "Are",
+    "Am"
+   ],
+   "answer": "Is",
+   "show": "Is he strong?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "They are with ___ mother.",
+   "options": [
+    "their",
+    "them",
+    "they"
+   ],
+   "answer": "their",
+   "show": "They are with their mother."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "No, they ___.",
+   "options": [
+    "aren't",
+    "am not",
+    "isn't"
+   ],
+   "answer": "aren't",
+   "show": "No, they aren't."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ hair is black.",
+   "options": [
+    "Nam's",
+    "Nam",
+    "Name"
+   ],
+   "answer": "Nam's",
+   "show": "Nam's hair is black."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That is my son. ___ name is Bao.",
+   "options": [
+    "Her",
+    "His",
+    "He"
+   ],
+   "answer": "His",
+   "show": "That is my son. His name is Bao."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đây là nhà của mẹ tôi.",
+   "words": [
+    "my",
+    "house",
+    "mother's",
+    "This",
+    "is"
+   ],
+   "answer": "This is my mother's house",
+   "show": "This is my mother's house."
+  },
+  {
+   "type": "arrange",
+   "vi": "Hôm nay bạn thế nào?",
+   "words": [
+    "are",
+    "how",
+    "today",
+    "you"
+   ],
+   "answer": "how are you today",
+   "show": "How are you today?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Anh ấy cao không?",
+   "words": [
+    "he",
+    "tall",
+    "is"
+   ],
+   "answer": "is he tall",
+   "show": "Is he tall?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e011-p01",
+   "say": "This is my mother's house.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "This is my mother's house."
+  }
+ ],
+ "review_from": [
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e007-d01",
+     "who": "A",
+     "en": "Hi Lan! How are you today?",
+     "vi": "Chào Lan! Hôm nay bạn thế nào?"
+    },
+    {
+     "id": "e007-d02",
+     "who": "B",
+     "en": "I'm tired and hungry.",
+     "vi": "Mình mệt và đói."
+    },
+    {
+     "id": "e007-d03",
+     "who": "A",
+     "en": "Are you sick?",
+     "vi": "Bạn ốm à?"
+    },
+    {
+     "id": "e007-d04",
+     "who": "B",
+     "en": "No, I'm not. I'm just busy.",
+     "vi": "Không. Mình chỉ bận thôi."
+    },
+    {
+     "id": "e007-d05",
+     "who": "A",
+     "en": "Are you thirsty? Here is some water.",
+     "vi": "Bạn khát không? Nước đây."
+    },
+    {
+     "id": "e007-d06",
+     "who": "B",
+     "en": "Yes, I am. Thank you!",
+     "vi": "Có. Cảm ơn bạn!"
+    }
+   ],
+   "questions": [
+    {
+     "q": "Lan thấy thế nào?",
+     "options": [
+      "ốm nặng",
+      "mệt và đói",
+      "vui và no"
+     ],
+     "answer": "mệt và đói"
+    },
+    {
+     "q": "Người kia đưa cho Lan cái gì?",
+     "options": [
+      "nước",
+      "cơm",
+      "thuốc"
+     ],
+     "answer": "nước"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r012",
+   "text": "Hoa is a nurse. She is thirty-six years old. Her husband, Binh, is a driver. They have one son and one daughter. Their son's name is Khoa. He is tall and strong. Their daughter's name is Vy. Her hair is long and black. Hoa's mother lives with them. She is retired. She is old, but she is very happy.",
+   "vi": "Hoa là y tá, 36 tuổi. Chồng cô, Bình, là tài xế. Họ có một trai một gái. Con trai tên Khoa, cao và khỏe. Con gái tên Vy, tóc dài và đen. Mẹ của Hoa sống cùng. Bà đã nghỉ hưu. Bà già nhưng rất vui.",
+   "questions": [
+    {
+     "q": "Hoa làm nghề gì?",
+     "options": [
+      "y tá",
+      "tài xế",
+      "giáo viên"
+     ],
+     "answer": "y tá"
+    },
+    {
+     "q": "Tóc Vy thế nào?",
+     "options": [
+      "dài và đen",
+      "dài và trắng",
+      "ngắn và nâu"
+     ],
+     "answer": "dài và đen"
+    },
+    {
+     "q": "Ai đã nghỉ hưu?",
+     "options": [
+      "chồng Hoa",
+      "Hoa",
+      "mẹ của Hoa"
+     ],
+     "answer": "mẹ của Hoa"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Anh ấy có cao không?",
+    "answers": [
+     "Is he tall?"
+    ]
+   },
+   {
+    "vi": "Tôi mệt.",
+    "answers": [
+     "I am tired."
+    ]
+   },
+   {
+    "vi": "Nó không khó.",
+    "answers": [
+     "It is not difficult."
+    ]
+   },
+   {
+    "vi": "Tôi là giáo viên.",
+    "answers": [
+     "I am a teacher."
+    ]
+   },
+   {
+    "audio_id": "e007-d02",
+    "answers": [
+     "I'm tired and hungry."
+    ]
+   },
+   {
+    "audio_id": "e007-d06",
+    "answers": [
+     "Yes, I am. Thank you!"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Hôm nay bạn thế nào? am, is, are, Hỏi và phủ định với be, Nghề nghiệp và a, an, Gia đình và my, his, her, Tả người thân và sở hữu 's",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Những người quanh ta",
+ "pron": {
+  "title": "Âm /s/ và /z/ cuối từ",
+  "explain": "Is, his đọc /z/ (rung cổ); nice, yes đọc /s/ (chỉ có hơi). Đừng bỏ âm này.",
+  "words": [
+   {
+    "id": "w02-01",
+    "en": "is",
+    "ipa": "ɪz"
+   },
+   {
+    "id": "w02-02",
+    "en": "his",
+    "ipa": "hɪz"
+   },
+   {
+    "id": "w02-03",
+    "en": "yes",
+    "ipa": "jɛs"
+   },
+   {
+    "id": "w02-04",
+    "en": "nice",
+    "ipa": "naɪs"
+   },
+   {
+    "id": "w02-05",
+    "en": "nurse",
+    "ipa": "nɜːrs"
+   },
+   {
+    "id": "w02-06",
+    "en": "glasses",
+    "ipa": "ˈɡlæsɪz"
+   }
+  ]
+ }
 }

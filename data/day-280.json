@@ -1,0 +1,479 @@
+{
+ "day": 280,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Chắc là đã: must have",
+ "hero": "🔍",
+ "goal": "Suy đoán chuyện đã qua từ dấu vết còn lại.",
+ "vocab": [
+  {
+   "id": "e280-v01",
+   "en": "theory",
+   "vi": "giả thuyết",
+   "emoji": "🧪",
+   "ipa": "ˈθɪri"
+  },
+  {
+   "id": "e280-v02",
+   "en": "suspicion",
+   "vi": "sự ngờ vực",
+   "emoji": "🤨",
+   "ipa": "səˈspɪʃən"
+  },
+  {
+   "id": "e280-v03",
+   "en": "investigate",
+   "vi": "điều tra",
+   "emoji": "🔎",
+   "ipa": "ɪnˈvɛstɪˌɡeɪt"
+  },
+  {
+   "id": "e280-v04",
+   "en": "solve a mystery",
+   "vi": "giải được bí ẩn",
+   "emoji": "🧩",
+   "ipa": "sɑːlv ə ˈmɪstəri"
+  },
+  {
+   "id": "e280-v05",
+   "en": "go missing",
+   "vi": "bỗng dưng mất tích",
+   "emoji": "🫥",
+   "ipa": "ɡoʊ ˈmɪsɪŋ"
+  },
+  {
+   "id": "e280-v06",
+   "en": "deliberately",
+   "vi": "một cách cố tình",
+   "emoji": "😏",
+   "ipa": "dɪˈlɪbərətli"
+  },
+  {
+   "id": "e280-v07",
+   "en": "by accident",
+   "vi": "do vô ý",
+   "emoji": "🙊",
+   "ipa": "baɪ ˈæksɪdənt"
+  },
+  {
+   "id": "e280-v08",
+   "en": "overhear",
+   "vi": "nghe lỏm được",
+   "emoji": "👂",
+   "ipa": "ˌoʊvərˈhɪr"
+  },
+  {
+   "id": "e280-v09",
+   "en": "trace",
+   "vi": "dấu tích",
+   "emoji": "👣",
+   "ipa": "treɪs"
+  },
+  {
+   "id": "e280-v10",
+   "en": "forgetful",
+   "vi": "hay quên",
+   "emoji": "🤷",
+   "ipa": "fərˈɡɛtfəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e280-p01",
+   "en": "Someone must have borrowed it.",
+   "vi": "Chắc có ai đã mượn rồi.",
+   "reply_en": "Without asking?"
+  },
+  {
+   "id": "e280-p02",
+   "en": "You might have left it at the shop.",
+   "vi": "Có lẽ bạn để quên ở tiệm.",
+   "reply_en": "I'll call them."
+  },
+  {
+   "id": "e280-p03",
+   "en": "It can't have walked away by itself.",
+   "vi": "Nó không thể tự đi mất được.",
+   "reply_en": "Obviously."
+  },
+  {
+   "id": "e280-p04",
+   "en": "They may not have heard us.",
+   "vi": "Có khi họ không nghe thấy mình.",
+   "reply_en": "Try again."
+  }
+ ],
+ "grammar_tip": {
+  "title": "must, might, can't + have + phân từ",
+  "explain_vi": "must have: gần như chắc là đã. might, may, could have: có lẽ đã. can't, couldn't have: không thể nào đã.",
+  "examples": [
+   "She must have left.",
+   "He can't have seen it."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e280-v06",
+   "say": "deliberately",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "một cách cố tình",
+    "điều tra",
+    "sự ngờ vực"
+   ],
+   "answer": "một cách cố tình",
+   "show": "deliberately: một cách cố tình"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e280-v10",
+   "say": "forgetful",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sự ngờ vực",
+    "nghe lỏm được",
+    "hay quên"
+   ],
+   "answer": "hay quên",
+   "show": "forgetful: hay quên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e280-v08",
+   "say": "overhear",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "theory",
+    "overhear",
+    "solve a mystery"
+   ],
+   "answer": "overhear",
+   "show": "overhear: nghe lỏm được"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e280-v01",
+   "say": "theory",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "overhear",
+    "theory",
+    "trace"
+   ],
+   "answer": "theory",
+   "show": "theory: giả thuyết"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "investigate",
+     "điều tra"
+    ],
+    [
+     "theory",
+     "giả thuyết"
+    ],
+    [
+     "deliberately",
+     "một cách cố tình"
+    ],
+    [
+     "trace",
+     "dấu tích"
+    ],
+    [
+     "forgetful",
+     "hay quên"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giải được bí ẩn",
+   "options": [
+    "solve a mystery",
+    "overhear",
+    "investigate"
+   ],
+   "answer": "solve a mystery"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "điều tra",
+   "options": [
+    "go missing",
+    "theory",
+    "investigate"
+   ],
+   "answer": "investigate"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He ___ have done it. He was with me all evening.",
+   "options": [
+    "should",
+    "can't",
+    "must"
+   ],
+   "answer": "can't",
+   "show": "He can't have done it. He was with me all evening."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I can't find my pen. I might have ___ it at work.",
+   "options": [
+    "left",
+    "leave",
+    "leaving"
+   ],
+   "answer": "left",
+   "show": "I can't find my pen. I might have left it at work."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The streets are wet. It ___ have rained in the night.",
+   "options": [
+    "should",
+    "must",
+    "can't"
+   ],
+   "answer": "must",
+   "show": "The streets are wet. It must have rained in the night."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She didn't answer. She may not have ___ the phone.",
+   "options": [
+    "heard",
+    "hearing",
+    "hear"
+   ],
+   "answer": "heard",
+   "show": "She didn't answer. She may not have heard the phone."
+  },
+  {
+   "type": "arrange",
+   "vi": "Có khi họ không nghe thấy mình.",
+   "words": [
+    "not",
+    "heard",
+    "have",
+    "us",
+    "they",
+    "may"
+   ],
+   "answer": "they may not have heard us",
+   "show": "They may not have heard us."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nó không thể tự đi mất được.",
+   "words": [
+    "it",
+    "by",
+    "itself",
+    "have",
+    "can't",
+    "walked",
+    "away"
+   ],
+   "answer": "it can't have walked away by itself",
+   "show": "It can't have walked away by itself."
+  },
+  {
+   "type": "type",
+   "audio_id": "e280-p01",
+   "say": "Someone must have borrowed it.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Someone must have borrowed it."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e280-d01",
+     "who": "A",
+     "en": "My bicycle's gone. It was right by the gate.",
+     "vi": ""
+    },
+    {
+     "id": "e280-d02",
+     "who": "B",
+     "en": "Somebody must have taken it.",
+     "vi": ""
+    },
+    {
+     "id": "e280-d03",
+     "who": "A",
+     "en": "Stolen? In this lane?",
+     "vi": ""
+    },
+    {
+     "id": "e280-d04",
+     "who": "B",
+     "en": "Or you might not have brought it home.",
+     "vi": ""
+    },
+    {
+     "id": "e280-d05",
+     "who": "A",
+     "en": "I couldn't have walked. I had two bags of rice.",
+     "vi": ""
+    },
+    {
+     "id": "e280-d06",
+     "who": "B",
+     "en": "Did you take a motorbike taxi?",
+     "vi": ""
+    },
+    {
+     "id": "e280-d07",
+     "who": "A",
+     "en": "Oh. Yes, I did. From the market.",
+     "vi": ""
+    },
+    {
+     "id": "e280-d08",
+     "who": "B",
+     "en": "Then your bicycle must have spent a quiet night there.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What has gone missing?",
+     "options": [
+      "A motorbike",
+      "A bag of rice",
+      "A bicycle"
+     ],
+     "answer": "A bicycle"
+    },
+    {
+     "q": "Where is it probably?",
+     "options": [
+      "At the market",
+      "At a neighbor's house",
+      "In the river"
+     ],
+     "answer": "At the market"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r280",
+   "text": "Every morning for a week, Mr. Loc found a single guava on his doorstep. His wife said that it must have fallen from a tree. There is no guava tree within a kilometer. His daughter thought that a secret admirer might have left it. Mr. Loc liked this theory very much, and his wife liked it far less. A neighbor suggested that it could be a debt, returned in small pieces. On the eighth morning Mr. Loc sat behind the curtain with a cup of coffee. He must have fallen asleep, because when he opened his eyes there was the guava, and also a monkey, which had escaped from a house across the river. It was eating his bread. It left the guava, bowed very slightly, or so he says, and walked away.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did Mr. Loc find each morning?",
+     "options": [
+      "A guava",
+      "A loaf of bread",
+      "A letter"
+     ],
+     "answer": "A guava"
+    },
+    {
+     "q": "Who had been leaving it?",
+     "options": [
+      "A secret admirer",
+      "A monkey",
+      "A neighbor"
+     ],
+     "answer": "A monkey"
+    },
+    {
+     "q": "What did the monkey eat?",
+     "options": [
+      "A cookie",
+      "The guava",
+      "Mr. Loc's bread"
+     ],
+     "answer": "Mr. Loc's bread"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chắc anh ấy đã quên.",
+    "answers": [
+     "He must have forgotten."
+    ]
+   },
+   {
+    "vi": "Cô ấy không thể nào đã đi rồi.",
+    "answers": [
+     "She cannot have left already.",
+     "She cannot have gone already.",
+     "She could not have left already.",
+     "She could not have gone already.",
+     "She cannot have left yet."
+    ]
+   },
+   {
+    "audio_id": "e280-d01",
+    "answers": [
+     "My bicycle's gone. It was right by the gate."
+    ]
+   },
+   {
+    "audio_id": "e280-d03",
+    "answers": [
+     "Stolen? In this lane?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Một món đồ trong nhà biến mất. Viết các khả năng. Dùng \"must have\", \"might have\", \"can't have\".",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Cùng đoán xem chiếc xe đạp biến đi đâu",
+  "role": "người hàng xóm mê phá án"
+ },
+ "pron": {
+  "title": "should have nghe như should've",
+  "explain": "Trong lời nói, have sau should, could, would, must đọc rất nhẹ thành /əv/. Đừng đọc rõ thành \"háp\", cũng đừng viết nhầm thành of.",
+  "words": [
+   {
+    "id": "w47-01",
+    "en": "should have",
+    "ipa": "ʃʊd hæv"
+   },
+   {
+    "id": "w47-02",
+    "en": "could have",
+    "ipa": "kʊd hæv"
+   },
+   {
+    "id": "w47-03",
+    "en": "would have",
+    "ipa": "wʊd hæv"
+   },
+   {
+    "id": "w47-04",
+    "en": "must have",
+    "ipa": "mʌst hæv"
+   },
+   {
+    "id": "w47-05",
+    "en": "might have",
+    "ipa": "maɪt hæv"
+   },
+   {
+    "id": "w47-06",
+    "en": "I should have known",
+    "ipa": "aɪ ʃʊd hæv noʊn"
+   }
+  ]
+ }
+}

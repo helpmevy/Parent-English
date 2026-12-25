@@ -1,263 +1,457 @@
 {
-  "day": 155,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Giải thích cách làm một việc",
-  "hero": "🛠️",
-  "goal": "Cuối ngày bạn có thể: giải thích từng bước cách làm một việc.",
-  "vocab": [
-    {
-      "id": "d155-v01",
-      "en": "first of all",
-      "vi": "trước hết",
-      "emoji": "🛠️"
-    },
-    {
-      "id": "d155-v02",
-      "en": "make sure",
-      "vi": "đảm bảo",
-      "emoji": "🛠️"
-    },
-    {
-      "id": "d155-v03",
-      "en": "step by step",
-      "vi": "từng bước một",
-      "emoji": "🛠️"
-    },
-    {
-      "id": "d155-v04",
-      "en": "be careful",
-      "vi": "cẩn thận",
-      "emoji": "🛠️"
-    },
-    {
-      "id": "d155-v05",
-      "en": "once you've",
-      "vi": "khi bạn đã",
-      "emoji": "🛠️"
-    },
-    {
-      "id": "d155-v06",
-      "en": "otherwise",
-      "vi": "nếu không thì",
-      "emoji": "🛠️"
-    },
-    {
-      "id": "d155-v07",
-      "en": "the key is",
-      "vi": "mấu chốt là",
-      "emoji": "🛠️"
-    },
-    {
-      "id": "d155-v08",
-      "en": "that's it",
-      "vi": "vậy là xong",
-      "emoji": "🛠️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d155-p01",
-      "en": "First of all, make sure you have everything ready.",
-      "vi": "Trước hết, hãy đảm bảo mọi thứ đã sẵn sàng.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d155-p02",
-      "en": "Once you've finished, check it again.",
-      "vi": "Khi làm xong, hãy kiểm tra lại.",
-      "reply_en": "Alright."
-    },
-    {
-      "id": "d155-p03",
-      "en": "Be careful, otherwise it might break.",
-      "vi": "Cẩn thận, nếu không nó có thể hỏng.",
-      "reply_en": "I will."
-    },
-    {
-      "id": "d155-p04",
-      "en": "The key is to go step by step.",
-      "vi": "Mấu chốt là làm từng bước.",
-      "reply_en": "That makes sense."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Hướng dẫn rõ ràng",
-    "explain_vi": "Mệnh lệnh + từ nối (first of all, then, once you've..., finally). Dùng otherwise để cảnh báo hậu quả. Hỏi lại: Does that make sense?",
-    "examples": [
-      "Does that make sense?"
-    ]
+ "day": 155,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Kể trọn một câu chuyện",
+ "hero": "📖",
+ "goal": "Mở đầu, diễn biến, cao trào rồi kết thúc có cảm xúc.",
+ "vocab": [
+  {
+   "id": "e155-v01",
+   "en": "to begin with",
+   "vi": "mở màn là",
+   "emoji": "🎬",
+   "ipa": "tuː bɪˈɡɪn wɪð"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d155-v01",
-      "options": [
-        "first of all",
-        "the key is",
-        "that's it"
-      ],
-      "answer": "first of all"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d155-v06",
-      "options": [
-        "that's it",
-        "first of all",
-        "otherwise"
-      ],
-      "answer": "otherwise"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d155-v03",
-      "options": [
-        "the key is",
-        "step by step",
-        "once you've"
-      ],
-      "answer": "step by step"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d155-v04",
-      "options": [
-        "the key is",
-        "be careful",
-        "once you've"
-      ],
-      "answer": "be careful"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "make sure",
-          "đảm bảo"
-        ],
-        [
-          "that's it",
-          "vậy là xong"
-        ],
-        [
-          "otherwise",
-          "nếu không thì"
-        ],
-        [
-          "step by step",
-          "từng bước một"
-        ],
-        [
-          "the key is",
-          "mấu chốt là"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "vậy là xong",
-      "options": [
-        "step by step",
-        "that's it",
-        "once you've"
-      ],
-      "answer": "that's it"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "khi bạn đã",
-      "options": [
-        "make sure",
-        "first of all",
-        "once you've"
-      ],
-      "answer": "once you've"
-    },
-    {
-      "type": "arrange",
-      "vi": "Trước hết, hãy đảm bảo mọi thứ đã sẵn sàng.",
-      "words": [
-        "ready.",
-        "First",
-        "sure",
-        "of",
-        "make",
-        "you",
-        "all,",
-        "everything",
-        "have"
-      ],
-      "answer": "First of all, make sure you have everything ready."
-    },
-    {
-      "type": "arrange",
-      "vi": "Khi làm xong, hãy kiểm tra lại.",
-      "words": [
-        "Once",
-        "again.",
-        "finished,",
-        "check",
-        "you've",
-        "it"
-      ],
-      "answer": "Once you've finished, check it again."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cẩn thận, nếu không nó có thể hỏng.",
-      "words": [
-        "it",
-        "might",
-        "break.",
-        "otherwise",
-        "Be",
-        "careful,"
-      ],
-      "answer": "Be careful, otherwise it might break."
-    },
-    {
-      "type": "arrange",
-      "vi": "Mấu chốt là làm từng bước.",
-      "words": [
-        "is",
-        "to",
-        "step",
-        "step.",
-        "The",
-        "by",
-        "go",
-        "key"
-      ],
-      "answer": "The key is to go step by step."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "First of all, make sure you ____ everything ready.",
-      "options": [
-        "have",
-        "otherwise"
-      ],
-      "answer": "have"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Once you've finished, check it ____.",
-      "options": [
-        "otherwise",
-        "again"
-      ],
-      "answer": "again"
-    }
-  ],
-  "review_from": [
-    153,
-    154
-  ],
-  "speaking": {
-    "scenario_vi": "Giải thích từng bước cách làm một việc",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 155/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Giải thích từng bước cách làm một việc\nTÌNH HUỐNG: Giải thích từng bước cách làm một việc. Bạn đóng vai người học việc; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): First of all, make sure you have everything ready.; Once you've finished, check it again.; Be careful, otherwise it might break.; The key is to go step by step.; first of all; make sure; step by step; be careful\nCỤM CŨ CẦN GÀI LẠI: My grandmother is the person I admire most.; She is generous and always helps others.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e155-v02",
+   "en": "meanwhile",
+   "vi": "trong lúc đó",
+   "emoji": "⏸️",
+   "ipa": "ˈmiːnwaɪl"
+  },
+  {
+   "id": "e155-v03",
+   "en": "at last",
+   "vi": "mãi rồi cũng",
+   "emoji": "🏁",
+   "ipa": "æt læst"
+  },
+  {
+   "id": "e155-v04",
+   "en": "to my surprise",
+   "vi": "điều làm tôi bất ngờ là",
+   "emoji": "😯",
+   "ipa": "tuː maɪ sərˈpraɪz"
+  },
+  {
+   "id": "e155-v05",
+   "en": "to make things worse",
+   "vi": "tệ hại hơn là",
+   "emoji": "📉",
+   "ipa": "tuː meɪk θɪŋz wɜːrs"
+  },
+  {
+   "id": "e155-v06",
+   "en": "solve",
+   "vi": "giải quyết",
+   "emoji": "🧩",
+   "ipa": "sɑːlv"
+  },
+  {
+   "id": "e155-v07",
+   "en": "relieved",
+   "vi": "nhẹ cả người",
+   "emoji": "😮‍💨",
+   "ipa": "rɪˈliːvd"
+  },
+  {
+   "id": "e155-v08",
+   "en": "lesson",
+   "vi": "bài học",
+   "emoji": "📘",
+   "ipa": "ˈlɛsən"
+  },
+  {
+   "id": "e155-v09",
+   "en": "ever since",
+   "vi": "kể từ đó đến nay",
+   "emoji": "🔁",
+   "ipa": "ˈɛvər sɪns"
+  },
+  {
+   "id": "e155-v10",
+   "en": "gas",
+   "vi": "xăng",
+   "emoji": "⛽",
+   "ipa": "ɡæs"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e155-p01",
+   "en": "To begin with, I missed the last bus.",
+   "vi": "Mở màn là tôi lỡ chuyến xe cuối.",
+   "reply_en": "Oh no. Then what?"
+  },
+  {
+   "id": "e155-p02",
+   "en": "To make things worse, my phone was dead.",
+   "vi": "Tệ hơn nữa, điện thoại hết pin.",
+   "reply_en": "That's awful."
+  },
+  {
+   "id": "e155-p03",
+   "en": "To my surprise, a stranger offered me a ride.",
+   "vi": "Bất ngờ thay, một người lạ cho tôi đi nhờ.",
+   "reply_en": "How kind!"
+  },
+  {
+   "id": "e155-p04",
+   "en": "I was so relieved when I got home.",
+   "vi": "Về đến nhà tôi nhẹ cả người.",
+   "reply_en": "I bet you were."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Dàn ý kể chuyện",
+  "explain_vi": "Bối cảnh (was doing), sự việc (quá khứ đơn), rắc rối thêm (to make things worse), cách giải quyết, cảm xúc và bài học.",
+  "examples": [
+   "The lesson is simple.",
+   "Ever since then, I always check."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e155-v04",
+   "say": "to my surprise",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "điều làm tôi bất ngờ là",
+    "mãi rồi cũng",
+    "giải quyết"
+   ],
+   "answer": "điều làm tôi bất ngờ là",
+   "show": "to my surprise: điều làm tôi bất ngờ là"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e155-v09",
+   "say": "ever since",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mãi rồi cũng",
+    "điều làm tôi bất ngờ là",
+    "kể từ đó đến nay"
+   ],
+   "answer": "kể từ đó đến nay",
+   "show": "ever since: kể từ đó đến nay"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e155-v05",
+   "say": "to make things worse",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "to make things worse",
+    "to begin with",
+    "meanwhile"
+   ],
+   "answer": "to make things worse",
+   "show": "to make things worse: tệ hại hơn là"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e155-v02",
+   "say": "meanwhile",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "relieved",
+    "to make things worse",
+    "meanwhile"
+   ],
+   "answer": "meanwhile",
+   "show": "meanwhile: trong lúc đó"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "to make things worse",
+     "tệ hại hơn là"
+    ],
+    [
+     "to my surprise",
+     "điều làm tôi bất ngờ là"
+    ],
+    [
+     "solve",
+     "giải quyết"
+    ],
+    [
+     "meanwhile",
+     "trong lúc đó"
+    ],
+    [
+     "lesson",
+     "bài học"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhẹ cả người",
+   "options": [
+    "to make things worse",
+    "to my surprise",
+    "relieved"
+   ],
+   "answer": "relieved"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mở màn là",
+   "options": [
+    "to my surprise",
+    "at last",
+    "to begin with"
+   ],
+   "answer": "to begin with"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I was so ___ when I found my keys.",
+   "options": [
+    "relieved",
+    "relieve",
+    "relief"
+   ],
+   "answer": "relieved",
+   "show": "I was so relieved when I found my keys."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Ever ___, I've always charged my phone.",
+   "options": [
+    "for",
+    "since",
+    "after"
+   ],
+   "answer": "since",
+   "show": "Ever since, I've always charged my phone."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "To ___ things worse, it started to rain.",
+   "options": [
+    "make",
+    "do",
+    "get"
+   ],
+   "answer": "make",
+   "show": "To make things worse, it started to rain."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ my surprise, the door was open.",
+   "options": [
+    "At",
+    "For",
+    "To"
+   ],
+   "answer": "To",
+   "show": "To my surprise, the door was open."
+  },
+  {
+   "type": "arrange",
+   "vi": "Về đến nhà tôi nhẹ cả người.",
+   "words": [
+    "I",
+    "relieved",
+    "when",
+    "so",
+    "was",
+    "I",
+    "got",
+    "home"
+   ],
+   "answer": "I was so relieved when I got home",
+   "show": "I was so relieved when I got home."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tệ hơn nữa, điện thoại hết pin.",
+   "words": [
+    "things",
+    "make",
+    "was",
+    "worse",
+    "phone",
+    "my",
+    "dead",
+    "to"
+   ],
+   "answer": "to make things worse my phone was dead",
+   "show": "To make things worse, my phone was dead."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e155-d01",
+     "who": "A",
+     "en": "Why are you so wet?",
+     "vi": "Sao bạn ướt sũng thế?"
+    },
+    {
+     "id": "e155-d02",
+     "who": "B",
+     "en": "Long story. To begin with, I missed the last bus.",
+     "vi": "Chuyện dài. Mở màn là lỡ chuyến xe cuối."
+    },
+    {
+     "id": "e155-d03",
+     "who": "A",
+     "en": "Couldn't you call someone?",
+     "vi": "Không gọi được ai à?"
+    },
+    {
+     "id": "e155-d04",
+     "who": "B",
+     "en": "My phone was dead. And to make things worse, it poured.",
+     "vi": "Điện thoại hết pin. Tệ hơn nữa là mưa như trút."
+    },
+    {
+     "id": "e155-d05",
+     "who": "A",
+     "en": "So how did you get here?",
+     "vi": "Thế làm sao về được?"
+    },
+    {
+     "id": "e155-d06",
+     "who": "B",
+     "en": "A kind grandmother took me on her motorbike.",
+     "vi": "Một bác gái tốt bụng chở mình bằng xe máy."
+    },
+    {
+     "id": "e155-d07",
+     "who": "A",
+     "en": "The lesson: carry an umbrella!",
+     "vi": "Bài học: mang ô đi!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What did the speaker miss?",
+     "options": [
+      "The last bus",
+      "A phone call",
+      "Dinner"
+     ],
+     "answer": "The last bus"
+    },
+    {
+     "q": "Who helped the speaker?",
+     "options": [
+      "A taxi driver",
+      "A kind grandmother",
+      "A police officer"
+     ],
+     "answer": "A kind grandmother"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r155",
+   "text": "Last winter I was driving home from my sister's house when my car stopped on a dark road. To begin with, I didn't worry. Then I saw that my phone had no signal. After an hour, a truck stopped. The driver looked at my car and laughed: I had no gas. He gave me five liters from his own truck and didn't want any money. \"Just help the next person,\" he said. Two weeks later, I saw a young woman next to a motorbike in the rain. I stopped, of course. She had no gas either. When she tried to pay me, I heard myself say the same words: \"Just help the next person.\" Ever since, I have checked my gas every morning.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did the car stop?",
+     "options": [
+      "It had no gas",
+      "The engine was broken",
+      "A tire was flat"
+     ],
+     "answer": "It had no gas"
+    },
+    {
+     "q": "What does the writer do now?",
+     "options": [
+      "Never visits the sister",
+      "Checks the gas every morning",
+      "Takes the bus"
+     ],
+     "answer": "Checks the gas every morning"
+    },
+    {
+     "q": "What did the truck driver want?",
+     "options": [
+      "Fifty dollars",
+      "Only that the writer helps someone else",
+      "A ride home"
+     ],
+     "answer": "Only that the writer helps someone else"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tệ hơn nữa là trời bắt đầu mưa.",
+    "answers": [
+     "To make things worse, it started to rain.",
+     "To make things worse, it started raining."
+    ]
+   },
+   {
+    "vi": "Về đến nhà tôi nhẹ cả người.",
+    "answers": [
+     "I was relieved when I got home.",
+     "I felt relieved when I got home."
+    ]
+   },
+   {
+    "audio_id": "e155-d07",
+    "answers": [
+     "The lesson: carry an umbrella!"
+    ]
+   },
+   {
+    "audio_id": "e155-d03",
+    "answers": [
+     "Couldn't you call someone?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể trọn một chuyện nhỏ: mở đầu, sự cố, kết thúc, cảm xúc.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể một sự cố từ đầu đến cuối và trả lời câu hỏi",
+  "role": "một người bạn tò mò hỏi dồn"
+ },
+ "pron": {
+  "title": "going to nói nhanh: gonna",
+  "explain": "Khi nói nhanh, going to + động từ thường thành gonna. Cần nghe ra; khi viết vẫn viết going to.",
+  "words": [
+   {
+    "id": "w26-01",
+    "en": "I'm going to",
+    "ipa": "aɪm ɡoʊɪŋ tuː"
+   },
+   {
+    "id": "w26-02",
+    "en": "it's going to",
+    "ipa": "ɪts ɡoʊɪŋ tuː"
+   },
+   {
+    "id": "w26-03",
+    "en": "are you going to",
+    "ipa": "ɑːr juː ɡoʊɪŋ tuː"
+   },
+   {
+    "id": "w26-04",
+    "en": "we're going to",
+    "ipa": "wɪr ɡoʊɪŋ tuː"
+   }
+  ]
+ }
 }

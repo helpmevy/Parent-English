@@ -1,0 +1,471 @@
+{
+ "day": 287,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Tin kinh tế",
+ "hero": "🗞️",
+ "goal": "Nghe hiểu và bàn về giá cả, việc làm, thuế.",
+ "vocab": [
+  {
+   "id": "e287-v01",
+   "en": "economy",
+   "vi": "nền kinh tế",
+   "emoji": "🏦",
+   "ipa": "ɪˈkɑːnəmi"
+  },
+  {
+   "id": "e287-v02",
+   "en": "unemployment",
+   "vi": "nạn thất nghiệp",
+   "emoji": "🪑",
+   "ipa": "ʌnɛmˈplɔɪmənt"
+  },
+  {
+   "id": "e287-v03",
+   "en": "wages",
+   "vi": "tiền công",
+   "emoji": "💵",
+   "ipa": "ˈweɪdʒɪz"
+  },
+  {
+   "id": "e287-v04",
+   "en": "growth",
+   "vi": "sự tăng trưởng",
+   "emoji": "🌱",
+   "ipa": "ɡroʊθ"
+  },
+  {
+   "id": "e287-v05",
+   "en": "tax",
+   "vi": "thuế",
+   "emoji": "🧾",
+   "ipa": "tæks"
+  },
+  {
+   "id": "e287-v06",
+   "en": "government",
+   "vi": "chính phủ",
+   "emoji": "🏛️",
+   "ipa": "ˈɡʌvərnmənt"
+  },
+  {
+   "id": "e287-v07",
+   "en": "supply",
+   "vi": "nguồn cung",
+   "emoji": "📦",
+   "ipa": "səˈplaɪ"
+  },
+  {
+   "id": "e287-v08",
+   "en": "demand",
+   "vi": "nhu cầu thị trường",
+   "emoji": "🛒",
+   "ipa": "dɪˈmænd"
+  },
+  {
+   "id": "e287-v09",
+   "en": "recession",
+   "vi": "suy thoái",
+   "emoji": "📉",
+   "ipa": "rɪˈsɛʃən"
+  },
+  {
+   "id": "e287-v10",
+   "en": "fuel",
+   "vi": "nhiên liệu",
+   "emoji": "⛽",
+   "ipa": "fjuːəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e287-p01",
+   "en": "Fuel prices are going up again.",
+   "vi": "Giá nhiên liệu lại sắp tăng.",
+   "reply_en": "Since when?"
+  },
+  {
+   "id": "e287-p02",
+   "en": "The government is going to cut the tax.",
+   "vi": "Chính phủ sắp giảm thuế.",
+   "reply_en": "About time."
+  },
+  {
+   "id": "e287-p03",
+   "en": "Wages haven't kept up with prices.",
+   "vi": "Tiền công không theo kịp giá cả.",
+   "reply_en": "You can feel it."
+  },
+  {
+   "id": "e287-p04",
+   "en": "When supply falls, prices usually rise.",
+   "vi": "Nguồn cung giảm thì giá thường tăng.",
+   "reply_en": "Simple enough."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Văn phong bản tin",
+  "explain_vi": "Tin tức hay dùng hiện tại hoàn thành và bị động: Prices have been raised. Dự báo: is expected to, is likely to.",
+  "examples": [
+   "Wages are expected to rise.",
+   "A new tax has been announced."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e287-v08",
+   "say": "demand",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhu cầu thị trường",
+    "thuế",
+    "nền kinh tế"
+   ],
+   "answer": "nhu cầu thị trường",
+   "show": "demand: nhu cầu thị trường"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e287-v02",
+   "say": "unemployment",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sự tăng trưởng",
+    "thuế",
+    "nạn thất nghiệp"
+   ],
+   "answer": "nạn thất nghiệp",
+   "show": "unemployment: nạn thất nghiệp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e287-v09",
+   "say": "recession",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "recession",
+    "economy",
+    "government"
+   ],
+   "answer": "recession",
+   "show": "recession: suy thoái"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e287-v10",
+   "say": "fuel",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "fuel",
+    "demand",
+    "wages"
+   ],
+   "answer": "fuel",
+   "show": "fuel: nhiên liệu"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "government",
+     "chính phủ"
+    ],
+    [
+     "tax",
+     "thuế"
+    ],
+    [
+     "fuel",
+     "nhiên liệu"
+    ],
+    [
+     "unemployment",
+     "nạn thất nghiệp"
+    ],
+    [
+     "growth",
+     "sự tăng trưởng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nguồn cung",
+   "options": [
+    "growth",
+    "economy",
+    "supply"
+   ],
+   "answer": "supply"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chính phủ",
+   "options": [
+    "demand",
+    "economy",
+    "government"
+   ],
+   "answer": "government"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Wages haven't kept up ___ prices.",
+   "options": [
+    "to",
+    "for",
+    "with"
+   ],
+   "answer": "with",
+   "show": "Wages haven't kept up with prices."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There's a high ___ for cheap apartments.",
+   "options": [
+    "demand",
+    "request",
+    "supply"
+   ],
+   "answer": "demand",
+   "show": "There's a high demand for cheap apartments."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Prices are expected ___ rise next month.",
+   "options": [
+    "to",
+    "will",
+    "for"
+   ],
+   "answer": "to",
+   "show": "Prices are expected to rise next month."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The tax has been ___ by two percent.",
+   "options": [
+    "cut",
+    "cuts",
+    "cutting"
+   ],
+   "answer": "cut",
+   "show": "The tax has been cut by two percent."
+  },
+  {
+   "type": "arrange",
+   "vi": "Giá nhiên liệu lại sắp tăng.",
+   "words": [
+    "are",
+    "going",
+    "up",
+    "fuel",
+    "prices",
+    "again"
+   ],
+   "answer": "fuel prices are going up again",
+   "show": "Fuel prices are going up again."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chính phủ sắp giảm thuế.",
+   "words": [
+    "to",
+    "the",
+    "cut",
+    "government",
+    "going",
+    "is",
+    "tax",
+    "the"
+   ],
+   "answer": "the government is going to cut the tax",
+   "show": "The government is going to cut the tax."
+  },
+  {
+   "type": "type",
+   "audio_id": "e287-p01",
+   "say": "Fuel prices are going up again.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Fuel prices are going up again."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e287-d01",
+     "who": "A",
+     "en": "Did you hear the news? Fuel is going up on Friday.",
+     "vi": ""
+    },
+    {
+     "id": "e287-d02",
+     "who": "B",
+     "en": "Again? By how much?",
+     "vi": ""
+    },
+    {
+     "id": "e287-d03",
+     "who": "A",
+     "en": "About eight percent.",
+     "vi": ""
+    },
+    {
+     "id": "e287-d04",
+     "who": "B",
+     "en": "Then delivery costs will rise, and so will everything else.",
+     "vi": ""
+    },
+    {
+     "id": "e287-d05",
+     "who": "A",
+     "en": "The government says it may lower the fuel tax.",
+     "vi": ""
+    },
+    {
+     "id": "e287-d06",
+     "who": "B",
+     "en": "When?",
+     "vi": ""
+    },
+    {
+     "id": "e287-d07",
+     "who": "A",
+     "en": "\"In due course.\"",
+     "vi": ""
+    },
+    {
+     "id": "e287-d08",
+     "who": "B",
+     "en": "I'd better fill the tank before Friday and not wait for due course.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "When will fuel prices rise?",
+     "options": [
+      "Next year",
+      "In a month",
+      "On Friday"
+     ],
+     "answer": "On Friday"
+    },
+    {
+     "q": "What will the second speaker do?",
+     "options": [
+      "Wait for the tax cut",
+      "Fill the tank before Friday",
+      "Sell the motorbike"
+     ],
+     "answer": "Fill the tank before Friday"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r287",
+   "text": "Here is the business news. The economy grew by just over six percent in the past year, mainly because of exports of electronics, furniture and farm products. Unemployment remains low, although many young graduates say that they cannot find work in their own field. Average wages have risen by four percent. However, food prices have risen by almost as much, so families may not feel any richer. The government is expected to announce changes to income tax before the summer. Meanwhile, the price of coffee has reached its highest level in years, which is good news for growers in the highlands and bad news for nearly everyone who gets up early. And now the weather, where we also expect prices, sorry, temperatures, to rise.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What mainly caused the growth?",
+     "options": [
+      "Exports of goods",
+      "Tourism only",
+      "Higher taxes"
+     ],
+     "answer": "Exports of goods"
+    },
+    {
+     "q": "Why might families not feel richer?",
+     "options": [
+      "There are no jobs at all",
+      "Food prices rose nearly as much as pay",
+      "Wages have fallen"
+     ],
+     "answer": "Food prices rose nearly as much as pay"
+    },
+    {
+     "q": "Who is happy about the price of coffee?",
+     "options": [
+      "People who get up early",
+      "Growers in the highlands",
+      "Young graduates"
+     ],
+     "answer": "Growers in the highlands"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Giá cà phê đã tăng.",
+    "answers": [
+     "The price of coffee has gone up.",
+     "Coffee prices have risen.",
+     "The price of coffee has risen.",
+     "Coffee prices have gone up."
+    ]
+   },
+   {
+    "vi": "Chính phủ dự kiến sẽ giảm thuế.",
+    "answers": [
+     "The government is expected to cut taxes.",
+     "The government is expected to reduce taxes.",
+     "The government is expected to lower taxes."
+    ]
+   },
+   {
+    "audio_id": "e287-d07",
+    "answers": [
+     "\"In due course.\""
+    ]
+   },
+   {
+    "audio_id": "e287-d05",
+    "answers": [
+     "The government says it may lower the fuel tax."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Giá xăng sắp tăng. Viết bản tin ngắn và ảnh hưởng đến nhà bạn.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bàn tin giá xăng sắp tăng",
+  "role": "một đồng nghiệp hay lo xa"
+ },
+ "pron": {
+  "title": "Nhấn để đính chính",
+  "explain": "Muốn sửa thông tin sai, hãy nhấn đúng từ cần sửa: I said fifTEEN, not FIFty. Từ được nhấn đọc to hơn, cao hơn và dài hơn.",
+  "words": [
+   {
+    "id": "w48-01",
+    "en": "thirteen, thirty",
+    "ipa": "θɜːrˈtiːn ˈθɜːrti"
+   },
+   {
+    "id": "w48-02",
+    "en": "fifteen, fifty",
+    "ipa": "fɪfˈtiːn ˈfɪfti"
+   },
+   {
+    "id": "w48-03",
+    "en": "I said Tuesday, not Thursday",
+    "ipa": "aɪ sɛd ˈtuːzdeɪ nɑːt ˈθɜːrzdeɪ"
+   },
+   {
+    "id": "w48-04",
+    "en": "the red one, not the green one",
+    "ipa": "ðə rɛd wʌn nɑːt ðə ɡriːn wʌn"
+   }
+  ]
+ }
+}

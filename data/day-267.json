@@ -1,0 +1,493 @@
+{
+ "day": 267,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Phép lịch sự khi làm khách",
+ "hero": "🎁",
+ "goal": "Hỏi và chỉ dẫn điều nên làm, điều nên tránh.",
+ "vocab": [
+  {
+   "id": "e267-v01",
+   "en": "etiquette",
+   "vi": "phép xã giao",
+   "emoji": "🎩",
+   "ipa": "ˈɛtɪkət"
+  },
+  {
+   "id": "e267-v02",
+   "en": "bow",
+   "vi": "cúi chào",
+   "emoji": "🙇",
+   "ipa": "baʊ"
+  },
+  {
+   "id": "e267-v03",
+   "en": "incense",
+   "vi": "nén hương",
+   "emoji": "🕯️",
+   "ipa": "ˈɪnsɛns"
+  },
+  {
+   "id": "e267-v04",
+   "en": "elders",
+   "vi": "các bậc bề trên",
+   "emoji": "👴",
+   "ipa": "ˈɛldərz"
+  },
+  {
+   "id": "e267-v05",
+   "en": "make a toast",
+   "vi": "nâng ly chúc",
+   "emoji": "🥂",
+   "ipa": "meɪk ə toʊst"
+  },
+  {
+   "id": "e267-v06",
+   "en": "serve",
+   "vi": "gắp mời, dọn mời",
+   "emoji": "🥢",
+   "ipa": "sɜːrv"
+  },
+  {
+   "id": "e267-v07",
+   "en": "offend",
+   "vi": "làm phật lòng",
+   "emoji": "😠",
+   "ipa": "əˈfɛnd"
+  },
+  {
+   "id": "e267-v08",
+   "en": "table manners",
+   "vi": "phép ăn uống",
+   "emoji": "🍽️",
+   "ipa": "ˈteɪbəl ˈmænərz"
+  },
+  {
+   "id": "e267-v09",
+   "en": "envelope",
+   "vi": "phong bì",
+   "emoji": "✉️",
+   "ipa": "ˈɑːnvəˌloʊp"
+  },
+  {
+   "id": "e267-v10",
+   "en": "seat of honor",
+   "vi": "chỗ ngồi trang trọng",
+   "emoji": "🪑",
+   "ipa": "siːt ʌv ˈɑːnər"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e267-p01",
+   "en": "Is it all right to bring wine?",
+   "vi": "Mang rượu đến có được không?",
+   "reply_en": "Fruit is better."
+  },
+  {
+   "id": "e267-p02",
+   "en": "You're expected to wait for the eldest.",
+   "vi": "Theo lệ phải đợi người lớn tuổi nhất cầm đũa trước.",
+   "reply_en": "Good to know."
+  },
+  {
+   "id": "e267-p03",
+   "en": "It's polite to compliment the food.",
+   "vi": "Khen món ăn là phép lịch sự.",
+   "reply_en": "Even if I don't like it?"
+  },
+  {
+   "id": "e267-p04",
+   "en": "Try not to point your feet at the altar.",
+   "vi": "Đừng chĩa chân về phía bàn thờ.",
+   "reply_en": "I'll be careful."
+  }
+ ],
+ "grammar_tip": {
+  "title": "be supposed to, be expected to",
+  "explain_vi": "Theo lệ thường thì nên: You're supposed to..., You're expected to... Phủ định: You're not supposed to... Nhẹ hơn must.",
+  "examples": [
+   "You're supposed to knock.",
+   "We weren't supposed to sit there."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e267-v02",
+   "say": "bow",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "gắp mời, dọn mời",
+    "các bậc bề trên",
+    "cúi chào"
+   ],
+   "answer": "cúi chào",
+   "show": "bow: cúi chào"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e267-v09",
+   "say": "envelope",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chỗ ngồi trang trọng",
+    "phong bì",
+    "phép xã giao"
+   ],
+   "answer": "phong bì",
+   "show": "envelope: phong bì"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e267-v05",
+   "say": "make a toast",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "make a toast",
+    "seat of honor",
+    "etiquette"
+   ],
+   "answer": "make a toast",
+   "show": "make a toast: nâng ly chúc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e267-v07",
+   "say": "offend",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "seat of honor",
+    "offend",
+    "incense"
+   ],
+   "answer": "offend",
+   "show": "offend: làm phật lòng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "envelope",
+     "phong bì"
+    ],
+    [
+     "make a toast",
+     "nâng ly chúc"
+    ],
+    [
+     "serve",
+     "gắp mời, dọn mời"
+    ],
+    [
+     "etiquette",
+     "phép xã giao"
+    ],
+    [
+     "bow",
+     "cúi chào"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chỗ ngồi trang trọng",
+   "options": [
+    "seat of honor",
+    "make a toast",
+    "envelope"
+   ],
+   "answer": "seat of honor"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "các bậc bề trên",
+   "options": [
+    "elders",
+    "table manners",
+    "make a toast"
+   ],
+   "answer": "elders"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Am I supposed to ___ a present?",
+   "options": [
+    "bringing",
+    "bring",
+    "brought"
+   ],
+   "answer": "bring",
+   "show": "Am I supposed to bring a present?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Guests are not expected ___ the dishes.",
+   "options": [
+    "to wash",
+    "washing",
+    "wash"
+   ],
+   "answer": "to wash",
+   "show": "Guests are not expected to wash the dishes."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's rude ___ at people.",
+   "options": [
+    "to point",
+    "point",
+    "for point"
+   ],
+   "answer": "to point",
+   "show": "It's rude to point at people."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You're supposed ___ your shoes outside.",
+   "options": [
+    "leaving",
+    "to leave",
+    "leave"
+   ],
+   "answer": "to leave",
+   "show": "You're supposed to leave your shoes outside."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mang rượu đến có được không?",
+   "words": [
+    "wine",
+    "all",
+    "is",
+    "right",
+    "it",
+    "to",
+    "bring"
+   ],
+   "answer": "is it all right to bring wine",
+   "show": "Is it all right to bring wine?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Khen món ăn là phép lịch sự.",
+   "words": [
+    "compliment",
+    "polite",
+    "to",
+    "food",
+    "it's",
+    "the"
+   ],
+   "answer": "it's polite to compliment the food",
+   "show": "It's polite to compliment the food."
+  },
+  {
+   "type": "type",
+   "audio_id": "e267-p01",
+   "say": "Is it all right to bring wine?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Is it all right to bring wine?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e267-d01",
+     "who": "A",
+     "en": "I've been invited to a death anniversary. What am I supposed to do?",
+     "vi": ""
+    },
+    {
+     "id": "e267-d02",
+     "who": "B",
+     "en": "Bring some fruit or a cake, and give it with both hands.",
+     "vi": ""
+    },
+    {
+     "id": "e267-d03",
+     "who": "A",
+     "en": "Where do I put it?",
+     "vi": ""
+    },
+    {
+     "id": "e267-d04",
+     "who": "B",
+     "en": "Hand it to the host. It'll go on the altar first.",
+     "vi": ""
+    },
+    {
+     "id": "e267-d05",
+     "who": "A",
+     "en": "And when the food comes?",
+     "vi": ""
+    },
+    {
+     "id": "e267-d06",
+     "who": "B",
+     "en": "Wait for the older people to start, and leave the seat facing the door for them.",
+     "vi": ""
+    },
+    {
+     "id": "e267-d07",
+     "who": "A",
+     "en": "What if someone keeps filling my bowl?",
+     "vi": ""
+    },
+    {
+     "id": "e267-d08",
+     "who": "B",
+     "en": "Eat slowly. An empty bowl is an invitation.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What should the guest bring?",
+     "options": [
+      "Money only",
+      "Fruit or a cake",
+      "Flowers and wine"
+     ],
+     "answer": "Fruit or a cake"
+    },
+    {
+     "q": "What does an empty bowl lead to?",
+     "options": [
+      "The guest should wash it",
+      "The guest must leave",
+      "Someone fills it again"
+     ],
+     "answer": "Someone fills it again"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r267",
+   "text": "A foreign teacher once asked me to check his plan for a village wedding. He would arrive exactly at the printed time, shake hands with the bride, give her a wrapped present and leave after an hour. I corrected almost everything. Arrive when the music starts. Put money in an envelope and drop it in the box. Greet the parents first. Expect to be asked whether you are married. As for leaving after an hour, I told him that nobody had managed it yet. He called me the next morning at eleven. His voice was weak. He had stayed for nine hours, sung two songs, and promised to marry three different cousins. \"Was that all right?\" he asked. I told him that it was perfect.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What should the guest do with money?",
+     "options": [
+      "Hand it to the bride",
+      "Wrap it with a ribbon",
+      "Put it in an envelope"
+     ],
+     "answer": "Put it in an envelope"
+    },
+    {
+     "q": "What does the writer say about leaving after an hour?",
+     "options": [
+      "Nobody has managed it yet",
+      "It is necessary",
+      "It is very polite"
+     ],
+     "answer": "Nobody has managed it yet"
+    },
+    {
+     "q": "How long did the teacher stay at the wedding?",
+     "options": [
+      "Two days",
+      "Nine hours",
+      "One hour"
+     ],
+     "answer": "Nine hours"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn nên đợi người lớn ăn trước.",
+    "answers": [
+     "You should wait for your elders to eat first.",
+     "You are supposed to wait for the elders to start eating.",
+     "You should wait for the elders to start first.",
+     "You should let the elders eat first.",
+     "You should wait for the older people to eat first."
+    ]
+   },
+   {
+    "vi": "Tôi có cần mang quà không?",
+    "answers": [
+     "Am I supposed to bring a present?",
+     "Do I need to bring a present?",
+     "Do I need to bring a gift?",
+     "Should I bring a gift?",
+     "Should I bring a present?"
+    ]
+   },
+   {
+    "audio_id": "e267-d03",
+    "answers": [
+     "Where do I put it?"
+    ]
+   },
+   {
+    "audio_id": "e267-d08",
+    "answers": [
+     "Eat slowly. An empty bowl is an invitation."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Dặn một người bạn nước ngoài trước khi đi ăn giỗ: nên làm gì, tránh gì.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Dặn bạn nước ngoài trước khi đi ăn giỗ",
+  "role": "một người bạn sợ làm sai phép"
+ },
+ "pron": {
+  "title": "Âm cuối làm nguyên âm dài hay ngắn",
+  "explain": "Trước âm cuối rung như /b/, /d/, /g/, /v/, /z/, nguyên âm đọc dài hơn: bag dài, back ngắn. Người nghe phân biệt hai từ nhờ độ dài đó, và âm cuối vẫn phải đọc.",
+  "words": [
+   {
+    "id": "w45-01",
+    "en": "bag",
+    "ipa": "bæɡ"
+   },
+   {
+    "id": "w45-02",
+    "en": "back",
+    "ipa": "bæk"
+   },
+   {
+    "id": "w45-03",
+    "en": "bad",
+    "ipa": "bæd"
+   },
+   {
+    "id": "w45-04",
+    "en": "bat",
+    "ipa": "bæt"
+   },
+   {
+    "id": "w45-05",
+    "en": "eyes",
+    "ipa": "aɪz"
+   },
+   {
+    "id": "w45-06",
+    "en": "ice",
+    "ipa": "aɪs"
+   },
+   {
+    "id": "w45-07",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w45-08",
+    "en": "safe",
+    "ipa": "seɪf"
+   }
+  ]
+ }
+}

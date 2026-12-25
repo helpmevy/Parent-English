@@ -1,257 +1,466 @@
 {
-  "day": 95,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Sân bay, check-in",
-  "hero": "✈️",
-  "goal": "Cuối ngày bạn có thể: làm thủ tục ở sân bay.",
-  "vocab": [
-    {
-      "id": "d095-v01",
-      "en": "check in",
-      "vi": "làm thủ tục",
-      "emoji": "🛂"
-    },
-    {
-      "id": "d095-v02",
-      "en": "boarding pass",
-      "vi": "thẻ lên máy bay",
-      "emoji": "🎫"
-    },
-    {
-      "id": "d095-v03",
-      "en": "passport",
-      "vi": "hộ chiếu",
-      "emoji": "🛂"
-    },
-    {
-      "id": "d095-v04",
-      "en": "luggage",
-      "vi": "hành lý",
-      "emoji": "🧳"
-    },
-    {
-      "id": "d095-v05",
-      "en": "gate",
-      "vi": "cửa ra máy bay",
-      "emoji": "🚪"
-    },
-    {
-      "id": "d095-v06",
-      "en": "flight",
-      "vi": "chuyến bay",
-      "emoji": "✈️"
-    },
-    {
-      "id": "d095-v07",
-      "en": "security",
-      "vi": "an ninh",
-      "emoji": "🔒"
-    },
-    {
-      "id": "d095-v08",
-      "en": "window seat",
-      "vi": "ghế cạnh cửa sổ",
-      "emoji": "🪟"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d095-p01",
-      "en": "I'd like to check in, please.",
-      "vi": "Tôi muốn làm thủ tục.",
-      "reply_en": "May I see your passport?"
-    },
-    {
-      "id": "d095-p02",
-      "en": "Do you have any luggage?",
-      "vi": "Bạn có hành lý không?",
-      "reply_en": "Yes, one suitcase."
-    },
-    {
-      "id": "d095-p03",
-      "en": "Could I have a window seat?",
-      "vi": "Cho tôi ghế cạnh cửa sổ được không?",
-      "reply_en": "Sure."
-    },
-    {
-      "id": "d095-p04",
-      "en": "Which gate is it?",
-      "vi": "Cửa số mấy vậy?",
-      "reply_en": "Gate twelve."
-    }
-  ],
-  "grammar_tip": {
-    "title": "May I...? / Could I...?",
-    "explain_vi": "Xin phép lịch sự: May I see your passport? Could I have a window seat? Trả lời: Sure. / Of course. / I'm sorry, but...",
-    "examples": [
-      "Could I have some water?"
-    ]
+ "day": 95,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Đổi kế hoạch phút chót",
+ "hero": "🔀",
+ "goal": "Báo trễ, đổi địa điểm và đề xuất phương án khác.",
+ "vocab": [
+  {
+   "id": "e095-v01",
+   "en": "traffic jam",
+   "vi": "kẹt xe",
+   "emoji": "🚦",
+   "ipa": "ˈtræfɪk dʒæm"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d095-v06",
-      "options": [
-        "window seat",
-        "security",
-        "flight"
-      ],
-      "answer": "flight"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d095-v03",
-      "options": [
-        "window seat",
-        "passport",
-        "security"
-      ],
-      "answer": "passport"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d095-v04",
-      "options": [
-        "check in",
-        "flight",
-        "luggage"
-      ],
-      "answer": "luggage"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d095-v08",
-      "options": [
-        "security",
-        "window seat",
-        "check in"
-      ],
-      "answer": "window seat"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "gate",
-          "cửa ra máy bay"
-        ],
-        [
-          "flight",
-          "chuyến bay"
-        ],
-        [
-          "window seat",
-          "ghế cạnh cửa sổ"
-        ],
-        [
-          "check in",
-          "làm thủ tục"
-        ],
-        [
-          "passport",
-          "hộ chiếu"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "hộ chiếu",
-      "options": [
-        "flight",
-        "passport",
-        "check in"
-      ],
-      "answer": "passport"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "làm thủ tục",
-      "options": [
-        "window seat",
-        "check in",
-        "boarding pass"
-      ],
-      "answer": "check in"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn làm thủ tục.",
-      "words": [
-        "check",
-        "please.",
-        "to",
-        "in,",
-        "like",
-        "I'd"
-      ],
-      "answer": "I'd like to check in, please."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn có hành lý không?",
-      "words": [
-        "have",
-        "luggage?",
-        "Do",
-        "any",
-        "you"
-      ],
-      "answer": "Do you have any luggage?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cho tôi ghế cạnh cửa sổ được không?",
-      "words": [
-        "seat?",
-        "a",
-        "have",
-        "I",
-        "Could",
-        "window"
-      ],
-      "answer": "Could I have a window seat?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cửa số mấy vậy?",
-      "words": [
-        "Which",
-        "it?",
-        "gate",
-        "is"
-      ],
-      "answer": "Which gate is it?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'd like to ____ in, please.",
-      "options": [
-        "check",
-        "luggage",
-        "gate"
-      ],
-      "answer": "check"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Do ____ have any luggage?",
-      "options": [
-        "you",
-        "luggage",
-        "passport"
-      ],
-      "answer": "you"
-    }
-  ],
-  "review_from": [
-    93,
-    94
-  ],
-  "speaking": {
-    "scenario_vi": "Làm thủ tục ở sân bay",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 95/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Làm thủ tục ở sân bay\nTÌNH HUỐNG: Làm thủ tục ở sân bay. Bạn đóng vai nhân viên sân bay; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like to check in, please.; Do you have any luggage?; Could I have a window seat?; Which gate is it?; check in; boarding pass; passport; luggage\nCỤM CŨ CẦN GÀI LẠI: Fill it up, please.; Is there parking near here?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e095-v02",
+   "en": "running late",
+   "vi": "đang bị trễ",
+   "emoji": "🏃",
+   "ipa": "ˈrʌnɪŋ leɪt"
+  },
+  {
+   "id": "e095-v03",
+   "en": "on my way",
+   "vi": "đang trên đường",
+   "emoji": "🛵",
+   "ipa": "ɔːn maɪ weɪ"
+  },
+  {
+   "id": "e095-v04",
+   "en": "instead",
+   "vi": "thay vào đó",
+   "emoji": "🔄",
+   "ipa": "ɪnˈstɛd"
+  },
+  {
+   "id": "e095-v05",
+   "en": "postpone",
+   "vi": "hoãn",
+   "emoji": "⏸️",
+   "ipa": "poʊstˈpoʊn"
+  },
+  {
+   "id": "e095-v06",
+   "en": "meet up",
+   "vi": "gặp mặt",
+   "emoji": "🤝",
+   "ipa": "miːt ʌp"
+  },
+  {
+   "id": "e095-v07",
+   "en": "flat tire",
+   "vi": "xịt lốp",
+   "emoji": "🛞",
+   "ipa": "flæt taɪər"
+  },
+  {
+   "id": "e095-v08",
+   "en": "sudden",
+   "vi": "đột xuất",
+   "emoji": "⚡",
+   "ipa": "ˈsʌdən"
+  },
+  {
+   "id": "e095-v09",
+   "en": "hurry",
+   "vi": "vội",
+   "emoji": "💨",
+   "ipa": "ˈhɜːri"
+  },
+  {
+   "id": "e095-v10",
+   "en": "no rush",
+   "vi": "không cần vội",
+   "emoji": "🧘",
+   "ipa": "noʊ rʌʃ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e095-p01",
+   "en": "I'm sorry, I'm running late.",
+   "vi": "Xin lỗi, tôi đang bị trễ.",
+   "reply_en": "No rush. Take your time."
+  },
+  {
+   "id": "e095-p02",
+   "en": "I'm stuck in a traffic jam.",
+   "vi": "Tôi đang kẹt xe.",
+   "reply_en": "How long will you be?"
+  },
+  {
+   "id": "e095-p03",
+   "en": "Can we meet at the movie theater instead?",
+   "vi": "Mình gặp ở rạp phim được không?",
+   "reply_en": "Sure, that's easier."
+  },
+  {
+   "id": "e095-p04",
+   "en": "Something came up. Can we postpone?",
+   "vi": "Tôi có việc đột xuất. Hoãn được không?",
+   "reply_en": "Of course. Is everything all right?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "someone, anything, nothing...",
+  "explain_vi": "Người: someone, anyone, no one, everyone. Vật: something, anything, nothing, everything. Nhóm some- dùng trong câu khẳng định, any- trong câu hỏi và phủ định, giống some và any. Nhóm no- đã có nghĩa phủ định nên không thêm not. Còn instead of nghĩa là thay vì.",
+  "examples": [
+   "Something came up.",
+   "I don't have anything to do.",
+   "Everyone is here."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e095-v04",
+   "say": "instead",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "vội",
+    "gặp mặt",
+    "thay vào đó"
+   ],
+   "answer": "thay vào đó",
+   "show": "instead: thay vào đó"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e095-v10",
+   "say": "no rush",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thay vào đó",
+    "đang bị trễ",
+    "không cần vội"
+   ],
+   "answer": "không cần vội",
+   "show": "no rush: không cần vội"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e095-v02",
+   "say": "running late",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "on my way",
+    "flat tire",
+    "running late"
+   ],
+   "answer": "running late",
+   "show": "running late: đang bị trễ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e095-v08",
+   "say": "sudden",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sudden",
+    "postpone",
+    "hurry"
+   ],
+   "answer": "sudden",
+   "show": "sudden: đột xuất"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "instead",
+     "thay vào đó"
+    ],
+    [
+     "running late",
+     "đang bị trễ"
+    ],
+    [
+     "hurry",
+     "vội"
+    ],
+    [
+     "postpone",
+     "hoãn"
+    ],
+    [
+     "on my way",
+     "đang trên đường"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hoãn",
+   "options": [
+    "traffic jam",
+    "postpone",
+    "sudden"
+   ],
+   "answer": "postpone"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "vội",
+   "options": [
+    "sudden",
+    "flat tire",
+    "hurry"
+   ],
+   "answer": "hurry"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm on my ___. I'll be there in five minutes.",
+   "options": [
+    "road",
+    "way",
+    "street"
+   ],
+   "answer": "way",
+   "show": "I'm on my way. I'll be there in five minutes."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm ___ in traffic.",
+   "options": [
+    "stuck",
+    "sticking",
+    "stick"
+   ],
+   "answer": "stuck",
+   "show": "I'm stuck in traffic."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The game was ___ because of the rain.",
+   "options": [
+    "postponing",
+    "postponed",
+    "postpone"
+   ],
+   "answer": "postponed",
+   "show": "The game was postponed because of the rain."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm hungry, but there's ___ in the fridge.",
+   "options": [
+    "anything",
+    "nobody",
+    "nothing"
+   ],
+   "answer": "nothing",
+   "show": "I'm hungry, but there's nothing in the fridge."
+  },
+  {
+   "type": "arrange",
+   "vi": "Xin lỗi, tôi đang bị trễ.",
+   "words": [
+    "sorry",
+    "I'm",
+    "running",
+    "I'm",
+    "late"
+   ],
+   "answer": "I'm sorry I'm running late",
+   "show": "I'm sorry, I'm running late."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mình gặp ở rạp phim được không?",
+   "words": [
+    "instead",
+    "the",
+    "Can",
+    "theater",
+    "meet",
+    "we",
+    "movie",
+    "at"
+   ],
+   "answer": "Can we meet at the movie theater instead",
+   "show": "Can we meet at the movie theater instead?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e095-p02",
+   "say": "I'm stuck in a traffic jam.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'm stuck in a traffic jam."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e095-d01",
+     "who": "A",
+     "en": "Hi, where are you? The movie starts in ten minutes.",
+     "vi": "Alô, bạn đâu rồi? Mười phút nữa chiếu phim."
+    },
+    {
+     "id": "e095-d02",
+     "who": "B",
+     "en": "So sorry! I've got a flat tire.",
+     "vi": "Xin lỗi! Xe mình bị xịt lốp."
+    },
+    {
+     "id": "e095-d03",
+     "who": "A",
+     "en": "Oh no. Do you need help?",
+     "vi": "Trời. Cần giúp không?"
+    },
+    {
+     "id": "e095-d04",
+     "who": "B",
+     "en": "No, it's fine, but I'll be half an hour late.",
+     "vi": "Không sao, nhưng mình trễ nửa tiếng."
+    },
+    {
+     "id": "e095-d05",
+     "who": "A",
+     "en": "Let's go to the nine o'clock movie instead.",
+     "vi": "Thế mình xem suất chín giờ vậy."
+    },
+    {
+     "id": "e095-d06",
+     "who": "B",
+     "en": "Good idea. Dinner is on me!",
+     "vi": "Ý hay. Bữa tối mình mời!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What happened to the second speaker?",
+     "options": [
+      "A traffic accident",
+      "Forgot the date",
+      "A flat tire"
+     ],
+     "answer": "A flat tire"
+    },
+    {
+     "q": "What will they do?",
+     "options": [
+      "Watch at home",
+      "Cancel everything",
+      "See a later movie"
+     ],
+     "answer": "See a later movie"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r095",
+   "text": "Message from Ba: \"Hi all, I'm afraid tonight's dinner can't be at my house. Our water isn't working and the kitchen is a mess. Can we meet at the noodle shop on Le Loi Street instead? Same time, seven o'clock. I'm so sorry for the sudden change!\" Two hours later, another message came: \"Hi again! Good news. The water is back, and my kitchen is clean. But it's raining hard now, so nobody wants to go out. Shall we have a video call and eat noodles at home instead?\" In the end, we met the next day at my house. Nobody was angry. With friends, plans can always change.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did the plan change?",
+     "options": [
+      "The water isn't working",
+      "It's raining",
+      "Ba is sick"
+     ],
+     "answer": "The water isn't working"
+    },
+    {
+     "q": "Where will they meet?",
+     "options": [
+      "At a noodle shop",
+      "At the park",
+      "At Ba's house"
+     ],
+     "answer": "At a noodle shop"
+    },
+    {
+     "q": "When did the friends meet in the end?",
+     "options": [
+      "A week later",
+      "The next day",
+      "The same night"
+     ],
+     "answer": "The next day"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Xin lỗi, tôi bị trễ.",
+    "answers": [
+     "Sorry, I am late.",
+     "I am sorry, I am late.",
+     "Sorry, I am running late."
+    ]
+   },
+   {
+    "vi": "Tôi đang trên đường.",
+    "answers": [
+     "I am on my way."
+    ]
+   },
+   {
+    "audio_id": "e095-d06",
+    "answers": [
+     "Good idea. Dinner is on me!"
+    ]
+   },
+   {
+    "audio_id": "e095-d03",
+    "answers": [
+     "Oh no. Do you need help?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Bạn bị kẹt xe. Nhắn cho bạn mình: xin lỗi, báo sẽ trễ và đề nghị kế hoạch khác.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kẹt xe, phải báo bạn và đổi kế hoạch",
+  "role": "một người bạn đang đợi tôi"
+ },
+ "pron": {
+  "title": "Cụm phụ âm cuối -nd, -st, -ks",
+  "explain": "and, last, thanks: đọc đủ cả hai âm cuối. Người Việt hay đọc thiếu một âm, ví dụ last thành las.",
+  "words": [
+   {
+    "id": "w16-01",
+    "en": "and",
+    "ipa": "ænd"
+   },
+   {
+    "id": "w16-02",
+    "en": "last",
+    "ipa": "læst"
+   },
+   {
+    "id": "w16-03",
+    "en": "next",
+    "ipa": "nɛkst"
+   },
+   {
+    "id": "w16-04",
+    "en": "thanks",
+    "ipa": "θæŋks"
+   },
+   {
+    "id": "w16-05",
+    "en": "friend",
+    "ipa": "frɛnd"
+   },
+   {
+    "id": "w16-06",
+    "en": "books",
+    "ipa": "bʊks"
+   }
+  ]
+ }
 }

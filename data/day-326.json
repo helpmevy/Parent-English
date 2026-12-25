@@ -1,0 +1,480 @@
+{
+ "day": 326,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Làm người dẫn đoàn",
+ "hero": "🚩",
+ "goal": "Giới thiệu điểm tham quan, dẫn đường và nhắc quy định.",
+ "vocab": [
+  {
+   "id": "e326-v01",
+   "en": "landmark",
+   "vi": "công trình mốc dễ nhận",
+   "emoji": "🗼",
+   "ipa": "ˈlændmɑːrk"
+  },
+  {
+   "id": "e326-v02",
+   "en": "attraction",
+   "vi": "điểm hút khách",
+   "emoji": "🎡",
+   "ipa": "əˈtrækʃən"
+  },
+  {
+   "id": "e326-v03",
+   "en": "stroll",
+   "vi": "đi dạo thong thả",
+   "emoji": "🚶",
+   "ipa": "stroʊl"
+  },
+  {
+   "id": "e326-v04",
+   "en": "follow me",
+   "vi": "xin đi theo tôi",
+   "emoji": "🚩",
+   "ipa": "ˈfɑːloʊ miː"
+  },
+  {
+   "id": "e326-v05",
+   "en": "date back to",
+   "vi": "có từ thời",
+   "emoji": "🕰️",
+   "ipa": "deɪt bæk tuː"
+  },
+  {
+   "id": "e326-v06",
+   "en": "shrine",
+   "vi": "miếu thờ",
+   "emoji": "⛩️",
+   "ipa": "ʃraɪn"
+  },
+  {
+   "id": "e326-v07",
+   "en": "dynasty",
+   "vi": "triều đại",
+   "emoji": "👑",
+   "ipa": "ˈdaɪnəsti"
+  },
+  {
+   "id": "e326-v08",
+   "en": "craft village",
+   "vi": "làng nghề",
+   "emoji": "🧵",
+   "ipa": "kræft ˈvɪlɪdʒ"
+  },
+  {
+   "id": "e326-v09",
+   "en": "handicraft",
+   "vi": "đồ thủ công",
+   "emoji": "🧺",
+   "ipa": "ˈhændɪˌkræft"
+  },
+  {
+   "id": "e326-v10",
+   "en": "photo spot",
+   "vi": "góc chụp ảnh đẹp",
+   "emoji": "📷",
+   "ipa": "ˈfoʊtoʊ spɑːt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e326-p01",
+   "en": "This pagoda dates back to the Ly dynasty.",
+   "vi": "Ngôi chùa này có từ thời nhà Lý.",
+   "reply_en": "That's nine hundred years!"
+  },
+  {
+   "id": "e326-p02",
+   "en": "On your left, you can see the old market.",
+   "vi": "Bên trái quý khách là khu chợ xưa.",
+   "reply_en": "Can we go in?"
+  },
+  {
+   "id": "e326-p03",
+   "en": "Please stay together while we cross the road.",
+   "vi": "Khi qua đường xin mọi người đi sát nhau.",
+   "reply_en": "Which way do we look?"
+  },
+  {
+   "id": "e326-p04",
+   "en": "We'll meet back here in twenty minutes.",
+   "vi": "Hai mươi phút nữa mình gặp lại ở đây.",
+   "reply_en": "Got it."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ngôn ngữ dẫn đoàn",
+  "explain_vi": "Hiện tại đơn nói sự thật, will nói lịch trình, mệnh lệnh có please để nhắc. Thêm một mẩu chuyện nhỏ cho khách nhớ.",
+  "examples": [
+   "This street is famous for silver.",
+   "Please take off your shoes here."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e326-v08",
+   "say": "craft village",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "làng nghề",
+    "góc chụp ảnh đẹp",
+    "điểm hút khách"
+   ],
+   "answer": "làng nghề",
+   "show": "craft village: làng nghề"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e326-v02",
+   "say": "attraction",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "điểm hút khách",
+    "đồ thủ công",
+    "triều đại"
+   ],
+   "answer": "điểm hút khách",
+   "show": "attraction: điểm hút khách"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e326-v01",
+   "say": "landmark",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "handicraft",
+    "attraction",
+    "landmark"
+   ],
+   "answer": "landmark",
+   "show": "landmark: công trình mốc dễ nhận"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e326-v06",
+   "say": "shrine",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "attraction",
+    "shrine",
+    "stroll"
+   ],
+   "answer": "shrine",
+   "show": "shrine: miếu thờ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "stroll",
+     "đi dạo thong thả"
+    ],
+    [
+     "handicraft",
+     "đồ thủ công"
+    ],
+    [
+     "dynasty",
+     "triều đại"
+    ],
+    [
+     "date back to",
+     "có từ thời"
+    ],
+    [
+     "follow me",
+     "xin đi theo tôi"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đồ thủ công",
+   "options": [
+    "date back to",
+    "handicraft",
+    "craft village"
+   ],
+   "answer": "handicraft"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "triều đại",
+   "options": [
+    "stroll",
+    "shrine",
+    "dynasty"
+   ],
+   "answer": "dynasty"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please ___ together while we cross.",
+   "options": [
+    "to stay",
+    "staying",
+    "stay"
+   ],
+   "answer": "stay",
+   "show": "Please stay together while we cross."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Shall we go there ___ foot?",
+   "options": [
+    "with",
+    "on",
+    "by"
+   ],
+   "answer": "on",
+   "show": "Shall we go there on foot?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The temple dates back ___ the 11th century.",
+   "options": [
+    "of",
+    "to",
+    "at"
+   ],
+   "answer": "to",
+   "show": "The temple dates back to the 11th century."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ your right is the oldest house in town.",
+   "options": [
+    "At",
+    "In",
+    "On"
+   ],
+   "answer": "On",
+   "show": "On your right is the oldest house in town."
+  },
+  {
+   "type": "arrange",
+   "vi": "Hai mươi phút nữa mình gặp lại ở đây.",
+   "words": [
+    "here",
+    "meet",
+    "in",
+    "back",
+    "twenty",
+    "we'll",
+    "minutes"
+   ],
+   "answer": "we'll meet back here in twenty minutes",
+   "show": "We'll meet back here in twenty minutes."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ngôi chùa này có từ thời nhà Lý.",
+   "words": [
+    "This",
+    "back",
+    "dynasty",
+    "Ly",
+    "dates",
+    "pagoda",
+    "to",
+    "the"
+   ],
+   "answer": "This pagoda dates back to the Ly dynasty",
+   "show": "This pagoda dates back to the Ly dynasty."
+  },
+  {
+   "type": "type",
+   "audio_id": "e326-p04",
+   "say": "We'll meet back here in twenty minutes.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We'll meet back here in twenty minutes."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e326-d01",
+     "who": "A",
+     "en": "Behind me is the street of the tinsmiths. Families here have worked metal for two centuries.",
+     "vi": ""
+    },
+    {
+     "id": "e326-d02",
+     "who": "B",
+     "en": "Do they still?",
+     "vi": ""
+    },
+    {
+     "id": "e326-d03",
+     "who": "A",
+     "en": "Three families do. The rest sell phone covers.",
+     "vi": ""
+    },
+    {
+     "id": "e326-d04",
+     "who": "B",
+     "en": "What a shame. May we take photos?",
+     "vi": ""
+    },
+    {
+     "id": "e326-d05",
+     "who": "A",
+     "en": "Of the street, yes. Please ask before you photograph people.",
+     "vi": ""
+    },
+    {
+     "id": "e326-d06",
+     "who": "B",
+     "en": "What's that wonderful smell?",
+     "vi": ""
+    },
+    {
+     "id": "e326-d07",
+     "who": "A",
+     "en": "That's the best sticky rice in the city.",
+     "vi": ""
+    },
+    {
+     "id": "e326-d08",
+     "who": "B",
+     "en": "Is it part of the tour?",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How many families still work metal?",
+     "options": [
+      "Three",
+      "Two hundred",
+      "None"
+     ],
+     "answer": "Three"
+    },
+    {
+     "q": "What should visitors do before photographing people?",
+     "options": [
+      "Ask permission",
+      "Pay a fee",
+      "Go closer"
+     ],
+     "answer": "Ask permission"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r326",
+   "text": "I guide visitors around the old quarter, and I have learned that nobody remembers a date. I could say that the gate was built in 1749, rebuilt in 1817 and restored in 1996, and watch six faces go blank. Instead I stop beside the left-hand pillar and invite them to put a finger into a deep groove in the stone. It is just above the height of my knee. \"What made that?\" I ask. They guess swords, or cart wheels. In fact it was made by ropes. For generations women tied their water buffaloes to this pillar while they sold vegetables, and the animals, being bored, walked back and forth. People keep their fingers there for a surprisingly long time. Then they usually ask when the gate was built, and now they listen to the answer, because it has become their gate too.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What made the groove?",
+     "options": [
+      "The ropes of tied buffaloes",
+      "Cart wheels",
+      "Soldiers' swords"
+     ],
+     "answer": "The ropes of tied buffaloes"
+    },
+    {
+     "q": "Why does the writer use the groove?",
+     "options": [
+      "It shows the exact date",
+      "It makes visitors care about the history",
+      "It is where the tour ends"
+     ],
+     "answer": "It makes visitors care about the history"
+    },
+    {
+     "q": "Why were the buffaloes tied to the pillar?",
+     "options": [
+      "The women were selling vegetables",
+      "The soldiers owned them",
+      "The gate was being built"
+     ],
+     "answer": "The women were selling vegetables"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Ngôi chùa này được xây cách đây ba trăm năm.",
+    "answers": [
+     "This pagoda was built three hundred years ago.",
+     "This temple was built three hundred years ago."
+    ]
+   },
+   {
+    "vi": "Xin mời mọi người đi theo tôi.",
+    "answers": [
+     "Please follow me.",
+     "Follow me, please.",
+     "Everyone, please follow me."
+    ]
+   },
+   {
+    "audio_id": "e326-d07",
+    "answers": [
+     "That's the best sticky rice in the city."
+    ]
+   },
+   {
+    "audio_id": "e326-d02",
+    "answers": [
+     "Do they still?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết lời dẫn cho một chuyến đi bộ ba điểm ở quê bạn.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Dẫn đoàn khách đi một vòng phố cổ",
+  "role": "du khách tò mò hay tụt lại chụp ảnh"
+ },
+ "pron": {
+  "title": "Âm /ʒ/",
+  "explain": "Chu môi như /ʃ/ nhưng rung dây thanh. Hay gặp trong usually, decision, pleasure. Tiếng Việt không có âm này nên phải nghe thật kỹ.",
+  "words": [
+   {
+    "id": "w55-01",
+    "en": "usually",
+    "ipa": "ˈjuːʒuːəli"
+   },
+   {
+    "id": "w55-02",
+    "en": "measure",
+    "ipa": "ˈmɛʒər"
+   },
+   {
+    "id": "w55-03",
+    "en": "decision",
+    "ipa": "dɪˈsɪʒən"
+   },
+   {
+    "id": "w55-04",
+    "en": "pleasure",
+    "ipa": "ˈplɛʒər"
+   },
+   {
+    "id": "w55-05",
+    "en": "television",
+    "ipa": "ˈtɛlɪˌvɪʒən"
+   },
+   {
+    "id": "w55-06",
+    "en": "Asia",
+    "ipa": "ˈeɪʒə"
+   }
+  ]
+ }
+}

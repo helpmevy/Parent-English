@@ -1,255 +1,453 @@
 {
-  "day": 163,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Cấp cứu",
-  "hero": "🚑",
-  "goal": "Cuối ngày bạn có thể: gọi cấp cứu và mô tả tình trạng khẩn cấp.",
-  "vocab": [
-    {
-      "id": "d163-v01",
-      "en": "emergency",
-      "vi": "khẩn cấp",
-      "emoji": "🚑"
-    },
-    {
-      "id": "d163-v02",
-      "en": "ambulance",
-      "vi": "xe cứu thương",
-      "emoji": "🚑"
-    },
-    {
-      "id": "d163-v03",
-      "en": "unconscious",
-      "vi": "bất tỉnh",
-      "emoji": "🚑"
-    },
-    {
-      "id": "d163-v04",
-      "en": "bleeding",
-      "vi": "chảy máu",
-      "emoji": "🚑"
-    },
-    {
-      "id": "d163-v05",
-      "en": "breathing",
-      "vi": "thở",
-      "emoji": "🚑"
-    },
-    {
-      "id": "d163-v06",
-      "en": "send someone",
-      "vi": "cử người đến",
-      "emoji": "🚑"
-    },
-    {
-      "id": "d163-v07",
-      "en": "the address is",
-      "vi": "địa chỉ là",
-      "emoji": "🚑"
-    },
-    {
-      "id": "d163-v08",
-      "en": "please hurry",
-      "vi": "xin hãy nhanh lên",
-      "emoji": "🚑"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d163-p01",
-      "en": "I need an ambulance. It's an emergency.",
-      "vi": "Tôi cần xe cứu thương. Đây là khẩn cấp.",
-      "reply_en": "What's the address?"
-    },
-    {
-      "id": "d163-p02",
-      "en": "He is unconscious and not breathing.",
-      "vi": "Anh ấy bất tỉnh và không thở.",
-      "reply_en": "Stay calm. Help is coming."
-    },
-    {
-      "id": "d163-p03",
-      "en": "She is bleeding badly.",
-      "vi": "Cô ấy chảy máu nhiều.",
-      "reply_en": "Press on the wound."
-    },
-    {
-      "id": "d163-p04",
-      "en": "Please hurry!",
-      "vi": "Xin hãy nhanh lên!",
-      "reply_en": "They are on their way."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Nói gọn khi khẩn cấp",
-    "explain_vi": "Thông tin theo thứ tự: chuyện gì (accident, fire, ill), ở đâu (address), mấy người, tình trạng. Nói chậm, rõ, giữ bình tĩnh và làm theo hướng dẫn.",
-    "examples": [
-      "There's been an accident."
-    ]
+ "day": 163,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Ngày xưa hay làm: used to",
+ "hero": "🕰️",
+ "goal": "Nói thói quen cũ nay không còn.",
+ "vocab": [
+  {
+   "id": "e163-v01",
+   "en": "used to",
+   "vi": "trước đây hay",
+   "emoji": "🕰️",
+   "ipa": "juːst tuː"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d163-v08",
-      "options": [
-        "emergency",
-        "please hurry",
-        "the address is"
-      ],
-      "answer": "please hurry"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d163-v04",
-      "options": [
-        "breathing",
-        "bleeding",
-        "emergency"
-      ],
-      "answer": "bleeding"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d163-v03",
-      "options": [
-        "the address is",
-        "breathing",
-        "unconscious"
-      ],
-      "answer": "unconscious"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d163-v05",
-      "options": [
-        "unconscious",
-        "breathing",
-        "the address is"
-      ],
-      "answer": "breathing"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "please hurry",
-          "xin hãy nhanh lên"
-        ],
-        [
-          "the address is",
-          "địa chỉ là"
-        ],
-        [
-          "breathing",
-          "thở"
-        ],
-        [
-          "send someone",
-          "cử người đến"
-        ],
-        [
-          "bleeding",
-          "chảy máu"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chảy máu",
-      "options": [
-        "breathing",
-        "ambulance",
-        "bleeding"
-      ],
-      "answer": "bleeding"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "địa chỉ là",
-      "options": [
-        "please hurry",
-        "unconscious",
-        "the address is"
-      ],
-      "answer": "the address is"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi cần xe cứu thương. Đây là khẩn cấp.",
-      "words": [
-        "an",
-        "emergency.",
-        "I",
-        "It's",
-        "an",
-        "need",
-        "ambulance."
-      ],
-      "answer": "I need an ambulance. It's an emergency."
-    },
-    {
-      "type": "arrange",
-      "vi": "Anh ấy bất tỉnh và không thở.",
-      "words": [
-        "He",
-        "not",
-        "is",
-        "unconscious",
-        "and",
-        "breathing."
-      ],
-      "answer": "He is unconscious and not breathing."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cô ấy chảy máu nhiều.",
-      "words": [
-        "is",
-        "badly.",
-        "bleeding",
-        "She"
-      ],
-      "answer": "She is bleeding badly."
-    },
-    {
-      "type": "arrange",
-      "vi": "Xin hãy nhanh lên!",
-      "words": [
-        "hurry!",
-        "Please"
-      ],
-      "answer": "Please hurry!"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I ____ an ambulance. It's an emergency.",
-      "options": [
-        "ambulance",
-        "breathing",
-        "need"
-      ],
-      "answer": "need"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "He is unconscious ____ not breathing.",
-      "options": [
-        "and",
-        "breathing",
-        "unconscious"
-      ],
-      "answer": "and"
-    }
-  ],
-  "review_from": [
-    160,
-    161
-  ],
-  "speaking": {
-    "scenario_vi": "Gọi cấp cứu và mô tả tình trạng khẩn cấp",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 163/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Gọi cấp cứu và mô tả tình trạng khẩn cấp\nTÌNH HUỐNG: Gọi cấp cứu và mô tả tình trạng khẩn cấp. Bạn đóng vai tổng đài viên cấp cứu; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I need an ambulance. It's an emergency.; He is unconscious and not breathing.; She is bleeding badly.; Please hurry!; emergency; ambulance; unconscious; bleeding\nCỤM CŨ CẦN GÀI LẠI: Sorry, the line is bad. Could you speak up?; You're breaking up. I'll call you back.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e163-v02",
+   "en": "smoke",
+   "vi": "hút thuốc",
+   "emoji": "🚬",
+   "ipa": "smoʊk"
+  },
+  {
+   "id": "e163-v03",
+   "en": "stay up late",
+   "vi": "thức khuya",
+   "emoji": "🌙",
+   "ipa": "steɪ ʌp leɪt"
+  },
+  {
+   "id": "e163-v04",
+   "en": "fetch water",
+   "vi": "đi gánh nước",
+   "emoji": "🪣",
+   "ipa": "fɛtʃ ˈwɔːtər"
+  },
+  {
+   "id": "e163-v05",
+   "en": "black-and-white TV",
+   "vi": "ti vi đen trắng",
+   "emoji": "📺",
+   "ipa": "blæk ænd waɪt ˌtiːˈviː"
+  },
+  {
+   "id": "e163-v06",
+   "en": "cassette",
+   "vi": "băng cát-xét",
+   "emoji": "📼",
+   "ipa": "kəˈsɛt"
+  },
+  {
+   "id": "e163-v07",
+   "en": "landline",
+   "vi": "điện thoại bàn",
+   "emoji": "☎️",
+   "ipa": "ˈlændlaɪn"
+  },
+  {
+   "id": "e163-v08",
+   "en": "oil lamp",
+   "vi": "đèn dầu",
+   "emoji": "🪔",
+   "ipa": "ɔɪl læmp"
+  },
+  {
+   "id": "e163-v09",
+   "en": "back then",
+   "vi": "thời ấy",
+   "emoji": "⏪",
+   "ipa": "bæk ðɛn"
+  },
+  {
+   "id": "e163-v10",
+   "en": "nowadays",
+   "vi": "ngày nay",
+   "emoji": "📱",
+   "ipa": "ˈnaʊəˌdeɪz"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e163-p01",
+   "en": "I used to smoke, but I quit.",
+   "vi": "Trước đây tôi hút thuốc nhưng bỏ rồi.",
+   "reply_en": "Good for you."
+  },
+  {
+   "id": "e163-p02",
+   "en": "We used to write letters.",
+   "vi": "Ngày xưa chúng tôi hay viết thư.",
+   "reply_en": "Do you still keep them?"
+  },
+  {
+   "id": "e163-p03",
+   "en": "There used to be a movie theater here.",
+   "vi": "Trước đây chỗ này có rạp phim.",
+   "reply_en": "Now it's a bank."
+  },
+  {
+   "id": "e163-p04",
+   "en": "I used to be very thin.",
+   "vi": "Hồi trước tôi gầy lắm.",
+   "reply_en": "Really?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "used to + nguyên mẫu",
+  "explain_vi": "Thói quen hoặc tình trạng trong quá khứ nay đã khác. Giống nhau cho mọi ngôi. Việc chỉ xảy ra một lần thì dùng quá khứ đơn.",
+  "examples": [
+   "She used to live in Hue.",
+   "I used to hate vegetables."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e163-v01",
+   "say": "used to",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ngày nay",
+    "trước đây hay",
+    "đèn dầu"
+   ],
+   "answer": "trước đây hay",
+   "show": "used to: trước đây hay"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e163-v03",
+   "say": "stay up late",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thức khuya",
+    "điện thoại bàn",
+    "hút thuốc"
+   ],
+   "answer": "thức khuya",
+   "show": "stay up late: thức khuya"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e163-v08",
+   "say": "oil lamp",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "oil lamp",
+    "nowadays",
+    "landline"
+   ],
+   "answer": "oil lamp",
+   "show": "oil lamp: đèn dầu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e163-v06",
+   "say": "cassette",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "black-and-white TV",
+    "cassette",
+    "smoke"
+   ],
+   "answer": "cassette",
+   "show": "cassette: băng cát-xét"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "fetch water",
+     "đi gánh nước"
+    ],
+    [
+     "landline",
+     "điện thoại bàn"
+    ],
+    [
+     "cassette",
+     "băng cát-xét"
+    ],
+    [
+     "used to",
+     "trước đây hay"
+    ],
+    [
+     "smoke",
+     "hút thuốc"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đi gánh nước",
+   "options": [
+    "nowadays",
+    "fetch water",
+    "landline"
+   ],
+   "answer": "fetch water"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ngày nay",
+   "options": [
+    "nowadays",
+    "back then",
+    "used to"
+   ],
+   "answer": "nowadays"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ to walk to school when I was young.",
+   "options": [
+    "use",
+    "am used",
+    "used"
+   ],
+   "answer": "used",
+   "show": "I used to walk to school when I was young."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There used to ___ a pond here.",
+   "options": [
+    "be",
+    "being",
+    "been"
+   ],
+   "answer": "be",
+   "show": "There used to be a pond here."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He used to ___ a lot, but now he doesn't.",
+   "options": [
+    "smoke",
+    "smoking",
+    "smoked"
+   ],
+   "answer": "smoke",
+   "show": "He used to smoke a lot, but now he doesn't."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We ___ to Da Lat once, last year.",
+   "options": [
+    "used to go",
+    "use to go",
+    "went"
+   ],
+   "answer": "went",
+   "show": "We went to Da Lat once, last year."
+  },
+  {
+   "type": "arrange",
+   "vi": "Trước đây chỗ này có rạp phim.",
+   "words": [
+    "theater",
+    "be",
+    "here",
+    "used",
+    "movie",
+    "a",
+    "to",
+    "There"
+   ],
+   "answer": "There used to be a movie theater here",
+   "show": "There used to be a movie theater here."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ngày xưa chúng tôi hay viết thư.",
+   "words": [
+    "used",
+    "write",
+    "to",
+    "we",
+    "letters"
+   ],
+   "answer": "we used to write letters",
+   "show": "We used to write letters."
+  },
+  {
+   "type": "type",
+   "audio_id": "e163-p02",
+   "say": "We used to write letters.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We used to write letters."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e163-d01",
+     "who": "A",
+     "en": "Do you still ride a bicycle?",
+     "vi": "Bạn còn đi xe đạp không?"
+    },
+    {
+     "id": "e163-d02",
+     "who": "B",
+     "en": "Not anymore. I used to ride ten kilometers to school.",
+     "vi": "Hết rồi. Ngày xưa mình đạp mười cây đến trường."
+    },
+    {
+     "id": "e163-d03",
+     "who": "A",
+     "en": "Ten! Every day?",
+     "vi": "Mười cây! Ngày nào cũng đi?"
+    },
+    {
+     "id": "e163-d04",
+     "who": "B",
+     "en": "Yes, with my sister on the back.",
+     "vi": "Ừ, chở theo em gái phía sau."
+    },
+    {
+     "id": "e163-d05",
+     "who": "A",
+     "en": "No wonder you used to be so thin.",
+     "vi": "Thảo nào hồi đó bạn gầy thế."
+    },
+    {
+     "id": "e163-d06",
+     "who": "B",
+     "en": "And strong. Now the motorbike does all the work.",
+     "vi": "Và khỏe. Giờ xe máy làm hết việc."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How did the speaker get to school?",
+     "options": [
+      "By bicycle",
+      "By motorbike",
+      "On foot"
+     ],
+     "answer": "By bicycle"
+    },
+    {
+     "q": "Who rode on the back?",
+     "options": [
+      "The friend",
+      "The mother",
+      "The sister"
+     ],
+     "answer": "The sister"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r163",
+   "text": "When I was a child, our village had no electricity. We used to study by an oil lamp, and our noses turned black from the smoke. In the evenings, neighbors used to sit in one yard and tell stories. Nowadays every house has a bright screen, and the yards are quiet. Last summer there was a power outage for a whole night. At first my children were angry because the Wi-Fi was gone. Then my father came out with an old lamp and lit it, and all the kids on the street came to our yard. He told them about the tiger that was afraid of a rabbit, the same story he used to tell me. Nobody asked about the Wi-Fi again that night.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the children study by?",
+     "options": [
+      "A street light",
+      "An oil lamp",
+      "A screen"
+     ],
+     "answer": "An oil lamp"
+    },
+    {
+     "q": "What are the yards usually like now?",
+     "options": [
+      "Full of music",
+      "Full of neighbors",
+      "Quiet"
+     ],
+     "answer": "Quiet"
+    },
+    {
+     "q": "What did the father do during the power outage?",
+     "options": [
+      "Went to bed early",
+      "Lit a lamp and told a story",
+      "Fixed the Wi-Fi"
+     ],
+     "answer": "Lit a lamp and told a story"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi từng sống ở quê.",
+    "answers": [
+     "I used to live in the countryside."
+    ]
+   },
+   {
+    "vi": "Ở đây từng có một cái chợ.",
+    "answers": [
+     "There used to be a market here."
+    ]
+   },
+   {
+    "audio_id": "e163-d04",
+    "answers": [
+     "Yes, with my sister on the back."
+    ]
+   },
+   {
+    "audio_id": "e163-d06",
+    "answers": [
+     "And strong. Now the motorbike does all the work."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Ngày bé bạn thường làm gì mà giờ không làm nữa? Dùng \"used to\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "So sánh mình ngày trước và bây giờ",
+  "role": "một người bạn mới chưa biết quá khứ của tôi"
+ },
+ "pron": {
+  "title": "Âm t vỗ kiểu Mỹ",
+  "explain": "t đứng giữa hai nguyên âm và không nhấn đọc lướt gần như âm đ: water, city, better. Người Mỹ nói vậy rất thường xuyên.",
+  "words": [
+   {
+    "id": "w28-01",
+    "en": "water",
+    "ipa": "ˈwɔːtər"
+   },
+   {
+    "id": "w28-02",
+    "en": "city",
+    "ipa": "ˈsɪti"
+   },
+   {
+    "id": "w28-03",
+    "en": "better",
+    "ipa": "ˈbɛtər"
+   },
+   {
+    "id": "w28-04",
+    "en": "a lot of",
+    "ipa": "ə lɑːt ʌv"
+   }
+  ]
+ }
 }

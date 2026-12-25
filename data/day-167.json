@@ -1,262 +1,477 @@
 {
-  "day": 167,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Phàn nàn dịch vụ",
-  "hero": "📢",
-  "goal": "Cuối ngày bạn có thể: phàn nàn dịch vụ và yêu cầu bồi thường.",
-  "vocab": [
-    {
-      "id": "d167-v01",
-      "en": "disappointed",
-      "vi": "thất vọng",
-      "emoji": "📢"
-    },
-    {
-      "id": "d167-v02",
-      "en": "unacceptable",
-      "vi": "không chấp nhận được",
-      "emoji": "📢"
-    },
-    {
-      "id": "d167-v03",
-      "en": "poor service",
-      "vi": "dịch vụ kém",
-      "emoji": "📢"
-    },
-    {
-      "id": "d167-v04",
-      "en": "I expected",
-      "vi": "tôi đã mong",
-      "emoji": "📢"
-    },
-    {
-      "id": "d167-v05",
-      "en": "compensation",
-      "vi": "bồi thường",
-      "emoji": "📢"
-    },
-    {
-      "id": "d167-v06",
-      "en": "refund",
-      "vi": "hoàn tiền",
-      "emoji": "📢"
-    },
-    {
-      "id": "d167-v07",
-      "en": "replacement",
-      "vi": "đồ thay thế",
-      "emoji": "📢"
-    },
-    {
-      "id": "d167-v08",
-      "en": "I'd appreciate",
-      "vi": "tôi sẽ rất cảm kích",
-      "emoji": "📢"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d167-p01",
-      "en": "I'm disappointed with the service.",
-      "vi": "Tôi thất vọng với dịch vụ.",
-      "reply_en": "I'm very sorry to hear that."
-    },
-    {
-      "id": "d167-p02",
-      "en": "I expected the room to be cleaner.",
-      "vi": "Tôi đã mong phòng sạch hơn.",
-      "reply_en": "We'll clean it right away."
-    },
-    {
-      "id": "d167-p03",
-      "en": "I'd like a refund, please.",
-      "vi": "Tôi muốn được hoàn tiền.",
-      "reply_en": "Let me speak to my manager."
-    },
-    {
-      "id": "d167-p04",
-      "en": "I'd appreciate it if you could fix this today.",
-      "vi": "Tôi sẽ rất cảm kích nếu bạn sửa việc này hôm nay.",
-      "reply_en": "Of course."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Phàn nàn có hiệu quả",
-    "explain_vi": "Cấu trúc: nêu rõ vấn đề + điều bạn mong + điều bạn yêu cầu. Giữ lịch sự: I'd appreciate it if you could... Tránh quát to, người nghe sẽ muốn giúp bạn hơn.",
-    "examples": [
-      "I'd appreciate it if you could help."
-    ]
+ "day": 167,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Kỷ niệm thời đi học",
+ "hero": "🎒",
+ "goal": "Kể chuyện trường lớp, thầy cô và bạn bè.",
+ "vocab": [
+  {
+   "id": "e167-v01",
+   "en": "elementary school",
+   "vi": "trường tiểu học",
+   "emoji": "🏫",
+   "ipa": "ˌɛlɪˈmɛntəri skuːl"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d167-v04",
-      "options": [
-        "I expected",
-        "I'd appreciate",
-        "disappointed"
-      ],
-      "answer": "I expected"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d167-v05",
-      "options": [
-        "disappointed",
-        "I expected",
-        "compensation"
-      ],
-      "answer": "compensation"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d167-v01",
-      "options": [
-        "I'd appreciate",
-        "unacceptable",
-        "disappointed"
-      ],
-      "answer": "disappointed"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d167-v07",
-      "options": [
-        "compensation",
-        "refund",
-        "replacement"
-      ],
-      "answer": "replacement"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "unacceptable",
-          "không chấp nhận được"
-        ],
-        [
-          "poor service",
-          "dịch vụ kém"
-        ],
-        [
-          "disappointed",
-          "thất vọng"
-        ],
-        [
-          "refund",
-          "hoàn tiền"
-        ],
-        [
-          "I expected",
-          "tôi đã mong"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tôi sẽ rất cảm kích",
-      "options": [
-        "compensation",
-        "I expected",
-        "I'd appreciate"
-      ],
-      "answer": "I'd appreciate"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "hoàn tiền",
-      "options": [
-        "replacement",
-        "I'd appreciate",
-        "refund"
-      ],
-      "answer": "refund"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thất vọng với dịch vụ.",
-      "words": [
-        "with",
-        "the",
-        "service.",
-        "disappointed",
-        "I'm"
-      ],
-      "answer": "I'm disappointed with the service."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đã mong phòng sạch hơn.",
-      "words": [
-        "the",
-        "expected",
-        "room",
-        "to",
-        "be",
-        "cleaner.",
-        "I"
-      ],
-      "answer": "I expected the room to be cleaner."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn được hoàn tiền.",
-      "words": [
-        "refund,",
-        "like",
-        "please.",
-        "a",
-        "I'd"
-      ],
-      "answer": "I'd like a refund, please."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi sẽ rất cảm kích nếu bạn sửa việc này hôm nay.",
-      "words": [
-        "this",
-        "it",
-        "you",
-        "I'd",
-        "could",
-        "if",
-        "appreciate",
-        "fix",
-        "today."
-      ],
-      "answer": "I'd appreciate it if you could fix this today."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'm disappointed with the ____.",
-      "options": [
-        "disappointed",
-        "service",
-        "compensation"
-      ],
-      "answer": "service"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I ____ the room to be cleaner.",
-      "options": [
-        "expected",
-        "replacement",
-        "refund"
-      ],
-      "answer": "expected"
-    }
-  ],
-  "review_from": [
-    165,
-    166
-  ],
-  "speaking": {
-    "scenario_vi": "Phàn nàn dịch vụ và yêu cầu bồi thường",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 167/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Phàn nàn dịch vụ và yêu cầu bồi thường\nTÌNH HUỐNG: Phàn nàn dịch vụ và yêu cầu bồi thường. Bạn đóng vai quản lý dịch vụ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'm disappointed with the service.; I expected the room to be cleaner.; I'd like a refund, please.; I'd appreciate it if you could fix this today.; disappointed; unacceptable; poor service; I expected\nCỤM CŨ CẦN GÀI LẠI: My flight has been delayed. What should I do?; I'll miss my connecting flight.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e167-v02",
+   "en": "middle school",
+   "vi": "trường cấp hai",
+   "emoji": "🏛️",
+   "ipa": "ˈmɪdəl skuːl"
+  },
+  {
+   "id": "e167-v03",
+   "en": "principal",
+   "vi": "hiệu trưởng",
+   "emoji": "🧑‍🏫",
+   "ipa": "ˈprɪnsɪpəl"
+  },
+  {
+   "id": "e167-v04",
+   "en": "punish",
+   "vi": "phạt",
+   "emoji": "🧍",
+   "ipa": "ˈpʌnɪʃ"
+  },
+  {
+   "id": "e167-v05",
+   "en": "cheat",
+   "vi": "quay cóp",
+   "emoji": "🙈",
+   "ipa": "tʃiːt"
+  },
+  {
+   "id": "e167-v06",
+   "en": "recess",
+   "vi": "giờ ra chơi",
+   "emoji": "🤸",
+   "ipa": "ˈriːsɛs"
+  },
+  {
+   "id": "e167-v07",
+   "en": "math",
+   "vi": "môn toán",
+   "emoji": "➗",
+   "ipa": "mæθ"
+  },
+  {
+   "id": "e167-v08",
+   "en": "ruler",
+   "vi": "cây thước kẻ",
+   "emoji": "📏",
+   "ipa": "ˈruːlər"
+  },
+  {
+   "id": "e167-v09",
+   "en": "blackboard",
+   "vi": "bảng đen",
+   "emoji": "⬛",
+   "ipa": "ˈblækbɔːrd"
+  },
+  {
+   "id": "e167-v10",
+   "en": "red scarf",
+   "vi": "khăn quàng đỏ",
+   "emoji": "🧣",
+   "ipa": "rɛd skɑːrf"
+  },
+  {
+   "id": "e167-v11",
+   "en": "high school",
+   "vi": "trường cấp ba",
+   "emoji": "🎓",
+   "ipa": "haɪ skuːl"
+  },
+  {
+   "id": "e167-v12",
+   "en": "history",
+   "vi": "môn lịch sử",
+   "emoji": "📜",
+   "ipa": "ˈhɪstəri"
+  },
+  {
+   "id": "e167-v13",
+   "en": "science",
+   "vi": "môn khoa học",
+   "emoji": "🔬",
+   "ipa": "saɪəns"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e167-p01",
+   "en": "I used to love recess.",
+   "vi": "Hồi đó tôi mê giờ ra chơi.",
+   "reply_en": "What did you play?"
+  },
+  {
+   "id": "e167-p02",
+   "en": "My favorite teacher taught literature.",
+   "vi": "Cô giáo tôi quý nhất dạy văn.",
+   "reply_en": "Why did you like her?"
+  },
+  {
+   "id": "e167-p03",
+   "en": "We weren't allowed to talk in class.",
+   "vi": "Chúng tôi không được nói chuyện trong lớp.",
+   "reply_en": "Very strict!"
+  },
+  {
+   "id": "e167-p04",
+   "en": "I remember crying on the last day.",
+   "vi": "Tôi nhớ đã khóc vào ngày cuối.",
+   "reply_en": "Me too."
+  }
+ ],
+ "grammar_tip": {
+  "title": "remember + V-ing, was allowed to",
+  "explain_vi": "remember + V-ing: nhớ lại việc đã làm. were allowed to, weren't allowed to: được hoặc không được phép hồi đó.",
+  "examples": [
+   "I remember meeting him.",
+   "We weren't allowed to wear jeans."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e167-v13",
+   "say": "science",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "môn khoa học",
+    "môn toán",
+    "khăn quàng đỏ"
+   ],
+   "answer": "môn khoa học",
+   "show": "science: môn khoa học"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e167-v12",
+   "say": "history",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phạt",
+    "giờ ra chơi",
+    "môn lịch sử"
+   ],
+   "answer": "môn lịch sử",
+   "show": "history: môn lịch sử"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e167-v04",
+   "say": "punish",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "high school",
+    "principal",
+    "punish"
+   ],
+   "answer": "punish",
+   "show": "punish: phạt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e167-v07",
+   "say": "math",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "elementary school",
+    "math",
+    "cheat"
+   ],
+   "answer": "math",
+   "show": "math: môn toán"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "science",
+     "môn khoa học"
+    ],
+    [
+     "elementary school",
+     "trường tiểu học"
+    ],
+    [
+     "high school",
+     "trường cấp ba"
+    ],
+    [
+     "blackboard",
+     "bảng đen"
+    ],
+    [
+     "recess",
+     "giờ ra chơi"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trường cấp hai",
+   "options": [
+    "science",
+    "red scarf",
+    "middle school"
+   ],
+   "answer": "middle school"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trường cấp ba",
+   "options": [
+    "high school",
+    "principal",
+    "punish"
+   ],
+   "answer": "high school"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ us to read a lot.",
+   "options": [
+    "made",
+    "let",
+    "taught"
+   ],
+   "answer": "taught",
+   "show": "She taught us to read a lot."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The teacher ___ me for talking.",
+   "options": [
+    "punish",
+    "punished",
+    "punishing"
+   ],
+   "answer": "punished",
+   "show": "The teacher punished me for talking."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We weren't allowed ___ phones.",
+   "options": [
+    "bring",
+    "to bring",
+    "bringing"
+   ],
+   "answer": "to bring",
+   "show": "We weren't allowed to bring phones."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I remember ___ my first uniform.",
+   "options": [
+    "wearing",
+    "wore",
+    "wear"
+   ],
+   "answer": "wearing",
+   "show": "I remember wearing my first uniform."
+  },
+  {
+   "type": "arrange",
+   "vi": "Hồi đó tôi mê giờ ra chơi.",
+   "words": [
+    "I",
+    "to",
+    "recess",
+    "used",
+    "love"
+   ],
+   "answer": "I used to love recess",
+   "show": "I used to love recess."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi nhớ đã khóc vào ngày cuối.",
+   "words": [
+    "crying",
+    "last",
+    "day",
+    "I",
+    "the",
+    "on",
+    "remember"
+   ],
+   "answer": "I remember crying on the last day",
+   "show": "I remember crying on the last day.",
+   "also": [
+    "last day i remember crying on the"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e167-p04",
+   "say": "I remember crying on the last day.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I remember crying on the last day."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e167-d01",
+     "who": "A",
+     "en": "What was your elementary school like?",
+     "vi": "Trường tiểu học của bạn thế nào?"
+    },
+    {
+     "id": "e167-d02",
+     "who": "B",
+     "en": "Small, with a big tree in the yard.",
+     "vi": "Nhỏ, sân có cái cây to."
+    },
+    {
+     "id": "e167-d03",
+     "who": "A",
+     "en": "Did you use to wear a uniform?",
+     "vi": "Có mặc đồng phục không?"
+    },
+    {
+     "id": "e167-d04",
+     "who": "B",
+     "en": "A white shirt and a red scarf.",
+     "vi": "Áo trắng, khăn quàng đỏ."
+    },
+    {
+     "id": "e167-d05",
+     "who": "A",
+     "en": "Were your teachers strict?",
+     "vi": "Thầy cô có nghiêm không?"
+    },
+    {
+     "id": "e167-d06",
+     "who": "B",
+     "en": "Very. Once I had to stand outside for laughing.",
+     "vi": "Nghiêm lắm. Có lần mình phải đứng ngoài lớp vì cười."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What was in the school yard?",
+     "options": [
+      "A slide",
+      "A pond",
+      "A big tree"
+     ],
+     "answer": "A big tree"
+    },
+    {
+     "q": "Why did the speaker stand outside?",
+     "options": [
+      "For cheating",
+      "For laughing",
+      "For being late"
+     ],
+     "answer": "For laughing"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r167",
+   "text": "My first teacher, Ms. Lan, had a soft voice and a long ruler. She never used the ruler to hit us. She used it to point at the letters on the blackboard. When I had a fever, she carried me home on her back. I became a teacher because of her. Last month I visited her. She is eighty-four now, and she lives with her daughter near the lake. She couldn't remember my name at first. Then she looked at my shoes and laughed. \"You're the boy who always lost one sandal!\" she said. I showed her a photo of my own students. She took out her old ruler, gave it to me, and said, \"For the letters. Only for the letters.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did she use the ruler for?",
+     "options": [
+      "Measuring desks",
+      "Hitting students",
+      "Pointing at letters"
+     ],
+     "answer": "Pointing at letters"
+    },
+    {
+     "q": "Why did the writer become a teacher?",
+     "options": [
+      "Because of Ms. Lan",
+      "Because of a parent",
+      "For the money"
+     ],
+     "answer": "Because of Ms. Lan"
+    },
+    {
+     "q": "What did Ms. Lan give the writer?",
+     "options": [
+      "A pair of shoes",
+      "A photo",
+      "Her old ruler"
+     ],
+     "answer": "Her old ruler"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Hồi đó cô giáo tôi rất nghiêm.",
+    "answers": [
+     "My teacher was very strict.",
+     "My teacher used to be very strict."
+    ]
+   },
+   {
+    "vi": "Tôi nhớ đã đi bộ đến trường.",
+    "answers": [
+     "I remember walking to school."
+    ]
+   },
+   {
+    "audio_id": "e167-d06",
+    "answers": [
+     "Very. Once I had to stand outside for laughing."
+    ]
+   },
+   {
+    "audio_id": "e167-d02",
+    "answers": [
+     "Small, with a big tree in the yard."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một kỷ niệm thời đi học mà bạn còn nhớ rõ.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể về trường học ở Việt Nam cho bạn nước ngoài",
+  "role": "một người bạn nước ngoài tò mò về trường Việt"
+ },
+ "pron": {
+  "title": "Âm t vỗ kiểu Mỹ",
+  "explain": "t đứng giữa hai nguyên âm và không nhấn đọc lướt gần như âm đ: water, city, better. Người Mỹ nói vậy rất thường xuyên.",
+  "words": [
+   {
+    "id": "w28-01",
+    "en": "water",
+    "ipa": "ˈwɔːtər"
+   },
+   {
+    "id": "w28-02",
+    "en": "city",
+    "ipa": "ˈsɪti"
+   },
+   {
+    "id": "w28-03",
+    "en": "better",
+    "ipa": "ˈbɛtər"
+   },
+   {
+    "id": "w28-04",
+    "en": "a lot of",
+    "ipa": "ə lɑːt ʌv"
+   }
+  ]
+ }
 }

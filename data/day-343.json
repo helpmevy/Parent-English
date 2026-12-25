@@ -1,0 +1,467 @@
+{
+ "day": 343,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Nghe bản tin",
+ "hero": "📻",
+ "goal": "Nghe tin nhanh, phân biệt điều đã xác nhận và lời đồn.",
+ "vocab": [
+  {
+   "id": "e343-v01",
+   "en": "broadcast",
+   "vi": "buổi phát sóng",
+   "emoji": "📡",
+   "ipa": "ˈbrɔːdkæst"
+  },
+  {
+   "id": "e343-v02",
+   "en": "journalist",
+   "vi": "nhà báo",
+   "emoji": "🖊️",
+   "ipa": "ˈdʒɜːrnəˌlɪst"
+  },
+  {
+   "id": "e343-v03",
+   "en": "bulletin",
+   "vi": "bản tin vắn",
+   "emoji": "📻",
+   "ipa": "ˈbʊlɪˌtɪn"
+  },
+  {
+   "id": "e343-v04",
+   "en": "breaking news",
+   "vi": "tin nóng vừa đến",
+   "emoji": "🚨",
+   "ipa": "ˈbreɪkɪŋ nuːz"
+  },
+  {
+   "id": "e343-v05",
+   "en": "media coverage",
+   "vi": "việc báo chí đưa tin",
+   "emoji": "📺",
+   "ipa": "ˈmiːdiːə ˈkʌvərɪdʒ"
+  },
+  {
+   "id": "e343-v06",
+   "en": "bias",
+   "vi": "sự thiên lệch",
+   "emoji": "↘️",
+   "ipa": "baɪəs"
+  },
+  {
+   "id": "e343-v07",
+   "en": "eyewitness",
+   "vi": "người tận mắt thấy",
+   "emoji": "👁️",
+   "ipa": "ˈaɪwɪtnəs"
+  },
+  {
+   "id": "e343-v08",
+   "en": "fact-check",
+   "vi": "đối chiếu sự thật",
+   "emoji": "🧐",
+   "ipa": "fækt tʃɛk"
+  },
+  {
+   "id": "e343-v09",
+   "en": "on the ground",
+   "vi": "có mặt tại chỗ",
+   "emoji": "📍",
+   "ipa": "ɔːn ðə ɡraʊnd"
+  },
+  {
+   "id": "e343-v10",
+   "en": "reportedly",
+   "vi": "nghe đâu là vậy",
+   "emoji": "👂",
+   "ipa": "rɪˈpɔːrtɪdli"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e343-p01",
+   "en": "Here are the main headlines.",
+   "vi": "Sau đây là các tin chính.",
+   "reply_en": "I'm listening."
+  },
+  {
+   "id": "e343-p02",
+   "en": "Our reporter is on the ground.",
+   "vi": "Phóng viên chúng tôi đang có mặt tại hiện trường.",
+   "reply_en": "What can they see?"
+  },
+  {
+   "id": "e343-p03",
+   "en": "Nothing has been confirmed yet.",
+   "vi": "Chưa có gì được xác nhận.",
+   "reply_en": "So it's a rumor?"
+  },
+  {
+   "id": "e343-p04",
+   "en": "Check it with a second source.",
+   "vi": "Hãy đối chiếu thêm một nguồn nữa.",
+   "reply_en": "Good habit."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ngôn ngữ đưa tin dè dặt",
+  "explain_vi": "Điều chưa chắc: reportedly, allegedly, is said to, is believed to. Nhờ đó người nghe biết đâu là sự thật, đâu là lời kể.",
+  "examples": [
+   "He is said to be safe.",
+   "The fire is believed to be out."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e343-v06",
+   "say": "bias",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "có mặt tại chỗ",
+    "sự thiên lệch",
+    "việc báo chí đưa tin"
+   ],
+   "answer": "sự thiên lệch",
+   "show": "bias: sự thiên lệch"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e343-v10",
+   "say": "reportedly",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tin nóng vừa đến",
+    "nghe đâu là vậy",
+    "việc báo chí đưa tin"
+   ],
+   "answer": "nghe đâu là vậy",
+   "show": "reportedly: nghe đâu là vậy"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e343-v04",
+   "say": "breaking news",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "breaking news",
+    "eyewitness",
+    "broadcast"
+   ],
+   "answer": "breaking news",
+   "show": "breaking news: tin nóng vừa đến"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e343-v02",
+   "say": "journalist",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "breaking news",
+    "bias",
+    "journalist"
+   ],
+   "answer": "journalist",
+   "show": "journalist: nhà báo"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "on the ground",
+     "có mặt tại chỗ"
+    ],
+    [
+     "journalist",
+     "nhà báo"
+    ],
+    [
+     "eyewitness",
+     "người tận mắt thấy"
+    ],
+    [
+     "reportedly",
+     "nghe đâu là vậy"
+    ],
+    [
+     "media coverage",
+     "việc báo chí đưa tin"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "người tận mắt thấy",
+   "options": [
+    "reportedly",
+    "eyewitness",
+    "broadcast"
+   ],
+   "answer": "eyewitness"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đối chiếu sự thật",
+   "options": [
+    "eyewitness",
+    "reportedly",
+    "fact-check"
+   ],
+   "answer": "fact-check"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The driver is said ___ unhurt.",
+   "options": [
+    "that",
+    "being",
+    "to be"
+   ],
+   "answer": "to be",
+   "show": "The driver is said to be unhurt."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The road has ___ closed since dawn.",
+   "options": [
+    "been",
+    "being",
+    "be"
+   ],
+   "answer": "been",
+   "show": "The road has been closed since dawn."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Police ___ looking into the matter.",
+   "options": [
+    "be",
+    "is",
+    "are"
+   ],
+   "answer": "are",
+   "show": "Police are looking into the matter."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "According ___ witnesses, the noise was enormous.",
+   "options": [
+    "to",
+    "by",
+    "with"
+   ],
+   "answer": "to",
+   "show": "According to witnesses, the noise was enormous."
+  },
+  {
+   "type": "arrange",
+   "vi": "Sau đây là các tin chính.",
+   "words": [
+    "the",
+    "headlines",
+    "main",
+    "are",
+    "here"
+   ],
+   "answer": "here are the main headlines",
+   "show": "Here are the main headlines."
+  },
+  {
+   "type": "arrange",
+   "vi": "Hãy đối chiếu thêm một nguồn nữa.",
+   "words": [
+    "source",
+    "with",
+    "second",
+    "check",
+    "it",
+    "a"
+   ],
+   "answer": "check it with a second source",
+   "show": "Check it with a second source."
+  },
+  {
+   "type": "type",
+   "audio_id": "e343-p03",
+   "say": "Nothing has been confirmed yet.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Nothing has been confirmed yet."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e343-d01",
+     "who": "A",
+     "en": "Have you seen this? A crocodile in the city lake!",
+     "vi": ""
+    },
+    {
+     "id": "e343-d02",
+     "who": "B",
+     "en": "Where did you read that?",
+     "vi": ""
+    },
+    {
+     "id": "e343-d03",
+     "who": "A",
+     "en": "Someone shared it. There's a photo.",
+     "vi": ""
+    },
+    {
+     "id": "e343-d04",
+     "who": "B",
+     "en": "That lake doesn't have palm trees.",
+     "vi": ""
+    },
+    {
+     "id": "e343-d05",
+     "who": "A",
+     "en": "Palm trees?",
+     "vi": ""
+    },
+    {
+     "id": "e343-d06",
+     "who": "B",
+     "en": "Behind the crocodile. And the sign is in Spanish.",
+     "vi": ""
+    },
+    {
+     "id": "e343-d07",
+     "who": "A",
+     "en": "I've already sent it to forty people.",
+     "vi": ""
+    },
+    {
+     "id": "e343-d08",
+     "who": "B",
+     "en": "Then you have forty more messages to write.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What suggests the photo is false?",
+     "options": [
+      "It is too dark",
+      "The crocodile is tiny",
+      "Palm trees and a Spanish sign"
+     ],
+     "answer": "Palm trees and a Spanish sign"
+    },
+    {
+     "q": "How many people received it?",
+     "options": [
+      "Four hundred",
+      "Forty",
+      "Four"
+     ],
+     "answer": "Forty"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r343",
+   "text": "Good evening. Here is the news. Heavy rain in the central region has forced more than three thousand people to leave their homes. Rescue teams, helped by local fishing boats, worked through the night, and no deaths have been reported so far. Several mountain roads are still blocked, and one village is believed to be without power. The authorities have asked people not to share unconfirmed reports that a dam has broken. Our reporter on the ground says that the dam is not damaged. In other news, students from a rural school have won a national science prize for a low-cost water filter made partly from coconut shells. Their teacher said that the idea came from a grandmother, who is now demanding a share of the credit. And finally, the weather. More rain is expected until Friday.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How many people had to leave home?",
+     "options": [
+      "Exactly three hundred",
+      "About thirty",
+      "More than three thousand"
+     ],
+     "answer": "More than three thousand"
+    },
+    {
+     "q": "What should people not share?",
+     "options": [
+      "Unconfirmed reports about a dam",
+      "The weather forecast",
+      "News of the science prize"
+     ],
+     "answer": "Unconfirmed reports about a dam"
+    },
+    {
+     "q": "Who had the idea for the water filter?",
+     "options": [
+      "A teacher",
+      "A grandmother",
+      "A reporter"
+     ],
+     "answer": "A grandmother"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chưa có thông tin nào được xác nhận.",
+    "answers": [
+     "Nothing has been confirmed yet.",
+     "No information has been confirmed yet.",
+     "No information has been confirmed so far."
+    ]
+   },
+   {
+    "vi": "Tôi nghe tin này trên đài.",
+    "answers": [
+     "I heard this news on the radio.",
+     "I heard it on the radio.",
+     "I heard the news on the radio."
+    ]
+   },
+   {
+    "audio_id": "e343-d06",
+    "answers": [
+     "Behind the crocodile. And the sign is in Spanish."
+    ]
+   },
+   {
+    "audio_id": "e343-d07",
+    "answers": [
+     "I've already sent it to forty people."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Chọn một tin giật gân. Viết vì sao bạn tin hoặc không tin.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kiểm lại một tin giật gân trước khi chuyển tiếp",
+  "role": "một người bạn hay chia sẻ tin vội"
+ },
+ "pron": {
+  "title": "Ngữ điệu khi trình bày",
+  "explain": "Xuống giọng dứt khoát khi hết ý, giữ giọng hơi cao khi còn nói tiếp. Đều đều một giọng khiến người nghe lơ đãng dù câu cú đúng hết.",
+  "words": [
+   {
+    "id": "w58-01",
+    "en": "first, the price",
+    "ipa": "fɜːrst ðə praɪs"
+   },
+   {
+    "id": "w58-02",
+    "en": "second, the time",
+    "ipa": "ˈsɛkənd ðə taɪm"
+   },
+   {
+    "id": "w58-03",
+    "en": "thank you for listening",
+    "ipa": "θæŋk juː fɔːr ˈlɪsənɪŋ"
+   },
+   {
+    "id": "w58-04",
+    "en": "are there any questions",
+    "ipa": "ɑːr ðɛr ˈɛni ˈkwɛstʃənz"
+   }
+  ]
+ }
+}

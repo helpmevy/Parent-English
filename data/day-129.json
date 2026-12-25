@@ -1,267 +1,465 @@
 {
-  "day": 129,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Chuyện lần đầu tiên",
-  "hero": "🌟",
-  "goal": "Cuối ngày bạn có thể: kể về lần đầu làm một điều gì đó.",
-  "vocab": [
-    {
-      "id": "d129-v01",
-      "en": "the first time",
-      "vi": "lần đầu tiên",
-      "emoji": "🌟"
-    },
-    {
-      "id": "d129-v02",
-      "en": "I was nervous",
-      "vi": "tôi đã lo lắng",
-      "emoji": "🌟"
-    },
-    {
-      "id": "d129-v03",
-      "en": "excited",
-      "vi": "háo hức",
-      "emoji": "🌟"
-    },
-    {
-      "id": "d129-v04",
-      "en": "surprised",
-      "vi": "ngạc nhiên",
-      "emoji": "🌟"
-    },
-    {
-      "id": "d129-v05",
-      "en": "at first",
-      "vi": "lúc đầu",
-      "emoji": "🌟"
-    },
-    {
-      "id": "d129-v06",
-      "en": "later",
-      "vi": "về sau",
-      "emoji": "🌟"
-    },
-    {
-      "id": "d129-v07",
-      "en": "it was a great experience",
-      "vi": "đó là trải nghiệm tuyệt vời",
-      "emoji": "🌟"
-    },
-    {
-      "id": "d129-v08",
-      "en": "I will never forget",
-      "vi": "tôi sẽ không bao giờ quên",
-      "emoji": "🌟"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d129-p01",
-      "en": "It was my first time on a plane.",
-      "vi": "Đó là lần đầu tôi đi máy bay.",
-      "reply_en": "Were you nervous?"
-    },
-    {
-      "id": "d129-p02",
-      "en": "At first, I was scared, but later I enjoyed it.",
-      "vi": "Lúc đầu tôi sợ, nhưng sau đó tôi thích.",
-      "reply_en": "That's great."
-    },
-    {
-      "id": "d129-p03",
-      "en": "I have never seen the sea before.",
-      "vi": "Trước đó tôi chưa từng thấy biển.",
-      "reply_en": "How did you feel?"
-    },
-    {
-      "id": "d129-p04",
-      "en": "I will never forget that day.",
-      "vi": "Tôi sẽ không bao giờ quên ngày đó.",
-      "reply_en": "It sounds special."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Present perfect và past simple",
-    "explain_vi": "Có mốc thời gian cụ thể thì dùng quá khứ đơn: I went there in 2019. Nói kinh nghiệm chung, không có mốc: I have been there.",
-    "examples": [
-      "I have been there. I went in 2019."
-    ]
+ "day": 129,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Được bao lâu: for và since",
+ "hero": "⌛",
+ "goal": "Nói việc bắt đầu trước đây và vẫn đang tiếp tục.",
+ "vocab": [
+  {
+   "id": "e129-v01",
+   "en": "for ages",
+   "vi": "đã lâu lắm",
+   "emoji": "🏺",
+   "ipa": "fɔːr ˈeɪdʒɪz"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d129-v05",
-      "options": [
-        "later",
-        "at first",
-        "the first time"
-      ],
-      "answer": "at first"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d129-v01",
-      "options": [
-        "the first time",
-        "I was nervous",
-        "I will never forget"
-      ],
-      "answer": "the first time"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d129-v08",
-      "options": [
-        "surprised",
-        "I will never forget",
-        "it was a great experience"
-      ],
-      "answer": "I will never forget"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d129-v03",
-      "options": [
-        "at first",
-        "excited",
-        "surprised"
-      ],
-      "answer": "excited"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "it was a great experience",
-          "đó là trải nghiệm tuyệt vời"
-        ],
-        [
-          "excited",
-          "háo hức"
-        ],
-        [
-          "I will never forget",
-          "tôi sẽ không bao giờ quên"
-        ],
-        [
-          "the first time",
-          "lần đầu tiên"
-        ],
-        [
-          "surprised",
-          "ngạc nhiên"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tôi đã lo lắng",
-      "options": [
-        "surprised",
-        "excited",
-        "I was nervous"
-      ],
-      "answer": "I was nervous"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "ngạc nhiên",
-      "options": [
-        "surprised",
-        "excited",
-        "it was a great experience"
-      ],
-      "answer": "surprised"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đó là lần đầu tôi đi máy bay.",
-      "words": [
-        "was",
-        "plane.",
-        "first",
-        "on",
-        "It",
-        "a",
-        "time",
-        "my"
-      ],
-      "answer": "It was my first time on a plane."
-    },
-    {
-      "type": "arrange",
-      "vi": "Lúc đầu tôi sợ, nhưng sau đó tôi thích.",
-      "words": [
-        "first,",
-        "I",
-        "enjoyed",
-        "I",
-        "scared,",
-        "it.",
-        "At",
-        "later",
-        "but",
-        "was"
-      ],
-      "answer": "At first, I was scared, but later I enjoyed it."
-    },
-    {
-      "type": "arrange",
-      "vi": "Trước đó tôi chưa từng thấy biển.",
-      "words": [
-        "sea",
-        "never",
-        "before.",
-        "the",
-        "seen",
-        "have",
-        "I"
-      ],
-      "answer": "I have never seen the sea before."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi sẽ không bao giờ quên ngày đó.",
-      "words": [
-        "never",
-        "I",
-        "forget",
-        "day.",
-        "that",
-        "will"
-      ],
-      "answer": "I will never forget that day."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "It was my first ____ on a plane.",
-      "options": [
-        "excited",
-        "surprised",
-        "time"
-      ],
-      "answer": "time"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "At first, I was scared, but ____ I enjoyed it.",
-      "options": [
-        "excited",
-        "later",
-        "surprised"
-      ],
-      "answer": "later"
-    }
-  ],
-  "review_from": [
-    127,
-    128
-  ],
-  "speaking": {
-    "scenario_vi": "Kể về lần đầu làm một điều gì đó",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 129/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Kể về lần đầu làm một điều gì đó\nTÌNH HUỐNG: Kể về lần đầu làm một điều gì đó. Bạn đóng vai một người bạn thích nghe chuyện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): It was my first time on a plane.; At first, I was scared, but later I enjoyed it.; I have never seen the sea before.; I will never forget that day.; the first time; I was nervous; excited; surprised\nCỤM CŨ CẦN GÀI LẠI: How long have you lived here?; I have worked here since 2020.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e129-v02",
+   "en": "all my life",
+   "vi": "cả đời tôi",
+   "emoji": "♾️",
+   "ipa": "ɔːl maɪ laɪf"
+  },
+  {
+   "id": "e129-v03",
+   "en": "roommate",
+   "vi": "bạn ở chung phòng",
+   "emoji": "🛏️",
+   "ipa": "ˈruːmeɪt"
+  },
+  {
+   "id": "e129-v04",
+   "en": "company",
+   "vi": "công ty",
+   "emoji": "🏢",
+   "ipa": "ˈkʌmpəni"
+  },
+  {
+   "id": "e129-v05",
+   "en": "live together",
+   "vi": "sống chung",
+   "emoji": "🏠",
+   "ipa": "lɪv təˈɡɛðər"
+  },
+  {
+   "id": "e129-v06",
+   "en": "decade",
+   "vi": "mười năm, thập kỷ",
+   "emoji": "🔟",
+   "ipa": "ˈdɛkeɪd"
+  },
+  {
+   "id": "e129-v07",
+   "en": "still",
+   "vi": "vẫn còn",
+   "emoji": "🔁",
+   "ipa": "stɪl"
+  },
+  {
+   "id": "e129-v08",
+   "en": "retire",
+   "vi": "nghỉ hưu",
+   "emoji": "🧓",
+   "ipa": "rɪˈtaɪər"
+  },
+  {
+   "id": "e129-v09",
+   "en": "move here",
+   "vi": "chuyển đến đây",
+   "emoji": "🚚",
+   "ipa": "muːv hɪr"
+  },
+  {
+   "id": "e129-v10",
+   "en": "close friend",
+   "vi": "bạn thân",
+   "emoji": "🤗",
+   "ipa": "kloʊs frɛnd"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e129-p01",
+   "en": "I've lived here for ten years.",
+   "vi": "Tôi sống ở đây mười năm rồi.",
+   "reply_en": "So you know everyone!"
+  },
+  {
+   "id": "e129-p02",
+   "en": "She's worked there since 2015.",
+   "vi": "Cô ấy làm ở đó từ năm 2015.",
+   "reply_en": "Does she like it?"
+  },
+  {
+   "id": "e129-p03",
+   "en": "We've been married for twenty years.",
+   "vi": "Chúng tôi cưới nhau hai mươi năm rồi.",
+   "reply_en": "Congratulations!"
+  },
+  {
+   "id": "e129-p04",
+   "en": "I've known him since we were children.",
+   "vi": "Tôi quen anh ấy từ nhỏ.",
+   "reply_en": "You must be very close."
+  }
+ ],
+ "grammar_tip": {
+  "title": "for và since",
+  "explain_vi": "for + khoảng thời gian: for two years. since + mốc bắt đầu: since 2020, since Monday. Đi với have, has + phân từ khi việc còn tiếp diễn.",
+  "examples": [
+   "for a week",
+   "since last week",
+   "I've had it for ages."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e129-v08",
+   "say": "retire",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "vẫn còn",
+    "nghỉ hưu",
+    "bạn ở chung phòng"
+   ],
+   "answer": "nghỉ hưu",
+   "show": "retire: nghỉ hưu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e129-v05",
+   "say": "live together",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cả đời tôi",
+    "sống chung",
+    "nghỉ hưu"
+   ],
+   "answer": "sống chung",
+   "show": "live together: sống chung"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e129-v04",
+   "say": "company",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "decade",
+    "company",
+    "close friend"
+   ],
+   "answer": "company",
+   "show": "company: công ty"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e129-v09",
+   "say": "move here",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "close friend",
+    "decade",
+    "move here"
+   ],
+   "answer": "move here",
+   "show": "move here: chuyển đến đây"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "company",
+     "công ty"
+    ],
+    [
+     "for ages",
+     "đã lâu lắm"
+    ],
+    [
+     "decade",
+     "mười năm, thập kỷ"
+    ],
+    [
+     "retire",
+     "nghỉ hưu"
+    ],
+    [
+     "live together",
+     "sống chung"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mười năm, thập kỷ",
+   "options": [
+    "for ages",
+    "roommate",
+    "decade"
+   ],
+   "answer": "decade"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đã lâu lắm",
+   "options": [
+    "move here",
+    "for ages",
+    "all my life"
+   ],
+   "answer": "for ages"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She has been a nurse ___ a long time.",
+   "options": [
+    "for",
+    "since",
+    "during"
+   ],
+   "answer": "for",
+   "show": "She has been a nurse for a long time."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He has lived in Da Nang ___ 2010.",
+   "options": [
+    "in",
+    "since",
+    "for"
+   ],
+   "answer": "since",
+   "show": "He has lived in Da Nang since 2010."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've worked here ___ five years.",
+   "options": [
+    "since",
+    "from",
+    "for"
+   ],
+   "answer": "for",
+   "show": "I've worked here for five years."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We've known each other ___ we were at school.",
+   "options": [
+    "from",
+    "for",
+    "since"
+   ],
+   "answer": "since",
+   "show": "We've known each other since we were at school."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chúng tôi cưới nhau hai mươi năm rồi.",
+   "words": [
+    "married",
+    "years",
+    "for",
+    "we've",
+    "been",
+    "twenty"
+   ],
+   "answer": "we've been married for twenty years",
+   "show": "We've been married for twenty years."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi sống ở đây mười năm rồi.",
+   "words": [
+    "ten",
+    "years",
+    "lived",
+    "here",
+    "for",
+    "I've"
+   ],
+   "answer": "I've lived here for ten years",
+   "show": "I've lived here for ten years."
+  },
+  {
+   "type": "type",
+   "audio_id": "e129-p02",
+   "say": "She's worked there since 2015.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She's worked there since 2015."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e129-d01",
+     "who": "A",
+     "en": "Have you lived in this neighborhood long?",
+     "vi": "Chị sống ở khu này lâu chưa?"
+    },
+    {
+     "id": "e129-d02",
+     "who": "B",
+     "en": "Yes, for nearly twelve years.",
+     "vi": "Lâu rồi, gần mười hai năm."
+    },
+    {
+     "id": "e129-d03",
+     "who": "A",
+     "en": "Do you still work at the post office?",
+     "vi": "Chị còn làm ở bưu điện không?"
+    },
+    {
+     "id": "e129-d04",
+     "who": "B",
+     "en": "No, I've been at a bank since January.",
+     "vi": "Không, từ tháng Giêng tôi làm ở ngân hàng."
+    },
+    {
+     "id": "e129-d05",
+     "who": "A",
+     "en": "And your children?",
+     "vi": "Còn các cháu?"
+    },
+    {
+     "id": "e129-d06",
+     "who": "B",
+     "en": "The eldest has been in Japan since 2022.",
+     "vi": "Cháu lớn ở Nhật từ năm 2022."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How long has the second speaker lived there?",
+     "options": [
+      "Two years",
+      "Since January",
+      "Nearly twelve years"
+     ],
+     "answer": "Nearly twelve years"
+    },
+    {
+     "q": "Where does the second speaker work now?",
+     "options": [
+      "At a bank",
+      "At the post office",
+      "In Japan"
+     ],
+     "answer": "At a bank"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r129",
+   "text": "Mr. Tam has repaired bicycles on our corner since I was five. He has had the same red toolbox for forty years. His wife has made tea for his customers for as long as I can remember. The street has changed a lot, but those two haven't changed at all. Last year a new shop with bright lights opened across the street. The owner asked Mr. Tam to work for him. \"I've had my own corner since 1985,\" Mr. Tam said. \"Thank you, but I don't need a boss.\" Now, when the new shop has a difficult repair, the young men there cross the street and ask him for help. He always helps them. His wife gives them tea, too.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What has Mr. Tam done for many years?",
+     "options": [
+      "Repaired bicycles",
+      "Sold tea",
+      "Driven a taxi"
+     ],
+     "answer": "Repaired bicycles"
+    },
+    {
+     "q": "What hasn't changed?",
+     "options": [
+      "Mr. Tam and his wife",
+      "The shops",
+      "The street"
+     ],
+     "answer": "Mr. Tam and his wife"
+    },
+    {
+     "q": "Why didn't Mr. Tam take the new job?",
+     "options": [
+      "He didn't need a boss",
+      "He was too old",
+      "He wanted more money"
+     ],
+     "answer": "He didn't need a boss"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi học tiếng Anh được năm tháng rồi.",
+    "answers": [
+     "I have studied English for five months.",
+     "I have been studying English for five months.",
+     "I have learned English for five months."
+    ]
+   },
+   {
+    "vi": "Cô ấy sống ở Huế từ năm 2018.",
+    "answers": [
+     "She has lived in Hue since 2018."
+    ]
+   },
+   {
+    "audio_id": "e129-d03",
+    "answers": [
+     "Do you still work at the post office?"
+    ]
+   },
+   {
+    "audio_id": "e129-d02",
+    "answers": [
+     "Yes, for nearly twelve years."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Bạn sống ở đây bao lâu rồi? Làm việc này từ khi nào? Dùng \"for\" và \"since\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể mình sống và làm việc ở đây bao lâu rồi",
+  "role": "một người hàng xóm mới quen"
+ },
+ "pron": {
+  "title": "Âm /æ/ và /ɛ/",
+  "explain": "/æ/ trong bad: há miệng rộng, kéo khóe môi sang hai bên, đọc hơi dài. /ɛ/ trong bed: miệng mở vừa, đọc gọn như e tiếng Việt. Đừng đọc hai từ giống nhau.",
+  "words": [
+   {
+    "id": "w22-01",
+    "en": "bad",
+    "ipa": "bæd"
+   },
+   {
+    "id": "w22-02",
+    "en": "bed",
+    "ipa": "bɛd"
+   },
+   {
+    "id": "w22-03",
+    "en": "man",
+    "ipa": "mæn"
+   },
+   {
+    "id": "w22-04",
+    "en": "men",
+    "ipa": "mɛn"
+   },
+   {
+    "id": "w22-05",
+    "en": "had",
+    "ipa": "hæd"
+   },
+   {
+    "id": "w22-06",
+    "en": "head",
+    "ipa": "hɛd"
+   }
+  ]
+ }
 }

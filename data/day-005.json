@@ -1,252 +1,456 @@
 {
-  "day": 5,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Số 0-100 và tuổi",
-  "hero": "🎂",
-  "goal": "Cuối ngày bạn có thể: Đếm đến 100, hỏi và nói tuổi.",
-  "vocab": [
-    {
-      "id": "d005-v01",
-      "en": "ten",
-      "vi": "mười",
-      "pron_vi": "ten",
-      "emoji": "🔟"
-    },
-    {
-      "id": "d005-v02",
-      "en": "eleven",
-      "vi": "mười một",
-      "pron_vi": "i-lê-vần",
-      "emoji": "1️⃣"
-    },
-    {
-      "id": "d005-v03",
-      "en": "twelve",
-      "vi": "mười hai",
-      "pron_vi": "tuê-lv",
-      "emoji": "2️⃣"
-    },
-    {
-      "id": "d005-v04",
-      "en": "twenty",
-      "vi": "hai mươi",
-      "pron_vi": "tuen-ti",
-      "emoji": "2️⃣"
-    },
-    {
-      "id": "d005-v05",
-      "en": "thirty",
-      "vi": "ba mươi",
-      "pron_vi": "thơ-ti",
-      "emoji": "3️⃣"
-    },
-    {
-      "id": "d005-v06",
-      "en": "fifty",
-      "vi": "năm mươi",
-      "pron_vi": "phíp-ti",
-      "emoji": "5️⃣"
-    },
-    {
-      "id": "d005-v07",
-      "en": "one hundred",
-      "vi": "một trăm",
-      "pron_vi": "oăn hăn-chợt",
-      "emoji": "💯"
-    },
-    {
-      "id": "d005-v08",
-      "en": "years old",
-      "vi": "tuổi",
-      "pron_vi": "giơ-xờ ôuld",
-      "emoji": "🎂"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d005-p01",
-      "en": "How old are you?",
-      "vi": "Bạn bao nhiêu tuổi?",
-      "reply_en": "I'm thirty-five years old."
-    },
-    {
-      "id": "d005-p02",
-      "en": "I'm ... years old.",
-      "vi": "Tôi ... tuổi.",
-      "reply_en": "Really? You look young!"
-    },
-    {
-      "id": "d005-p03",
-      "en": "How old is your son?",
-      "vi": "Con trai bạn bao nhiêu tuổi?",
-      "reply_en": "He is seven years old."
-    },
-    {
-      "id": "d005-p04",
-      "en": "She is ten years old.",
-      "vi": "Cô bé mười tuổi.",
-      "reply_en": "Oh, nice!"
-    }
-  ],
-  "grammar_tip": {
-    "title": "-teen và -ty",
-    "explain_vi": "13-19 đuôi -teen (thirteen), nhấn đuôi. Số tròn chục đuôi -ty (thirty), nhấn đầu. Nghe kỹ để không nhầm 13 và 30.",
-    "examples": [
-      "thirteen / thirty",
-      "fifteen / fifty"
-    ]
+ "day": 5,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Số từ 10 đến 100 và tuổi",
+ "hero": "🎂",
+ "goal": "Đếm đến 100, hỏi và nói tuổi.",
+ "vocab": [
+  {
+   "id": "e005-v01",
+   "en": "ten",
+   "vi": "mười",
+   "emoji": "~num:10",
+   "ipa": "tɛn"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d005-v02",
-      "options": [
-        "years old",
-        "eleven",
-        "thirty"
-      ],
-      "answer": "eleven"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d005-v07",
-      "options": [
-        "one hundred",
-        "fifty",
-        "thirty"
-      ],
-      "answer": "one hundred"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d005-v04",
-      "options": [
-        "fifty",
-        "twenty",
-        "ten"
-      ],
-      "answer": "twenty"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d005-v01",
-      "options": [
-        "eleven",
-        "ten",
-        "years old"
-      ],
-      "answer": "ten"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "thirty",
-          "ba mươi"
-        ],
-        [
-          "twenty",
-          "hai mươi"
-        ],
-        [
-          "fifty",
-          "năm mươi"
-        ],
-        [
-          "twelve",
-          "mười hai"
-        ],
-        [
-          "one hundred",
-          "một trăm"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tuổi",
-      "options": [
-        "twenty",
-        "thirty",
-        "years old"
-      ],
-      "answer": "years old"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "hai mươi",
-      "options": [
-        "fifty",
-        "twelve",
-        "twenty"
-      ],
-      "answer": "twenty"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn bao nhiêu tuổi?",
-      "words": [
-        "old",
-        "are",
-        "you?",
-        "How"
-      ],
-      "answer": "How old are you?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Con trai bạn bao nhiêu tuổi?",
-      "words": [
-        "is",
-        "How",
-        "old",
-        "son?",
-        "your"
-      ],
-      "answer": "How old is your son?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cô bé mười tuổi.",
-      "words": [
-        "is",
-        "years",
-        "She",
-        "old.",
-        "ten"
-      ],
-      "answer": "She is ten years old."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How old are ____?",
-      "options": [
-        "you",
-        "eleven",
-        "twelve"
-      ],
-      "answer": "you"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How old is ____ son?",
-      "options": [
-        "your",
-        "twelve",
-        "eleven"
-      ],
-      "answer": "your"
-    }
-  ],
-  "review_from": [
-    3,
-    4
-  ],
-  "speaking": {
-    "scenario_vi": "Hỏi và nói tuổi của mình và người nhà, luyện đọc số",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 5/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Đếm đến 100, hỏi và nói tuổi.\nTÌNH HUỐNG: Hỏi và nói tuổi của mình và người nhà, luyện đọc số. Bạn đóng vai một người bạn mới quen; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How old are you?; I'm ... years old.; How old is your son?; She is ten years old.; ten; eleven; twelve; twenty\nCỤM CŨ CẦN GÀI LẠI: How do you spell your name?; What's your phone number?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e005-v02",
+   "en": "eleven",
+   "vi": "mười một",
+   "emoji": "~num:11",
+   "ipa": "ɪˈlɛvən"
+  },
+  {
+   "id": "e005-v03",
+   "en": "twelve",
+   "vi": "mười hai",
+   "emoji": "~num:12",
+   "ipa": "twɛlv"
+  },
+  {
+   "id": "e005-v04",
+   "en": "thirteen",
+   "vi": "mười ba",
+   "emoji": "~num:13",
+   "ipa": "θɜːrˈtiːn"
+  },
+  {
+   "id": "e005-v05",
+   "en": "twenty",
+   "vi": "hai mươi",
+   "emoji": "~num:20",
+   "ipa": "ˈtwɛnti"
+  },
+  {
+   "id": "e005-v06",
+   "en": "thirty",
+   "vi": "ba mươi",
+   "emoji": "~num:30",
+   "ipa": "ˈθɜːrti"
+  },
+  {
+   "id": "e005-v07",
+   "en": "forty",
+   "vi": "bốn mươi",
+   "emoji": "~num:40",
+   "ipa": "ˈfɔːrti"
+  },
+  {
+   "id": "e005-v08",
+   "en": "fifty",
+   "vi": "năm mươi",
+   "emoji": "~num:50",
+   "ipa": "ˈfɪfti"
+  },
+  {
+   "id": "e005-v09",
+   "en": "one hundred",
+   "vi": "một trăm",
+   "emoji": "~num:100",
+   "ipa": "wʌn ˈhʌndrɪd"
+  },
+  {
+   "id": "e005-v10",
+   "en": "years old",
+   "vi": "tuổi (nói tuổi)",
+   "emoji": "🎂",
+   "ipa": "jɪrz oʊld"
+  },
+  {
+   "id": "e005-v11",
+   "en": "young",
+   "vi": "trẻ",
+   "emoji": "🧒",
+   "ipa": "jʌŋ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e005-p01",
+   "en": "How old are you?",
+   "vi": "Bạn bao nhiêu tuổi?",
+   "reply_en": "I'm forty years old."
+  },
+  {
+   "id": "e005-p02",
+   "en": "How old is your son?",
+   "vi": "Con trai bạn mấy tuổi?",
+   "reply_en": "He is thirteen."
+  },
+  {
+   "id": "e005-p03",
+   "en": "My daughter is twenty.",
+   "vi": "Con gái tôi hai mươi tuổi.",
+   "reply_en": "Oh, she is young!"
+  },
+  {
+   "id": "e005-p04",
+   "en": "I am fifty years old.",
+   "vi": "Tôi năm mươi tuổi.",
+   "reply_en": "You look young!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "-teen và -ty",
+  "explain_vi": "13 đến 19 đuôi -teen, nhấn vào -teen: thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen. Số tròn chục đuôi -ty, nhấn đầu: twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety. Số lẻ thêm gạch nối: forty-five là 45.",
+  "examples": [
+   "thirteen, thirty",
+   "fifteen, fifty",
+   "I am forty-five years old."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e005-v08",
+   "say": "fifty",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ba mươi",
+    "năm mươi",
+    "mười một"
+   ],
+   "answer": "năm mươi",
+   "show": "fifty: năm mươi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e005-v07",
+   "say": "forty",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trẻ",
+    "bốn mươi",
+    "mười"
+   ],
+   "answer": "bốn mươi",
+   "show": "forty: bốn mươi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e005-v09",
+   "say": "one hundred",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "forty",
+    "twelve",
+    "one hundred"
+   ],
+   "answer": "one hundred",
+   "show": "one hundred: một trăm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e005-v10",
+   "say": "years old",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "one hundred",
+    "years old",
+    "young"
+   ],
+   "answer": "years old",
+   "show": "years old: tuổi (nói tuổi)"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "fifty",
+     "năm mươi"
+    ],
+    [
+     "thirteen",
+     "mười ba"
+    ],
+    [
+     "forty",
+     "bốn mươi"
+    ],
+    [
+     "thirty",
+     "ba mươi"
+    ],
+    [
+     "one hundred",
+     "một trăm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hai mươi",
+   "options": [
+    "twenty",
+    "one hundred",
+    "fifty"
+   ],
+   "answer": "twenty"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ba mươi",
+   "options": [
+    "years old",
+    "thirty",
+    "forty"
+   ],
+   "answer": "thirty"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How old ___ you?",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "are",
+   "show": "How old are you?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My son ___ thirteen.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": "is",
+   "show": "My son is thirteen."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ fifty years old.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": "am",
+   "show": "I am fifty years old."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How old is ___ daughter?",
+   "options": [
+    "you",
+    "your",
+    "I"
+   ],
+   "answer": "your",
+   "show": "How old is your daughter?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn bao nhiêu tuổi?",
+   "words": [
+    "are",
+    "you",
+    "old",
+    "how"
+   ],
+   "answer": "how old are you",
+   "show": "How old are you?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Con gái tôi hai mươi tuổi.",
+   "words": [
+    "daughter",
+    "is",
+    "twenty",
+    "my"
+   ],
+   "answer": "my daughter is twenty",
+   "show": "My daughter is twenty."
+  },
+  {
+   "type": "type",
+   "audio_id": "e005-p02",
+   "say": "How old is your son?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "How old is your son?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e005-d01",
+     "who": "A",
+     "en": "How old is your daughter?",
+     "vi": "Con gái chị mấy tuổi?"
+    },
+    {
+     "id": "e005-d02",
+     "who": "B",
+     "en": "She is twelve. And your son?",
+     "vi": "Cháu mười hai. Còn con trai anh?"
+    },
+    {
+     "id": "e005-d03",
+     "who": "A",
+     "en": "He is thirty.",
+     "vi": "Cháu ba mươi."
+    },
+    {
+     "id": "e005-d04",
+     "who": "B",
+     "en": "Thirty or thirteen?",
+     "vi": "Ba mươi hay mười ba?"
+    },
+    {
+     "id": "e005-d05",
+     "who": "A",
+     "en": "Thirty! I am sixty.",
+     "vi": "Ba mươi! Tôi sáu mươi."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Con gái người phụ nữ mấy tuổi?",
+     "options": [
+      "13",
+      "12",
+      "20"
+     ],
+     "answer": "12"
+    },
+    {
+     "q": "Con trai người đàn ông mấy tuổi?",
+     "options": [
+      "13",
+      "60",
+      "30"
+     ],
+     "answer": "30"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r005",
+   "text": "My name is Nam. I am forty-five years old. My wife is forty. We have two children. My son is sixteen. My daughter is eleven.",
+   "vi": "Tôi tên Nam. Tôi 45 tuổi. Vợ tôi 40. Chúng tôi có hai con. Con trai 16 tuổi. Con gái 11 tuổi.",
+   "questions": [
+    {
+     "q": "Nam bao nhiêu tuổi?",
+     "options": [
+      "45",
+      "40",
+      "54"
+     ],
+     "answer": "45"
+    },
+    {
+     "q": "Con gái Nam mấy tuổi?",
+     "options": [
+      "11",
+      "16",
+      "12"
+     ],
+     "answer": "11"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn bao nhiêu tuổi?",
+    "answers": [
+     "How old are you?"
+    ]
+   },
+   {
+    "vi": "Tôi bốn mươi tuổi.",
+    "answers": [
+     "I am forty years old.",
+     "I am forty."
+    ]
+   },
+   {
+    "audio_id": "e005-d03",
+    "answers": [
+     "He is thirty."
+    ]
+   },
+   {
+    "audio_id": "e005-d04",
+    "answers": [
+     "Thirty or thirteen?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "My daughter is twenty.",
+    "I am fifty years old."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi tuổi người trong nhà và luyện đọc số",
+  "role": "một người hàng xóm mới chuyển đến"
+ },
+ "pron": {
+  "title": "Đừng nuốt âm cuối",
+  "explain": "Người Việt hay bỏ âm cuối. Đọc đủ /t/, /d/, /k/, /s/ ở cuối từ: nhẹ nhưng phải có.",
+  "words": [
+   {
+    "id": "w01-01",
+    "en": "nice",
+    "ipa": "naɪs"
+   },
+   {
+    "id": "w01-02",
+    "en": "meet",
+    "ipa": "miːt"
+   },
+   {
+    "id": "w01-03",
+    "en": "good",
+    "ipa": "ɡʊd"
+   },
+   {
+    "id": "w01-04",
+    "en": "eight",
+    "ipa": "eɪt"
+   },
+   {
+    "id": "w01-05",
+    "en": "what",
+    "ipa": "wʌt"
+   },
+   {
+    "id": "w01-06",
+    "en": "thank",
+    "ipa": "θæŋk"
+   }
+  ]
+ }
 }

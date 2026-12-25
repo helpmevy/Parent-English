@@ -1,0 +1,593 @@
+{
+ "day": 204,
+ "month": 7,
+ "type": "review",
+ "level": "A2+",
+ "title": "Ôn tuần 4: Cụm động từ",
+ "hero": "🦁",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: thú hoang dã.",
+ "vocab": [
+  {
+   "id": "e204-v01",
+   "en": "lion",
+   "vi": "sư tử",
+   "emoji": "🦁",
+   "ipa": "laɪən"
+  },
+  {
+   "id": "e204-v02",
+   "en": "tiger",
+   "vi": "con hổ",
+   "emoji": "🐯",
+   "ipa": "ˈtaɪɡər"
+  },
+  {
+   "id": "e204-v03",
+   "en": "elephant",
+   "vi": "con voi",
+   "emoji": "🐘",
+   "ipa": "ˈɛlɪfənt"
+  },
+  {
+   "id": "e204-v04",
+   "en": "monkey",
+   "vi": "con khỉ",
+   "emoji": "🐵",
+   "ipa": "ˈmʌŋki"
+  },
+  {
+   "id": "e204-v05",
+   "en": "bear",
+   "vi": "con gấu",
+   "emoji": "🐻",
+   "ipa": "bɛr"
+  },
+  {
+   "id": "e204-v06",
+   "en": "wolf",
+   "vi": "chó sói",
+   "emoji": "🐺",
+   "ipa": "wʊlf"
+  },
+  {
+   "id": "e204-v07",
+   "en": "snake",
+   "vi": "con rắn",
+   "emoji": "🐍",
+   "ipa": "sneɪk"
+  },
+  {
+   "id": "e204-v08",
+   "en": "crocodile",
+   "vi": "cá sấu",
+   "emoji": "🐊",
+   "ipa": "ˈkrɑːkəˌdaɪl"
+  },
+  {
+   "id": "e204-v09",
+   "en": "giraffe",
+   "vi": "hươu cao cổ",
+   "emoji": "🦒",
+   "ipa": "dʒɪˈræf"
+  },
+  {
+   "id": "e204-v10",
+   "en": "turtle",
+   "vi": "con rùa",
+   "emoji": "🐢",
+   "ipa": "ˈtɜːrtəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e202-p03",
+   "en": "I'm tired of picking up after everyone.",
+   "vi": "Tôi ngán cảnh cứ đi dọn theo mọi người.",
+   "reply_en": "Tell them!"
+  },
+  {
+   "id": "e201-p04",
+   "en": "We got cut off. I didn't hang up on you!",
+   "vi": "Máy bị ngắt, tôi không cúp ngang đâu!",
+   "reply_en": "Don't worry."
+  },
+  {
+   "id": "e202-p04",
+   "en": "Calm down. It's only a broken cup.",
+   "vi": "Bình tĩnh nào, chỉ vỡ cái cốc thôi.",
+   "reply_en": "It was my favorite!"
+  },
+  {
+   "id": "e203-p01",
+   "en": "It's cold. Put your jacket on.",
+   "vi": "Lạnh đấy, mặc áo khoác vào.",
+   "reply_en": "In a minute."
+  },
+  {
+   "id": "e202-p01",
+   "en": "My son takes after his grandfather.",
+   "vi": "Con trai tôi giống nết ông nội.",
+   "reply_en": "Stubborn too?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Cụm động từ là gì • Vị trí tân ngữ • Cụm ba từ không tách • take after, look after, look up to • Danh từ và đại từ",
+  "examples": [
+   "Take it out.",
+   "Set it up.",
+   "I'll get back to her.",
+   "She looks after her father.",
+   "Try them on."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e204-v05",
+   "say": "bear",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🐯",
+    "🦒",
+    "🐊",
+    "🐻"
+   ],
+   "answer": "🐻",
+   "show": "bear: con gấu"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e204-v03",
+   "say": "elephant",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🐊",
+    "🦒",
+    "🐵",
+    "🐘"
+   ],
+   "answer": "🐘",
+   "show": "elephant: con voi"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e204-v09",
+   "say": "giraffe",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🐵",
+    "🦒",
+    "🐢",
+    "🦁"
+   ],
+   "answer": "🦒",
+   "show": "giraffe: hươu cao cổ"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sư tử",
+   "options": [
+    "bear",
+    "turtle",
+    "lion"
+   ],
+   "answer": "lion"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "snake",
+     "con rắn"
+    ],
+    [
+     "monkey",
+     "con khỉ"
+    ],
+    [
+     "elephant",
+     "con voi"
+    ],
+    [
+     "lion",
+     "sư tử"
+    ],
+    [
+     "turtle",
+     "con rùa"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e200-v10",
+   "say": "catch up on",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "làm bù phần tồn",
+    "nói lớn hơn",
+    "cân nhắc kỹ"
+   ],
+   "answer": "làm bù phần tồn",
+   "show": "catch up on: làm bù phần tồn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e203-v10",
+   "say": "think it over",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tính ra cách",
+    "cân nhắc kỹ",
+    "phản hồi lại"
+   ],
+   "answer": "cân nhắc kỹ",
+   "show": "think it over: cân nhắc kỹ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e203-v09",
+   "say": "fill it out",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "fill it out",
+    "put it on",
+    "work out"
+   ],
+   "answer": "fill it out",
+   "show": "fill it out: điền cho đầy đủ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "speak up",
+     "nói lớn hơn"
+    ],
+    [
+     "switch on",
+     "bật công tắc"
+    ],
+    [
+     "pass on a message",
+     "nhắn lại lời"
+    ],
+    [
+     "put it on",
+     "mặc nó vào"
+    ],
+    [
+     "get back to",
+     "phản hồi lại"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phản hồi lại",
+   "options": [
+    "get back to",
+    "work out",
+    "put it on"
+   ],
+   "answer": "get back to"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bật công tắc",
+   "options": [
+    "switch on",
+    "catch up on",
+    "pick it up"
+   ],
+   "answer": "switch on"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've come down ___ a cold.",
+   "options": [
+    "with",
+    "of",
+    "to"
+   ],
+   "answer": "with",
+   "show": "I've come down with a cold."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We can't finish today. Let's put ___ until Friday.",
+   "options": [
+    "it out",
+    "it off",
+    "off it"
+   ],
+   "answer": "it off",
+   "show": "We can't finish today. Let's put it off until Friday."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "These old newspapers? Throw ___.",
+   "options": [
+    "it away",
+    "away them",
+    "them away"
+   ],
+   "answer": "them away",
+   "show": "These old newspapers? Throw them away."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If you don't know the word, ___.",
+   "options": [
+    "look it on",
+    "look up it",
+    "look it up"
+   ],
+   "answer": "look it up",
+   "show": "If you don't know the word, look it up."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The radio is too loud. Could you turn ___?",
+   "options": [
+    "it under",
+    "down it",
+    "it down"
+   ],
+   "answer": "it down",
+   "show": "The radio is too loud. Could you turn it down?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Lạnh đấy, mặc áo khoác vào.",
+   "words": [
+    "cold.",
+    "on",
+    "your",
+    "Put",
+    "jacket",
+    "it's"
+   ],
+   "answer": "it's cold. Put your jacket on",
+   "show": "It's cold. Put your jacket on."
+  },
+  {
+   "type": "arrange",
+   "vi": "Con trai tôi giống nết ông nội.",
+   "words": [
+    "takes",
+    "son",
+    "grandfather",
+    "after",
+    "my",
+    "his"
+   ],
+   "answer": "my son takes after his grandfather",
+   "show": "My son takes after his grandfather."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bình tĩnh nào, chỉ vỡ cái cốc thôi.",
+   "words": [
+    "broken",
+    "a",
+    "calm",
+    "down.",
+    "cup",
+    "It's",
+    "only"
+   ],
+   "answer": "calm down. It's only a broken cup",
+   "show": "Calm down. It's only a broken cup."
+  },
+  {
+   "type": "type",
+   "audio_id": "e202-p04",
+   "say": "Calm down. It's only a broken cup.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Calm down. It's only a broken cup."
+  }
+ ],
+ "review_from": [
+  199,
+  200,
+  201,
+  202,
+  203
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e202-d01",
+     "who": "A",
+     "en": "You look tired. Is everything all right at home?",
+     "vi": ""
+    },
+    {
+     "id": "e202-d02",
+     "who": "B",
+     "en": "My youngest has come down with something, and I stayed up with her.",
+     "vi": ""
+    },
+    {
+     "id": "e202-d03",
+     "who": "A",
+     "en": "Poor thing. Is your mother still living with you?",
+     "vi": ""
+    },
+    {
+     "id": "e202-d04",
+     "who": "B",
+     "en": "Yes, and she needs looking after too.",
+     "vi": ""
+    },
+    {
+     "id": "e202-d05",
+     "who": "A",
+     "en": "That's a lot. Does your husband help?",
+     "vi": ""
+    },
+    {
+     "id": "e202-d06",
+     "who": "B",
+     "en": "He does, although he yells at the children too easily.",
+     "vi": ""
+    },
+    {
+     "id": "e202-d07",
+     "who": "A",
+     "en": "Do they listen to him?",
+     "vi": ""
+    },
+    {
+     "id": "e202-d08",
+     "who": "B",
+     "en": "Not much. They take after me. They argue.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why is the second speaker tired?",
+     "options": [
+      "They went to a party",
+      "They stayed up with a sick child",
+      "They worked overtime"
+     ],
+     "answer": "They stayed up with a sick child"
+    },
+    {
+     "q": "Who do the children take after?",
+     "options": [
+      "The tired parent who is speaking",
+      "Their grandmother",
+      "Their father"
+     ],
+     "answer": "The tired parent who is speaking"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r204",
+   "text": "Every Sunday at seven, Mrs. Nhung's daughter calls from Canada. Last Sunday, just before seven, the power went out. The phone was almost out of battery. Mrs. Nhung does not put up with problems: she solves them. She ran next door. Her neighbor came up with an idea, and they plugged the phone into his son's electric bicycle. The call came through while they were still setting it up. \"Mom, where are you?\" asked her daughter. \"You're breaking up.\" \"I'm in Mr. Kha's yard, holding a bicycle!\" she shouted. Her daughter thought about this for a moment. \"Should I call back later?\" \"Don't you dare hang up,\" said Mrs. Nhung. \"Show me the baby.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was the problem?",
+     "options": [
+      "The power went out and the battery was low",
+      "The phone was stolen",
+      "The daughter forgot to call"
+     ],
+     "answer": "The power went out and the battery was low"
+    },
+    {
+     "q": "What was the solution?",
+     "options": [
+      "Going to a café",
+      "Charging the phone from an electric bicycle",
+      "Using a candle"
+     ],
+     "answer": "Charging the phone from an electric bicycle"
+    },
+    {
+     "q": "What did Mrs. Nhung want to see?",
+     "options": [
+      "The snow",
+      "The baby",
+      "A new house"
+     ],
+     "answer": "The baby"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Con gái tôi giống tính mẹ.",
+    "answers": [
+     "My daughter takes after her mother."
+    ]
+   },
+   {
+    "vi": "Tôi sẽ gọi lại cho bạn.",
+    "answers": [
+     "I will call you back."
+    ]
+   },
+   {
+    "vi": "Họ đã hủy cuộc họp.",
+    "answers": [
+     "They have called off the meeting.",
+     "They called off the meeting.",
+     "They have called the meeting off.",
+     "They called the meeting off.",
+     "They canceled the meeting.",
+     "They have canceled the meeting."
+    ]
+   },
+   {
+    "vi": "Tôi sẽ tra từ đó.",
+    "answers": [
+     "I will look it up.",
+     "I will look that word up.",
+     "I will look up that word."
+    ]
+   },
+   {
+    "audio_id": "e202-d07",
+    "answers": [
+     "Do they listen to him?"
+    ]
+   },
+   {
+    "audio_id": "e202-d08",
+    "answers": [
+     "Not much. They take after me. They argue."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Cụm động từ việc nhà, Cụm động từ công sở, Cụm động từ khi gọi điện, Cụm động từ chuyện chăm sóc, Đặt đại từ vào giữa cụm động từ",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Thú hoang dã",
+ "pron": {
+  "title": "Nối phụ âm cuối với nguyên âm",
+  "explain": "Từ trước hết bằng phụ âm, từ sau bắt đầu bằng nguyên âm thì đọc dính liền: turn it off nghe như tur-ni-toff, pick it up nghe như pi-ki-tup. Đọc rời từng từ nghe rất cứng.",
+  "words": [
+   {
+    "id": "w34-01",
+    "en": "turn it off",
+    "ipa": "tɜːrn ɪt ɔːf"
+   },
+   {
+    "id": "w34-02",
+    "en": "pick it up",
+    "ipa": "pɪk ɪt ʌp"
+   },
+   {
+    "id": "w34-03",
+    "en": "put it on",
+    "ipa": "pʊt ɪt ɔːn"
+   },
+   {
+    "id": "w34-04",
+    "en": "look it up",
+    "ipa": "lʊk ɪt ʌp"
+   },
+   {
+    "id": "w34-05",
+    "en": "think about it",
+    "ipa": "θɪŋk əˈbaʊt ɪt"
+   },
+   {
+    "id": "w34-06",
+    "en": "run out of it",
+    "ipa": "rʌn aʊt ʌv ɪt"
+   }
+  ]
+ }
+}

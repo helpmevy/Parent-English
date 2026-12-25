@@ -1,0 +1,839 @@
+{
+ "day": 300,
+ "month": 10,
+ "type": "test",
+ "level": "B1",
+ "title": "Kiểm tra tháng 10",
+ "hero": "🎯",
+ "goal": "Kiểm tra từ, ngữ pháp, nghe, đọc, viết và nói của cả tháng.",
+ "vocab": [
+  {
+   "id": "e294-v10",
+   "en": "fossil",
+   "vi": "hóa thạch",
+   "emoji": "🦴",
+   "ipa": "ˈfɑːsəl"
+  },
+  {
+   "id": "e290-v01",
+   "en": "post",
+   "vi": "đăng bài",
+   "emoji": "📝",
+   "ipa": "poʊst"
+  },
+  {
+   "id": "e284-v02",
+   "en": "rise",
+   "vi": "tăng lên",
+   "emoji": "⬆️",
+   "ipa": "raɪz"
+  },
+  {
+   "id": "e288-v04",
+   "en": "seed",
+   "vi": "hạt giống",
+   "emoji": "🌱",
+   "ipa": "siːd"
+  },
+  {
+   "id": "e291-v09",
+   "en": "cure",
+   "vi": "chữa khỏi bệnh",
+   "emoji": "💊",
+   "ipa": "kjʊr"
+  },
+  {
+   "id": "e274-v05",
+   "en": "back to the point",
+   "vi": "trở lại ý chính",
+   "emoji": "🎯",
+   "ipa": "bæk tuː ðə pɔɪnt"
+  },
+  {
+   "id": "e296-v04",
+   "en": "take notes",
+   "vi": "ghi chép",
+   "emoji": "📝",
+   "ipa": "teɪk noʊts"
+  },
+  {
+   "id": "e273-v06",
+   "en": "hold that thought",
+   "vi": "giữ ý đó đã nhé",
+   "emoji": "🧠",
+   "ipa": "hoʊld ðæt θɔːt"
+  },
+  {
+   "id": "e276-v01",
+   "en": "thermometer",
+   "vi": "nhiệt kế",
+   "emoji": "🌡️",
+   "ipa": "θɜːrˈmɑːmɪtər"
+  },
+  {
+   "id": "e298-v05",
+   "en": "better late than never",
+   "vi": "muộn còn hơn không",
+   "emoji": "🐢",
+   "ipa": "ˈbɛtər leɪt ðən ˈnɛvər"
+  },
+  {
+   "id": "e290-v08",
+   "en": "upload",
+   "vi": "tải lên mạng",
+   "emoji": "⬆️",
+   "ipa": "ˈʌploʊd"
+  },
+  {
+   "id": "e294-v07",
+   "en": "solar power",
+   "vi": "điện mặt trời",
+   "emoji": "🌞",
+   "ipa": "ˈsoʊlər paʊər"
+  },
+  {
+   "id": "e279-v10",
+   "en": "thanks to",
+   "vi": "nhờ có",
+   "emoji": "🙏",
+   "ipa": "θæŋks tuː"
+  },
+  {
+   "id": "e286-v09",
+   "en": "running costs",
+   "vi": "chi phí vận hành",
+   "emoji": "🔁",
+   "ipa": "ˈrʌnɪŋ kɔːsts"
+  },
+  {
+   "id": "e288-v06",
+   "en": "sheep",
+   "vi": "con cừu",
+   "emoji": "🐑",
+   "ipa": "ʃiːp"
+  },
+  {
+   "id": "e298-v06",
+   "en": "easier said than done",
+   "vi": "nói dễ hơn làm",
+   "emoji": "🗣️",
+   "ipa": "ˈiːziər sɛd ðən dʌn"
+  },
+  {
+   "id": "e281-v04",
+   "en": "hard-earned lesson",
+   "vi": "bài học đắt giá",
+   "emoji": "📘",
+   "ipa": "hɑːrd ɜːrnd ˈlɛsən"
+  },
+  {
+   "id": "e286-v04",
+   "en": "breadwinner",
+   "vi": "trụ cột kinh tế",
+   "emoji": "🍞",
+   "ipa": "ˈbrɛdwɪnər"
+  },
+  {
+   "id": "e283-v04",
+   "en": "double",
+   "vi": "gấp đôi",
+   "emoji": "✌️",
+   "ipa": "ˈdʌbəl"
+  },
+  {
+   "id": "e282-v09",
+   "en": "court",
+   "vi": "tòa án",
+   "emoji": "🏛️",
+   "ipa": "kɔːrt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e277-p01",
+   "en": "I should have called you earlier.",
+   "vi": "Lẽ ra tôi nên gọi cho bạn sớm hơn.",
+   "reply_en": "Never mind."
+  },
+  {
+   "id": "e287-p01",
+   "en": "Fuel prices are going up again.",
+   "vi": "Giá nhiên liệu lại sắp tăng.",
+   "reply_en": "Since when?"
+  },
+  {
+   "id": "e289-p02",
+   "en": "It isn't always accurate, so I check.",
+   "vi": "Nó không phải lúc nào cũng đúng nên tôi kiểm tra lại.",
+   "reply_en": "Very wise."
+  },
+  {
+   "id": "e273-p04",
+   "en": "Let me finish, and then it's your turn.",
+   "vi": "Để tôi nói nốt rồi tới lượt bạn.",
+   "reply_en": "Of course. Sorry."
+  },
+  {
+   "id": "e284-p02",
+   "en": "There was a sharp fall in September.",
+   "vi": "Tháng Chín tụt mạnh.",
+   "reply_en": "What happened?"
+  },
+  {
+   "id": "e280-p01",
+   "en": "Someone must have borrowed it.",
+   "vi": "Chắc có ai đã mượn rồi.",
+   "reply_en": "Without asking?"
+  },
+  {
+   "id": "e295-p01",
+   "en": "I owe you one. You did me a big favor.",
+   "vi": "Tôi nợ bạn đấy, bạn giúp tôi việc lớn.",
+   "reply_en": "Don't mention it."
+  },
+  {
+   "id": "e286-p03",
+   "en": "We're only breaking even at the moment.",
+   "vi": "Hiện giờ chúng tôi mới chỉ hòa vốn.",
+   "reply_en": "These things take time."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Những điểm đã học tháng này",
+  "explain_vi": "may, might, could khi bàn tương lai • spend time + V-ing • Nói về bằng chứng cho chừng mực • Phản bác mà không gắt • Khung tóm tắt • make hay do • have a + danh từ • Thành ngữ • Thành ngữ đi theo tình huống • Làm câu chuyện sống động",
+  "examples": [
+   "do the cooking",
+   "Let's have a chat.",
+   "She spilled the beans.",
+   "He got cold feet.",
+   "Then, out of the blue, it rang."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e282-v09",
+   "say": "court",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🌱",
+    "🦴",
+    "🏛️",
+    "🐑"
+   ],
+   "answer": "🏛️",
+   "show": "court: tòa án"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e288-v04",
+   "say": "seed",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🏛️",
+    "🌱",
+    "🐑",
+    "🌞"
+   ],
+   "answer": "🌱",
+   "show": "seed: hạt giống"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e279-v10",
+   "say": "thanks to",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nhờ có",
+    "bài học đắt giá",
+    "tải lên mạng"
+   ],
+   "answer": "nhờ có",
+   "show": "thanks to: nhờ có"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e294-v07",
+   "say": "solar power",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trở lại ý chính",
+    "điện mặt trời",
+    "tăng lên"
+   ],
+   "answer": "điện mặt trời",
+   "show": "solar power: điện mặt trời"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e282-v09",
+   "say": "court",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tăng lên",
+    "trụ cột kinh tế",
+    "tòa án"
+   ],
+   "answer": "tòa án",
+   "show": "court: tòa án"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e290-v08",
+   "say": "upload",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "breadwinner",
+    "upload",
+    "solar power"
+   ],
+   "answer": "upload",
+   "show": "upload: tải lên mạng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e273-v06",
+   "say": "hold that thought",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "thanks to",
+    "hold that thought",
+    "better late than never"
+   ],
+   "answer": "hold that thought",
+   "show": "hold that thought: giữ ý đó đã nhé"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "double",
+     "gấp đôi"
+    ],
+    [
+     "easier said than done",
+     "nói dễ hơn làm"
+    ],
+    [
+     "upload",
+     "tải lên mạng"
+    ],
+    [
+     "solar power",
+     "điện mặt trời"
+    ],
+    [
+     "hold that thought",
+     "giữ ý đó đã nhé"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "easier said than done",
+     "nói dễ hơn làm"
+    ],
+    [
+     "rise",
+     "tăng lên"
+    ],
+    [
+     "seed",
+     "hạt giống"
+    ],
+    [
+     "post",
+     "đăng bài"
+    ],
+    [
+     "solar power",
+     "điện mặt trời"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hóa thạch",
+   "options": [
+    "fossil",
+    "court",
+    "thanks to"
+   ],
+   "answer": "fossil"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chi phí vận hành",
+   "options": [
+    "double",
+    "rise",
+    "running costs"
+   ],
+   "answer": "running costs"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đăng bài",
+   "options": [
+    "hold that thought",
+    "post",
+    "thanks to"
+   ],
+   "answer": "post"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Someone has to take ___ for this.",
+   "options": [
+    "responsible",
+    "responsibly",
+    "responsibility"
+   ],
+   "answer": "responsibility",
+   "show": "Someone has to take responsibility for this."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I wish I ___ learned English earlier.",
+   "options": [
+    "had",
+    "would",
+    "have"
+   ],
+   "answer": "had",
+   "show": "I wish I had learned English earlier."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Sorry, I'm getting ___ topic.",
+   "options": [
+    "out",
+    "off",
+    "away"
+   ],
+   "answer": "off",
+   "show": "Sorry, I'm getting off topic."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That's true up to a ___.",
+   "options": [
+    "point",
+    "line",
+    "place"
+   ],
+   "answer": "point",
+   "show": "That's true up to a point."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The tax has been ___ by two percent.",
+   "options": [
+    "cut",
+    "cuts",
+    "cutting"
+   ],
+   "answer": "cut",
+   "show": "The tax has been cut by two percent."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I see my cousin once in a blue ___.",
+   "options": [
+    "sea",
+    "sky",
+    "moon"
+   ],
+   "answer": "moon",
+   "show": "I see my cousin once in a blue moon."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I forgot the report, so now I'm in hot ___.",
+   "options": [
+    "water",
+    "oil",
+    "tea"
+   ],
+   "answer": "water",
+   "show": "I forgot the report, so now I'm in hot water."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I spend two hours a day ___ videos.",
+   "options": [
+    "watching",
+    "to watch",
+    "watch"
+   ],
+   "answer": "watching",
+   "show": "I spend two hours a day watching videos."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You should ___ told me you were coming.",
+   "options": [
+    "have",
+    "has",
+    "had"
+   ],
+   "answer": "have",
+   "show": "You should have told me you were coming."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This suggests ___ people want cheaper food.",
+   "options": [
+    "that",
+    "of",
+    "to"
+   ],
+   "answer": "that",
+   "show": "This suggests that people want cheaper food."
+  },
+  {
+   "type": "arrange",
+   "vi": "Giá nhiên liệu lại sắp tăng.",
+   "words": [
+    "prices",
+    "up",
+    "going",
+    "again",
+    "fuel",
+    "are"
+   ],
+   "answer": "fuel prices are going up again",
+   "show": "Fuel prices are going up again."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tháng Chín tụt mạnh.",
+   "words": [
+    "was",
+    "a",
+    "sharp",
+    "in",
+    "fall",
+    "September",
+    "There"
+   ],
+   "answer": "There was a sharp fall in September",
+   "show": "There was a sharp fall in September."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nó không phải lúc nào cũng đúng nên tôi kiểm tra lại.",
+   "words": [
+    "accurate",
+    "check",
+    "so",
+    "I",
+    "always",
+    "isn't",
+    "it"
+   ],
+   "answer": "it isn't always accurate so I check",
+   "show": "It isn't always accurate, so I check."
+  },
+  {
+   "type": "type",
+   "audio_id": "e280-p01",
+   "say": "Someone must have borrowed it.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Someone must have borrowed it."
+  }
+ ],
+ "review_from": [
+  295,
+  296,
+  297,
+  298,
+  299
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e287-d01",
+     "who": "A",
+     "en": "Did you hear the news? Fuel is going up on Friday.",
+     "vi": ""
+    },
+    {
+     "id": "e287-d02",
+     "who": "B",
+     "en": "Again? By how much?",
+     "vi": ""
+    },
+    {
+     "id": "e287-d03",
+     "who": "A",
+     "en": "About eight percent.",
+     "vi": ""
+    },
+    {
+     "id": "e287-d04",
+     "who": "B",
+     "en": "Then delivery costs will rise, and so will everything else.",
+     "vi": ""
+    },
+    {
+     "id": "e287-d05",
+     "who": "A",
+     "en": "The government says it may lower the fuel tax.",
+     "vi": ""
+    },
+    {
+     "id": "e287-d06",
+     "who": "B",
+     "en": "When?",
+     "vi": ""
+    },
+    {
+     "id": "e287-d07",
+     "who": "A",
+     "en": "\"In due course.\"",
+     "vi": ""
+    },
+    {
+     "id": "e287-d08",
+     "who": "B",
+     "en": "I'd better fill the tank before Friday and not wait for due course.",
+     "vi": ""
+    },
+    {
+     "id": "e297-d01",
+     "who": "A",
+     "en": "You sound cheerful. What's happened?",
+     "vi": ""
+    },
+    {
+     "id": "e297-d02",
+     "who": "B",
+     "en": "I passed my driving test. I'm on cloud nine.",
+     "vi": ""
+    },
+    {
+     "id": "e297-d03",
+     "who": "A",
+     "en": "Congratulations! Was it hard?",
+     "vi": ""
+    },
+    {
+     "id": "e297-d04",
+     "who": "B",
+     "en": "The road part was a piece of cake. The parking was not.",
+     "vi": ""
+    },
+    {
+     "id": "e297-d05",
+     "who": "A",
+     "en": "Did the lessons cost much?",
+     "vi": ""
+    },
+    {
+     "id": "e297-d06",
+     "who": "B",
+     "en": "An arm and a leg. How's your week?",
+     "vi": ""
+    },
+    {
+     "id": "e297-d07",
+     "who": "A",
+     "en": "I've been under the weather, actually.",
+     "vi": ""
+    },
+    {
+     "id": "e297-d08",
+     "who": "B",
+     "en": "Then hit the sack early, and I'll tell you the rest tomorrow.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "When will fuel prices rise?",
+     "options": [
+      "Next year",
+      "In a month",
+      "On Friday"
+     ],
+     "answer": "On Friday"
+    },
+    {
+     "q": "What will the second speaker do?",
+     "options": [
+      "Wait for the tax cut",
+      "Fill the tank before Friday",
+      "Sell the motorbike"
+     ],
+     "answer": "Fill the tank before Friday"
+    },
+    {
+     "q": "Why is the second speaker so happy?",
+     "options": [
+      "Passing the driving test",
+      "Buying a car",
+      "Getting a new job"
+     ],
+     "answer": "Passing the driving test"
+    },
+    {
+     "q": "How has the first speaker been feeling?",
+     "options": [
+      "Excited",
+      "Unwell",
+      "Angry"
+     ],
+     "answer": "Unwell"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r300",
+   "text": "When the provincial radio station invited my mother to talk about her thirty years as a midwife, she said no four times. She could deliver a baby by candlelight, she said, but she could not speak into a metal stick. In the end she went, on condition that I sat beside her. The host was a nervous young man on his second day. He read his first question from a paper, she answered \"Yes\", and there was silence. His second question got \"No\". I saw him begin to sweat. Then my mother took pity on him. \"You look under the weather,\" she said. \"Have you eaten?\" He had not. She asked where he was from, and it turned out that his aunt had been one of her first mothers. \"Not Hien! The one with the twins?\" From then on it was a piece of cake. They talked for fifty minutes about floods, bicycles and babies who would not wait. The program was supposed to last fifteen. The station played all of it.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did the mother agree at last?",
+     "options": [
+      "She liked microphones",
+      "Her child would sit beside her",
+      "She was paid very well"
+     ],
+     "answer": "Her child would sit beside her"
+    },
+    {
+     "q": "What changed the interview?",
+     "options": [
+      "The child answered instead",
+      "The host found better questions",
+      "The mother began looking after the young man"
+     ],
+     "answer": "The mother began looking after the young man"
+    },
+    {
+     "q": "What connected the host and the mother?",
+     "options": [
+      "She had delivered his aunt's babies",
+      "They went to the same school",
+      "He was her neighbor"
+     ],
+     "answer": "She had delivered his aunt's babies"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đùng một cái anh ấy gọi cho tôi.",
+    "answers": [
+     "He called me out of the blue.",
+     "Out of the blue, he called me.",
+     "Out of the blue, he phoned me.",
+     "He phoned me out of the blue."
+    ]
+   },
+   {
+    "vi": "Xin lỗi cắt ngang, tôi hỏi nhanh một câu được không?",
+    "answers": [
+     "Sorry to interrupt, can I ask a quick question?",
+     "Sorry to interrupt, but can I ask a quick question?",
+     "Sorry to interrupt. Can I ask a quick question?",
+     "Sorry to interrupt, may I ask a quick question?"
+    ]
+   },
+   {
+    "vi": "Khoảng một phần tư dân số là trẻ em.",
+    "answers": [
+     "About a quarter of the population are children.",
+     "About a quarter of the population is children.",
+     "About one quarter of the population are children.",
+     "Roughly a quarter of the population are children."
+    ]
+   },
+   {
+    "vi": "Nhìn lại thì đó là một quyết định đúng.",
+    "answers": [
+     "Looking back, it was the right decision.",
+     "Looking back, that was the right decision.",
+     "Looking back, it was a good decision."
+    ]
+   },
+   {
+    "vi": "Biểu đồ này cho thấy doanh số năm ngoái.",
+    "answers": [
+     "This chart shows sales last year.",
+     "This chart shows the sales for last year.",
+     "This chart shows last year's sales."
+    ]
+   },
+   {
+    "vi": "Mình nghỉ một lát nhé.",
+    "answers": [
+     "Let's take a break.",
+     "Shall we take a break?",
+     "Let's have a break."
+    ]
+   },
+   {
+    "audio_id": "e287-d03",
+    "answers": [
+     "About eight percent."
+    ]
+   },
+   {
+    "audio_id": "e297-d02",
+    "answers": [
+     "I passed my driving test. I'm on cloud nine."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một quyết định, điều đáng lẽ bạn nên làm khác và bài học bạn rút ra.",
+   "size": "100–120 từ",
+   "words": 95
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phỏng vấn kiểm tra tháng 10: Sức khỏe và khoa học, Tranh luận: trẻ em và điện thoại, Tóm tắt một bài đọc, make hay do, Cụm với take và have, Thành ngữ thông dụng (1), Thành ngữ thông dụng (2), Kể chuyện cho có duyên",
+  "role": "giám khảo thân thiện"
+ },
+ "pron": {
+  "title": "Những từ hay bị đọc sai",
+  "explain": "Nhiều từ quen bị lược âm: comfortable chỉ còn ba âm tiết, vegetable đọc /ˈvedʒtəbəl/, clothes chỉ có một âm tiết, nghe gần như close. Hãy nghe rồi bắt chước, đừng đọc theo mặt chữ.",
+  "words": [
+   {
+    "id": "w50-01",
+    "en": "comfortable",
+    "ipa": "ˈkʌmftəbəl"
+   },
+   {
+    "id": "w50-02",
+    "en": "vegetable",
+    "ipa": "ˈvɛdʒɪtəbəl"
+   },
+   {
+    "id": "w50-03",
+    "en": "clothes",
+    "ipa": "kloʊðz"
+   },
+   {
+    "id": "w50-04",
+    "en": "chocolate",
+    "ipa": "ˈtʃɑːklət"
+   },
+   {
+    "id": "w50-05",
+    "en": "interesting",
+    "ipa": "ˈɪntrɛstɪŋ"
+   },
+   {
+    "id": "w50-06",
+    "en": "every",
+    "ipa": "ˈɛvri"
+   }
+  ]
+ }
+}

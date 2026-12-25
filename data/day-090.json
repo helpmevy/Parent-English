@@ -1,301 +1,803 @@
 {
-  "day": 90,
-  "month": 3,
-  "type": "test",
-  "level": "A2",
-  "title": "Kiểm tra tháng 3",
-  "hero": "🏆",
-  "goal": "Hoàn thành bài kiểm tra nói 7-10 phút và biết mình đang ở đâu.",
-  "vocab": [
-    {
-      "id": "d085-v01",
-      "en": "shelf",
-      "vi": "kệ hàng",
-      "pron_vi": "xelf",
-      "emoji": "🗄️"
-    },
-    {
-      "id": "d085-v02",
-      "en": "aisle",
-      "vi": "lối đi giữa các kệ",
-      "pron_vi": "ai-ồ",
-      "emoji": "🛒"
-    },
-    {
-      "id": "d086-v01",
-      "en": "How much?",
-      "vi": "bao nhiêu tiền?",
-      "pron_vi": "hao măt-ch",
-      "emoji": "💵"
-    },
-    {
-      "id": "d086-v02",
-      "en": "discount",
-      "vi": "giảm giá",
-      "pron_vi": "đít-caot",
-      "emoji": "🏷️"
-    },
-    {
-      "id": "d087-v01",
-      "en": "order",
-      "vi": "đơn hàng, đặt hàng",
-      "pron_vi": "o-đơ",
-      "emoji": "🛒"
-    },
-    {
-      "id": "d087-v02",
-      "en": "delivery",
-      "vi": "giao hàng",
-      "pron_vi": "đi-li-vơ-ri",
-      "emoji": "🚚"
-    },
-    {
-      "id": "d088-v01",
-      "en": "bank",
-      "vi": "ngân hàng",
-      "pron_vi": "béng-k",
-      "emoji": "🏦"
-    },
-    {
-      "id": "d088-v02",
-      "en": "account",
-      "vi": "tài khoản",
-      "pron_vi": "ờ-caon-t",
-      "emoji": "💳"
-    },
-    {
-      "id": "d089-v01",
-      "en": "complaint",
-      "vi": "lời phàn nàn",
-      "pron_vi": "cầm-plên-t",
-      "emoji": "😠"
-    },
-    {
-      "id": "d089-v02",
-      "en": "problem",
-      "vi": "vấn đề",
-      "pron_vi": "pró-blầm",
-      "emoji": "⚠️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d063-p01",
-      "en": "Can you hear me?",
-      "vi": "Bạn nghe thấy tôi không?",
-      "reply_en": "Yes, I can."
-    },
-    {
-      "id": "d069-p01",
-      "en": "I went to the market yesterday.",
-      "vi": "Hôm qua tôi đã đi chợ.",
-      "reply_en": "What did you buy?"
-    },
-    {
-      "id": "d075-p01",
-      "en": "I used to live in a village.",
-      "vi": "Hồi nhỏ tôi sống ở làng quê.",
-      "reply_en": "Did you like it?"
-    },
-    {
-      "id": "d081-p01",
-      "en": "I'd like to see a doctor.",
-      "vi": "Tôi muốn khám bác sĩ.",
-      "reply_en": "Do you have an appointment?"
-    },
-    {
-      "id": "d087-p01",
-      "en": "I'd like to track my order.",
-      "vi": "Tôi muốn theo dõi đơn hàng.",
-      "reply_en": "What's your order number?"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Chuẩn bị kiểm tra",
-    "explain_vi": "Hôm nay làm bài kiểm tra nói. Đừng lo sai, mục đích là biết mình cần ôn gì. Trả lời bằng câu rõ, đầy đủ.",
-    "examples": []
+ "day": 90,
+ "month": 3,
+ "type": "test",
+ "level": "A1+",
+ "title": "Kiểm tra tháng 3",
+ "hero": "🎯",
+ "goal": "Kiểm tra từ, ngữ pháp, nghe, đọc, viết và nói của cả tháng.",
+ "vocab": [
+  {
+   "id": "e089-v03",
+   "en": "at first",
+   "vi": "lúc đầu",
+   "emoji": "🌱",
+   "ipa": "æt fɜːrst"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d085-v02",
-      "options": [
-        "discount",
-        "aisle",
-        "bank"
-      ],
-      "answer": "aisle"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d088-v02",
-      "options": [
-        "account",
-        "problem",
-        "discount"
-      ],
-      "answer": "account"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d086-v02",
-      "options": [
-        "account",
-        "shelf",
-        "discount"
-      ],
-      "answer": "discount"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d085-v01",
-      "options": [
-        "aisle",
-        "shelf",
-        "order"
-      ],
-      "answer": "shelf"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "complaint",
-          "lời phàn nàn"
-        ],
-        [
-          "delivery",
-          "giao hàng"
-        ],
-        [
-          "How much?",
-          "bao nhiêu tiền?"
-        ],
-        [
-          "shelf",
-          "kệ hàng"
-        ],
-        [
-          "order",
-          "đơn hàng, đặt hàng"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đơn hàng, đặt hàng",
-      "options": [
-        "order",
-        "problem",
-        "bank"
-      ],
-      "answer": "order"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "giao hàng",
-      "options": [
-        "shelf",
-        "order",
-        "delivery"
-      ],
-      "answer": "delivery"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn nghe thấy tôi không?",
-      "words": [
-        "hear",
-        "you",
-        "Can",
-        "me?"
-      ],
-      "answer": "Can you hear me?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Hôm qua tôi đã đi chợ.",
-      "words": [
-        "yesterday.",
-        "to",
-        "went",
-        "I",
-        "the",
-        "market"
-      ],
-      "answer": "I went to the market yesterday."
-    },
-    {
-      "type": "arrange",
-      "vi": "Hồi nhỏ tôi sống ở làng quê.",
-      "words": [
-        "village.",
-        "a",
-        "to",
-        "in",
-        "used",
-        "live",
-        "I"
-      ],
-      "answer": "I used to live in a village."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn khám bác sĩ.",
-      "words": [
-        "a",
-        "like",
-        "doctor.",
-        "to",
-        "see",
-        "I'd"
-      ],
-      "answer": "I'd like to see a doctor."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn theo dõi đơn hàng.",
-      "words": [
-        "like",
-        "to",
-        "I'd",
-        "track",
-        "my",
-        "order."
-      ],
-      "answer": "I'd like to track my order."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Can you ____ me?",
-      "options": [
-        "order",
-        "delivery",
-        "hear"
-      ],
-      "answer": "hear"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I ____ to the market yesterday.",
-      "options": [
-        "complaint",
-        "shelf",
-        "went"
-      ],
-      "answer": "went"
-    }
-  ],
-  "review_from": [
-    85,
-    86,
-    87,
-    88,
-    89
-  ],
-  "speaking": {
-    "scenario_vi": "Kiểm tra tháng 3",
-    "minutes": 20,
-    "prompt": "Bạn là giám khảo tiếng Anh chuyên nghiệp, thân thiện, quen đánh giá người lớn Việt Nam học theo lộ trình. Hôm nay là NGÀY 90/180: KIỂM TRA THÁNG 3, trình độ A2, thời lượng khoảng 7-10 phút.\n\nNHIỆM VỤ: phỏng vấn học viên bằng tiếng Anh, hỏi lần lượt khoảng 10-12 câu về các chủ đề: Gọi điện, nhắn tin; Mô tả ảnh gia đình; Quá khứ bất quy tắc 1; Cuối tuần vừa rồi; Kể sự cố; Triệu chứng, đau ở đâu; Thói quen lành mạnh; Mua online, giao hàng. Câu hỏi tăng dần độ khó.\n\nQUY TẮC:\n1. Nói chậm và rõ. Nếu học viên không hiểu, nhắc lại chậm hơn một lần.\n2. TRONG KHI KIỂM TRA không sửa lỗi, chỉ ghi nhận. Có thể động viên ngắn.\n3. Nếu học viên im lặng quá lâu, gợi ý 1 câu mẫu rồi chuyển câu khác.\n4. Kết thúc, nhận xét bằng tiếng Việt: chấm trên 10 cho 4 tiêu chí (phát âm, từ vựng, ngữ pháp, phản xạ và độ trôi chảy), liệt kê 5 lỗi hay gặp nhất, nêu 3 chủ đề nên ôn lại nếu điểm thấp, và kết luận: ĐẠT (trên 6/10) hoặc CẦN ÔN LẠI TRƯỚC KHI SANG GIAI ĐOẠN SAU.\n5. Bắt đầu ngay bằng lời chào và câu hỏi đầu tiên."
+  {
+   "id": "e079-v10",
+   "en": "belong to",
+   "vi": "thuộc về",
+   "emoji": "🔗",
+   "ipa": "bɪˈlɔːŋ tuː"
+  },
+  {
+   "id": "e086-v06",
+   "en": "was driving",
+   "vi": "đang lái",
+   "emoji": "🚗",
+   "ipa": "wʌz ˈdraɪvɪŋ"
+  },
+  {
+   "id": "e061-v09",
+   "en": "quiet",
+   "vi": "yên tĩnh",
+   "emoji": "🤫",
+   "ipa": "kwaɪət"
+  },
+  {
+   "id": "e082-v06",
+   "en": "passport",
+   "vi": "hộ chiếu",
+   "emoji": "🛂",
+   "ipa": "ˈpæspɔːrt"
+  },
+  {
+   "id": "e085-v06",
+   "en": "loudly",
+   "vi": "to tiếng",
+   "emoji": "📢",
+   "ipa": "ˈlaʊdli"
+  },
+  {
+   "id": "e075-v07",
+   "en": "more beautiful",
+   "vi": "đẹp hơn",
+   "emoji": "🌺",
+   "ipa": "mɔːr ˈbjuːtifəl"
+  },
+  {
+   "id": "e066-v05",
+   "en": "cloud",
+   "vi": "đám mây",
+   "emoji": "☁️",
+   "ipa": "klaʊd"
+  },
+  {
+   "id": "e078-v06",
+   "en": "funny",
+   "vi": "hài hước, buồn cười",
+   "emoji": "😄",
+   "ipa": "ˈfʌni"
+  },
+  {
+   "id": "e072-v05",
+   "en": "bookstore",
+   "vi": "hiệu sách",
+   "emoji": "📖",
+   "ipa": "ˈbʊkstɔːr"
+  },
+  {
+   "id": "e078-v09",
+   "en": "brave",
+   "vi": "dũng cảm",
+   "emoji": "🦸",
+   "ipa": "breɪv"
+  },
+  {
+   "id": "e066-v10",
+   "en": "leaf",
+   "vi": "chiếc lá",
+   "emoji": "🍃",
+   "ipa": "liːf"
+  },
+  {
+   "id": "e063-v09",
+   "en": "childhood",
+   "vi": "tuổi thơ",
+   "emoji": "🧒",
+   "ipa": "ˈtʃaɪldhʊd"
+  },
+  {
+   "id": "e081-v08",
+   "en": "wrong size",
+   "vi": "sai cỡ",
+   "emoji": "📏",
+   "ipa": "rɔːŋ saɪz"
+  },
+  {
+   "id": "e069-v09",
+   "en": "sang",
+   "vi": "đã hát",
+   "emoji": "🎤",
+   "ipa": "sæŋ"
+  },
+  {
+   "id": "e079-v04",
+   "en": "his",
+   "vi": "của anh ấy",
+   "emoji": "👨",
+   "ipa": "hɪz"
+  },
+  {
+   "id": "e070-v09",
+   "en": "because of",
+   "vi": "vì, do",
+   "emoji": "🔗",
+   "ipa": "bɪˈkʌz ʌv"
+  },
+  {
+   "id": "e081-v04",
+   "en": "broken",
+   "vi": "bị hỏng",
+   "emoji": "💔",
+   "ipa": "ˈbroʊkən"
+  },
+  {
+   "id": "e078-v04",
+   "en": "worried",
+   "vi": "lo lắng",
+   "emoji": "😟",
+   "ipa": "ˈwʌrid"
+  },
+  {
+   "id": "e063-v04",
+   "en": "two thousand",
+   "vi": "hai nghìn",
+   "emoji": "~num:2000",
+   "ipa": "tuː ˈθaʊzənd"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e077-p04",
+   "en": "I'll take both of them.",
+   "vi": "Tôi lấy cả hai.",
+   "reply_en": "Good choice!"
+  },
+  {
+   "id": "e082-p04",
+   "en": "I want to transfer money to my son.",
+   "vi": "Tôi muốn chuyển tiền cho con trai.",
+   "reply_en": "Please fill in this form."
+  },
+  {
+   "id": "e079-p01",
+   "en": "Whose suitcase is this?",
+   "vi": "Va li này của ai?",
+   "reply_en": "It's mine."
+  },
+  {
+   "id": "e082-p01",
+   "en": "I'd like to open an account.",
+   "vi": "Tôi muốn mở tài khoản.",
+   "reply_en": "May I see your ID card?"
+  },
+  {
+   "id": "e083-p03",
+   "en": "Please write the address here.",
+   "vi": "Xin ghi địa chỉ vào đây.",
+   "reply_en": "And my phone number too?"
+  },
+  {
+   "id": "e082-p03",
+   "en": "Please sign here.",
+   "vi": "Xin ký vào đây.",
+   "reply_en": "Here?"
+  },
+  {
+   "id": "e075-p01",
+   "en": "Hanoi is bigger than Hue.",
+   "vi": "Hà Nội lớn hơn Huế.",
+   "reply_en": "Yes, and busier too."
+  },
+  {
+   "id": "e086-p03",
+   "en": "We were watching TV at that moment.",
+   "vi": "Lúc đó chúng tôi đang xem ti vi.",
+   "reply_en": "So you didn't hear anything?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Những điểm đã học tháng này",
+  "explain_vi": "my và mine • fit và suit • Nói về lỗi hàng • I'd like to + động từ • Hỏi giá và thời gian • Tính từ và trạng từ • was, were + V-ing • Việc dài và việc ngắn • Xin lỗi cho đúng mức • Tính từ đuôi -ed và -ing",
+  "examples": [
+   "a careful driver",
+   "I was cooking at six.",
+   "I was sleeping when he called.",
+   "I'm sorry I'm late.",
+   "I was excited. The trip was exciting."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e072-v05",
+   "say": "bookstore",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "😟",
+    "📖",
+    "🍃",
+    "😄"
+   ],
+   "answer": "📖",
+   "show": "bookstore: hiệu sách"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e078-v04",
+   "say": "worried",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "😄",
+    "☁️",
+    "📖",
+    "😟"
+   ],
+   "answer": "😟",
+   "show": "worried: lo lắng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e061-v09",
+   "say": "quiet",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sai cỡ",
+    "vì, do",
+    "yên tĩnh"
+   ],
+   "answer": "yên tĩnh",
+   "show": "quiet: yên tĩnh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e079-v10",
+   "say": "belong to",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thuộc về",
+    "của anh ấy",
+    "yên tĩnh"
+   ],
+   "answer": "thuộc về",
+   "show": "belong to: thuộc về"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e086-v06",
+   "say": "was driving",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "yên tĩnh",
+    "đám mây",
+    "đang lái"
+   ],
+   "answer": "đang lái",
+   "show": "was driving: đang lái"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e063-v09",
+   "say": "childhood",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "childhood",
+    "two thousand",
+    "cloud"
+   ],
+   "answer": "childhood",
+   "show": "childhood: tuổi thơ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e081-v04",
+   "say": "broken",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "wrong size",
+    "bookstore",
+    "broken"
+   ],
+   "answer": "broken",
+   "show": "broken: bị hỏng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "childhood",
+     "tuổi thơ"
+    ],
+    [
+     "broken",
+     "bị hỏng"
+    ],
+    [
+     "bookstore",
+     "hiệu sách"
+    ],
+    [
+     "because of",
+     "vì, do"
+    ],
+    [
+     "passport",
+     "hộ chiếu"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "his",
+     "của anh ấy"
+    ],
+    [
+     "broken",
+     "bị hỏng"
+    ],
+    [
+     "worried",
+     "lo lắng"
+    ],
+    [
+     "bookstore",
+     "hiệu sách"
+    ],
+    [
+     "passport",
+     "hộ chiếu"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dũng cảm",
+   "options": [
+    "brave",
+    "passport",
+    "broken"
+   ],
+   "answer": "brave"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hộ chiếu",
+   "options": [
+    "belong to",
+    "more beautiful",
+    "passport"
+   ],
+   "answer": "passport"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "của anh ấy",
+   "options": [
+    "bookstore",
+    "cloud",
+    "his"
+   ],
+   "answer": "his"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There ___ any cars in our village.",
+   "options": [
+    "didn't",
+    "wasn't",
+    "weren't"
+   ],
+   "answer": "weren't",
+   "show": "There weren't any cars in our village."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ TV when you called.",
+   "options": [
+    "watching",
+    "was watching",
+    "am watching"
+   ],
+   "answer": "was watching",
+   "show": "I was watching TV when you called."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This shirt isn't big ___.",
+   "options": [
+    "too",
+    "very",
+    "enough"
+   ],
+   "answer": "enough",
+   "show": "This shirt isn't big enough."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We ___ late. We were early.",
+   "options": [
+    "weren't",
+    "wasn't",
+    "didn't"
+   ],
+   "answer": "weren't",
+   "show": "We weren't late. We were early."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "At nine o'clock last night, I ___ TV.",
+   "options": [
+    "am watching",
+    "watching",
+    "was watching"
+   ],
+   "answer": "was watching",
+   "show": "At nine o'clock last night, I was watching TV."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can I ___ it for a different color?",
+   "options": [
+    "exchange",
+    "refund",
+    "borrow"
+   ],
+   "answer": "exchange",
+   "show": "Can I exchange it for a different color?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Yesterday I ___ my house.",
+   "options": [
+    "cleaning",
+    "clean",
+    "cleaned"
+   ],
+   "answer": "cleaned",
+   "show": "Yesterday I cleaned my house."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd like to ___ some money.",
+   "options": [
+    "change",
+    "changed",
+    "changing"
+   ],
+   "answer": "change",
+   "show": "I'd like to change some money."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He ___ me some flowers for my birthday.",
+   "options": [
+    "give",
+    "gave",
+    "given"
+   ],
+   "answer": "gave",
+   "show": "He gave me some flowers for my birthday."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She was born ___ 1998.",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "in",
+   "show": "She was born in 1998."
+  },
+  {
+   "type": "arrange",
+   "vi": "Xin ký vào đây.",
+   "words": [
+    "Please",
+    "here",
+    "sign"
+   ],
+   "answer": "Please sign here",
+   "show": "Please sign here.",
+   "also": [
+    "sign here please"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi muốn mở tài khoản.",
+   "words": [
+    "to",
+    "I'd",
+    "like",
+    "account",
+    "an",
+    "open"
+   ],
+   "answer": "I'd like to open an account",
+   "show": "I'd like to open an account."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi lấy cả hai.",
+   "words": [
+    "both",
+    "take",
+    "of",
+    "I'll",
+    "them"
+   ],
+   "answer": "I'll take both of them",
+   "show": "I'll take both of them."
+  },
+  {
+   "type": "type",
+   "audio_id": "e082-p01",
+   "say": "I'd like to open an account.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'd like to open an account."
+  }
+ ],
+ "review_from": [
+  85,
+  86,
+  87,
+  88,
+  89
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e088-d01",
+     "who": "A",
+     "en": "Hi, Mrs. Lee. I'm very sorry. My son broke your window.",
+     "vi": "Chào bà Lee. Tôi xin lỗi. Con trai tôi làm vỡ cửa sổ nhà bà."
+    },
+    {
+     "id": "e088-d02",
+     "who": "B",
+     "en": "Oh! What happened?",
+     "vi": "Ôi! Chuyện thế nào?"
+    },
+    {
+     "id": "e088-d03",
+     "who": "A",
+     "en": "He was playing soccer, and the ball went through it.",
+     "vi": "Cháu đá bóng, quả bóng bay qua."
+    },
+    {
+     "id": "e088-d04",
+     "who": "B",
+     "en": "Was anybody hurt?",
+     "vi": "Có ai bị thương không?"
+    },
+    {
+     "id": "e088-d05",
+     "who": "A",
+     "en": "No, everyone is fine. We'll pay for a new one.",
+     "vi": "Không, ai cũng ổn. Chúng tôi sẽ đền cái mới."
+    },
+    {
+     "id": "e088-d06",
+     "who": "B",
+     "en": "That's kind. Don't be hard on him.",
+     "vi": "Chị chu đáo quá. Đừng mắng cháu nhiều."
+    },
+    {
+     "id": "e076-d01",
+     "who": "A",
+     "en": "What's the most famous food here?",
+     "vi": "Món nổi tiếng nhất ở đây là gì?"
+    },
+    {
+     "id": "e076-d02",
+     "who": "B",
+     "en": "Cao lau. You can only get the best one in Hoi An.",
+     "vi": "Cao lầu. Ngon nhất chỉ có ở Hội An."
+    },
+    {
+     "id": "e076-d03",
+     "who": "A",
+     "en": "And the cheapest place to eat?",
+     "vi": "Còn chỗ ăn rẻ nhất?"
+    },
+    {
+     "id": "e076-d04",
+     "who": "B",
+     "en": "The market. It's also the busiest.",
+     "vi": "Ngoài chợ. Cũng là chỗ đông nhất."
+    },
+    {
+     "id": "e076-d05",
+     "who": "A",
+     "en": "What's the oldest thing to see?",
+     "vi": "Thứ lâu đời nhất để xem là gì?"
+    },
+    {
+     "id": "e076-d06",
+     "who": "B",
+     "en": "The Japanese Bridge. It's the most beautiful at night.",
+     "vi": "Chùa Cầu. Đẹp nhất là về đêm."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Cái gì bị vỡ?",
+     "options": [
+      "cái đĩa",
+      "bình hoa",
+      "cửa sổ"
+     ],
+     "answer": "cửa sổ"
+    },
+    {
+     "q": "Cậu bé đang làm gì?",
+     "options": [
+      "lau cửa",
+      "đá bóng",
+      "đi xe đạp"
+     ],
+     "answer": "đá bóng"
+    },
+    {
+     "q": "Ăn ở đâu rẻ nhất?",
+     "options": [
+      "ngoài chợ",
+      "nhà hàng",
+      "khách sạn"
+     ],
+     "answer": "ngoài chợ"
+    },
+    {
+     "q": "Cái gì đẹp nhất về đêm?",
+     "options": [
+      "chợ",
+      "Chùa Cầu",
+      "bãi biển"
+     ],
+     "answer": "Chùa Cầu"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r090",
+   "text": "Three years ago, something happened that I will never forget. My mother and I were walking home from the market. It was getting dark, and it was raining heavily. Suddenly we heard a small sound behind a tree. We looked carefully and found a tiny puppy. It was cold, wet and hungry. \"We can't keep it,\" my mother said. \"Our house is too small.\" I didn't say anything. I just held the puppy. That night, while I was sleeping, my mother got up, made warm milk and gave it to him. Now he is bigger than any dog on our street, and he sleeps next to her bed.",
+   "vi": "Ba năm trước xảy ra chuyện tôi không bao giờ quên. Hai mẹ con đang đi chợ về. Trời sẩm tối, mưa to. Bỗng nghe tiếng kêu nhỏ sau gốc cây. Nhìn kỹ thì thấy một chú cún bé xíu, lạnh, ướt, đói. Mẹ bảo: \"Không nuôi được đâu, nhà chật lắm.\" Tôi không nói gì, chỉ ôm con chó. Đêm đó, trong lúc tôi ngủ, mẹ dậy pha sữa ấm cho nó. Giờ nó to hơn mọi con chó trong phố và ngủ cạnh giường mẹ.",
+   "questions": [
+    {
+     "q": "Họ tìm thấy gì?",
+     "options": [
+      "một cái túi",
+      "một con mèo",
+      "một chú cún"
+     ],
+     "answer": "một chú cún"
+    },
+    {
+     "q": "Lúc đầu mẹ nói gì?",
+     "options": [
+      "không nuôi được",
+      "mang về ngay",
+      "gọi người đến nhận"
+     ],
+     "answer": "không nuôi được"
+    },
+    {
+     "q": "Bây giờ con chó ngủ ở đâu?",
+     "options": [
+      "cạnh giường mẹ",
+      "ngoài sân",
+      "cạnh giường người viết"
+     ],
+     "answer": "cạnh giường mẹ"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Hồi đó không có điện.",
+    "answers": [
+     "There was no electricity.",
+     "There was not any electricity.",
+     "There was no electricity then."
+    ]
+   },
+   {
+    "vi": "Tôi sinh năm 1980.",
+    "answers": [
+     "I was born in 1980.",
+     "I was born in nineteen eighty."
+    ]
+   },
+   {
+    "vi": "Tối qua cô ấy không gọi cho tôi.",
+    "answers": [
+     "She did not call me last night.",
+     "Last night she did not call me."
+    ]
+   },
+   {
+    "vi": "Tối qua bạn ở đâu?",
+    "answers": [
+     "Where were you last night?"
+    ]
+   },
+   {
+    "vi": "Tôi ký ở đâu?",
+    "answers": [
+     "Where do I sign?",
+     "Where should I sign?"
+    ]
+   },
+   {
+    "vi": "Xin lỗi, đó là lỗi của tôi.",
+    "answers": [
+     "Sorry, it was my mistake.",
+     "I am sorry, it was my fault."
+    ]
+   },
+   {
+    "audio_id": "e076-d01",
+    "answers": [
+     "What's the most famous food here?"
+    ]
+   },
+   {
+    "audio_id": "e088-d04",
+    "answers": [
+     "Was anybody hurt?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể kỳ nghỉ hoặc cuối tuần gần nhất của bạn: đi đâu, làm gì, thấy thế nào.",
+   "size": "4–5 câu",
+   "words": 20
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phỏng vấn kiểm tra tháng 3: Đổi trả hàng, Ở ngân hàng, Gửi và nhận hàng, Làm thế nào: trạng từ, Lúc đó đang làm gì: was doing, Khi và trong khi: when, while, Sự cố nhỏ, Câu chuyện đáng nhớ",
+  "role": "giám khảo thân thiện"
+ },
+ "pron": {
+  "title": "Cụm phụ âm đầu st, sp, sk",
+  "explain": "stop, sport, school: đọc /s/ rồi vào ngay phụ âm sau, không chèn nguyên âm thành sờ-top.",
+  "words": [
+   {
+    "id": "w15-01",
+    "en": "stop",
+    "ipa": "stɑːp"
+   },
+   {
+    "id": "w15-02",
+    "en": "start",
+    "ipa": "stɑːrt"
+   },
+   {
+    "id": "w15-03",
+    "en": "sport",
+    "ipa": "spɔːrt"
+   },
+   {
+    "id": "w15-04",
+    "en": "speak",
+    "ipa": "spiːk"
+   },
+   {
+    "id": "w15-05",
+    "en": "school",
+    "ipa": "skuːl"
+   },
+   {
+    "id": "w15-06",
+    "en": "street",
+    "ipa": "striːt"
+   }
+  ]
+ }
 }

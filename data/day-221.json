@@ -1,0 +1,479 @@
+{
+ "day": 221,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Nhận và chuyển lời nhắn",
+ "hero": "📩",
+ "goal": "Chuyển lời đầy đủ: ai, nói gì, cần làm gì.",
+ "vocab": [
+  {
+   "id": "e221-v01",
+   "en": "leave a message",
+   "vi": "để lại lời nhắn",
+   "emoji": "📩",
+   "ipa": "liːv ə ˈmɛsɪdʒ"
+  },
+  {
+   "id": "e221-v02",
+   "en": "absence",
+   "vi": "sự vắng mặt",
+   "emoji": "🚪",
+   "ipa": "ˈæbsəns"
+  },
+  {
+   "id": "e221-v03",
+   "en": "drop off",
+   "vi": "ghé gửi",
+   "emoji": "📦",
+   "ipa": "drɑːp ɔːf"
+  },
+  {
+   "id": "e221-v04",
+   "en": "plumber",
+   "vi": "thợ sửa ống nước",
+   "emoji": "🔧",
+   "ipa": "ˈplʌmər"
+  },
+  {
+   "id": "e221-v05",
+   "en": "electrician",
+   "vi": "thợ điện",
+   "emoji": "💡",
+   "ipa": "ɪlɛkˈtrɪʃən"
+  },
+  {
+   "id": "e221-v06",
+   "en": "landlord",
+   "vi": "chủ cho thuê nhà",
+   "emoji": "🏠",
+   "ipa": "ˈlændlɔːrd"
+  },
+  {
+   "id": "e221-v07",
+   "en": "on my behalf",
+   "vi": "thay mặt tôi",
+   "emoji": "🤝",
+   "ipa": "ɔːn maɪ bɪˈhæf"
+  },
+  {
+   "id": "e221-v08",
+   "en": "water supply",
+   "vi": "nguồn nước",
+   "emoji": "🚰",
+   "ipa": "ˈwɔːtər səˈplaɪ"
+  },
+  {
+   "id": "e221-v09",
+   "en": "flower shop",
+   "vi": "cửa hàng hoa",
+   "emoji": "💐",
+   "ipa": "flaʊər ʃɑːp"
+  },
+  {
+   "id": "e221-v10",
+   "en": "remind me later",
+   "vi": "nhắc tôi sau",
+   "emoji": "⏰",
+   "ipa": "rɪˈmaɪnd miː ˈleɪtər"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e221-p01",
+   "en": "Your sister called while you were out.",
+   "vi": "Chị bạn gọi lúc bạn đi vắng.",
+   "reply_en": "What did she want?"
+  },
+  {
+   "id": "e221-p02",
+   "en": "The plumber said he'd come at four.",
+   "vi": "Thợ nước bảo bốn giờ sẽ đến.",
+   "reply_en": "Today?"
+  },
+  {
+   "id": "e221-p03",
+   "en": "She asked you to pick her up at six.",
+   "vi": "Cô ấy nhờ bạn đón lúc sáu giờ.",
+   "reply_en": "From where?"
+  },
+  {
+   "id": "e221-p04",
+   "en": "I'll tell him on your behalf.",
+   "vi": "Tôi sẽ nói với anh ấy thay bạn.",
+   "reply_en": "Thanks a lot."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Chuyển lời gọn và đủ",
+  "explain_vi": "Ai gọi, nói gì, cần làm gì, trước lúc nào. Điều vẫn còn đúng thì không cần lùi thì: She says she's at the station.",
+  "examples": [
+   "He says he's outside.",
+   "They asked you to call back."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e221-v01",
+   "say": "leave a message",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thay mặt tôi",
+    "để lại lời nhắn",
+    "thợ điện"
+   ],
+   "answer": "để lại lời nhắn",
+   "show": "leave a message: để lại lời nhắn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e221-v07",
+   "say": "on my behalf",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "để lại lời nhắn",
+    "thay mặt tôi",
+    "nguồn nước"
+   ],
+   "answer": "thay mặt tôi",
+   "show": "on my behalf: thay mặt tôi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e221-v05",
+   "say": "electrician",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "electrician",
+    "absence",
+    "leave a message"
+   ],
+   "answer": "electrician",
+   "show": "electrician: thợ điện"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e221-v08",
+   "say": "water supply",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "leave a message",
+    "water supply",
+    "absence"
+   ],
+   "answer": "water supply",
+   "show": "water supply: nguồn nước"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "leave a message",
+     "để lại lời nhắn"
+    ],
+    [
+     "flower shop",
+     "cửa hàng hoa"
+    ],
+    [
+     "water supply",
+     "nguồn nước"
+    ],
+    [
+     "remind me later",
+     "nhắc tôi sau"
+    ],
+    [
+     "landlord",
+     "chủ cho thuê nhà"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cửa hàng hoa",
+   "options": [
+    "flower shop",
+    "landlord",
+    "on my behalf"
+   ],
+   "answer": "flower shop"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhắc tôi sau",
+   "options": [
+    "electrician",
+    "remind me later",
+    "absence"
+   ],
+   "answer": "remind me later"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "While you were ___, a package arrived.",
+   "options": [
+    "go",
+    "leave",
+    "out"
+   ],
+   "answer": "out",
+   "show": "While you were out, a package arrived."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Mr. Lee called. He asked you ___ him back.",
+   "options": [
+    "calling",
+    "call",
+    "to call"
+   ],
+   "answer": "to call",
+   "show": "Mr. Lee called. He asked you to call him back."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The electrician said he ___ come tomorrow.",
+   "options": [
+    "would to",
+    "will to",
+    "would"
+   ],
+   "answer": "would",
+   "show": "The electrician said he would come tomorrow."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Your mother wants ___ buy some eggs.",
+   "options": [
+    "that you",
+    "you to",
+    "you for"
+   ],
+   "answer": "you to",
+   "show": "Your mother wants you to buy some eggs."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chị bạn gọi lúc bạn đi vắng.",
+   "words": [
+    "Your",
+    "out",
+    "called",
+    "sister",
+    "while",
+    "were",
+    "you"
+   ],
+   "answer": "Your sister called while you were out",
+   "show": "Your sister called while you were out."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi sẽ nói với anh ấy thay bạn.",
+   "words": [
+    "tell",
+    "on",
+    "your",
+    "him",
+    "I'll",
+    "behalf"
+   ],
+   "answer": "I'll tell him on your behalf",
+   "show": "I'll tell him on your behalf."
+  },
+  {
+   "type": "type",
+   "audio_id": "e221-p04",
+   "say": "I'll tell him on your behalf.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'll tell him on your behalf."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e221-d01",
+     "who": "A",
+     "en": "I'm home! Any calls?",
+     "vi": ""
+    },
+    {
+     "id": "e221-d02",
+     "who": "B",
+     "en": "Three. First, the landlord.",
+     "vi": ""
+    },
+    {
+     "id": "e221-d03",
+     "who": "A",
+     "en": "What did he want?",
+     "vi": ""
+    },
+    {
+     "id": "e221-d04",
+     "who": "B",
+     "en": "He said the water would be off on Thursday morning.",
+     "vi": ""
+    },
+    {
+     "id": "e221-d05",
+     "who": "A",
+     "en": "Right. And the second?",
+     "vi": ""
+    },
+    {
+     "id": "e221-d06",
+     "who": "B",
+     "en": "Your dentist asked if you could come an hour earlier.",
+     "vi": ""
+    },
+    {
+     "id": "e221-d07",
+     "who": "A",
+     "en": "I can't. Who was the third?",
+     "vi": ""
+    },
+    {
+     "id": "e221-d08",
+     "who": "B",
+     "en": "A man who said you had won a car and only needed to pay the tax. I hung up.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What will happen on Thursday morning?",
+     "options": [
+      "The power will be off",
+      "The landlord will move in",
+      "The water will be off"
+     ],
+     "answer": "The water will be off"
+    },
+    {
+     "q": "Why did the speaker hang up on the third caller?",
+     "options": [
+      "It was a wrong number",
+      "It sounded like a scam",
+      "The line was bad"
+     ],
+     "answer": "It sounded like a scam"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r221",
+   "text": "Message for Thuy. One: your brother called from the station. His train was late, so don't pick him up until half past eight. Two: the woman from the flower shop says your order is ready, but she closes at seven. Three: the cat has eaten something green and seems very happy. Four: I have gone to get the flowers, so you only need to worry about numbers one and three. Dad P.S. I have found out what the cat ate. It was the mint from your window, all of it, so please don't be angry with her. She is asleep in your laundry basket now, and she smells wonderful. P.P.S. A man also called about a free trip to Bangkok. He said we only had to send him two hundred dollars. I told him it was a wonderful idea, and that he should send us the money first.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "When should Thuy pick up her brother?",
+     "options": [
+      "Not before half past eight",
+      "At seven",
+      "Right now"
+     ],
+     "answer": "Not before half past eight"
+    },
+    {
+     "q": "Who will collect the flowers?",
+     "options": [
+      "The brother",
+      "Thuy",
+      "Dad"
+     ],
+     "answer": "Dad"
+    },
+    {
+     "q": "What had the cat eaten?",
+     "options": [
+      "The fish for dinner",
+      "The mint from the window",
+      "The flowers from the shop"
+     ],
+     "answer": "The mint from the window"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chị bạn gọi lúc bạn đi vắng.",
+    "answers": [
+     "Your sister called while you were out.",
+     "Your sister called when you were out.",
+     "Your sister called while you were away."
+    ]
+   },
+   {
+    "vi": "Anh ấy nhờ bạn gọi lại trước năm giờ.",
+    "answers": [
+     "He asked you to call him back before five.",
+     "He wants you to call him back before five.",
+     "He asked you to call back before five."
+    ]
+   },
+   {
+    "audio_id": "e221-d02",
+    "answers": [
+     "Three. First, the landlord."
+    ]
+   },
+   {
+    "audio_id": "e221-d05",
+    "answers": [
+     "Right. And the second?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Để lại lời nhắn cho người nhà: ai gọi, dặn gì, cần gọi lại lúc nào.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể lại một loạt lời nhắn cho người vừa về",
+  "role": "người vừa đi vắng cả ngày"
+ },
+ "pron": {
+  "title": "said và says",
+  "explain": "said đọc /sɛd/, says đọc /sɛz/, không đọc theo mặt chữ. asked phải đọc đủ cả cụm phụ âm cuối.",
+  "words": [
+   {
+    "id": "w37-01",
+    "en": "said",
+    "ipa": "sɛd"
+   },
+   {
+    "id": "w37-02",
+    "en": "says",
+    "ipa": "sɛz"
+   },
+   {
+    "id": "w37-03",
+    "en": "asked",
+    "ipa": "æskt"
+   },
+   {
+    "id": "w37-04",
+    "en": "told",
+    "ipa": "toʊld"
+   },
+   {
+    "id": "w37-05",
+    "en": "answered",
+    "ipa": "ˈænsərd"
+   },
+   {
+    "id": "w37-06",
+    "en": "explained",
+    "ipa": "ɪkˈspleɪnd"
+   }
+  ]
+ }
+}

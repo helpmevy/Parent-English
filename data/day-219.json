@@ -1,0 +1,479 @@
+{
+ "day": 219,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Thuật lại câu hỏi",
+ "hero": "❓",
+ "goal": "Kể lại người ta đã hỏi gì.",
+ "vocab": [
+  {
+   "id": "e219-v01",
+   "en": "interview",
+   "vi": "buổi phỏng vấn",
+   "emoji": "🎤",
+   "ipa": "ˈɪntərˌvjuː"
+  },
+  {
+   "id": "e219-v02",
+   "en": "interviewer",
+   "vi": "người phỏng vấn",
+   "emoji": "🧑‍💼",
+   "ipa": "ˈɪntərˌvjuːər"
+  },
+  {
+   "id": "e219-v03",
+   "en": "whether",
+   "vi": "liệu... hay không",
+   "emoji": "⚖️",
+   "ipa": "ˈwɛðər"
+  },
+  {
+   "id": "e219-v04",
+   "en": "wonder",
+   "vi": "thắc mắc",
+   "emoji": "🤔",
+   "ipa": "ˈwʌndər"
+  },
+  {
+   "id": "e219-v05",
+   "en": "inquire",
+   "vi": "hỏi thông tin",
+   "emoji": "🔎",
+   "ipa": "ɪŋˈkwaɪər"
+  },
+  {
+   "id": "e219-v06",
+   "en": "previous job",
+   "vi": "công việc cũ",
+   "emoji": "💼",
+   "ipa": "ˈpriːviəs dʒɑːb"
+  },
+  {
+   "id": "e219-v07",
+   "en": "start date",
+   "vi": "ngày nhận việc",
+   "emoji": "📅",
+   "ipa": "stɑːrt deɪt"
+  },
+  {
+   "id": "e219-v08",
+   "en": "salary expectations",
+   "vi": "mức lương mong muốn",
+   "emoji": "💰",
+   "ipa": "ˈsæləri ˌɛkspɛkˈteɪʃənz"
+  },
+  {
+   "id": "e219-v09",
+   "en": "weakness",
+   "vi": "điểm yếu",
+   "emoji": "🩹",
+   "ipa": "ˈwiːknəs"
+  },
+  {
+   "id": "e219-v10",
+   "en": "strength",
+   "vi": "điểm mạnh",
+   "emoji": "💪",
+   "ipa": "strɛŋθ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e219-p01",
+   "en": "She asked me where I lived.",
+   "vi": "Cô ấy hỏi tôi sống ở đâu.",
+   "reply_en": "And what did you say?"
+  },
+  {
+   "id": "e219-p02",
+   "en": "He wanted to know if I could drive.",
+   "vi": "Anh ấy muốn biết tôi lái xe được không.",
+   "reply_en": "Can you?"
+  },
+  {
+   "id": "e219-p03",
+   "en": "They asked when I could start.",
+   "vi": "Họ hỏi khi nào tôi đi làm được.",
+   "reply_en": "That's a good sign!"
+  },
+  {
+   "id": "e219-p04",
+   "en": "I wondered whether it was a trick question.",
+   "vi": "Tôi thắc mắc liệu đó có phải câu hỏi mẹo không.",
+   "reply_en": "Probably not."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Câu hỏi thuật lại",
+  "explain_vi": "Dùng trật tự câu kể, không đảo và không dùng do, did: \"Where do you live?\" thành She asked where I lived. Câu hỏi có hoặc không thì thêm if hay whether.",
+  "examples": [
+   "He asked if I was ready.",
+   "She asked what time it was."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e219-v09",
+   "say": "weakness",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "buổi phỏng vấn",
+    "điểm yếu",
+    "hỏi thông tin"
+   ],
+   "answer": "điểm yếu",
+   "show": "weakness: điểm yếu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e219-v07",
+   "say": "start date",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mức lương mong muốn",
+    "liệu... hay không",
+    "ngày nhận việc"
+   ],
+   "answer": "ngày nhận việc",
+   "show": "start date: ngày nhận việc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e219-v04",
+   "say": "wonder",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "interviewer",
+    "wonder",
+    "interview"
+   ],
+   "answer": "wonder",
+   "show": "wonder: thắc mắc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e219-v10",
+   "say": "strength",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "strength",
+    "whether",
+    "interviewer"
+   ],
+   "answer": "strength",
+   "show": "strength: điểm mạnh"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "interview",
+     "buổi phỏng vấn"
+    ],
+    [
+     "inquire",
+     "hỏi thông tin"
+    ],
+    [
+     "interviewer",
+     "người phỏng vấn"
+    ],
+    [
+     "start date",
+     "ngày nhận việc"
+    ],
+    [
+     "strength",
+     "điểm mạnh"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "liệu... hay không",
+   "options": [
+    "inquire",
+    "previous job",
+    "whether"
+   ],
+   "answer": "whether"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hỏi thông tin",
+   "options": [
+    "interviewer",
+    "inquire",
+    "salary expectations"
+   ],
+   "answer": "inquire"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She asked me where ___.",
+   "options": [
+    "I worked",
+    "worked I",
+    "did I work"
+   ],
+   "answer": "I worked",
+   "show": "She asked me where I worked."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He asked ___ I had children.",
+   "options": [
+    "do",
+    "that",
+    "if"
+   ],
+   "answer": "if",
+   "show": "He asked if I had children."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I asked her why ___.",
+   "options": [
+    "did she cry",
+    "was she crying",
+    "she was crying"
+   ],
+   "answer": "she was crying",
+   "show": "I asked her why she was crying."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "They wanted to know when ___.",
+   "options": [
+    "I could start",
+    "could I start",
+    "can I to start"
+   ],
+   "answer": "I could start",
+   "show": "They wanted to know when I could start."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi thắc mắc liệu đó có phải câu hỏi mẹo không.",
+   "words": [
+    "whether",
+    "a",
+    "wondered",
+    "was",
+    "question",
+    "it",
+    "I",
+    "trick"
+   ],
+   "answer": "I wondered whether it was a trick question",
+   "show": "I wondered whether it was a trick question."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy hỏi tôi sống ở đâu.",
+   "words": [
+    "she",
+    "I",
+    "me",
+    "asked",
+    "where",
+    "lived"
+   ],
+   "answer": "she asked me where I lived",
+   "show": "She asked me where I lived."
+  },
+  {
+   "type": "type",
+   "audio_id": "e219-p03",
+   "say": "They asked when I could start.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "They asked when I could start."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e219-d01",
+     "who": "A",
+     "en": "So how did the interview go?",
+     "vi": ""
+    },
+    {
+     "id": "e219-d02",
+     "who": "B",
+     "en": "All right, I think. They asked why I'd left my old job.",
+     "vi": ""
+    },
+    {
+     "id": "e219-d03",
+     "who": "A",
+     "en": "What did you tell them?",
+     "vi": ""
+    },
+    {
+     "id": "e219-d04",
+     "who": "B",
+     "en": "The truth. Then she asked if I could work on weekends.",
+     "vi": ""
+    },
+    {
+     "id": "e219-d05",
+     "who": "A",
+     "en": "Can you?",
+     "vi": ""
+    },
+    {
+     "id": "e219-d06",
+     "who": "B",
+     "en": "Some weekends. Then the man asked what my weakness was.",
+     "vi": ""
+    },
+    {
+     "id": "e219-d07",
+     "who": "A",
+     "en": "Oh no. What did you say?",
+     "vi": ""
+    },
+    {
+     "id": "e219-d08",
+     "who": "B",
+     "en": "I said I sometimes answered questions too honestly.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What did they ask about first?",
+     "options": [
+      "The family",
+      "The salary",
+      "Why the old job ended"
+     ],
+     "answer": "Why the old job ended"
+    },
+    {
+     "q": "What weakness did the speaker give?",
+     "options": [
+      "Answering too honestly",
+      "Working slowly",
+      "Arriving late"
+     ],
+     "answer": "Answering too honestly"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r219",
+   "text": "When I came home after my first year in Australia, my family had many questions. My mother asked whether the people there ate rice. My father wanted to know how much a motorbike cost. My little sister asked if I had seen a kangaroo. My grandmother waited until they had finished. Then she asked me quietly whether anyone there had been kind to me. That was the only answer she wanted. I told her about Mr. Lewis, the bus driver. In my first winter I got on the wrong bus at night and couldn't explain where I lived. He asked me to draw my street on the back of a ticket. Then he finished his route and drove me home in his own car. The next morning my grandmother gave me a bag of dried jackfruit. \"Send it to Mr. Lewis,\" she said.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the father want to know?",
+     "options": [
+      "What people ate",
+      "The price of a motorbike",
+      "About kangaroos"
+     ],
+     "answer": "The price of a motorbike"
+    },
+    {
+     "q": "What mattered most to the grandmother?",
+     "options": [
+      "The food",
+      "Whether people had been kind",
+      "The weather"
+     ],
+     "answer": "Whether people had been kind"
+    },
+    {
+     "q": "How did Mr. Lewis help the writer?",
+     "options": [
+      "He gave the writer a job",
+      "He taught the writer English",
+      "He drove the writer home"
+     ],
+     "answer": "He drove the writer home"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Anh ấy hỏi tôi sống ở đâu.",
+    "answers": [
+     "He asked me where I lived.",
+     "He asked where I lived."
+    ]
+   },
+   {
+    "vi": "Cô ấy hỏi tôi có mệt không.",
+    "answers": [
+     "She asked me if I was tired.",
+     "She asked if I was tired.",
+     "She asked me whether I was tired."
+    ]
+   },
+   {
+    "audio_id": "e219-d01",
+    "answers": [
+     "So how did the interview go?"
+    ]
+   },
+   {
+    "audio_id": "e219-d07",
+    "answers": [
+     "Oh no. What did you say?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể lại một buổi phỏng vấn hoặc cuộc trò chuyện nhiều câu hỏi. Dùng \"asked if\", \"asked what\".",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể lại buổi phỏng vấn vừa rồi",
+  "role": "một người bạn hỏi dồn về buổi phỏng vấn"
+ },
+ "pron": {
+  "title": "said và says",
+  "explain": "said đọc /sɛd/, says đọc /sɛz/, không đọc theo mặt chữ. asked phải đọc đủ cả cụm phụ âm cuối.",
+  "words": [
+   {
+    "id": "w37-01",
+    "en": "said",
+    "ipa": "sɛd"
+   },
+   {
+    "id": "w37-02",
+    "en": "says",
+    "ipa": "sɛz"
+   },
+   {
+    "id": "w37-03",
+    "en": "asked",
+    "ipa": "æskt"
+   },
+   {
+    "id": "w37-04",
+    "en": "told",
+    "ipa": "toʊld"
+   },
+   {
+    "id": "w37-05",
+    "en": "answered",
+    "ipa": "ˈænsərd"
+   },
+   {
+    "id": "w37-06",
+    "en": "explained",
+    "ipa": "ɪkˈspleɪnd"
+   }
+  ]
+ }
+}

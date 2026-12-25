@@ -1,0 +1,490 @@
+{
+ "day": 309,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Tìm chỗ dung hòa",
+ "hero": "🕊️",
+ "goal": "Nhượng có điều kiện và tìm cách cả hai cùng chịu được.",
+ "vocab": [
+  {
+   "id": "e309-v01",
+   "en": "concession",
+   "vi": "sự nhượng bộ",
+   "emoji": "🤲",
+   "ipa": "kənˈsɛʃən"
+  },
+  {
+   "id": "e309-v02",
+   "en": "middle ground",
+   "vi": "điểm ở giữa",
+   "emoji": "⚖️",
+   "ipa": "ˈmɪdəl ɡraʊnd"
+  },
+  {
+   "id": "e309-v03",
+   "en": "meet halfway",
+   "vi": "mỗi bên nhường một nửa",
+   "emoji": "🌉",
+   "ipa": "miːt ˈhæfweɪ"
+  },
+  {
+   "id": "e309-v04",
+   "en": "swap shifts",
+   "vi": "đổi ca cho nhau",
+   "emoji": "🔄",
+   "ipa": "swɑːp ʃɪfts"
+  },
+  {
+   "id": "e309-v05",
+   "en": "win-win",
+   "vi": "đôi bên cùng lợi",
+   "emoji": "🥇",
+   "ipa": "wɪn wɪn"
+  },
+  {
+   "id": "e309-v06",
+   "en": "give in",
+   "vi": "chịu nhượng",
+   "emoji": "🏳️",
+   "ipa": "ɡɪv ɪn"
+  },
+  {
+   "id": "e309-v07",
+   "en": "insist on",
+   "vi": "một mực đòi",
+   "emoji": "✊",
+   "ipa": "ɪnˈsɪst ɔːn"
+  },
+  {
+   "id": "e309-v08",
+   "en": "fair share",
+   "vi": "phần chia công bằng",
+   "emoji": "🍰",
+   "ipa": "fɛr ʃɛr"
+  },
+  {
+   "id": "e309-v09",
+   "en": "resentment",
+   "vi": "sự hậm hực",
+   "emoji": "😒",
+   "ipa": "rɪˈzɛntmənt"
+  },
+  {
+   "id": "e309-v10",
+   "en": "shift schedule",
+   "vi": "bảng phân ca trực",
+   "emoji": "🗓️",
+   "ipa": "ʃɪft ˈskɛdʒuːl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e309-p01",
+   "en": "I'm sure we can meet halfway.",
+   "vi": "Tôi tin mỗi bên nhường một chút là xong.",
+   "reply_en": "What do you suggest?"
+  },
+  {
+   "id": "e309-p02",
+   "en": "I'll work the first if you take the third.",
+   "vi": "Tôi trực mùng một nếu bạn nhận mùng ba.",
+   "reply_en": "That could work."
+  },
+  {
+   "id": "e309-p03",
+   "en": "What matters most to you?",
+   "vi": "Với bạn điều gì quan trọng nhất?",
+   "reply_en": "Seeing my father."
+  },
+  {
+   "id": "e309-p04",
+   "en": "That seems fair to both of us.",
+   "vi": "Vậy là công bằng cho cả hai.",
+   "reply_en": "Agreed."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Nhượng có điều kiện",
+  "explain_vi": "I'm prepared to... as long as... / I'll... if you... / Provided that... Hỏi xem người kia thật sự cần gì rồi mới chia.",
+  "examples": [
+   "I can come early as long as I leave early.",
+   "Let's find some middle ground."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e309-v08",
+   "say": "fair share",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phần chia công bằng",
+    "một mực đòi",
+    "chịu nhượng"
+   ],
+   "answer": "phần chia công bằng",
+   "show": "fair share: phần chia công bằng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e309-v10",
+   "say": "shift schedule",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bảng phân ca trực",
+    "mỗi bên nhường một nửa",
+    "chịu nhượng"
+   ],
+   "answer": "bảng phân ca trực",
+   "show": "shift schedule: bảng phân ca trực"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e309-v06",
+   "say": "give in",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "give in",
+    "win-win",
+    "insist on"
+   ],
+   "answer": "give in",
+   "show": "give in: chịu nhượng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e309-v07",
+   "say": "insist on",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "insist on",
+    "concession",
+    "win-win"
+   ],
+   "answer": "insist on",
+   "show": "insist on: một mực đòi"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "concession",
+     "sự nhượng bộ"
+    ],
+    [
+     "shift schedule",
+     "bảng phân ca trực"
+    ],
+    [
+     "resentment",
+     "sự hậm hực"
+    ],
+    [
+     "insist on",
+     "một mực đòi"
+    ],
+    [
+     "give in",
+     "chịu nhượng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "điểm ở giữa",
+   "options": [
+    "win-win",
+    "resentment",
+    "middle ground"
+   ],
+   "answer": "middle ground"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đôi bên cùng lợi",
+   "options": [
+    "win-win",
+    "insist on",
+    "concession"
+   ],
+   "answer": "win-win"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let's try to meet ___.",
+   "options": [
+    "middle",
+    "halfway",
+    "half"
+   ],
+   "answer": "halfway",
+   "show": "Let's try to meet halfway."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'll swap shifts ___ you on Friday.",
+   "options": [
+    "at",
+    "to",
+    "with"
+   ],
+   "answer": "with",
+   "show": "I'll swap shifts with you on Friday."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He always insists ___ having his own way.",
+   "options": [
+    "to",
+    "on",
+    "in"
+   ],
+   "answer": "on",
+   "show": "He always insists on having his own way."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "In the end, neither side gave ___.",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "in",
+   "show": "In the end, neither side gave in."
+  },
+  {
+   "type": "arrange",
+   "vi": "Vậy là công bằng cho cả hai.",
+   "words": [
+    "to",
+    "fair",
+    "seems",
+    "of",
+    "both",
+    "us",
+    "That"
+   ],
+   "answer": "That seems fair to both of us",
+   "show": "That seems fair to both of us."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi tin mỗi bên nhường một chút là xong.",
+   "words": [
+    "halfway",
+    "meet",
+    "we",
+    "can",
+    "I'm",
+    "sure"
+   ],
+   "answer": "I'm sure we can meet halfway",
+   "show": "I'm sure we can meet halfway."
+  },
+  {
+   "type": "type",
+   "audio_id": "e309-p01",
+   "say": "I'm sure we can meet halfway.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'm sure we can meet halfway."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e309-d01",
+     "who": "A",
+     "en": "I need the second day of Tet off. My parents are two hundred kilometers away.",
+     "vi": ""
+    },
+    {
+     "id": "e309-d02",
+     "who": "B",
+     "en": "So are mine, and I asked first.",
+     "vi": ""
+    },
+    {
+     "id": "e309-d03",
+     "who": "A",
+     "en": "Which day do you really need?",
+     "vi": ""
+    },
+    {
+     "id": "e309-d04",
+     "who": "B",
+     "en": "The first. My father's very strict about the first.",
+     "vi": ""
+    },
+    {
+     "id": "e309-d05",
+     "who": "A",
+     "en": "Mine cares about the second. That's when my sisters come.",
+     "vi": ""
+    },
+    {
+     "id": "e309-d06",
+     "who": "B",
+     "en": "So why are we fighting? You work the first, and I'll work the second.",
+     "vi": ""
+    },
+    {
+     "id": "e309-d07",
+     "who": "A",
+     "en": "That's the opposite of what we need.",
+     "vi": ""
+    },
+    {
+     "id": "e309-d08",
+     "who": "B",
+     "en": "Sorry. You're right. I'll work the second, and you stay at home. You work the first.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Which day matters most to the first speaker?",
+     "options": [
+      "The first",
+      "The third",
+      "The second"
+     ],
+     "answer": "The second"
+    },
+    {
+     "q": "Which day will the second speaker work?",
+     "options": [
+      "Both days",
+      "The second",
+      "The first"
+     ],
+     "answer": "The second"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r309",
+   "text": "There is an old story about two cooks who quarreled over the last orange in the kitchen. Each insisted that she needed it, and neither would give in. At last the head cook, being a fair woman, cut it exactly in half. Both were satisfied that justice had been done. One then squeezed her half for juice, found that it was not enough and threw away the skin. The other grated the skin of her half for a cake, found that it was not enough and threw away the juice. Had either of them asked one question, each could have had the whole of what she wanted. I think of this whenever two people in my office are dividing something, whether it is money, days off or a desk by the window. Before you cut, ask what the other person wants it for.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did each cook really need?",
+     "options": [
+      "The whole fruit for the same dish",
+      "A different part of the orange",
+      "More than one orange"
+     ],
+     "answer": "A different part of the orange"
+    },
+    {
+     "q": "What lesson does the writer draw?",
+     "options": [
+      "Ask why the other wants it before dividing",
+      "Let the boss decide",
+      "Always cut things in half"
+     ],
+     "answer": "Ask why the other wants it before dividing"
+    },
+    {
+     "q": "What did the second cook need?",
+     "options": [
+      "A different fruit",
+      "The juice of the orange",
+      "The skin of the orange"
+     ],
+     "answer": "The skin of the orange"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chúng ta có thể tìm cách dung hòa.",
+    "answers": [
+     "We can find a compromise.",
+     "We can reach a compromise.",
+     "We can find some middle ground."
+    ]
+   },
+   {
+    "vi": "Nếu bạn muốn, tôi sẽ đổi ca với bạn.",
+    "answers": [
+     "I will swap shifts with you if you like.",
+     "I will swap shifts with you if you want.",
+     "If you like, I will swap shifts with you.",
+     "If you want, I will swap shifts with you."
+    ]
+   },
+   {
+    "audio_id": "e309-d02",
+    "answers": [
+     "So are mine, and I asked first."
+    ]
+   },
+   {
+    "audio_id": "e309-d07",
+    "answers": [
+     "That's the opposite of what we need."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Hai người trong nhà muốn hai điều trái nhau. Viết cách dung hòa.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Thu xếp chuyện trùng lịch nghỉ Tết",
+  "role": "một đồng nghiệp cũng muốn nghỉ đúng ngày đó"
+ },
+ "pron": {
+  "title": "Nguyên âm trượt /eɪ/ và /oʊ/",
+  "explain": "Đừng đọc cụt như ê và ô. /eɪ/ bắt đầu gần ê rồi trượt lên i: late khác let. /oʊ/ bắt đầu gần ô rồi chụm môi về u: coat, home. Trượt hết rồi mới khép âm cuối.",
+  "words": [
+   {
+    "id": "w52-01",
+    "en": "late",
+    "ipa": "leɪt"
+   },
+   {
+    "id": "w52-02",
+    "en": "let",
+    "ipa": "lɛt"
+   },
+   {
+    "id": "w52-03",
+    "en": "wait",
+    "ipa": "weɪt"
+   },
+   {
+    "id": "w52-04",
+    "en": "wet",
+    "ipa": "wɛt"
+   },
+   {
+    "id": "w52-05",
+    "en": "home",
+    "ipa": "hoʊm"
+   },
+   {
+    "id": "w52-06",
+    "en": "coat",
+    "ipa": "koʊt"
+   },
+   {
+    "id": "w52-07",
+    "en": "paper",
+    "ipa": "ˈpeɪpər"
+   },
+   {
+    "id": "w52-08",
+    "en": "open",
+    "ipa": "ˈoʊpən"
+   }
+  ]
+ }
+}

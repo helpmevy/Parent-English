@@ -1,0 +1,587 @@
+{
+ "day": 288,
+ "month": 10,
+ "type": "review",
+ "level": "B1",
+ "title": "Ôn tuần 3: Con số và xu hướng",
+ "hero": "🧑‍🌾",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: nông trại.",
+ "vocab": [
+  {
+   "id": "e288-v01",
+   "en": "farm",
+   "vi": "nông trại",
+   "emoji": "🧑‍🌾",
+   "ipa": "fɑːrm"
+  },
+  {
+   "id": "e288-v02",
+   "en": "tractor",
+   "vi": "máy kéo",
+   "emoji": "🚜",
+   "ipa": "ˈtræktər"
+  },
+  {
+   "id": "e288-v03",
+   "en": "wheat",
+   "vi": "lúa mì",
+   "emoji": "🌾",
+   "ipa": "wiːt"
+  },
+  {
+   "id": "e288-v04",
+   "en": "seed",
+   "vi": "hạt giống",
+   "emoji": "🌱",
+   "ipa": "siːd"
+  },
+  {
+   "id": "e288-v05",
+   "en": "beans",
+   "vi": "hạt đậu, hạt đỗ",
+   "emoji": "🫘",
+   "ipa": "biːnz"
+  },
+  {
+   "id": "e288-v06",
+   "en": "sheep",
+   "vi": "con cừu",
+   "emoji": "🐑",
+   "ipa": "ʃiːp"
+  },
+  {
+   "id": "e288-v07",
+   "en": "rooster",
+   "vi": "gà trống",
+   "emoji": "🐓",
+   "ipa": "ˈruːstər"
+  },
+  {
+   "id": "e288-v08",
+   "en": "turkey",
+   "vi": "gà tây",
+   "emoji": "🦃",
+   "ipa": "ˈtɜːrki"
+  },
+  {
+   "id": "e288-v09",
+   "en": "donkey",
+   "vi": "con lừa",
+   "emoji": "🫏",
+   "ipa": "ˈdɑːŋki"
+  },
+  {
+   "id": "e288-v10",
+   "en": "nest",
+   "vi": "tổ chim",
+   "emoji": "🪺",
+   "ipa": "nɛst"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e285-p02",
+   "en": "On average, they spend thirty minutes a day.",
+   "vi": "Trung bình mỗi ngày họ mất ba mươi phút.",
+   "reply_en": "Each way?"
+  },
+  {
+   "id": "e283-p02",
+   "en": "The population has doubled since 1990.",
+   "vi": "Dân số đã tăng gấp đôi từ năm 1990.",
+   "reply_en": "That's a big change."
+  },
+  {
+   "id": "e287-p02",
+   "en": "The government is going to cut the tax.",
+   "vi": "Chính phủ sắp giảm thuế.",
+   "reply_en": "About time."
+  },
+  {
+   "id": "e285-p01",
+   "en": "This chart shows how people get to work.",
+   "vi": "Biểu đồ này cho thấy mọi người đi làm bằng gì.",
+   "reply_en": "What's the blue part?"
+  },
+  {
+   "id": "e283-p03",
+   "en": "It costs roughly two and a half billion dong.",
+   "vi": "Nó tốn xấp xỉ hai tỷ rưỡi đồng.",
+   "reply_en": "Is that all?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Đọc số lớn • Tả xu hướng • Khung trình bày số liệu • the more..., the more... • Văn phong bản tin",
+  "examples": [
+   "three million people",
+   "a slight fall",
+   "As you can see, the number is falling.",
+   "The higher the price, the fewer the buyers.",
+   "Wages are expected to rise."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e288-v07",
+   "say": "rooster",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🫘",
+    "🐓",
+    "🫏",
+    "🐑"
+   ],
+   "answer": "🐓",
+   "show": "rooster: gà trống"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e288-v09",
+   "say": "donkey",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🫏",
+    "🦃",
+    "🧑‍🌾",
+    "🐑"
+   ],
+   "answer": "🫏",
+   "show": "donkey: con lừa"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e288-v06",
+   "say": "sheep",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🐑",
+    "🫘",
+    "🚜",
+    "🦃"
+   ],
+   "answer": "🐑",
+   "show": "sheep: con cừu"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lúa mì",
+   "options": [
+    "turkey",
+    "seed",
+    "wheat"
+   ],
+   "answer": "wheat"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "seed",
+     "hạt giống"
+    ],
+    [
+     "nest",
+     "tổ chim"
+    ],
+    [
+     "sheep",
+     "con cừu"
+    ],
+    [
+     "wheat",
+     "lúa mì"
+    ],
+    [
+     "rooster",
+     "gà trống"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e287-v05",
+   "say": "tax",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "biểu đồ",
+    "thuế",
+    "người trả lời khảo sát"
+   ],
+   "answer": "thuế",
+   "show": "tax: thuế"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e285-v09",
+   "say": "in contrast",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cuộc khảo sát",
+    "trái lại",
+    "thuế"
+   ],
+   "answer": "trái lại",
+   "show": "in contrast: trái lại"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e283-v01",
+   "say": "billion",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "billion",
+    "inflation",
+    "economy"
+   ],
+   "answer": "billion",
+   "show": "billion: một tỷ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "inflation",
+     "lạm phát"
+    ],
+    [
+     "chart",
+     "biểu đồ"
+    ],
+    [
+     "two thirds",
+     "hai phần ba"
+    ],
+    [
+     "billion",
+     "một tỷ"
+    ],
+    [
+     "respondent",
+     "người trả lời khảo sát"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thiểu số",
+   "options": [
+    "minority",
+    "two thirds",
+    "respondent"
+   ],
+   "answer": "minority"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sự tăng trưởng",
+   "options": [
+    "inflation",
+    "unemployment",
+    "growth"
+   ],
+   "answer": "growth"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This suggests ___ people want cheaper food.",
+   "options": [
+    "of",
+    "to",
+    "that"
+   ],
+   "answer": "that",
+   "show": "This suggests that people want cheaper food."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He's been out ___ work since March.",
+   "options": [
+    "off",
+    "from",
+    "of"
+   ],
+   "answer": "of",
+   "show": "He's been out of work since March."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The tax has been ___ by two percent.",
+   "options": [
+    "cut",
+    "cuts",
+    "cutting"
+   ],
+   "answer": "cut",
+   "show": "The tax has been cut by two percent."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We made a small ___: more money came in than went out.",
+   "options": [
+    "debt",
+    "profit",
+    "loss"
+   ],
+   "answer": "profit",
+   "show": "We made a small profit: more money came in than went out."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The longer we wait, the ___ it gets.",
+   "options": [
+    "more expensive",
+    "expensive",
+    "most expensive"
+   ],
+   "answer": "more expensive",
+   "show": "The longer we wait, the more expensive it gets."
+  },
+  {
+   "type": "arrange",
+   "vi": "Dân số đã tăng gấp đôi từ năm 1990.",
+   "words": [
+    "doubled",
+    "the",
+    "1990",
+    "has",
+    "since",
+    "population"
+   ],
+   "answer": "the population has doubled since 1990",
+   "show": "The population has doubled since 1990."
+  },
+  {
+   "type": "arrange",
+   "vi": "Biểu đồ này cho thấy mọi người đi làm bằng gì.",
+   "words": [
+    "chart",
+    "how",
+    "This",
+    "work",
+    "to",
+    "shows",
+    "get",
+    "people"
+   ],
+   "answer": "This chart shows how people get to work",
+   "show": "This chart shows how people get to work."
+  },
+  {
+   "type": "arrange",
+   "vi": "Trung bình mỗi ngày họ mất ba mươi phút.",
+   "words": [
+    "average",
+    "day",
+    "thirty",
+    "spend",
+    "a",
+    "they",
+    "minutes",
+    "On"
+   ],
+   "answer": "On average they spend thirty minutes a day",
+   "show": "On average, they spend thirty minutes a day."
+  },
+  {
+   "type": "type",
+   "audio_id": "e283-p02",
+   "say": "The population has doubled since 1990.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The population has doubled since 1990."
+  }
+ ],
+ "review_from": [
+  283,
+  284,
+  285,
+  286,
+  287
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e283-d01",
+     "who": "A",
+     "en": "How many people live in your district now?",
+     "vi": ""
+    },
+    {
+     "id": "e283-d02",
+     "who": "B",
+     "en": "Just over three hundred thousand.",
+     "vi": ""
+    },
+    {
+     "id": "e283-d03",
+     "who": "A",
+     "en": "And how many work in farming?",
+     "vi": ""
+    },
+    {
+     "id": "e283-d04",
+     "who": "B",
+     "en": "It used to be about two thirds. Now it's roughly a quarter.",
+     "vi": ""
+    },
+    {
+     "id": "e283-d05",
+     "who": "A",
+     "en": "That's a big drop. Where did the others go?",
+     "vi": ""
+    },
+    {
+     "id": "e283-d06",
+     "who": "B",
+     "en": "Factories, mostly. Around forty percent work in them.",
+     "vi": ""
+    },
+    {
+     "id": "e283-d07",
+     "who": "A",
+     "en": "Has the population grown?",
+     "vi": ""
+    },
+    {
+     "id": "e283-d08",
+     "who": "B",
+     "en": "It's almost doubled. The price of land has done far more than double.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "How many people live in the district?",
+     "options": [
+      "Over three hundred thousand",
+      "About thirty thousand",
+      "Three million"
+     ],
+     "answer": "Over three hundred thousand"
+    },
+    {
+     "q": "Where do many people work now?",
+     "options": [
+      "In factories",
+      "In offices abroad",
+      "On farms"
+     ],
+     "answer": "In factories"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r288",
+   "text": "Old Mr. Bay has sold lottery tickets on the same corner for nineteen years, and he keeps better records than most companies. Every evening he writes down the number of tickets sold, the weather and what the radio said about the economy. One day a university student stopped to buy a bottle of water and saw the notebooks. She asked to borrow them. Her report showed something that surprised her professor. Mr. Bay's sales did not rise when times were good. They rose sharply two or three months before factory wages were cut, when people were already worried but nothing had been announced. The professor came to the corner in person. \"How long have you known this?\" he asked. Mr. Bay counted his change. \"Since 2008,\" he said. \"When a man who never buys starts buying, something is wrong at work. You needed a graph?\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did Mr. Bay record each evening?",
+     "options": [
+      "Only the winning numbers",
+      "The price of water",
+      "Sales, weather and economic news"
+     ],
+     "answer": "Sales, weather and economic news"
+    },
+    {
+     "q": "When did sales rise sharply?",
+     "options": [
+      "During holidays",
+      "Shortly before wages were cut",
+      "When times were very good"
+     ],
+     "answer": "Shortly before wages were cut"
+    },
+    {
+     "q": "How had Mr. Bay learned this?",
+     "options": [
+      "By studying at university",
+      "By noticing who started buying",
+      "From the professor"
+     ],
+     "answer": "By noticing who started buying"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Khoảng một phần tư dân số là trẻ em.",
+    "answers": [
+     "About a quarter of the population are children.",
+     "About a quarter of the population is children.",
+     "About one quarter of the population are children.",
+     "Roughly a quarter of the population are children."
+    ]
+   },
+   {
+    "vi": "Càng tiết kiệm nhiều, chúng ta càng sớm mua được nhà.",
+    "answers": [
+     "The more we save, the sooner we can buy a house.",
+     "The more money we save, the sooner we can buy a house."
+    ]
+   },
+   {
+    "vi": "Giá cà phê đã tăng.",
+    "answers": [
+     "The price of coffee has gone up.",
+     "Coffee prices have risen.",
+     "The price of coffee has risen.",
+     "Coffee prices have gone up."
+    ]
+   },
+   {
+    "vi": "Giá đã tăng gấp đôi.",
+    "answers": [
+     "The price has doubled.",
+     "Prices have doubled."
+    ]
+   },
+   {
+    "audio_id": "e283-d03",
+    "answers": [
+     "And how many work in farming?"
+    ]
+   },
+   {
+    "audio_id": "e283-d07",
+    "answers": [
+     "Has the population grown?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Số lớn và phần trăm, Tăng, giảm và xu hướng, Trình bày số liệu, Kinh tế trong nhà, Tin kinh tế",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Nông trại",
+ "pron": {
+  "title": "Nhấn để đính chính",
+  "explain": "Muốn sửa thông tin sai, hãy nhấn đúng từ cần sửa: I said fifTEEN, not FIFty. Từ được nhấn đọc to hơn, cao hơn và dài hơn.",
+  "words": [
+   {
+    "id": "w48-01",
+    "en": "thirteen, thirty",
+    "ipa": "θɜːrˈtiːn ˈθɜːrti"
+   },
+   {
+    "id": "w48-02",
+    "en": "fifteen, fifty",
+    "ipa": "fɪfˈtiːn ˈfɪfti"
+   },
+   {
+    "id": "w48-03",
+    "en": "I said Tuesday, not Thursday",
+    "ipa": "aɪ sɛd ˈtuːzdeɪ nɑːt ˈθɜːrzdeɪ"
+   },
+   {
+    "id": "w48-04",
+    "en": "the red one, not the green one",
+    "ipa": "ðə rɛd wʌn nɑːt ðə ɡriːn wʌn"
+   }
+  ]
+ }
+}

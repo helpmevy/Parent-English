@@ -1,0 +1,481 @@
+{
+ "day": 317,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Thư xin việc",
+ "hero": "✉️",
+ "goal": "Viết và hiểu một lá thư xin việc gọn, đúng giọng.",
+ "vocab": [
+  {
+   "id": "e317-v01",
+   "en": "job application",
+   "vi": "hồ sơ xin việc",
+   "emoji": "🗂️",
+   "ipa": "dʒɑːb ˌæplɪˈkeɪʃən"
+  },
+  {
+   "id": "e317-v02",
+   "en": "cover letter",
+   "vi": "thư ngỏ xin việc",
+   "emoji": "✉️",
+   "ipa": "ˈkʌvər ˈlɛtər"
+  },
+  {
+   "id": "e317-v03",
+   "en": "applicant",
+   "vi": "người nộp đơn",
+   "emoji": "🙋",
+   "ipa": "ˈæplɪkənt"
+  },
+  {
+   "id": "e317-v04",
+   "en": "job opening",
+   "vi": "chỗ đang tuyển",
+   "emoji": "🪑",
+   "ipa": "dʒɑːb ˈoʊpənɪŋ"
+  },
+  {
+   "id": "e317-v05",
+   "en": "advertisement",
+   "vi": "mẩu tin đăng tuyển",
+   "emoji": "📰",
+   "ipa": "ˌædvərˈtaɪzmənt"
+  },
+  {
+   "id": "e317-v06",
+   "en": "reference letter",
+   "vi": "thư giới thiệu",
+   "emoji": "📜",
+   "ipa": "ˈrɛfrəns ˈlɛtər"
+  },
+  {
+   "id": "e317-v07",
+   "en": "résumé",
+   "vi": "sơ yếu lý lịch",
+   "emoji": "📄",
+   "ipa": "ˈrɛzuːˌmeɪ"
+  },
+  {
+   "id": "e317-v08",
+   "en": "suitable",
+   "vi": "phù hợp",
+   "emoji": "🧩",
+   "ipa": "ˈsuːtəbəl"
+  },
+  {
+   "id": "e317-v09",
+   "en": "shortlist",
+   "vi": "danh sách vào vòng trong",
+   "emoji": "📝",
+   "ipa": "ˈʃɔːrtlɪst"
+  },
+  {
+   "id": "e317-v10",
+   "en": "regards",
+   "vi": "lời chào cuối thư",
+   "emoji": "🙇",
+   "ipa": "rɪˈɡɑːrdz"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e317-p01",
+   "en": "I am writing to apply for the position of cook.",
+   "vi": "Tôi viết thư này để ứng tuyển vị trí đầu bếp.",
+   "reply_en": "Where did you see it?"
+  },
+  {
+   "id": "e317-p02",
+   "en": "Please find my résumé attached.",
+   "vi": "Tôi xin gửi kèm sơ yếu lý lịch.",
+   "reply_en": "Received, thank you."
+  },
+  {
+   "id": "e317-p03",
+   "en": "I believe my experience suits this role.",
+   "vi": "Tôi tin kinh nghiệm của mình hợp với vị trí này.",
+   "reply_en": "Tell us more."
+  },
+  {
+   "id": "e317-p04",
+   "en": "I am available for an interview at any time.",
+   "vi": "Tôi đến phỏng vấn lúc nào cũng được.",
+   "reply_en": "How about Tuesday?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Bố cục thư xin việc",
+  "explain_vi": "Đoạn một: ứng tuyển vị trí nào. Đoạn hai: vì sao mình hợp, kèm bằng chứng. Đoạn ba: cảm ơn và xin gặp. Không viết tắt, mỗi đoạn vài câu.",
+  "examples": [
+   "I would welcome the chance to discuss it.",
+   "I look forward to your reply."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e317-v10",
+   "say": "regards",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "người nộp đơn",
+    "thư giới thiệu",
+    "lời chào cuối thư"
+   ],
+   "answer": "lời chào cuối thư",
+   "show": "regards: lời chào cuối thư"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e317-v06",
+   "say": "reference letter",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "người nộp đơn",
+    "sơ yếu lý lịch",
+    "thư giới thiệu"
+   ],
+   "answer": "thư giới thiệu",
+   "show": "reference letter: thư giới thiệu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e317-v09",
+   "say": "shortlist",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "cover letter",
+    "suitable",
+    "shortlist"
+   ],
+   "answer": "shortlist",
+   "show": "shortlist: danh sách vào vòng trong"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e317-v01",
+   "say": "job application",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "cover letter",
+    "job application",
+    "job opening"
+   ],
+   "answer": "job application",
+   "show": "job application: hồ sơ xin việc"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "reference letter",
+     "thư giới thiệu"
+    ],
+    [
+     "suitable",
+     "phù hợp"
+    ],
+    [
+     "shortlist",
+     "danh sách vào vòng trong"
+    ],
+    [
+     "advertisement",
+     "mẩu tin đăng tuyển"
+    ],
+    [
+     "applicant",
+     "người nộp đơn"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thư ngỏ xin việc",
+   "options": [
+    "cover letter",
+    "suitable",
+    "advertisement"
+   ],
+   "answer": "cover letter"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mẩu tin đăng tuyển",
+   "options": [
+    "suitable",
+    "job opening",
+    "advertisement"
+   ],
+   "answer": "advertisement"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I am writing to apply ___ the job.",
+   "options": [
+    "to",
+    "for",
+    "at"
+   ],
+   "answer": "for",
+   "show": "I am writing to apply for the job."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I would welcome the opportunity ___ you.",
+   "options": [
+    "meet",
+    "to meet",
+    "meeting"
+   ],
+   "answer": "to meet",
+   "show": "I would welcome the opportunity to meet you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I look forward to ___ from you.",
+   "options": [
+    "hearing",
+    "heard",
+    "hear"
+   ],
+   "answer": "hearing",
+   "show": "I look forward to hearing from you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I saw your advertisement ___ your website.",
+   "options": [
+    "in",
+    "on",
+    "of"
+   ],
+   "answer": "on",
+   "show": "I saw your advertisement on your website."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi xin gửi kèm sơ yếu lý lịch.",
+   "words": [
+    "Please",
+    "my",
+    "attached",
+    "find",
+    "résumé"
+   ],
+   "answer": "Please find my résumé attached",
+   "show": "Please find my résumé attached.",
+   "also": [
+    "find my résumé attached please"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi tin kinh nghiệm của mình hợp với vị trí này.",
+   "words": [
+    "experience",
+    "suits",
+    "this",
+    "I",
+    "role",
+    "believe",
+    "my"
+   ],
+   "answer": "I believe my experience suits this role",
+   "show": "I believe my experience suits this role."
+  },
+  {
+   "type": "type",
+   "audio_id": "e317-p02",
+   "say": "Please find my résumé attached.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Please find my résumé attached."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e317-d01",
+     "who": "A",
+     "en": "I've written my letter. Tell me honestly.",
+     "vi": ""
+    },
+    {
+     "id": "e317-d02",
+     "who": "B",
+     "en": "Dear Sir, I need a job very much. Please help me.",
+     "vi": ""
+    },
+    {
+     "id": "e317-d03",
+     "who": "A",
+     "en": "Too direct?",
+     "vi": ""
+    },
+    {
+     "id": "e317-d04",
+     "who": "B",
+     "en": "It tells them what you need, not what they get.",
+     "vi": ""
+    },
+    {
+     "id": "e317-d05",
+     "who": "A",
+     "en": "What should the first line be?",
+     "vi": ""
+    },
+    {
+     "id": "e317-d06",
+     "who": "B",
+     "en": "Say which job you want and where you saw it.",
+     "vi": ""
+    },
+    {
+     "id": "e317-d07",
+     "who": "A",
+     "en": "Then that I have six years in a hotel laundry?",
+     "vi": ""
+    },
+    {
+     "id": "e317-d08",
+     "who": "B",
+     "en": "Yes, and that you never once lost a guest's shirt.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is wrong with the first letter?",
+     "options": [
+      "It talks about need, not what is offered",
+      "It is far too long",
+      "It has spelling mistakes"
+     ],
+     "answer": "It talks about need, not what is offered"
+    },
+    {
+     "q": "What experience does the writer have?",
+     "options": [
+      "Ten years as a driver",
+      "Six months as a cook",
+      "Six years in a hotel laundry"
+     ],
+     "answer": "Six years in a hotel laundry"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r317",
+   "text": "Dear Ms. Nguyen, I am writing to apply for the position of head of housekeeping, which I saw advertised on your hotel's website. For the past six years I have worked in the laundry of a hotel with ninety rooms, and for the last two I have been responsible for a team of five. During that time we introduced a simple system of colored tags, which reduced lost items to almost nothing. I speak Vietnamese and have enough English to help foreign guests with everyday requests, and I am continuing to study every day. I would welcome the chance to learn how your team works and to explain what I could bring to it. I am available for an interview at any time, including weekends. I have attached my résumé and the names of two people who have supervised me. Thank you for your time. Sincerely, Tran Thi Mai",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What system did the writer help introduce?",
+     "options": [
+      "A night shift",
+      "Colored tags",
+      "A new website"
+     ],
+     "answer": "Colored tags"
+    },
+    {
+     "q": "What is attached to the letter?",
+     "options": [
+      "A photo",
+      "A salary request",
+      "A résumé and two names"
+     ],
+     "answer": "A résumé and two names"
+    },
+    {
+     "q": "How long has the writer worked in the laundry?",
+     "options": [
+      "Two years",
+      "Ninety days",
+      "Six years"
+     ],
+     "answer": "Six years"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi viết thư để ứng tuyển vị trí kế toán.",
+    "answers": [
+     "I am writing to apply for the position of accountant.",
+     "I am writing to apply for the accountant position.",
+     "I am writing to apply for the job of accountant.",
+     "I am writing to apply for the post of accountant."
+    ]
+   },
+   {
+    "vi": "Tôi rất mong nhận được hồi âm của quý công ty.",
+    "answers": [
+     "I look forward to hearing from you.",
+     "I am looking forward to hearing from you."
+    ]
+   },
+   {
+    "audio_id": "e317-d05",
+    "answers": [
+     "What should the first line be?"
+    ]
+   },
+   {
+    "audio_id": "e317-d01",
+    "answers": [
+     "I've written my letter. Tell me honestly."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết đoạn mở và đoạn chính của một thư xin việc.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nhờ người có kinh nghiệm góp ý thư xin việc",
+  "role": "một người từng làm tuyển dụng"
+ },
+ "pron": {
+  "title": "Nối âm với you",
+  "explain": "Khi nói nhanh, did you thành /ˈdɪdʒə/, would you thành /ˈwʊdʒə/. Nghe quen để không bị hụt; lúc nói thì nối nhẹ là đủ.",
+  "words": [
+   {
+    "id": "w53-01",
+    "en": "did you",
+    "ipa": "dɪd juː"
+   },
+   {
+    "id": "w53-02",
+    "en": "would you",
+    "ipa": "wʊd juː"
+   },
+   {
+    "id": "w53-03",
+    "en": "could you",
+    "ipa": "kʊd juː"
+   },
+   {
+    "id": "w53-04",
+    "en": "don't you",
+    "ipa": "doʊnt juː"
+   },
+   {
+    "id": "w53-05",
+    "en": "can't you",
+    "ipa": "kænt juː"
+   },
+   {
+    "id": "w53-06",
+    "en": "what did you do",
+    "ipa": "wʌt dɪd juː duː"
+   }
+  ]
+ }
+}

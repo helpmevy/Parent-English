@@ -1,257 +1,467 @@
 {
-  "day": 115,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Điện thoại, wifi, ứng dụng",
-  "hero": "📶",
-  "goal": "Cuối ngày bạn có thể: nói về điện thoại, wifi và ứng dụng.",
-  "vocab": [
-    {
-      "id": "d115-v01",
-      "en": "battery",
-      "vi": "pin",
-      "emoji": "🔋"
-    },
-    {
-      "id": "d115-v02",
-      "en": "charger",
-      "vi": "dây sạc",
-      "emoji": "🔌"
-    },
-    {
-      "id": "d115-v03",
-      "en": "wifi",
-      "vi": "wifi",
-      "emoji": "📶"
-    },
-    {
-      "id": "d115-v04",
-      "en": "download",
-      "vi": "tải xuống",
-      "emoji": "⬇️"
-    },
-    {
-      "id": "d115-v05",
-      "en": "update",
-      "vi": "cập nhật",
-      "emoji": "🔄"
-    },
-    {
-      "id": "d115-v06",
-      "en": "screen",
-      "vi": "màn hình",
-      "emoji": "📱"
-    },
-    {
-      "id": "d115-v07",
-      "en": "password",
-      "vi": "mật khẩu",
-      "emoji": "🔑"
-    },
-    {
-      "id": "d115-v08",
-      "en": "data",
-      "vi": "dữ liệu di động",
-      "emoji": "📊"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d115-p01",
-      "en": "My battery is low.",
-      "vi": "Pin của tôi sắp hết.",
-      "reply_en": "Do you have a charger?"
-    },
-    {
-      "id": "d115-p02",
-      "en": "Can I use the wifi here?",
-      "vi": "Tôi dùng wifi ở đây được không?",
-      "reply_en": "Sure, here's the password."
-    },
-    {
-      "id": "d115-p03",
-      "en": "I need to download an app.",
-      "vi": "Tôi cần tải một ứng dụng.",
-      "reply_en": "Which one?"
-    },
-    {
-      "id": "d115-p04",
-      "en": "My phone is very slow.",
-      "vi": "Điện thoại của tôi rất chậm.",
-      "reply_en": "Let me check."
-    }
-  ],
-  "grammar_tip": {
-    "title": "My + đồ vật + is/doesn't...",
-    "explain_vi": "Báo lỗi thiết bị: My phone is slow. My screen is broken. The app doesn't open. I can't connect to the wifi.",
-    "examples": [
-      "I can't connect to wifi."
-    ]
+ "day": 115,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Nếu... thì: điều kiện loại 1",
+ "hero": "🔀",
+ "goal": "Nói điều sẽ xảy ra nếu một việc xảy ra.",
+ "vocab": [
+  {
+   "id": "e115-v01",
+   "en": "if",
+   "vi": "nếu",
+   "emoji": "🔀",
+   "ipa": "ɪf"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d115-v02",
-      "options": [
-        "charger",
-        "update",
-        "password"
-      ],
-      "answer": "charger"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d115-v05",
-      "options": [
-        "update",
-        "battery",
-        "download"
-      ],
-      "answer": "update"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d115-v04",
-      "options": [
-        "data",
-        "download",
-        "wifi"
-      ],
-      "answer": "download"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d115-v01",
-      "options": [
-        "screen",
-        "charger",
-        "battery"
-      ],
-      "answer": "battery"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "charger",
-          "dây sạc"
-        ],
-        [
-          "password",
-          "mật khẩu"
-        ],
-        [
-          "download",
-          "tải xuống"
-        ],
-        [
-          "battery",
-          "pin"
-        ],
-        [
-          "wifi",
-          "wifi"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "cập nhật",
-      "options": [
-        "battery",
-        "update",
-        "password"
-      ],
-      "answer": "update"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tải xuống",
-      "options": [
-        "download",
-        "wifi",
-        "battery"
-      ],
-      "answer": "download"
-    },
-    {
-      "type": "arrange",
-      "vi": "Pin của tôi sắp hết.",
-      "words": [
-        "battery",
-        "My",
-        "low.",
-        "is"
-      ],
-      "answer": "My battery is low."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi dùng wifi ở đây được không?",
-      "words": [
-        "use",
-        "I",
-        "wifi",
-        "Can",
-        "here?",
-        "the"
-      ],
-      "answer": "Can I use the wifi here?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi cần tải một ứng dụng.",
-      "words": [
-        "an",
-        "download",
-        "to",
-        "app.",
-        "I",
-        "need"
-      ],
-      "answer": "I need to download an app."
-    },
-    {
-      "type": "arrange",
-      "vi": "Điện thoại của tôi rất chậm.",
-      "words": [
-        "is",
-        "very",
-        "slow.",
-        "My",
-        "phone"
-      ],
-      "answer": "My phone is very slow."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "My battery is ____.",
-      "options": [
-        "battery",
-        "password",
-        "low"
-      ],
-      "answer": "low"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Can I use the ____ here?",
-      "options": [
-        "update",
-        "password",
-        "wifi"
-      ],
-      "answer": "wifi"
-    }
-  ],
-  "review_from": [
-    112,
-    113
-  ],
-  "speaking": {
-    "scenario_vi": "Nói về điện thoại, wifi và ứng dụng",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 115/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Nói về điện thoại, wifi và ứng dụng\nTÌNH HUỐNG: Nói về điện thoại, wifi và ứng dụng. Bạn đóng vai nhân viên cửa hàng điện thoại; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): My battery is low.; Can I use the wifi here?; I need to download an app.; My phone is very slow.; battery; charger; wifi; download\nCỤM CŨ CẦN GÀI LẠI: May I sit here?; Can I use your phone, please?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e115-v02",
+   "en": "unless",
+   "vi": "trừ khi",
+   "emoji": "🚧",
+   "ipa": "ʌnˈlɛs"
+  },
+  {
+   "id": "e115-v03",
+   "en": "pass the exam",
+   "vi": "thi đỗ",
+   "emoji": "🎓",
+   "ipa": "pæs ðə ɪɡˈzæm"
+  },
+  {
+   "id": "e115-v04",
+   "en": "fail",
+   "vi": "trượt",
+   "emoji": "📉",
+   "ipa": "feɪl"
+  },
+  {
+   "id": "e115-v05",
+   "en": "hurry up",
+   "vi": "nhanh lên",
+   "emoji": "⏩",
+   "ipa": "ˈhɜːri ʌp"
+  },
+  {
+   "id": "e115-v06",
+   "en": "catch the bus",
+   "vi": "bắt kịp xe",
+   "emoji": "🚌",
+   "ipa": "kætʃ ðə bʌs"
+  },
+  {
+   "id": "e115-v07",
+   "en": "get wet",
+   "vi": "bị ướt",
+   "emoji": "💧",
+   "ipa": "ɡɛt wɛt"
+  },
+  {
+   "id": "e115-v08",
+   "en": "celebrate",
+   "vi": "ăn mừng",
+   "emoji": "🥳",
+   "ipa": "ˈsɛləˌbreɪt"
+  },
+  {
+   "id": "e115-v09",
+   "en": "otherwise",
+   "vi": "nếu không thì",
+   "emoji": "↪️",
+   "ipa": "ˈʌðərˌwaɪz"
+  },
+  {
+   "id": "e115-v10",
+   "en": "result",
+   "vi": "kết quả",
+   "emoji": "📊",
+   "ipa": "rɪˈzʌlt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e115-p01",
+   "en": "If it rains, we'll stay home.",
+   "vi": "Nếu mưa thì chúng ta ở nhà.",
+   "reply_en": "And if it doesn't?"
+  },
+  {
+   "id": "e115-p02",
+   "en": "If you study hard, you'll pass.",
+   "vi": "Nếu học chăm thì bạn sẽ đỗ.",
+   "reply_en": "I hope so."
+  },
+  {
+   "id": "e115-p03",
+   "en": "We'll be late unless we hurry.",
+   "vi": "Nếu không nhanh lên ta sẽ trễ.",
+   "reply_en": "I'm coming!"
+  },
+  {
+   "id": "e115-p04",
+   "en": "What will you do if you have a day off?",
+   "vi": "Nếu được nghỉ bạn sẽ làm gì?",
+   "reply_en": "I'll sleep all morning."
+  }
+ ],
+ "grammar_tip": {
+  "title": "If + hiện tại, will + nguyên mẫu",
+  "explain_vi": "Vế if nói về tương lai nhưng dùng hiện tại đơn, không dùng will. Vế chính dùng will, can hoặc might. unless nghĩa là if not. Chuyện lúc nào cũng đúng thì cả hai vế đều dùng hiện tại.",
+  "examples": [
+   "If I have time, I'll call.",
+   "If she comes, we can start.",
+   "If I drink coffee at night, I can't sleep."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e115-v05",
+   "say": "hurry up",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trượt",
+    "nhanh lên",
+    "kết quả"
+   ],
+   "answer": "nhanh lên",
+   "show": "hurry up: nhanh lên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e115-v06",
+   "say": "catch the bus",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trừ khi",
+    "nhanh lên",
+    "bắt kịp xe"
+   ],
+   "answer": "bắt kịp xe",
+   "show": "catch the bus: bắt kịp xe"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e115-v01",
+   "say": "if",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "if",
+    "pass the exam",
+    "fail"
+   ],
+   "answer": "if",
+   "show": "if: nếu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e115-v08",
+   "say": "celebrate",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "celebrate",
+    "result",
+    "catch the bus"
+   ],
+   "answer": "celebrate",
+   "show": "celebrate: ăn mừng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "unless",
+     "trừ khi"
+    ],
+    [
+     "if",
+     "nếu"
+    ],
+    [
+     "celebrate",
+     "ăn mừng"
+    ],
+    [
+     "result",
+     "kết quả"
+    ],
+    [
+     "catch the bus",
+     "bắt kịp xe"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trừ khi",
+   "options": [
+    "catch the bus",
+    "get wet",
+    "unless"
+   ],
+   "answer": "unless"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trượt",
+   "options": [
+    "otherwise",
+    "fail",
+    "unless"
+   ],
+   "answer": "fail"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If it ___ tomorrow, we'll cancel the picnic.",
+   "options": [
+    "rain",
+    "rains",
+    "will rain"
+   ],
+   "answer": "rains",
+   "show": "If it rains tomorrow, we'll cancel the picnic."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Hurry up! We'll be late ___ we leave now.",
+   "options": [
+    "because",
+    "if",
+    "unless"
+   ],
+   "answer": "unless",
+   "show": "Hurry up! We'll be late unless we leave now."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If you don't hurry, you ___ the bus.",
+   "options": [
+    "will miss",
+    "missed",
+    "missing"
+   ],
+   "answer": "will miss",
+   "show": "If you don't hurry, you will miss the bus."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ you if I have time.",
+   "options": [
+    "helping",
+    "will help",
+    "helped"
+   ],
+   "answer": "will help",
+   "show": "I will help you if I have time."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nếu học chăm thì bạn sẽ đỗ.",
+   "words": [
+    "study",
+    "If",
+    "hard",
+    "pass",
+    "you",
+    "you'll"
+   ],
+   "answer": "If you study hard you'll pass",
+   "show": "If you study hard, you'll pass."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nếu không nhanh lên ta sẽ trễ.",
+   "words": [
+    "we'll",
+    "late",
+    "we",
+    "be",
+    "unless",
+    "hurry"
+   ],
+   "answer": "we'll be late unless we hurry",
+   "show": "We'll be late unless we hurry."
+  },
+  {
+   "type": "type",
+   "audio_id": "e115-p01",
+   "say": "If it rains, we'll stay home.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "If it rains, we'll stay home."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e115-d01",
+     "who": "A",
+     "en": "What will we do on Sunday?",
+     "vi": "Chủ nhật mình làm gì?"
+    },
+    {
+     "id": "e115-d02",
+     "who": "B",
+     "en": "If it's sunny, we'll go to the river.",
+     "vi": "Nếu nắng thì ra sông."
+    },
+    {
+     "id": "e115-d03",
+     "who": "A",
+     "en": "And if it rains?",
+     "vi": "Còn nếu mưa?"
+    },
+    {
+     "id": "e115-d04",
+     "who": "B",
+     "en": "We'll visit your aunt, unless she's busy.",
+     "vi": "Thì thăm cô, trừ khi cô bận."
+    },
+    {
+     "id": "e115-d05",
+     "who": "A",
+     "en": "If we visit her, she'll make us eat three meals.",
+     "vi": "Mà thăm cô thì cô bắt ăn ba bữa."
+    },
+    {
+     "id": "e115-d06",
+     "who": "B",
+     "en": "Then let's hope it rains!",
+     "vi": "Vậy cầu cho trời mưa!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Where will they go if it's sunny?",
+     "options": [
+      "To the movies",
+      "To the river",
+      "To the aunt's house"
+     ],
+     "answer": "To the river"
+    },
+    {
+     "q": "What will the aunt do if they visit?",
+     "options": [
+      "Be angry",
+      "Make them eat a lot",
+      "Take them to the river"
+     ],
+     "answer": "Make them eat a lot"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r115",
+   "text": "My son has an important exam next week. If he passes, he will study at a university in Ho Chi Minh City. If he goes there, we will miss him very much. If he doesn't pass, he will try again next year. Either way, I will cook his favorite dinner on the night of the result. My wife is more worried than he is. \"If he lives alone, what will he eat?\" she asks every night. So she is teaching him to cook three simple dishes: fried eggs, vegetable soup, and chicken with ginger. Last night he burned the eggs. \"If I pass the exam but fail at cooking,\" he said, \"I'll just call you every day.\" I think that is exactly what she wants.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What happens if he passes?",
+     "options": [
+      "He will get a job",
+      "He will stay at home",
+      "He will study in Ho Chi Minh City"
+     ],
+     "answer": "He will study in Ho Chi Minh City"
+    },
+    {
+     "q": "What will the writer do on result night?",
+     "options": [
+      "Buy him a car",
+      "Go on vacation",
+      "Cook his favorite dinner"
+     ],
+     "answer": "Cook his favorite dinner"
+    },
+    {
+     "q": "What is the writer's wife teaching their son?",
+     "options": [
+      "To cook",
+      "To drive",
+      "To speak English"
+     ],
+     "answer": "To cook"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Nếu trời mưa, tôi sẽ ở nhà.",
+    "answers": [
+     "If it rains, I will stay home.",
+     "I will stay home if it rains."
+    ]
+   },
+   {
+    "vi": "Nếu bạn gọi, tôi sẽ đến.",
+    "answers": [
+     "If you call, I will come.",
+     "If you call me, I will come.",
+     "I will come if you call.",
+     "I will come if you call me."
+    ]
+   },
+   {
+    "audio_id": "e115-d04",
+    "answers": [
+     "We'll visit your aunt, unless she's busy."
+    ]
+   },
+   {
+    "audio_id": "e115-d02",
+    "answers": [
+     "If it's sunny, we'll go to the river."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Ngày mai nếu trời mưa thì bạn làm gì? Nếu nắng thì sao? Dùng \"If\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bàn phương án cho ngày cuối tuần",
+  "role": "người nhà đang lên kế hoạch cùng tôi"
+ },
+ "pron": {
+  "title": "Âm 'll rút gọn",
+  "explain": "I'll, we'll, it'll: thêm một âm /l/ rất ngắn sau đại từ. Nghe kỹ để không nhầm I go với I'll go.",
+  "words": [
+   {
+    "id": "w20-01",
+    "en": "I'll",
+    "ipa": "aɪl"
+   },
+   {
+    "id": "w20-02",
+    "en": "we'll",
+    "ipa": "wiːl"
+   },
+   {
+    "id": "w20-03",
+    "en": "it'll",
+    "ipa": "ˈɪtəl"
+   },
+   {
+    "id": "w20-04",
+    "en": "you'll",
+    "ipa": "juːl"
+   },
+   {
+    "id": "w20-05",
+    "en": "they'll",
+    "ipa": "ðeɪl"
+   },
+   {
+    "id": "w20-06",
+    "en": "he'll",
+    "ipa": "hiːl"
+   }
+  ]
+ }
 }

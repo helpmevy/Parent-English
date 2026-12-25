@@ -1,0 +1,484 @@
+{
+ "day": 296,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Cụm với take và have",
+ "hero": "🤲",
+ "goal": "Dùng take, have trong cụm cho tự nhiên.",
+ "vocab": [
+  {
+   "id": "e296-v01",
+   "en": "have a chat",
+   "vi": "tán gẫu",
+   "emoji": "💬",
+   "ipa": "hæv ə tʃæt"
+  },
+  {
+   "id": "e296-v02",
+   "en": "take responsibility",
+   "vi": "chịu trách nhiệm",
+   "emoji": "🫡",
+   "ipa": "teɪk rɪˌspɑːnsəˈbɪlɪti"
+  },
+  {
+   "id": "e296-v03",
+   "en": "take part in",
+   "vi": "tham gia vào",
+   "emoji": "🙋",
+   "ipa": "teɪk pɑːrt ɪn"
+  },
+  {
+   "id": "e296-v04",
+   "en": "take notes",
+   "vi": "ghi chép",
+   "emoji": "📝",
+   "ipa": "teɪk noʊts"
+  },
+  {
+   "id": "e296-v05",
+   "en": "take a look",
+   "vi": "xem qua một chút",
+   "emoji": "👀",
+   "ipa": "teɪk ə lʊk"
+  },
+  {
+   "id": "e296-v06",
+   "en": "have a word with",
+   "vi": "nói riêng với",
+   "emoji": "🤫",
+   "ipa": "hæv ə wɜːrd wɪð"
+  },
+  {
+   "id": "e296-v07",
+   "en": "take place",
+   "vi": "diễn ra",
+   "emoji": "📆",
+   "ipa": "teɪk pleɪs"
+  },
+  {
+   "id": "e296-v08",
+   "en": "take it easy",
+   "vi": "cứ thong thả",
+   "emoji": "🛋️",
+   "ipa": "teɪk ɪt ˈiːzi"
+  },
+  {
+   "id": "e296-v09",
+   "en": "have an argument",
+   "vi": "cãi nhau",
+   "emoji": "💢",
+   "ipa": "hæv æn ˈɑːrɡjuːmənt"
+  },
+  {
+   "id": "e296-v10",
+   "en": "take advantage of",
+   "vi": "tận dụng",
+   "emoji": "🪝",
+   "ipa": "teɪk ədˈvæntɪdʒ ʌv"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e296-p01",
+   "en": "Let's take a break. You've done enough.",
+   "vi": "Nghỉ tay đi, bạn làm đủ rồi.",
+   "reply_en": "Five minutes."
+  },
+  {
+   "id": "e296-p02",
+   "en": "Can I have a word with you?",
+   "vi": "Tôi nói riêng với bạn một lát được không?",
+   "reply_en": "Is something wrong?"
+  },
+  {
+   "id": "e296-p03",
+   "en": "The race will take place on Sunday.",
+   "vi": "Cuộc đua sẽ diễn ra vào Chủ nhật.",
+   "reply_en": "What time does it start?"
+  },
+  {
+   "id": "e296-p04",
+   "en": "Take it easy. There's no rush.",
+   "vi": "Cứ thong thả, không vội gì.",
+   "reply_en": "Thanks."
+  }
+ ],
+ "grammar_tip": {
+  "title": "have a + danh từ",
+  "explain_vi": "have a chat, have a rest, have a drink: nhẹ và thân mật hơn dùng động từ đơn. take a + danh từ cũng vậy: take a look, take a break, take a seat.",
+  "examples": [
+   "Let's have a chat.",
+   "Take a seat."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e296-v08",
+   "say": "take it easy",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cứ thong thả",
+    "cãi nhau",
+    "tham gia vào"
+   ],
+   "answer": "cứ thong thả",
+   "show": "take it easy: cứ thong thả"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e296-v06",
+   "say": "have a word with",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tán gẫu",
+    "nói riêng với",
+    "xem qua một chút"
+   ],
+   "answer": "nói riêng với",
+   "show": "have a word with: nói riêng với"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e296-v01",
+   "say": "have a chat",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "have a chat",
+    "take place",
+    "take a look"
+   ],
+   "answer": "have a chat",
+   "show": "have a chat: tán gẫu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e296-v10",
+   "say": "take advantage of",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "take part in",
+    "take a look",
+    "take advantage of"
+   ],
+   "answer": "take advantage of",
+   "show": "take advantage of: tận dụng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "have a word with",
+     "nói riêng với"
+    ],
+    [
+     "take notes",
+     "ghi chép"
+    ],
+    [
+     "take a look",
+     "xem qua một chút"
+    ],
+    [
+     "have an argument",
+     "cãi nhau"
+    ],
+    [
+     "have a chat",
+     "tán gẫu"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cãi nhau",
+   "options": [
+    "take notes",
+    "take a look",
+    "have an argument"
+   ],
+   "answer": "have an argument"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "xem qua một chút",
+   "options": [
+    "take it easy",
+    "take a look",
+    "take responsibility"
+   ],
+   "answer": "take a look"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We ___ an argument about money.",
+   "options": [
+    "made",
+    "had",
+    "did"
+   ],
+   "answer": "had",
+   "show": "We had an argument about money."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could I take a ___ at your photos?",
+   "options": [
+    "look",
+    "watch",
+    "see"
+   ],
+   "answer": "look",
+   "show": "Could I take a look at your photos?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Someone has to take ___ for this.",
+   "options": [
+    "responsibly",
+    "responsible",
+    "responsibility"
+   ],
+   "answer": "responsibility",
+   "show": "Someone has to take responsibility for this."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Do you want to take part ___ the race?",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "in",
+   "show": "Do you want to take part in the race?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Cuộc đua sẽ diễn ra vào Chủ nhật.",
+   "words": [
+    "will",
+    "take",
+    "race",
+    "place",
+    "on",
+    "Sunday",
+    "the"
+   ],
+   "answer": "the race will take place on Sunday",
+   "show": "The race will take place on Sunday.",
+   "also": [
+    "on sunday the race will take place"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Nghỉ tay đi, bạn làm đủ rồi.",
+   "words": [
+    "break.",
+    "take",
+    "You've",
+    "enough",
+    "a",
+    "let's",
+    "done"
+   ],
+   "answer": "let's take a break. You've done enough",
+   "show": "Let's take a break. You've done enough."
+  },
+  {
+   "type": "type",
+   "audio_id": "e296-p02",
+   "say": "Can I have a word with you?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Can I have a word with you?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e296-d01",
+     "who": "A",
+     "en": "You've been at that desk since seven. Take a break.",
+     "vi": ""
+    },
+    {
+     "id": "e296-d02",
+     "who": "B",
+     "en": "I can't. The report's due at five.",
+     "vi": ""
+    },
+    {
+     "id": "e296-d03",
+     "who": "A",
+     "en": "Have you had lunch?",
+     "vi": ""
+    },
+    {
+     "id": "e296-d04",
+     "who": "B",
+     "en": "I had a cookie.",
+     "vi": ""
+    },
+    {
+     "id": "e296-d05",
+     "who": "A",
+     "en": "That's not lunch. Come on, ten minutes won't matter.",
+     "vi": ""
+    },
+    {
+     "id": "e296-d06",
+     "who": "B",
+     "en": "Will you take a look at page three when we get back?",
+     "vi": ""
+    },
+    {
+     "id": "e296-d07",
+     "who": "A",
+     "en": "Only if you eat something green first.",
+     "vi": ""
+    },
+    {
+     "id": "e296-d08",
+     "who": "B",
+     "en": "The cookie had a green wrapper.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why won't the second speaker stop?",
+     "options": [
+      "The boss is watching",
+      "A report is due at five",
+      "There is no food"
+     ],
+     "answer": "A report is due at five"
+    },
+    {
+     "q": "What did the second speaker eat?",
+     "options": [
+      "A cookie",
+      "A bowl of noodles",
+      "A salad"
+     ],
+     "answer": "A cookie"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r296",
+   "text": "When I began at the workshop, I believed that taking a break was a kind of cheating. I sat through lunch and finished more shirts than anyone, for about nine days. On the tenth I sewed a sleeve to a collar and did not notice until it was on a customer. The owner had a word with me. She was not angry. She had taken the same road herself, she said, and had once sewn the pockets shut on thirty pairs of pants. Her rule was simple: every two hours, everyone stands up, drinks water and looks at something far away. \"The shirts will wait,\" she said. \"Nobody sells new eyes.\" I now take my breaks seriously. I also take part in the gossip by the water tank, which I had not realized was where all the important news was.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What mistake did the writer make?",
+     "options": [
+      "Arrived late",
+      "Burned a shirt",
+      "Sewed a sleeve to a collar"
+     ],
+     "answer": "Sewed a sleeve to a collar"
+    },
+    {
+     "q": "What is the owner's rule?",
+     "options": [
+      "Work through lunch",
+      "Rest every two hours",
+      "No talking"
+     ],
+     "answer": "Rest every two hours"
+    },
+    {
+     "q": "Where did people share the important news?",
+     "options": [
+      "By the water tank",
+      "At the front door",
+      "In the owner's office"
+     ],
+     "answer": "By the water tank"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Mình nghỉ một lát nhé.",
+    "answers": [
+     "Let's take a break.",
+     "Shall we take a break?",
+     "Let's have a break."
+    ]
+   },
+   {
+    "vi": "Tôi ghi chép trong cuộc họp.",
+    "answers": [
+     "I take notes in the meeting.",
+     "I took notes in the meeting.",
+     "I take notes during meetings.",
+     "I took notes during the meeting."
+    ]
+   },
+   {
+    "audio_id": "e296-d05",
+    "answers": [
+     "That's not lunch. Come on, ten minutes won't matter."
+    ]
+   },
+   {
+    "audio_id": "e296-d02",
+    "answers": [
+     "I can't. The report's due at five."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Rủ một đồng nghiệp đang căng thẳng nghỉ tay. Dùng cụm với \"take\" và \"have\".",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Rủ đồng nghiệp đang căng thẳng nghỉ tay một lát",
+  "role": "một đồng nghiệp làm không ngơi"
+ },
+ "pron": {
+  "title": "Những từ hay bị đọc sai",
+  "explain": "Nhiều từ quen bị lược âm: comfortable chỉ còn ba âm tiết, vegetable đọc /ˈvedʒtəbəl/, clothes chỉ có một âm tiết, nghe gần như close. Hãy nghe rồi bắt chước, đừng đọc theo mặt chữ.",
+  "words": [
+   {
+    "id": "w50-01",
+    "en": "comfortable",
+    "ipa": "ˈkʌmftəbəl"
+   },
+   {
+    "id": "w50-02",
+    "en": "vegetable",
+    "ipa": "ˈvɛdʒɪtəbəl"
+   },
+   {
+    "id": "w50-03",
+    "en": "clothes",
+    "ipa": "kloʊðz"
+   },
+   {
+    "id": "w50-04",
+    "en": "chocolate",
+    "ipa": "ˈtʃɑːklət"
+   },
+   {
+    "id": "w50-05",
+    "en": "interesting",
+    "ipa": "ˈɪntrɛstɪŋ"
+   },
+   {
+    "id": "w50-06",
+    "en": "every",
+    "ipa": "ˈɛvri"
+   }
+  ]
+ }
+}

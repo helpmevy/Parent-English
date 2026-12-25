@@ -1,0 +1,490 @@
+{
+ "day": 303,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Chỉ vào hình mà nói",
+ "hero": "🖥️",
+ "goal": "Dẫn mắt người nghe tới đúng chỗ trên trang chiếu.",
+ "vocab": [
+  {
+   "id": "e303-v01",
+   "en": "slide",
+   "vi": "trang chiếu",
+   "emoji": "🖼️",
+   "ipa": "slaɪd"
+  },
+  {
+   "id": "e303-v02",
+   "en": "graph",
+   "vi": "đồ thị",
+   "emoji": "📈",
+   "ipa": "ɡræf"
+  },
+  {
+   "id": "e303-v03",
+   "en": "axis",
+   "vi": "trục đồ thị",
+   "emoji": "📐",
+   "ipa": "ˈæksɪs"
+  },
+  {
+   "id": "e303-v04",
+   "en": "column",
+   "vi": "cột số liệu",
+   "emoji": "🏛️",
+   "ipa": "ˈkɑːlʌm"
+  },
+  {
+   "id": "e303-v05",
+   "en": "pie chart",
+   "vi": "biểu đồ tròn",
+   "emoji": "🥧",
+   "ipa": "paɪ tʃɑːrt"
+  },
+  {
+   "id": "e303-v06",
+   "en": "top left",
+   "vi": "góc trên bên trái",
+   "emoji": "↖️",
+   "ipa": "tɑːp lɛft"
+  },
+  {
+   "id": "e303-v07",
+   "en": "highlight",
+   "vi": "làm nổi bật",
+   "emoji": "🖍️",
+   "ipa": "ˈhaɪlaɪt"
+  },
+  {
+   "id": "e303-v08",
+   "en": "illustrate",
+   "vi": "minh họa",
+   "emoji": "🎨",
+   "ipa": "ˈɪləˌstreɪt"
+  },
+  {
+   "id": "e303-v09",
+   "en": "zoom in",
+   "vi": "phóng to vào",
+   "emoji": "🔍",
+   "ipa": "zuːm ɪn"
+  },
+  {
+   "id": "e303-v10",
+   "en": "dotted line",
+   "vi": "đường chấm chấm",
+   "emoji": "✂️",
+   "ipa": "ˈdɑːtɪd laɪn"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e303-p01",
+   "en": "If you look at the top left, you'll see our sales.",
+   "vi": "Nhìn góc trên bên trái, quý vị sẽ thấy doanh số.",
+   "reply_en": "I see it."
+  },
+  {
+   "id": "e303-p02",
+   "en": "The dotted line shows last year.",
+   "vi": "Đường chấm chấm là năm ngoái.",
+   "reply_en": "And the solid one?"
+  },
+  {
+   "id": "e303-p03",
+   "en": "What I want you to notice is the gap.",
+   "vi": "Điều tôi muốn quý vị để ý là khoảng cách này.",
+   "reply_en": "Why is it there?"
+  },
+  {
+   "id": "e303-p04",
+   "en": "This picture speaks for itself.",
+   "vi": "Bức hình này tự nó đã nói hết.",
+   "reply_en": "It certainly does."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Dẫn mắt người nghe",
+  "explain_vi": "Here you can see..., On the left..., Take a look at... Chỉ xong thì nói ngay ý nghĩa: This means that... Đừng chỉ đọc số.",
+  "examples": [
+   "Take a look at this column.",
+   "What this shows is a change in habits."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e303-v06",
+   "say": "top left",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "góc trên bên trái",
+    "trang chiếu",
+    "cột số liệu"
+   ],
+   "answer": "góc trên bên trái",
+   "show": "top left: góc trên bên trái"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e303-v05",
+   "say": "pie chart",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "biểu đồ tròn",
+    "làm nổi bật",
+    "minh họa"
+   ],
+   "answer": "biểu đồ tròn",
+   "show": "pie chart: biểu đồ tròn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e303-v09",
+   "say": "zoom in",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "axis",
+    "zoom in",
+    "column"
+   ],
+   "answer": "zoom in",
+   "show": "zoom in: phóng to vào"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e303-v07",
+   "say": "highlight",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "highlight",
+    "slide",
+    "top left"
+   ],
+   "answer": "highlight",
+   "show": "highlight: làm nổi bật"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "graph",
+     "đồ thị"
+    ],
+    [
+     "slide",
+     "trang chiếu"
+    ],
+    [
+     "zoom in",
+     "phóng to vào"
+    ],
+    [
+     "pie chart",
+     "biểu đồ tròn"
+    ],
+    [
+     "top left",
+     "góc trên bên trái"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đường chấm chấm",
+   "options": [
+    "top left",
+    "axis",
+    "dotted line"
+   ],
+   "answer": "dotted line"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trang chiếu",
+   "options": [
+    "top left",
+    "slide",
+    "axis"
+   ],
+   "answer": "slide"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The blue column ___ for online orders.",
+   "options": [
+    "stands",
+    "shows",
+    "means"
+   ],
+   "answer": "stands",
+   "show": "The blue column stands for online orders."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "On the left-hand ___, there's a map.",
+   "options": [
+    "way",
+    "line",
+    "side"
+   ],
+   "answer": "side",
+   "show": "On the left-hand side, there's a map."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What this ___ is that customers want speed.",
+   "options": [
+    "means",
+    "is meaning",
+    "mean"
+   ],
+   "answer": "means",
+   "show": "What this means is that customers want speed."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ you look at the chart, you'll notice a peak.",
+   "options": [
+    "Unless",
+    "If",
+    "Despite"
+   ],
+   "answer": "If",
+   "show": "If you look at the chart, you'll notice a peak."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bức hình này tự nó đã nói hết.",
+   "words": [
+    "picture",
+    "speaks",
+    "This",
+    "for",
+    "itself"
+   ],
+   "answer": "This picture speaks for itself",
+   "show": "This picture speaks for itself."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đường chấm chấm là năm ngoái.",
+   "words": [
+    "shows",
+    "year",
+    "dotted",
+    "line",
+    "last",
+    "the"
+   ],
+   "answer": "the dotted line shows last year",
+   "show": "The dotted line shows last year.",
+   "also": [
+    "last year the dotted line shows"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e303-p02",
+   "say": "The dotted line shows last year.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The dotted line shows last year."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e303-d01",
+     "who": "A",
+     "en": "Here's my slide. What do you think?",
+     "vi": ""
+    },
+    {
+     "id": "e303-d02",
+     "who": "B",
+     "en": "I think I need glasses. What are all these numbers?",
+     "vi": ""
+    },
+    {
+     "id": "e303-d03",
+     "who": "A",
+     "en": "Sales for every day of the year.",
+     "vi": ""
+    },
+    {
+     "id": "e303-d04",
+     "who": "B",
+     "en": "What do you want me to notice?",
+     "vi": ""
+    },
+    {
+     "id": "e303-d05",
+     "who": "A",
+     "en": "That we sell most in August.",
+     "vi": ""
+    },
+    {
+     "id": "e303-d06",
+     "who": "B",
+     "en": "Then show me twelve columns, and color August red.",
+     "vi": ""
+    },
+    {
+     "id": "e303-d07",
+     "who": "A",
+     "en": "Only twelve?",
+     "vi": ""
+    },
+    {
+     "id": "e303-d08",
+     "who": "B",
+     "en": "If I see three hundred and sixty-five, I'll notice nothing at all.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What was wrong with the slide?",
+     "options": [
+      "No numbers at all",
+      "The wrong month",
+      "Too many numbers"
+     ],
+     "answer": "Too many numbers"
+    },
+    {
+     "q": "What should be colored red?",
+     "options": [
+      "January",
+      "August",
+      "Every column"
+     ],
+     "answer": "August"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r303",
+   "text": "Our health clinic wanted people in the villages to wash their hands, and a nurse was asked to explain why. She had a very good slide. It showed a graph of illness in two groups over twelve months, with a dotted line, a solid line and a small note about the source. The audience, most of whom had come straight from the fields, looked at it politely. One old man asked whether the line was a river. The following week she left the slide at home. She asked a child to put oil on his hands, then chili powder, and to wipe them with a dry cloth. Then she invited him to rub his eye. He refused. \"Why?\" she asked. \"You wiped them.\" Everyone understood at once. The graph was perfectly correct, and she still uses it for officials.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the old man think the line was?",
+     "options": [
+      "A river",
+      "A fence",
+      "A road"
+     ],
+     "answer": "A river"
+    },
+    {
+     "q": "What did the nurse use instead of the slide?",
+     "options": [
+      "A test with oil and chili",
+      "A longer graph",
+      "A song"
+     ],
+     "answer": "A test with oil and chili"
+    },
+    {
+     "q": "Who does the nurse still show the graph to?",
+     "options": [
+      "Farmers",
+      "Children",
+      "Officials"
+     ],
+     "answer": "Officials"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Như quý vị thấy ở đây, doanh số đã tăng.",
+    "answers": [
+     "As you can see here, sales have increased.",
+     "As you can see here, sales have risen.",
+     "As you can see here, sales have gone up."
+    ]
+   },
+   {
+    "vi": "Hãy nhìn vào cột màu đỏ.",
+    "answers": [
+     "Look at the red column.",
+     "Take a look at the red column.",
+     "Have a look at the red column."
+    ]
+   },
+   {
+    "audio_id": "e303-d04",
+    "answers": [
+     "What do you want me to notice?"
+    ]
+   },
+   {
+    "audio_id": "e303-d01",
+    "answers": [
+     "Here's my slide. What do you think?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Tả một biểu đồ hoặc một bảng giá cho người không nhìn thấy nó.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Giải thích biểu đồ cho ban giám đốc",
+  "role": "một giám đốc hay hỏi số đó nghĩa là gì"
+ },
+ "pron": {
+  "title": "Ôn lại /θ/ và /ð/",
+  "explain": "Đầu lưỡi chạm nhẹ giữa hai hàm răng. /θ/ chỉ có hơi như trong think, /ð/ rung dây thanh như trong this. Đừng thay bằng t, s, d hay z.",
+  "words": [
+   {
+    "id": "w51-01",
+    "en": "think",
+    "ipa": "θɪŋk"
+   },
+   {
+    "id": "w51-02",
+    "en": "this",
+    "ipa": "ðɪs"
+   },
+   {
+    "id": "w51-03",
+    "en": "three",
+    "ipa": "θriː"
+   },
+   {
+    "id": "w51-04",
+    "en": "there",
+    "ipa": "ðɛr"
+   },
+   {
+    "id": "w51-05",
+    "en": "thank",
+    "ipa": "θæŋk"
+   },
+   {
+    "id": "w51-06",
+    "en": "mother",
+    "ipa": "ˈmʌðər"
+   },
+   {
+    "id": "w51-07",
+    "en": "months",
+    "ipa": "mʌnθs"
+   },
+   {
+    "id": "w51-08",
+    "en": "clothes",
+    "ipa": "kloʊðz"
+   }
+  ]
+ }
+}

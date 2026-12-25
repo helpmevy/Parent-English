@@ -1,294 +1,587 @@
 {
-  "day": 162,
-  "month": 6,
-  "type": "review",
-  "level": "B1",
-  "title": "Ôn tập ngày 157-161",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d157-v01",
-      "en": "really",
-      "vi": "thật à",
-      "emoji": "🔄"
-    },
-    {
-      "id": "d157-v02",
-      "en": "how come",
-      "vi": "sao lại vậy",
-      "emoji": "🔄"
-    },
-    {
-      "id": "d158-v01",
-      "en": "sorry to interrupt",
-      "vi": "xin lỗi vì ngắt lời",
-      "emoji": "✋"
-    },
-    {
-      "id": "d158-v02",
-      "en": "can I add something",
-      "vi": "tôi bổ sung được không",
-      "emoji": "✋"
-    },
-    {
-      "id": "d159-v01",
-      "en": "how do you say",
-      "vi": "nói... thế nào",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d159-v02",
-      "en": "what's the word for",
-      "vi": "từ chỉ... là gì",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d160-v01",
-      "en": "could you repeat",
-      "vi": "bạn nhắc lại được không",
-      "emoji": "✅"
-    },
-    {
-      "id": "d160-v02",
-      "en": "do you mean",
-      "vi": "ý bạn là",
-      "emoji": "✅"
-    },
-    {
-      "id": "d161-v01",
-      "en": "could you speak up",
-      "vi": "bạn nói to hơn được không",
-      "emoji": "📞"
-    },
-    {
-      "id": "d161-v02",
-      "en": "the line is bad",
-      "vi": "đường truyền kém",
-      "emoji": "📞"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d157-p01",
-      "en": "Really? Tell me more.",
-      "vi": "Thật à? Kể thêm đi.",
-      "reply_en": "Well, it was last summer."
-    },
-    {
-      "id": "d158-p01",
-      "en": "Sorry to interrupt, but can I ask a question?",
-      "vi": "Xin lỗi vì ngắt lời, tôi hỏi một câu được không?",
-      "reply_en": "Of course."
-    },
-    {
-      "id": "d159-p01",
-      "en": "How do you say this in English?",
-      "vi": "Cái này nói tiếng Anh thế nào?",
-      "reply_en": "You say umbrella."
-    },
-    {
-      "id": "d160-p01",
-      "en": "Could you repeat that, please?",
-      "vi": "Bạn nhắc lại được không?",
-      "reply_en": "Sure, the meeting is at ten."
-    },
-    {
-      "id": "d161-p01",
-      "en": "Sorry, the line is bad. Could you speak up?",
-      "vi": "Xin lỗi, đường truyền kém. Bạn nói to hơn được không?",
-      "reply_en": "Can you hear me now?"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 162,
+ "month": 6,
+ "type": "review",
+ "level": "A2+",
+ "title": "Ôn tuần 2: Gọi dịch vụ và viết thư",
+ "hero": "💻",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: thiết bị quanh ta.",
+ "vocab": [
+  {
+   "id": "e162-v01",
+   "en": "laptop",
+   "vi": "máy tính xách tay",
+   "emoji": "💻",
+   "ipa": "ˈlæptɑːp"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d160-v02",
-      "options": [
-        "the line is bad",
-        "how do you say",
-        "do you mean"
-      ],
-      "answer": "do you mean"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d160-v01",
-      "options": [
-        "could you repeat",
-        "sorry to interrupt",
-        "how come"
-      ],
-      "answer": "could you repeat"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d161-v01",
-      "options": [
-        "do you mean",
-        "could you speak up",
-        "how come"
-      ],
-      "answer": "could you speak up"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d159-v01",
-      "options": [
-        "what's the word for",
-        "how do you say",
-        "how come"
-      ],
-      "answer": "how do you say"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "do you mean",
-          "ý bạn là"
-        ],
-        [
-          "sorry to interrupt",
-          "xin lỗi vì ngắt lời"
-        ],
-        [
-          "could you speak up",
-          "bạn nói to hơn được không"
-        ],
-        [
-          "could you repeat",
-          "bạn nhắc lại được không"
-        ],
-        [
-          "the line is bad",
-          "đường truyền kém"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "thật à",
-      "options": [
-        "really",
-        "how come",
-        "sorry to interrupt"
-      ],
-      "answer": "really"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "xin lỗi vì ngắt lời",
-      "options": [
-        "sorry to interrupt",
-        "how come",
-        "how do you say"
-      ],
-      "answer": "sorry to interrupt"
-    },
-    {
-      "type": "arrange",
-      "vi": "Thật à? Kể thêm đi.",
-      "words": [
-        "more.",
-        "Tell",
-        "Really?",
-        "me"
-      ],
-      "answer": "Really? Tell me more."
-    },
-    {
-      "type": "arrange",
-      "vi": "Xin lỗi vì ngắt lời, tôi hỏi một câu được không?",
-      "words": [
-        "interrupt,",
-        "a",
-        "ask",
-        "to",
-        "but",
-        "can",
-        "question?",
-        "I",
-        "Sorry"
-      ],
-      "answer": "Sorry to interrupt, but can I ask a question?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cái này nói tiếng Anh thế nào?",
-      "words": [
-        "say",
-        "you",
-        "in",
-        "do",
-        "How",
-        "English?",
-        "this"
-      ],
-      "answer": "How do you say this in English?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn nhắc lại được không?",
-      "words": [
-        "Could",
-        "please?",
-        "that,",
-        "you",
-        "repeat"
-      ],
-      "answer": "Could you repeat that, please?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Xin lỗi, đường truyền kém. Bạn nói to hơn được không?",
-      "words": [
-        "is",
-        "speak",
-        "Could",
-        "Sorry,",
-        "you",
-        "line",
-        "up?",
-        "the",
-        "bad."
-      ],
-      "answer": "Sorry, the line is bad. Could you speak up?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Really? ____ me more.",
-      "options": [
-        "really",
-        "Tell"
-      ],
-      "answer": "Tell"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Sorry to interrupt, ____ can I ask a question?",
-      "options": [
-        "but",
-        "really"
-      ],
-      "answer": "but"
-    }
-  ],
-  "review_from": [
-    157,
-    158,
-    159,
-    160,
-    161
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Giữ cuộc trò chuyện đi tiếp; Chen lời lịch sự; Khi quên từ; Nhờ nhắc lại, xác nhận đã hiểu; Nghe điện thoại nhanh",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 162/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Giữ cuộc trò chuyện đi tiếp; Chen lời lịch sự; Khi quên từ; Nhờ nhắc lại, xác nhận đã hiểu; Nghe điện thoại nhanh. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Really? Tell me more.; Sorry to interrupt, but can I ask a question?; How do you say this in English?; Could you repeat that, please?; Sorry, the line is bad. Could you speak up?\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Giữ cuộc trò chuyện đi tiếp, Chen lời lịch sự, Khi quên từ, Nhờ nhắc lại, xác nhận đã hiểu, Nghe điện thoại nhanh\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e162-v02",
+   "en": "keyboard",
+   "vi": "bàn phím",
+   "emoji": "⌨️",
+   "ipa": "ˈkiːbɔːrd"
+  },
+  {
+   "id": "e162-v03",
+   "en": "computer mouse",
+   "vi": "chuột máy tính",
+   "emoji": "🖱️",
+   "ipa": "kəmˈpjuːtər maʊs"
+  },
+  {
+   "id": "e162-v04",
+   "en": "printer",
+   "vi": "máy in",
+   "emoji": "🖨️",
+   "ipa": "ˈprɪntər"
+  },
+  {
+   "id": "e162-v05",
+   "en": "camera",
+   "vi": "máy ảnh",
+   "emoji": "📷",
+   "ipa": "ˈkæmrə"
+  },
+  {
+   "id": "e162-v06",
+   "en": "headphones",
+   "vi": "tai nghe",
+   "emoji": "🎧",
+   "ipa": "ˈhɛdfoʊnz"
+  },
+  {
+   "id": "e162-v07",
+   "en": "video",
+   "vi": "đoạn phim quay",
+   "emoji": "🎥",
+   "ipa": "ˈvɪdioʊ"
+  },
+  {
+   "id": "e162-v08",
+   "en": "website",
+   "vi": "trang web",
+   "emoji": "🌐",
+   "ipa": "ˈwɛbsaɪt"
+  },
+  {
+   "id": "e162-v09",
+   "en": "email",
+   "vi": "thư điện tử",
+   "emoji": "📧",
+   "ipa": "ˈiːmeɪl"
+  },
+  {
+   "id": "e162-v10",
+   "en": "credit card",
+   "vi": "thẻ tín dụng",
+   "emoji": "💳",
+   "ipa": "ˈkrɛdɪt kɑːrd"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e159-p01",
+   "en": "The internet has been down since this morning.",
+   "vi": "Mạng mất từ sáng đến giờ.",
+   "reply_en": "Have you restarted the router?"
+  },
+  {
+   "id": "e159-p02",
+   "en": "The red light is blinking.",
+   "vi": "Đèn đỏ đang nhấp nháy.",
+   "reply_en": "Please unplug it for a minute."
+  },
+  {
+   "id": "e158-p04",
+   "en": "Could you put me through to a manager?",
+   "vi": "Bạn chuyển máy cho tôi gặp quản lý được không?",
+   "reply_en": "One moment, please."
+  },
+  {
+   "id": "e157-p04",
+   "en": "Could I borrow your charger for a minute?",
+   "vi": "Cho tôi mượn cục sạc một lát nhé?",
+   "reply_en": "Here you are."
+  },
+  {
+   "id": "e160-p03",
+   "en": "Could I get a voucher instead?",
+   "vi": "Cho tôi nhận phiếu thay được không?",
+   "reply_en": "Yes, it's valid for a year."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Would you mind và Do you mind if • Nói qua điện thoại • keep + V-ing • Thương lượng nhẹ nhàng • Khung email ngắn",
+  "examples": [
+   "Would you mind waiting?",
+   "This is Lan speaking.",
+   "It keeps ringing.",
+   "Would it be possible to change the date?",
+   "Hi Tom, just to say thanks."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e162-v10",
+   "say": "credit card",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🌐",
+    "🎥",
+    "💳",
+    "📧"
+   ],
+   "answer": "💳",
+   "show": "credit card: thẻ tín dụng"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e162-v04",
+   "say": "printer",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "⌨️",
+    "🖨️",
+    "🎥",
+    "🌐"
+   ],
+   "answer": "🖨️",
+   "show": "printer: máy in"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e162-v03",
+   "say": "computer mouse",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🖱️",
+    "📧",
+    "🎥",
+    "🖨️"
+   ],
+   "answer": "🖱️",
+   "show": "computer mouse: chuột máy tính"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thư điện tử",
+   "options": [
+    "computer mouse",
+    "laptop",
+    "email"
+   ],
+   "answer": "email"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "laptop",
+     "máy tính xách tay"
+    ],
+    [
+     "email",
+     "thư điện tử"
+    ],
+    [
+     "keyboard",
+     "bàn phím"
+    ],
+    [
+     "credit card",
+     "thẻ tín dụng"
+    ],
+    [
+     "video",
+     "đoạn phim quay"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e157-v02",
+   "say": "favor",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "âm lượng",
+    "việc nhờ vả",
+    "kính gửi"
+   ],
+   "answer": "việc nhờ vả",
+   "show": "favor: việc nhờ vả"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e159-v05",
+   "say": "signal",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "âm lượng",
+    "sóng mạng",
+    "càng sớm càng tốt"
+   ],
+   "answer": "sóng mạng",
+   "show": "signal: sóng mạng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e158-v02",
+   "say": "keypad",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "keypad",
+    "dear",
+    "give me a hand"
+   ],
+   "answer": "keypad",
+   "show": "keypad: bàn phím số"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "dear",
+     "kính gửi"
+    ],
+    [
+     "as soon as possible",
+     "càng sớm càng tốt"
+    ],
+    [
+     "volume",
+     "âm lượng"
+    ],
+    [
+     "give me a hand",
+     "giúp một tay"
+    ],
+    [
+     "reschedule",
+     "dời lịch"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "càng sớm càng tốt",
+   "options": [
+    "account number",
+    "verify",
+    "as soon as possible"
+   ],
+   "answer": "as soon as possible"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dời lịch",
+   "options": [
+    "keypad",
+    "reschedule",
+    "volume"
+   ],
+   "answer": "reschedule"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I look forward to ___ you.",
+   "options": [
+    "saw",
+    "seeing",
+    "see"
+   ],
+   "answer": "seeing",
+   "show": "I look forward to seeing you."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would it be possible ___ the date?",
+   "options": [
+    "changing",
+    "change",
+    "to change"
+   ],
+   "answer": "to change",
+   "show": "Would it be possible to change the date?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Have you tried ___ your phone?",
+   "options": [
+    "restarting",
+    "restarts",
+    "restarted"
+   ],
+   "answer": "restarting",
+   "show": "Have you tried restarting your phone?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would you mind ___ seats with me?",
+   "options": [
+    "switch",
+    "to switch",
+    "switching"
+   ],
+   "answer": "switching",
+   "show": "Would you mind switching seats with me?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This fare is ___. You can't get your money back.",
+   "options": [
+    "refundable",
+    "valid",
+    "non-refundable"
+   ],
+   "answer": "non-refundable",
+   "show": "This fare is non-refundable. You can't get your money back."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cho tôi mượn cục sạc một lát nhé?",
+   "words": [
+    "Could",
+    "charger",
+    "your",
+    "minute",
+    "I",
+    "a",
+    "borrow",
+    "for"
+   ],
+   "answer": "Could I borrow your charger for a minute",
+   "show": "Could I borrow your charger for a minute?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Mạng mất từ sáng đến giờ.",
+   "words": [
+    "has",
+    "down",
+    "this",
+    "the",
+    "been",
+    "since",
+    "internet",
+    "morning"
+   ],
+   "answer": "the internet has been down since this morning",
+   "show": "The internet has been down since this morning.",
+   "also": [
+    "this morning the internet has been down since"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Đèn đỏ đang nhấp nháy.",
+   "words": [
+    "is",
+    "red",
+    "light",
+    "blinking",
+    "the"
+   ],
+   "answer": "the red light is blinking",
+   "show": "The red light is blinking."
+  },
+  {
+   "type": "type",
+   "audio_id": "e160-p03",
+   "say": "Could I get a voucher instead?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Could I get a voucher instead?"
+  }
+ ],
+ "review_from": [
+  157,
+  158,
+  159,
+  160,
+  161
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e159-d01",
+     "who": "A",
+     "en": "Technical support. What's the problem?",
+     "vi": "Hỗ trợ kỹ thuật. Anh gặp vấn đề gì ạ?"
+    },
+    {
+     "id": "e159-d02",
+     "who": "B",
+     "en": "Our Wi-Fi keeps stopping.",
+     "vi": "Wi-Fi nhà tôi cứ mất liên tục."
+    },
+    {
+     "id": "e159-d03",
+     "who": "A",
+     "en": "What color is the light on the router?",
+     "vi": "Đèn trên cục phát màu gì ạ?"
+    },
+    {
+     "id": "e159-d04",
+     "who": "B",
+     "en": "It's red, and it's blinking.",
+     "vi": "Đỏ, đang nhấp nháy."
+    },
+    {
+     "id": "e159-d05",
+     "who": "A",
+     "en": "Please unplug it, wait one minute, and plug it in again.",
+     "vi": "Anh rút điện, đợi một phút rồi cắm lại."
+    },
+    {
+     "id": "e159-d06",
+     "who": "B",
+     "en": "Done. Now it's green. No, red again.",
+     "vi": "Xong. Xanh rồi. Không, lại đỏ."
+    },
+    {
+     "id": "e159-d07",
+     "who": "A",
+     "en": "Then the cable may be damaged. We'll send someone.",
+     "vi": "Vậy có thể dây hỏng. Chúng tôi sẽ cho người đến."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What color is the light at first?",
+     "options": [
+      "Blue",
+      "Green",
+      "Red"
+     ],
+     "answer": "Red"
+    },
+    {
+     "q": "What does the technician think is damaged?",
+     "options": [
+      "The cable",
+      "The phone",
+      "The computer"
+     ],
+     "answer": "The cable"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r162",
+   "text": "Mr. Quang ordered a new washing machine online. It arrived on Monday, but it made a terrible noise and walked across the kitchen. He called the hotline. \"Press one for sales,\" said a voice. He pressed one, two, three and zero. After half an hour, a representative answered. \"Have you tried restarting it?\" she asked. \"It's a washing machine, not a computer!\" said Mr. Quang. Still, he tried. The machine walked again. The next day a technician came. He laughed and took four metal bolts out of the back. \"You have to remove these before you use it,\" he explained. Mr. Quang thanked him, and then wrote a very polite email to say sorry to the representative.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was wrong with the washing machine?",
+     "options": [
+      "It didn't turn on",
+      "It leaked water",
+      "It made a noise and moved"
+     ],
+     "answer": "It made a noise and moved"
+    },
+    {
+     "q": "What was the real problem?",
+     "options": [
+      "The wrong model",
+      "A broken cable",
+      "Bolts were still in the back"
+     ],
+     "answer": "Bolts were still in the back"
+    },
+    {
+     "q": "What did Mr. Quang do at the end?",
+     "options": [
+      "Wrote to apologize",
+      "Bought another machine",
+      "Asked for a refund"
+     ],
+     "answer": "Wrote to apologize"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn vặn nhỏ nhạc được không?",
+    "answers": [
+     "Would you mind turning the music down?",
+     "Would you mind turning down the music?",
+     "Can you turn the music down?",
+     "Can you turn down the music?",
+     "Could you turn the music down?",
+     "Could you turn down the music?"
+    ]
+   },
+   {
+    "vi": "Tôi muốn được hoàn tiền.",
+    "answers": [
+     "I would like a refund.",
+     "I want a refund.",
+     "I would like to get a refund."
+    ]
+   },
+   {
+    "vi": "Bạn nói chậm hơn được không?",
+    "answers": [
+     "Could you speak more slowly?",
+     "Can you speak more slowly?",
+     "Could you speak a bit more slowly?",
+     "Could you speak a little more slowly?",
+     "Could you speak slower?",
+     "Can you speak slower?"
+    ]
+   },
+   {
+    "vi": "Tôi gọi về hóa đơn của tôi.",
+    "answers": [
+     "I am calling about my bill."
+    ]
+   },
+   {
+    "audio_id": "e159-d04",
+    "answers": [
+     "It's red, and it's blinking."
+    ]
+   },
+   {
+    "audio_id": "e159-d07",
+    "answers": [
+     "Then the cable may be damaged. We'll send someone."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Nhờ và xin phép thật lịch sự, Gọi tổng đài chăm sóc khách hàng, Mạng và điện thoại trục trặc, Xin đổi lịch và hoàn tiền, Viết tin nhắn và email ngắn",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Thiết bị quanh ta",
+ "pron": {
+  "title": "want to, have to nói nhanh",
+  "explain": "Nói nhanh, want to thường thành wanna, have to thành hafta, has to thành hasta. Cần nghe ra, không bắt buộc phải nói như vậy.",
+  "words": [
+   {
+    "id": "w27-01",
+    "en": "want to",
+    "ipa": "wɑːnt tuː"
+   },
+   {
+    "id": "w27-02",
+    "en": "have to",
+    "ipa": "hæv tuː"
+   },
+   {
+    "id": "w27-03",
+    "en": "has to",
+    "ipa": "hæz tuː"
+   },
+   {
+    "id": "w27-04",
+    "en": "I want to go",
+    "ipa": "aɪ wɑːnt tuː ɡoʊ"
+   }
+  ]
+ }
 }

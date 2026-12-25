@@ -1,0 +1,480 @@
+{
+ "day": 281,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Nhìn lại một quyết định",
+ "hero": "🪞",
+ "goal": "Đánh giá một quyết định đã qua và bài học rút ra.",
+ "vocab": [
+  {
+   "id": "e281-v01",
+   "en": "make up my mind",
+   "vi": "hạ quyết tâm",
+   "emoji": "🧠",
+   "ipa": "meɪk ʌp maɪ maɪnd"
+  },
+  {
+   "id": "e281-v02",
+   "en": "second thoughts",
+   "vi": "sự đắn đo lại",
+   "emoji": "💭",
+   "ipa": "ˈsɛkənd θɔːts"
+  },
+  {
+   "id": "e281-v03",
+   "en": "no regrets",
+   "vi": "chẳng có gì hối tiếc",
+   "emoji": "🌈",
+   "ipa": "noʊ rɪˈɡrɛts"
+  },
+  {
+   "id": "e281-v04",
+   "en": "hard-earned lesson",
+   "vi": "bài học đắt giá",
+   "emoji": "📘",
+   "ipa": "hɑːrd ɜːrnd ˈlɛsən"
+  },
+  {
+   "id": "e281-v05",
+   "en": "gamble",
+   "vi": "canh bạc",
+   "emoji": "🎲",
+   "ipa": "ˈɡæmbəl"
+  },
+  {
+   "id": "e281-v06",
+   "en": "settle for",
+   "vi": "đành chấp nhận",
+   "emoji": "🤏",
+   "ipa": "ˈsɛtəl fɔːr"
+  },
+  {
+   "id": "e281-v07",
+   "en": "stick with it",
+   "vi": "bền chí theo đuổi",
+   "emoji": "🧗",
+   "ipa": "stɪk wɪð ɪt"
+  },
+  {
+   "id": "e281-v08",
+   "en": "sensible",
+   "vi": "chín chắn, thực tế",
+   "emoji": "👓",
+   "ipa": "ˈsɛnsɪbəl"
+  },
+  {
+   "id": "e281-v09",
+   "en": "hasty",
+   "vi": "hấp tấp",
+   "emoji": "💨",
+   "ipa": "ˈheɪsti"
+  },
+  {
+   "id": "e281-v10",
+   "en": "turn back",
+   "vi": "quay đầu lại",
+   "emoji": "↩️",
+   "ipa": "tɜːrn bæk"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e281-p01",
+   "en": "It was the best decision I ever made.",
+   "vi": "Đó là quyết định đúng nhất đời tôi.",
+   "reply_en": "What made you so sure?"
+  },
+  {
+   "id": "e281-p02",
+   "en": "I had second thoughts the night before.",
+   "vi": "Đêm trước đó tôi đã đắn đo lại.",
+   "reply_en": "But you still went?"
+  },
+  {
+   "id": "e281-p03",
+   "en": "Looking back, I was rather hasty.",
+   "vi": "Nghĩ lại thì tôi hơi hấp tấp.",
+   "reply_en": "We all are sometimes."
+  },
+  {
+   "id": "e281-p04",
+   "en": "I'm glad I stuck with it.",
+   "vi": "Tôi mừng vì đã kiên trì đến cùng.",
+   "reply_en": "It paid off."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Nhìn lại và đánh giá",
+  "explain_vi": "Looking back,... In hindsight,... I'm glad I + quá khứ. I wish I had + phân từ: tiếc điều đã không làm.",
+  "examples": [
+   "I wish I had started earlier.",
+   "I'm glad we didn't sell it."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e281-v04",
+   "say": "hard-earned lesson",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hấp tấp",
+    "bài học đắt giá",
+    "canh bạc"
+   ],
+   "answer": "bài học đắt giá",
+   "show": "hard-earned lesson: bài học đắt giá"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e281-v03",
+   "say": "no regrets",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bền chí theo đuổi",
+    "chẳng có gì hối tiếc",
+    "sự đắn đo lại"
+   ],
+   "answer": "chẳng có gì hối tiếc",
+   "show": "no regrets: chẳng có gì hối tiếc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e281-v08",
+   "say": "sensible",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sensible",
+    "gamble",
+    "hard-earned lesson"
+   ],
+   "answer": "sensible",
+   "show": "sensible: chín chắn, thực tế"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e281-v02",
+   "say": "second thoughts",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "settle for",
+    "second thoughts",
+    "no regrets"
+   ],
+   "answer": "second thoughts",
+   "show": "second thoughts: sự đắn đo lại"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "second thoughts",
+     "sự đắn đo lại"
+    ],
+    [
+     "hasty",
+     "hấp tấp"
+    ],
+    [
+     "settle for",
+     "đành chấp nhận"
+    ],
+    [
+     "gamble",
+     "canh bạc"
+    ],
+    [
+     "stick with it",
+     "bền chí theo đuổi"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bền chí theo đuổi",
+   "options": [
+    "no regrets",
+    "stick with it",
+    "settle for"
+   ],
+   "answer": "stick with it"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hấp tấp",
+   "options": [
+    "hasty",
+    "gamble",
+    "stick with it"
+   ],
+   "answer": "hasty"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I can't make ___ my mind.",
+   "options": [
+    "on",
+    "up",
+    "out"
+   ],
+   "answer": "up",
+   "show": "I can't make up my mind."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Looking ___, it was a good choice.",
+   "options": [
+    "behind",
+    "back",
+    "after"
+   ],
+   "answer": "back",
+   "show": "Looking back, it was a good choice."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm glad I ___ give up.",
+   "options": [
+    "didn't",
+    "don't",
+    "haven't"
+   ],
+   "answer": "didn't",
+   "show": "I'm glad I didn't give up."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I wish I ___ learned English earlier.",
+   "options": [
+    "would",
+    "have",
+    "had"
+   ],
+   "answer": "had",
+   "show": "I wish I had learned English earlier."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đó là quyết định đúng nhất đời tôi.",
+   "words": [
+    "was",
+    "made",
+    "it",
+    "decision",
+    "I",
+    "best",
+    "ever",
+    "the"
+   ],
+   "answer": "it was the best decision I ever made",
+   "show": "It was the best decision I ever made."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi mừng vì đã kiên trì đến cùng.",
+   "words": [
+    "with",
+    "it",
+    "I",
+    "glad",
+    "stuck",
+    "I'm"
+   ],
+   "answer": "I'm glad I stuck with it",
+   "show": "I'm glad I stuck with it."
+  },
+  {
+   "type": "type",
+   "audio_id": "e281-p03",
+   "say": "Looking back, I was rather hasty.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Looking back, I was rather hasty."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e281-d01",
+     "who": "A",
+     "en": "What was the hardest decision you've ever made?",
+     "vi": ""
+    },
+    {
+     "id": "e281-d02",
+     "who": "B",
+     "en": "Closing my shop after fifteen years.",
+     "vi": ""
+    },
+    {
+     "id": "e281-d03",
+     "who": "A",
+     "en": "Did you have second thoughts?",
+     "vi": ""
+    },
+    {
+     "id": "e281-d04",
+     "who": "B",
+     "en": "Every night for a month.",
+     "vi": ""
+    },
+    {
+     "id": "e281-d05",
+     "who": "A",
+     "en": "What made up your mind in the end?",
+     "vi": ""
+    },
+    {
+     "id": "e281-d06",
+     "who": "B",
+     "en": "My daughter asked why I never smiled before lunch.",
+     "vi": ""
+    },
+    {
+     "id": "e281-d07",
+     "who": "A",
+     "en": "And looking back?",
+     "vi": ""
+    },
+    {
+     "id": "e281-d08",
+     "who": "B",
+     "en": "I wish I'd done it sooner, although I miss the gossip.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What did the speaker decide to do?",
+     "options": [
+      "Buy a house",
+      "Move abroad",
+      "Close a shop"
+     ],
+     "answer": "Close a shop"
+    },
+    {
+     "q": "What finally settled the decision?",
+     "options": [
+      "A question from a daughter",
+      "A big loss",
+      "A letter from the bank"
+     ],
+     "answer": "A question from a daughter"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r281",
+   "text": "At forty-five, I sold my truck and went back to school to become a nurse. My friends called it a gamble. My brother called it something less polite. The first semester was terrible. I sat beside people who had been born after I got my driver's license, and they learned twice as fast as I did. In the second month I nearly turned back. I had found the man who bought my truck, and he was willing to sell it back to me. What stopped me was an old patient who could not sleep. I stayed after my shift and talked to him about roads. He knew every one. When I left, he held my sleeve and said, \"You are not in a hurry. The young ones are in a hurry.\" I did not call about the truck. Looking back, I was not too old. I had simply arrived with something else.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the writer do at forty-five?",
+     "options": [
+      "Began training as a nurse",
+      "Became a teacher",
+      "Bought a new truck"
+     ],
+     "answer": "Began training as a nurse"
+    },
+    {
+     "q": "What stopped the writer from giving up?",
+     "options": [
+      "A good exam result",
+      "A brother's advice",
+      "A talk with a patient"
+     ],
+     "answer": "A talk with a patient"
+    },
+    {
+     "q": "What did the writer and the old man talk about?",
+     "options": [
+      "Roads",
+      "Medicine",
+      "Their families"
+     ],
+     "answer": "Roads"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi không hối tiếc gì cả.",
+    "answers": [
+     "I have no regrets.",
+     "I do not regret anything.",
+     "I regret nothing."
+    ]
+   },
+   {
+    "vi": "Nhìn lại thì đó là một quyết định đúng.",
+    "answers": [
+     "Looking back, it was the right decision.",
+     "Looking back, that was the right decision.",
+     "Looking back, it was a good decision."
+    ]
+   },
+   {
+    "audio_id": "e281-d05",
+    "answers": [
+     "What made up your mind in the end?"
+    ]
+   },
+   {
+    "audio_id": "e281-d01",
+    "answers": [
+     "What was the hardest decision you've ever made?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết về quyết định lớn nhất đời bạn và giờ bạn nghĩ gì về nó.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể về quyết định lớn nhất đời mình trên đài",
+  "role": "một người dẫn chương trình phát thanh"
+ },
+ "pron": {
+  "title": "should have nghe như should've",
+  "explain": "Trong lời nói, have sau should, could, would, must đọc rất nhẹ thành /əv/. Đừng đọc rõ thành \"háp\", cũng đừng viết nhầm thành of.",
+  "words": [
+   {
+    "id": "w47-01",
+    "en": "should have",
+    "ipa": "ʃʊd hæv"
+   },
+   {
+    "id": "w47-02",
+    "en": "could have",
+    "ipa": "kʊd hæv"
+   },
+   {
+    "id": "w47-03",
+    "en": "would have",
+    "ipa": "wʊd hæv"
+   },
+   {
+    "id": "w47-04",
+    "en": "must have",
+    "ipa": "mʌst hæv"
+   },
+   {
+    "id": "w47-05",
+    "en": "might have",
+    "ipa": "maɪt hæv"
+   },
+   {
+    "id": "w47-06",
+    "en": "I should have known",
+    "ipa": "aɪ ʃʊd hæv noʊn"
+   }
+  ]
+ }
+}

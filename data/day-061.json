@@ -1,263 +1,458 @@
 {
-  "day": 61,
-  "month": 3,
-  "type": "learn",
-  "level": "A2",
-  "title": "Bạn đang làm gì (hiện tại tiếp diễn)",
-  "hero": "📱",
-  "goal": "Cuối ngày bạn có thể: hỏi và nói việc đang làm ngay lúc này.",
-  "vocab": [
-    {
-      "id": "d061-v01",
-      "en": "right now",
-      "vi": "ngay bây giờ",
-      "pron_vi": "rai-t nao",
-      "emoji": "⏱️"
-    },
-    {
-      "id": "d061-v02",
-      "en": "at the moment",
-      "vi": "vào lúc này",
-      "pron_vi": "át đờ mô-mần",
-      "emoji": "⏳"
-    },
-    {
-      "id": "d061-v03",
-      "en": "cook",
-      "vi": "nấu ăn",
-      "pron_vi": "cúc",
-      "emoji": "🍳"
-    },
-    {
-      "id": "d061-v04",
-      "en": "wait",
-      "vi": "đợi",
-      "pron_vi": "guêit",
-      "emoji": "⌛"
-    },
-    {
-      "id": "d061-v05",
-      "en": "drive",
-      "vi": "lái xe",
-      "pron_vi": "đrai-v",
-      "emoji": "🚗"
-    },
-    {
-      "id": "d061-v06",
-      "en": "study",
-      "vi": "học",
-      "pron_vi": "xtă-đi",
-      "emoji": "📚"
-    },
-    {
-      "id": "d061-v07",
-      "en": "clean",
-      "vi": "dọn dẹp",
-      "pron_vi": "clin",
-      "emoji": "🧹"
-    },
-    {
-      "id": "d061-v08",
-      "en": "talk",
-      "vi": "nói chuyện",
-      "pron_vi": "tóc",
-      "emoji": "💬"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d061-p01",
-      "en": "What are you doing?",
-      "vi": "Bạn đang làm gì vậy?",
-      "reply_en": "I'm cooking dinner."
-    },
-    {
-      "id": "d061-p02",
-      "en": "I'm waiting for the bus.",
-      "vi": "Tôi đang đợi xe buýt.",
-      "reply_en": "How long?"
-    },
-    {
-      "id": "d061-p03",
-      "en": "She is studying English now.",
-      "vi": "Bây giờ cô ấy đang học tiếng Anh.",
-      "reply_en": "Good for her."
-    },
-    {
-      "id": "d061-p04",
-      "en": "They aren't watching TV.",
-      "vi": "Họ không xem ti vi.",
-      "reply_en": "What are they doing?"
-    }
-  ],
-  "grammar_tip": {
-    "title": "am/is/are + V-ing",
-    "explain_vi": "Việc đang diễn ra: am/is/are + động từ thêm -ing. Bỏ e rồi thêm ing: drive thành driving. Gấp đôi phụ âm: run thành running.",
-    "examples": [
-      "I am eating.",
-      "She is driving."
-    ]
+ "day": 61,
+ "month": 3,
+ "type": "learn",
+ "level": "A1+",
+ "title": "Hôm qua: was và were",
+ "hero": "⏪",
+ "goal": "Nói hôm qua mình và người khác ở đâu, thấy thế nào.",
+ "vocab": [
+  {
+   "id": "e061-v01",
+   "en": "yesterday",
+   "vi": "hôm qua",
+   "emoji": "⏪",
+   "ipa": "ˈjɛstərˌdeɪ"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d061-v03",
-      "options": [
-        "cook",
-        "talk",
-        "wait"
-      ],
-      "answer": "cook"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d061-v07",
-      "options": [
-        "study",
-        "clean",
-        "wait"
-      ],
-      "answer": "clean"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d061-v04",
-      "options": [
-        "at the moment",
-        "cook",
-        "wait"
-      ],
-      "answer": "wait"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d061-v05",
-      "options": [
-        "clean",
-        "drive",
-        "wait"
-      ],
-      "answer": "drive"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "cook",
-          "nấu ăn"
-        ],
-        [
-          "at the moment",
-          "vào lúc này"
-        ],
-        [
-          "study",
-          "học"
-        ],
-        [
-          "clean",
-          "dọn dẹp"
-        ],
-        [
-          "right now",
-          "ngay bây giờ"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đợi",
-      "options": [
-        "drive",
-        "at the moment",
-        "wait"
-      ],
-      "answer": "wait"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "học",
-      "options": [
-        "study",
-        "drive",
-        "wait"
-      ],
-      "answer": "study"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn đang làm gì vậy?",
-      "words": [
-        "What",
-        "you",
-        "doing?",
-        "are"
-      ],
-      "answer": "What are you doing?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đang đợi xe buýt.",
-      "words": [
-        "bus.",
-        "the",
-        "waiting",
-        "for",
-        "I'm"
-      ],
-      "answer": "I'm waiting for the bus."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bây giờ cô ấy đang học tiếng Anh.",
-      "words": [
-        "studying",
-        "English",
-        "She",
-        "now.",
-        "is"
-      ],
-      "answer": "She is studying English now."
-    },
-    {
-      "type": "arrange",
-      "vi": "Họ không xem ti vi.",
-      "words": [
-        "TV.",
-        "They",
-        "aren't",
-        "watching"
-      ],
-      "answer": "They aren't watching TV."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What are you ____?",
-      "options": [
-        "doing",
-        "talk",
-        "study"
-      ],
-      "answer": "doing"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'm waiting for the ____.",
-      "options": [
-        "talk",
-        "clean",
-        "bus"
-      ],
-      "answer": "bus"
-    }
-  ],
-  "review_from": [
-    58,
-    59
-  ],
-  "speaking": {
-    "scenario_vi": "Hỏi và nói việc đang làm ngay lúc này",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 61/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Hỏi và nói việc đang làm ngay lúc này\nTÌNH HUỐNG: Hỏi và nói việc đang làm ngay lúc này. Bạn đóng vai người bạn gọi điện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What are you doing?; I'm waiting for the bus.; She is studying English now.; They aren't watching TV.; right now; at the moment; cook; wait\nCỤM CŨ CẦN GÀI LẠI: I enjoy cooking.; What do you do at the weekend?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e061-v02",
+   "en": "last night",
+   "vi": "tối qua",
+   "emoji": "🌙",
+   "ipa": "læst naɪt"
+  },
+  {
+   "id": "e061-v03",
+   "en": "last week",
+   "vi": "tuần trước",
+   "emoji": "🗓️",
+   "ipa": "læst wiːk"
+  },
+  {
+   "id": "e061-v04",
+   "en": "at work",
+   "vi": "ở chỗ làm",
+   "emoji": "🏢",
+   "ipa": "æt wɜːrk"
+  },
+  {
+   "id": "e061-v05",
+   "en": "away",
+   "vi": "đi vắng",
+   "emoji": "🚪",
+   "ipa": "əˈweɪ"
+  },
+  {
+   "id": "e061-v06",
+   "en": "on vacation",
+   "vi": "đang nghỉ mát",
+   "emoji": "🏝️",
+   "ipa": "ɔːn veɪˈkeɪʃən"
+  },
+  {
+   "id": "e061-v07",
+   "en": "absent",
+   "vi": "vắng mặt",
+   "emoji": "🚫",
+   "ipa": "ˈæbsənt"
+  },
+  {
+   "id": "e061-v08",
+   "en": "crowded",
+   "vi": "đông đúc",
+   "emoji": "👥",
+   "ipa": "ˈkraʊdɪd"
+  },
+  {
+   "id": "e061-v09",
+   "en": "quiet",
+   "vi": "yên tĩnh",
+   "emoji": "🤫",
+   "ipa": "kwaɪət"
+  },
+  {
+   "id": "e061-v10",
+   "en": "boring",
+   "vi": "chán",
+   "emoji": "🥱",
+   "ipa": "ˈbɔːrɪŋ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e061-p01",
+   "en": "I was at home yesterday.",
+   "vi": "Hôm qua tôi ở nhà.",
+   "reply_en": "Were you sick?"
+  },
+  {
+   "id": "e061-p02",
+   "en": "We were very busy last week.",
+   "vi": "Tuần trước chúng tôi rất bận.",
+   "reply_en": "Are you free now?"
+  },
+  {
+   "id": "e061-p03",
+   "en": "The market was crowded.",
+   "vi": "Chợ đông lắm.",
+   "reply_en": "It's always like that on Sunday."
+  },
+  {
+   "id": "e061-p04",
+   "en": "It wasn't a good day.",
+   "vi": "Hôm đó không vui lắm.",
+   "reply_en": "Oh, what happened?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "was, were",
+  "explain_vi": "Quá khứ của am, is là was. Quá khứ của are là were. Phủ định: wasn't, weren't.",
+  "examples": [
+   "I was tired.",
+   "They were late.",
+   "It wasn't cold."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e061-v09",
+   "say": "quiet",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "yên tĩnh",
+    "chán",
+    "đang nghỉ mát"
+   ],
+   "answer": "yên tĩnh",
+   "show": "quiet: yên tĩnh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e061-v06",
+   "say": "on vacation",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đang nghỉ mát",
+    "chán",
+    "đi vắng"
+   ],
+   "answer": "đang nghỉ mát",
+   "show": "on vacation: đang nghỉ mát"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e061-v10",
+   "say": "boring",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "at work",
+    "last night",
+    "boring"
+   ],
+   "answer": "boring",
+   "show": "boring: chán"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e061-v02",
+   "say": "last night",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "last night",
+    "at work",
+    "on vacation"
+   ],
+   "answer": "last night",
+   "show": "last night: tối qua"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "yesterday",
+     "hôm qua"
+    ],
+    [
+     "away",
+     "đi vắng"
+    ],
+    [
+     "at work",
+     "ở chỗ làm"
+    ],
+    [
+     "last night",
+     "tối qua"
+    ],
+    [
+     "boring",
+     "chán"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ở chỗ làm",
+   "options": [
+    "at work",
+    "absent",
+    "boring"
+   ],
+   "answer": "at work"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tuần trước",
+   "options": [
+    "at work",
+    "last week",
+    "on vacation"
+   ],
+   "answer": "last week"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The movie ___ boring. I didn't like it.",
+   "options": [
+    "was",
+    "did",
+    "were"
+   ],
+   "answer": "was",
+   "show": "The movie was boring. I didn't like it."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ at home last night.",
+   "options": [
+    "were",
+    "am",
+    "was"
+   ],
+   "answer": "was",
+   "show": "I was at home last night."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "They ___ on vacation last week.",
+   "options": [
+    "are",
+    "were",
+    "was"
+   ],
+   "answer": "were",
+   "show": "They were on vacation last week."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We ___ late. We were early.",
+   "options": [
+    "didn't",
+    "weren't",
+    "wasn't"
+   ],
+   "answer": "weren't",
+   "show": "We weren't late. We were early."
+  },
+  {
+   "type": "arrange",
+   "vi": "Hôm đó không vui lắm.",
+   "words": [
+    "a",
+    "wasn't",
+    "day",
+    "good",
+    "it"
+   ],
+   "answer": "it wasn't a good day",
+   "show": "It wasn't a good day."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chợ đông lắm.",
+   "words": [
+    "the",
+    "crowded",
+    "was",
+    "market"
+   ],
+   "answer": "the market was crowded",
+   "show": "The market was crowded."
+  },
+  {
+   "type": "type",
+   "audio_id": "e061-p01",
+   "say": "I was at home yesterday.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I was at home yesterday."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e061-d01",
+     "who": "A",
+     "en": "You weren't at work yesterday.",
+     "vi": "Hôm qua anh không đi làm."
+    },
+    {
+     "id": "e061-d02",
+     "who": "B",
+     "en": "No, I was at home. My son was sick.",
+     "vi": "Không, tôi ở nhà. Con trai tôi bị ốm."
+    },
+    {
+     "id": "e061-d03",
+     "who": "A",
+     "en": "Oh no. Is he better now?",
+     "vi": "Ôi. Giờ cháu đỡ chưa?"
+    },
+    {
+     "id": "e061-d04",
+     "who": "B",
+     "en": "Yes, thanks. How was work?",
+     "vi": "Đỡ rồi, cảm ơn. Đi làm thế nào?"
+    },
+    {
+     "id": "e061-d05",
+     "who": "A",
+     "en": "It was very busy. We were all tired.",
+     "vi": "Bận lắm. Ai cũng mệt."
+    },
+    {
+     "id": "e061-d06",
+     "who": "B",
+     "en": "Sorry I wasn't there.",
+     "vi": "Xin lỗi vì tôi vắng."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Vì sao hôm qua anh ấy không đi làm?",
+     "options": [
+      "đi nghỉ mát",
+      "con trai ốm",
+      "anh ấy ốm"
+     ],
+     "answer": "con trai ốm"
+    },
+    {
+     "q": "Hôm qua ở chỗ làm thế nào?",
+     "options": [
+      "yên tĩnh",
+      "rất chán",
+      "rất bận"
+     ],
+     "answer": "rất bận"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r061",
+   "text": "Last week we were on vacation in Hue. The weather was warm and the food was delicious. The old city was beautiful, but it was crowded. My children were happy. I was a little tired, but it wasn't a problem.",
+   "vi": "Tuần trước chúng tôi đi nghỉ ở Huế. Trời ấm, đồ ăn ngon. Cố đô đẹp nhưng đông. Bọn trẻ vui. Tôi hơi mệt nhưng không sao.",
+   "questions": [
+    {
+     "q": "Họ đi nghỉ ở đâu?",
+     "options": [
+      "Huế",
+      "Hội An",
+      "Đà Lạt"
+     ],
+     "answer": "Huế"
+    },
+    {
+     "q": "Điều gì không hay lắm?",
+     "options": [
+      "đông người",
+      "trời lạnh",
+      "đồ ăn dở"
+     ],
+     "answer": "đông người"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Hôm qua tôi rất bận.",
+    "answers": [
+     "I was very busy yesterday.",
+     "Yesterday I was very busy."
+    ]
+   },
+   {
+    "vi": "Tối qua họ không ở nhà.",
+    "answers": [
+     "They were not at home last night.",
+     "Last night they were not at home.",
+     "They were not home last night."
+    ]
+   },
+   {
+    "audio_id": "e061-d04",
+    "answers": [
+     "Yes, thanks. How was work?"
+    ]
+   },
+   {
+    "audio_id": "e061-d03",
+    "answers": [
+     "Oh no. Is he better now?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I was at home yesterday.",
+    "We were very busy last week."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi nhau hôm qua ở đâu, thế nào",
+  "role": "một đồng nghiệp vào sáng thứ Hai"
+ },
+ "pron": {
+  "title": "was và were đọc nhẹ",
+  "explain": "Trong câu, was đọc /wəz/, were đọc /wər/, lướt nhanh. Chỉ đọc mạnh khi trả lời ngắn hoặc phủ định.",
+  "words": [
+   {
+    "id": "w11-01",
+    "en": "was",
+    "ipa": "wʌz"
+   },
+   {
+    "id": "w11-02",
+    "en": "were",
+    "ipa": "wɜːr"
+   },
+   {
+    "id": "w11-03",
+    "en": "wasn't",
+    "ipa": "wʌznt"
+   },
+   {
+    "id": "w11-04",
+    "en": "weren't",
+    "ipa": "wɜːrnt"
+   },
+   {
+    "id": "w11-05",
+    "en": "born",
+    "ipa": "bɔːrn"
+   },
+   {
+    "id": "w11-06",
+    "en": "before",
+    "ipa": "bɪˈfɔːr"
+   }
+  ]
+ }
 }

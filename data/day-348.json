@@ -1,0 +1,585 @@
+{
+ "day": 348,
+ "month": 12,
+ "type": "review",
+ "level": "B1+",
+ "title": "Ôn tuần 3: Nghe, xem và đọc thật",
+ "hero": "🐉",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: truyện cổ tích.",
+ "vocab": [
+  {
+   "id": "e348-v01",
+   "en": "dragon",
+   "vi": "con rồng",
+   "emoji": "🐉",
+   "ipa": "ˈdræɡən"
+  },
+  {
+   "id": "e348-v02",
+   "en": "fairy",
+   "vi": "cô tiên",
+   "emoji": "🧚",
+   "ipa": "ˈfɛri"
+  },
+  {
+   "id": "e348-v03",
+   "en": "witch",
+   "vi": "mụ phù thủy",
+   "emoji": "🧙‍♀️",
+   "ipa": "wɪtʃ"
+  },
+  {
+   "id": "e348-v04",
+   "en": "giant",
+   "vi": "người khổng lồ",
+   "emoji": "🧌",
+   "ipa": "dʒaɪənt"
+  },
+  {
+   "id": "e348-v05",
+   "en": "mermaid",
+   "vi": "nàng tiên cá",
+   "emoji": "🧜‍♀️",
+   "ipa": "ˈmɜːrmeɪd"
+  },
+  {
+   "id": "e348-v06",
+   "en": "superhero",
+   "vi": "siêu anh hùng",
+   "emoji": "🦸",
+   "ipa": "ˈsuːpərˌhɪroʊ"
+  },
+  {
+   "id": "e348-v07",
+   "en": "monster",
+   "vi": "quái vật",
+   "emoji": "👾",
+   "ipa": "ˈmɑːnstər"
+  },
+  {
+   "id": "e348-v08",
+   "en": "alien",
+   "vi": "người ngoài hành tinh",
+   "emoji": "👽",
+   "ipa": "ˈeɪliən"
+  },
+  {
+   "id": "e348-v09",
+   "en": "unicorn",
+   "vi": "ngựa một sừng",
+   "emoji": "🦄",
+   "ipa": "ˈjuːnɪˌkɔːrn"
+  },
+  {
+   "id": "e348-v10",
+   "en": "magic",
+   "vi": "phép thuật",
+   "emoji": "🪄",
+   "ipa": "ˈmædʒɪk"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e344-p04",
+   "en": "Is it all right to publish this?",
+   "vi": "Chuyện này tôi đăng được chứ?",
+   "reply_en": "Not that part."
+  },
+  {
+   "id": "e344-p03",
+   "en": "What did that feel like?",
+   "vi": "Lúc đó cảm giác ra sao?",
+   "reply_en": "Terrifying."
+  },
+  {
+   "id": "e343-p02",
+   "en": "Our reporter is on the ground.",
+   "vi": "Phóng viên chúng tôi đang có mặt tại hiện trường.",
+   "reply_en": "What can they see?"
+  },
+  {
+   "id": "e345-p04",
+   "en": "Her accent took some getting used to.",
+   "vi": "Giọng cô ấy phải nghe quen mới theo được.",
+   "reply_en": "Where's she from?"
+  },
+  {
+   "id": "e346-p03",
+   "en": "I didn't see that twist coming.",
+   "vi": "Tôi không ngờ tới cú bẻ lái đó.",
+   "reply_en": "Don't tell me!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Ngôn ngữ đưa tin dè dặt • Câu hỏi mở và câu hỏi đóng • Chiến lược nghe • Đánh giá cân bằng • Đọc theo mục đích",
+  "examples": [
+   "He is said to be safe.",
+   "What happened next?",
+   "Listen for the main idea first.",
+   "What really worked was the music.",
+   "Scan the page for dates."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e348-v08",
+   "say": "alien",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🪄",
+    "👽",
+    "🦸",
+    "👾"
+   ],
+   "answer": "👽",
+   "show": "alien: người ngoài hành tinh"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e348-v03",
+   "say": "witch",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🧜‍♀️",
+    "👽",
+    "🧚",
+    "🧙‍♀️"
+   ],
+   "answer": "🧙‍♀️",
+   "show": "witch: mụ phù thủy"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e348-v07",
+   "say": "monster",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🦸",
+    "🐉",
+    "🧙‍♀️",
+    "👾"
+   ],
+   "answer": "👾",
+   "show": "monster: quái vật"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "con rồng",
+   "options": [
+    "alien",
+    "magic",
+    "dragon"
+   ],
+   "answer": "dragon"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "giant",
+     "người khổng lồ"
+    ],
+    [
+     "fairy",
+     "cô tiên"
+    ],
+    [
+     "dragon",
+     "con rồng"
+    ],
+    [
+     "magic",
+     "phép thuật"
+    ],
+    [
+     "monster",
+     "quái vật"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e345-v04",
+   "say": "rewind",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lối diễn xuất",
+    "tua lại",
+    "gặng hỏi cho tới"
+   ],
+   "answer": "tua lại",
+   "show": "rewind: tua lại"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e345-v10",
+   "say": "background noise",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tiếng ồn nền",
+    "tua lại",
+    "người tận mắt thấy"
+   ],
+   "answer": "tiếng ồn nền",
+   "show": "background noise: tiếng ồn nền"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e343-v07",
+   "say": "eyewitness",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "acting",
+    "eyewitness",
+    "get the gist"
+   ],
+   "answer": "eyewitness",
+   "show": "eyewitness: người tận mắt thấy"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "elaborate",
+     "nói kỹ thêm"
+    ],
+    [
+     "get the gist",
+     "nắm được đại ý"
+    ],
+    [
+     "probe",
+     "gặng hỏi cho tới"
+    ],
+    [
+     "acting",
+     "lối diễn xuất"
+    ],
+    [
+     "eyewitness",
+     "người tận mắt thấy"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nghe đâu là vậy",
+   "options": [
+    "reportedly",
+    "acting",
+    "get the gist"
+   ],
+   "answer": "reportedly"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nói kỹ thêm",
+   "options": [
+    "off the record",
+    "elaborate",
+    "fact-check"
+   ],
+   "answer": "elaborate"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could you elaborate ___ that?",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "on",
+   "show": "Could you elaborate on that?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Try to guess the meaning ___ the context.",
+   "options": [
+    "at",
+    "of",
+    "from"
+   ],
+   "answer": "from",
+   "show": "Try to guess the meaning from the context."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I couldn't put the book ___.",
+   "options": [
+    "down",
+    "out",
+    "off"
+   ],
+   "answer": "down",
+   "show": "I couldn't put the book down."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I didn't see the twist ___.",
+   "options": [
+    "came",
+    "to come",
+    "coming"
+   ],
+   "answer": "coming",
+   "show": "I didn't see the twist coming."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "According ___ witnesses, the noise was enormous.",
+   "options": [
+    "by",
+    "with",
+    "to"
+   ],
+   "answer": "to",
+   "show": "According to witnesses, the noise was enormous."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi không ngờ tới cú bẻ lái đó.",
+   "words": [
+    "coming",
+    "didn't",
+    "I",
+    "that",
+    "twist",
+    "see"
+   ],
+   "answer": "I didn't see that twist coming",
+   "show": "I didn't see that twist coming."
+  },
+  {
+   "type": "arrange",
+   "vi": "Giọng cô ấy phải nghe quen mới theo được.",
+   "words": [
+    "Her",
+    "took",
+    "used",
+    "getting",
+    "accent",
+    "some",
+    "to"
+   ],
+   "answer": "Her accent took some getting used to",
+   "show": "Her accent took some getting used to."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chuyện này tôi đăng được chứ?",
+   "words": [
+    "this",
+    "it",
+    "to",
+    "all",
+    "publish",
+    "is",
+    "right"
+   ],
+   "answer": "is it all right to publish this",
+   "show": "Is it all right to publish this?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e344-p04",
+   "say": "Is it all right to publish this?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Is it all right to publish this?"
+  }
+ ],
+ "review_from": [
+  343,
+  344,
+  345,
+  346,
+  347
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e346-d01",
+     "who": "A",
+     "en": "You've seen that movie. Should I go?",
+     "vi": ""
+    },
+    {
+     "id": "e346-d02",
+     "who": "B",
+     "en": "It depends. Do you like people staring at rice fields?",
+     "vi": ""
+    },
+    {
+     "id": "e346-d03",
+     "who": "A",
+     "en": "For how long?",
+     "vi": ""
+    },
+    {
+     "id": "e346-d04",
+     "who": "B",
+     "en": "There's one stare I'd put at four minutes.",
+     "vi": ""
+    },
+    {
+     "id": "e346-d05",
+     "who": "A",
+     "en": "So you hated it.",
+     "vi": ""
+    },
+    {
+     "id": "e346-d06",
+     "who": "B",
+     "en": "No. By the end I was crying into my popcorn.",
+     "vi": ""
+    },
+    {
+     "id": "e346-d07",
+     "who": "A",
+     "en": "What happened?",
+     "vi": ""
+    },
+    {
+     "id": "e346-d08",
+     "who": "B",
+     "en": "The father finally says one sentence. I'd waited two hours for it.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is a weakness of the movie?",
+     "options": [
+      "Very long, slow shots",
+      "Loud music",
+      "Bad acting"
+     ],
+     "answer": "Very long, slow shots"
+    },
+    {
+     "q": "How did the speaker feel at the end?",
+     "options": [
+      "Angry",
+      "Bored",
+      "Moved to tears"
+     ],
+     "answer": "Moved to tears"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r348",
+   "text": "Mr. Hoa had not finished elementary school, and at sixty-eight he decided that he would read a whole newspaper in English before he died. His daughter bought him one at the airport. It lay on the table for a week, looking very large. He began with the weather, because there were pictures. The next day he read the soccer scores, which were mostly numbers. By the second month he had reached the advertisements for houses, and was disgusted by the prices. The main article on the opinion page defeated him. He went back to it every evening with a pencil, while the paper grew soft and brown. One night in the fifth month his daughter heard him shouting in the kitchen. She ran in. He was hitting the table. \"This man,\" he said, pointing at the article, \"is completely wrong!\" He looked up at her, furious, and then he heard what he had said.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did Mr. Hoa decide to do?",
+     "options": [
+      "Read a whole English newspaper",
+      "Visit the airport",
+      "Buy a new house"
+     ],
+     "answer": "Read a whole English newspaper"
+    },
+    {
+     "q": "Why did he start with the weather?",
+     "options": [
+      "It was the longest part",
+      "He was a farmer",
+      "It had pictures"
+     ],
+     "answer": "It had pictures"
+    },
+    {
+     "q": "Why was the shouting a success?",
+     "options": [
+      "He understood enough to disagree",
+      "He found a wrong price",
+      "He had finished school"
+     ],
+     "answer": "He understood enough to disagree"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Công việc đó như thế nào?",
+    "answers": [
+     "What is that job like?",
+     "What is the job like?",
+     "What is that work like?"
+    ]
+   },
+   {
+    "vi": "Bạn có thể đoán nghĩa nhờ ngữ cảnh.",
+    "answers": [
+     "You can guess the meaning from context.",
+     "You can guess the meaning from the context.",
+     "You can work out the meaning from the context."
+    ]
+   },
+   {
+    "vi": "Tôi xem phim có phụ đề tiếng Anh.",
+    "answers": [
+     "I watch movies with English subtitles.",
+     "I watch films with English subtitles."
+    ]
+   },
+   {
+    "vi": "Tôi hiểu đại ý nhưng không hiểu hết.",
+    "answers": [
+     "I got the gist but not everything.",
+     "I understand the main idea but not everything.",
+     "I got the general idea but not every word.",
+     "I got the gist but not every word."
+    ]
+   },
+   {
+    "audio_id": "e346-d05",
+    "answers": [
+     "So you hated it."
+    ]
+   },
+   {
+    "audio_id": "e346-d01",
+    "answers": [
+     "You've seen that movie. Should I go?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Nghe bản tin, Hỏi chuyện cho sâu, Nghe chương trình phát thanh mạng, Xem phim bằng tiếng Anh, Đọc bài dài",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Truyện cổ tích",
+ "pron": {
+  "title": "Ngữ điệu khi trình bày",
+  "explain": "Xuống giọng dứt khoát khi hết ý, giữ giọng hơi cao khi còn nói tiếp. Đều đều một giọng khiến người nghe lơ đãng dù câu cú đúng hết.",
+  "words": [
+   {
+    "id": "w58-01",
+    "en": "first, the price",
+    "ipa": "fɜːrst ðə praɪs"
+   },
+   {
+    "id": "w58-02",
+    "en": "second, the time",
+    "ipa": "ˈsɛkənd ðə taɪm"
+   },
+   {
+    "id": "w58-03",
+    "en": "thank you for listening",
+    "ipa": "θæŋk juː fɔːr ˈlɪsənɪŋ"
+   },
+   {
+    "id": "w58-04",
+    "en": "are there any questions",
+    "ipa": "ɑːr ðɛr ˈɛni ˈkwɛstʃənz"
+   }
+  ]
+ }
+}

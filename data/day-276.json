@@ -1,0 +1,590 @@
+{
+ "day": 276,
+ "month": 10,
+ "type": "review",
+ "level": "B1",
+ "title": "Ôn tuần 1: Giữ nhịp trò chuyện",
+ "hero": "🌡️",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: đồ dùng y tế.",
+ "vocab": [
+  {
+   "id": "e276-v01",
+   "en": "thermometer",
+   "vi": "nhiệt kế",
+   "emoji": "🌡️",
+   "ipa": "θɜːrˈmɑːmɪtər"
+  },
+  {
+   "id": "e276-v02",
+   "en": "stethoscope",
+   "vi": "ống nghe khám bệnh",
+   "emoji": "🩺",
+   "ipa": "ˈstɛθəˌskoʊp"
+  },
+  {
+   "id": "e276-v03",
+   "en": "syringe",
+   "vi": "ống tiêm",
+   "emoji": "💉",
+   "ipa": "sɪˈrɪndʒ"
+  },
+  {
+   "id": "e276-v04",
+   "en": "face mask",
+   "vi": "khẩu trang",
+   "emoji": "😷",
+   "ipa": "feɪs mæsk"
+  },
+  {
+   "id": "e276-v05",
+   "en": "crutches",
+   "vi": "đôi nạng",
+   "emoji": "🩼",
+   "ipa": "ˈkrʌtʃɪz"
+  },
+  {
+   "id": "e276-v06",
+   "en": "Band-Aid",
+   "vi": "băng cá nhân",
+   "emoji": "🩹",
+   "ipa": "bænd eɪd"
+  },
+  {
+   "id": "e276-v07",
+   "en": "germ",
+   "vi": "vi trùng",
+   "emoji": "🦠",
+   "ipa": "dʒɜːrm"
+  },
+  {
+   "id": "e276-v08",
+   "en": "blood",
+   "vi": "máu",
+   "emoji": "🩸",
+   "ipa": "blʌd"
+  },
+  {
+   "id": "e276-v09",
+   "en": "lungs",
+   "vi": "hai lá phổi",
+   "emoji": "🫁",
+   "ipa": "lʌŋz"
+  },
+  {
+   "id": "e276-v10",
+   "en": "muscle",
+   "vi": "cơ bắp",
+   "emoji": "💪",
+   "ipa": "ˈmʌsəl"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e273-p01",
+   "en": "Sorry to interrupt, but your lights are on.",
+   "vi": "Xin lỗi cắt ngang, đèn xe bạn còn bật kìa.",
+   "reply_en": "Oh, thank you!"
+  },
+  {
+   "id": "e271-p03",
+   "en": "The thing is, I've already promised.",
+   "vi": "Chuyện là tôi đã lỡ hứa rồi.",
+   "reply_en": "I understand."
+  },
+  {
+   "id": "e273-p04",
+   "en": "Let me finish, and then it's your turn.",
+   "vi": "Để tôi nói nốt rồi tới lượt bạn.",
+   "reply_en": "Of course. Sorry."
+  },
+  {
+   "id": "e274-p02",
+   "en": "That reminds me, I owe you some money.",
+   "vi": "Nhắc mới nhớ, tôi còn nợ bạn tiền.",
+   "reply_en": "I hadn't forgotten."
+  },
+  {
+   "id": "e272-p04",
+   "en": "Oh, you poor thing. That must have hurt.",
+   "vi": "Khổ thân, chắc đau lắm.",
+   "reply_en": "Not as much as my pride."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Câu đệm để có thời giờ nghĩ • Phản hồi để người kia nói tiếp • Ngắt lời cho lịch sự • Chuyển đề tài • Khép lại cuộc trò chuyện",
+  "examples": [
+   "Well, it depends.",
+   "\"She's a chef.\" \"Is she?\"",
+   "Sorry to butt in.",
+   "Speaking of rain, did you shut the window?",
+   "It's been lovely."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e276-v07",
+   "say": "germ",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🦠",
+    "🌡️",
+    "💉",
+    "🩼"
+   ],
+   "answer": "🦠",
+   "show": "germ: vi trùng"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e276-v02",
+   "say": "stethoscope",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "😷",
+    "🩼",
+    "🩺",
+    "💉"
+   ],
+   "answer": "🩺",
+   "show": "stethoscope: ống nghe khám bệnh"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e276-v10",
+   "say": "muscle",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "💪",
+    "💉",
+    "🩺",
+    "🩸"
+   ],
+   "answer": "💪",
+   "show": "muscle: cơ bắp"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hai lá phổi",
+   "options": [
+    "face mask",
+    "stethoscope",
+    "lungs"
+   ],
+   "answer": "lungs"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "crutches",
+     "đôi nạng"
+    ],
+    [
+     "germ",
+     "vi trùng"
+    ],
+    [
+     "blood",
+     "máu"
+    ],
+    [
+     "thermometer",
+     "nhiệt kế"
+    ],
+    [
+     "Band-Aid",
+     "băng cá nhân"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e274-v06",
+   "say": "off topic",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lạc đề",
+    "chuyện dễ đụng chạm",
+    "nói thêm ngoài lề"
+   ],
+   "answer": "lạc đề",
+   "show": "off topic: lạc đề"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e273-v04",
+   "say": "as I was saying",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "như tôi đang nói dở",
+    "hẹn gặp lại nhé",
+    "khổ thân bạn"
+   ],
+   "answer": "như tôi đang nói dở",
+   "show": "as I was saying: như tôi đang nói dở"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e273-v10",
+   "say": "as you were saying",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "as you were saying",
+    "as a matter of fact",
+    "you poor thing"
+   ],
+   "answer": "as you were saying",
+   "show": "as you were saying: như bạn đang nói dở"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "incidentally",
+     "nói thêm ngoài lề"
+    ],
+    [
+     "you poor thing",
+     "khổ thân bạn"
+    ],
+    [
+     "as I was saying",
+     "như tôi đang nói dở"
+    ],
+    [
+     "see you around",
+     "hẹn gặp lại nhé"
+    ],
+    [
+     "as you were saying",
+     "như bạn đang nói dở"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hẹn gặp lại nhé",
+   "options": [
+    "off topic",
+    "see you around",
+    "incidentally"
+   ],
+   "answer": "see you around"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nghe vui đấy",
+   "options": [
+    "sounds like fun",
+    "off topic",
+    "as you were saying"
+   ],
+   "answer": "sounds like fun"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The thing ___, I can't swim.",
+   "options": [
+    "is",
+    "says",
+    "has"
+   ],
+   "answer": "is",
+   "show": "The thing is, I can't swim."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm looking forward to ___ you again.",
+   "options": [
+    "seeing",
+    "see",
+    "saw"
+   ],
+   "answer": "seeing",
+   "show": "I'm looking forward to seeing you again."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can I just ___ in here?",
+   "options": [
+    "to jump",
+    "jump",
+    "jumping"
+   ],
+   "answer": "jump",
+   "show": "Can I just jump in here?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That sounds ___ fun.",
+   "options": [
+    "similar",
+    "like",
+    "as"
+   ],
+   "answer": "like",
+   "show": "That sounds like fun."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ me see. Where did I leave it?",
+   "options": [
+    "Allow",
+    "Leave",
+    "Let"
+   ],
+   "answer": "Let",
+   "show": "Let me see. Where did I leave it?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Để tôi nói nốt rồi tới lượt bạn.",
+   "words": [
+    "then",
+    "me",
+    "your",
+    "finish",
+    "it's",
+    "let",
+    "turn",
+    "and"
+   ],
+   "answer": "let me finish and then it's your turn",
+   "show": "Let me finish, and then it's your turn."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nhắc mới nhớ, tôi còn nợ bạn tiền.",
+   "words": [
+    "That",
+    "some",
+    "I",
+    "money",
+    "you",
+    "reminds",
+    "owe",
+    "me"
+   ],
+   "answer": "That reminds me I owe you some money",
+   "show": "That reminds me, I owe you some money."
+  },
+  {
+   "type": "arrange",
+   "vi": "Khổ thân, chắc đau lắm.",
+   "words": [
+    "have",
+    "thing.",
+    "poor",
+    "you",
+    "Oh",
+    "That",
+    "hurt",
+    "must"
+   ],
+   "answer": "Oh you poor thing. That must have hurt",
+   "show": "Oh, you poor thing. That must have hurt."
+  },
+  {
+   "type": "type",
+   "audio_id": "e271-p03",
+   "say": "The thing is, I've already promised.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The thing is, I've already promised."
+  }
+ ],
+ "review_from": [
+  271,
+  272,
+  273,
+  274,
+  275
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e271-d01",
+     "who": "A",
+     "en": "So why did you start learning English?",
+     "vi": ""
+    },
+    {
+     "id": "e271-d02",
+     "who": "B",
+     "en": "Hmm, that's a good question. Let me see.",
+     "vi": ""
+    },
+    {
+     "id": "e271-d03",
+     "who": "A",
+     "en": "Take your time.",
+     "vi": ""
+    },
+    {
+     "id": "e271-d04",
+     "who": "B",
+     "en": "Well, to be honest, it was because of a wrong number.",
+     "vi": ""
+    },
+    {
+     "id": "e271-d05",
+     "who": "A",
+     "en": "A wrong number?",
+     "vi": ""
+    },
+    {
+     "id": "e271-d06",
+     "who": "B",
+     "en": "A man called me, speaking English. I could only say \"hello\", sort of loudly.",
+     "vi": ""
+    },
+    {
+     "id": "e271-d07",
+     "who": "A",
+     "en": "And what happened?",
+     "vi": ""
+    },
+    {
+     "id": "e271-d08",
+     "who": "B",
+     "en": "I mean, nothing happened. That's the point. I wanted to say more.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "What first made the speaker want to learn?",
+     "options": [
+      "A school exam",
+      "A job offer",
+      "A phone call in English"
+     ],
+     "answer": "A phone call in English"
+    },
+    {
+     "q": "Why does the speaker say \"Let me see\"?",
+     "options": [
+      "To look at something",
+      "To get time to think",
+      "To end the talk"
+     ],
+     "answer": "To get time to think"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r276",
+   "text": "Mrs. Dao sells coffee to travelers outside the bus station, and she has a rule: nobody drinks in silence. One rainy afternoon a foreign woman sat down, soaking wet, looking as if she might cry. Mrs. Dao knew about twenty words of English. She used them all. \"Rain!\" she said. \"Very rain.\" The woman nodded. \"Where from?\" \"Norway.\" \"No way!\" said Mrs. Dao, who had recently learned this and was very proud of it. \"Cold?\" The woman said that it was, and that her mother was there, and was sick. Mrs. Dao did not understand the long sentences. But she understood \"mother\". \"You poor thing,\" she said. \"Tell me more.\" And the woman did, for an hour, in English that went far over Mrs. Dao's head. At the end she paid, wiped her face and said it was the best conversation she had had in weeks.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What is Mrs. Dao's rule?",
+     "options": [
+      "Nobody drinks without talking",
+      "Nobody pays in advance",
+      "Nobody stays long"
+     ],
+     "answer": "Nobody drinks without talking"
+    },
+    {
+     "q": "Which word did Mrs. Dao clearly understand?",
+     "options": [
+      "Money",
+      "Mother",
+      "Airport"
+     ],
+     "answer": "Mother"
+    },
+    {
+     "q": "Why did the woman value the talk?",
+     "options": [
+      "She learned some Vietnamese",
+      "Someone listened with real interest",
+      "The coffee was free"
+     ],
+     "answer": "Someone listened with real interest"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tiếc thật đấy.",
+    "answers": [
+     "What a shame.",
+     "That is a shame.",
+     "What a pity."
+    ]
+   },
+   {
+    "vi": "Xin lỗi cắt ngang, tôi hỏi nhanh một câu được không?",
+    "answers": [
+     "Sorry to interrupt, can I ask a quick question?",
+     "Sorry to interrupt, but can I ask a quick question?",
+     "Sorry to interrupt. Can I ask a quick question?",
+     "Sorry to interrupt, may I ask a quick question?"
+    ]
+   },
+   {
+    "vi": "Để tôi nghĩ xem.",
+    "answers": [
+     "Let me think.",
+     "Let me see.",
+     "Let me think about it."
+    ]
+   },
+   {
+    "vi": "Nhân nói về công việc, dạo này bạn thế nào?",
+    "answers": [
+     "Speaking of work, how have you been lately?",
+     "Speaking of work, how are things lately?",
+     "Speaking of work, how are you doing these days?"
+    ]
+   },
+   {
+    "audio_id": "e271-d01",
+    "answers": [
+     "So why did you start learning English?"
+    ]
+   },
+   {
+    "audio_id": "e271-d07",
+    "answers": [
+     "And what happened?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Câu đệm khi đang nghĩ, Tỏ ra chăm chú lắng nghe, Ngắt lời cho khéo, Chuyển đề tài cho êm, Chia tay cho trọn",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Đồ dùng y tế",
+ "pron": {
+  "title": "Nói theo cụm ý",
+  "explain": "Chia câu dài thành từng cụm ngắn và ngắt rất nhẹ giữa các cụm. Người nghe dễ theo hơn, còn bạn kịp thở và kịp nghĩ.",
+  "words": [
+   {
+    "id": "w46-01",
+    "en": "to be honest, I'm not sure",
+    "ipa": "tuː biː ˈɑːnɪst aɪm nɑːt ʃʊr"
+   },
+   {
+    "id": "w46-02",
+    "en": "if you ask me, it's fine",
+    "ipa": "ɪf juː æsk miː ɪts faɪn"
+   },
+   {
+    "id": "w46-03",
+    "en": "after lunch, we went home",
+    "ipa": "ˈæftər lʌntʃ wiː wɛnt hoʊm"
+   },
+   {
+    "id": "w46-04",
+    "en": "the man in the hat is my uncle",
+    "ipa": "ðə mæn ɪn ðə hæt ɪz maɪ ˈʌŋkəl"
+   }
+  ]
+ }
+}

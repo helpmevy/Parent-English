@@ -1,0 +1,489 @@
+{
+ "day": 265,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Lên kế hoạch chuyến đi",
+ "hero": "🧳",
+ "goal": "Bàn lịch trình, chỗ ở và phương án dự phòng.",
+ "vocab": [
+  {
+   "id": "e265-v01",
+   "en": "itinerary",
+   "vi": "lịch trình",
+   "emoji": "🗺️",
+   "ipa": "aɪˈtɪnəˌrɛri"
+  },
+  {
+   "id": "e265-v02",
+   "en": "accommodation",
+   "vi": "chỗ lưu trú",
+   "emoji": "🛏️",
+   "ipa": "əˌkɑːməˈdeɪʃən"
+  },
+  {
+   "id": "e265-v03",
+   "en": "sightseeing",
+   "vi": "việc đi ngắm cảnh",
+   "emoji": "📸",
+   "ipa": "ˈsaɪtsiːɪŋ"
+  },
+  {
+   "id": "e265-v04",
+   "en": "off season",
+   "vi": "mùa vắng khách",
+   "emoji": "🍂",
+   "ipa": "ɔːf ˈsiːzən"
+  },
+  {
+   "id": "e265-v05",
+   "en": "in advance",
+   "vi": "từ trước",
+   "emoji": "📆",
+   "ipa": "ɪn ədˈvæns"
+  },
+  {
+   "id": "e265-v06",
+   "en": "route",
+   "vi": "tuyến đường",
+   "emoji": "🛣️",
+   "ipa": "raʊt"
+  },
+  {
+   "id": "e265-v07",
+   "en": "highlight",
+   "vi": "điểm nhấn",
+   "emoji": "🌟",
+   "ipa": "ˈhaɪlaɪt"
+  },
+  {
+   "id": "e265-v08",
+   "en": "flexible",
+   "vi": "linh hoạt",
+   "emoji": "🤸",
+   "ipa": "ˈflɛksɪbəl"
+  },
+  {
+   "id": "e265-v09",
+   "en": "travel light",
+   "vi": "đi gọn nhẹ",
+   "emoji": "🎒",
+   "ipa": "ˈtrævəl laɪt"
+  },
+  {
+   "id": "e265-v10",
+   "en": "homestay",
+   "vi": "nhà dân cho khách trọ",
+   "emoji": "🏡",
+   "ipa": "ˈhoʊmsteɪ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e265-p01",
+   "en": "Let's keep the plan flexible.",
+   "vi": "Kế hoạch cứ để linh hoạt đã.",
+   "reply_en": "In case it rains?"
+  },
+  {
+   "id": "e265-p02",
+   "en": "We'd better book the rooms in advance.",
+   "vi": "Mình nên đặt phòng từ trước.",
+   "reply_en": "I'll do it tonight."
+  },
+  {
+   "id": "e265-p03",
+   "en": "How long does it take to get there?",
+   "vi": "Đi tới đó mất bao lâu?",
+   "reply_en": "About six hours."
+  },
+  {
+   "id": "e265-p04",
+   "en": "I don't want to rush from place to place.",
+   "vi": "Tôi không thích chạy hết chỗ này tới chỗ khác.",
+   "reply_en": "Neither do I."
+  }
+ ],
+ "grammar_tip": {
+  "title": "So do I, Neither do I",
+  "explain_vi": "Đồng tình câu khẳng định: So do I, So am I. Câu phủ định: Neither do I, Nor am I. Trợ động từ theo đúng câu trước.",
+  "examples": [
+   "\"I love hills.\" \"So do I.\"",
+   "\"I can't swim.\" \"Neither can I.\""
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e265-v01",
+   "say": "itinerary",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mùa vắng khách",
+    "lịch trình",
+    "đi gọn nhẹ"
+   ],
+   "answer": "lịch trình",
+   "show": "itinerary: lịch trình"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e265-v02",
+   "say": "accommodation",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tuyến đường",
+    "chỗ lưu trú",
+    "linh hoạt"
+   ],
+   "answer": "chỗ lưu trú",
+   "show": "accommodation: chỗ lưu trú"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e265-v06",
+   "say": "route",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "off season",
+    "route",
+    "travel light"
+   ],
+   "answer": "route",
+   "show": "route: tuyến đường"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e265-v07",
+   "say": "highlight",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "homestay",
+    "highlight",
+    "travel light"
+   ],
+   "answer": "highlight",
+   "show": "highlight: điểm nhấn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "travel light",
+     "đi gọn nhẹ"
+    ],
+    [
+     "in advance",
+     "từ trước"
+    ],
+    [
+     "highlight",
+     "điểm nhấn"
+    ],
+    [
+     "route",
+     "tuyến đường"
+    ],
+    [
+     "itinerary",
+     "lịch trình"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "việc đi ngắm cảnh",
+   "options": [
+    "homestay",
+    "highlight",
+    "sightseeing"
+   ],
+   "answer": "sightseeing"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mùa vắng khách",
+   "options": [
+    "itinerary",
+    "flexible",
+    "off season"
+   ],
+   "answer": "off season"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "\"I'm hungry.\" \"So ___ I.\"",
+   "options": [
+    "am",
+    "do",
+    "have"
+   ],
+   "answer": "am",
+   "show": "\"I'm hungry.\" \"So am I.\""
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let's book everything ___ advance.",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "in",
+   "show": "Let's book everything in advance."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "\"I don't like crowds.\" \"Neither ___ I.\"",
+   "options": [
+    "do",
+    "am",
+    "does"
+   ],
+   "answer": "do",
+   "show": "\"I don't like crowds.\" \"Neither do I.\""
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "\"I've never been there.\" \"Neither ___ I.\"",
+   "options": [
+    "have",
+    "has",
+    "am"
+   ],
+   "answer": "have",
+   "show": "\"I've never been there.\" \"Neither have I.\""
+  },
+  {
+   "type": "arrange",
+   "vi": "Kế hoạch cứ để linh hoạt đã.",
+   "words": [
+    "plan",
+    "let's",
+    "the",
+    "keep",
+    "flexible"
+   ],
+   "answer": "let's keep the plan flexible",
+   "show": "Let's keep the plan flexible."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mình nên đặt phòng từ trước.",
+   "words": [
+    "in",
+    "rooms",
+    "we'd",
+    "book",
+    "better",
+    "advance",
+    "the"
+   ],
+   "answer": "we'd better book the rooms in advance",
+   "show": "We'd better book the rooms in advance."
+  },
+  {
+   "type": "type",
+   "audio_id": "e265-p02",
+   "say": "We'd better book the rooms in advance.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We'd better book the rooms in advance."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e265-d01",
+     "who": "A",
+     "en": "Here's my itinerary: three days and fourteen places.",
+     "vi": ""
+    },
+    {
+     "id": "e265-d02",
+     "who": "B",
+     "en": "Fourteen? When do we sit down?",
+     "vi": ""
+    },
+    {
+     "id": "e265-d03",
+     "who": "A",
+     "en": "On the bus.",
+     "vi": ""
+    },
+    {
+     "id": "e265-d04",
+     "who": "B",
+     "en": "I'd like one morning with no plan at all.",
+     "vi": ""
+    },
+    {
+     "id": "e265-d05",
+     "who": "A",
+     "en": "So would I, in theory.",
+     "vi": ""
+    },
+    {
+     "id": "e265-d06",
+     "who": "B",
+     "en": "Then let's cut the flower farm and the second waterfall.",
+     "vi": ""
+    },
+    {
+     "id": "e265-d07",
+     "who": "A",
+     "en": "And if it rains?",
+     "vi": ""
+    },
+    {
+     "id": "e265-d08",
+     "who": "B",
+     "en": "Then we'll enjoy a long breakfast.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How many places are on the plan?",
+     "options": [
+      "Fourteen",
+      "Two",
+      "Three"
+     ],
+     "answer": "Fourteen"
+    },
+    {
+     "q": "What does the second speaker want?",
+     "options": [
+      "To cancel the trip",
+      "More waterfalls",
+      "A morning with no plan"
+     ],
+     "answer": "A morning with no plan"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r265",
+   "text": "Our family trip was planned by my sister, who makes spreadsheets for pleasure. Every hour had a name and a color. The route was printed, the homestay was booked in advance and the snacks were listed by day. On the first morning, my father met a man who was going fishing and left with him. He returned at dusk with three small fish and a very happy face. My sister studied the spreadsheet for a long time, and then she added a new color called \"Dad\". On the last evening she asked everyone for their favorite moment. Nobody mentioned the waterfalls. My mother said it was the rain, my children said it was the fish, and my father was already asleep in his chair.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Who planned the trip?",
+     "options": [
+      "The writer's sister",
+      "A travel agent",
+      "The father"
+     ],
+     "answer": "The writer's sister"
+    },
+    {
+     "q": "What did the father do on the first morning?",
+     "options": [
+      "Stayed in bed",
+      "Visited a museum",
+      "Went fishing with a man he met"
+     ],
+     "answer": "Went fishing with a man he met"
+    },
+    {
+     "q": "What was the children's favorite moment?",
+     "options": [
+      "The fish",
+      "The rain",
+      "The waterfalls"
+     ],
+     "answer": "The fish"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chúng ta nên đặt phòng trước.",
+    "answers": [
+     "We should book the rooms in advance.",
+     "We should book a room in advance.",
+     "We had better book in advance.",
+     "We should book in advance."
+    ]
+   },
+   {
+    "vi": "Bạn đã đặt vé chưa?",
+    "answers": [
+     "Have you booked the tickets yet?",
+     "Have you booked the tickets?",
+     "Have you booked a ticket yet?"
+    ]
+   },
+   {
+    "audio_id": "e265-d07",
+    "answers": [
+     "And if it rains?"
+    ]
+   },
+   {
+    "audio_id": "e265-d03",
+    "answers": [
+     "On the bus."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết lịch ba ngày đi chơi cho gia đình bạn, kèm lý do chọn từng nơi.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Lên lịch ba ngày đi Đà Lạt cho cả nhà",
+  "role": "một người bạn đồng hành thích đi thật nhiều nơi"
+ },
+ "pron": {
+  "title": "Âm cuối làm nguyên âm dài hay ngắn",
+  "explain": "Trước âm cuối rung như /b/, /d/, /g/, /v/, /z/, nguyên âm đọc dài hơn: bag dài, back ngắn. Người nghe phân biệt hai từ nhờ độ dài đó, và âm cuối vẫn phải đọc.",
+  "words": [
+   {
+    "id": "w45-01",
+    "en": "bag",
+    "ipa": "bæɡ"
+   },
+   {
+    "id": "w45-02",
+    "en": "back",
+    "ipa": "bæk"
+   },
+   {
+    "id": "w45-03",
+    "en": "bad",
+    "ipa": "bæd"
+   },
+   {
+    "id": "w45-04",
+    "en": "bat",
+    "ipa": "bæt"
+   },
+   {
+    "id": "w45-05",
+    "en": "eyes",
+    "ipa": "aɪz"
+   },
+   {
+    "id": "w45-06",
+    "en": "ice",
+    "ipa": "aɪs"
+   },
+   {
+    "id": "w45-07",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w45-08",
+    "en": "safe",
+    "ipa": "seɪf"
+   }
+  ]
+ }
+}

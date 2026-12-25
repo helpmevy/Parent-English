@@ -1,0 +1,478 @@
+{
+ "day": 263,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Được và mất",
+ "hero": "⚖️",
+ "goal": "Cân hai mặt của một lựa chọn rồi mới kết luận.",
+ "vocab": [
+  {
+   "id": "e263-v01",
+   "en": "upside",
+   "vi": "mặt được",
+   "emoji": "➕",
+   "ipa": "ˈʌpsaɪd"
+  },
+  {
+   "id": "e263-v02",
+   "en": "minus",
+   "vi": "điểm trừ",
+   "emoji": "➖",
+   "ipa": "ˈmaɪnəs"
+  },
+  {
+   "id": "e263-v03",
+   "en": "weigh",
+   "vi": "cân nhắc",
+   "emoji": "🤔",
+   "ipa": "weɪ"
+  },
+  {
+   "id": "e263-v04",
+   "en": "prospect",
+   "vi": "triển vọng",
+   "emoji": "🔭",
+   "ipa": "ˈprɑːspɛkt"
+  },
+  {
+   "id": "e263-v05",
+   "en": "price to pay",
+   "vi": "cái giá phải trả",
+   "emoji": "🏷️",
+   "ipa": "praɪs tuː peɪ"
+  },
+  {
+   "id": "e263-v06",
+   "en": "trade-off",
+   "vi": "được cái này mất cái kia",
+   "emoji": "⚖️",
+   "ipa": "treɪd ɔːf"
+  },
+  {
+   "id": "e263-v07",
+   "en": "flexibility",
+   "vi": "sự linh hoạt",
+   "emoji": "🤸",
+   "ipa": "ˌflɛksəˈbɪlɪti"
+  },
+  {
+   "id": "e263-v08",
+   "en": "independence",
+   "vi": "sự tự lập",
+   "emoji": "🦅",
+   "ipa": "ˌɪndɪˈpɛndəns"
+  },
+  {
+   "id": "e263-v09",
+   "en": "overall",
+   "vi": "nhìn chung",
+   "emoji": "🗺️",
+   "ipa": "ˌoʊvəˈrɔːl"
+  },
+  {
+   "id": "e263-v10",
+   "en": "downside",
+   "vi": "mặt trái",
+   "emoji": "🌓",
+   "ipa": "ˈdaʊnsaɪd"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e263-p01",
+   "en": "The main advantage is the salary.",
+   "vi": "Cái lợi lớn nhất là lương.",
+   "reply_en": "And the downside?"
+  },
+  {
+   "id": "e263-p02",
+   "en": "On the other hand, rent is high.",
+   "vi": "Mặt khác, tiền nhà lại đắt.",
+   "reply_en": "That's a big problem."
+  },
+  {
+   "id": "e263-p03",
+   "en": "Have you weighed the pros and cons?",
+   "vi": "Bạn đã cân nhắc được mất chưa?",
+   "reply_en": "I've made a list."
+  },
+  {
+   "id": "e263-p04",
+   "en": "Overall, I think it's worth trying.",
+   "vi": "Nhìn chung, tôi thấy đáng thử.",
+   "reply_en": "You may be right."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Khung cân nhắc hai mặt",
+  "explain_vi": "One advantage is... Another is... The downside is... On the other hand... Overall... Nêu đủ hai mặt rồi mới kết luận.",
+  "examples": [
+   "One benefit is the free time.",
+   "The downside is the distance."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e263-v03",
+   "say": "weigh",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "điểm trừ",
+    "cân nhắc",
+    "mặt được"
+   ],
+   "answer": "cân nhắc",
+   "show": "weigh: cân nhắc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e263-v04",
+   "say": "prospect",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mặt trái",
+    "triển vọng",
+    "cân nhắc"
+   ],
+   "answer": "triển vọng",
+   "show": "prospect: triển vọng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e263-v05",
+   "say": "price to pay",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "prospect",
+    "trade-off",
+    "price to pay"
+   ],
+   "answer": "price to pay",
+   "show": "price to pay: cái giá phải trả"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e263-v07",
+   "say": "flexibility",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "overall",
+    "prospect",
+    "flexibility"
+   ],
+   "answer": "flexibility",
+   "show": "flexibility: sự linh hoạt"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "prospect",
+     "triển vọng"
+    ],
+    [
+     "independence",
+     "sự tự lập"
+    ],
+    [
+     "overall",
+     "nhìn chung"
+    ],
+    [
+     "minus",
+     "điểm trừ"
+    ],
+    [
+     "price to pay",
+     "cái giá phải trả"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mặt được",
+   "options": [
+    "price to pay",
+    "flexibility",
+    "upside"
+   ],
+   "answer": "upside"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "điểm trừ",
+   "options": [
+    "upside",
+    "minus",
+    "weigh"
+   ],
+   "answer": "minus"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We need to ___ both choices carefully.",
+   "options": [
+    "weigh",
+    "way",
+    "weight"
+   ],
+   "answer": "weigh",
+   "show": "We need to weigh both choices carefully."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "On the other ___, it's very noisy.",
+   "options": [
+    "hand",
+    "foot",
+    "face"
+   ],
+   "answer": "hand",
+   "show": "On the other hand, it's very noisy."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "All ___ all, it was a good year.",
+   "options": [
+    "of",
+    "at",
+    "in"
+   ],
+   "answer": "in",
+   "show": "All in all, it was a good year."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "One advantage of ___ in the city is the jobs.",
+   "options": [
+    "live",
+    "living",
+    "to living"
+   ],
+   "answer": "living",
+   "show": "One advantage of living in the city is the jobs."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nhìn chung, tôi thấy đáng thử.",
+   "words": [
+    "worth",
+    "overall",
+    "trying",
+    "I",
+    "it's",
+    "think"
+   ],
+   "answer": "overall I think it's worth trying",
+   "show": "Overall, I think it's worth trying."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mặt khác, tiền nhà lại đắt.",
+   "words": [
+    "rent",
+    "On",
+    "the",
+    "is",
+    "other",
+    "high",
+    "hand"
+   ],
+   "answer": "On the other hand rent is high",
+   "show": "On the other hand, rent is high."
+  },
+  {
+   "type": "type",
+   "audio_id": "e263-p02",
+   "say": "On the other hand, rent is high.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "On the other hand, rent is high."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e263-d01",
+     "who": "A",
+     "en": "I've been offered a job at a company in the city. Should I go?",
+     "vi": ""
+    },
+    {
+     "id": "e263-d02",
+     "who": "B",
+     "en": "What are the good points?",
+     "vi": ""
+    },
+    {
+     "id": "e263-d03",
+     "who": "A",
+     "en": "A better salary and a chance to learn.",
+     "vi": ""
+    },
+    {
+     "id": "e263-d04",
+     "who": "B",
+     "en": "And the bad ones?",
+     "vi": ""
+    },
+    {
+     "id": "e263-d05",
+     "who": "A",
+     "en": "The cost of living, and I'd see my parents twice a year.",
+     "vi": ""
+    },
+    {
+     "id": "e263-d06",
+     "who": "B",
+     "en": "How much of the salary would be left after rent?",
+     "vi": ""
+    },
+    {
+     "id": "e263-d07",
+     "who": "A",
+     "en": "About the same as I save here.",
+     "vi": ""
+    },
+    {
+     "id": "e263-d08",
+     "who": "B",
+     "en": "Then the real question is what you would learn.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is one bad point of moving?",
+     "options": [
+      "No chance to learn",
+      "Seeing the parents rarely",
+      "A lower salary"
+     ],
+     "answer": "Seeing the parents rarely"
+    },
+    {
+     "q": "What does the second speaker say is the real question?",
+     "options": [
+      "What the weather is like",
+      "What the person would learn",
+      "How big the city is"
+     ],
+     "answer": "What the person would learn"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r263",
+   "text": "Village or city? My two brothers have argued about this for ten years. The elder says that in the village the air is clean, food is cheap and someone will notice if you are sick. The younger says that in the city there are jobs, hospitals and people who do not know what you earned last month. Each spends the New Year pointing out the disadvantages of the other's life. In May, however, the elder visits the city to see a doctor, and in September the younger comes home to breathe.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What does the younger brother like about the city?",
+     "options": [
+      "The air is clean there",
+      "Food is cheap there",
+      "People don't know what you earn"
+     ],
+     "answer": "People don't know what you earn"
+    },
+    {
+     "q": "Why does the elder brother visit the city?",
+     "options": [
+      "To see a doctor",
+      "To find a job",
+      "To buy food"
+     ],
+     "answer": "To see a doctor"
+    },
+    {
+     "q": "Why does the younger brother come home in September?",
+     "options": [
+      "To look for work",
+      "To see a doctor",
+      "To rest and breathe"
+     ],
+     "answer": "To rest and breathe"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Một ưu điểm là giá rẻ.",
+    "answers": [
+     "One advantage is the low price.",
+     "One advantage is that it is cheap.",
+     "One advantage is the cheap price."
+    ]
+   },
+   {
+    "vi": "Nhìn chung, tôi nghĩ nó đáng thử.",
+    "answers": [
+     "Overall, I think it is worth trying.",
+     "All in all, I think it is worth trying."
+    ]
+   },
+   {
+    "audio_id": "e263-d02",
+    "answers": [
+     "What are the good points?"
+    ]
+   },
+   {
+    "audio_id": "e263-d08",
+    "answers": [
+     "Then the real question is what you would learn."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Sống ở quê hay ở phố? Viết điều được, điều mất rồi chọn.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Bàn chuyện ở quê hay lên phố",
+  "role": "một người em đang phân vân"
+ },
+ "pron": {
+  "title": "Trọng âm với đuôi -ic và -ity",
+  "explain": "Trọng âm thường rơi ngay trước -ic và -ity: ecoNOMic, elecTRIcity. Thêm đuôi vào là trọng âm có thể nhảy sang chỗ khác.",
+  "words": [
+   {
+    "id": "w44-01",
+    "en": "economy",
+    "ipa": "ɪˈkɑːnəmi"
+   },
+   {
+    "id": "w44-02",
+    "en": "economic",
+    "ipa": "ˌiːkəˈnɑːmɪk"
+   },
+   {
+    "id": "w44-03",
+    "en": "electric",
+    "ipa": "ɪˈlɛktrɪk"
+   },
+   {
+    "id": "w44-04",
+    "en": "electricity",
+    "ipa": "ɪlɛkˈtrɪsɪti"
+   },
+   {
+    "id": "w44-05",
+    "en": "possible",
+    "ipa": "ˈpɑːsɪbəl"
+   },
+   {
+    "id": "w44-06",
+    "en": "possibility",
+    "ipa": "ˌpɑːsəˈbɪlɪti"
+   }
+  ]
+ }
+}

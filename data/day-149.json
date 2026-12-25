@@ -1,266 +1,470 @@
 {
-  "day": 149,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Phim ảnh, âm nhạc, sở thích",
-  "hero": "🎵",
-  "goal": "Cuối ngày bạn có thể: trò chuyện về phim, nhạc, sở thích.",
-  "vocab": [
-    {
-      "id": "d149-v01",
-      "en": "genre",
-      "vi": "thể loại",
-      "emoji": "🎵"
-    },
-    {
-      "id": "d149-v02",
-      "en": "favorite",
-      "vi": "yêu thích",
-      "emoji": "🎵"
-    },
-    {
-      "id": "d149-v03",
-      "en": "fan of",
-      "vi": "người hâm mộ",
-      "emoji": "🎵"
-    },
-    {
-      "id": "d149-v04",
-      "en": "comedy",
-      "vi": "phim hài",
-      "emoji": "🎵"
-    },
-    {
-      "id": "d149-v05",
-      "en": "action",
-      "vi": "phim hành động",
-      "emoji": "🎵"
-    },
-    {
-      "id": "d149-v06",
-      "en": "relaxing",
-      "vi": "thư giãn",
-      "emoji": "🎵"
-    },
-    {
-      "id": "d149-v07",
-      "en": "listen to",
-      "vi": "nghe",
-      "emoji": "🎵"
-    },
-    {
-      "id": "d149-v08",
-      "en": "in my free time",
-      "vi": "lúc rảnh",
-      "emoji": "🎵"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d149-p01",
-      "en": "What kind of music do you like?",
-      "vi": "Bạn thích loại nhạc nào?",
-      "reply_en": "I like pop and ballads."
-    },
-    {
-      "id": "d149-p02",
-      "en": "I'm a big fan of comedy movies.",
-      "vi": "Tôi rất mê phim hài.",
-      "reply_en": "Me too."
-    },
-    {
-      "id": "d149-p03",
-      "en": "I listen to music when I cook.",
-      "vi": "Tôi nghe nhạc khi nấu ăn.",
-      "reply_en": "That's relaxing."
-    },
-    {
-      "id": "d149-p04",
-      "en": "In my free time, I like to watch movies.",
-      "vi": "Lúc rảnh tôi thích xem phim.",
-      "reply_en": "What movies?"
-    }
-  ],
-  "grammar_tip": {
-    "title": "What kind of...?",
-    "explain_vi": "What kind of + danh từ? hỏi về loại, thể loại: What kind of music/movies/food do you like? Trả lời: I like..., especially...",
-    "examples": [
-      "What kind of food do you like?"
-    ]
+ "day": 149,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Chăm sóc người thân",
+ "hero": "🥣",
+ "goal": "Hỏi thăm người bệnh và nói việc chăm sóc.",
+ "vocab": [
+  {
+   "id": "e149-v01",
+   "en": "hospital room",
+   "vi": "phòng bệnh",
+   "emoji": "🏥",
+   "ipa": "ˈhɑːspɪtəl ruːm"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d149-v01",
-      "options": [
-        "genre",
-        "action",
-        "in my free time"
-      ],
-      "answer": "genre"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d149-v07",
-      "options": [
-        "listen to",
-        "in my free time",
-        "favorite"
-      ],
-      "answer": "listen to"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d149-v04",
-      "options": [
-        "relaxing",
-        "comedy",
-        "listen to"
-      ],
-      "answer": "comedy"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d149-v02",
-      "options": [
-        "in my free time",
-        "listen to",
-        "favorite"
-      ],
-      "answer": "favorite"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "comedy",
-          "phim hài"
-        ],
-        [
-          "in my free time",
-          "lúc rảnh"
-        ],
-        [
-          "favorite",
-          "yêu thích"
-        ],
-        [
-          "genre",
-          "thể loại"
-        ],
-        [
-          "action",
-          "phim hành động"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nghe",
-      "options": [
-        "listen to",
-        "genre",
-        "fan of"
-      ],
-      "answer": "listen to"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "lúc rảnh",
-      "options": [
-        "in my free time",
-        "comedy",
-        "genre"
-      ],
-      "answer": "in my free time"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn thích loại nhạc nào?",
-      "words": [
-        "of",
-        "do",
-        "kind",
-        "like?",
-        "music",
-        "What",
-        "you"
-      ],
-      "answer": "What kind of music do you like?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi rất mê phim hài.",
-      "words": [
-        "comedy",
-        "a",
-        "movies.",
-        "fan",
-        "big",
-        "of",
-        "I'm"
-      ],
-      "answer": "I'm a big fan of comedy movies."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi nghe nhạc khi nấu ăn.",
-      "words": [
-        "music",
-        "I",
-        "listen",
-        "I",
-        "when",
-        "cook.",
-        "to"
-      ],
-      "answer": "I listen to music when I cook."
-    },
-    {
-      "type": "arrange",
-      "vi": "Lúc rảnh tôi thích xem phim.",
-      "words": [
-        "my",
-        "movies.",
-        "free",
-        "like",
-        "time,",
-        "to",
-        "I",
-        "In",
-        "watch"
-      ],
-      "answer": "In my free time, I like to watch movies."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What ____ of music do you like?",
-      "options": [
-        "kind",
-        "favorite",
-        "relaxing"
-      ],
-      "answer": "kind"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'm a big fan of ____ movies.",
-      "options": [
-        "relaxing",
-        "favorite",
-        "comedy"
-      ],
-      "answer": "comedy"
-    }
-  ],
-  "review_from": [
-    147,
-    148
-  ],
-  "speaking": {
-    "scenario_vi": "Trò chuyện về phim, nhạc, sở thích",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 149/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Trò chuyện về phim, nhạc, sở thích\nTÌNH HUỐNG: Trò chuyện về phim, nhạc, sở thích. Bạn đóng vai một người bạn cùng sở thích; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What kind of music do you like?; I'm a big fan of comedy movies.; I listen to music when I cook.; In my free time, I like to watch movies.; genre; favorite; fan of; comedy\nCỤM CŨ CẦN GÀI LẠI: Tet is the most important holiday in Vietnam.; Vietnam is famous for its food.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e149-v02",
+   "en": "visiting hours",
+   "vi": "giờ thăm bệnh",
+   "emoji": "🕒",
+   "ipa": "ˈvɪzɪtɪŋ aʊərz"
+  },
+  {
+   "id": "e149-v03",
+   "en": "operation",
+   "vi": "ca phẫu thuật",
+   "emoji": "🩺",
+   "ipa": "ˌɑːpəˈreɪʃən"
+  },
+  {
+   "id": "e149-v04",
+   "en": "temperature",
+   "vi": "thân nhiệt",
+   "emoji": "🌡️",
+   "ipa": "ˈtɛmprɪtʃər"
+  },
+  {
+   "id": "e149-v05",
+   "en": "appetite",
+   "vi": "sự thèm ăn",
+   "emoji": "🍴",
+   "ipa": "ˈæpɪˌtaɪt"
+  },
+  {
+   "id": "e149-v06",
+   "en": "rice porridge",
+   "vi": "cháo",
+   "emoji": "🥣",
+   "ipa": "raɪs ˈpɔːrɪdʒ"
+  },
+  {
+   "id": "e149-v07",
+   "en": "look after",
+   "vi": "trông nom",
+   "emoji": "🤲",
+   "ipa": "lʊk ˈæftər"
+  },
+  {
+   "id": "e149-v08",
+   "en": "get better",
+   "vi": "đỡ bệnh",
+   "emoji": "📈",
+   "ipa": "ɡɛt ˈbɛtər"
+  },
+  {
+   "id": "e149-v09",
+   "en": "discharge",
+   "vi": "cho xuất viện",
+   "emoji": "🚪",
+   "ipa": "dɪsˈtʃɑːrdʒ"
+  },
+  {
+   "id": "e149-v10",
+   "en": "wheelchair",
+   "vi": "xe lăn",
+   "emoji": "🦽",
+   "ipa": "ˈwiːltʃɛr"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e149-p01",
+   "en": "How is my mother today?",
+   "vi": "Hôm nay mẹ tôi thế nào?",
+   "reply_en": "She's much better."
+  },
+  {
+   "id": "e149-p02",
+   "en": "Has she eaten anything?",
+   "vi": "Bà đã ăn gì chưa?",
+   "reply_en": "A little porridge this morning."
+  },
+  {
+   "id": "e149-p03",
+   "en": "When can he go home?",
+   "vi": "Khi nào ông ấy được về?",
+   "reply_en": "Maybe the day after tomorrow."
+  },
+  {
+   "id": "e149-p04",
+   "en": "I have to look after my father tonight.",
+   "vi": "Tối nay tôi phải chăm bố.",
+   "reply_en": "I can help if you like."
+  }
+ ],
+ "grammar_tip": {
+  "title": "myself, yourself, himself...",
+  "explain_vi": "Dùng khi người làm cũng chính là người chịu: I hurt myself. I → myself, you → yourself, he → himself, she → herself, we → ourselves, they → themselves. by myself: một mình, tự mình.",
+  "examples": [
+   "Take care of yourself.",
+   "He can eat by himself now.",
+   "She hurt herself."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e149-v10",
+   "say": "wheelchair",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "xe lăn",
+    "ca phẫu thuật",
+    "cho xuất viện"
+   ],
+   "answer": "xe lăn",
+   "show": "wheelchair: xe lăn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e149-v04",
+   "say": "temperature",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cháo",
+    "cho xuất viện",
+    "thân nhiệt"
+   ],
+   "answer": "thân nhiệt",
+   "show": "temperature: thân nhiệt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e149-v06",
+   "say": "rice porridge",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "rice porridge",
+    "discharge",
+    "operation"
+   ],
+   "answer": "rice porridge",
+   "show": "rice porridge: cháo"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e149-v03",
+   "say": "operation",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "temperature",
+    "operation",
+    "appetite"
+   ],
+   "answer": "operation",
+   "show": "operation: ca phẫu thuật"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "look after",
+     "trông nom"
+    ],
+    [
+     "hospital room",
+     "phòng bệnh"
+    ],
+    [
+     "get better",
+     "đỡ bệnh"
+    ],
+    [
+     "temperature",
+     "thân nhiệt"
+    ],
+    [
+     "rice porridge",
+     "cháo"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cho xuất viện",
+   "options": [
+    "wheelchair",
+    "discharge",
+    "appetite"
+   ],
+   "answer": "discharge"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trông nom",
+   "options": [
+    "look after",
+    "wheelchair",
+    "visiting hours"
+   ],
+   "answer": "look after"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The doctor hasn't come ___.",
+   "options": [
+    "yet",
+    "just",
+    "already"
+   ],
+   "answer": "yet",
+   "show": "The doctor hasn't come yet."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm looking ___ my grandmother this week.",
+   "options": [
+    "up",
+    "at",
+    "after"
+   ],
+   "answer": "after",
+   "show": "I'm looking after my grandmother this week."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Visiting hours are ___ two to five.",
+   "options": [
+    "from",
+    "at",
+    "since"
+   ],
+   "answer": "from",
+   "show": "Visiting hours are from two to five."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He's much stronger now. He can walk by ___.",
+   "options": [
+    "himself",
+    "his",
+    "him"
+   ],
+   "answer": "himself",
+   "show": "He's much stronger now. He can walk by himself."
+  },
+  {
+   "type": "arrange",
+   "vi": "Hôm nay mẹ tôi thế nào?",
+   "words": [
+    "is",
+    "today",
+    "how",
+    "mother",
+    "my"
+   ],
+   "answer": "how is my mother today",
+   "show": "How is my mother today?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Khi nào ông ấy được về?",
+   "words": [
+    "When",
+    "home",
+    "can",
+    "go",
+    "he"
+   ],
+   "answer": "When can he go home",
+   "show": "When can he go home?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e149-p03",
+   "say": "When can he go home?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "When can he go home?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e149-d01",
+     "who": "A",
+     "en": "Excuse me, how is Mr. Dung in room four?",
+     "vi": "Xin lỗi, ông Dũng phòng 4 thế nào ạ?"
+    },
+    {
+     "id": "e149-d02",
+     "who": "B",
+     "en": "Are you family?",
+     "vi": "Chị là người nhà ạ?"
+    },
+    {
+     "id": "e149-d03",
+     "who": "A",
+     "en": "Yes, I'm his daughter.",
+     "vi": "Vâng, tôi là con gái."
+    },
+    {
+     "id": "e149-d04",
+     "who": "B",
+     "en": "He had a good night. His temperature is normal.",
+     "vi": "Đêm qua ông ngủ tốt. Thân nhiệt bình thường."
+    },
+    {
+     "id": "e149-d05",
+     "who": "A",
+     "en": "Has he eaten?",
+     "vi": "Bố tôi ăn được chưa?"
+    },
+    {
+     "id": "e149-d06",
+     "who": "B",
+     "en": "He's had some porridge. His appetite is coming back.",
+     "vi": "Ông ăn được ít cháo. Đã muốn ăn lại rồi."
+    },
+    {
+     "id": "e149-d07",
+     "who": "A",
+     "en": "When can he go home?",
+     "vi": "Khi nào bố tôi về được ạ?"
+    },
+    {
+     "id": "e149-d08",
+     "who": "B",
+     "en": "If he stays well, on Thursday.",
+     "vi": "Nếu vẫn ổn thì thứ Năm."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Who is asking about Mr. Dung?",
+     "options": [
+      "His wife",
+      "His daughter",
+      "His doctor"
+     ],
+     "answer": "His daughter"
+    },
+    {
+     "q": "When may he go home?",
+     "options": [
+      "Today",
+      "Next month",
+      "On Thursday"
+     ],
+     "answer": "On Thursday"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r149",
+   "text": "My mother had an operation in May. My sister looked after her during the day, and I stayed at night. I brought porridge, washed her hair and read the news to her. She complained about everything, especially my porridge. That's when we knew she was getting better. The woman in the next bed had no family in the city, so we looked after her, too. She taught my mother to play cards, and they laughed so loudly that the nurses came to check. When my mother went home, her new friend cried. \"Don't worry,\" my mother said. \"I'm coming back on Sunday, and I'm going to cook the porridge myself.\" She did.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Who stayed at night?",
+     "options": [
+      "The writer",
+      "The sister",
+      "A nurse"
+     ],
+     "answer": "The writer"
+    },
+    {
+     "q": "What showed she was getting better?",
+     "options": [
+      "She went running",
+      "She cooked",
+      "She started complaining"
+     ],
+     "answer": "She started complaining"
+    },
+    {
+     "q": "Who did the family also look after?",
+     "options": [
+      "The woman in the next bed",
+      "A little boy",
+      "A nurse"
+     ],
+     "answer": "The woman in the next bed"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Hôm nay bạn thấy đỡ hơn chưa?",
+    "answers": [
+     "Do you feel better today?",
+     "Are you feeling better today?"
+    ]
+   },
+   {
+    "vi": "Tôi phải chăm sóc mẹ.",
+    "answers": [
+     "I have to look after my mother.",
+     "I have to take care of my mother."
+    ]
+   },
+   {
+    "audio_id": "e149-d01",
+    "answers": [
+     "Excuse me, how is Mr. Dung in room four?"
+    ]
+   },
+   {
+    "audio_id": "e149-d03",
+    "answers": [
+     "Yes, I'm his daughter."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một lần bạn chăm sóc người thân bị ốm.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi y tá về người thân đang nằm viện",
+  "role": "y tá trực ở bệnh viện"
+ },
+ "pron": {
+  "title": "Nhấn từ quan trọng trong câu",
+  "explain": "Danh từ, động từ, tính từ đọc to và dài hơn; a, the, to, of, and lướt nhanh và nhỏ.",
+  "words": [
+   {
+    "id": "w25-01",
+    "en": "call a doctor",
+    "ipa": "kɔːl ə ˈdɑːktər"
+   },
+   {
+    "id": "w25-02",
+    "en": "take a break",
+    "ipa": "teɪk ə breɪk"
+   },
+   {
+    "id": "w25-03",
+    "en": "a cup of tea",
+    "ipa": "ə kʌp ʌv tiː"
+   },
+   {
+    "id": "w25-04",
+    "en": "I need to rest",
+    "ipa": "aɪ niːd tuː rɛst"
+   },
+   {
+    "id": "w25-05",
+    "en": "go to the hospital",
+    "ipa": "ɡoʊ tuː ðə ˈhɑːspɪtəl"
+   }
+  ]
+ }
 }

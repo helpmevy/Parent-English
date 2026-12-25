@@ -1,263 +1,448 @@
 {
-  "day": 25,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Tiền và giá cả",
-  "hero": "💵",
-  "goal": "Cuối ngày bạn có thể: Hỏi giá, nói đắt rẻ, trả tiền.",
-  "vocab": [
-    {
-      "id": "d025-v01",
-      "en": "money",
-      "vi": "tiền",
-      "pron_vi": "măn-ni",
-      "emoji": "💰"
-    },
-    {
-      "id": "d025-v02",
-      "en": "price",
-      "vi": "giá",
-      "pron_vi": "prai-x",
-      "emoji": "🏷️"
-    },
-    {
-      "id": "d025-v03",
-      "en": "cheap",
-      "vi": "rẻ",
-      "pron_vi": "chíp",
-      "emoji": "👍"
-    },
-    {
-      "id": "d025-v04",
-      "en": "expensive",
-      "vi": "đắt",
-      "pron_vi": "ích-xpen-xív",
-      "emoji": "💸"
-    },
-    {
-      "id": "d025-v05",
-      "en": "cash",
-      "vi": "tiền mặt",
-      "pron_vi": "cát",
-      "emoji": "💵"
-    },
-    {
-      "id": "d025-v06",
-      "en": "credit card",
-      "vi": "thẻ tín dụng",
-      "pron_vi": "cre-địt cát",
-      "emoji": "💳"
-    },
-    {
-      "id": "d025-v07",
-      "en": "change",
-      "vi": "tiền thối",
-      "pron_vi": "chêinj",
-      "emoji": "🪙"
-    },
-    {
-      "id": "d025-v08",
-      "en": "receipt",
-      "vi": "hóa đơn",
-      "pron_vi": "ri-xít",
-      "emoji": "🧾"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d025-p01",
-      "en": "How much is this?",
-      "vi": "Cái này bao nhiêu tiền?",
-      "reply_en": "It's fifty thousand dong."
-    },
-    {
-      "id": "d025-p02",
-      "en": "That's too expensive.",
-      "vi": "Cái đó đắt quá.",
-      "reply_en": "How about forty?"
-    },
-    {
-      "id": "d025-p03",
-      "en": "Can I pay by card?",
-      "vi": "Tôi trả bằng thẻ được không?",
-      "reply_en": "Yes, you can."
-    },
-    {
-      "id": "d025-p04",
-      "en": "Can I have a receipt, please?",
-      "vi": "Cho tôi xin hóa đơn.",
-      "reply_en": "Of course."
-    }
-  ],
-  "grammar_tip": {
-    "title": "How much và How many",
-    "explain_vi": "How much hỏi giá tiền hoặc lượng không đếm được. How many hỏi số lượng đếm được: How many eggs?",
-    "examples": [
-      "How much is this?",
-      "How many chairs?"
-    ]
+ "day": 25,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Thích và không thích",
+ "hero": "👍",
+ "goal": "Hỏi và nói sở thích với do và don't.",
+ "vocab": [
+  {
+   "id": "e025-v01",
+   "en": "like",
+   "vi": "thích",
+   "emoji": "👍",
+   "ipa": "laɪk"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d025-v04",
-      "options": [
-        "receipt",
-        "expensive",
-        "money"
-      ],
-      "answer": "expensive"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d025-v05",
-      "options": [
-        "credit card",
-        "cash",
-        "cheap"
-      ],
-      "answer": "cash"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d025-v03",
-      "options": [
-        "expensive",
-        "cheap",
-        "credit card"
-      ],
-      "answer": "cheap"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d025-v06",
-      "options": [
-        "cash",
-        "change",
-        "credit card"
-      ],
-      "answer": "credit card"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "money",
-          "tiền"
-        ],
-        [
-          "credit card",
-          "thẻ tín dụng"
-        ],
-        [
-          "change",
-          "tiền thối"
-        ],
-        [
-          "price",
-          "giá"
-        ],
-        [
-          "receipt",
-          "hóa đơn"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "rẻ",
-      "options": [
-        "cheap",
-        "credit card",
-        "cash"
-      ],
-      "answer": "cheap"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "giá",
-      "options": [
-        "price",
-        "money",
-        "expensive"
-      ],
-      "answer": "price"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cái này bao nhiêu tiền?",
-      "words": [
-        "is",
-        "much",
-        "How",
-        "this?"
-      ],
-      "answer": "How much is this?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cái đó đắt quá.",
-      "words": [
-        "too",
-        "That's",
-        "expensive."
-      ],
-      "answer": "That's too expensive."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi trả bằng thẻ được không?",
-      "words": [
-        "by",
-        "card?",
-        "pay",
-        "Can",
-        "I"
-      ],
-      "answer": "Can I pay by card?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cho tôi xin hóa đơn.",
-      "words": [
-        "a",
-        "receipt,",
-        "Can",
-        "please?",
-        "have",
-        "I"
-      ],
-      "answer": "Can I have a receipt, please?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How much is ____?",
-      "options": [
-        "cheap",
-        "change",
-        "this"
-      ],
-      "answer": "this"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "That's ____ expensive.",
-      "options": [
-        "price",
-        "too",
-        "cash"
-      ],
-      "answer": "too"
-    }
-  ],
-  "review_from": [
-    22,
-    23
-  ],
-  "speaking": {
-    "scenario_vi": "Mua đồ: hỏi giá, nói đắt hay rẻ, trả tiền",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 25/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Hỏi giá, nói đắt rẻ, trả tiền.\nTÌNH HUỐNG: Mua đồ: hỏi giá, nói đắt hay rẻ, trả tiền. Bạn đóng vai người bán hàng ở chợ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How much is this?; That's too expensive.; Can I pay by card?; Can I have a receipt, please?; money; price; cheap; expensive\nCỤM CŨ CẦN GÀI LẠI: When do you start work?; What time do you finish?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e025-v02",
+   "en": "love",
+   "vi": "rất thích, yêu",
+   "emoji": "❤️",
+   "ipa": "lʌv"
+  },
+  {
+   "id": "e025-v03",
+   "en": "noisy",
+   "vi": "ồn ào",
+   "emoji": "📢",
+   "ipa": "ˈnɔɪzi"
+  },
+  {
+   "id": "e025-v04",
+   "en": "coffee",
+   "vi": "cà phê",
+   "emoji": "☕",
+   "ipa": "ˈkɔːfi"
+  },
+  {
+   "id": "e025-v05",
+   "en": "tea",
+   "vi": "trà",
+   "emoji": "🍵",
+   "ipa": "tiː"
+  },
+  {
+   "id": "e025-v06",
+   "en": "music",
+   "vi": "âm nhạc",
+   "emoji": "🎵",
+   "ipa": "ˈmjuːzɪk"
+  },
+  {
+   "id": "e025-v07",
+   "en": "movie",
+   "vi": "bộ phim",
+   "emoji": "🎬",
+   "ipa": "ˈmuːvi"
+  },
+  {
+   "id": "e025-v08",
+   "en": "sport",
+   "vi": "thể thao",
+   "emoji": "⚽",
+   "ipa": "spɔːrt"
+  },
+  {
+   "id": "e025-v09",
+   "en": "reading",
+   "vi": "đọc sách",
+   "emoji": "📚",
+   "ipa": "ˈriːdɪŋ"
+  },
+  {
+   "id": "e025-v10",
+   "en": "cooking",
+   "vi": "nấu ăn",
+   "emoji": "🍳",
+   "ipa": "ˈkʊkɪŋ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e025-p01",
+   "en": "Do you like coffee?",
+   "vi": "Bạn có thích cà phê không?",
+   "reply_en": "Yes, I do. I love it."
+  },
+  {
+   "id": "e025-p02",
+   "en": "I don't like noisy places.",
+   "vi": "Tôi không thích chỗ ồn.",
+   "reply_en": "Me neither."
+  },
+  {
+   "id": "e025-p03",
+   "en": "What do you like?",
+   "vi": "Bạn thích gì?",
+   "reply_en": "I like music and cooking."
+  },
+  {
+   "id": "e025-p04",
+   "en": "Do you like sports?",
+   "vi": "Bạn có thích thể thao không?",
+   "reply_en": "No, I don't."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Do you, I don't",
+  "explain_vi": "Với động từ thường, hỏi bằng Do, phủ định bằng don't: nói I don't like, không nói I am not like. Rất thích là I like it very much hoặc I love it, không nói I very like.",
+  "examples": [
+   "Do you like tea? Yes, I do.",
+   "I don't drink coffee.",
+   "I like music very much."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e025-v04",
+   "say": "coffee",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cà phê",
+    "bộ phim",
+    "ồn ào"
+   ],
+   "answer": "cà phê",
+   "show": "coffee: cà phê"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e025-v01",
+   "say": "like",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thể thao",
+    "cà phê",
+    "thích"
+   ],
+   "answer": "thích",
+   "show": "like: thích"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e025-v09",
+   "say": "reading",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "reading",
+    "tea",
+    "like"
+   ],
+   "answer": "reading",
+   "show": "reading: đọc sách"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e025-v02",
+   "say": "love",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "movie",
+    "love",
+    "noisy"
+   ],
+   "answer": "love",
+   "show": "love: rất thích, yêu"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "cooking",
+     "nấu ăn"
+    ],
+    [
+     "tea",
+     "trà"
+    ],
+    [
+     "like",
+     "thích"
+    ],
+    [
+     "sport",
+     "thể thao"
+    ],
+    [
+     "noisy",
+     "ồn ào"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ồn ào",
+   "options": [
+    "tea",
+    "noisy",
+    "movie"
+   ],
+   "answer": "noisy"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bộ phim",
+   "options": [
+    "noisy",
+    "movie",
+    "sport"
+   ],
+   "answer": "movie"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We love ___.",
+   "options": [
+    "cook",
+    "cooking",
+    "cooks"
+   ],
+   "answer": "cooking",
+   "show": "We love cooking."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ like noisy places.",
+   "options": [
+    "don't",
+    "am not",
+    "not"
+   ],
+   "answer": "don't",
+   "show": "I don't like noisy places."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ you like tea?",
+   "options": [
+    "Do",
+    "Is",
+    "Are"
+   ],
+   "answer": "Do",
+   "show": "Do you like tea?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Do you like music? Yes, I ___.",
+   "options": [
+    "do",
+    "am",
+    "like"
+   ],
+   "answer": "do",
+   "show": "Do you like music? Yes, I do."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi không thích chỗ ồn.",
+   "words": [
+    "places",
+    "don't",
+    "noisy",
+    "I",
+    "like"
+   ],
+   "answer": "I don't like noisy places",
+   "show": "I don't like noisy places."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn có thích cà phê không?",
+   "words": [
+    "coffee",
+    "like",
+    "do",
+    "you"
+   ],
+   "answer": "do you like coffee",
+   "show": "Do you like coffee?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e025-p03",
+   "say": "What do you like?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "What do you like?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e025-d01",
+     "who": "A",
+     "en": "Do you like coffee?",
+     "vi": "Anh thích cà phê không?"
+    },
+    {
+     "id": "e025-d02",
+     "who": "B",
+     "en": "No, I don't. I like tea.",
+     "vi": "Không. Tôi thích trà."
+    },
+    {
+     "id": "e025-d03",
+     "who": "A",
+     "en": "What do you like on weekends?",
+     "vi": "Cuối tuần anh thích làm gì?"
+    },
+    {
+     "id": "e025-d04",
+     "who": "B",
+     "en": "I like cooking and movies. And you?",
+     "vi": "Tôi thích nấu ăn và xem phim. Còn chị?"
+    },
+    {
+     "id": "e025-d05",
+     "who": "A",
+     "en": "I love music, but I don't like sports.",
+     "vi": "Tôi mê nhạc, nhưng không thích thể thao."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người thứ hai thích uống gì?",
+     "options": [
+      "nước cam",
+      "trà",
+      "cà phê"
+     ],
+     "answer": "trà"
+    },
+    {
+     "q": "Người hỏi không thích gì?",
+     "options": [
+      "thể thao",
+      "phim",
+      "âm nhạc"
+     ],
+     "answer": "thể thao"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r025",
+   "text": "My husband and I are very different. He loves sports, but I don't like them. I love reading and music. On Sunday we both like one thing: a good cup of coffee in the garden.",
+   "vi": "Chồng tôi và tôi rất khác nhau. Anh ấy mê thể thao còn tôi thì không. Tôi thích đọc sách và nghe nhạc. Chủ nhật cả hai cùng thích một thứ: tách cà phê ngon ngoài vườn.",
+   "questions": [
+    {
+     "q": "Người chồng thích gì?",
+     "options": [
+      "âm nhạc",
+      "thể thao",
+      "đọc sách"
+     ],
+     "answer": "thể thao"
+    },
+    {
+     "q": "Cả hai cùng thích gì?",
+     "options": [
+      "nấu ăn",
+      "uống cà phê",
+      "xem phim"
+     ],
+     "answer": "uống cà phê"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn có thích âm nhạc không?",
+    "answers": [
+     "Do you like music?"
+    ]
+   },
+   {
+    "vi": "Tôi không thích cà phê.",
+    "answers": [
+     "I do not like coffee."
+    ]
+   },
+   {
+    "audio_id": "e025-d04",
+    "answers": [
+     "I like cooking and movies. And you?"
+    ]
+   },
+   {
+    "audio_id": "e025-d05",
+    "answers": [
+     "I love music, but I don't like sports."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I don't like noisy places."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nói chuyện về đồ ăn và việc mình thích làm",
+  "role": "một người bạn mới đang tìm hiểu sở thích của tôi"
+ },
+ "pron": {
+  "title": "Trọng âm của từ",
+  "explain": "Mỗi từ dài có một âm tiết đọc to, rõ và dài hơn. Đọc sai trọng âm thì người nghe khó hiểu.",
+  "words": [
+   {
+    "id": "w05-01",
+    "en": "today",
+    "ipa": "təˈdeɪ"
+   },
+   {
+    "id": "w05-02",
+    "en": "teacher",
+    "ipa": "ˈtiːtʃər"
+   },
+   {
+    "id": "w05-03",
+    "en": "hotel",
+    "ipa": "hoʊˈtɛl"
+   },
+   {
+    "id": "w05-04",
+    "en": "banana",
+    "ipa": "bəˈnænə"
+   },
+   {
+    "id": "w05-05",
+    "en": "thirteen",
+    "ipa": "θɜːrˈtiːn"
+   },
+   {
+    "id": "w05-06",
+    "en": "thirty",
+    "ipa": "ˈθɜːrti"
+   }
+  ]
+ }
 }

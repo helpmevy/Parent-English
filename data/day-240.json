@@ -1,0 +1,827 @@
+{
+ "day": 240,
+ "month": 8,
+ "type": "test",
+ "level": "B1",
+ "title": "Kiểm tra tháng 8",
+ "hero": "🎯",
+ "goal": "Kiểm tra từ, ngữ pháp, nghe, đọc, viết và nói của cả tháng.",
+ "vocab": [
+  {
+   "id": "e234-v04",
+   "en": "mailbox",
+   "vi": "hòm thư",
+   "emoji": "📬",
+   "ipa": "ˈmeɪlbɑːks"
+  },
+  {
+   "id": "e225-v01",
+   "en": "foreground",
+   "vi": "tiền cảnh",
+   "emoji": "⬇️",
+   "ipa": "ˈfɔːrɡraʊnd"
+  },
+  {
+   "id": "e230-v02",
+   "en": "public transport",
+   "vi": "giao thông công cộng",
+   "emoji": "🚌",
+   "ipa": "ˈpʌblɪk ˈtrænspɔːrt"
+  },
+  {
+   "id": "e234-v08",
+   "en": "outlet",
+   "vi": "ổ cắm điện",
+   "emoji": "🔌",
+   "ipa": "ˈaʊtlɛt"
+  },
+  {
+   "id": "e233-v01",
+   "en": "solution",
+   "vi": "giải pháp",
+   "emoji": "💡",
+   "ipa": "səˈluːʃən"
+  },
+  {
+   "id": "e236-v07",
+   "en": "spoil",
+   "vi": "nuông chiều",
+   "emoji": "🍭",
+   "ipa": "spɔɪl"
+  },
+  {
+   "id": "e239-v06",
+   "en": "curiosity",
+   "vi": "tính tò mò",
+   "emoji": "🔍",
+   "ipa": "ˌkjʊriˈɑːsəti"
+  },
+  {
+   "id": "e234-v07",
+   "en": "light bulb",
+   "vi": "bóng đèn",
+   "emoji": "💡",
+   "ipa": "laɪt bʌlb"
+  },
+  {
+   "id": "e218-v10",
+   "en": "rumor has it",
+   "vi": "có tin đồn là",
+   "emoji": "👂",
+   "ipa": "ˈruːmər hæz ɪt"
+  },
+  {
+   "id": "e224-v04",
+   "en": "on silent",
+   "vi": "đang để im lặng",
+   "emoji": "🔕",
+   "ipa": "ɔːn ˈsaɪlənt"
+  },
+  {
+   "id": "e216-v03",
+   "en": "gift",
+   "vi": "món quà",
+   "emoji": "🎁",
+   "ipa": "ɡɪft"
+  },
+  {
+   "id": "e237-v08",
+   "en": "homeroom teacher",
+   "vi": "giáo viên chủ nhiệm",
+   "emoji": "👩‍🏫",
+   "ipa": "ˈhoʊmruːm ˈtiːtʃər"
+  },
+  {
+   "id": "e233-v09",
+   "en": "trial period",
+   "vi": "giai đoạn làm thử",
+   "emoji": "🧪",
+   "ipa": "traɪəl ˈpɪriəd"
+  },
+  {
+   "id": "e223-v06",
+   "en": "delighted",
+   "vi": "mừng rơn",
+   "emoji": "🤩",
+   "ipa": "dɪˈlaɪtɪd"
+  },
+  {
+   "id": "e223-v03",
+   "en": "impossible",
+   "vi": "không tài nào",
+   "emoji": "🚫",
+   "ipa": "ɪmˈpɑːsɪbəl"
+  },
+  {
+   "id": "e228-v03",
+   "en": "statue",
+   "vi": "bức tượng",
+   "emoji": "🗿",
+   "ipa": "ˈstætʃuː"
+  },
+  {
+   "id": "e228-v10",
+   "en": "puzzle",
+   "vi": "trò ghép hình",
+   "emoji": "🧩",
+   "ipa": "ˈpʌzəl"
+  },
+  {
+   "id": "e227-v10",
+   "en": "percent",
+   "vi": "phần trăm",
+   "emoji": "🔢",
+   "ipa": "pərˈsɛnt"
+  },
+  {
+   "id": "e213-v10",
+   "en": "rent nearby",
+   "vi": "thuê nhà gần đó",
+   "emoji": "🔑",
+   "ipa": "rɛnt nɪrˈbaɪ"
+  },
+  {
+   "id": "e230-v03",
+   "en": "sidewalk",
+   "vi": "vỉa hè",
+   "emoji": "🚶",
+   "ipa": "ˈsaɪdwɔːk"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e220-p04",
+   "en": "Mom reminded me to call you.",
+   "vi": "Mẹ nhắc tôi gọi cho bạn.",
+   "reply_en": "How thoughtful."
+  },
+  {
+   "id": "e237-p01",
+   "en": "I'm a bit concerned about Khoa.",
+   "vi": "Tôi hơi băn khoăn về cháu Khoa.",
+   "reply_en": "What have you noticed?"
+  },
+  {
+   "id": "e229-p04",
+   "en": "If everyone sorted their trash, it would help.",
+   "vi": "Nếu ai cũng phân loại rác thì đỡ hẳn.",
+   "reply_en": "True."
+  },
+  {
+   "id": "e231-p02",
+   "en": "There's little water left in the tank.",
+   "vi": "Trong bể còn rất ít nước.",
+   "reply_en": "We'd better save it."
+  },
+  {
+   "id": "e232-p01",
+   "en": "We ought to clear the drains.",
+   "vi": "Ta nên khơi cống.",
+   "reply_en": "Before the rain starts."
+  },
+  {
+   "id": "e239-p01",
+   "en": "Children should learn how to think.",
+   "vi": "Trẻ nên học cách suy nghĩ.",
+   "reply_en": "But they need facts too."
+  },
+  {
+   "id": "e211-p03",
+   "en": "I wouldn't quit my job, even if I were rich.",
+   "vi": "Dù giàu tôi cũng không bỏ việc.",
+   "reply_en": "Really? Why not?"
+  },
+  {
+   "id": "e229-p01",
+   "en": "There's too much plastic in the river.",
+   "vi": "Dưới sông nhiều nhựa quá.",
+   "reply_en": "Where does it come from?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Những điểm đã học tháng này",
+  "explain_vi": "get, become + so sánh hơn • Nguyên nhân và kết quả • a few, few, a little, little • should, ought to, had better • Khung trình bày giải pháp • do well, be good at • let, make, be allowed to • Nêu lo ngại cho khéo • both, either, neither • Lập luận hai mặt",
+  "examples": [
+   "She's doing well.",
+   "Let him try.",
+   "I've noticed he's very quiet.",
+   "Both trips are nice.",
+   "While exams are useful, they aren't everything."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e228-v10",
+   "say": "puzzle",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🎁",
+    "💡",
+    "📬",
+    "🧩"
+   ],
+   "answer": "🧩",
+   "show": "puzzle: trò ghép hình"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e228-v03",
+   "say": "statue",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "💡",
+    "🧩",
+    "🗿",
+    "📬"
+   ],
+   "answer": "🗿",
+   "show": "statue: bức tượng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e216-v03",
+   "say": "gift",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thuê nhà gần đó",
+    "trò ghép hình",
+    "món quà"
+   ],
+   "answer": "món quà",
+   "show": "gift: món quà"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e233-v09",
+   "say": "trial period",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giai đoạn làm thử",
+    "mừng rơn",
+    "nuông chiều"
+   ],
+   "answer": "giai đoạn làm thử",
+   "show": "trial period: giai đoạn làm thử"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e233-v01",
+   "say": "solution",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giải pháp",
+    "đang để im lặng",
+    "vỉa hè"
+   ],
+   "answer": "giải pháp",
+   "show": "solution: giải pháp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e234-v04",
+   "say": "mailbox",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "light bulb",
+    "rumor has it",
+    "mailbox"
+   ],
+   "answer": "mailbox",
+   "show": "mailbox: hòm thư"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e234-v07",
+   "say": "light bulb",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "light bulb",
+    "delighted",
+    "mailbox"
+   ],
+   "answer": "light bulb",
+   "show": "light bulb: bóng đèn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "rumor has it",
+     "có tin đồn là"
+    ],
+    [
+     "homeroom teacher",
+     "giáo viên chủ nhiệm"
+    ],
+    [
+     "curiosity",
+     "tính tò mò"
+    ],
+    [
+     "delighted",
+     "mừng rơn"
+    ],
+    [
+     "percent",
+     "phần trăm"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "delighted",
+     "mừng rơn"
+    ],
+    [
+     "outlet",
+     "ổ cắm điện"
+    ],
+    [
+     "curiosity",
+     "tính tò mò"
+    ],
+    [
+     "statue",
+     "bức tượng"
+    ],
+    [
+     "trial period",
+     "giai đoạn làm thử"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trò ghép hình",
+   "options": [
+    "impossible",
+    "puzzle",
+    "solution"
+   ],
+   "answer": "puzzle"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mừng rơn",
+   "options": [
+    "delighted",
+    "homeroom teacher",
+    "spoil"
+   ],
+   "answer": "delighted"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nuông chiều",
+   "options": [
+    "spoil",
+    "homeroom teacher",
+    "sidewalk"
+   ],
+   "answer": "spoil"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The road is narrow. As a ___, buses can't pass.",
+   "options": [
+    "resulting",
+    "reason",
+    "result"
+   ],
+   "answer": "result",
+   "show": "The road is narrow. As a result, buses can't pass."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "That ___ be Nam. He's in Japan this week.",
+   "options": [
+    "must",
+    "can't",
+    "should"
+   ],
+   "answer": "can't",
+   "show": "That can't be Nam. He's in Japan this week."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Most parents are ___ favor of the change.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "in",
+   "show": "Most parents are in favor of the change."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "They wanted to know when ___.",
+   "options": [
+    "could I start",
+    "can I to start",
+    "I could start"
+   ],
+   "answer": "I could start",
+   "show": "They wanted to know when I could start."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We ought ___ prepare for the storm.",
+   "options": [
+    "of",
+    "for",
+    "to"
+   ],
+   "answer": "to",
+   "show": "We ought to prepare for the storm."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "On the one ___, children need rest.",
+   "options": [
+    "side",
+    "hand",
+    "point"
+   ],
+   "answer": "hand",
+   "show": "On the one hand, children need rest."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If she ___ here, she'd know what to do.",
+   "options": [
+    "will be",
+    "were",
+    "is"
+   ],
+   "answer": "were",
+   "show": "If she were here, she'd know what to do."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "In your ___, I'd wait a week.",
+   "options": [
+    "socks",
+    "feet",
+    "shoes"
+   ],
+   "answer": "shoes",
+   "show": "In your shoes, I'd wait a week."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ definitely be there.",
+   "options": [
+    "am",
+    "do",
+    "will"
+   ],
+   "answer": "will",
+   "show": "I will definitely be there."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We could charge people ___ plastic bags.",
+   "options": [
+    "for",
+    "at",
+    "to"
+   ],
+   "answer": "for",
+   "show": "We could charge people for plastic bags."
+  },
+  {
+   "type": "arrange",
+   "vi": "Dưới sông nhiều nhựa quá.",
+   "words": [
+    "the",
+    "much",
+    "river",
+    "There's",
+    "too",
+    "plastic",
+    "in"
+   ],
+   "answer": "There's too much plastic in the river",
+   "show": "There's too much plastic in the river."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nếu ai cũng phân loại rác thì đỡ hẳn.",
+   "words": [
+    "help",
+    "their",
+    "sorted",
+    "If",
+    "it",
+    "everyone",
+    "would",
+    "trash"
+   ],
+   "answer": "If everyone sorted their trash it would help",
+   "show": "If everyone sorted their trash, it would help."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mẹ nhắc tôi gọi cho bạn.",
+   "words": [
+    "reminded",
+    "call",
+    "you",
+    "Mom",
+    "to",
+    "me"
+   ],
+   "answer": "Mom reminded me to call you",
+   "show": "Mom reminded me to call you."
+  },
+  {
+   "type": "type",
+   "audio_id": "e229-p01",
+   "say": "There's too much plastic in the river.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "There's too much plastic in the river."
+  }
+ ],
+ "review_from": [
+  235,
+  236,
+  237,
+  238,
+  239
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e214-d01",
+     "who": "A",
+     "en": "The festival is in two weeks. Let's think about problems.",
+     "vi": ""
+    },
+    {
+     "id": "e214-d02",
+     "who": "B",
+     "en": "What would we do if it rained all day?",
+     "vi": ""
+    },
+    {
+     "id": "e214-d03",
+     "who": "A",
+     "en": "We could move the food stalls under the market roof.",
+     "vi": ""
+    },
+    {
+     "id": "e214-d04",
+     "who": "B",
+     "en": "And if the power failed?",
+     "vi": ""
+    },
+    {
+     "id": "e214-d05",
+     "who": "A",
+     "en": "My cousin has a generator that we could borrow.",
+     "vi": ""
+    },
+    {
+     "id": "e214-d06",
+     "who": "B",
+     "en": "Suppose the drummers didn't turn up?",
+     "vi": ""
+    },
+    {
+     "id": "e214-d07",
+     "who": "A",
+     "en": "Then you'd have to drum.",
+     "vi": ""
+    },
+    {
+     "id": "e214-d08",
+     "who": "B",
+     "en": "If I drummed, everyone would go home. Let's call the drummers today.",
+     "vi": ""
+    },
+    {
+     "id": "e237-d01",
+     "who": "A",
+     "en": "Thank you for coming in. How can I help?",
+     "vi": ""
+    },
+    {
+     "id": "e237-d02",
+     "who": "B",
+     "en": "I'm a bit concerned. Mai says she hates school now.",
+     "vi": ""
+    },
+    {
+     "id": "e237-d03",
+     "who": "A",
+     "en": "I've noticed she's been quieter. When did it start?",
+     "vi": ""
+    },
+    {
+     "id": "e237-d04",
+     "who": "B",
+     "en": "About a month ago. Has anything happened?",
+     "vi": ""
+    },
+    {
+     "id": "e237-d05",
+     "who": "A",
+     "en": "Her best friend moved to another class.",
+     "vi": ""
+    },
+    {
+     "id": "e237-d06",
+     "who": "B",
+     "en": "I didn't know that. Does she play with anyone?",
+     "vi": ""
+    },
+    {
+     "id": "e237-d07",
+     "who": "A",
+     "en": "She usually reads by herself. I could put her in a group project.",
+     "vi": ""
+    },
+    {
+     "id": "e237-d08",
+     "who": "B",
+     "en": "That would help. And I'll invite a classmate over on Sunday.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "Where could the food stalls go in the rain?",
+     "options": [
+      "Into the school",
+      "Behind the temple",
+      "Under the market roof"
+     ],
+     "answer": "Under the market roof"
+    },
+    {
+     "q": "Why shouldn't the second speaker drum?",
+     "options": [
+      "There is no drum",
+      "Everyone would leave",
+      "The speaker is too busy"
+     ],
+     "answer": "Everyone would leave"
+    },
+    {
+     "q": "Why is Mai probably unhappy?",
+     "options": [
+      "The teacher is strict",
+      "She has too much homework",
+      "Her best friend changed class"
+     ],
+     "answer": "Her best friend changed class"
+    },
+    {
+     "q": "What will the teacher do?",
+     "options": [
+      "Give her extra homework",
+      "Put her in a group project",
+      "Move her to another class"
+     ],
+     "answer": "Put her in a group project"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r240",
+   "text": "Mrs. Lien had never spoken at a parents' meeting. She sold vegetables, and she felt that meetings belonged to people who wore office shirts. This semester the committee proposed extra classes on Saturdays, with an extra fee. Everyone seemed to agree. Her own son helped her at the market on Saturdays, and she could not pay. Her hand went up before she had decided. \"I'm sorry,\" she said. \"If the classes are on Saturday, some of our children cannot come. Will they fall behind?\" The room was silent. Then a man in an office shirt admitted that he had been wondering the same thing. A woman said that she had too. The committee promised to think again. Walking home, Mrs. Lien noticed that her legs were shaking. Her son asked what she had done. \"I asked one question,\" she said.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the committee propose?",
+     "options": [
+      "Longer vacations",
+      "Paid extra classes on Saturdays",
+      "A field trip"
+     ],
+     "answer": "Paid extra classes on Saturdays"
+    },
+    {
+     "q": "Why couldn't her son attend?",
+     "options": [
+      "He dislikes school",
+      "He is sick",
+      "He helps at the market and she can't pay"
+     ],
+     "answer": "He helps at the market and she can't pay"
+    },
+    {
+     "q": "What happened after she spoke?",
+     "options": [
+      "She was asked to leave",
+      "Others admitted they felt the same",
+      "Nobody said anything"
+     ],
+     "answer": "Others admitted they felt the same"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cô có nhận thấy điều gì không ạ?",
+    "answers": [
+     "Have you noticed anything?"
+    ]
+   },
+   {
+    "vi": "Chúng ta nên chuẩn bị trước.",
+    "answers": [
+     "We ought to prepare in advance.",
+     "We should prepare in advance.",
+     "We had better prepare in advance."
+    ]
+   },
+   {
+    "vi": "Ước gì tôi nói được tiếng Anh lưu loát.",
+    "answers": [
+     "I wish I could speak English fluently.",
+     "I wish I spoke English fluently."
+    ]
+   },
+   {
+    "vi": "Tôi có vài người bạn tốt.",
+    "answers": [
+     "I have a few good friends."
+    ]
+   },
+   {
+    "vi": "Phần đông phụ huynh tán thành.",
+    "answers": [
+     "Most parents agree.",
+     "The majority of parents agree.",
+     "Most parents are in favor."
+    ]
+   },
+   {
+    "vi": "Chắc bạn đói lắm.",
+    "answers": [
+     "You must be very hungry.",
+     "You must be starving.",
+     "You must be really hungry."
+    ]
+   },
+   {
+    "audio_id": "e237-d04",
+    "answers": [
+     "About a month ago. Has anything happened?"
+    ]
+   },
+   {
+    "audio_id": "e214-d02",
+    "answers": [
+     "What would we do if it rained all day?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Chọn một vấn đề ở khu bạn. Viết nguyên nhân, hậu quả và điều bạn đề nghị.",
+   "size": "7–8 câu",
+   "words": 60
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phỏng vấn kiểm tra tháng 8: Ít và gần như không: few, little, Nên làm: ought to, had better, Đề xuất giải pháp, Trường học của con, Cho phép và bắt buộc: let, make, Trao đổi với giáo viên, Họp phụ huynh, Quan điểm về giáo dục",
+  "role": "giám khảo thân thiện"
+ },
+ "pron": {
+  "title": "Nhịp điệu câu tiếng Anh",
+  "explain": "Âm nhấn cách nhau khá đều, âm không nhấn bị dồn nhanh vào giữa. Đừng đọc mọi âm tiết dài bằng nhau.",
+  "words": [
+   {
+    "id": "w40-01",
+    "en": "cats chase mice",
+    "ipa": "kæts tʃeɪs maɪs"
+   },
+   {
+    "id": "w40-02",
+    "en": "the cats are chasing the mice",
+    "ipa": "ðə kæts ɑːr ˈtʃeɪsɪŋ ðə maɪs"
+   },
+   {
+    "id": "w40-03",
+    "en": "I want to go",
+    "ipa": "aɪ wɑːnt tuː ɡoʊ"
+   },
+   {
+    "id": "w40-04",
+    "en": "tell me what you think",
+    "ipa": "tɛl miː wʌt juː θɪŋk"
+   },
+   {
+    "id": "w40-05",
+    "en": "what do you do",
+    "ipa": "wʌt duː juː duː"
+   }
+  ]
+ }
+}

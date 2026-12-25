@@ -1,0 +1,478 @@
+{
+ "day": 337,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Tuổi già và nghỉ hưu",
+ "hero": "🧓",
+ "goal": "Nói dự tính tuổi già và chuyện chăm người lớn tuổi.",
+ "vocab": [
+  {
+   "id": "e337-v01",
+   "en": "golden years",
+   "vi": "tuổi xế chiều",
+   "emoji": "🌅",
+   "ipa": "ˈɡoʊldən jɪrz"
+  },
+  {
+   "id": "e337-v02",
+   "en": "pension",
+   "vi": "lương hưu",
+   "emoji": "💶",
+   "ipa": "ˈpɛnʃən"
+  },
+  {
+   "id": "e337-v03",
+   "en": "grandchildren",
+   "vi": "các cháu nội ngoại",
+   "emoji": "👶",
+   "ipa": "ˈɡrændtʃɪldrən"
+  },
+  {
+   "id": "e337-v04",
+   "en": "mobility",
+   "vi": "khả năng đi lại",
+   "emoji": "🦯",
+   "ipa": "moʊˈbɪlɪti"
+  },
+  {
+   "id": "e337-v05",
+   "en": "frail",
+   "vi": "già yếu",
+   "emoji": "🍂",
+   "ipa": "freɪl"
+  },
+  {
+   "id": "e337-v06",
+   "en": "wrinkle",
+   "vi": "nếp nhăn",
+   "emoji": "〰️",
+   "ipa": "ˈrɪŋkəl"
+  },
+  {
+   "id": "e337-v07",
+   "en": "keep active",
+   "vi": "chịu khó vận động",
+   "emoji": "🤸",
+   "ipa": "kiːp ˈæktɪv"
+  },
+  {
+   "id": "e337-v08",
+   "en": "age gracefully",
+   "vi": "già đi thanh thản",
+   "emoji": "🌷",
+   "ipa": "eɪdʒ ˈɡreɪsfəli"
+  },
+  {
+   "id": "e337-v09",
+   "en": "companionship",
+   "vi": "sự bầu bạn",
+   "emoji": "🫂",
+   "ipa": "kəmˈpæniənˌʃɪp"
+  },
+  {
+   "id": "e337-v10",
+   "en": "old age",
+   "vi": "lúc về già",
+   "emoji": "🕰️",
+   "ipa": "oʊld eɪdʒ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e337-p01",
+   "en": "What will you do when you retire?",
+   "vi": "Về hưu rồi bạn sẽ làm gì?",
+   "reply_en": "Grow orchids."
+  },
+  {
+   "id": "e337-p02",
+   "en": "My father refuses to slow down.",
+   "vi": "Bố tôi nhất định không chịu chậm lại.",
+   "reply_en": "Good for him."
+  },
+  {
+   "id": "e337-p03",
+   "en": "I don't mind getting older.",
+   "vi": "Tôi không ngại chuyện già đi.",
+   "reply_en": "Really?"
+  },
+  {
+   "id": "e337-p04",
+   "en": "The main thing is to keep active.",
+   "vi": "Cốt nhất là chịu khó vận động.",
+   "reply_en": "I couldn't agree more."
+  }
+ ],
+ "grammar_tip": {
+  "title": "will be doing, will have done",
+  "explain_vi": "will be doing: đang làm dở vào một lúc trong tương lai. will have done: đã xong trước lúc đó.",
+  "examples": [
+   "This time next year I'll be resting.",
+   "By sixty I'll have paid for the house."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e337-v10",
+   "say": "old age",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lúc về già",
+    "chịu khó vận động",
+    "khả năng đi lại"
+   ],
+   "answer": "lúc về già",
+   "show": "old age: lúc về già"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e337-v09",
+   "say": "companionship",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sự bầu bạn",
+    "lương hưu",
+    "chịu khó vận động"
+   ],
+   "answer": "sự bầu bạn",
+   "show": "companionship: sự bầu bạn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e337-v06",
+   "say": "wrinkle",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "wrinkle",
+    "frail",
+    "pension"
+   ],
+   "answer": "wrinkle",
+   "show": "wrinkle: nếp nhăn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e337-v05",
+   "say": "frail",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "frail",
+    "mobility",
+    "grandchildren"
+   ],
+   "answer": "frail",
+   "show": "frail: già yếu"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "golden years",
+     "tuổi xế chiều"
+    ],
+    [
+     "wrinkle",
+     "nếp nhăn"
+    ],
+    [
+     "pension",
+     "lương hưu"
+    ],
+    [
+     "mobility",
+     "khả năng đi lại"
+    ],
+    [
+     "age gracefully",
+     "già đi thanh thản"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chịu khó vận động",
+   "options": [
+    "mobility",
+    "keep active",
+    "pension"
+   ],
+   "answer": "keep active"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lương hưu",
+   "options": [
+    "grandchildren",
+    "pension",
+    "age gracefully"
+   ],
+   "answer": "pension"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This time tomorrow I'll be ___ in the sea.",
+   "options": [
+    "swam",
+    "swim",
+    "swimming"
+   ],
+   "answer": "swimming",
+   "show": "This time tomorrow I'll be swimming in the sea."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She's not used to ___ at home all day.",
+   "options": [
+    "been",
+    "be",
+    "being"
+   ],
+   "answer": "being",
+   "show": "She's not used to being at home all day."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He takes good care ___ himself.",
+   "options": [
+    "of",
+    "for",
+    "to"
+   ],
+   "answer": "of",
+   "show": "He takes good care of himself."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "By 2045, I will have ___.",
+   "options": [
+    "retiring",
+    "retire",
+    "retired"
+   ],
+   "answer": "retired",
+   "show": "By 2045, I will have retired."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cốt nhất là chịu khó vận động.",
+   "words": [
+    "is",
+    "keep",
+    "thing",
+    "the",
+    "to",
+    "main",
+    "active"
+   ],
+   "answer": "the main thing is to keep active",
+   "show": "The main thing is to keep active."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi không ngại chuyện già đi.",
+   "words": [
+    "getting",
+    "I",
+    "mind",
+    "older",
+    "don't"
+   ],
+   "answer": "I don't mind getting older",
+   "show": "I don't mind getting older."
+  },
+  {
+   "type": "type",
+   "audio_id": "e337-p02",
+   "say": "My father refuses to slow down.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "My father refuses to slow down."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e337-d01",
+     "who": "A",
+     "en": "Your mother is eighty-four? She looks sixty.",
+     "vi": ""
+    },
+    {
+     "id": "e337-d02",
+     "who": "B",
+     "en": "Don't tell her. She'll be unbearable.",
+     "vi": ""
+    },
+    {
+     "id": "e337-d03",
+     "who": "A",
+     "en": "What's her secret?",
+     "vi": ""
+    },
+    {
+     "id": "e337-d04",
+     "who": "B",
+     "en": "She says it's cold showers. I think it's arguing.",
+     "vi": ""
+    },
+    {
+     "id": "e337-d05",
+     "who": "A",
+     "en": "Does she live alone?",
+     "vi": ""
+    },
+    {
+     "id": "e337-d06",
+     "who": "B",
+     "en": "Next door. She won't move in with us.",
+     "vi": ""
+    },
+    {
+     "id": "e337-d07",
+     "who": "A",
+     "en": "Why not?",
+     "vi": ""
+    },
+    {
+     "id": "e337-d08",
+     "who": "B",
+     "en": "She says we go to bed too early and she'd miss her show.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How old is the mother?",
+     "options": [
+      "Seventy",
+      "Eighty-four",
+      "Sixty"
+     ],
+     "answer": "Eighty-four"
+    },
+    {
+     "q": "Why won't she move in?",
+     "options": [
+      "They go to bed too early",
+      "She dislikes them",
+      "Their house is too small"
+     ],
+     "answer": "They go to bed too early"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r337",
+   "text": "Our town has an exercise group that meets by the river at half past five. Its members are mostly over sixty, and they move to music from a speaker that is older than some grandchildren. I went once for my knees. I was forty-five and could not keep up. Afterwards they sit on the wall and talk, and I now understand that this is the real exercise. Mrs. Diep, whose husband died in January, did not speak for the first month. Nobody pressed her. Someone simply saved her a place, and if she did not come, someone else would walk past her door to buy nothing in particular. In April she complained that the music was too loud. The others were delighted. A doctor would perhaps have written a prescription. They moved the speaker.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What is the real benefit of the group?",
+     "options": [
+      "The company after the exercise",
+      "The loud music",
+      "Stronger knees only"
+     ],
+     "answer": "The company after the exercise"
+    },
+    {
+     "q": "Why were the others delighted in April?",
+     "options": [
+      "Mrs. Diep was speaking up again",
+      "The music had improved",
+      "A new member joined"
+     ],
+     "answer": "Mrs. Diep was speaking up again"
+    },
+    {
+     "q": "What did people do when Mrs. Diep didn't come?",
+     "options": [
+      "Turned off the music",
+      "Walked past her door",
+      "Called a doctor"
+     ],
+     "answer": "Walked past her door"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Khi về hưu, tôi sẽ đi du lịch.",
+    "answers": [
+     "When I retire, I will travel.",
+     "After I retire, I will travel.",
+     "When I retire, I am going to travel."
+    ]
+   },
+   {
+    "vi": "Bố tôi vẫn còn rất khỏe.",
+    "answers": [
+     "My father is still very healthy.",
+     "My father is still in very good health.",
+     "My dad is still very healthy."
+    ]
+   },
+   {
+    "audio_id": "e337-d06",
+    "answers": [
+     "Next door. She won't move in with us."
+    ]
+   },
+   {
+    "audio_id": "e337-d02",
+    "answers": [
+     "Don't tell her. She'll be unbearable."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Bạn muốn sống thế nào khi về già? Bạn đang chuẩn bị gì?",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trò chuyện về chuyện sau này ai chăm ai",
+  "role": "một người bạn đang lo cho bố mẹ"
+ },
+ "pron": {
+  "title": "Giữ âm cuối khi nói nhanh",
+  "explain": "Nói nhanh vẫn phải giữ âm cuối vì đó là thứ phân biệt nghĩa. Người bản ngữ có thể lướt /t/ kẹp giữa hai phụ âm như last night, nhưng -s, -ed và âm cuối đứng trước nguyên âm thì luôn giữ.",
+  "words": [
+   {
+    "id": "w57-01",
+    "en": "last night",
+    "ipa": "læst naɪt"
+   },
+   {
+    "id": "w57-02",
+    "en": "next week",
+    "ipa": "nɛkst wiːk"
+   },
+   {
+    "id": "w57-03",
+    "en": "cold drink",
+    "ipa": "koʊld drɪŋk"
+   },
+   {
+    "id": "w57-04",
+    "en": "asked for",
+    "ipa": "æskt fɔːr"
+   },
+   {
+    "id": "w57-05",
+    "en": "hold the door",
+    "ipa": "hoʊld ðə dɔːr"
+   },
+   {
+    "id": "w57-06",
+    "en": "helped me",
+    "ipa": "hɛlpt miː"
+   }
+  ]
+ }
+}

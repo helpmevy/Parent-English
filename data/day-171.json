@@ -1,262 +1,467 @@
 {
-  "day": 171,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Mô phỏng: đi khám bệnh",
-  "hero": "🏥",
-  "goal": "Cuối ngày bạn có thể: mô phỏng một buổi khám bệnh hoàn chỉnh.",
-  "vocab": [
-    {
-      "id": "d171-v01",
-      "en": "symptoms",
-      "vi": "triệu chứng",
-      "emoji": "🏥"
-    },
-    {
-      "id": "d171-v02",
-      "en": "how long",
-      "vi": "bao lâu",
-      "emoji": "🏥"
-    },
-    {
-      "id": "d171-v03",
-      "en": "sharp pain",
-      "vi": "đau nhói",
-      "emoji": "🏥"
-    },
-    {
-      "id": "d171-v04",
-      "en": "allergic to",
-      "vi": "dị ứng với",
-      "emoji": "🏥"
-    },
-    {
-      "id": "d171-v05",
-      "en": "prescription",
-      "vi": "đơn thuốc",
-      "emoji": "🏥"
-    },
-    {
-      "id": "d171-v06",
-      "en": "side effects",
-      "vi": "tác dụng phụ",
-      "emoji": "🏥"
-    },
-    {
-      "id": "d171-v07",
-      "en": "follow-up",
-      "vi": "tái khám",
-      "emoji": "🏥"
-    },
-    {
-      "id": "d171-v08",
-      "en": "take it easy",
-      "vi": "nghỉ ngơi",
-      "emoji": "🏥"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d171-p01",
-      "en": "I've had a headache for three days.",
-      "vi": "Tôi bị đau đầu ba ngày rồi.",
-      "reply_en": "Have you taken any medicine?"
-    },
-    {
-      "id": "d171-p02",
-      "en": "It's a sharp pain on the right side.",
-      "vi": "Đó là cơn đau nhói ở bên phải.",
-      "reply_en": "Does it get worse when you move?"
-    },
-    {
-      "id": "d171-p03",
-      "en": "Are there any side effects?",
-      "vi": "Có tác dụng phụ nào không?",
-      "reply_en": "You might feel sleepy."
-    },
-    {
-      "id": "d171-p04",
-      "en": "Should I come back next week?",
-      "vi": "Tôi có nên tái khám tuần sau không?",
-      "reply_en": "Yes, for a follow-up."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Kể bệnh rõ ràng",
-    "explain_vi": "Triệu chứng + từ khi nào + mức độ + đã làm gì. I've had... for... Tôi đã thử... Hỏi về thuốc: Are there any side effects? How often should I take it?",
-    "examples": [
-      "I've had a cough for a week."
-    ]
+ "day": 171,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Sau giới từ dùng V-ing",
+ "hero": "🔗",
+ "goal": "Nói khả năng, hứng thú và điều lo ngại.",
+ "vocab": [
+  {
+   "id": "e171-v01",
+   "en": "good at",
+   "vi": "giỏi về",
+   "emoji": "🌟",
+   "ipa": "ɡʊd æt"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d171-v01",
-      "options": [
-        "sharp pain",
-        "symptoms",
-        "follow-up"
-      ],
-      "answer": "symptoms"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d171-v02",
-      "options": [
-        "sharp pain",
-        "side effects",
-        "how long"
-      ],
-      "answer": "how long"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d171-v08",
-      "options": [
-        "side effects",
-        "take it easy",
-        "prescription"
-      ],
-      "answer": "take it easy"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d171-v03",
-      "options": [
-        "symptoms",
-        "sharp pain",
-        "side effects"
-      ],
-      "answer": "sharp pain"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "how long",
-          "bao lâu"
-        ],
-        [
-          "symptoms",
-          "triệu chứng"
-        ],
-        [
-          "take it easy",
-          "nghỉ ngơi"
-        ],
-        [
-          "prescription",
-          "đơn thuốc"
-        ],
-        [
-          "allergic to",
-          "dị ứng với"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tác dụng phụ",
-      "options": [
-        "how long",
-        "follow-up",
-        "side effects"
-      ],
-      "answer": "side effects"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nghỉ ngơi",
-      "options": [
-        "how long",
-        "take it easy",
-        "follow-up"
-      ],
-      "answer": "take it easy"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi bị đau đầu ba ngày rồi.",
-      "words": [
-        "for",
-        "days.",
-        "headache",
-        "three",
-        "a",
-        "I've",
-        "had"
-      ],
-      "answer": "I've had a headache for three days."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đó là cơn đau nhói ở bên phải.",
-      "words": [
-        "side.",
-        "right",
-        "the",
-        "sharp",
-        "on",
-        "a",
-        "It's",
-        "pain"
-      ],
-      "answer": "It's a sharp pain on the right side."
-    },
-    {
-      "type": "arrange",
-      "vi": "Có tác dụng phụ nào không?",
-      "words": [
-        "Are",
-        "any",
-        "there",
-        "side",
-        "effects?"
-      ],
-      "answer": "Are there any side effects?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi có nên tái khám tuần sau không?",
-      "words": [
-        "next",
-        "back",
-        "I",
-        "week?",
-        "come",
-        "Should"
-      ],
-      "answer": "Should I come back next week?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I've ____ a headache for three days.",
-      "options": [
-        "follow-up",
-        "symptoms",
-        "had"
-      ],
-      "answer": "had"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "It's a sharp pain on ____ right side.",
-      "options": [
-        "the",
-        "follow-up",
-        "symptoms"
-      ],
-      "answer": "the"
-    }
-  ],
-  "review_from": [
-    169,
-    170
-  ],
-  "speaking": {
-    "scenario_vi": "Mô phỏng một buổi khám bệnh hoàn chỉnh",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 171/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Mô phỏng một buổi khám bệnh hoàn chỉnh\nTÌNH HUỐNG: Mô phỏng một buổi khám bệnh hoàn chỉnh. Bạn đóng vai bác sĩ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I've had a headache for three days.; It's a sharp pain on the right side.; Are there any side effects?; Should I come back next week?; symptoms; how long; sharp pain; allergic to\nCỤM CŨ CẦN GÀI LẠI: Thanks for inviting me. I brought some fruit.; This food is delicious. Could I have some more?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e171-v02",
+   "en": "interested in",
+   "vi": "có hứng thú với",
+   "emoji": "🔍",
+   "ipa": "ˈɪntrɛstɪd ɪn"
+  },
+  {
+   "id": "e171-v03",
+   "en": "afraid of",
+   "vi": "sợ hãi trước",
+   "emoji": "😨",
+   "ipa": "əˈfreɪd ʌv"
+  },
+  {
+   "id": "e171-v04",
+   "en": "tired of",
+   "vi": "chán ngấy",
+   "emoji": "😩",
+   "ipa": "taɪərd ʌv"
+  },
+  {
+   "id": "e171-v05",
+   "en": "excited about",
+   "vi": "háo hức với",
+   "emoji": "🤩",
+   "ipa": "ɪkˈsaɪtɪd əˈbaʊt"
+  },
+  {
+   "id": "e171-v06",
+   "en": "responsible for",
+   "vi": "chịu trách nhiệm về",
+   "emoji": "🧑‍💼",
+   "ipa": "rɪˈspɑːnsɪbəl fɔːr"
+  },
+  {
+   "id": "e171-v07",
+   "en": "without",
+   "vi": "mà không",
+   "emoji": "🚫",
+   "ipa": "wɪˈðaʊt"
+  },
+  {
+   "id": "e171-v08",
+   "en": "volunteer",
+   "vi": "tình nguyện viên",
+   "emoji": "🙋",
+   "ipa": "ˌvɑːlənˈtɪr"
+  },
+  {
+   "id": "e171-v09",
+   "en": "apologize for",
+   "vi": "xin lỗi vì",
+   "emoji": "🙇",
+   "ipa": "əˈpɑːləˌdʒaɪz fɔːr"
+  },
+  {
+   "id": "e171-v10",
+   "en": "make mistakes",
+   "vi": "phạm lỗi sai",
+   "emoji": "❌",
+   "ipa": "meɪk mɪˈsteɪks"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e171-p01",
+   "en": "I'm good at fixing things.",
+   "vi": "Tôi giỏi sửa đồ.",
+   "reply_en": "That's very useful."
+  },
+  {
+   "id": "e171-p02",
+   "en": "Are you interested in joining us?",
+   "vi": "Bạn có muốn tham gia cùng không?",
+   "reply_en": "Yes, I am."
+  },
+  {
+   "id": "e171-p03",
+   "en": "I'm a bit afraid of speaking in public.",
+   "vi": "Tôi hơi sợ nói trước đám đông.",
+   "reply_en": "You'll be fine."
+  },
+  {
+   "id": "e171-p04",
+   "en": "Thank you for helping me.",
+   "vi": "Cảm ơn bạn đã giúp tôi.",
+   "reply_en": "Anytime."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Giới từ + V-ing",
+  "explain_vi": "Sau in, at, of, for, about, on, without, before, after thì động từ thêm -ing. to trong look forward to và get used to cũng là giới từ.",
+  "examples": [
+   "before leaving",
+   "without saying goodbye"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e171-v07",
+   "say": "without",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mà không",
+    "xin lỗi vì",
+    "tình nguyện viên"
+   ],
+   "answer": "mà không",
+   "show": "without: mà không"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e171-v10",
+   "say": "make mistakes",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phạm lỗi sai",
+    "sợ hãi trước",
+    "giỏi về"
+   ],
+   "answer": "phạm lỗi sai",
+   "show": "make mistakes: phạm lỗi sai"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e171-v03",
+   "say": "afraid of",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "afraid of",
+    "tired of",
+    "interested in"
+   ],
+   "answer": "afraid of",
+   "show": "afraid of: sợ hãi trước"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e171-v09",
+   "say": "apologize for",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "responsible for",
+    "apologize for",
+    "afraid of"
+   ],
+   "answer": "apologize for",
+   "show": "apologize for: xin lỗi vì"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "good at",
+     "giỏi về"
+    ],
+    [
+     "afraid of",
+     "sợ hãi trước"
+    ],
+    [
+     "interested in",
+     "có hứng thú với"
+    ],
+    [
+     "excited about",
+     "háo hức với"
+    ],
+    [
+     "tired of",
+     "chán ngấy"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "háo hức với",
+   "options": [
+    "excited about",
+    "good at",
+    "responsible for"
+   ],
+   "answer": "excited about"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giỏi về",
+   "options": [
+    "excited about",
+    "good at",
+    "responsible for"
+   ],
+   "answer": "good at"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Thank you for ___.",
+   "options": [
+    "to come",
+    "come",
+    "coming"
+   ],
+   "answer": "coming",
+   "show": "Thank you for coming."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm interested in ___ to cook.",
+   "options": [
+    "learning",
+    "to learn",
+    "learn"
+   ],
+   "answer": "learning",
+   "show": "I'm interested in learning to cook."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He left without ___ goodbye.",
+   "options": [
+    "to say",
+    "say",
+    "saying"
+   ],
+   "answer": "saying",
+   "show": "He left without saying goodbye."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She's very good at ___.",
+   "options": [
+    "to sing",
+    "sing",
+    "singing"
+   ],
+   "answer": "singing",
+   "show": "She's very good at singing."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi giỏi sửa đồ.",
+   "words": [
+    "I'm",
+    "fixing",
+    "things",
+    "at",
+    "good"
+   ],
+   "answer": "I'm good at fixing things",
+   "show": "I'm good at fixing things."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cảm ơn bạn đã giúp tôi.",
+   "words": [
+    "for",
+    "me",
+    "you",
+    "Thank",
+    "helping"
+   ],
+   "answer": "Thank you for helping me",
+   "show": "Thank you for helping me."
+  },
+  {
+   "type": "type",
+   "audio_id": "e171-p01",
+   "say": "I'm good at fixing things.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'm good at fixing things."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e171-d01",
+     "who": "A",
+     "en": "Why are you interested in helping here?",
+     "vi": "Vì sao bạn muốn giúp việc ở đây?"
+    },
+    {
+     "id": "e171-d02",
+     "who": "B",
+     "en": "I'm excited about working with children.",
+     "vi": "Mình thích làm việc với trẻ em."
+    },
+    {
+     "id": "e171-d03",
+     "who": "A",
+     "en": "Are you good at telling stories?",
+     "vi": "Bạn kể chuyện giỏi không?"
+    },
+    {
+     "id": "e171-d04",
+     "who": "B",
+     "en": "My own children say so.",
+     "vi": "Con mình bảo thế."
+    },
+    {
+     "id": "e171-d05",
+     "who": "A",
+     "en": "Are you worried about speaking English?",
+     "vi": "Có lo chuyện nói tiếng Anh không?"
+    },
+    {
+     "id": "e171-d06",
+     "who": "B",
+     "en": "A little, but I'm not afraid of making mistakes.",
+     "vi": "Hơi lo, nhưng mình không sợ sai."
+    },
+    {
+     "id": "e171-d07",
+     "who": "A",
+     "en": "Perfect. That's all we need.",
+     "vi": "Tuyệt. Chỉ cần vậy thôi."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Who does the speaker want to work with?",
+     "options": [
+      "Animals",
+      "Old people",
+      "Children"
+     ],
+     "answer": "Children"
+    },
+    {
+     "q": "What is the speaker not afraid of?",
+     "options": [
+      "Making mistakes",
+      "Telling stories",
+      "Working at night"
+     ],
+     "answer": "Making mistakes"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r171",
+   "text": "I'm tired of saying, \"Sorry, my English is bad.\" So I've made a new rule. Instead of apologizing for my English, I say, \"Thank you for being patient.\" People smile more. I'm still not very good at speaking, but I'm no longer afraid of trying. Last week I tested my new rule at the bank. I forgot the English word for a savings account, so I drew a small tree with money on it. The man at the desk laughed and said, \"I've never seen a better picture.\" We talked for ten minutes. At the end he said something nice: \"Thank you for explaining it so clearly.\" I walked out without saying sorry even once.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What does the writer say now?",
+     "options": [
+      "Sorry, my English is bad",
+      "Thank you for being patient",
+      "Please speak Vietnamese"
+     ],
+     "answer": "Thank you for being patient"
+    },
+    {
+     "q": "How does the writer feel about trying?",
+     "options": [
+      "Tired of it",
+      "Very worried",
+      "Not afraid anymore"
+     ],
+     "answer": "Not afraid anymore"
+    },
+    {
+     "q": "What did the writer do when a word was missing?",
+     "options": [
+      "Drew a picture",
+      "Left the bank",
+      "Apologized"
+     ],
+     "answer": "Drew a picture"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi giỏi nấu ăn.",
+    "answers": [
+     "I am good at cooking."
+    ]
+   },
+   {
+    "vi": "Cảm ơn bạn đã đến.",
+    "answers": [
+     "Thank you for coming.",
+     "Thanks for coming."
+    ]
+   },
+   {
+    "audio_id": "e171-d05",
+    "answers": [
+     "Are you worried about speaking English?"
+    ]
+   },
+   {
+    "audio_id": "e171-d04",
+    "answers": [
+     "My own children say so."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết vài câu xin làm tình nguyện viên: bạn giỏi gì, quan tâm gì.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phỏng vấn làm tình nguyện viên",
+  "role": "người tuyển tình nguyện viên"
+ },
+ "pron": {
+  "title": "Chữ câm",
+  "explain": "hour, honest không đọc h. know, write, walk, listen có chữ câm k, w, l, t. Đừng đọc theo mặt chữ.",
+  "words": [
+   {
+    "id": "w29-01",
+    "en": "hour",
+    "ipa": "aʊər"
+   },
+   {
+    "id": "w29-02",
+    "en": "honest",
+    "ipa": "ˈɑːnɪst"
+   },
+   {
+    "id": "w29-03",
+    "en": "know",
+    "ipa": "noʊ"
+   },
+   {
+    "id": "w29-04",
+    "en": "write",
+    "ipa": "raɪt"
+   },
+   {
+    "id": "w29-05",
+    "en": "walk",
+    "ipa": "wɔːk"
+   },
+   {
+    "id": "w29-06",
+    "en": "listen",
+    "ipa": "ˈlɪsən"
+   }
+  ]
+ }
 }

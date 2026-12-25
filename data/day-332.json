@@ -1,0 +1,468 @@
+{
+ "day": 332,
+ "month": 12,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Đời đi làm",
+ "hero": "🧰",
+ "goal": "Kể chặng đường nghề nghiệp và điều giữ mình lại.",
+ "vocab": [
+  {
+   "id": "e332-v01",
+   "en": "livelihood",
+   "vi": "kế sinh nhai",
+   "emoji": "🍚",
+   "ipa": "ˈlaɪvliˌhʊd"
+  },
+  {
+   "id": "e332-v02",
+   "en": "apprenticeship",
+   "vi": "thời học nghề",
+   "emoji": "🧵",
+   "ipa": "əˈprɛntɪsˌʃɪp"
+  },
+  {
+   "id": "e332-v03",
+   "en": "burnout",
+   "vi": "kiệt sức vì công việc",
+   "emoji": "🕯️",
+   "ipa": "ˈbɜːrnaʊt"
+  },
+  {
+   "id": "e332-v04",
+   "en": "job satisfaction",
+   "vi": "niềm vui nghề nghiệp",
+   "emoji": "☺️",
+   "ipa": "dʒɑːb ˌsætɪˈsfækʃən"
+  },
+  {
+   "id": "e332-v05",
+   "en": "switch careers",
+   "vi": "đổi sang nghề khác",
+   "emoji": "🔀",
+   "ipa": "swɪtʃ kəˈrɪrz"
+  },
+  {
+   "id": "e332-v06",
+   "en": "hands-on",
+   "vi": "làm tận tay",
+   "emoji": "✋",
+   "ipa": "hændz ɔːn"
+  },
+  {
+   "id": "e332-v07",
+   "en": "move up",
+   "vi": "lên chức cao hơn",
+   "emoji": "🪜",
+   "ipa": "muːv ʌp"
+  },
+  {
+   "id": "e332-v08",
+   "en": "vocation",
+   "vi": "cái nghiệp của đời",
+   "emoji": "🕊️",
+   "ipa": "voʊˈkeɪʃən"
+  },
+  {
+   "id": "e332-v09",
+   "en": "mentor",
+   "vi": "người dìu dắt",
+   "emoji": "🧭",
+   "ipa": "ˈmɛntɔːr"
+  },
+  {
+   "id": "e332-v10",
+   "en": "workplace",
+   "vi": "nơi làm việc",
+   "emoji": "🏭",
+   "ipa": "ˈwɜːrkpleɪs"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e332-p01",
+   "en": "I've been in this trade for twenty years.",
+   "vi": "Tôi theo nghề này hai mươi năm rồi.",
+   "reply_en": "Still enjoying it?"
+  },
+  {
+   "id": "e332-p02",
+   "en": "My first boss was a real mentor to me.",
+   "vi": "Người chủ đầu tiên thật sự là người dìu dắt tôi.",
+   "reply_en": "What did you learn?"
+  },
+  {
+   "id": "e332-p03",
+   "en": "I nearly switched careers last year.",
+   "vi": "Năm ngoái tôi suýt đổi nghề.",
+   "reply_en": "What stopped you?"
+  },
+  {
+   "id": "e332-p04",
+   "en": "For me, it's more than a job.",
+   "vi": "Với tôi, nó không chỉ là việc làm.",
+   "reply_en": "I can tell."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Kể chặng đường làm nghề",
+  "explain_vi": "I started out as..., then I moved into..., I've been doing... for... Điều đang mong: I'm hoping to...",
+  "examples": [
+   "I started out washing dishes.",
+   "I'm hoping to train others."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e332-v01",
+   "say": "livelihood",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "lên chức cao hơn",
+    "kế sinh nhai",
+    "nơi làm việc"
+   ],
+   "answer": "kế sinh nhai",
+   "show": "livelihood: kế sinh nhai"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e332-v07",
+   "say": "move up",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đổi sang nghề khác",
+    "lên chức cao hơn",
+    "niềm vui nghề nghiệp"
+   ],
+   "answer": "lên chức cao hơn",
+   "show": "move up: lên chức cao hơn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e332-v03",
+   "say": "burnout",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "burnout",
+    "apprenticeship",
+    "hands-on"
+   ],
+   "answer": "burnout",
+   "show": "burnout: kiệt sức vì công việc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e332-v04",
+   "say": "job satisfaction",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "apprenticeship",
+    "job satisfaction",
+    "vocation"
+   ],
+   "answer": "job satisfaction",
+   "show": "job satisfaction: niềm vui nghề nghiệp"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "mentor",
+     "người dìu dắt"
+    ],
+    [
+     "apprenticeship",
+     "thời học nghề"
+    ],
+    [
+     "livelihood",
+     "kế sinh nhai"
+    ],
+    [
+     "workplace",
+     "nơi làm việc"
+    ],
+    [
+     "switch careers",
+     "đổi sang nghề khác"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thời học nghề",
+   "options": [
+    "apprenticeship",
+    "hands-on",
+    "burnout"
+   ],
+   "answer": "apprenticeship"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nơi làm việc",
+   "options": [
+    "workplace",
+    "burnout",
+    "switch careers"
+   ],
+   "answer": "workplace"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He soon moved ___ to manager.",
+   "options": [
+    "at",
+    "in",
+    "up"
+   ],
+   "answer": "up",
+   "show": "He soon moved up to manager."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She's been a nurse ___ fifteen years.",
+   "options": [
+    "during",
+    "since",
+    "for"
+   ],
+   "answer": "for",
+   "show": "She's been a nurse for fifteen years."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm hoping ___ my own business.",
+   "options": [
+    "start",
+    "to start",
+    "starting"
+   ],
+   "answer": "to start",
+   "show": "I'm hoping to start my own business."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I started ___ as a cleaner.",
+   "options": [
+    "up",
+    "out",
+    "on"
+   ],
+   "answer": "out",
+   "show": "I started out as a cleaner."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi theo nghề này hai mươi năm rồi.",
+   "words": [
+    "twenty",
+    "been",
+    "this",
+    "for",
+    "years",
+    "trade",
+    "in",
+    "I've"
+   ],
+   "answer": "I've been in this trade for twenty years",
+   "show": "I've been in this trade for twenty years."
+  },
+  {
+   "type": "arrange",
+   "vi": "Năm ngoái tôi suýt đổi nghề.",
+   "words": [
+    "year",
+    "I",
+    "nearly",
+    "switched",
+    "last",
+    "careers"
+   ],
+   "answer": "I nearly switched careers last year",
+   "show": "I nearly switched careers last year.",
+   "also": [
+    "last year i nearly switched careers"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e332-p03",
+   "say": "I nearly switched careers last year.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I nearly switched careers last year."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e332-d01",
+     "who": "A",
+     "en": "You've been at the market longer than anyone. What's changed?",
+     "vi": ""
+    },
+    {
+     "id": "e332-d02",
+     "who": "B",
+     "en": "Everything except the smell.",
+     "vi": ""
+    },
+    {
+     "id": "e332-d03",
+     "who": "A",
+     "en": "Have you ever thought of doing something else?",
+     "vi": ""
+    },
+    {
+     "id": "e332-d04",
+     "who": "B",
+     "en": "Every January, when it's cold and nobody buys.",
+     "vi": ""
+    },
+    {
+     "id": "e332-d05",
+     "who": "A",
+     "en": "And why don't you?",
+     "vi": ""
+    },
+    {
+     "id": "e332-d06",
+     "who": "B",
+     "en": "My customers. One of them has bought fish from me for twenty years.",
+     "vi": ""
+    },
+    {
+     "id": "e332-d07",
+     "who": "A",
+     "en": "Always the same fish?",
+     "vi": ""
+    },
+    {
+     "id": "e332-d08",
+     "who": "B",
+     "en": "No, thank goodness. Only the same order.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "When does the speaker think of giving up?",
+     "options": [
+      "When the boss shouts",
+      "In January, when it is cold",
+      "At Tet"
+     ],
+     "answer": "In January, when it is cold"
+    },
+    {
+     "q": "What keeps the speaker going?",
+     "options": [
+      "The customers",
+      "The money",
+      "The smell"
+     ],
+     "answer": "The customers"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r332",
+   "text": "My uncle has cut hair under the same tree for thirty-one years. He has a chair, a mirror nailed to the trunk and a tin box of tools. Twice his children have offered to rent him a proper shop with a fan. He refuses. In a shop, he says, a man sits down, is cut and leaves. Under the tree he stays to watch the next man being cut, and then gives advice about it. By ten o'clock there are usually six people on the bricks, discussing the price of rice or whose son has gone abroad. Not all of them have hair. My uncle earns less than the shops on the main road, and he knows it. When I asked him if this troubled him, he snipped for a while. \"They have customers,\" he said. \"I have a morning.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why does the uncle refuse a shop?",
+     "options": [
+      "He dislikes mirrors",
+      "A shop is too hot",
+      "People stay and talk under the tree"
+     ],
+     "answer": "People stay and talk under the tree"
+    },
+    {
+     "q": "What does \"I have a morning\" suggest?",
+     "options": [
+      "He only works until noon",
+      "He wakes up early",
+      "His work gives him good company"
+     ],
+     "answer": "His work gives him good company"
+    },
+    {
+     "q": "What have his children offered him?",
+     "options": [
+      "To buy him new tools",
+      "To send him abroad",
+      "To rent him a proper shop"
+     ],
+     "answer": "To rent him a proper shop"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi đã làm nghề này được mười năm.",
+    "answers": [
+     "I have been doing this job for ten years.",
+     "I have done this job for ten years.",
+     "I have been in this job for ten years."
+    ]
+   },
+   {
+    "vi": "Tôi hy vọng sẽ mở được cửa hàng riêng.",
+    "answers": [
+     "I hope to open my own shop.",
+     "I am hoping to open my own shop.",
+     "I hope I can open my own shop."
+    ]
+   },
+   {
+    "audio_id": "e332-d02",
+    "answers": [
+     "Everything except the smell."
+    ]
+   },
+   {
+    "audio_id": "e332-d08",
+    "answers": [
+     "No, thank goodness. Only the same order."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể chặng đường làm nghề của bạn và một điều bạn học được.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể chuyện nghề cho một người trẻ sắp đi làm",
+  "role": "một đứa cháu đang phân vân chọn nghề"
+ },
+ "pron": {
+  "title": "Ngắt nghỉ khi đọc thành tiếng",
+  "explain": "Nghỉ một nhịp ở dấu phẩy, hai nhịp ở dấu chấm. Đừng đọc một mạch đến hụt hơi; người nghe cần khoảng lặng để theo kịp.",
+  "words": [
+   {
+    "id": "w56-01",
+    "en": "when I was young, we had no car",
+    "ipa": "wɛn aɪ wʌz jʌŋ wiː hæd noʊ kɑːr"
+   },
+   {
+    "id": "w56-02",
+    "en": "after lunch, we walked home",
+    "ipa": "ˈæftər lʌntʃ wiː wɔːkt hoʊm"
+   },
+   {
+    "id": "w56-03",
+    "en": "the man, who was very old, sat down",
+    "ipa": "ðə mæn huː wʌz ˈvɛri oʊld sæt daʊn"
+   }
+  ]
+ }
+}

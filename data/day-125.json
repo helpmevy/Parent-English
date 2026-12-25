@@ -1,266 +1,467 @@
 {
-  "day": 125,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Nêu lý do",
-  "hero": "🧩",
-  "goal": "Cuối ngày bạn có thể: giải thích lý do cho quyết định của mình.",
-  "vocab": [
-    {
-      "id": "d125-v01",
-      "en": "because",
-      "vi": "bởi vì",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d125-v02",
-      "en": "so",
-      "vi": "nên",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d125-v03",
-      "en": "that's why",
-      "vi": "đó là lý do",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d125-v04",
-      "en": "the reason is",
-      "vi": "lý do là",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d125-v05",
-      "en": "therefore",
-      "vi": "do đó",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d125-v06",
-      "en": "for example",
-      "vi": "ví dụ",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d125-v07",
-      "en": "also",
-      "vi": "cũng, hơn nữa",
-      "emoji": "🧩"
-    },
-    {
-      "id": "d125-v08",
-      "en": "in addition",
-      "vi": "ngoài ra",
-      "emoji": "🧩"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d125-p01",
-      "en": "I like this city because it's quiet.",
-      "vi": "Tôi thích thành phố này vì nó yên tĩnh.",
-      "reply_en": "Me too."
-    },
-    {
-      "id": "d125-p02",
-      "en": "It was raining, so we stayed home.",
-      "vi": "Trời mưa nên chúng tôi ở nhà.",
-      "reply_en": "Makes sense."
-    },
-    {
-      "id": "d125-p03",
-      "en": "The reason is that I don't have time.",
-      "vi": "Lý do là tôi không có thời gian.",
-      "reply_en": "I understand."
-    },
-    {
-      "id": "d125-p04",
-      "en": "For example, I walk to work every day.",
-      "vi": "Ví dụ, ngày nào tôi cũng đi bộ đi làm.",
-      "reply_en": "Good habit."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Because / so / that's why",
-    "explain_vi": "Because + lý do. So + kết quả. That's why + kết quả (nhấn mạnh). I was tired, so I slept. = I slept because I was tired.",
-    "examples": [
-      "I was late because of the traffic."
-    ]
+ "day": 125,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Kể một trải nghiệm khó quên",
+ "hero": "🎤",
+ "goal": "Nối trải nghiệm, chi tiết và cảm nhận thành đoạn.",
+ "vocab": [
+  {
+   "id": "e125-v01",
+   "en": "one of the best",
+   "vi": "một trong những điều tuyệt nhất",
+   "emoji": "🏆",
+   "ipa": "wʌn ʌv ðə bɛst"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d125-v07",
-      "options": [
-        "also",
-        "the reason is",
-        "because"
-      ],
-      "answer": "also"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d125-v08",
-      "options": [
-        "in addition",
-        "therefore",
-        "for example"
-      ],
-      "answer": "in addition"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d125-v06",
-      "options": [
-        "therefore",
-        "because",
-        "for example"
-      ],
-      "answer": "for example"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d125-v04",
-      "options": [
-        "also",
-        "the reason is",
-        "that's why"
-      ],
-      "answer": "the reason is"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "also",
-          "cũng, hơn nữa"
-        ],
-        [
-          "therefore",
-          "do đó"
-        ],
-        [
-          "that's why",
-          "đó là lý do"
-        ],
-        [
-          "for example",
-          "ví dụ"
-        ],
-        [
-          "the reason is",
-          "lý do là"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đó là lý do",
-      "options": [
-        "therefore",
-        "that's why",
-        "in addition"
-      ],
-      "answer": "that's why"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "ví dụ",
-      "options": [
-        "because",
-        "for example",
-        "also"
-      ],
-      "answer": "for example"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thích thành phố này vì nó yên tĩnh.",
-      "words": [
-        "I",
-        "because",
-        "like",
-        "quiet.",
-        "city",
-        "this",
-        "it's"
-      ],
-      "answer": "I like this city because it's quiet."
-    },
-    {
-      "type": "arrange",
-      "vi": "Trời mưa nên chúng tôi ở nhà.",
-      "words": [
-        "It",
-        "home.",
-        "was",
-        "we",
-        "raining,",
-        "stayed",
-        "so"
-      ],
-      "answer": "It was raining, so we stayed home."
-    },
-    {
-      "type": "arrange",
-      "vi": "Lý do là tôi không có thời gian.",
-      "words": [
-        "that",
-        "The",
-        "I",
-        "reason",
-        "don't",
-        "time.",
-        "have",
-        "is"
-      ],
-      "answer": "The reason is that I don't have time."
-    },
-    {
-      "type": "arrange",
-      "vi": "Ví dụ, ngày nào tôi cũng đi bộ đi làm.",
-      "words": [
-        "For",
-        "day.",
-        "to",
-        "I",
-        "example,",
-        "work",
-        "walk",
-        "every"
-      ],
-      "answer": "For example, I walk to work every day."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I like ____ city because it's quiet.",
-      "options": [
-        "so",
-        "this",
-        "therefore"
-      ],
-      "answer": "this"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "It was ____, so we stayed home.",
-      "options": [
-        "therefore",
-        "also",
-        "raining"
-      ],
-      "answer": "raining"
-    }
-  ],
-  "review_from": [
-    123,
-    124
-  ],
-  "speaking": {
-    "scenario_vi": "Giải thích lý do cho quyết định của mình",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 125/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Giải thích lý do cho quyết định của mình\nTÌNH HUỐNG: Giải thích lý do cho quyết định của mình. Bạn đóng vai một người bạn hỏi tại sao; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I like this city because it's quiet.; It was raining, so we stayed home.; The reason is that I don't have time.; For example, I walk to work every day.; because; so; that's why; the reason is\nCỤM CŨ CẦN GÀI LẠI: This is the best restaurant in town.; Which is the most popular dish here?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e125-v02",
+   "en": "unforgettable",
+   "vi": "khó quên",
+   "emoji": "💫",
+   "ipa": "ʌnfərˈɡɛtəbəl"
+  },
+  {
+   "id": "e125-v03",
+   "en": "scary",
+   "vi": "đáng sợ",
+   "emoji": "👻",
+   "ipa": "ˈskɛri"
+  },
+  {
+   "id": "e125-v04",
+   "en": "exciting",
+   "vi": "hào hứng",
+   "emoji": "🎢",
+   "ipa": "ɪkˈsaɪtɪŋ"
+  },
+  {
+   "id": "e125-v05",
+   "en": "hot air balloon",
+   "vi": "khinh khí cầu",
+   "emoji": "🎈",
+   "ipa": "hɑːt ɛr bəˈluːn"
+  },
+  {
+   "id": "e125-v06",
+   "en": "dolphin",
+   "vi": "cá heo",
+   "emoji": "🐬",
+   "ipa": "ˈdɑːlfɪn"
+  },
+  {
+   "id": "e125-v07",
+   "en": "climbing",
+   "vi": "leo núi",
+   "emoji": "🧗",
+   "ipa": "ˈklaɪmɪŋ"
+  },
+  {
+   "id": "e125-v08",
+   "en": "sunrise",
+   "vi": "bình minh",
+   "emoji": "🌄",
+   "ipa": "ˈsʌnraɪz"
+  },
+  {
+   "id": "e125-v09",
+   "en": "feeling",
+   "vi": "cảm giác",
+   "emoji": "💗",
+   "ipa": "ˈfiːlɪŋ"
+  },
+  {
+   "id": "e125-v10",
+   "en": "would love to",
+   "vi": "rất muốn được",
+   "emoji": "💖",
+   "ipa": "wʊd lʌv tuː"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e125-p01",
+   "en": "The most exciting thing I've done is climbing Fansipan.",
+   "vi": "Việc hào hứng nhất tôi từng làm là leo Phan Xi Păng.",
+   "reply_en": "Wow, on foot?"
+  },
+  {
+   "id": "e125-p02",
+   "en": "It was one of the best days of my life.",
+   "vi": "Đó là một trong những ngày đẹp nhất đời tôi.",
+   "reply_en": "Tell me more."
+  },
+  {
+   "id": "e125-p03",
+   "en": "I've never felt so happy.",
+   "vi": "Tôi chưa bao giờ hạnh phúc đến thế.",
+   "reply_en": "That's wonderful."
+  },
+  {
+   "id": "e125-p04",
+   "en": "I'd love to do it again.",
+   "vi": "Tôi rất muốn làm lại lần nữa.",
+   "reply_en": "Take me with you!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "So sánh nhất + I've ever",
+  "explain_vi": "It's the best coffee I've ever had: ngon nhất từ trước đến giờ. Dùng ever sau I've.",
+  "examples": [
+   "the most beautiful place I've ever seen",
+   "the worst trip I've ever had"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e125-v03",
+   "say": "scary",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "một trong những điều tuyệt nhất",
+    "leo núi",
+    "đáng sợ"
+   ],
+   "answer": "đáng sợ",
+   "show": "scary: đáng sợ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e125-v06",
+   "say": "dolphin",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "leo núi",
+    "khinh khí cầu",
+    "cá heo"
+   ],
+   "answer": "cá heo",
+   "show": "dolphin: cá heo"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e125-v08",
+   "say": "sunrise",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "dolphin",
+    "unforgettable",
+    "sunrise"
+   ],
+   "answer": "sunrise",
+   "show": "sunrise: bình minh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e125-v05",
+   "say": "hot air balloon",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "hot air balloon",
+    "dolphin",
+    "unforgettable"
+   ],
+   "answer": "hot air balloon",
+   "show": "hot air balloon: khinh khí cầu"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "sunrise",
+     "bình minh"
+    ],
+    [
+     "one of the best",
+     "một trong những điều tuyệt nhất"
+    ],
+    [
+     "would love to",
+     "rất muốn được"
+    ],
+    [
+     "scary",
+     "đáng sợ"
+    ],
+    [
+     "hot air balloon",
+     "khinh khí cầu"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "một trong những điều tuyệt nhất",
+   "options": [
+    "feeling",
+    "hot air balloon",
+    "one of the best"
+   ],
+   "answer": "one of the best"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hào hứng",
+   "options": [
+    "exciting",
+    "feeling",
+    "hot air balloon"
+   ],
+   "answer": "exciting"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I have never ___ so tired.",
+   "options": [
+    "felt",
+    "fell",
+    "feel"
+   ],
+   "answer": "felt",
+   "show": "I have never felt so tired."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It was one of the best ___ of my life.",
+   "options": [
+    "days",
+    "daily",
+    "day"
+   ],
+   "answer": "days",
+   "show": "It was one of the best days of my life."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's the best coffee I've ___ had.",
+   "options": [
+    "ever",
+    "already",
+    "yet"
+   ],
+   "answer": "ever",
+   "show": "It's the best coffee I've ever had."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd love ___ it again.",
+   "options": [
+    "do",
+    "doing",
+    "to do"
+   ],
+   "answer": "to do",
+   "show": "I'd love to do it again."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi rất muốn làm lại lần nữa.",
+   "words": [
+    "it",
+    "love",
+    "to",
+    "I'd",
+    "again",
+    "do"
+   ],
+   "answer": "I'd love to do it again",
+   "show": "I'd love to do it again."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi chưa bao giờ hạnh phúc đến thế.",
+   "words": [
+    "I've",
+    "never",
+    "so",
+    "felt",
+    "happy"
+   ],
+   "answer": "I've never felt so happy",
+   "show": "I've never felt so happy."
+  },
+  {
+   "type": "type",
+   "audio_id": "e125-p03",
+   "say": "I've never felt so happy.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I've never felt so happy."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e125-d01",
+     "who": "A",
+     "en": "What's the most exciting thing you've ever done?",
+     "vi": "Việc gì hào hứng nhất bạn từng làm?"
+    },
+    {
+     "id": "e125-d02",
+     "who": "B",
+     "en": "I've flown in a hot air balloon.",
+     "vi": "Mình đã bay khinh khí cầu."
+    },
+    {
+     "id": "e125-d03",
+     "who": "A",
+     "en": "No way! Where?",
+     "vi": "Không thể nào! Ở đâu?"
+    },
+    {
+     "id": "e125-d04",
+     "who": "B",
+     "en": "In Turkey, three years ago. We took off at sunrise.",
+     "vi": "Ở Thổ Nhĩ Kỳ, ba năm trước. Cất cánh lúc rạng đông."
+    },
+    {
+     "id": "e125-d05",
+     "who": "A",
+     "en": "Weren't you scared?",
+     "vi": "Không sợ à?"
+    },
+    {
+     "id": "e125-d06",
+     "who": "B",
+     "en": "At first, yes. But the view was unforgettable.",
+     "vi": "Lúc đầu có. Nhưng cảnh thì khó quên."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What has the second speaker done?",
+     "options": [
+      "Swum with dolphins",
+      "Flown in a balloon",
+      "Climbed a mountain"
+     ],
+     "answer": "Flown in a balloon"
+    },
+    {
+     "q": "When did they take off?",
+     "options": [
+      "At sunrise",
+      "At noon",
+      "At night"
+     ],
+     "answer": "At sunrise"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r125",
+   "text": "The most unforgettable thing I've ever seen is a group of dolphins. We were on a small boat near Con Dao. Suddenly they jumped out of the water, very close to us. My son was so excited that he almost fell in. It lasted only one minute, but I'd love to see it again. The captain turned off the engine, and nobody spoke. I could only hear the water and my own heart. My daughter had a camera in her hand, but she forgot to use it, so we don't have a photo of that morning. I'm not sad about it. When we talk about the dolphins at dinner, everybody remembers them in a different way, and every story is true.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Where did they see the dolphins?",
+     "options": [
+      "In a zoo",
+      "Near Ha Long",
+      "Near Con Dao"
+     ],
+     "answer": "Near Con Dao"
+    },
+    {
+     "q": "How long did it last?",
+     "options": [
+      "One hour",
+      "One minute",
+      "All day"
+     ],
+     "answer": "One minute"
+    },
+    {
+     "q": "Why is there no photo of the dolphins?",
+     "options": [
+      "The camera was broken",
+      "The daughter forgot to take one",
+      "It was too dark"
+     ],
+     "answer": "The daughter forgot to take one"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đó là bộ phim hay nhất tôi từng xem.",
+    "answers": [
+     "That is the best movie I have ever seen.",
+     "It is the best movie I have ever seen.",
+     "That was the best movie I have ever seen.",
+     "It was the best movie I have ever seen.",
+     "It is the best film I have ever seen."
+    ]
+   },
+   {
+    "vi": "Tôi rất muốn đến đó lần nữa.",
+    "answers": [
+     "I would love to go there again.",
+     "I would love to go back there.",
+     "I would love to visit it again."
+    ]
+   },
+   {
+    "audio_id": "e125-d06",
+    "answers": [
+     "At first, yes. But the view was unforgettable."
+    ]
+   },
+   {
+    "audio_id": "e125-d03",
+    "answers": [
+     "No way! Where?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể trải nghiệm thú vị nhất của bạn. Bắt đầu bằng \"The most interesting thing I've ever done is...\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể cho nhau nghe trải nghiệm thú vị nhất",
+  "role": "một người bạn thích nghe chuyện lạ"
+ },
+ "pron": {
+  "title": "Rút gọn 've và 's",
+  "explain": "I've, we've: thêm âm /v/ thật nhẹ sau đại từ. he's, she's: thêm âm /z/. Bỏ mất âm này là người nghe tưởng bạn nói thì khác.",
+  "words": [
+   {
+    "id": "w21-01",
+    "en": "I've",
+    "ipa": "aɪv"
+   },
+   {
+    "id": "w21-02",
+    "en": "you've",
+    "ipa": "juːv"
+   },
+   {
+    "id": "w21-03",
+    "en": "we've",
+    "ipa": "wiːv"
+   },
+   {
+    "id": "w21-04",
+    "en": "he's",
+    "ipa": "hiːz"
+   },
+   {
+    "id": "w21-05",
+    "en": "she's",
+    "ipa": "ʃiːz"
+   },
+   {
+    "id": "w21-06",
+    "en": "they've",
+    "ipa": "ðeɪv"
+   }
+  ]
+ }
 }

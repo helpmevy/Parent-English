@@ -1,269 +1,465 @@
 {
-  "day": 77,
-  "month": 3,
-  "type": "learn",
-  "level": "A2",
-  "title": "Thứ tự sự kiện",
-  "hero": "🔢",
-  "goal": "Cuối ngày bạn có thể: kể một chuỗi sự việc theo thứ tự.",
-  "vocab": [
-    {
-      "id": "d077-v01",
-      "en": "first",
-      "vi": "đầu tiên",
-      "pron_vi": "phớt",
-      "emoji": "1️⃣"
-    },
-    {
-      "id": "d077-v02",
-      "en": "then",
-      "vi": "sau đó",
-      "pron_vi": "đen",
-      "emoji": "2️⃣"
-    },
-    {
-      "id": "d077-v03",
-      "en": "after that",
-      "vi": "sau đó nữa",
-      "pron_vi": "áp-tơ đát",
-      "emoji": "➡️"
-    },
-    {
-      "id": "d077-v04",
-      "en": "later",
-      "vi": "lát sau",
-      "pron_vi": "lây-tơ",
-      "emoji": "🕐"
-    },
-    {
-      "id": "d077-v05",
-      "en": "in the end",
-      "vi": "cuối cùng",
-      "pron_vi": "in đi en-đ",
-      "emoji": "🏁"
-    },
-    {
-      "id": "d077-v06",
-      "en": "before",
-      "vi": "trước khi",
-      "pron_vi": "bi-pho",
-      "emoji": "⏮️"
-    },
-    {
-      "id": "d077-v07",
-      "en": "after",
-      "vi": "sau khi",
-      "pron_vi": "áp-tơ",
-      "emoji": "⏭️"
-    },
-    {
-      "id": "d077-v08",
-      "en": "while",
-      "vi": "trong khi",
-      "pron_vi": "goai-ồ",
-      "emoji": "🔄"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d077-p01",
-      "en": "First, I woke up late.",
-      "vi": "Đầu tiên, tôi dậy trễ.",
-      "reply_en": "Oh no."
-    },
-    {
-      "id": "d077-p02",
-      "en": "Then I took a taxi to work.",
-      "vi": "Sau đó tôi đi taxi đến chỗ làm.",
-      "reply_en": "Was it expensive?"
-    },
-    {
-      "id": "d077-p03",
-      "en": "After that, I had a meeting.",
-      "vi": "Sau đó tôi có một cuộc họp.",
-      "reply_en": "How was it?"
-    },
-    {
-      "id": "d077-p04",
-      "en": "In the end, everything was OK.",
-      "vi": "Cuối cùng mọi thứ ổn.",
-      "reply_en": "Good."
-    }
-  ],
-  "grammar_tip": {
-    "title": "before / after / while",
-    "explain_vi": "before + việc (trước khi), after + việc (sau khi), while + việc đang diễn ra cùng lúc. Dùng chúng để nối hai việc trong một câu.",
-    "examples": [
-      "After I ate, I left.",
-      "While I was cooking, he called."
-    ]
+ "day": 77,
+ "month": 3,
+ "type": "learn",
+ "level": "A1+",
+ "title": "Chọn đồ và trả giá",
+ "hero": "🛒",
+ "goal": "So sánh để chọn món hợp nhất và hỏi giá tốt hơn.",
+ "vocab": [
+  {
+   "id": "e077-v01",
+   "en": "quality",
+   "vi": "chất lượng",
+   "emoji": "💠",
+   "ipa": "ˈkwɑːləti"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d077-v01",
-      "options": [
-        "in the end",
-        "before",
-        "first"
-      ],
-      "answer": "first"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d077-v08",
-      "options": [
-        "in the end",
-        "after that",
-        "while"
-      ],
-      "answer": "while"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d077-v07",
-      "options": [
-        "after that",
-        "while",
-        "after"
-      ],
-      "answer": "after"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d077-v02",
-      "options": [
-        "then",
-        "later",
-        "after"
-      ],
-      "answer": "then"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "while",
-          "trong khi"
-        ],
-        [
-          "in the end",
-          "cuối cùng"
-        ],
-        [
-          "after",
-          "sau khi"
-        ],
-        [
-          "later",
-          "lát sau"
-        ],
-        [
-          "after that",
-          "sau đó nữa"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "trước khi",
-      "options": [
-        "before",
-        "later",
-        "first"
-      ],
-      "answer": "before"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "sau khi",
-      "options": [
-        "after",
-        "first",
-        "later"
-      ],
-      "answer": "after"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đầu tiên, tôi dậy trễ.",
-      "words": [
-        "woke",
-        "late.",
-        "First,",
-        "I",
-        "up"
-      ],
-      "answer": "First, I woke up late."
-    },
-    {
-      "type": "arrange",
-      "vi": "Sau đó tôi đi taxi đến chỗ làm.",
-      "words": [
-        "to",
-        "I",
-        "took",
-        "Then",
-        "work.",
-        "taxi",
-        "a"
-      ],
-      "answer": "Then I took a taxi to work."
-    },
-    {
-      "type": "arrange",
-      "vi": "Sau đó tôi có một cuộc họp.",
-      "words": [
-        "After",
-        "a",
-        "that,",
-        "I",
-        "had",
-        "meeting."
-      ],
-      "answer": "After that, I had a meeting."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cuối cùng mọi thứ ổn.",
-      "words": [
-        "In",
-        "end,",
-        "OK.",
-        "was",
-        "the",
-        "everything"
-      ],
-      "answer": "In the end, everything was OK."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "First, I ____ up late.",
-      "options": [
-        "first",
-        "after",
-        "woke"
-      ],
-      "answer": "woke"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Then I ____ a taxi to work.",
-      "options": [
-        "later",
-        "before",
-        "took"
-      ],
-      "answer": "took"
-    }
-  ],
-  "review_from": [
-    75,
-    76
-  ],
-  "speaking": {
-    "scenario_vi": "Kể một chuỗi sự việc theo thứ tự",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 77/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Kể một chuỗi sự việc theo thứ tự\nTÌNH HUỐNG: Kể một chuỗi sự việc theo thứ tự. Bạn đóng vai người bạn nghe kể; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): First, I woke up late.; Then I took a taxi to work.; After that, I had a meeting.; In the end, everything was OK.; first; then; after that; later\nCỤM CŨ CẦN GÀI LẠI: I got lost yesterday.; I lost my phone.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e077-v02",
+   "en": "size",
+   "vi": "kích cỡ",
+   "emoji": "📏",
+   "ipa": "saɪz"
+  },
+  {
+   "id": "e077-v03",
+   "en": "silk",
+   "vi": "lụa",
+   "emoji": "🧣",
+   "ipa": "sɪlk"
+  },
+  {
+   "id": "e077-v04",
+   "en": "wood",
+   "vi": "gỗ",
+   "emoji": "🪵",
+   "ipa": "wʊd"
+  },
+  {
+   "id": "e077-v05",
+   "en": "handmade",
+   "vi": "làm thủ công",
+   "emoji": "🧶",
+   "ipa": "ˈhændmeɪd"
+  },
+  {
+   "id": "e077-v06",
+   "en": "bargain",
+   "vi": "món hời, mặc cả",
+   "emoji": "📉",
+   "ipa": "ˈbɑːrɡɪn"
+  },
+  {
+   "id": "e077-v07",
+   "en": "fair price",
+   "vi": "giá phải chăng",
+   "emoji": "🏷️",
+   "ipa": "fɛr praɪs"
+  },
+  {
+   "id": "e077-v08",
+   "en": "deal",
+   "vi": "thỏa thuận mua bán",
+   "emoji": "🤝",
+   "ipa": "diːl"
+  },
+  {
+   "id": "e077-v09",
+   "en": "both",
+   "vi": "cả hai",
+   "emoji": "✌️",
+   "ipa": "boʊθ"
+  },
+  {
+   "id": "e077-v10",
+   "en": "choose",
+   "vi": "chọn",
+   "emoji": "👉",
+   "ipa": "tʃuːz"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e077-p01",
+   "en": "Which is better, this one or that one?",
+   "vi": "Cái nào tốt hơn, cái này hay cái kia?",
+   "reply_en": "This one is better quality."
+  },
+  {
+   "id": "e077-p02",
+   "en": "That's too expensive for me.",
+   "vi": "Với tôi thế là đắt quá.",
+   "reply_en": "How much can you pay?"
+  },
+  {
+   "id": "e077-p03",
+   "en": "Can you give me a better price?",
+   "vi": "Bớt cho tôi được không?",
+   "reply_en": "Okay, ten dollars for two."
+  },
+  {
+   "id": "e077-p04",
+   "en": "I'll take both of them.",
+   "vi": "Tôi lấy cả hai.",
+   "reply_en": "Good choice!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "too, enough, a bit",
+  "explain_vi": "too + tính từ: quá mức. tính từ + enough: đủ. a bit + so sánh: hơn một chút.",
+  "examples": [
+   "too expensive",
+   "big enough",
+   "a bit cheaper"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e077-v01",
+   "say": "quality",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cả hai",
+    "chất lượng",
+    "thỏa thuận mua bán"
+   ],
+   "answer": "chất lượng",
+   "show": "quality: chất lượng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e077-v04",
+   "say": "wood",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "gỗ",
+    "chọn",
+    "giá phải chăng"
+   ],
+   "answer": "gỗ",
+   "show": "wood: gỗ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e077-v06",
+   "say": "bargain",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "bargain",
+    "handmade",
+    "fair price"
+   ],
+   "answer": "bargain",
+   "show": "bargain: món hời, mặc cả"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e077-v03",
+   "say": "silk",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "size",
+    "silk",
+    "deal"
+   ],
+   "answer": "silk",
+   "show": "silk: lụa"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "size",
+     "kích cỡ"
+    ],
+    [
+     "bargain",
+     "món hời, mặc cả"
+    ],
+    [
+     "quality",
+     "chất lượng"
+    ],
+    [
+     "both",
+     "cả hai"
+    ],
+    [
+     "silk",
+     "lụa"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cả hai",
+   "options": [
+    "fair price",
+    "both",
+    "choose"
+   ],
+   "answer": "both"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "kích cỡ",
+   "options": [
+    "fair price",
+    "size",
+    "bargain"
+   ],
+   "answer": "size"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can you make it a ___ cheaper?",
+   "options": [
+    "bit",
+    "few",
+    "much"
+   ],
+   "answer": "bit",
+   "show": "Can you make it a bit cheaper?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This shirt isn't big ___.",
+   "options": [
+    "too",
+    "very",
+    "enough"
+   ],
+   "answer": "enough",
+   "show": "This shirt isn't big enough."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ one do you prefer?",
+   "options": [
+    "Where",
+    "Which",
+    "Who"
+   ],
+   "answer": "Which",
+   "show": "Which one do you prefer?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's ___ expensive. I can't buy it.",
+   "options": [
+    "much",
+    "too",
+    "enough"
+   ],
+   "answer": "too",
+   "show": "It's too expensive. I can't buy it."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bớt cho tôi được không?",
+   "words": [
+    "price",
+    "you",
+    "give",
+    "me",
+    "Can",
+    "a",
+    "better"
+   ],
+   "answer": "Can you give me a better price",
+   "show": "Can you give me a better price?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Cái nào tốt hơn, cái này hay cái kia?",
+   "words": [
+    "this",
+    "better",
+    "one",
+    "is",
+    "which",
+    "one",
+    "or",
+    "that"
+   ],
+   "answer": "which is better this one or that one",
+   "show": "Which is better, this one or that one?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e077-p03",
+   "say": "Can you give me a better price?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Can you give me a better price?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e077-d01",
+     "who": "A",
+     "en": "How much is this silk scarf?",
+     "vi": "Khăn lụa này bao nhiêu?"
+    },
+    {
+     "id": "e077-d02",
+     "who": "B",
+     "en": "Fifteen dollars. It's handmade.",
+     "vi": "Mười lăm đô. Hàng làm tay đấy."
+    },
+    {
+     "id": "e077-d03",
+     "who": "A",
+     "en": "Hmm. That one is cheaper.",
+     "vi": "Ừm. Cái kia rẻ hơn."
+    },
+    {
+     "id": "e077-d04",
+     "who": "B",
+     "en": "Yes, but this one is softer and better.",
+     "vi": "Vâng, nhưng cái này mềm hơn, tốt hơn."
+    },
+    {
+     "id": "e077-d05",
+     "who": "A",
+     "en": "Can you give me a better price for two?",
+     "vi": "Lấy hai cái bớt được không?"
+    },
+    {
+     "id": "e077-d06",
+     "who": "B",
+     "en": "Okay, twenty-five for both. Deal?",
+     "vi": "Được, hai lăm đô cả hai. Chốt nhé?"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Khăn lụa giá ban đầu bao nhiêu?",
+     "options": [
+      "25 đô",
+      "15 đô",
+      "10 đô"
+     ],
+     "answer": "15 đô"
+    },
+    {
+     "q": "Giá cuối cho hai cái là bao nhiêu?",
+     "options": [
+      "30 đô",
+      "20 đô",
+      "25 đô"
+     ],
+     "answer": "25 đô"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r077",
+   "text": "I wanted a present for my foreign friend. A wooden box was beautiful but too heavy. A silk bag was lighter and cheaper. In the end, I chose the bag, because it is small enough to carry on a plane.",
+   "vi": "Tôi muốn tìm quà cho bạn nước ngoài. Hộp gỗ đẹp nhưng nặng quá. Túi lụa nhẹ hơn, rẻ hơn. Cuối cùng tôi chọn túi vì đủ nhỏ để mang lên máy bay.",
+   "questions": [
+    {
+     "q": "Vì sao không mua hộp gỗ?",
+     "options": [
+      "đắt quá",
+      "nặng quá",
+      "xấu quá"
+     ],
+     "answer": "nặng quá"
+    },
+    {
+     "q": "Món quà được chọn là gì?",
+     "options": [
+      "khăn",
+      "túi lụa",
+      "hộp gỗ"
+     ],
+     "answer": "túi lụa"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cái này đắt quá.",
+    "answers": [
+     "This is too expensive.",
+     "It is too expensive."
+    ]
+   },
+   {
+    "vi": "Bạn bớt giá được không?",
+    "answers": [
+     "Can you give me a better price?",
+     "Can you make it cheaper?",
+     "Can you lower the price?",
+     "Can you give me a discount?"
+    ]
+   },
+   {
+    "audio_id": "e077-d01",
+    "answers": [
+     "How much is this silk scarf?"
+    ]
+   },
+   {
+    "audio_id": "e077-d03",
+    "answers": [
+     "Hmm. That one is cheaper."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "That's too expensive for me.",
+    "I'll take both of them."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Mua quà ở chợ du lịch và trả giá",
+  "role": "người bán hàng lưu niệm"
+ },
+ "pron": {
+  "title": "Âm /ʊ/ và /uː/",
+  "explain": "look, good đọc ngắn, môi hơi tròn; food, two đọc dài, môi tròn và đưa ra trước.",
+  "words": [
+   {
+    "id": "w13-01",
+    "en": "look",
+    "ipa": "lʊk"
+   },
+   {
+    "id": "w13-02",
+    "en": "good",
+    "ipa": "ɡʊd"
+   },
+   {
+    "id": "w13-03",
+    "en": "book",
+    "ipa": "bʊk"
+   },
+   {
+    "id": "w13-04",
+    "en": "food",
+    "ipa": "fuːd"
+   },
+   {
+    "id": "w13-05",
+    "en": "two",
+    "ipa": "tuː"
+   },
+   {
+    "id": "w13-06",
+    "en": "school",
+    "ipa": "skuːl"
+   }
+  ]
+ }
 }

@@ -1,296 +1,831 @@
 {
-  "day": 180,
-  "month": 6,
-  "type": "test",
-  "level": "B1",
-  "title": "Kiểm tra cuối kỳ",
-  "hero": "🏆",
-  "goal": "Hoàn thành bài kiểm tra nói 15 phút và biết mình đang ở đâu.",
-  "vocab": [
-    {
-      "id": "d175-v01",
-      "en": "let me start by",
-      "vi": "để tôi bắt đầu bằng",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d175-v02",
-      "en": "background",
-      "vi": "xuất thân, nền tảng",
-      "emoji": "🎤"
-    },
-    {
-      "id": "d176-v01",
-      "en": "on the one hand",
-      "vi": "một mặt",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d176-v02",
-      "en": "on the other hand",
-      "vi": "mặt khác",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d177-v01",
-      "en": "by the way",
-      "vi": "nhân tiện",
-      "emoji": "💬"
-    },
-    {
-      "id": "d177-v02",
-      "en": "speaking of",
-      "vi": "nói đến",
-      "emoji": "💬"
-    },
-    {
-      "id": "d178-v01",
-      "en": "common mistake",
-      "vi": "lỗi hay gặp",
-      "emoji": "🔍"
-    },
-    {
-      "id": "d178-v02",
-      "en": "correct",
-      "vi": "đúng, sửa",
-      "emoji": "🔍"
-    },
-    {
-      "id": "d179-v01",
-      "en": "I'd like to talk about",
-      "vi": "tôi muốn nói về",
-      "emoji": "🎯"
-    },
-    {
-      "id": "d179-v02",
-      "en": "my topic is",
-      "vi": "chủ đề của tôi là",
-      "emoji": "🎯"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d153-p01",
-      "en": "My hometown is surrounded by mountains.",
-      "vi": "Quê tôi được bao quanh bởi núi.",
-      "reply_en": "It sounds beautiful."
-    },
-    {
-      "id": "d159-p01",
-      "en": "How do you say this in English?",
-      "vi": "Cái này nói tiếng Anh thế nào?",
-      "reply_en": "You say umbrella."
-    },
-    {
-      "id": "d165-p01",
-      "en": "There's a power cut in my house.",
-      "vi": "Nhà tôi bị cúp điện.",
-      "reply_en": "Is it the whole building?"
-    },
-    {
-      "id": "d171-p01",
-      "en": "I've had a headache for three days.",
-      "vi": "Tôi bị đau đầu ba ngày rồi.",
-      "reply_en": "Have you taken any medicine?"
-    },
-    {
-      "id": "d177-p01",
-      "en": "By the way, how was your weekend?",
-      "vi": "Nhân tiện, cuối tuần của bạn thế nào?",
-      "reply_en": "It was great."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Chuẩn bị kiểm tra",
-    "explain_vi": "Hôm nay làm bài kiểm tra nói. Đừng lo sai, mục đích là biết mình cần ôn gì. Trả lời bằng câu rõ, đầy đủ.",
-    "examples": []
+ "day": 180,
+ "month": 6,
+ "type": "test",
+ "level": "A2+",
+ "title": "Kiểm tra giữa năm (A2)",
+ "hero": "🎯",
+ "goal": "Kiểm tra từ, ngữ pháp, nghe, đọc, viết và nói của cả tháng.",
+ "vocab": [
+  {
+   "id": "e170-v02",
+   "en": "refuse",
+   "vi": "từ chối",
+   "emoji": "🙅",
+   "ipa": "rɪˈfjuːz"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d176-v01",
-      "options": [
-        "my topic is",
-        "on the one hand",
-        "on the other hand"
-      ],
-      "answer": "on the one hand"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d178-v01",
-      "options": [
-        "common mistake",
-        "I'd like to talk about",
-        "correct"
-      ],
-      "answer": "common mistake"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d179-v02",
-      "options": [
-        "my topic is",
-        "on the one hand",
-        "background"
-      ],
-      "answer": "my topic is"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d177-v02",
-      "options": [
-        "on the one hand",
-        "speaking of",
-        "my topic is"
-      ],
-      "answer": "speaking of"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "common mistake",
-          "lỗi hay gặp"
-        ],
-        [
-          "let me start by",
-          "để tôi bắt đầu bằng"
-        ],
-        [
-          "I'd like to talk about",
-          "tôi muốn nói về"
-        ],
-        [
-          "background",
-          "xuất thân, nền tảng"
-        ],
-        [
-          "on the other hand",
-          "mặt khác"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tôi muốn nói về",
-      "options": [
-        "common mistake",
-        "I'd like to talk about",
-        "let me start by"
-      ],
-      "answer": "I'd like to talk about"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đúng, sửa",
-      "options": [
-        "on the other hand",
-        "correct",
-        "background"
-      ],
-      "answer": "correct"
-    },
-    {
-      "type": "arrange",
-      "vi": "Quê tôi được bao quanh bởi núi.",
-      "words": [
-        "My",
-        "by",
-        "surrounded",
-        "hometown",
-        "is",
-        "mountains."
-      ],
-      "answer": "My hometown is surrounded by mountains."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cái này nói tiếng Anh thế nào?",
-      "words": [
-        "English?",
-        "say",
-        "How",
-        "this",
-        "you",
-        "do",
-        "in"
-      ],
-      "answer": "How do you say this in English?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Nhà tôi bị cúp điện.",
-      "words": [
-        "cut",
-        "power",
-        "my",
-        "house.",
-        "There's",
-        "in",
-        "a"
-      ],
-      "answer": "There's a power cut in my house."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi bị đau đầu ba ngày rồi.",
-      "words": [
-        "days.",
-        "had",
-        "I've",
-        "a",
-        "three",
-        "for",
-        "headache"
-      ],
-      "answer": "I've had a headache for three days."
-    },
-    {
-      "type": "arrange",
-      "vi": "Nhân tiện, cuối tuần của bạn thế nào?",
-      "words": [
-        "the",
-        "your",
-        "how",
-        "weekend?",
-        "was",
-        "way,",
-        "By"
-      ],
-      "answer": "By the way, how was your weekend?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "My hometown is ____ by mountains.",
-      "options": [
-        "correct",
-        "surrounded",
-        "background"
-      ],
-      "answer": "surrounded"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How do you ____ this in English?",
-      "options": [
-        "say",
-        "correct",
-        "background"
-      ],
-      "answer": "say"
-    }
-  ],
-  "review_from": [
-    175,
-    176,
-    177,
-    178,
-    179
-  ],
-  "speaking": {
-    "scenario_vi": "Kiểm tra cuối kỳ",
-    "minutes": 20,
-    "prompt": "Bạn là giám khảo tiếng Anh chuyên nghiệp, thân thiện, quen đánh giá người lớn Việt Nam học theo lộ trình. Hôm nay là NGÀY 180/180: KIỂM TRA CUỐI KỲ, trình độ B1, thời lượng khoảng 15 phút.\n\nNHIỆM VỤ: phỏng vấn học viên bằng tiếng Anh, hỏi lần lượt khoảng 10-12 câu về các chủ đề: Kể chuyện có mốc thời gian; Giải thích cách làm một việc; Khi quên từ; Cấp cứu; Chuyến bay trễ; Mô phỏng: tiệc ở nhà bạn; Mô phỏng: phỏng vấn xin việc; Hội thoại tự do 20 phút. Câu hỏi tăng dần độ khó.\n\nQUY TẮC:\n1. Nói chậm và rõ. Nếu học viên không hiểu, nhắc lại chậm hơn một lần.\n2. TRONG KHI KIỂM TRA không sửa lỗi, chỉ ghi nhận. Có thể động viên ngắn.\n3. Nếu học viên im lặng quá lâu, gợi ý 1 câu mẫu rồi chuyển câu khác.\n4. Kết thúc, nhận xét bằng tiếng Việt: chấm trên 10 cho 4 tiêu chí (phát âm, từ vựng, ngữ pháp, phản xạ và độ trôi chảy), liệt kê 5 lỗi hay gặp nhất, nêu 3 chủ đề nên ôn lại nếu điểm thấp, và kết luận: ĐẠT (trên 6/10) hoặc CẦN ÔN LẠI TRƯỚC KHI SANG GIAI ĐOẠN SAU. Vì đây là bài cuối kỳ, hãy ước lượng trình độ hiện tại của học viên theo khung CEFR (A2 hay B1) và đề xuất 3 việc nên làm tiếp để giữ và nâng cao tiếng Anh.\n5. Bắt đầu ngay bằng lời chào và câu hỏi đầu tiên."
+  {
+   "id": "e160-v08",
+   "en": "instead of",
+   "vi": "thay vì",
+   "emoji": "🔄",
+   "ipa": "ɪnˈstɛd ʌv"
+  },
+  {
+   "id": "e166-v10",
+   "en": "accent",
+   "vi": "giọng vùng miền",
+   "emoji": "🗣️",
+   "ipa": "ˈæksənt"
+  },
+  {
+   "id": "e179-v07",
+   "en": "second helping",
+   "vi": "phần ăn thêm",
+   "emoji": "➕",
+   "ipa": "ˈsɛkənd ˈhɛlpɪŋ"
+  },
+  {
+   "id": "e162-v08",
+   "en": "website",
+   "vi": "trang web",
+   "emoji": "🌐",
+   "ipa": "ˈwɛbsaɪt"
+  },
+  {
+   "id": "e166-v06",
+   "en": "community",
+   "vi": "cộng đồng",
+   "emoji": "🤝",
+   "ipa": "kəˈmjuːnɪti"
+  },
+  {
+   "id": "e168-v06",
+   "en": "boil",
+   "vi": "luộc, đun sôi",
+   "emoji": "♨️",
+   "ipa": "bɔɪl"
+  },
+  {
+   "id": "e157-v03",
+   "en": "give me a hand",
+   "vi": "giúp một tay",
+   "emoji": "✋",
+   "ipa": "ɡɪv miː ə hænd"
+  },
+  {
+   "id": "e174-v11",
+   "en": "serious",
+   "vi": "nghiêm trọng, nghiêm túc",
+   "emoji": "😐",
+   "ipa": "ˈsɪriəs"
+  },
+  {
+   "id": "e166-v02",
+   "en": "miss my family",
+   "vi": "nhớ gia đình",
+   "emoji": "🥺",
+   "ipa": "mɪs maɪ ˈfæmɪli"
+  },
+  {
+   "id": "e178-v07",
+   "en": "in five years",
+   "vi": "trong năm năm nữa",
+   "emoji": "🗓️",
+   "ipa": "ɪn faɪv jɪrz"
+  },
+  {
+   "id": "e168-v09",
+   "en": "chop",
+   "vi": "thái, băm",
+   "emoji": "🔪",
+   "ipa": "tʃɑːp"
+  },
+  {
+   "id": "e159-v07",
+   "en": "cable",
+   "vi": "dây cáp",
+   "emoji": "🪢",
+   "ipa": "ˈkeɪbəl"
+  },
+  {
+   "id": "e170-v09",
+   "en": "seem to",
+   "vi": "có vẻ như",
+   "emoji": "🌫️",
+   "ipa": "siːm tuː"
+  },
+  {
+   "id": "e168-v05",
+   "en": "pot",
+   "vi": "cái nồi",
+   "emoji": "🍲",
+   "ipa": "pɑːt"
+  },
+  {
+   "id": "e153-v09",
+   "en": "within",
+   "vi": "trong vòng",
+   "emoji": "⏱️",
+   "ipa": "wɪˈðɪn"
+  },
+  {
+   "id": "e168-v03",
+   "en": "kettle",
+   "vi": "ấm đun nước",
+   "emoji": "~kettle",
+   "ipa": "ˈkɛtəl"
+  },
+  {
+   "id": "e178-v10",
+   "en": "backup plan",
+   "vi": "phương án dự phòng",
+   "emoji": "☂️",
+   "ipa": "ˈbækʌp plæn"
+  },
+  {
+   "id": "e167-v07",
+   "en": "math",
+   "vi": "môn toán",
+   "emoji": "➗",
+   "ipa": "mæθ"
+  },
+  {
+   "id": "e171-v03",
+   "en": "afraid of",
+   "vi": "sợ hãi trước",
+   "emoji": "😨",
+   "ipa": "əˈfreɪd ʌv"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e153-p01",
+   "en": "My suitcase didn't arrive.",
+   "vi": "Vali của tôi không đến.",
+   "reply_en": "Can I see your baggage tag?"
+  },
+  {
+   "id": "e159-p01",
+   "en": "The internet has been down since this morning.",
+   "vi": "Mạng mất từ sáng đến giờ.",
+   "reply_en": "Have you restarted the router?"
+  },
+  {
+   "id": "e169-p04",
+   "en": "I suggest leaving early.",
+   "vi": "Tôi đề xuất đi sớm.",
+   "reply_en": "Good idea."
+  },
+  {
+   "id": "e177-p03",
+   "en": "My father gave a short speech and cried.",
+   "vi": "Bố tôi phát biểu ngắn rồi khóc.",
+   "reply_en": "How touching."
+  },
+  {
+   "id": "e159-p02",
+   "en": "The red light is blinking.",
+   "vi": "Đèn đỏ đang nhấp nháy.",
+   "reply_en": "Please unplug it for a minute."
+  },
+  {
+   "id": "e151-p03",
+   "en": "It turned out we live on the same street.",
+   "vi": "Hóa ra chúng tôi ở cùng một phố.",
+   "reply_en": "No way!"
+  },
+  {
+   "id": "e164-p04",
+   "en": "What did you use to do for fun?",
+   "vi": "Ngày xưa bạn giải trí bằng gì?",
+   "reply_en": "We played in the rice fields."
+  },
+  {
+   "id": "e165-p04",
+   "en": "Compared with ten years ago, I'm much happier.",
+   "vi": "So với mười năm trước, tôi vui hơn nhiều.",
+   "reply_en": "I'm glad."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Những điểm đã học tháng này",
+  "explain_vi": "Động từ + V-ing • Động từ + to • Giới từ + V-ing • to + nguyên mẫu và for + V-ing • the more..., the more... • Sắp xếp phần giới thiệu • get along, take turns, make up • Tường thuật sự kiện • Chọn cách nói tương lai • Mời và từ chối lịch sự",
+  "examples": [
+   "I've worked there for ten years.",
+   "We get along fine.",
+   "The party was held outside.",
+   "We're flying on Monday.",
+   "Can I get you a drink?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e168-v06",
+   "say": "boil",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "♨️",
+    "🔪",
+    "😐",
+    "~kettle"
+   ],
+   "answer": "♨️",
+   "show": "boil: luộc, đun sôi"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e168-v03",
+   "say": "kettle",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🌐",
+    "~kettle",
+    "😐",
+    "🍲"
+   ],
+   "answer": "~kettle",
+   "show": "kettle: ấm đun nước"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e174-v11",
+   "say": "serious",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nghiêm trọng, nghiêm túc",
+    "nhớ gia đình",
+    "từ chối"
+   ],
+   "answer": "nghiêm trọng, nghiêm túc",
+   "show": "serious: nghiêm trọng, nghiêm túc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e170-v02",
+   "say": "refuse",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "từ chối",
+    "trong vòng",
+    "giúp một tay"
+   ],
+   "answer": "từ chối",
+   "show": "refuse: từ chối"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e179-v07",
+   "say": "second helping",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phần ăn thêm",
+    "ấm đun nước",
+    "từ chối"
+   ],
+   "answer": "phần ăn thêm",
+   "show": "second helping: phần ăn thêm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e166-v02",
+   "say": "miss my family",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "instead of",
+    "miss my family",
+    "give me a hand"
+   ],
+   "answer": "miss my family",
+   "show": "miss my family: nhớ gia đình"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e153-v09",
+   "say": "within",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "second helping",
+    "within",
+    "give me a hand"
+   ],
+   "answer": "within",
+   "show": "within: trong vòng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "accent",
+     "giọng vùng miền"
+    ],
+    [
+     "refuse",
+     "từ chối"
+    ],
+    [
+     "miss my family",
+     "nhớ gia đình"
+    ],
+    [
+     "give me a hand",
+     "giúp một tay"
+    ],
+    [
+     "kettle",
+     "ấm đun nước"
+    ]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "math",
+     "môn toán"
+    ],
+    [
+     "boil",
+     "luộc, đun sôi"
+    ],
+    [
+     "chop",
+     "thái, băm"
+    ],
+    [
+     "community",
+     "cộng đồng"
+    ],
+    [
+     "within",
+     "trong vòng"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trong năm năm nữa",
+   "options": [
+    "cable",
+    "in five years",
+    "give me a hand"
+   ],
+   "answer": "in five years"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thái, băm",
+   "options": [
+    "website",
+    "math",
+    "chop"
+   ],
+   "answer": "chop"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "luộc, đun sôi",
+   "options": [
+    "boil",
+    "pot",
+    "give me a hand"
+   ],
+   "answer": "boil"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The city isn't ___ quiet as my village.",
+   "options": [
+    "more",
+    "than",
+    "as"
+   ],
+   "answer": "as",
+   "show": "The city isn't as quiet as my village."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "\"Do you mind if I sit here?\" \"No, ___ ahead.\"",
+   "options": [
+    "go",
+    "take",
+    "do"
+   ],
+   "answer": "go",
+   "show": "\"Do you mind if I sit here?\" \"No, go ahead.\""
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She managed ___ the last train.",
+   "options": [
+    "catch",
+    "to catch",
+    "catching"
+   ],
+   "answer": "to catch",
+   "show": "She managed to catch the last train."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The wedding ___ held in a small garden.",
+   "options": [
+    "was",
+    "did",
+    "has"
+   ],
+   "answer": "was",
+   "show": "The wedding was held in a small garden."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My bag didn't come ___ on the belt.",
+   "options": [
+    "out",
+    "from",
+    "of"
+   ],
+   "answer": "out",
+   "show": "My bag didn't come out on the belt."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "\"Don't you like coffee?\" \"___. I drink it every day.\"",
+   "options": [
+    "Yes, I do",
+    "No, I do",
+    "No, I don't"
+   ],
+   "answer": "Yes, I do",
+   "show": "\"Don't you like coffee?\" \"Yes, I do. I drink it every day.\""
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We ___ to Da Lat once, last year.",
+   "options": [
+    "used to go",
+    "use to go",
+    "went"
+   ],
+   "answer": "went",
+   "show": "We went to Da Lat once, last year."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would you mind ___ seats with me?",
+   "options": [
+    "switch",
+    "to switch",
+    "switching"
+   ],
+   "answer": "switching",
+   "show": "Would you mind switching seats with me?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If I ___ enough money, I'll buy a boat.",
+   "options": [
+    "had",
+    "have",
+    "will have"
+   ],
+   "answer": "have",
+   "show": "If I have enough money, I'll buy a boat."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I called ___ ask about the price.",
+   "options": [
+    "for",
+    "so",
+    "to"
+   ],
+   "answer": "to",
+   "show": "I called to ask about the price."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ngày xưa bạn giải trí bằng gì?",
+   "words": [
+    "what",
+    "use",
+    "you",
+    "fun",
+    "to",
+    "do",
+    "did",
+    "for"
+   ],
+   "answer": "what did you use to do for fun",
+   "show": "What did you use to do for fun?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Mạng mất từ sáng đến giờ.",
+   "words": [
+    "has",
+    "been",
+    "down",
+    "the",
+    "since",
+    "internet",
+    "morning",
+    "this"
+   ],
+   "answer": "the internet has been down since this morning",
+   "show": "The internet has been down since this morning.",
+   "also": [
+    "this morning the internet has been down since"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Đèn đỏ đang nhấp nháy.",
+   "words": [
+    "the",
+    "red",
+    "light",
+    "blinking",
+    "is"
+   ],
+   "answer": "the red light is blinking",
+   "show": "The red light is blinking."
+  },
+  {
+   "type": "type",
+   "audio_id": "e159-p02",
+   "say": "The red light is blinking.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The red light is blinking."
+  }
+ ],
+ "review_from": [
+  175,
+  176,
+  177,
+  178,
+  179
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e154-d01",
+     "who": "A",
+     "en": "Oh no! Are you all right?",
+     "vi": "Trời ơi! Anh có sao không?"
+    },
+    {
+     "id": "e154-d02",
+     "who": "B",
+     "en": "I think so. My knee hurts a little.",
+     "vi": "Chắc không sao. Hơi đau đầu gối."
+    },
+    {
+     "id": "e154-d03",
+     "who": "A",
+     "en": "I'm really sorry. I didn't see your signal.",
+     "vi": "Tôi thật xin lỗi. Tôi không thấy xi nhan của anh."
+    },
+    {
+     "id": "e154-d04",
+     "who": "B",
+     "en": "There's a scratch here, and the mirror is broken.",
+     "vi": "Có vết xước ở đây, gương thì vỡ."
+    },
+    {
+     "id": "e154-d05",
+     "who": "A",
+     "en": "My insurance will pay for that.",
+     "vi": "Bảo hiểm của tôi sẽ trả."
+    },
+    {
+     "id": "e154-d06",
+     "who": "B",
+     "en": "Let's take photos and exchange numbers.",
+     "vi": "Mình chụp ảnh và lưu số nhau."
+    },
+    {
+     "id": "e154-d07",
+     "who": "A",
+     "en": "Good. That man saw everything, too.",
+     "vi": "Được. Anh kia cũng chứng kiến hết."
+    },
+    {
+     "id": "e179-d01",
+     "who": "A",
+     "en": "Welcome! Please come in. You can leave your shoes here.",
+     "vi": "Chào mừng! Mời vào. Bạn để giày ở đây nhé."
+    },
+    {
+     "id": "e179-d02",
+     "who": "B",
+     "en": "Thank you. Something smells wonderful.",
+     "vi": "Cảm ơn. Thơm quá."
+    },
+    {
+     "id": "e179-d03",
+     "who": "A",
+     "en": "It's fish cooked with pineapple. Have you tried it?",
+     "vi": "Cá kho dứa đấy. Bạn ăn bao giờ chưa?"
+    },
+    {
+     "id": "e179-d04",
+     "who": "B",
+     "en": "Never. How do I eat this?",
+     "vi": "Chưa bao giờ. Món này ăn thế nào?"
+    },
+    {
+     "id": "e179-d05",
+     "who": "A",
+     "en": "Dip it in this sauce. Be careful, it's spicy.",
+     "vi": "Chấm vào bát này. Cẩn thận, cay đấy."
+    },
+    {
+     "id": "e179-d06",
+     "who": "B",
+     "en": "Wow. It's hot, but I can't stop!",
+     "vi": "Ôi. Cay mà không dừng được!"
+    },
+    {
+     "id": "e179-d07",
+     "who": "A",
+     "en": "Then have a second helping. There's plenty.",
+     "vi": "Thế ăn thêm đi. Còn nhiều lắm."
+    }
+   ],
+   "questions": [
+    {
+     "q": "What is damaged?",
+     "options": [
+      "The mirror, with a scratch",
+      "The engine",
+      "The window"
+     ],
+     "answer": "The mirror, with a scratch"
+    },
+    {
+     "q": "Who will pay?",
+     "options": [
+      "Nobody",
+      "The witness",
+      "The insurance company"
+     ],
+     "answer": "The insurance company"
+    },
+    {
+     "q": "What does the host serve?",
+     "options": [
+      "Beef noodles",
+      "Fish with pineapple",
+      "Chicken soup"
+     ],
+     "answer": "Fish with pineapple"
+    },
+    {
+     "q": "What does the guest think?",
+     "options": [
+      "It is too salty",
+      "It is spicy but very good",
+      "It is cold"
+     ],
+     "answer": "It is spicy but very good"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r180",
+   "text": "Six months have passed since Lan started her English lessons. In January she couldn't even say her address. This week something unusual happened. A young man from Spain was standing in the rain outside her shop, looking at a map that was falling apart. She invited him in. \"I've lost my bag,\" he said, \"and my phone is dead.\" Lan gave him a towel and some hot tea. Then she called the bus company, explained the problem in Vietnamese, and told him the answer in English. The bag was at the station. Before he left, the young man asked, \"Have you lived abroad? Your English is really clear.\" Lan laughed. \"I've never been farther than Da Nang,\" she said. \"But I'm going to.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What was wrong with the young man?",
+     "options": [
+      "He was ill",
+      "He missed a flight",
+      "He lost his bag and his phone was dead"
+     ],
+     "answer": "He lost his bag and his phone was dead"
+    },
+    {
+     "q": "What did Lan do for him?",
+     "options": [
+      "Drove him home",
+      "Sold him a map",
+      "Gave him tea and called the bus company"
+     ],
+     "answer": "Gave him tea and called the bus company"
+    },
+    {
+     "q": "Has Lan lived abroad?",
+     "options": [
+      "No",
+      "Yes, in Spain",
+      "Yes, in Da Nang"
+     ],
+     "answer": "No"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tệ hơn nữa là trời bắt đầu mưa.",
+    "answers": [
+     "To make things worse, it started to rain.",
+     "To make things worse, it started raining."
+    ]
+   },
+   {
+    "vi": "Năm sau tôi định sửa nhà.",
+    "answers": [
+     "I am going to renovate my house next year.",
+     "Next year I am going to renovate my house.",
+     "I plan to renovate my house next year."
+    ]
+   },
+   {
+    "vi": "Hóa ra chúng tôi là họ hàng.",
+    "answers": [
+     "It turned out we are relatives.",
+     "It turned out that we were relatives.",
+     "It turned out we were relatives."
+    ]
+   },
+   {
+    "vi": "Bạn giao đến khách sạn được không?",
+    "answers": [
+     "Can you deliver it to my hotel?",
+     "Can you deliver it to the hotel?",
+     "Could you deliver it to my hotel?",
+     "Could you deliver it to the hotel?",
+     "Can you send it to the hotel?",
+     "Can you send it to my hotel?"
+    ]
+   },
+   {
+    "vi": "Về đến nhà tôi nhẹ cả người.",
+    "answers": [
+     "I was relieved when I got home.",
+     "I felt relieved when I got home."
+    ]
+   },
+   {
+    "vi": "Tôi học tiếng Anh để nói chuyện với con rể.",
+    "answers": [
+     "I learn English to talk to my son-in-law.",
+     "I study English to talk to my son-in-law.",
+     "I am learning English to talk to my son-in-law.",
+     "I learn English to talk with my son-in-law.",
+     "I am learning English to talk with my son-in-law."
+    ]
+   },
+   {
+    "audio_id": "e154-d04",
+    "answers": [
+     "There's a scratch here, and the mirror is broken."
+    ]
+   },
+   {
+    "audio_id": "e154-d06",
+    "answers": [
+     "Let's take photos and exchange numbers."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết về cuộc sống của bạn ngày trước, bây giờ và dự định sáu tháng tới.",
+   "size": "5–6 câu",
+   "words": 40
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phỏng vấn kiểm tra tháng 6: Sau giới từ dùng V-ing, Để làm gì: to và for, Nhìn lại việc học tiếng Anh, Giới thiệu bản thân thật đầy đủ, Đời sống gia đình tôi, Một sự kiện đáng nhớ, Kế hoạch cho tương lai, Đón khách nước ngoài đến nhà",
+  "role": "giám khảo thân thiện"
+ },
+ "pron": {
+  "title": "Ôn âm cuối -s và -ed",
+  "explain": "-s đọc /s/, /z/ hoặc /ɪz/; -ed đọc /t/, /d/ hoặc /ɪd/. Đây là hai lỗi người Việt hay mắc nhất, hãy đọc chậm và đủ.",
+  "words": [
+   {
+    "id": "w30-01",
+    "en": "books",
+    "ipa": "bʊks"
+   },
+   {
+    "id": "w30-02",
+    "en": "dogs",
+    "ipa": "dɑːɡz"
+   },
+   {
+    "id": "w30-03",
+    "en": "buses",
+    "ipa": "ˈbʌsɪz"
+   },
+   {
+    "id": "w30-04",
+    "en": "walked",
+    "ipa": "wɔːkt"
+   },
+   {
+    "id": "w30-05",
+    "en": "played",
+    "ipa": "pleɪd"
+   },
+   {
+    "id": "w30-06",
+    "en": "wanted",
+    "ipa": "ˈwɑːntɪd"
+   }
+  ]
+ }
 }

@@ -1,0 +1,476 @@
+{
+ "day": 259,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Tuy nhiên, vì vậy",
+ "hero": "🔗",
+ "goal": "Nối các câu bằng từ nối trang trọng: however, therefore.",
+ "vocab": [
+  {
+   "id": "e259-v01",
+   "en": "however",
+   "vi": "tuy nhiên",
+   "emoji": "↔️",
+   "ipa": "haʊˈɛvər"
+  },
+  {
+   "id": "e259-v02",
+   "en": "therefore",
+   "vi": "bởi thế",
+   "emoji": "➡️",
+   "ipa": "ˈðɛrfɔːr"
+  },
+  {
+   "id": "e259-v03",
+   "en": "moreover",
+   "vi": "hơn thế nữa",
+   "emoji": "➕",
+   "ipa": "mɔːˈroʊvər"
+  },
+  {
+   "id": "e259-v04",
+   "en": "nevertheless",
+   "vi": "dẫu vậy",
+   "emoji": "🔀",
+   "ipa": "ˌnɛvərðəˈlɛs"
+  },
+  {
+   "id": "e259-v05",
+   "en": "on the contrary",
+   "vi": "hoàn toàn ngược lại",
+   "emoji": "↩️",
+   "ipa": "ɔːn ðə ˈkɑːntrɛri"
+  },
+  {
+   "id": "e259-v06",
+   "en": "consequently",
+   "vi": "hệ quả là",
+   "emoji": "🔚",
+   "ipa": "ˈkɑːnsɪkwəntli"
+  },
+  {
+   "id": "e259-v07",
+   "en": "formal",
+   "vi": "trang trọng",
+   "emoji": "👔",
+   "ipa": "ˈfɔːrməl"
+  },
+  {
+   "id": "e259-v08",
+   "en": "argument",
+   "vi": "lý lẽ",
+   "emoji": "🗣️",
+   "ipa": "ˈɑːrɡjuːmənt"
+  },
+  {
+   "id": "e259-v09",
+   "en": "conclude",
+   "vi": "đi đến kết luận",
+   "emoji": "🏁",
+   "ipa": "kəŋˈkluːd"
+  },
+  {
+   "id": "e259-v10",
+   "en": "resident",
+   "vi": "cư dân",
+   "emoji": "🏢",
+   "ipa": "ˈrɛzɪdənt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e259-p01",
+   "en": "The elevator is old. However, it still works.",
+   "vi": "Thang máy cũ rồi. Tuy nhiên vẫn chạy.",
+   "reply_en": "For how long?"
+  },
+  {
+   "id": "e259-p02",
+   "en": "It's unsafe, and therefore we should replace it.",
+   "vi": "Nó không an toàn, bởi thế ta nên thay.",
+   "reply_en": "Can we afford that?"
+  },
+  {
+   "id": "e259-p03",
+   "en": "Moreover, the stairs are too dark.",
+   "vi": "Hơn nữa, cầu thang lại quá tối.",
+   "reply_en": "I've noticed."
+  },
+  {
+   "id": "e259-p04",
+   "en": "Nevertheless, most residents agree.",
+   "vi": "Dẫu vậy, đa số cư dân tán thành.",
+   "reply_en": "That's good to hear."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Từ nối trang trọng",
+  "explain_vi": "however: tương phản. therefore, consequently: kết quả. moreover: thêm ý. Thường đứng đầu câu và có dấu phẩy theo sau.",
+  "examples": [
+   "It was late. However, we continued.",
+   "Therefore, I suggest a vote."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e259-v07",
+   "say": "formal",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hoàn toàn ngược lại",
+    "trang trọng",
+    "tuy nhiên"
+   ],
+   "answer": "trang trọng",
+   "show": "formal: trang trọng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e259-v03",
+   "say": "moreover",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hơn thế nữa",
+    "đi đến kết luận",
+    "trang trọng"
+   ],
+   "answer": "hơn thế nữa",
+   "show": "moreover: hơn thế nữa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e259-v08",
+   "say": "argument",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "consequently",
+    "conclude",
+    "argument"
+   ],
+   "answer": "argument",
+   "show": "argument: lý lẽ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e259-v01",
+   "say": "however",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "nevertheless",
+    "however",
+    "moreover"
+   ],
+   "answer": "however",
+   "show": "however: tuy nhiên"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "resident",
+     "cư dân"
+    ],
+    [
+     "argument",
+     "lý lẽ"
+    ],
+    [
+     "nevertheless",
+     "dẫu vậy"
+    ],
+    [
+     "therefore",
+     "bởi thế"
+    ],
+    [
+     "conclude",
+     "đi đến kết luận"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hoàn toàn ngược lại",
+   "options": [
+    "on the contrary",
+    "however",
+    "argument"
+   ],
+   "answer": "on the contrary"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dẫu vậy",
+   "options": [
+    "therefore",
+    "resident",
+    "nevertheless"
+   ],
+   "answer": "nevertheless"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The apartment is too small. ___, it has no window.",
+   "options": [
+    "Moreover",
+    "However",
+    "Therefore"
+   ],
+   "answer": "Moreover",
+   "show": "The apartment is too small. Moreover, it has no window."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The plan sounds good. ___, it is very expensive.",
+   "options": [
+    "Therefore",
+    "Moreover",
+    "However"
+   ],
+   "answer": "However",
+   "show": "The plan sounds good. However, it is very expensive."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The road was flooded. ___, the school was closed.",
+   "options": [
+    "Therefore",
+    "However",
+    "Nevertheless"
+   ],
+   "answer": "Therefore",
+   "show": "The road was flooded. Therefore, the school was closed."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He was exhausted. ___, he finished the job.",
+   "options": [
+    "Therefore",
+    "Moreover",
+    "Nevertheless"
+   ],
+   "answer": "Nevertheless",
+   "show": "He was exhausted. Nevertheless, he finished the job."
+  },
+  {
+   "type": "arrange",
+   "vi": "Dẫu vậy, đa số cư dân tán thành.",
+   "words": [
+    "nevertheless",
+    "agree",
+    "residents",
+    "most"
+   ],
+   "answer": "nevertheless most residents agree",
+   "show": "Nevertheless, most residents agree."
+  },
+  {
+   "type": "arrange",
+   "vi": "Hơn nữa, cầu thang lại quá tối.",
+   "words": [
+    "stairs",
+    "are",
+    "dark",
+    "too",
+    "the",
+    "moreover"
+   ],
+   "answer": "moreover the stairs are too dark",
+   "show": "Moreover, the stairs are too dark."
+  },
+  {
+   "type": "type",
+   "audio_id": "e259-p03",
+   "say": "Moreover, the stairs are too dark.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Moreover, the stairs are too dark."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e259-d01",
+     "who": "A",
+     "en": "You wished to speak about the elevator.",
+     "vi": ""
+    },
+    {
+     "id": "e259-d02",
+     "who": "B",
+     "en": "Yes. It has stopped four times this month.",
+     "vi": ""
+    },
+    {
+     "id": "e259-d03",
+     "who": "A",
+     "en": "It was repaired last week, however.",
+     "vi": ""
+    },
+    {
+     "id": "e259-d04",
+     "who": "B",
+     "en": "It was. Nevertheless, my neighbor was stuck in it on Sunday.",
+     "vi": ""
+    },
+    {
+     "id": "e259-d05",
+     "who": "A",
+     "en": "For how long?",
+     "vi": ""
+    },
+    {
+     "id": "e259-d06",
+     "who": "B",
+     "en": "Two hours, with a durian. I therefore suggest a proper inspection.",
+     "vi": ""
+    },
+    {
+     "id": "e259-d07",
+     "who": "A",
+     "en": "That will cost money.",
+     "vi": ""
+    },
+    {
+     "id": "e259-d08",
+     "who": "B",
+     "en": "So will the next rescue. Moreover, people are now afraid of it.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How often has the elevator stopped this month?",
+     "options": [
+      "Once",
+      "Twice",
+      "Four times"
+     ],
+     "answer": "Four times"
+    },
+    {
+     "q": "What does the resident suggest?",
+     "options": [
+      "Removing the elevator",
+      "Banning durians",
+      "A proper inspection"
+     ],
+     "answer": "A proper inspection"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r259",
+   "text": "To the manager. The parking lot lights have been broken since April. We have reported this three times; however, nothing has been done. Consequently, residents use the flashlights on their phones to find their motorbikes. Last Friday a man rode home on a bike that was not his. Moreover, its owner has not yet noticed. We therefore ask that the lights be repaired by the end of the month. Otherwise, we cannot be responsible for who arrives home on what. P.S. The man has now had the bike for a week. He says it is better than his own, and he would like to know whether the owner agrees.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What has been broken since April?",
+     "options": [
+      "The elevator",
+      "The parking lot lights",
+      "The front gate"
+     ],
+     "answer": "The parking lot lights"
+    },
+    {
+     "q": "What happened last Friday?",
+     "options": [
+      "The lights were repaired",
+      "A man rode home on the wrong bike",
+      "A thief stole a bike"
+     ],
+     "answer": "A man rode home on the wrong bike"
+    },
+    {
+     "q": "What do the residents ask for?",
+     "options": [
+      "Repairs by the end of the month",
+      "A new manager",
+      "Free flashlights"
+     ],
+     "answer": "Repairs by the end of the month"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Trời mưa to. Tuy nhiên, chúng tôi vẫn đi.",
+    "answers": [
+     "It rained heavily. However, we still went.",
+     "It was raining heavily. However, we still went.",
+     "It rained heavily. However, we went anyway."
+    ]
+   },
+   {
+    "vi": "Vì vậy, tôi đề nghị thay thang máy.",
+    "answers": [
+     "Therefore, I suggest replacing the elevator.",
+     "Therefore, I suggest that we replace the elevator.",
+     "Therefore, I suggest replacing the lift."
+    ]
+   },
+   {
+    "audio_id": "e259-d03",
+    "answers": [
+     "It was repaired last week, however."
+    ]
+   },
+   {
+    "audio_id": "e259-d01",
+    "answers": [
+     "You wished to speak about the elevator."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết kiến nghị cho ban quản lý tòa nhà. Dùng \"However\" và \"Therefore\".",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trình bày kiến nghị với ban quản lý tòa nhà",
+  "role": "trưởng ban quản lý"
+ },
+ "pron": {
+  "title": "Trọng âm với đuôi -ic và -ity",
+  "explain": "Trọng âm thường rơi ngay trước -ic và -ity: ecoNOMic, elecTRIcity. Thêm đuôi vào là trọng âm có thể nhảy sang chỗ khác.",
+  "words": [
+   {
+    "id": "w44-01",
+    "en": "economy",
+    "ipa": "ɪˈkɑːnəmi"
+   },
+   {
+    "id": "w44-02",
+    "en": "economic",
+    "ipa": "ˌiːkəˈnɑːmɪk"
+   },
+   {
+    "id": "w44-03",
+    "en": "electric",
+    "ipa": "ɪˈlɛktrɪk"
+   },
+   {
+    "id": "w44-04",
+    "en": "electricity",
+    "ipa": "ɪlɛkˈtrɪsɪti"
+   },
+   {
+    "id": "w44-05",
+    "en": "possible",
+    "ipa": "ˈpɑːsɪbəl"
+   },
+   {
+    "id": "w44-06",
+    "en": "possibility",
+    "ipa": "ˌpɑːsəˈbɪlɪti"
+   }
+  ]
+ }
+}

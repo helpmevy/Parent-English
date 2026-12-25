@@ -1,267 +1,465 @@
 {
-  "day": 32,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Vệ sinh, tắm rửa, thay đồ",
-  "hero": "🧼",
-  "goal": "Cuối ngày bạn có thể: kể các việc vệ sinh cá nhân buổi sáng và tối.",
-  "vocab": [
-    {
-      "id": "d032-v01",
-      "en": "wash my face",
-      "vi": "rửa mặt",
-      "pron_vi": "guốs mai phây-x",
-      "emoji": "🧼"
-    },
-    {
-      "id": "d032-v02",
-      "en": "comb my hair",
-      "vi": "chải tóc",
-      "pron_vi": "côm mai he-ơ",
-      "emoji": "💇"
-    },
-    {
-      "id": "d032-v03",
-      "en": "toothpaste",
-      "vi": "kem đánh răng",
-      "pron_vi": "tuth-pây-xt",
-      "emoji": "🪥"
-    },
-    {
-      "id": "d032-v04",
-      "en": "shampoo",
-      "vi": "dầu gội",
-      "pron_vi": "sam-pu",
-      "emoji": "🧴"
-    },
-    {
-      "id": "d032-v05",
-      "en": "change clothes",
-      "vi": "thay quần áo",
-      "pron_vi": "chêinj clâuz",
-      "emoji": "👕"
-    },
-    {
-      "id": "d032-v06",
-      "en": "put on",
-      "vi": "mặc vào",
-      "pron_vi": "pút ôn",
-      "emoji": "👗"
-    },
-    {
-      "id": "d032-v07",
-      "en": "take off",
-      "vi": "cởi ra",
-      "pron_vi": "têik óp",
-      "emoji": "🧥"
-    },
-    {
-      "id": "d032-v08",
-      "en": "dry",
-      "vi": "làm khô, lau khô",
-      "pron_vi": "drai",
-      "emoji": "🌬️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d032-p01",
-      "en": "I wash my face every morning.",
-      "vi": "Tôi rửa mặt mỗi sáng.",
-      "reply_en": "Me too."
-    },
-    {
-      "id": "d032-p02",
-      "en": "She combs her hair before work.",
-      "vi": "Cô ấy chải tóc trước khi đi làm.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d032-p03",
-      "en": "He takes a shower at night.",
-      "vi": "Anh ấy tắm vào buổi tối.",
-      "reply_en": "Why at night?"
-    },
-    {
-      "id": "d032-p04",
-      "en": "Please put on your shoes.",
-      "vi": "Làm ơn mang giày vào.",
-      "reply_en": "OK, I'm ready."
-    }
-  ],
-  "grammar_tip": {
-    "title": "he/she/it thêm s/es",
-    "explain_vi": "Với he, she, it, động từ thêm s: comb thành combs. Động từ tận cùng -sh, -ch, -o thêm es: wash thành washes, go thành goes.",
-    "examples": [
-      "She washes her face.",
-      "He goes to work."
-    ]
+ "day": 32,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Bao lâu một lần?",
+ "hero": "📅",
+ "goal": "Hỏi và trả lời số lần làm một việc.",
+ "vocab": [
+  {
+   "id": "e032-v01",
+   "en": "how often",
+   "vi": "bao lâu một lần",
+   "emoji": "❓",
+   "ipa": "haʊ ˈɔːfən"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d032-v02",
-      "options": [
-        "shampoo",
-        "comb my hair",
-        "change clothes"
-      ],
-      "answer": "comb my hair"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d032-v03",
-      "options": [
-        "shampoo",
-        "comb my hair",
-        "toothpaste"
-      ],
-      "answer": "toothpaste"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d032-v07",
-      "options": [
-        "shampoo",
-        "put on",
-        "take off"
-      ],
-      "answer": "take off"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d032-v05",
-      "options": [
-        "put on",
-        "change clothes",
-        "comb my hair"
-      ],
-      "answer": "change clothes"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "take off",
-          "cởi ra"
-        ],
-        [
-          "comb my hair",
-          "chải tóc"
-        ],
-        [
-          "shampoo",
-          "dầu gội"
-        ],
-        [
-          "wash my face",
-          "rửa mặt"
-        ],
-        [
-          "change clothes",
-          "thay quần áo"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "cởi ra",
-      "options": [
-        "wash my face",
-        "comb my hair",
-        "take off"
-      ],
-      "answer": "take off"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "dầu gội",
-      "options": [
-        "take off",
-        "comb my hair",
-        "shampoo"
-      ],
-      "answer": "shampoo"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi rửa mặt mỗi sáng.",
-      "words": [
-        "face",
-        "wash",
-        "every",
-        "my",
-        "I",
-        "morning."
-      ],
-      "answer": "I wash my face every morning."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cô ấy chải tóc trước khi đi làm.",
-      "words": [
-        "her",
-        "before",
-        "work.",
-        "She",
-        "combs",
-        "hair"
-      ],
-      "answer": "She combs her hair before work."
-    },
-    {
-      "type": "arrange",
-      "vi": "Anh ấy tắm vào buổi tối.",
-      "words": [
-        "He",
-        "a",
-        "night.",
-        "takes",
-        "at",
-        "shower"
-      ],
-      "answer": "He takes a shower at night."
-    },
-    {
-      "type": "arrange",
-      "vi": "Làm ơn mang giày vào.",
-      "words": [
-        "shoes.",
-        "on",
-        "your",
-        "Please",
-        "put"
-      ],
-      "answer": "Please put on your shoes."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I wash my ____ every morning.",
-      "options": [
-        "toothpaste",
-        "face",
-        "shampoo"
-      ],
-      "answer": "face"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "She ____ her hair before work.",
-      "options": [
-        "combs",
-        "shampoo",
-        "dry"
-      ],
-      "answer": "combs"
-    }
-  ],
-  "review_from": [
-    31
-  ],
-  "speaking": {
-    "scenario_vi": "Kể các việc vệ sinh cá nhân buổi sáng và tối",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 32/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Kể các việc vệ sinh cá nhân buổi sáng và tối\nTÌNH HUỐNG: Kể các việc vệ sinh cá nhân buổi sáng và tối. Bạn đóng vai người bạn ở chung nhà; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I wash my face every morning.; She combs her hair before work.; He takes a shower at night.; Please put on your shoes.; wash my face; comb my hair; toothpaste; shampoo\nCỤM CŨ CẦN GÀI LẠI: What do you have for breakfast?; I usually have noodles for breakfast.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e032-v02",
+   "en": "once",
+   "vi": "một lần",
+   "emoji": "~num:1×",
+   "ipa": "wʌns"
+  },
+  {
+   "id": "e032-v03",
+   "en": "twice",
+   "vi": "hai lần",
+   "emoji": "~num:2×",
+   "ipa": "twaɪs"
+  },
+  {
+   "id": "e032-v04",
+   "en": "three times",
+   "vi": "ba lần",
+   "emoji": "~num:3×",
+   "ipa": "θriː taɪmz"
+  },
+  {
+   "id": "e032-v05",
+   "en": "a day",
+   "vi": "mỗi ngày",
+   "emoji": "☀️",
+   "ipa": "ə deɪ"
+  },
+  {
+   "id": "e032-v06",
+   "en": "a week",
+   "vi": "mỗi tuần",
+   "emoji": "🗓️",
+   "ipa": "ə wiːk"
+  },
+  {
+   "id": "e032-v07",
+   "en": "a month",
+   "vi": "mỗi tháng",
+   "emoji": "📆",
+   "ipa": "ə mʌnθ"
+  },
+  {
+   "id": "e032-v08",
+   "en": "a year",
+   "vi": "mỗi năm",
+   "emoji": "🎆",
+   "ipa": "ə jɪr"
+  },
+  {
+   "id": "e032-v09",
+   "en": "visit",
+   "vi": "đến thăm",
+   "emoji": "🚪",
+   "ipa": "ˈvɪzɪt"
+  },
+  {
+   "id": "e032-v10",
+   "en": "call",
+   "vi": "gọi điện",
+   "emoji": "📞",
+   "ipa": "kɔːl"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e032-p01",
+   "en": "How often do you visit your parents?",
+   "vi": "Bao lâu bạn thăm bố mẹ một lần?",
+   "reply_en": "About twice a month."
+  },
+  {
+   "id": "e032-p02",
+   "en": "I go to the market every day.",
+   "vi": "Ngày nào tôi cũng đi chợ.",
+   "reply_en": "Really? So often!"
+  },
+  {
+   "id": "e032-p03",
+   "en": "I call my mother three times a week.",
+   "vi": "Một tuần tôi gọi cho mẹ ba lần.",
+   "reply_en": "She must be happy."
+  },
+  {
+   "id": "e032-p04",
+   "en": "We travel once a year.",
+   "vi": "Mỗi năm chúng tôi đi du lịch một lần.",
+   "reply_en": "Where do you go?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "How often",
+  "explain_vi": "Trả lời bằng: once, twice, three times + a day, a week, a month, a year. Hoặc every day, every Sunday. Cụm chỉ số lần đứng cuối câu.",
+  "examples": [
+   "once a week",
+   "twice a day",
+   "every morning"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e032-v07",
+   "say": "a month",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bao lâu một lần",
+    "mỗi tuần",
+    "mỗi tháng"
+   ],
+   "answer": "mỗi tháng",
+   "show": "a month: mỗi tháng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e032-v09",
+   "say": "visit",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mỗi tháng",
+    "đến thăm",
+    "mỗi ngày"
+   ],
+   "answer": "đến thăm",
+   "show": "visit: đến thăm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e032-v10",
+   "say": "call",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "a day",
+    "call",
+    "twice"
+   ],
+   "answer": "call",
+   "show": "call: gọi điện"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e032-v08",
+   "say": "a year",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "a year",
+    "a day",
+    "a month"
+   ],
+   "answer": "a year",
+   "show": "a year: mỗi năm"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "a day",
+     "mỗi ngày"
+    ],
+    [
+     "call",
+     "gọi điện"
+    ],
+    [
+     "once",
+     "một lần"
+    ],
+    [
+     "twice",
+     "hai lần"
+    ],
+    [
+     "three times",
+     "ba lần"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "một lần",
+   "options": [
+    "once",
+    "twice",
+    "a day"
+   ],
+   "answer": "once"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hai lần",
+   "options": [
+    "call",
+    "twice",
+    "a week"
+   ],
+   "answer": "twice"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We go to Hue three ___ a year.",
+   "options": [
+    "once",
+    "times",
+    "time"
+   ],
+   "answer": "times",
+   "show": "We go to Hue three times a year."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She visits us ___ Sunday.",
+   "options": [
+    "a",
+    "all",
+    "every"
+   ],
+   "answer": "every",
+   "show": "She visits us every Sunday."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How ___ do you go to the gym?",
+   "options": [
+    "often",
+    "many",
+    "long"
+   ],
+   "answer": "often",
+   "show": "How often do you go to the gym?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I brush my teeth ___ a day.",
+   "options": [
+    "twice",
+    "second",
+    "two"
+   ],
+   "answer": "twice",
+   "show": "I brush my teeth twice a day."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ngày nào tôi cũng đi chợ.",
+   "words": [
+    "to",
+    "day",
+    "market",
+    "the",
+    "go",
+    "I",
+    "every"
+   ],
+   "answer": "I go to the market every day",
+   "show": "I go to the market every day.",
+   "also": [
+    "every day i go to the market"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Một tuần tôi gọi cho mẹ ba lần.",
+   "words": [
+    "my",
+    "a",
+    "week",
+    "three",
+    "call",
+    "mother",
+    "times",
+    "I"
+   ],
+   "answer": "I call my mother three times a week",
+   "show": "I call my mother three times a week."
+  },
+  {
+   "type": "type",
+   "audio_id": "e032-p02",
+   "say": "I go to the market every day.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I go to the market every day."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e032-d01",
+     "who": "A",
+     "en": "How often do you call your family?",
+     "vi": "Bạn gọi về nhà bao lâu một lần?"
+    },
+    {
+     "id": "e032-d02",
+     "who": "B",
+     "en": "Every day. My mother likes to talk.",
+     "vi": "Ngày nào cũng gọi. Mẹ mình thích nói chuyện."
+    },
+    {
+     "id": "e032-d03",
+     "who": "A",
+     "en": "And how often do you visit them?",
+     "vi": "Thế bao lâu bạn về thăm?"
+    },
+    {
+     "id": "e032-d04",
+     "who": "B",
+     "en": "Only twice a year. They live far away.",
+     "vi": "Một năm hai lần thôi. Bố mẹ ở xa."
+    },
+    {
+     "id": "e032-d05",
+     "who": "A",
+     "en": "I see my parents once a week.",
+     "vi": "Mình thì tuần nào cũng gặp bố mẹ một lần."
+    },
+    {
+     "id": "e032-d06",
+     "who": "B",
+     "en": "You're lucky!",
+     "vi": "Bạn sướng thật!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người thứ hai gọi về nhà bao lâu một lần?",
+     "options": [
+      "hai lần một năm",
+      "mỗi tuần",
+      "mỗi ngày"
+     ],
+     "answer": "mỗi ngày"
+    },
+    {
+     "q": "Họ về thăm bố mẹ bao lâu một lần?",
+     "options": [
+      "mỗi tháng",
+      "hai lần một năm",
+      "mỗi tuần"
+     ],
+     "answer": "hai lần một năm"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r032",
+   "text": "In my family, we have many habits. We eat together twice a day. My husband plays soccer once a week. I go to the market every morning. My children visit their grandmother three times a month.",
+   "vi": "Nhà tôi có nhiều thói quen. Chúng tôi ăn chung ngày hai bữa. Chồng tôi đá bóng tuần một lần. Sáng nào tôi cũng đi chợ. Các con thăm bà một tháng ba lần.",
+   "questions": [
+    {
+     "q": "Chồng đá bóng bao lâu một lần?",
+     "options": [
+      "mỗi tháng một lần",
+      "mỗi ngày",
+      "mỗi tuần một lần"
+     ],
+     "answer": "mỗi tuần một lần"
+    },
+    {
+     "q": "Ai đi chợ mỗi sáng?",
+     "options": [
+      "chồng",
+      "bà",
+      "người viết"
+     ],
+     "answer": "người viết"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn đi chợ bao lâu một lần?",
+    "answers": [
+     "How often do you go to the market?"
+    ]
+   },
+   {
+    "vi": "Tôi tập thể dục hai lần một tuần.",
+    "answers": [
+     "I exercise twice a week.",
+     "I do exercise twice a week."
+    ]
+   },
+   {
+    "audio_id": "e032-d02",
+    "answers": [
+     "Every day. My mother likes to talk."
+    ]
+   },
+   {
+    "audio_id": "e032-d04",
+    "answers": [
+     "Only twice a year. They live far away."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I go to the market every day.",
+    "I call my mother three times a week."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi nhau đi chợ, gọi điện về nhà bao lâu một lần",
+  "role": "một người bạn cùng lớp"
+ },
+ "pron": {
+  "title": "Đuôi -s của động từ",
+  "explain": "He works đọc /s/, she lives đọc /z/, he watches thêm âm /ɪz/. Đừng nuốt đuôi này, người nghe sẽ tưởng sai ngữ pháp.",
+  "words": [
+   {
+    "id": "w06-01",
+    "en": "works",
+    "ipa": "wɜːrks"
+   },
+   {
+    "id": "w06-02",
+    "en": "lives",
+    "ipa": "lɪvz"
+   },
+   {
+    "id": "w06-03",
+    "en": "watches",
+    "ipa": "ˈwɑːtʃɪz"
+   },
+   {
+    "id": "w06-04",
+    "en": "goes",
+    "ipa": "ɡoʊz"
+   },
+   {
+    "id": "w06-05",
+    "en": "likes",
+    "ipa": "laɪks"
+   },
+   {
+    "id": "w06-06",
+    "en": "washes",
+    "ipa": "ˈwɑːʃɪz"
+   }
+  ]
+ }
 }

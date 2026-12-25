@@ -1,253 +1,469 @@
 {
-  "day": 106,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Nhận lời, từ chối lịch sự",
-  "hero": "🙏",
-  "goal": "Cuối ngày bạn có thể: từ chối lịch sự và nhận lời.",
-  "vocab": [
-    {
-      "id": "d106-v01",
-      "en": "accept",
-      "vi": "nhận lời",
-      "emoji": "✅"
-    },
-    {
-      "id": "d106-v02",
-      "en": "refuse",
-      "vi": "từ chối",
-      "emoji": "❌"
-    },
-    {
-      "id": "d106-v03",
-      "en": "unfortunately",
-      "vi": "tiếc là",
-      "emoji": "😔"
-    },
-    {
-      "id": "d106-v04",
-      "en": "another time",
-      "vi": "dịp khác",
-      "emoji": "🔄"
-    },
-    {
-      "id": "d106-v05",
-      "en": "busy",
-      "vi": "bận",
-      "emoji": "⏰"
-    },
-    {
-      "id": "d106-v06",
-      "en": "maybe",
-      "vi": "có thể",
-      "emoji": "🤷"
-    },
-    {
-      "id": "d106-v07",
-      "en": "sounds great",
-      "vi": "nghe hay đấy",
-      "emoji": "👍"
-    },
-    {
-      "id": "d106-v08",
-      "en": "thanks anyway",
-      "vi": "dù sao cũng cảm ơn",
-      "emoji": "🙏"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d106-p01",
-      "en": "I'd love to, but I'm busy.",
-      "vi": "Tôi rất muốn nhưng tôi bận.",
-      "reply_en": "Maybe another time."
-    },
-    {
-      "id": "d106-p02",
-      "en": "Unfortunately, I can't come.",
-      "vi": "Tiếc là tôi không đến được.",
-      "reply_en": "That's OK."
-    },
-    {
-      "id": "d106-p03",
-      "en": "That sounds great!",
-      "vi": "Nghe hay đấy!",
-      "reply_en": "See you there."
-    },
-    {
-      "id": "d106-p04",
-      "en": "Thanks for inviting me.",
-      "vi": "Cảm ơn bạn đã mời tôi.",
-      "reply_en": "You're welcome."
-    }
-  ],
-  "grammar_tip": {
-    "title": "I'd love to, but...",
-    "explain_vi": "Từ chối lịch sự: lời cảm ơn + lý do ngắn + gợi ý lần sau. I'd love to, but I have to work. Maybe next time?",
-    "examples": [
-      "I'd love to, but I'm tired."
-    ]
+ "day": 106,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Lời khuyên cho chuyến đi",
+ "hero": "🧳",
+ "goal": "Đưa và xin lời khuyên khi đi du lịch.",
+ "vocab": [
+  {
+   "id": "e106-v01",
+   "en": "sunscreen",
+   "vi": "kem chống nắng",
+   "emoji": "🧴",
+   "ipa": "ˈsʌnskriːn"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d106-v06",
-      "options": [
-        "another time",
-        "unfortunately",
-        "maybe"
-      ],
-      "answer": "maybe"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d106-v01",
-      "options": [
-        "busy",
-        "accept",
-        "thanks anyway"
-      ],
-      "answer": "accept"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d106-v03",
-      "options": [
-        "unfortunately",
-        "maybe",
-        "refuse"
-      ],
-      "answer": "unfortunately"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d106-v02",
-      "options": [
-        "refuse",
-        "another time",
-        "accept"
-      ],
-      "answer": "refuse"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "another time",
-          "dịp khác"
-        ],
-        [
-          "thanks anyway",
-          "dù sao cũng cảm ơn"
-        ],
-        [
-          "unfortunately",
-          "tiếc là"
-        ],
-        [
-          "busy",
-          "bận"
-        ],
-        [
-          "refuse",
-          "từ chối"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "dịp khác",
-      "options": [
-        "accept",
-        "another time",
-        "maybe"
-      ],
-      "answer": "another time"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "từ chối",
-      "options": [
-        "refuse",
-        "accept",
-        "thanks anyway"
-      ],
-      "answer": "refuse"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi rất muốn nhưng tôi bận.",
-      "words": [
-        "busy.",
-        "but",
-        "to,",
-        "I'm",
-        "I'd",
-        "love"
-      ],
-      "answer": "I'd love to, but I'm busy."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tiếc là tôi không đến được.",
-      "words": [
-        "can't",
-        "Unfortunately,",
-        "I",
-        "come."
-      ],
-      "answer": "Unfortunately, I can't come."
-    },
-    {
-      "type": "arrange",
-      "vi": "Nghe hay đấy!",
-      "words": [
-        "sounds",
-        "That",
-        "great!"
-      ],
-      "answer": "That sounds great!"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cảm ơn bạn đã mời tôi.",
-      "words": [
-        "me.",
-        "inviting",
-        "for",
-        "Thanks"
-      ],
-      "answer": "Thanks for inviting me."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'd love to, but ____ busy.",
-      "options": [
-        "I'm",
-        "unfortunately",
-        "accept"
-      ],
-      "answer": "I'm"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Unfortunately, I ____ come.",
-      "options": [
-        "accept",
-        "can't",
-        "busy"
-      ],
-      "answer": "can't"
-    }
-  ],
-  "review_from": [
-    104,
-    105
-  ],
-  "speaking": {
-    "scenario_vi": "Từ chối lịch sự và nhận lời",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 106/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Từ chối lịch sự và nhận lời\nTÌNH HUỐNG: Từ chối lịch sự và nhận lời. Bạn đóng vai một người bạn mời đi chơi; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd love to, but I'm busy.; Unfortunately, I can't come.; That sounds great!; Thanks for inviting me.; accept; refuse; unfortunately; another time\nCỤM CŨ CẦN GÀI LẠI: Would you like to have dinner with me?; Are you free on Saturday?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e106-v02",
+   "en": "raincoat",
+   "vi": "áo mưa",
+   "emoji": "🧥",
+   "ipa": "ˈreɪŋkoʊt"
+  },
+  {
+   "id": "e106-v03",
+   "en": "insurance",
+   "vi": "bảo hiểm",
+   "emoji": "🛡️",
+   "ipa": "ɪnˈʃʊrəns"
+  },
+  {
+   "id": "e106-v04",
+   "en": "street food",
+   "vi": "đồ ăn đường phố",
+   "emoji": "🍢",
+   "ipa": "striːt fuːd"
+  },
+  {
+   "id": "e106-v05",
+   "en": "bottled water",
+   "vi": "nước đóng chai",
+   "emoji": "💧",
+   "ipa": "ˈbɑːtəld ˈwɔːtər"
+  },
+  {
+   "id": "e106-v06",
+   "en": "tip",
+   "vi": "tiền boa",
+   "emoji": "🪙",
+   "ipa": "tɪp"
+  },
+  {
+   "id": "e106-v07",
+   "en": "crowded places",
+   "vi": "nơi đông người",
+   "emoji": "👥",
+   "ipa": "ˈkraʊdɪd ˈpleɪsɪz"
+  },
+  {
+   "id": "e106-v08",
+   "en": "pickpocket",
+   "vi": "kẻ móc túi",
+   "emoji": "🥷",
+   "ipa": "ˈpɪkˌpɑːkɪt"
+  },
+  {
+   "id": "e106-v09",
+   "en": "pack",
+   "vi": "xếp đồ",
+   "emoji": "🧳",
+   "ipa": "pæk"
+  },
+  {
+   "id": "e106-v10",
+   "en": "local",
+   "vi": "người địa phương, bản địa",
+   "emoji": "🧑‍🌾",
+   "ipa": "ˈloʊkəl"
+  },
+  {
+   "id": "e106-v11",
+   "en": "advice",
+   "vi": "lời khuyên",
+   "emoji": "💬",
+   "ipa": "ədˈvaɪs"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e106-p01",
+   "en": "What should I pack?",
+   "vi": "Tôi nên mang theo gì?",
+   "reply_en": "You should bring light clothes."
+  },
+  {
+   "id": "e106-p02",
+   "en": "You shouldn't drink tap water.",
+   "vi": "Bạn không nên uống nước máy.",
+   "reply_en": "Good to know."
+  },
+  {
+   "id": "e106-p03",
+   "en": "Why don't you try the street food?",
+   "vi": "Sao không thử đồ ăn đường phố?",
+   "reply_en": "Is it safe?"
+  },
+  {
+   "id": "e106-p04",
+   "en": "Is it safe if I'm careful?",
+   "vi": "Nếu cẩn thận thì có an toàn không?",
+   "reply_en": "Yes. Just watch your bag."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Các cách khuyên",
+  "explain_vi": "You should..., You shouldn't..., Why don't you...?, It's a good idea to..., Don't forget to... Câu khuyên càng mềm càng lịch sự.",
+  "examples": [
+   "It's a good idea to take insurance.",
+   "Don't forget to drink bottled water."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e106-v08",
+   "say": "pickpocket",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bảo hiểm",
+    "nước đóng chai",
+    "kẻ móc túi"
+   ],
+   "answer": "kẻ móc túi",
+   "show": "pickpocket: kẻ móc túi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e106-v07",
+   "say": "crowded places",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nơi đông người",
+    "người địa phương, bản địa",
+    "đồ ăn đường phố"
+   ],
+   "answer": "nơi đông người",
+   "show": "crowded places: nơi đông người"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e106-v06",
+   "say": "tip",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "pack",
+    "tip",
+    "insurance"
+   ],
+   "answer": "tip",
+   "show": "tip: tiền boa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e106-v01",
+   "say": "sunscreen",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sunscreen",
+    "insurance",
+    "advice"
+   ],
+   "answer": "sunscreen",
+   "show": "sunscreen: kem chống nắng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "insurance",
+     "bảo hiểm"
+    ],
+    [
+     "pack",
+     "xếp đồ"
+    ],
+    [
+     "crowded places",
+     "nơi đông người"
+    ],
+    [
+     "sunscreen",
+     "kem chống nắng"
+    ],
+    [
+     "bottled water",
+     "nước đóng chai"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "người địa phương, bản địa",
+   "options": [
+    "tip",
+    "street food",
+    "local"
+   ],
+   "answer": "local"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đồ ăn đường phố",
+   "options": [
+    "raincoat",
+    "pack",
+    "street food"
+   ],
+   "answer": "street food"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's a good idea ___ sunscreen.",
+   "options": [
+    "wears",
+    "wear",
+    "to wear"
+   ],
+   "answer": "to wear",
+   "show": "It's a good idea to wear sunscreen."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You ___ carry too much cash.",
+   "options": [
+    "not should",
+    "don't should",
+    "shouldn't"
+   ],
+   "answer": "shouldn't",
+   "show": "You shouldn't carry too much cash."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Why don't you ___ a map?",
+   "options": [
+    "taking",
+    "to take",
+    "take"
+   ],
+   "answer": "take",
+   "show": "Why don't you take a map?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Don't forget ___ your passport.",
+   "options": [
+    "bring",
+    "bringing",
+    "to bring"
+   ],
+   "answer": "to bring",
+   "show": "Don't forget to bring your passport."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nếu cẩn thận thì có an toàn không?",
+   "words": [
+    "is",
+    "I'm",
+    "it",
+    "safe",
+    "if",
+    "careful"
+   ],
+   "answer": "is it safe if I'm careful",
+   "show": "Is it safe if I'm careful?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn không nên uống nước máy.",
+   "words": [
+    "shouldn't",
+    "tap",
+    "you",
+    "drink",
+    "water"
+   ],
+   "answer": "you shouldn't drink tap water",
+   "show": "You shouldn't drink tap water."
+  },
+  {
+   "type": "type",
+   "audio_id": "e106-p04",
+   "say": "Is it safe if I'm careful?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Is it safe if I'm careful?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e106-d01",
+     "who": "A",
+     "en": "I'm going to Vietnam in July. What should I pack?",
+     "vi": "Tháng 7 tôi sang Việt Nam. Nên mang gì?"
+    },
+    {
+     "id": "e106-d02",
+     "who": "B",
+     "en": "It's hot and rainy. You should bring a raincoat.",
+     "vi": "Trời nóng và mưa. Bạn nên mang áo mưa."
+    },
+    {
+     "id": "e106-d03",
+     "who": "A",
+     "en": "Should I change money at the airport?",
+     "vi": "Có nên đổi tiền ở sân bay không?"
+    },
+    {
+     "id": "e106-d04",
+     "who": "B",
+     "en": "Change a little. Banks in town are often better.",
+     "vi": "Đổi ít thôi. Ngân hàng trong phố thường tốt hơn."
+    },
+    {
+     "id": "e106-d05",
+     "who": "A",
+     "en": "Is it okay to eat street food?",
+     "vi": "Ăn đồ đường phố được chứ?"
+    },
+    {
+     "id": "e106-d06",
+     "who": "B",
+     "en": "Sure! Go where many locals are eating.",
+     "vi": "Được! Cứ vào chỗ nhiều người bản địa ăn."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "When is the trip?",
+     "options": [
+      "In July",
+      "In May",
+      "In January"
+     ],
+     "answer": "In July"
+    },
+    {
+     "q": "Where should the visitor eat?",
+     "options": [
+      "Only in hotels",
+      "At the airport",
+      "Where many locals eat"
+     ],
+     "answer": "Where many locals eat"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r106",
+   "text": "Five tips for visitors to my city. Wear a helmet on a motorbike. Cross the street slowly; don't stop suddenly. Drink bottled water. Keep your phone in your bag, not in your hand. And learn to say \"cảm ơn\". People will smile at you. Here is one more thing. Many visitors want to see everything in three days. They run from one temple to the next and only remember the traffic. You should leave one afternoon free. Sit on a small plastic chair, order an iced coffee, and watch the street. It costs one dollar, and it might be the best part of your trip.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How should you cross the street?",
+     "options": [
+      "Slowly, without stopping suddenly",
+      "Very fast",
+      "With your eyes closed"
+     ],
+     "answer": "Slowly, without stopping suddenly"
+    },
+    {
+     "q": "Where should your phone be?",
+     "options": [
+      "In your bag",
+      "In your hand",
+      "At the hotel"
+     ],
+     "answer": "In your bag"
+    },
+    {
+     "q": "What does the writer say about one afternoon?",
+     "options": [
+      "Stay at the hotel",
+      "Keep it free and sit with a coffee",
+      "Visit three temples"
+     ],
+     "answer": "Keep it free and sit with a coffee"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn nên mang áo mưa.",
+    "answers": [
+     "You should bring a raincoat.",
+     "You should take a raincoat."
+    ]
+   },
+   {
+    "vi": "Bạn không nên uống nước máy.",
+    "answers": [
+     "You should not drink tap water."
+    ]
+   },
+   {
+    "audio_id": "e106-d06",
+    "answers": [
+     "Sure! Go where many locals are eating."
+    ]
+   },
+   {
+    "audio_id": "e106-d05",
+    "answers": [
+     "Is it okay to eat street food?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Một người bạn sắp đến Việt Nam. Viết ba lời khuyên cho họ.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Khuyên một người sắp đến Việt Nam du lịch",
+  "role": "một người bạn nước ngoài sắp sang Việt Nam"
+ },
+ "pron": {
+  "title": "Âm /r/ kiểu Mỹ",
+  "explain": "right, around, car: lưỡi cong lên nhưng không chạm, môi hơi tròn. Không rung lưỡi như r tiếng Việt miền Nam.",
+  "words": [
+   {
+    "id": "w18-01",
+    "en": "right",
+    "ipa": "raɪt"
+   },
+   {
+    "id": "w18-02",
+    "en": "around",
+    "ipa": "əˈraʊnd"
+   },
+   {
+    "id": "w18-03",
+    "en": "car",
+    "ipa": "kɑːr"
+   },
+   {
+    "id": "w18-04",
+    "en": "very",
+    "ipa": "ˈvɛri"
+   },
+   {
+    "id": "w18-05",
+    "en": "three",
+    "ipa": "θriː"
+   },
+   {
+    "id": "w18-06",
+    "en": "morning",
+    "ipa": "ˈmɔːrnɪŋ"
+   }
+  ]
+ }
 }

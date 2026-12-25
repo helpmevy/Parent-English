@@ -1,0 +1,466 @@
+{
+ "day": 193,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Điện thoại và ứng dụng",
+ "hero": "📱",
+ "goal": "Chỉ cách dùng điện thoại và hỏi khi bị kẹt.",
+ "vocab": [
+  {
+   "id": "e193-v01",
+   "en": "download",
+   "vi": "tải về máy",
+   "emoji": "⬇️",
+   "ipa": "ˈdaʊnloʊd"
+  },
+  {
+   "id": "e193-v02",
+   "en": "install",
+   "vi": "cài đặt ứng dụng",
+   "emoji": "📲",
+   "ipa": "ɪnˈstɔːl"
+  },
+  {
+   "id": "e193-v03",
+   "en": "tap",
+   "vi": "chạm nhẹ",
+   "emoji": "👆",
+   "ipa": "tæp"
+  },
+  {
+   "id": "e193-v04",
+   "en": "swipe",
+   "vi": "vuốt",
+   "emoji": "👉",
+   "ipa": "swaɪp"
+  },
+  {
+   "id": "e193-v05",
+   "en": "screen",
+   "vi": "màn hình",
+   "emoji": "🖥️",
+   "ipa": "skriːn"
+  },
+  {
+   "id": "e193-v06",
+   "en": "icon",
+   "vi": "hình biểu tượng",
+   "emoji": "🔲",
+   "ipa": "ˈaɪkɑːn"
+  },
+  {
+   "id": "e193-v07",
+   "en": "storage",
+   "vi": "bộ nhớ máy",
+   "emoji": "💾",
+   "ipa": "ˈstɔːrɪdʒ"
+  },
+  {
+   "id": "e193-v08",
+   "en": "battery life",
+   "vi": "thời lượng pin",
+   "emoji": "🔋",
+   "ipa": "ˈbætəri laɪf"
+  },
+  {
+   "id": "e193-v09",
+   "en": "notification",
+   "vi": "thông báo",
+   "emoji": "🔔",
+   "ipa": "ˌnoʊtɪfɪˈkeɪʃən"
+  },
+  {
+   "id": "e193-v10",
+   "en": "log in",
+   "vi": "đăng nhập",
+   "emoji": "🔐",
+   "ipa": "lɔːɡ ɪn"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e193-p01",
+   "en": "Tap the green icon at the bottom.",
+   "vi": "Chạm biểu tượng xanh ở dưới.",
+   "reply_en": "This one?"
+  },
+  {
+   "id": "e193-p02",
+   "en": "Swipe up to close it.",
+   "vi": "Vuốt lên để đóng lại.",
+   "reply_en": "Oh, it's gone!"
+  },
+  {
+   "id": "e193-p03",
+   "en": "You need to log in first.",
+   "vi": "Trước hết phải đăng nhập.",
+   "reply_en": "What's my password?"
+  },
+  {
+   "id": "e193-p04",
+   "en": "My phone says the storage is full.",
+   "vi": "Máy báo đầy bộ nhớ.",
+   "reply_en": "Delete some old videos."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Câu hướng dẫn",
+  "explain_vi": "Dùng mệnh lệnh ngắn: Tap..., Swipe..., Hold... Thêm to để nói mục đích: Swipe up to close it. Mềm hơn: All you have to do is...",
+  "examples": [
+   "All you have to do is tap here.",
+   "Don't press that yet."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e193-v05",
+   "say": "screen",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "màn hình",
+    "tải về máy",
+    "vuốt"
+   ],
+   "answer": "màn hình",
+   "show": "screen: màn hình"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e193-v07",
+   "say": "storage",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chạm nhẹ",
+    "vuốt",
+    "bộ nhớ máy"
+   ],
+   "answer": "bộ nhớ máy",
+   "show": "storage: bộ nhớ máy"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e193-v09",
+   "say": "notification",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "tap",
+    "install",
+    "notification"
+   ],
+   "answer": "notification",
+   "show": "notification: thông báo"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e193-v10",
+   "say": "log in",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "notification",
+    "install",
+    "log in"
+   ],
+   "answer": "log in",
+   "show": "log in: đăng nhập"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "log in",
+     "đăng nhập"
+    ],
+    [
+     "battery life",
+     "thời lượng pin"
+    ],
+    [
+     "storage",
+     "bộ nhớ máy"
+    ],
+    [
+     "install",
+     "cài đặt ứng dụng"
+    ],
+    [
+     "download",
+     "tải về máy"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thời lượng pin",
+   "options": [
+    "battery life",
+    "notification",
+    "icon"
+   ],
+   "answer": "battery life"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "hình biểu tượng",
+   "options": [
+    "log in",
+    "tap",
+    "icon"
+   ],
+   "answer": "icon"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ the icon twice to open it.",
+   "options": [
+    "Taps",
+    "Tapping",
+    "Tap"
+   ],
+   "answer": "Tap",
+   "show": "Tap the icon twice to open it."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Swipe left ___ delete the message.",
+   "options": [
+    "for",
+    "to",
+    "so"
+   ],
+   "answer": "to",
+   "show": "Swipe left to delete the message."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I can't log ___. I've forgotten my password.",
+   "options": [
+    "out",
+    "in",
+    "up"
+   ],
+   "answer": "in",
+   "show": "I can't log in. I've forgotten my password."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "All you have ___ is press this.",
+   "options": [
+    "to do",
+    "doing",
+    "do"
+   ],
+   "answer": "to do",
+   "show": "All you have to do is press this."
+  },
+  {
+   "type": "arrange",
+   "vi": "Vuốt lên để đóng lại.",
+   "words": [
+    "up",
+    "swipe",
+    "to",
+    "close",
+    "it"
+   ],
+   "answer": "swipe up to close it",
+   "show": "Swipe up to close it."
+  },
+  {
+   "type": "arrange",
+   "vi": "Trước hết phải đăng nhập.",
+   "words": [
+    "in",
+    "first",
+    "need",
+    "you",
+    "to",
+    "log"
+   ],
+   "answer": "you need to log in first",
+   "show": "You need to log in first."
+  },
+  {
+   "type": "type",
+   "audio_id": "e193-p04",
+   "say": "My phone says the storage is full.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "My phone says the storage is full."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e193-d01",
+     "who": "A",
+     "en": "I want to see the baby. Which button do I press?",
+     "vi": ""
+    },
+    {
+     "id": "e193-d02",
+     "who": "B",
+     "en": "First tap the blue icon with the camera.",
+     "vi": ""
+    },
+    {
+     "id": "e193-d03",
+     "who": "A",
+     "en": "There are two blue ones.",
+     "vi": ""
+    },
+    {
+     "id": "e193-d04",
+     "who": "B",
+     "en": "The one on the left. Good. Now tap your daughter's name.",
+     "vi": ""
+    },
+    {
+     "id": "e193-d05",
+     "who": "A",
+     "en": "It says \"calling\". What do I do?",
+     "vi": ""
+    },
+    {
+     "id": "e193-d06",
+     "who": "B",
+     "en": "Just wait. Hold the phone in front of your face.",
+     "vi": ""
+    },
+    {
+     "id": "e193-d07",
+     "who": "A",
+     "en": "I can see an ear!",
+     "vi": ""
+    },
+    {
+     "id": "e193-d08",
+     "who": "B",
+     "en": "That's your grandson. He's holding the phone too close.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the grandmother want to do?",
+     "options": [
+      "Take a photo",
+      "Make a video call",
+      "Send money"
+     ],
+     "answer": "Make a video call"
+    },
+    {
+     "q": "What does she see first?",
+     "options": [
+      "A cake",
+      "An ear",
+      "Her daughter's face"
+     ],
+     "answer": "An ear"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r193",
+   "text": "My mother, who is sixty-eight, has just discovered apps. She has installed a weather app, three cooking apps and something that names birds. Her notifications ring all day. Yesterday she complained that the battery life was terrible. I showed her how to close things. She listened carefully, thanked me and then downloaded a game about fish. Last night I got a message from her at two in the morning: \"I'm on level forty!\" I called her right away. \"Why aren't you asleep?\" I asked. \"Why aren't you?\" she answered. That was a good question. We talked for a while about my job and her knee. Now we have a new rule: no phones after ten. We both break it, but only a little.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What has the mother installed?",
+     "options": [
+      "Weather, cooking and bird apps",
+      "A bank app",
+      "Only games"
+     ],
+     "answer": "Weather, cooking and bird apps"
+    },
+    {
+     "q": "What did she do after the lesson?",
+     "options": [
+      "Downloaded a game",
+      "Turned off the phone",
+      "Deleted everything"
+     ],
+     "answer": "Downloaded a game"
+    },
+    {
+     "q": "What was the mother doing at two in the morning?",
+     "options": [
+      "Cooking",
+      "Playing a game",
+      "Looking at birds"
+     ],
+     "answer": "Playing a game"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chạm vào đây để mở nó.",
+    "answers": [
+     "Tap here to open it.",
+     "Tap here to open."
+    ]
+   },
+   {
+    "vi": "Điện thoại của tôi đầy bộ nhớ rồi.",
+    "answers": [
+     "My phone storage is full.",
+     "The storage on my phone is full.",
+     "My phone is out of storage."
+    ]
+   },
+   {
+    "audio_id": "e193-d03",
+    "answers": [
+     "There are two blue ones."
+    ]
+   },
+   {
+    "audio_id": "e193-d02",
+    "answers": [
+     "First tap the blue icon with the camera."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết hướng dẫn cho người lớn tuổi cách gọi video.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Dạy người lớn tuổi gọi video",
+  "role": "một người bà đang học dùng điện thoại"
+ },
+ "pron": {
+  "title": "Âm yếu của of, to, for, and",
+  "explain": "of /əv/, to /tə/, for /fər/, and /ən/ đọc rất nhẹ và dính vào từ bên cạnh. Nghe quen thì mới theo kịp người bản ngữ.",
+  "words": [
+   {
+    "id": "w33-01",
+    "en": "a cup of tea",
+    "ipa": "ə kʌp ʌv tiː"
+   },
+   {
+    "id": "w33-02",
+    "en": "go to bed",
+    "ipa": "ɡoʊ tuː bɛd"
+   },
+   {
+    "id": "w33-03",
+    "en": "for a while",
+    "ipa": "fɔːr ə waɪl"
+   },
+   {
+    "id": "w33-04",
+    "en": "bread and butter",
+    "ipa": "brɛd ænd ˈbʌtər"
+   }
+  ]
+ }
+}

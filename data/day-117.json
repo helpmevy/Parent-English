@@ -1,262 +1,468 @@
 {
-  "day": 117,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Đặt lịch hẹn",
-  "hero": "📅",
-  "goal": "Cuối ngày bạn có thể: đặt, đổi, hủy lịch hẹn.",
-  "vocab": [
-    {
-      "id": "d117-v01",
-      "en": "appointment",
-      "vi": "cuộc hẹn",
-      "emoji": "📋"
-    },
-    {
-      "id": "d117-v02",
-      "en": "available",
-      "vi": "có thể (còn trống)",
-      "emoji": "✅"
-    },
-    {
-      "id": "d117-v03",
-      "en": "cancel",
-      "vi": "hủy",
-      "emoji": "❌"
-    },
-    {
-      "id": "d117-v04",
-      "en": "change",
-      "vi": "đổi",
-      "emoji": "🔄"
-    },
-    {
-      "id": "d117-v05",
-      "en": "morning",
-      "vi": "buổi sáng",
-      "emoji": "🌅"
-    },
-    {
-      "id": "d117-v06",
-      "en": "afternoon",
-      "vi": "buổi chiều",
-      "emoji": "☀️"
-    },
-    {
-      "id": "d117-v07",
-      "en": "next Monday",
-      "vi": "thứ Hai tới",
-      "emoji": "📆"
-    },
-    {
-      "id": "d117-v08",
-      "en": "confirm",
-      "vi": "xác nhận",
-      "emoji": "✔️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d117-p01",
-      "en": "I'd like to make an appointment.",
-      "vi": "Tôi muốn đặt lịch hẹn.",
-      "reply_en": "What day would you like?"
-    },
-    {
-      "id": "d117-p02",
-      "en": "Do you have anything available on Friday?",
-      "vi": "Thứ Sáu còn lịch trống không?",
-      "reply_en": "Yes, at ten."
-    },
-    {
-      "id": "d117-p03",
-      "en": "Could I change my appointment to Monday?",
-      "vi": "Tôi đổi lịch sang thứ Hai được không?",
-      "reply_en": "Let me check."
-    },
-    {
-      "id": "d117-p04",
-      "en": "I need to cancel my appointment.",
-      "vi": "Tôi cần hủy lịch hẹn.",
-      "reply_en": "OK, no problem."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Hẹn giờ",
-    "explain_vi": "at + giờ cụ thể, on + thứ/ngày, in the morning/afternoon. Nhắc lại để xác nhận: So that's Monday at ten, right?",
-    "examples": [
-      "That's Monday at ten, right?"
-    ]
+ "day": 117,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Mục tiêu và ước muốn",
+ "hero": "🏔️",
+ "goal": "Nói kế hoạch dài hạn và lý do.",
+ "vocab": [
+  {
+   "id": "e117-v01",
+   "en": "goal",
+   "vi": "mục tiêu",
+   "emoji": "🎯",
+   "ipa": "ɡoʊl"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d117-v06",
-      "options": [
-        "appointment",
-        "afternoon",
-        "available"
-      ],
-      "answer": "afternoon"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d117-v02",
-      "options": [
-        "confirm",
-        "appointment",
-        "available"
-      ],
-      "answer": "available"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d117-v04",
-      "options": [
-        "appointment",
-        "change",
-        "confirm"
-      ],
-      "answer": "change"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d117-v03",
-      "options": [
-        "cancel",
-        "confirm",
-        "morning"
-      ],
-      "answer": "cancel"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "afternoon",
-          "buổi chiều"
-        ],
-        [
-          "cancel",
-          "hủy"
-        ],
-        [
-          "next Monday",
-          "thứ Hai tới"
-        ],
-        [
-          "confirm",
-          "xác nhận"
-        ],
-        [
-          "morning",
-          "buổi sáng"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "buổi sáng",
-      "options": [
-        "change",
-        "morning",
-        "afternoon"
-      ],
-      "answer": "morning"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "cuộc hẹn",
-      "options": [
-        "next Monday",
-        "cancel",
-        "appointment"
-      ],
-      "answer": "appointment"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn đặt lịch hẹn.",
-      "words": [
-        "appointment.",
-        "I'd",
-        "to",
-        "like",
-        "make",
-        "an"
-      ],
-      "answer": "I'd like to make an appointment."
-    },
-    {
-      "type": "arrange",
-      "vi": "Thứ Sáu còn lịch trống không?",
-      "words": [
-        "on",
-        "have",
-        "Do",
-        "anything",
-        "Friday?",
-        "you",
-        "available"
-      ],
-      "answer": "Do you have anything available on Friday?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đổi lịch sang thứ Hai được không?",
-      "words": [
-        "to",
-        "appointment",
-        "change",
-        "I",
-        "Monday?",
-        "Could",
-        "my"
-      ],
-      "answer": "Could I change my appointment to Monday?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi cần hủy lịch hẹn.",
-      "words": [
-        "appointment.",
-        "to",
-        "I",
-        "need",
-        "cancel",
-        "my"
-      ],
-      "answer": "I need to cancel my appointment."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'd like to ____ an appointment.",
-      "options": [
-        "available",
-        "morning",
-        "make"
-      ],
-      "answer": "make"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Do you have anything ____ on Friday?",
-      "options": [
-        "appointment",
-        "morning",
-        "available"
-      ],
-      "answer": "available"
-    }
-  ],
-  "review_from": [
-    115,
-    116
-  ],
-  "speaking": {
-    "scenario_vi": "Đặt, đổi, hủy lịch hẹn",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 117/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Đặt, đổi, hủy lịch hẹn\nTÌNH HUỐNG: Đặt, đổi, hủy lịch hẹn. Bạn đóng vai lễ tân phòng khám; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I'd like to make an appointment.; Do you have anything available on Friday?; Could I change my appointment to Monday?; I need to cancel my appointment.; appointment; available; cancel; change\nCỤM CŨ CẦN GÀI LẠI: I have a problem with my internet.; It doesn't connect.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e117-v02",
+   "en": "hope to",
+   "vi": "hy vọng sẽ",
+   "emoji": "🌈",
+   "ipa": "hoʊp tuː"
+  },
+  {
+   "id": "e117-v03",
+   "en": "plan to",
+   "vi": "dự tính",
+   "emoji": "🗺️",
+   "ipa": "plæn tuː"
+  },
+  {
+   "id": "e117-v04",
+   "en": "would like to",
+   "vi": "muốn",
+   "emoji": "💭",
+   "ipa": "wʊd laɪk tuː"
+  },
+  {
+   "id": "e117-v05",
+   "en": "improve",
+   "vi": "cải thiện",
+   "emoji": "📈",
+   "ipa": "ɪmˈpruːv"
+  },
+  {
+   "id": "e117-v06",
+   "en": "my own business",
+   "vi": "việc kinh doanh của riêng tôi",
+   "emoji": "🏪",
+   "ipa": "maɪ oʊn ˈbɪznəs"
+  },
+  {
+   "id": "e117-v07",
+   "en": "healthy",
+   "vi": "khỏe mạnh",
+   "emoji": "🥗",
+   "ipa": "ˈhɛlθi"
+  },
+  {
+   "id": "e117-v08",
+   "en": "in order to",
+   "vi": "để mà",
+   "emoji": "➡️",
+   "ipa": "ɪn ˈɔːrdər tuː"
+  },
+  {
+   "id": "e117-v09",
+   "en": "dream",
+   "vi": "ước mơ",
+   "emoji": "✨",
+   "ipa": "driːm"
+  },
+  {
+   "id": "e117-v10",
+   "en": "give up",
+   "vi": "bỏ cuộc",
+   "emoji": "🏳️",
+   "ipa": "ɡɪv ʌp"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e117-p01",
+   "en": "My goal is to speak English confidently.",
+   "vi": "Mục tiêu của tôi là nói tiếng Anh tự tin.",
+   "reply_en": "You're doing well already."
+  },
+  {
+   "id": "e117-p02",
+   "en": "I hope to open my own shop.",
+   "vi": "Tôi hy vọng mở được cửa hàng riêng.",
+   "reply_en": "What will you sell?"
+  },
+  {
+   "id": "e117-p03",
+   "en": "I'm studying in order to get a better job.",
+   "vi": "Tôi học để có việc tốt hơn.",
+   "reply_en": "That's a good reason."
+  },
+  {
+   "id": "e117-p04",
+   "en": "I'll never give up.",
+   "vi": "Tôi sẽ không bao giờ bỏ cuộc.",
+   "reply_en": "That's the spirit!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "hope, plan, would like + to",
+  "explain_vi": "Sau hope, plan, want, decide, would like dùng to + động từ. My goal is to...",
+  "examples": [
+   "I plan to study abroad.",
+   "She decided to stop smoking."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e117-v08",
+   "say": "in order to",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "để mà",
+    "muốn",
+    "cải thiện"
+   ],
+   "answer": "để mà",
+   "show": "in order to: để mà"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e117-v09",
+   "say": "dream",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cải thiện",
+    "muốn",
+    "ước mơ"
+   ],
+   "answer": "ước mơ",
+   "show": "dream: ước mơ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e117-v01",
+   "say": "goal",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "healthy",
+    "goal",
+    "would like to"
+   ],
+   "answer": "goal",
+   "show": "goal: mục tiêu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e117-v06",
+   "say": "my own business",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "my own business",
+    "plan to",
+    "in order to"
+   ],
+   "answer": "my own business",
+   "show": "my own business: việc kinh doanh của riêng tôi"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "give up",
+     "bỏ cuộc"
+    ],
+    [
+     "hope to",
+     "hy vọng sẽ"
+    ],
+    [
+     "goal",
+     "mục tiêu"
+    ],
+    [
+     "plan to",
+     "dự tính"
+    ],
+    [
+     "in order to",
+     "để mà"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dự tính",
+   "options": [
+    "improve",
+    "plan to",
+    "in order to"
+   ],
+   "answer": "plan to"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "khỏe mạnh",
+   "options": [
+    "healthy",
+    "goal",
+    "my own business"
+   ],
+   "answer": "healthy"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He plans ___ his own business.",
+   "options": [
+    "to start",
+    "start",
+    "starting"
+   ],
+   "answer": "to start",
+   "show": "He plans to start his own business."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My goal is ___ more healthy food.",
+   "options": [
+    "to eat",
+    "eats",
+    "eat"
+   ],
+   "answer": "to eat",
+   "show": "My goal is to eat more healthy food."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I hope ___ Japan one day.",
+   "options": [
+    "to visit",
+    "visiting",
+    "visit"
+   ],
+   "answer": "to visit",
+   "show": "I hope to visit Japan one day."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Don't give ___. You can do it!",
+   "options": [
+    "out",
+    "away",
+    "up"
+   ],
+   "answer": "up",
+   "show": "Don't give up. You can do it!"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi sẽ không bao giờ bỏ cuộc.",
+   "words": [
+    "never",
+    "give",
+    "I'll",
+    "up"
+   ],
+   "answer": "I'll never give up",
+   "show": "I'll never give up."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi hy vọng mở được cửa hàng riêng.",
+   "words": [
+    "to",
+    "open",
+    "shop",
+    "I",
+    "own",
+    "my",
+    "hope"
+   ],
+   "answer": "I hope to open my own shop",
+   "show": "I hope to open my own shop."
+  },
+  {
+   "type": "type",
+   "audio_id": "e117-p04",
+   "say": "I'll never give up.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'll never give up."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e117-d01",
+     "who": "A",
+     "en": "What's your goal for this year?",
+     "vi": "Năm nay mục tiêu của bạn là gì?"
+    },
+    {
+     "id": "e117-d02",
+     "who": "B",
+     "en": "I'd like to improve my English.",
+     "vi": "Mình muốn tiếng Anh khá hơn."
+    },
+    {
+     "id": "e117-d03",
+     "who": "A",
+     "en": "Why is that important to you?",
+     "vi": "Sao điều đó quan trọng?"
+    },
+    {
+     "id": "e117-d04",
+     "who": "B",
+     "en": "My daughter married a man from New Zealand.",
+     "vi": "Con gái mình lấy chồng người New Zealand."
+    },
+    {
+     "id": "e117-d05",
+     "who": "A",
+     "en": "So you want to talk with him.",
+     "vi": "Vậy là bạn muốn nói chuyện với con rể."
+    },
+    {
+     "id": "e117-d06",
+     "who": "B",
+     "en": "Yes, and I hope to read stories to my grandchildren.",
+     "vi": "Ừ, và mình mong đọc truyện cho cháu nghe."
+    },
+    {
+     "id": "e117-d07",
+     "who": "A",
+     "en": "That's a beautiful dream.",
+     "vi": "Ước mơ đẹp quá."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why is English important to the second speaker?",
+     "options": [
+      "To talk with the son-in-law",
+      "To get a job abroad",
+      "To pass an exam"
+     ],
+     "answer": "To talk with the son-in-law"
+    },
+    {
+     "q": "What does the speaker hope to do?",
+     "options": [
+      "Read stories to grandchildren",
+      "Teach English",
+      "Move to New Zealand"
+     ],
+     "answer": "Read stories to grandchildren"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r117",
+   "text": "At the age of fifty-two, Mr. Binh decided to learn to swim. His friends laughed. He planned to practice three mornings a week. The first month, he only learned to put his face in the water. He didn't give up. This summer, he swam across the village pond, and nobody laughed. Now he swims there every morning before breakfast. Last week a little girl from next door was watching him. \"I want to swim, too,\" she said, \"but I'm scared.\" Mr. Binh smiled. \"I was scared for a whole month,\" he told her. \"First, just put your face in the water. That's the hardest part.\" She is his first student.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How old was Mr. Binh when he decided to learn?",
+     "options": [
+      "Fifty-two",
+      "Sixty-two",
+      "Twenty-five"
+     ],
+     "answer": "Fifty-two"
+    },
+    {
+     "q": "What happened this summer?",
+     "options": [
+      "He stopped swimming",
+      "He swam across the pond",
+      "He taught his friends"
+     ],
+     "answer": "He swam across the pond"
+    },
+    {
+     "q": "What should the girl do first?",
+     "options": [
+      "Buy a swimming cap",
+      "Put her face in the water",
+      "Jump into the pond"
+     ],
+     "answer": "Put her face in the water"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi hy vọng được đến Úc.",
+    "answers": [
+     "I hope to visit Australia.",
+     "I hope to go to Australia."
+    ]
+   },
+   {
+    "vi": "Mục tiêu của tôi là nói tiếng Anh tốt.",
+    "answers": [
+     "My goal is to speak English well."
+    ]
+   },
+   {
+    "audio_id": "e117-d04",
+    "answers": [
+     "My daughter married a man from New Zealand."
+    ]
+   },
+   {
+    "audio_id": "e117-d01",
+    "answers": [
+     "What's your goal for this year?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Năm nay bạn muốn đạt điều gì? Bạn sẽ làm gì để đạt được?",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chia sẻ mục tiêu trong năm và hỏi mục tiêu của người kia",
+  "role": "một người bạn cùng học tiếng Anh"
+ },
+ "pron": {
+  "title": "Âm 'll rút gọn",
+  "explain": "I'll, we'll, it'll: thêm một âm /l/ rất ngắn sau đại từ. Nghe kỹ để không nhầm I go với I'll go.",
+  "words": [
+   {
+    "id": "w20-01",
+    "en": "I'll",
+    "ipa": "aɪl"
+   },
+   {
+    "id": "w20-02",
+    "en": "we'll",
+    "ipa": "wiːl"
+   },
+   {
+    "id": "w20-03",
+    "en": "it'll",
+    "ipa": "ˈɪtəl"
+   },
+   {
+    "id": "w20-04",
+    "en": "you'll",
+    "ipa": "juːl"
+   },
+   {
+    "id": "w20-05",
+    "en": "they'll",
+    "ipa": "ðeɪl"
+   },
+   {
+    "id": "w20-06",
+    "en": "he'll",
+    "ipa": "hiːl"
+   }
+  ]
+ }
 }

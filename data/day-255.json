@@ -1,0 +1,492 @@
+{
+ "day": 255,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Thuê nhà",
+ "hero": "🔑",
+ "goal": "Hỏi điều khoản thuê và nêu hỏng hóc của căn phòng.",
+ "vocab": [
+  {
+   "id": "e255-v01",
+   "en": "tenant",
+   "vi": "người thuê nhà",
+   "emoji": "🧳",
+   "ipa": "ˈtɛnənt"
+  },
+  {
+   "id": "e255-v02",
+   "en": "lease",
+   "vi": "hợp đồng thuê",
+   "emoji": "📄",
+   "ipa": "liːs"
+  },
+  {
+   "id": "e255-v03",
+   "en": "furnished",
+   "vi": "có sẵn đồ đạc",
+   "emoji": "🛋️",
+   "ipa": "ˈfɜːrnɪʃt"
+  },
+  {
+   "id": "e255-v04",
+   "en": "security deposit",
+   "vi": "tiền cọc thuê nhà",
+   "emoji": "🔐",
+   "ipa": "sɪˈkjʊrɪti dɪˈpɑːzɪt"
+  },
+  {
+   "id": "e255-v05",
+   "en": "leak",
+   "vi": "chỗ rò nước",
+   "emoji": "💧",
+   "ipa": "liːk"
+  },
+  {
+   "id": "e255-v06",
+   "en": "mold",
+   "vi": "nấm mốc",
+   "emoji": "🍄",
+   "ipa": "moʊld"
+  },
+  {
+   "id": "e255-v07",
+   "en": "move in",
+   "vi": "dọn đến ở",
+   "emoji": "📦",
+   "ipa": "muːv ɪn"
+  },
+  {
+   "id": "e255-v08",
+   "en": "give notice",
+   "vi": "báo trước khi trả nhà",
+   "emoji": "📣",
+   "ipa": "ɡɪv ˈnoʊtɪs"
+  },
+  {
+   "id": "e255-v09",
+   "en": "studio apartment",
+   "vi": "căn hộ một phòng",
+   "emoji": "🚪",
+   "ipa": "ˈstuːdɪˌoʊ əˈpɑːrtmənt"
+  },
+  {
+   "id": "e255-v10",
+   "en": "included",
+   "vi": "đã gồm trong giá",
+   "emoji": "✅",
+   "ipa": "ɪŋˈkluːdɪd"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e255-p01",
+   "en": "Is electricity included in the rent?",
+   "vi": "Tiền thuê đã gồm điện chưa?",
+   "reply_en": "No, that's extra."
+  },
+  {
+   "id": "e255-p02",
+   "en": "How much notice do I need to give?",
+   "vi": "Muốn trả nhà tôi phải báo trước bao lâu?",
+   "reply_en": "One month."
+  },
+  {
+   "id": "e255-p03",
+   "en": "There's a leak under the sink.",
+   "vi": "Dưới bồn rửa bị rò nước.",
+   "reply_en": "I'll send someone."
+  },
+  {
+   "id": "e255-p04",
+   "en": "I'd like to move in next week.",
+   "vi": "Tôi muốn dọn đến vào tuần sau.",
+   "reply_en": "That's fine."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Câu hỏi gián tiếp cho lịch sự",
+  "explain_vi": "Could you tell me if...? Do you know when...? Sau cụm mở đầu, giữ trật tự câu kể, không đảo.",
+  "examples": [
+   "Could you tell me how much it is?",
+   "Do you know if pets are allowed?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e255-v07",
+   "say": "move in",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đã gồm trong giá",
+    "dọn đến ở",
+    "chỗ rò nước"
+   ],
+   "answer": "dọn đến ở",
+   "show": "move in: dọn đến ở"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e255-v06",
+   "say": "mold",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "căn hộ một phòng",
+    "báo trước khi trả nhà",
+    "nấm mốc"
+   ],
+   "answer": "nấm mốc",
+   "show": "mold: nấm mốc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e255-v03",
+   "say": "furnished",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "included",
+    "security deposit",
+    "furnished"
+   ],
+   "answer": "furnished",
+   "show": "furnished: có sẵn đồ đạc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e255-v04",
+   "say": "security deposit",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "give notice",
+    "included",
+    "security deposit"
+   ],
+   "answer": "security deposit",
+   "show": "security deposit: tiền cọc thuê nhà"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "move in",
+     "dọn đến ở"
+    ],
+    [
+     "leak",
+     "chỗ rò nước"
+    ],
+    [
+     "studio apartment",
+     "căn hộ một phòng"
+    ],
+    [
+     "lease",
+     "hợp đồng thuê"
+    ],
+    [
+     "included",
+     "đã gồm trong giá"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "người thuê nhà",
+   "options": [
+    "tenant",
+    "included",
+    "leak"
+   ],
+   "answer": "tenant"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đã gồm trong giá",
+   "options": [
+    "give notice",
+    "tenant",
+    "included"
+   ],
+   "answer": "included"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You must give one month's ___ before leaving.",
+   "options": [
+    "notice",
+    "news",
+    "note"
+   ],
+   "answer": "notice",
+   "show": "You must give one month's notice before leaving."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Do you know ___ water is included?",
+   "options": [
+    "if",
+    "does",
+    "that is"
+   ],
+   "answer": "if",
+   "show": "Do you know if water is included?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could you tell me how much the deposit ___?",
+   "options": [
+    "is",
+    "is it",
+    "does"
+   ],
+   "answer": "is",
+   "show": "Could you tell me how much the deposit is?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm looking ___ a furnished room.",
+   "options": [
+    "of",
+    "for",
+    "to"
+   ],
+   "answer": "for",
+   "show": "I'm looking for a furnished room."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi muốn dọn đến vào tuần sau.",
+   "words": [
+    "I'd",
+    "like",
+    "in",
+    "next",
+    "to",
+    "move",
+    "week"
+   ],
+   "answer": "I'd like to move in next week",
+   "show": "I'd like to move in next week.",
+   "also": [
+    "next week i'd like to move in"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Tiền thuê đã gồm điện chưa?",
+   "words": [
+    "is",
+    "rent",
+    "the",
+    "in",
+    "electricity",
+    "included"
+   ],
+   "answer": "is electricity included in the rent",
+   "show": "Is electricity included in the rent?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e255-p04",
+   "say": "I'd like to move in next week.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'd like to move in next week."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e255-d01",
+     "who": "A",
+     "en": "Come in. This is the room. It's furnished, as you can see.",
+     "vi": ""
+    },
+    {
+     "id": "e255-d02",
+     "who": "B",
+     "en": "It's bright. Could you tell me how much the rent is?",
+     "vi": ""
+    },
+    {
+     "id": "e255-d03",
+     "who": "A",
+     "en": "Three million a month, not including electricity and water.",
+     "vi": ""
+    },
+    {
+     "id": "e255-d04",
+     "who": "B",
+     "en": "Is there a deposit?",
+     "vi": ""
+    },
+    {
+     "id": "e255-d05",
+     "who": "A",
+     "en": "One month. You get it back when you leave, if nothing's broken.",
+     "vi": ""
+    },
+    {
+     "id": "e255-d06",
+     "who": "B",
+     "en": "What's that stain on the ceiling?",
+     "vi": ""
+    },
+    {
+     "id": "e255-d07",
+     "who": "A",
+     "en": "That? It was a small leak. It's been fixed.",
+     "vi": ""
+    },
+    {
+     "id": "e255-d08",
+     "who": "B",
+     "en": "Then why is it dripping on my shoe?",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is not included in the rent?",
+     "options": [
+      "The furniture",
+      "The bed",
+      "Electricity and water"
+     ],
+     "answer": "Electricity and water"
+    },
+    {
+     "q": "What is wrong with the room?",
+     "options": [
+      "The bed is broken",
+      "The ceiling is leaking",
+      "There are no windows"
+     ],
+     "answer": "The ceiling is leaking"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r255",
+   "text": "Advice for first-time tenants. Visit the room twice, once in daylight and once at night, when you can hear the neighbors. Turn on every faucet. Ask who pays for repairs and whether the price can be raised during the year. Take photos of any damage before you move in, so that you are not blamed for it later. Read the whole lease, including the fine print. If the landlord says that nobody ever reads it, read it slowly, and then read it again. Finally, smile at the old woman who sits by the front door. She knows which rooms are damp, which neighbors sing, and why the last three people left. She will tell you all of it for the price of a banana.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why should you visit at night?",
+     "options": [
+      "The landlord is asleep then",
+      "To save money",
+      "To hear the neighbors"
+     ],
+     "answer": "To hear the neighbors"
+    },
+    {
+     "q": "Why take photos before moving in?",
+     "options": [
+      "So you aren't blamed for old damage",
+      "To show your friends",
+      "To sell the furniture"
+     ],
+     "answer": "So you aren't blamed for old damage"
+    },
+    {
+     "q": "Who can tell you the truth about the building?",
+     "options": [
+      "The police",
+      "The old woman by the door",
+      "The landlord"
+     ],
+     "answer": "The old woman by the door"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tiền thuê đã gồm nước chưa?",
+    "answers": [
+     "Is water included in the rent?",
+     "Does the rent include water?",
+     "Is the water included in the rent?"
+    ]
+   },
+   {
+    "vi": "Tôi muốn dọn đến vào đầu tháng sau.",
+    "answers": [
+     "I would like to move in at the beginning of next month.",
+     "I would like to move in early next month.",
+     "I want to move in at the start of next month."
+    ]
+   },
+   {
+    "audio_id": "e255-d06",
+    "answers": [
+     "What's that stain on the ceiling?"
+    ]
+   },
+   {
+    "audio_id": "e255-d03",
+    "answers": [
+     "Three million a month, not including electricity and water."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết cho chủ nhà: hỏi bốn điều trước khi thuê phòng.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Đi xem phòng trọ và hỏi cho kỹ",
+  "role": "chủ nhà cho thuê"
+ },
+ "pron": {
+  "title": "Âm /f/ và /v/",
+  "explain": "Cả hai đều chạm răng trên vào môi dưới. /f/ chỉ có hơi, còn /v/ rung dây thanh. Đặt tay lên cổ để cảm nhận sự khác nhau.",
+  "words": [
+   {
+    "id": "w43-01",
+    "en": "fan",
+    "ipa": "fæn"
+   },
+   {
+    "id": "w43-02",
+    "en": "van",
+    "ipa": "væn"
+   },
+   {
+    "id": "w43-03",
+    "en": "fine",
+    "ipa": "faɪn"
+   },
+   {
+    "id": "w43-04",
+    "en": "vine",
+    "ipa": "vaɪn"
+   },
+   {
+    "id": "w43-05",
+    "en": "safe",
+    "ipa": "seɪf"
+   },
+   {
+    "id": "w43-06",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w43-07",
+    "en": "leaf",
+    "ipa": "liːf"
+   },
+   {
+    "id": "w43-08",
+    "en": "leave",
+    "ipa": "liːv"
+   }
+  ]
+ }
+}

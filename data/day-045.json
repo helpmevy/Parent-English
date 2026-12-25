@@ -1,260 +1,473 @@
 {
-  "day": 45,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Đồ chơi, hoạt động của trẻ",
-  "hero": "🧸",
-  "goal": "Cuối ngày bạn có thể: nói về khả năng và hoạt động của trẻ.",
-  "vocab": [
-    {
-      "id": "d045-v01",
-      "en": "toy",
-      "vi": "đồ chơi",
-      "pron_vi": "toi",
-      "emoji": "🧸"
-    },
-    {
-      "id": "d045-v02",
-      "en": "ball",
-      "vi": "quả bóng",
-      "pron_vi": "bôl",
-      "emoji": "⚽"
-    },
-    {
-      "id": "d045-v03",
-      "en": "doll",
-      "vi": "búp bê",
-      "pron_vi": "đól",
-      "emoji": "🪆"
-    },
-    {
-      "id": "d045-v04",
-      "en": "game",
-      "vi": "trò chơi",
-      "pron_vi": "gêim",
-      "emoji": "🎮"
-    },
-    {
-      "id": "d045-v05",
-      "en": "draw",
-      "vi": "vẽ",
-      "pron_vi": "đrô",
-      "emoji": "🎨"
-    },
-    {
-      "id": "d045-v06",
-      "en": "swim",
-      "vi": "bơi",
-      "pron_vi": "xuyim",
-      "emoji": "🏊"
-    },
-    {
-      "id": "d045-v07",
-      "en": "ride a bike",
-      "vi": "đi xe đạp",
-      "pron_vi": "rai-đ ờ baik",
-      "emoji": "🚲"
-    },
-    {
-      "id": "d045-v08",
-      "en": "jump",
-      "vi": "nhảy",
-      "pron_vi": "giămp",
-      "emoji": "🤸"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d045-p01",
-      "en": "Can you ride a bike?",
-      "vi": "Bạn đi xe đạp được không?",
-      "reply_en": "Yes, I can."
-    },
-    {
-      "id": "d045-p02",
-      "en": "He can't swim.",
-      "vi": "Cậu bé chưa biết bơi.",
-      "reply_en": "He can learn."
-    },
-    {
-      "id": "d045-p03",
-      "en": "Let's play a game.",
-      "vi": "Mình chơi trò chơi nhé.",
-      "reply_en": "Great idea!"
-    },
-    {
-      "id": "d045-p04",
-      "en": "She likes drawing.",
-      "vi": "Cô bé thích vẽ.",
-      "reply_en": "She's talented."
-    }
-  ],
-  "grammar_tip": {
-    "title": "can / can't",
-    "explain_vi": "can + động từ = có thể, biết làm. can't = không thể. Không thêm s với he/she: She can swim.",
-    "examples": [
-      "I can cook.",
-      "He can't drive."
-    ]
+ "day": 45,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Thời tiết và bốn mùa",
+ "hero": "🌦️",
+ "goal": "Hỏi và tả thời tiết.",
+ "vocab": [
+  {
+   "id": "e045-v01",
+   "en": "weather",
+   "vi": "thời tiết",
+   "emoji": "🌡️",
+   "ipa": "ˈwɛðər"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d045-v08",
-      "options": [
-        "jump",
-        "ride a bike",
-        "doll"
-      ],
-      "answer": "jump"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d045-v03",
-      "options": [
-        "doll",
-        "ride a bike",
-        "jump"
-      ],
-      "answer": "doll"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d045-v01",
-      "options": [
-        "doll",
-        "toy",
-        "game"
-      ],
-      "answer": "toy"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d045-v02",
-      "options": [
-        "ride a bike",
-        "toy",
-        "ball"
-      ],
-      "answer": "ball"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "swim",
-          "bơi"
-        ],
-        [
-          "game",
-          "trò chơi"
-        ],
-        [
-          "jump",
-          "nhảy"
-        ],
-        [
-          "draw",
-          "vẽ"
-        ],
-        [
-          "ride a bike",
-          "đi xe đạp"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đi xe đạp",
-      "options": [
-        "draw",
-        "ride a bike",
-        "toy"
-      ],
-      "answer": "ride a bike"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "quả bóng",
-      "options": [
-        "jump",
-        "ball",
-        "doll"
-      ],
-      "answer": "ball"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn đi xe đạp được không?",
-      "words": [
-        "ride",
-        "a",
-        "you",
-        "Can",
-        "bike?"
-      ],
-      "answer": "Can you ride a bike?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Cậu bé chưa biết bơi.",
-      "words": [
-        "He",
-        "swim.",
-        "can't"
-      ],
-      "answer": "He can't swim."
-    },
-    {
-      "type": "arrange",
-      "vi": "Mình chơi trò chơi nhé.",
-      "words": [
-        "a",
-        "game.",
-        "play",
-        "Let's"
-      ],
-      "answer": "Let's play a game."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cô bé thích vẽ.",
-      "words": [
-        "likes",
-        "She",
-        "drawing."
-      ],
-      "answer": "She likes drawing."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Can ____ ride a bike?",
-      "options": [
-        "you",
-        "doll",
-        "ball"
-      ],
-      "answer": "you"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "He ____ swim.",
-      "options": [
-        "can't",
-        "swim",
-        "jump"
-      ],
-      "answer": "can't"
-    }
-  ],
-  "review_from": [
-    43,
-    44
-  ],
-  "speaking": {
-    "scenario_vi": "Nói về khả năng và hoạt động của trẻ",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 45/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Nói về khả năng và hoạt động của trẻ\nTÌNH HUỐNG: Nói về khả năng và hoạt động của trẻ. Bạn đóng vai người bạn có con nhỏ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Can you ride a bike?; He can't swim.; Let's play a game.; She likes drawing.; toy; ball; doll; game\nCỤM CŨ CẦN GÀI LẠI: What subject do you like?; I have math today.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e045-v02",
+   "en": "sunny",
+   "vi": "có nắng",
+   "emoji": "☀️",
+   "ipa": "ˈsʌni"
+  },
+  {
+   "id": "e045-v03",
+   "en": "rainy",
+   "vi": "có mưa",
+   "emoji": "🌧️",
+   "ipa": "ˈreɪni"
+  },
+  {
+   "id": "e045-v04",
+   "en": "cloudy",
+   "vi": "nhiều mây",
+   "emoji": "☁️",
+   "ipa": "ˈklaʊdi"
+  },
+  {
+   "id": "e045-v05",
+   "en": "windy",
+   "vi": "có gió",
+   "emoji": "🌬️",
+   "ipa": "ˈwɪndi"
+  },
+  {
+   "id": "e045-v06",
+   "en": "warm",
+   "vi": "ấm",
+   "emoji": "🌤️",
+   "ipa": "wɔːrm"
+  },
+  {
+   "id": "e045-v07",
+   "en": "cool",
+   "vi": "mát",
+   "emoji": "🍃",
+   "ipa": "kuːl"
+  },
+  {
+   "id": "e045-v08",
+   "en": "spring",
+   "vi": "mùa xuân",
+   "emoji": "🌸",
+   "ipa": "sprɪŋ"
+  },
+  {
+   "id": "e045-v09",
+   "en": "summer",
+   "vi": "mùa hè",
+   "emoji": "🏖️",
+   "ipa": "ˈsʌmər"
+  },
+  {
+   "id": "e045-v10",
+   "en": "winter",
+   "vi": "mùa đông",
+   "emoji": "⛄",
+   "ipa": "ˈwɪntər"
+  },
+  {
+   "id": "e045-v11",
+   "en": "fall",
+   "vi": "mùa thu (Anh: autumn)",
+   "emoji": "🍂",
+   "ipa": "fɔːl"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e045-p01",
+   "en": "What's the weather like today?",
+   "vi": "Hôm nay thời tiết thế nào?",
+   "reply_en": "It's sunny and warm."
+  },
+  {
+   "id": "e045-p02",
+   "en": "It's raining. Take an umbrella.",
+   "vi": "Trời đang mưa. Mang ô đi.",
+   "reply_en": "Thanks, I will."
+  },
+  {
+   "id": "e045-p03",
+   "en": "It's very hot in summer.",
+   "vi": "Mùa hè nóng lắm.",
+   "reply_en": "I prefer spring."
+  },
+  {
+   "id": "e045-p04",
+   "en": "Is it cold there?",
+   "vi": "Ở đó có lạnh không?",
+   "reply_en": "Yes, it's freezing!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "It + thời tiết",
+  "explain_vi": "Nói thời tiết dùng It làm chủ ngữ: It's hot. It's raining. Dùng in trước mùa: in summer.",
+  "examples": [
+   "It's windy.",
+   "It's raining now.",
+   "It rains a lot in July."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e045-v11",
+   "say": "fall",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "có mưa",
+    "mùa thu (Anh: autumn)",
+    "mùa hè"
+   ],
+   "answer": "mùa thu (Anh: autumn)",
+   "show": "fall: mùa thu (Anh: autumn)"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e045-v01",
+   "say": "weather",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "mùa đông",
+    "có mưa",
+    "thời tiết"
+   ],
+   "answer": "thời tiết",
+   "show": "weather: thời tiết"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e045-v07",
+   "say": "cool",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sunny",
+    "weather",
+    "cool"
+   ],
+   "answer": "cool",
+   "show": "cool: mát"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e045-v08",
+   "say": "spring",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sunny",
+    "spring",
+    "windy"
+   ],
+   "answer": "spring",
+   "show": "spring: mùa xuân"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "sunny",
+     "có nắng"
+    ],
+    [
+     "spring",
+     "mùa xuân"
+    ],
+    [
+     "windy",
+     "có gió"
+    ],
+    [
+     "fall",
+     "mùa thu (Anh: autumn)"
+    ],
+    [
+     "winter",
+     "mùa đông"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhiều mây",
+   "options": [
+    "summer",
+    "cloudy",
+    "weather"
+   ],
+   "answer": "cloudy"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mùa đông",
+   "options": [
+    "cool",
+    "windy",
+    "winter"
+   ],
+   "answer": "winter"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We go to the beach ___ summer.",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "in",
+   "show": "We go to the beach in summer."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What's the weather ___?",
+   "options": [
+    "like",
+    "as",
+    "how"
+   ],
+   "answer": "like",
+   "show": "What's the weather like?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ is very cold today.",
+   "options": [
+    "They",
+    "There",
+    "It"
+   ],
+   "answer": "It",
+   "show": "It is very cold today."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Look! It ___.",
+   "options": [
+    "is raining",
+    "rains",
+    "raining"
+   ],
+   "answer": "is raining",
+   "show": "Look! It is raining."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mùa hè nóng lắm.",
+   "words": [
+    "it's",
+    "summer",
+    "very",
+    "in",
+    "hot"
+   ],
+   "answer": "it's very hot in summer",
+   "show": "It's very hot in summer."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ở đó có lạnh không?",
+   "words": [
+    "it",
+    "cold",
+    "is",
+    "there"
+   ],
+   "answer": "is it cold there",
+   "show": "Is it cold there?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e045-p02",
+   "say": "It's raining. Take an umbrella.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It's raining. Take an umbrella."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e045-d01",
+     "who": "A",
+     "en": "Hello! What's the weather like in Vietnam?",
+     "vi": "Alô! Thời tiết ở Việt Nam thế nào?"
+    },
+    {
+     "id": "e045-d02",
+     "who": "B",
+     "en": "It's hot and sunny. And there?",
+     "vi": "Nóng và nắng. Còn bên đó?"
+    },
+    {
+     "id": "e045-d03",
+     "who": "A",
+     "en": "It's winter here. It's cold and windy.",
+     "vi": "Bên này đang mùa đông. Lạnh và nhiều gió."
+    },
+    {
+     "id": "e045-d04",
+     "who": "B",
+     "en": "Is it snowing?",
+     "vi": "Có tuyết không?"
+    },
+    {
+     "id": "e045-d05",
+     "who": "A",
+     "en": "Not today, but it's raining.",
+     "vi": "Hôm nay thì không, nhưng đang mưa."
+    },
+    {
+     "id": "e045-d06",
+     "who": "B",
+     "en": "Wear warm clothes, then!",
+     "vi": "Vậy nhớ mặc ấm nhé!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Ở Việt Nam trời thế nào?",
+     "options": [
+      "đang mưa",
+      "nóng và nắng",
+      "lạnh và gió"
+     ],
+     "answer": "nóng và nắng"
+    },
+    {
+     "q": "Bên nước ngoài đang là mùa gì?",
+     "options": [
+      "mùa đông",
+      "mùa hè",
+      "mùa xuân"
+     ],
+     "answer": "mùa đông"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r045",
+   "text": "Hanoi has four seasons. In spring it is warm and often rainy. Summer is very hot. Fall is my favorite season because it is cool and dry. Winter is cold, but it doesn't snow.",
+   "vi": "Hà Nội có bốn mùa. Mùa xuân ấm và hay mưa. Mùa hè rất nóng. Mùa thu tôi thích nhất vì mát và khô. Mùa đông lạnh nhưng không có tuyết.",
+   "questions": [
+    {
+     "q": "Mùa nào người viết thích nhất?",
+     "options": [
+      "mùa thu",
+      "mùa xuân",
+      "mùa hè"
+     ],
+     "answer": "mùa thu"
+    },
+    {
+     "q": "Mùa đông Hà Nội thế nào?",
+     "options": [
+      "có tuyết",
+      "ấm",
+      "lạnh, không có tuyết"
+     ],
+     "answer": "lạnh, không có tuyết"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Hôm nay thời tiết thế nào?",
+    "answers": [
+     "What is the weather like today?",
+     "How is the weather today?"
+    ]
+   },
+   {
+    "vi": "Trời đang mưa.",
+    "answers": [
+     "It is raining."
+    ]
+   },
+   {
+    "audio_id": "e045-d02",
+    "answers": [
+     "It's hot and sunny. And there?"
+    ]
+   },
+   {
+    "audio_id": "e045-d03",
+    "answers": [
+     "It's winter here. It's cold and windy."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "It's raining. Take an umbrella.",
+    "It's very hot in summer."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Gọi video cho người thân ở xa, hỏi thời tiết hai nơi",
+  "role": "người thân đang sống ở nước ngoài"
+ },
+ "pron": {
+  "title": "Âm /p/ và /b/ đầu từ",
+  "explain": "Tiếng Việt ít có /p/ đứng đầu nên hay đọc pen thành ben. /p/: mím môi rồi bật hơi mạnh, để tay trước miệng thấy có gió. /b/: rung cổ, không có gió.",
+  "words": [
+   {
+    "id": "w08-01",
+    "en": "pen",
+    "ipa": "pɛn"
+   },
+   {
+    "id": "w08-02",
+    "en": "Ben",
+    "ipa": "bɛn"
+   },
+   {
+    "id": "w08-03",
+    "en": "pay",
+    "ipa": "peɪ"
+   },
+   {
+    "id": "w08-04",
+    "en": "bay",
+    "ipa": "beɪ"
+   },
+   {
+    "id": "w08-05",
+    "en": "park",
+    "ipa": "pɑːrk"
+   },
+   {
+    "id": "w08-06",
+    "en": "bark",
+    "ipa": "bɑːrk"
+   },
+   {
+    "id": "w08-07",
+    "en": "pack",
+    "ipa": "pæk"
+   },
+   {
+    "id": "w08-08",
+    "en": "back",
+    "ipa": "bæk"
+   }
+  ]
+ }
 }

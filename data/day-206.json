@@ -1,0 +1,480 @@
+{
+ "day": 206,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Đến lúc... thì đã: by the time",
+ "hero": "⌛",
+ "goal": "Nối hai mốc thời gian trong quá khứ cho rõ ràng.",
+ "vocab": [
+  {
+   "id": "e206-v01",
+   "en": "by the time",
+   "vi": "cho đến khi... thì",
+   "emoji": "⌛",
+   "ipa": "baɪ ðə taɪm"
+  },
+  {
+   "id": "e206-v02",
+   "en": "just as",
+   "vi": "đúng lúc vừa",
+   "emoji": "🎯",
+   "ipa": "dʒʌst æz"
+  },
+  {
+   "id": "e206-v03",
+   "en": "rush",
+   "vi": "lao đi vội vã",
+   "emoji": "💨",
+   "ipa": "rʌʃ"
+  },
+  {
+   "id": "e206-v04",
+   "en": "barely",
+   "vi": "chỉ vừa đủ",
+   "emoji": "😅",
+   "ipa": "ˈbɛrli"
+  },
+  {
+   "id": "e206-v05",
+   "en": "in time",
+   "vi": "vẫn còn kịp",
+   "emoji": "✅",
+   "ipa": "ɪn taɪm"
+  },
+  {
+   "id": "e206-v06",
+   "en": "head out",
+   "vi": "xuất phát ra ngoài",
+   "emoji": "🚶",
+   "ipa": "hɛd aʊt"
+  },
+  {
+   "id": "e206-v07",
+   "en": "doze off",
+   "vi": "ngủ gật",
+   "emoji": "😴",
+   "ipa": "doʊz ɔːf"
+  },
+  {
+   "id": "e206-v08",
+   "en": "graduation hall",
+   "vi": "hội trường tốt nghiệp",
+   "emoji": "🏛️",
+   "ipa": "ˌɡrædʒuːˈeɪʃən hɔːl"
+  },
+  {
+   "id": "e206-v09",
+   "en": "certificate",
+   "vi": "tấm bằng",
+   "emoji": "📜",
+   "ipa": "sərˈtɪfɪkət"
+  },
+  {
+   "id": "e206-v10",
+   "en": "license",
+   "vi": "giấy phép lái xe",
+   "emoji": "🪪",
+   "ipa": "ˈlaɪsəns"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e206-p01",
+   "en": "By the time we got there, it was all over.",
+   "vi": "Đến lúc chúng tôi tới thì đã xong hết.",
+   "reply_en": "What a shame."
+  },
+  {
+   "id": "e206-p02",
+   "en": "We barely made it in time.",
+   "vi": "Chúng tôi chỉ vừa kịp.",
+   "reply_en": "That was close!"
+  },
+  {
+   "id": "e206-p03",
+   "en": "I hadn't eaten anything until then.",
+   "vi": "Cho tới lúc đó tôi chưa ăn gì.",
+   "reply_en": "No wonder you were hungry."
+  },
+  {
+   "id": "e206-p04",
+   "en": "Just as I sat down, the phone rang.",
+   "vi": "Vừa đặt mình ngồi xuống thì điện thoại reo.",
+   "reply_en": "Typical!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "by the time + quá khứ đơn",
+  "explain_vi": "Vế by the time dùng quá khứ đơn, vế chính dùng had + phân từ: By the time he arrived, we had finished.",
+  "examples": [
+   "By the time I woke up, she had gone.",
+   "We had eaten before it started."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e206-v06",
+   "say": "head out",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cho đến khi... thì",
+    "xuất phát ra ngoài",
+    "chỉ vừa đủ"
+   ],
+   "answer": "xuất phát ra ngoài",
+   "show": "head out: xuất phát ra ngoài"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e206-v08",
+   "say": "graduation hall",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "vẫn còn kịp",
+    "hội trường tốt nghiệp",
+    "xuất phát ra ngoài"
+   ],
+   "answer": "hội trường tốt nghiệp",
+   "show": "graduation hall: hội trường tốt nghiệp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e206-v05",
+   "say": "in time",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "in time",
+    "certificate",
+    "by the time"
+   ],
+   "answer": "in time",
+   "show": "in time: vẫn còn kịp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e206-v03",
+   "say": "rush",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "rush",
+    "barely",
+    "graduation hall"
+   ],
+   "answer": "rush",
+   "show": "rush: lao đi vội vã"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "rush",
+     "lao đi vội vã"
+    ],
+    [
+     "in time",
+     "vẫn còn kịp"
+    ],
+    [
+     "certificate",
+     "tấm bằng"
+    ],
+    [
+     "license",
+     "giấy phép lái xe"
+    ],
+    [
+     "graduation hall",
+     "hội trường tốt nghiệp"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cho đến khi... thì",
+   "options": [
+    "barely",
+    "in time",
+    "by the time"
+   ],
+   "answer": "by the time"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tấm bằng",
+   "options": [
+    "just as",
+    "certificate",
+    "head out"
+   ],
+   "answer": "certificate"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ off just before the movie ended.",
+   "options": [
+    "closed",
+    "dozed",
+    "dosed"
+   ],
+   "answer": "dozed",
+   "show": "I dozed off just before the movie ended."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She didn't leave ___ she had finished everything.",
+   "options": [
+    "by",
+    "until",
+    "since"
+   ],
+   "answer": "until",
+   "show": "She didn't leave until she had finished everything."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We arrived just in ___ to see the bride.",
+   "options": [
+    "time",
+    "hour",
+    "moment"
+   ],
+   "answer": "time",
+   "show": "We arrived just in time to see the bride."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "By the time the police came, the thief ___.",
+   "options": [
+    "had run away",
+    "runs away",
+    "has run away"
+   ],
+   "answer": "had run away",
+   "show": "By the time the police came, the thief had run away."
+  },
+  {
+   "type": "arrange",
+   "vi": "Vừa đặt mình ngồi xuống thì điện thoại reo.",
+   "words": [
+    "as",
+    "phone",
+    "the",
+    "I",
+    "Just",
+    "rang",
+    "sat",
+    "down"
+   ],
+   "answer": "Just as I sat down the phone rang",
+   "show": "Just as I sat down, the phone rang."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cho tới lúc đó tôi chưa ăn gì.",
+   "words": [
+    "hadn't",
+    "eaten",
+    "anything",
+    "I",
+    "then",
+    "until"
+   ],
+   "answer": "I hadn't eaten anything until then",
+   "show": "I hadn't eaten anything until then."
+  },
+  {
+   "type": "type",
+   "audio_id": "e206-p02",
+   "say": "We barely made it in time.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We barely made it in time."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e206-d01",
+     "who": "A",
+     "en": "How was your brother's graduation?",
+     "vi": ""
+    },
+    {
+     "id": "e206-d02",
+     "who": "B",
+     "en": "By the time I found the hall, it had already started.",
+     "vi": ""
+    },
+    {
+     "id": "e206-d03",
+     "who": "A",
+     "en": "Did you miss him getting his certificate?",
+     "vi": ""
+    },
+    {
+     "id": "e206-d04",
+     "who": "B",
+     "en": "Almost. I got in just as they called his name.",
+     "vi": ""
+    },
+    {
+     "id": "e206-d05",
+     "who": "A",
+     "en": "That was close. Did he see you?",
+     "vi": ""
+    },
+    {
+     "id": "e206-d06",
+     "who": "B",
+     "en": "He saw me running down the middle with flowers.",
+     "vi": ""
+    },
+    {
+     "id": "e206-d07",
+     "who": "A",
+     "en": "In front of everyone?",
+     "vi": ""
+    },
+    {
+     "id": "e206-d08",
+     "who": "B",
+     "en": "Yes. He hasn't talked about anything else since.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "When did the second speaker get in?",
+     "options": [
+      "An hour early",
+      "After the ceremony",
+      "Just as the name was called"
+     ],
+     "answer": "Just as the name was called"
+    },
+    {
+     "q": "What was the late guest carrying?",
+     "options": [
+      "A cake",
+      "Flowers",
+      "A camera"
+     ],
+     "answer": "Flowers"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r206",
+   "text": "On the day of her driving test, my aunt set three alarms. She ate breakfast at five, checked her papers twice and headed out early. She reached the test center in excellent time, on my uncle's motorbike, without a license. A police officer had watched her arrive. He waited politely until she had passed the test, and only then did he give her the fine. My aunt has framed both papers, the license and the fine, and they hang side by side in her living room. The officer lives two streets away. She had never noticed him before that day. Now, whenever she rides past his house, she slows down, honks twice, and gives him a big smile. He always looks at his watch and pretends to write something down.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the aunt do wrong?",
+     "options": [
+      "She rode there without a license",
+      "She forgot her papers",
+      "She arrived late"
+     ],
+     "answer": "She rode there without a license"
+    },
+    {
+     "q": "When did the officer give her the fine?",
+     "options": [
+      "The following week",
+      "Before the test",
+      "After she passed the test"
+     ],
+     "answer": "After she passed the test"
+    },
+    {
+     "q": "What hangs in the aunt's living room?",
+     "options": [
+      "A photo of the officer",
+      "Her license and the fine",
+      "Three alarm clocks"
+     ],
+     "answer": "Her license and the fine"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đến lúc tôi về thì mọi người đã đi ngủ.",
+    "answers": [
+     "By the time I got home, everyone had gone to bed.",
+     "By the time I got home, everybody had gone to bed.",
+     "By the time I got home, everyone had gone to sleep."
+    ]
+   },
+   {
+    "vi": "Chúng tôi vừa kịp chuyến bay.",
+    "answers": [
+     "We barely made the flight.",
+     "We barely caught the flight.",
+     "We caught the flight just in time."
+    ]
+   },
+   {
+    "audio_id": "e206-d06",
+    "answers": [
+     "He saw me running down the middle with flowers."
+    ]
+   },
+   {
+    "audio_id": "e206-d03",
+    "answers": [
+     "Did you miss him getting his certificate?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một lần suýt lỡ việc lớn. Dùng \"by the time\".",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể lần suýt lỡ một việc lớn",
+  "role": "một người bạn cứ hỏi dồn \"rồi sao nữa\""
+ },
+ "pron": {
+  "title": "Âm /ŋ/ cuối",
+  "explain": "sing, long, going: cuống lưỡi chạm ngạc mềm, không bật thêm g hay k và đừng đọc thành n.",
+  "words": [
+   {
+    "id": "w35-01",
+    "en": "sing",
+    "ipa": "sɪŋ"
+   },
+   {
+    "id": "w35-02",
+    "en": "long",
+    "ipa": "lɔːŋ"
+   },
+   {
+    "id": "w35-03",
+    "en": "going",
+    "ipa": "ɡoʊɪŋ"
+   },
+   {
+    "id": "w35-04",
+    "en": "morning",
+    "ipa": "ˈmɔːrnɪŋ"
+   },
+   {
+    "id": "w35-05",
+    "en": "thing",
+    "ipa": "θɪŋ"
+   },
+   {
+    "id": "w35-06",
+    "en": "wrong",
+    "ipa": "rɔːŋ"
+   }
+  ]
+ }
+}

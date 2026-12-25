@@ -1,6 +1,7 @@
 const uiFiles=[
   "mascot.webp",
-  "ui/assets.js?v=180",
+  "ui/assets.js?v=360",
+  "ui/drawings.js?v=360",
   "ui/be-vietnam-pro-latin-400-normal.woff2",
   "ui/be-vietnam-pro-latin-500-normal.woff2",
   "ui/be-vietnam-pro-latin-600-normal.woff2",
@@ -20,6 +21,8 @@ const uiFiles=[
   "art/1f525.webp",
   "art/1f4da.webp",
   "art/1f4dd.webp",
+  "art/1f3a7.webp",
+  "art/1f501.webp",
   "art/1f3af.webp",
   "art/1f399-fe0f.webp",
   "art/1f4a1.webp",

@@ -1,0 +1,479 @@
+{
+ "day": 277,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Lẽ ra nên: should have",
+ "hero": "🤦",
+ "goal": "Nói điều mình tiếc đã làm hoặc đã không làm.",
+ "vocab": [
+  {
+   "id": "e277-v01",
+   "en": "hindsight",
+   "vi": "sự nhìn lại về sau",
+   "emoji": "🔙",
+   "ipa": "ˈhaɪndsaɪt"
+  },
+  {
+   "id": "e277-v02",
+   "en": "careless",
+   "vi": "bất cẩn",
+   "emoji": "🙈",
+   "ipa": "ˈkɛrləs"
+  },
+  {
+   "id": "e277-v03",
+   "en": "last minute",
+   "vi": "phút chót",
+   "emoji": "⏰",
+   "ipa": "læst ˈmɪnɪt"
+  },
+  {
+   "id": "e277-v04",
+   "en": "set a reminder",
+   "vi": "đặt lời nhắc",
+   "emoji": "🔔",
+   "ipa": "sɛt ə rɪˈmaɪndər"
+  },
+  {
+   "id": "e277-v05",
+   "en": "double-book",
+   "vi": "đặt trùng lịch",
+   "emoji": "📅",
+   "ipa": "ˈdʌbəl bʊk"
+  },
+  {
+   "id": "e277-v06",
+   "en": "think ahead",
+   "vi": "biết lo xa",
+   "emoji": "🔭",
+   "ipa": "θɪŋk əˈhɛd"
+  },
+  {
+   "id": "e277-v07",
+   "en": "leave it too late",
+   "vi": "để quá muộn",
+   "emoji": "🐌",
+   "ipa": "liːv ɪt tuː leɪt"
+  },
+  {
+   "id": "e277-v08",
+   "en": "take the blame",
+   "vi": "đứng ra nhận lỗi",
+   "emoji": "🙇",
+   "ipa": "teɪk ðə bleɪm"
+  },
+  {
+   "id": "e277-v09",
+   "en": "make up for",
+   "vi": "bù đắp cho",
+   "emoji": "🎁",
+   "ipa": "meɪk ʌp fɔːr"
+  },
+  {
+   "id": "e277-v10",
+   "en": "disaster",
+   "vi": "thảm họa",
+   "emoji": "💥",
+   "ipa": "dɪˈzæstər"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e277-p01",
+   "en": "I should have called you earlier.",
+   "vi": "Lẽ ra tôi nên gọi cho bạn sớm hơn.",
+   "reply_en": "Never mind."
+  },
+  {
+   "id": "e277-p02",
+   "en": "We shouldn't have left it so late.",
+   "vi": "Lẽ ra mình không nên để muộn đến thế.",
+   "reply_en": "It's too late now."
+  },
+  {
+   "id": "e277-p03",
+   "en": "You should have seen his face!",
+   "vi": "Giá mà bạn được thấy mặt anh ấy lúc đó!",
+   "reply_en": "Was it that funny?"
+  },
+  {
+   "id": "e277-p04",
+   "en": "I shouldn't have said that.",
+   "vi": "Lẽ ra tôi không nên nói câu đó.",
+   "reply_en": "You can still apologize."
+  }
+ ],
+ "grammar_tip": {
+  "title": "should have + phân từ",
+  "explain_vi": "Tiếc hay trách chuyện đã rồi: should have done là lẽ ra nên mà không làm; shouldn't have done là lẽ ra không nên mà đã làm. Đọc lướt thành should've.",
+  "examples": [
+   "I should have asked.",
+   "He shouldn't have sold it."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e277-v04",
+   "say": "set a reminder",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bất cẩn",
+    "đặt trùng lịch",
+    "đặt lời nhắc"
+   ],
+   "answer": "đặt lời nhắc",
+   "show": "set a reminder: đặt lời nhắc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e277-v07",
+   "say": "leave it too late",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bù đắp cho",
+    "để quá muộn",
+    "thảm họa"
+   ],
+   "answer": "để quá muộn",
+   "show": "leave it too late: để quá muộn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e277-v09",
+   "say": "make up for",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "take the blame",
+    "make up for",
+    "disaster"
+   ],
+   "answer": "make up for",
+   "show": "make up for: bù đắp cho"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e277-v01",
+   "say": "hindsight",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "think ahead",
+    "hindsight",
+    "disaster"
+   ],
+   "answer": "hindsight",
+   "show": "hindsight: sự nhìn lại về sau"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "careless",
+     "bất cẩn"
+    ],
+    [
+     "take the blame",
+     "đứng ra nhận lỗi"
+    ],
+    [
+     "double-book",
+     "đặt trùng lịch"
+    ],
+    [
+     "set a reminder",
+     "đặt lời nhắc"
+    ],
+    [
+     "leave it too late",
+     "để quá muộn"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "biết lo xa",
+   "options": [
+    "think ahead",
+    "double-book",
+    "leave it too late"
+   ],
+   "answer": "think ahead"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phút chót",
+   "options": [
+    "think ahead",
+    "careless",
+    "last minute"
+   ],
+   "answer": "last minute"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She ___ have left her bag on the bus. Now it's gone.",
+   "options": [
+    "doesn't",
+    "hasn't",
+    "shouldn't"
+   ],
+   "answer": "shouldn't",
+   "show": "She shouldn't have left her bag on the bus. Now it's gone."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm so full. I shouldn't have ___ that third bowl.",
+   "options": [
+    "eating",
+    "eaten",
+    "ate"
+   ],
+   "answer": "eaten",
+   "show": "I'm so full. I shouldn't have eaten that third bowl."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You should ___ told me you were coming.",
+   "options": [
+    "has",
+    "had",
+    "have"
+   ],
+   "answer": "have",
+   "show": "You should have told me you were coming."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We got lost. We ___ have brought a map.",
+   "options": [
+    "must",
+    "can",
+    "should"
+   ],
+   "answer": "should",
+   "show": "We got lost. We should have brought a map."
+  },
+  {
+   "type": "arrange",
+   "vi": "Lẽ ra tôi nên gọi cho bạn sớm hơn.",
+   "words": [
+    "called",
+    "should",
+    "earlier",
+    "you",
+    "I",
+    "have"
+   ],
+   "answer": "I should have called you earlier",
+   "show": "I should have called you earlier."
+  },
+  {
+   "type": "arrange",
+   "vi": "Lẽ ra mình không nên để muộn đến thế.",
+   "words": [
+    "we",
+    "late",
+    "left",
+    "it",
+    "shouldn't",
+    "have",
+    "so"
+   ],
+   "answer": "we shouldn't have left it so late",
+   "show": "We shouldn't have left it so late."
+  },
+  {
+   "type": "type",
+   "audio_id": "e277-p03",
+   "say": "You should have seen his face!",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "You should have seen his face!"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e277-d01",
+     "who": "A",
+     "en": "Well, that party was a disaster.",
+     "vi": ""
+    },
+    {
+     "id": "e277-d02",
+     "who": "B",
+     "en": "The food was all right.",
+     "vi": ""
+    },
+    {
+     "id": "e277-d03",
+     "who": "A",
+     "en": "The food arrived at ten! We should have ordered it in the morning.",
+     "vi": ""
+    },
+    {
+     "id": "e277-d04",
+     "who": "B",
+     "en": "And I probably shouldn't have invited both uncles.",
+     "vi": ""
+    },
+    {
+     "id": "e277-d05",
+     "who": "A",
+     "en": "They argued about fishing for an hour.",
+     "vi": ""
+    },
+    {
+     "id": "e277-d06",
+     "who": "B",
+     "en": "I should've seated them farther apart.",
+     "vi": ""
+    },
+    {
+     "id": "e277-d07",
+     "who": "A",
+     "en": "At least the children enjoyed themselves.",
+     "vi": ""
+    },
+    {
+     "id": "e277-d08",
+     "who": "B",
+     "en": "They ate the cake before the candles. We should have hidden it.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "When did the food arrive?",
+     "options": [
+      "At ten",
+      "Before the guests",
+      "In the morning"
+     ],
+     "answer": "At ten"
+    },
+    {
+     "q": "What did the children do?",
+     "options": [
+      "Ate the cake too early",
+      "Went home",
+      "Argued about fishing"
+     ],
+     "answer": "Ate the cake too early"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r277",
+   "text": "My father is seventy-two, and he has a short list of things that he should have done. He should have bought the land by the river when it cost less than a motorbike. He should have learned to swim. He should have told his own father, just once, that he was a good one. He talks about the land loudly and often, to anyone who will listen. The swimming he mentions when we go to the beach. The third thing he has said only one time, late at night, when he thought that I was asleep in the back of the car. I did not open my eyes. But the next morning I told him something that I had been putting off for years. He pretended to be very busy with the kettle, and then he asked me to say it again.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Which regret does the father talk about most?",
+     "options": [
+      "Not buying the land",
+      "Not learning to swim",
+      "Not praising his own father"
+     ],
+     "answer": "Not buying the land"
+    },
+    {
+     "q": "What did the writer do the next morning?",
+     "options": [
+      "Taught the father to swim",
+      "Bought the land",
+      "Said something long put off"
+     ],
+     "answer": "Said something long put off"
+    },
+    {
+     "q": "When did the father mention the third thing?",
+     "options": [
+      "At breakfast",
+      "On a trip to the beach",
+      "Late at night in the car"
+     ],
+     "answer": "Late at night in the car"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Lẽ ra tôi nên đến sớm hơn.",
+    "answers": [
+     "I should have come earlier.",
+     "I should have arrived earlier.",
+     "I should have gotten here earlier.",
+     "I should have got here earlier."
+    ]
+   },
+   {
+    "vi": "Lẽ ra bạn không nên mua nó.",
+    "answers": [
+     "You should not have bought it.",
+     "You should not have bought that."
+    ]
+   },
+   {
+    "audio_id": "e277-d05",
+    "answers": [
+     "They argued about fishing for an hour."
+    ]
+   },
+   {
+    "audio_id": "e277-d04",
+    "answers": [
+     "And I probably shouldn't have invited both uncles."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Nhớ lại một việc hỏng. Bạn lẽ ra nên làm gì? Dùng \"should have\".",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nhìn lại một bữa tiệc trục trặc",
+  "role": "người cùng đứng ra tổ chức"
+ },
+ "pron": {
+  "title": "should have nghe như should've",
+  "explain": "Trong lời nói, have sau should, could, would, must đọc rất nhẹ thành /əv/. Đừng đọc rõ thành \"háp\", cũng đừng viết nhầm thành of.",
+  "words": [
+   {
+    "id": "w47-01",
+    "en": "should have",
+    "ipa": "ʃʊd hæv"
+   },
+   {
+    "id": "w47-02",
+    "en": "could have",
+    "ipa": "kʊd hæv"
+   },
+   {
+    "id": "w47-03",
+    "en": "would have",
+    "ipa": "wʊd hæv"
+   },
+   {
+    "id": "w47-04",
+    "en": "must have",
+    "ipa": "mʌst hæv"
+   },
+   {
+    "id": "w47-05",
+    "en": "might have",
+    "ipa": "maɪt hæv"
+   },
+   {
+    "id": "w47-06",
+    "en": "I should have known",
+    "ipa": "aɪ ʃʊd hæv noʊn"
+   }
+  ]
+ }
+}

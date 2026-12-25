@@ -1,0 +1,491 @@
+{
+ "day": 251,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Nhờ người làm hộ: have it done",
+ "hero": "💇",
+ "goal": "Nói về những việc mình thuê người khác làm.",
+ "vocab": [
+  {
+   "id": "e251-v01",
+   "en": "hairdresser",
+   "vi": "thợ làm tóc",
+   "emoji": "💇",
+   "ipa": "ˈhɛrdrɛsər"
+  },
+  {
+   "id": "e251-v02",
+   "en": "mechanic",
+   "vi": "thợ máy",
+   "emoji": "🧑‍🔧",
+   "ipa": "mɪˈkænɪk"
+  },
+  {
+   "id": "e251-v03",
+   "en": "optician",
+   "vi": "tiệm kính mắt",
+   "emoji": "👓",
+   "ipa": "ɑːpˈtɪʃən"
+  },
+  {
+   "id": "e251-v04",
+   "en": "service a motorbike",
+   "vi": "bảo dưỡng xe máy",
+   "emoji": "🏍️",
+   "ipa": "ˈsɜːrvɪs ə ˈmoʊtərˌbaɪk"
+  },
+  {
+   "id": "e251-v05",
+   "en": "shorten",
+   "vi": "cắt ngắn bớt",
+   "emoji": "✂️",
+   "ipa": "ˈʃɔːrtən"
+  },
+  {
+   "id": "e251-v06",
+   "en": "frame",
+   "vi": "lồng khung",
+   "emoji": "🖼️",
+   "ipa": "freɪm"
+  },
+  {
+   "id": "e251-v07",
+   "en": "dry-clean",
+   "vi": "giặt khô",
+   "emoji": "🧥",
+   "ipa": "draɪ kliːn"
+  },
+  {
+   "id": "e251-v08",
+   "en": "copy a key",
+   "vi": "đánh thêm chìa khóa",
+   "emoji": "🔑",
+   "ipa": "ˈkɑːpi ə kiː"
+  },
+  {
+   "id": "e251-v09",
+   "en": "eye exam",
+   "vi": "đo mắt",
+   "emoji": "👁️",
+   "ipa": "aɪ ɪɡˈzæm"
+  },
+  {
+   "id": "e251-v10",
+   "en": "oil change",
+   "vi": "thay dầu máy",
+   "emoji": "🛢️",
+   "ipa": "ɔɪl tʃeɪndʒ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e251-p01",
+   "en": "I'm having my motorbike serviced.",
+   "vi": "Tôi đang đem xe đi bảo dưỡng.",
+   "reply_en": "Is something wrong?"
+  },
+  {
+   "id": "e251-p02",
+   "en": "She had her hair cut yesterday.",
+   "vi": "Hôm qua cô ấy đi cắt tóc.",
+   "reply_en": "It suits her."
+  },
+  {
+   "id": "e251-p03",
+   "en": "We need to have the roof repaired.",
+   "vi": "Nhà tôi cần thuê người sửa mái.",
+   "reply_en": "Before the rain!"
+  },
+  {
+   "id": "e251-p04",
+   "en": "Where can I get this key copied?",
+   "vi": "Đánh thêm chìa này ở đâu được?",
+   "reply_en": "There's a man near the market."
+  }
+ ],
+ "grammar_tip": {
+  "title": "have hoặc get + vật + phân từ",
+  "explain_vi": "Người khác làm cho mình: I had my hair cut (thợ cắt), khác với I cut my hair (tự cắt). get thân mật hơn have.",
+  "examples": [
+   "I had my eyes checked.",
+   "Get your phone fixed."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e251-v10",
+   "say": "oil change",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giặt khô",
+    "bảo dưỡng xe máy",
+    "thay dầu máy"
+   ],
+   "answer": "thay dầu máy",
+   "show": "oil change: thay dầu máy"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e251-v01",
+   "say": "hairdresser",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thợ làm tóc",
+    "thay dầu máy",
+    "giặt khô"
+   ],
+   "answer": "thợ làm tóc",
+   "show": "hairdresser: thợ làm tóc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e251-v06",
+   "say": "frame",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "service a motorbike",
+    "frame",
+    "mechanic"
+   ],
+   "answer": "frame",
+   "show": "frame: lồng khung"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e251-v03",
+   "say": "optician",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "optician",
+    "copy a key",
+    "dry-clean"
+   ],
+   "answer": "optician",
+   "show": "optician: tiệm kính mắt"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "hairdresser",
+     "thợ làm tóc"
+    ],
+    [
+     "frame",
+     "lồng khung"
+    ],
+    [
+     "optician",
+     "tiệm kính mắt"
+    ],
+    [
+     "copy a key",
+     "đánh thêm chìa khóa"
+    ],
+    [
+     "eye exam",
+     "đo mắt"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thợ máy",
+   "options": [
+    "mechanic",
+    "oil change",
+    "shorten"
+   ],
+   "answer": "mechanic"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bảo dưỡng xe máy",
+   "options": [
+    "oil change",
+    "service a motorbike",
+    "mechanic"
+   ],
+   "answer": "service a motorbike"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Where did you have your hair ___?",
+   "options": [
+    "cut",
+    "to cut",
+    "cutting"
+   ],
+   "answer": "cut",
+   "show": "Where did you have your hair cut?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She's having her dress ___.",
+   "options": [
+    "shorten",
+    "to shorten",
+    "shortened"
+   ],
+   "answer": "shortened",
+   "show": "She's having her dress shortened."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We're going to ___ the house painted.",
+   "options": [
+    "make",
+    "do",
+    "have"
+   ],
+   "answer": "have",
+   "show": "We're going to have the house painted."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I had my eyes ___ last week.",
+   "options": [
+    "check",
+    "checked",
+    "checking"
+   ],
+   "answer": "checked",
+   "show": "I had my eyes checked last week."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi đang đem xe đi bảo dưỡng.",
+   "words": [
+    "serviced",
+    "my",
+    "motorbike",
+    "having",
+    "I'm"
+   ],
+   "answer": "I'm having my motorbike serviced",
+   "show": "I'm having my motorbike serviced."
+  },
+  {
+   "type": "arrange",
+   "vi": "Hôm qua cô ấy đi cắt tóc.",
+   "words": [
+    "she",
+    "yesterday",
+    "cut",
+    "her",
+    "hair",
+    "had"
+   ],
+   "answer": "she had her hair cut yesterday",
+   "show": "She had her hair cut yesterday.",
+   "also": [
+    "yesterday she had her hair cut"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e251-p02",
+   "say": "She had her hair cut yesterday.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She had her hair cut yesterday."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e251-d01",
+     "who": "A",
+     "en": "Are you free this afternoon?",
+     "vi": ""
+    },
+    {
+     "id": "e251-d02",
+     "who": "B",
+     "en": "Not really. I'm having the motorbike serviced at two.",
+     "vi": ""
+    },
+    {
+     "id": "e251-d03",
+     "who": "A",
+     "en": "And after that?",
+     "vi": ""
+    },
+    {
+     "id": "e251-d04",
+     "who": "B",
+     "en": "I need to get a photo framed for my parents.",
+     "vi": ""
+    },
+    {
+     "id": "e251-d05",
+     "who": "A",
+     "en": "How about later, then?",
+     "vi": ""
+    },
+    {
+     "id": "e251-d06",
+     "who": "B",
+     "en": "I'm having my hair cut at five.",
+     "vi": ""
+    },
+    {
+     "id": "e251-d07",
+     "who": "A",
+     "en": "You're very busy being looked after.",
+     "vi": ""
+    },
+    {
+     "id": "e251-d08",
+     "who": "B",
+     "en": "It's my one day off. Everything gets done today or not at all.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is happening at two?",
+     "options": [
+      "The motorbike is being serviced",
+      "A photo is being framed",
+      "The speaker's hair is being cut"
+     ],
+     "answer": "The motorbike is being serviced"
+    },
+    {
+     "q": "Why is the speaker so busy?",
+     "options": [
+      "It is the only day off",
+      "It is a birthday",
+      "There is a wedding"
+     ],
+     "answer": "It is the only day off"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r251",
+   "text": "My grandfather believed in doing everything himself. He cut his own hair, repaired his own radio and once tried to pull out his own tooth. After the radio caught fire, my grandmother made a rule. Anything with wires must be repaired by an electrician. Anything with teeth must be seen by a dentist. He is still allowed to cut his own hair, because, as she says, it grows back and it gives the neighbors something to enjoy. Last Sunday he came to breakfast with one side much shorter than the other. \"It's the new style,\" he said. My grandmother looked at him for a long time and passed him a hat.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What happened after he repaired the radio?",
+     "options": [
+      "It caught fire",
+      "He sold it",
+      "It worked perfectly"
+     ],
+     "answer": "It caught fire"
+    },
+    {
+     "q": "What may he still do himself?",
+     "options": [
+      "Pull out teeth",
+      "Cut his own hair",
+      "Repair wires"
+     ],
+     "answer": "Cut his own hair"
+    },
+    {
+     "q": "What did the grandmother give him last Sunday?",
+     "options": [
+      "A hat",
+      "A new radio",
+      "A mirror"
+     ],
+     "answer": "A hat"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Hôm qua tôi đi cắt tóc.",
+    "answers": [
+     "I had my hair cut yesterday.",
+     "I got my hair cut yesterday.",
+     "I got a haircut yesterday.",
+     "I had a haircut yesterday."
+    ]
+   },
+   {
+    "vi": "Bạn nên đem xe máy đi bảo dưỡng.",
+    "answers": [
+     "You should have your motorbike serviced.",
+     "You should get your motorbike serviced.",
+     "You ought to have your motorbike serviced."
+    ]
+   },
+   {
+    "audio_id": "e251-d02",
+    "answers": [
+     "Not really. I'm having the motorbike serviced at two."
+    ]
+   },
+   {
+    "audio_id": "e251-d06",
+    "answers": [
+     "I'm having my hair cut at five."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Tháng này bạn nhờ thợ làm những gì? Dùng \"have it fixed\", \"get it cut\"...",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể một ngày chạy đi lo đủ thứ dịch vụ",
+  "role": "một người bạn đang rủ đi chơi"
+ },
+ "pron": {
+  "title": "Âm /s/ và /ʃ/",
+  "explain": "/s/ là tiếng xì sắc, đầu lưỡi sát răng. /ʃ/ hơi chu môi, như khi bảo ai giữ im lặng. Đọc lẫn hai âm sẽ đổi nghĩa.",
+  "words": [
+   {
+    "id": "w42-01",
+    "en": "see",
+    "ipa": "siː"
+   },
+   {
+    "id": "w42-02",
+    "en": "she",
+    "ipa": "ʃiː"
+   },
+   {
+    "id": "w42-03",
+    "en": "sip",
+    "ipa": "sɪp"
+   },
+   {
+    "id": "w42-04",
+    "en": "ship",
+    "ipa": "ʃɪp"
+   },
+   {
+    "id": "w42-05",
+    "en": "sell",
+    "ipa": "sɛl"
+   },
+   {
+    "id": "w42-06",
+    "en": "shell",
+    "ipa": "ʃɛl"
+   },
+   {
+    "id": "w42-07",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w42-08",
+    "en": "shave",
+    "ipa": "ʃeɪv"
+   }
+  ]
+ }
+}

@@ -1,0 +1,469 @@
+{
+ "day": 239,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Quan điểm về giáo dục",
+ "hero": "🎓",
+ "goal": "Bàn trẻ nên học gì và vì sao, nhìn cả hai mặt.",
+ "vocab": [
+  {
+   "id": "e239-v01",
+   "en": "memorize",
+   "vi": "học thuộc lòng",
+   "emoji": "🧠",
+   "ipa": "ˈmɛməˌraɪz"
+  },
+  {
+   "id": "e239-v02",
+   "en": "creativity",
+   "vi": "óc sáng tạo",
+   "emoji": "🎨",
+   "ipa": "kriːˌeɪˈtɪvɪti"
+  },
+  {
+   "id": "e239-v03",
+   "en": "life skill",
+   "vi": "kỹ năng sống",
+   "emoji": "🧰",
+   "ipa": "laɪf skɪl"
+  },
+  {
+   "id": "e239-v04",
+   "en": "academic",
+   "vi": "thiên về học thuật",
+   "emoji": "🏛️",
+   "ipa": "ˌækəˈdɛmɪk"
+  },
+  {
+   "id": "e239-v05",
+   "en": "compete",
+   "vi": "ganh đua",
+   "emoji": "🏁",
+   "ipa": "kəmˈpiːt"
+  },
+  {
+   "id": "e239-v06",
+   "en": "curiosity",
+   "vi": "tính tò mò",
+   "emoji": "🔍",
+   "ipa": "ˌkjʊriˈɑːsəti"
+  },
+  {
+   "id": "e239-v07",
+   "en": "compulsory",
+   "vi": "bắt buộc theo quy định",
+   "emoji": "📜",
+   "ipa": "kəmˈpʌlsəri"
+  },
+  {
+   "id": "e239-v08",
+   "en": "value",
+   "vi": "coi trọng",
+   "emoji": "💎",
+   "ipa": "ˈvæljuː"
+  },
+  {
+   "id": "e239-v09",
+   "en": "recite",
+   "vi": "đọc thuộc",
+   "emoji": "🗣️",
+   "ipa": "rɪˈsaɪt"
+  },
+  {
+   "id": "e239-v10",
+   "en": "on balance",
+   "vi": "xét cho cùng",
+   "emoji": "⚖️",
+   "ipa": "ɔːn ˈbæləns"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e239-p01",
+   "en": "Children should learn how to think.",
+   "vi": "Trẻ nên học cách suy nghĩ.",
+   "reply_en": "But they need facts too."
+  },
+  {
+   "id": "e239-p02",
+   "en": "Schools ought to teach life skills.",
+   "vi": "Nhà trường nên dạy kỹ năng sống.",
+   "reply_en": "Such as?"
+  },
+  {
+   "id": "e239-p03",
+   "en": "I don't think grades are everything.",
+   "vi": "Tôi không nghĩ điểm số là tất cả.",
+   "reply_en": "They help you get a job."
+  },
+  {
+   "id": "e239-p04",
+   "en": "On balance, curiosity matters most.",
+   "vi": "Xét cho cùng, tính tò mò quan trọng nhất.",
+   "reply_en": "That's an interesting view."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Lập luận hai mặt",
+  "explain_vi": "On the one hand..., on the other hand... While it's true that..., ... Nêu ví dụ bằng for instance, such as.",
+  "examples": [
+   "While exams are useful, they aren't everything."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e239-v02",
+   "say": "creativity",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ganh đua",
+    "óc sáng tạo",
+    "tính tò mò"
+   ],
+   "answer": "óc sáng tạo",
+   "show": "creativity: óc sáng tạo"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e239-v05",
+   "say": "compete",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tính tò mò",
+    "bắt buộc theo quy định",
+    "ganh đua"
+   ],
+   "answer": "ganh đua",
+   "show": "compete: ganh đua"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e239-v08",
+   "say": "value",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "value",
+    "recite",
+    "academic"
+   ],
+   "answer": "value",
+   "show": "value: coi trọng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e239-v01",
+   "say": "memorize",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "recite",
+    "academic",
+    "memorize"
+   ],
+   "answer": "memorize",
+   "show": "memorize: học thuộc lòng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "value",
+     "coi trọng"
+    ],
+    [
+     "academic",
+     "thiên về học thuật"
+    ],
+    [
+     "compulsory",
+     "bắt buộc theo quy định"
+    ],
+    [
+     "creativity",
+     "óc sáng tạo"
+    ],
+    [
+     "curiosity",
+     "tính tò mò"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bắt buộc theo quy định",
+   "options": [
+    "memorize",
+    "value",
+    "compulsory"
+   ],
+   "answer": "compulsory"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tính tò mò",
+   "options": [
+    "creativity",
+    "curiosity",
+    "compete"
+   ],
+   "answer": "curiosity"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I don't think homework ___ young children much.",
+   "options": [
+    "helps",
+    "help",
+    "helping"
+   ],
+   "answer": "helps",
+   "show": "I don't think homework helps young children much."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "On the one ___, children need rest.",
+   "options": [
+    "hand",
+    "side",
+    "point"
+   ],
+   "answer": "hand",
+   "show": "On the one hand, children need rest."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Schools should teach skills ___ as cooking.",
+   "options": [
+    "so",
+    "like",
+    "such"
+   ],
+   "answer": "such",
+   "show": "Schools should teach skills such as cooking."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "While exams are useful, ___ can't measure everything.",
+   "options": [
+    "however",
+    "they",
+    "but they"
+   ],
+   "answer": "they",
+   "show": "While exams are useful, they can't measure everything."
+  },
+  {
+   "type": "arrange",
+   "vi": "Trẻ nên học cách suy nghĩ.",
+   "words": [
+    "children",
+    "to",
+    "learn",
+    "should",
+    "think",
+    "how"
+   ],
+   "answer": "children should learn how to think",
+   "show": "Children should learn how to think."
+  },
+  {
+   "type": "arrange",
+   "vi": "Xét cho cùng, tính tò mò quan trọng nhất.",
+   "words": [
+    "On",
+    "balance",
+    "curiosity",
+    "most",
+    "matters"
+   ],
+   "answer": "On balance curiosity matters most",
+   "show": "On balance, curiosity matters most."
+  },
+  {
+   "type": "type",
+   "audio_id": "e239-p01",
+   "say": "Children should learn how to think.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Children should learn how to think."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e239-d01",
+     "who": "A",
+     "en": "When I was at school, we learned everything by heart.",
+     "vi": ""
+    },
+    {
+     "id": "e239-d02",
+     "who": "B",
+     "en": "Did it help?",
+     "vi": ""
+    },
+    {
+     "id": "e239-d03",
+     "who": "A",
+     "en": "I can still recite poems from forty years ago.",
+     "vi": ""
+    },
+    {
+     "id": "e239-d04",
+     "who": "B",
+     "en": "That's lovely. Do you know what they mean?",
+     "vi": ""
+    },
+    {
+     "id": "e239-d05",
+     "who": "A",
+     "en": "Some of them. Now children just ask the phone.",
+     "vi": ""
+    },
+    {
+     "id": "e239-d06",
+     "who": "B",
+     "en": "That's why they need to learn to check what it tells them.",
+     "vi": ""
+    },
+    {
+     "id": "e239-d07",
+     "who": "A",
+     "en": "So memory doesn't matter?",
+     "vi": ""
+    },
+    {
+     "id": "e239-d08",
+     "who": "B",
+     "en": "It does. But knowing how to ask a good question matters more.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What can the first speaker still do?",
+     "options": [
+      "Solve hard problems",
+      "Recite old poems",
+      "Use a phone well"
+     ],
+     "answer": "Recite old poems"
+    },
+    {
+     "q": "What does the second speaker value most?",
+     "options": [
+      "Asking good questions",
+      "High grades",
+      "Memorizing facts"
+     ],
+     "answer": "Asking good questions"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r239",
+   "text": "What should a child know at the age of fifteen? I asked four people. A teacher said, \"How to learn.\" An employer said, \"How to arrive on time.\" My grandmother said, \"How to cook rice without a machine.\" A fifteen-year-old thought for a long while and said, \"How to answer adults who ask what I should know.\" I am not sure that any of them is wrong. Then I asked my grandfather, who left school when he was ten. He put down his newspaper. \"At fifteen,\" he said, \"I knew how to catch fish, how to fix a net, and how to tell when it was going to rain. There were also many things I didn't know, and I have spent sixty years learning them.\" Then he asked what I should know at my age. I am still thinking about my answer.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the employer say?",
+     "options": [
+      "How to learn",
+      "How to arrive on time",
+      "How to cook rice"
+     ],
+     "answer": "How to arrive on time"
+    },
+    {
+     "q": "What does the writer think?",
+     "options": [
+      "All the answers may be right",
+      "Only the teacher is right",
+      "The teenager is wrong"
+     ],
+     "answer": "All the answers may be right"
+    },
+    {
+     "q": "What did the grandfather know at fifteen?",
+     "options": [
+      "How to drive a truck",
+      "How to speak English",
+      "How to catch fish"
+     ],
+     "answer": "How to catch fish"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Theo tôi, trẻ nên học kỹ năng sống.",
+    "answers": [
+     "In my opinion, children should learn life skills.",
+     "I think children should learn life skills."
+    ]
+   },
+   {
+    "vi": "Điểm số không phải là tất cả.",
+    "answers": [
+     "Grades are not everything.",
+     "Marks are not everything."
+    ]
+   },
+   {
+    "audio_id": "e239-d02",
+    "answers": [
+     "Did it help?"
+    ]
+   },
+   {
+    "audio_id": "e239-d03",
+    "answers": [
+     "I can still recite poems from forty years ago."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Học thuộc hay học cách nghĩ quan trọng hơn? Nêu cả hai mặt rồi chốt ý bạn.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tranh luận nhẹ: học thuộc hay học cách nghĩ",
+  "role": "một người theo lối dạy truyền thống"
+ },
+ "pron": {
+  "title": "Nhịp điệu câu tiếng Anh",
+  "explain": "Âm nhấn cách nhau khá đều, âm không nhấn bị dồn nhanh vào giữa. Đừng đọc mọi âm tiết dài bằng nhau.",
+  "words": [
+   {
+    "id": "w40-01",
+    "en": "cats chase mice",
+    "ipa": "kæts tʃeɪs maɪs"
+   },
+   {
+    "id": "w40-02",
+    "en": "the cats are chasing the mice",
+    "ipa": "ðə kæts ɑːr ˈtʃeɪsɪŋ ðə maɪs"
+   },
+   {
+    "id": "w40-03",
+    "en": "I want to go",
+    "ipa": "aɪ wɑːnt tuː ɡoʊ"
+   },
+   {
+    "id": "w40-04",
+    "en": "tell me what you think",
+    "ipa": "tɛl miː wʌt juː θɪŋk"
+   },
+   {
+    "id": "w40-05",
+    "en": "what do you do",
+    "ipa": "wʌt duː juː duː"
+   }
+  ]
+ }
+}

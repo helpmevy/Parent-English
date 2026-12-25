@@ -1,272 +1,476 @@
 {
-  "day": 176,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Tranh luận nhẹ về một chủ đề",
-  "hero": "⚖️",
-  "goal": "Cuối ngày bạn có thể: nêu và bảo vệ quan điểm trong tranh luận nhẹ.",
-  "vocab": [
-    {
-      "id": "d176-v01",
-      "en": "on the one hand",
-      "vi": "một mặt",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d176-v02",
-      "en": "on the other hand",
-      "vi": "mặt khác",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d176-v03",
-      "en": "however",
-      "vi": "tuy nhiên",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d176-v04",
-      "en": "that's a good point",
-      "vi": "ý đó hay đấy",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d176-v05",
-      "en": "I'd argue that",
-      "vi": "tôi cho rằng",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d176-v06",
-      "en": "in general",
-      "vi": "nói chung",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d176-v07",
-      "en": "it depends",
-      "vi": "còn tùy",
-      "emoji": "⚖️"
-    },
-    {
-      "id": "d176-v08",
-      "en": "I'm not convinced",
-      "vi": "tôi chưa bị thuyết phục",
-      "emoji": "⚖️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d176-p01",
-      "en": "On the one hand, it saves time. On the other hand, it costs more.",
-      "vi": "Một mặt tiết kiệm thời gian, mặt khác tốn tiền hơn.",
-      "reply_en": "That's true."
-    },
-    {
-      "id": "d176-p02",
-      "en": "That's a good point, but I'd argue that it's worth it.",
-      "vi": "Ý hay đấy, nhưng tôi cho rằng nó đáng.",
-      "reply_en": "Why?"
-    },
-    {
-      "id": "d176-p03",
-      "en": "I'm not convinced. Could you give an example?",
-      "vi": "Tôi chưa bị thuyết phục. Bạn cho ví dụ được không?",
-      "reply_en": "Sure."
-    },
-    {
-      "id": "d176-p04",
-      "en": "It depends on the situation.",
-      "vi": "Còn tùy tình huống.",
-      "reply_en": "I agree."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Bảo vệ quan điểm",
-    "explain_vi": "Nêu ý kiến + lý do + ví dụ, thừa nhận ý hay của người kia trước khi phản biện: That's a good point, but... Dùng it depends khi vấn đề có nhiều mặt.",
-    "examples": [
-      "That's a fair point, but..."
-    ]
+ "day": 176,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Đời sống gia đình tôi",
+ "hero": "🏠",
+ "goal": "Tả nếp sinh hoạt, chia việc nhà và quan hệ trong nhà.",
+ "vocab": [
+  {
+   "id": "e176-v01",
+   "en": "household",
+   "vi": "hộ gia đình",
+   "emoji": "🏘️",
+   "ipa": "ˈhaʊshoʊld"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d176-v01",
-      "options": [
-        "that's a good point",
-        "I'd argue that",
-        "on the one hand"
-      ],
-      "answer": "on the one hand"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d176-v04",
-      "options": [
-        "it depends",
-        "that's a good point",
-        "on the other hand"
-      ],
-      "answer": "that's a good point"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d176-v05",
-      "options": [
-        "I'd argue that",
-        "on the other hand",
-        "on the one hand"
-      ],
-      "answer": "I'd argue that"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d176-v02",
-      "options": [
-        "on the other hand",
-        "I'd argue that",
-        "that's a good point"
-      ],
-      "answer": "on the other hand"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "on the one hand",
-          "một mặt"
-        ],
-        [
-          "that's a good point",
-          "ý đó hay đấy"
-        ],
-        [
-          "I'd argue that",
-          "tôi cho rằng"
-        ],
-        [
-          "it depends",
-          "còn tùy"
-        ],
-        [
-          "in general",
-          "nói chung"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tôi cho rằng",
-      "options": [
-        "in general",
-        "that's a good point",
-        "I'd argue that"
-      ],
-      "answer": "I'd argue that"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tuy nhiên",
-      "options": [
-        "however",
-        "it depends",
-        "on the one hand"
-      ],
-      "answer": "however"
-    },
-    {
-      "type": "arrange",
-      "vi": "Một mặt tiết kiệm thời gian, mặt khác tốn tiền hơn.",
-      "words": [
-        "more.",
-        "other",
-        "costs",
-        "it",
-        "On",
-        "the",
-        "one",
-        "hand,",
-        "it",
-        "the",
-        "saves",
-        "time.",
-        "On",
-        "hand,"
-      ],
-      "answer": "On the one hand, it saves time. On the other hand, it costs more."
-    },
-    {
-      "type": "arrange",
-      "vi": "Ý hay đấy, nhưng tôi cho rằng nó đáng.",
-      "words": [
-        "but",
-        "it.",
-        "argue",
-        "point,",
-        "that",
-        "I'd",
-        "it's",
-        "a",
-        "worth",
-        "That's",
-        "good"
-      ],
-      "answer": "That's a good point, but I'd argue that it's worth it."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi chưa bị thuyết phục. Bạn cho ví dụ được không?",
-      "words": [
-        "convinced.",
-        "example?",
-        "I'm",
-        "you",
-        "not",
-        "an",
-        "Could",
-        "give"
-      ],
-      "answer": "I'm not convinced. Could you give an example?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Còn tùy tình huống.",
-      "words": [
-        "the",
-        "depends",
-        "It",
-        "on",
-        "situation."
-      ],
-      "answer": "It depends on the situation."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "On the one hand, it saves time. On the other ____, it costs more.",
-      "options": [
-        "hand",
-        "however"
-      ],
-      "answer": "hand"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "That's a good point, but I'd ____ that it's worth it.",
-      "options": [
-        "argue",
-        "however"
-      ],
-      "answer": "argue"
-    }
-  ],
-  "review_from": [
-    173,
-    175
-  ],
-  "speaking": {
-    "scenario_vi": "Nêu và bảo vệ quan điểm trong tranh luận nhẹ",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 176/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nêu và bảo vệ quan điểm trong tranh luận nhẹ\nTÌNH HUỐNG: Nêu và bảo vệ quan điểm trong tranh luận nhẹ. Bạn đóng vai người tranh luận thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): On the one hand, it saves time. On the other hand, it costs more.; That's a good point, but I'd argue that it's worth it.; I'm not convinced. Could you give an example?; It depends on the situation.; on the one hand; on the other hand; however; that's a good point\nCỤM CŨ CẦN GÀI LẠI: Let me start by telling you about my background.; I come from a small family and I work as a driver.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e176-v02",
+   "en": "share the housework",
+   "vi": "chia nhau việc nhà",
+   "emoji": "🤝",
+   "ipa": "ʃɛr ðə ˈhaʊswɜːrk"
+  },
+  {
+   "id": "e176-v03",
+   "en": "take turns",
+   "vi": "thay phiên nhau",
+   "emoji": "🔄",
+   "ipa": "teɪk tɜːrnz"
+  },
+  {
+   "id": "e176-v04",
+   "en": "argue",
+   "vi": "cãi nhau",
+   "emoji": "🗯️",
+   "ipa": "ˈɑːrɡjuː"
+  },
+  {
+   "id": "e176-v05",
+   "en": "get along",
+   "vi": "hòa thuận",
+   "emoji": "💞",
+   "ipa": "ɡɛt əˈlɔːŋ"
+  },
+  {
+   "id": "e176-v06",
+   "en": "make up",
+   "vi": "làm hòa",
+   "emoji": "🕊️",
+   "ipa": "meɪk ʌp"
+  },
+  {
+   "id": "e176-v07",
+   "en": "bring up",
+   "vi": "nuôi dạy",
+   "emoji": "🌱",
+   "ipa": "brɪŋ ʌp"
+  },
+  {
+   "id": "e176-v08",
+   "en": "in-laws",
+   "vi": "nhà chồng, nhà vợ",
+   "emoji": "👪",
+   "ipa": "ɪn lɔːz"
+  },
+  {
+   "id": "e176-v09",
+   "en": "under one roof",
+   "vi": "chung một mái nhà",
+   "emoji": "🛖",
+   "ipa": "ˈʌndər wʌn ruːf"
+  },
+  {
+   "id": "e176-v10",
+   "en": "remote control",
+   "vi": "cái điều khiển",
+   "emoji": "📺",
+   "ipa": "rɪˈmoʊt kənˈtroʊl"
+  },
+  {
+   "id": "e176-v11",
+   "en": "nephew",
+   "vi": "cháu trai (con của anh chị em)",
+   "emoji": "👦",
+   "ipa": "ˈnɛfjuː"
+  },
+  {
+   "id": "e176-v12",
+   "en": "niece",
+   "vi": "cháu gái (con của anh chị em)",
+   "emoji": "👧",
+   "ipa": "niːs"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e176-p01",
+   "en": "Three generations live under one roof.",
+   "vi": "Ba thế hệ sống chung một nhà.",
+   "reply_en": "That must be lively."
+  },
+  {
+   "id": "e176-p02",
+   "en": "We take turns cooking dinner.",
+   "vi": "Chúng tôi thay nhau nấu bữa tối.",
+   "reply_en": "Who's the best cook?"
+  },
+  {
+   "id": "e176-p03",
+   "en": "My kids argue, but they make up quickly.",
+   "vi": "Con tôi cãi nhau nhưng làm hòa nhanh.",
+   "reply_en": "Typical children."
+  },
+  {
+   "id": "e176-p04",
+   "en": "I get along well with my mother-in-law.",
+   "vi": "Tôi hợp với mẹ chồng.",
+   "reply_en": "You're lucky."
+  }
+ ],
+ "grammar_tip": {
+  "title": "get along, take turns, make up",
+  "explain_vi": "get along with: hòa thuận với. take turns + V-ing: thay phiên nhau. make up: làm hòa.",
+  "examples": [
+   "We get along fine.",
+   "They take turns doing the dishes."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e176-v10",
+   "say": "remote control",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hòa thuận",
+    "cái điều khiển",
+    "cháu trai (con của anh chị em)"
+   ],
+   "answer": "cái điều khiển",
+   "show": "remote control: cái điều khiển"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e176-v04",
+   "say": "argue",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cãi nhau",
+    "làm hòa",
+    "thay phiên nhau"
+   ],
+   "answer": "cãi nhau",
+   "show": "argue: cãi nhau"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e176-v03",
+   "say": "take turns",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "remote control",
+    "take turns",
+    "get along"
+   ],
+   "answer": "take turns",
+   "show": "take turns: thay phiên nhau"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e176-v02",
+   "say": "share the housework",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "nephew",
+    "share the housework",
+    "take turns"
+   ],
+   "answer": "share the housework",
+   "show": "share the housework: chia nhau việc nhà"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "nephew",
+     "cháu trai (con của anh chị em)"
+    ],
+    [
+     "argue",
+     "cãi nhau"
+    ],
+    [
+     "under one roof",
+     "chung một mái nhà"
+    ],
+    [
+     "in-laws",
+     "nhà chồng, nhà vợ"
+    ],
+    [
+     "niece",
+     "cháu gái (con của anh chị em)"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chung một mái nhà",
+   "options": [
+    "get along",
+    "under one roof",
+    "bring up"
+   ],
+   "answer": "under one roof"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nuôi dạy",
+   "options": [
+    "bring up",
+    "argue",
+    "in-laws"
+   ],
+   "answer": "bring up"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "They argued, but they soon made ___.",
+   "options": [
+    "up",
+    "off",
+    "out"
+   ],
+   "answer": "up",
+   "show": "They argued, but they soon made up."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We take turns ___ the dishes.",
+   "options": [
+    "washed",
+    "wash",
+    "washing"
+   ],
+   "answer": "washing",
+   "show": "We take turns washing the dishes."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Do you get ___ with your brother?",
+   "options": [
+    "away",
+    "along",
+    "up"
+   ],
+   "answer": "along",
+   "show": "Do you get along with your brother?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My grandparents ___ me up.",
+   "options": [
+    "brought",
+    "took",
+    "bring"
+   ],
+   "answer": "brought",
+   "show": "My grandparents brought me up."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chúng tôi thay nhau nấu bữa tối.",
+   "words": [
+    "cooking",
+    "take",
+    "turns",
+    "we",
+    "dinner"
+   ],
+   "answer": "we take turns cooking dinner",
+   "show": "We take turns cooking dinner."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ba thế hệ sống chung một nhà.",
+   "words": [
+    "live",
+    "under",
+    "generations",
+    "roof",
+    "three",
+    "one"
+   ],
+   "answer": "three generations live under one roof",
+   "show": "Three generations live under one roof."
+  },
+  {
+   "type": "type",
+   "audio_id": "e176-p02",
+   "say": "We take turns cooking dinner.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We take turns cooking dinner."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e176-d01",
+     "who": "A",
+     "en": "What's a normal evening like in your home?",
+     "vi": "Buổi tối bình thường nhà bạn thế nào?"
+    },
+    {
+     "id": "e176-d02",
+     "who": "B",
+     "en": "Noisy! My mother cooks while the kids do homework.",
+     "vi": "Ồn! Mẹ mình nấu, bọn trẻ làm bài."
+    },
+    {
+     "id": "e176-d03",
+     "who": "A",
+     "en": "And your husband?",
+     "vi": "Còn chồng bạn?"
+    },
+    {
+     "id": "e176-d04",
+     "who": "B",
+     "en": "He does the dishes. We share the housework.",
+     "vi": "Anh ấy rửa bát. Tụi mình chia việc nhà."
+    },
+    {
+     "id": "e176-d05",
+     "who": "A",
+     "en": "Do you ever argue?",
+     "vi": "Có bao giờ cãi nhau không?"
+    },
+    {
+     "id": "e176-d06",
+     "who": "B",
+     "en": "About the TV, mostly. Then Grandma takes the remote control.",
+     "vi": "Chủ yếu vì ti vi. Thế là bà thu điều khiển."
+    }
+   ],
+   "cast": "MF",
+   "questions": [
+    {
+     "q": "Who cooks in the evening?",
+     "options": [
+      "The husband",
+      "The children",
+      "The speaker's mother"
+     ],
+     "answer": "The speaker's mother"
+    },
+    {
+     "q": "What do they argue about most?",
+     "options": [
+      "The TV",
+      "Money",
+      "The dishes"
+     ],
+     "answer": "The TV"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r176",
+   "text": "There are six of us and one bathroom. The mornings are the hardest. My father-in-law goes first because he says he is old. My daughter takes the longest because she says she is young. My husband showers at night. I have learned to wash my face in the kitchen. Last week we had a family meeting about it. My son made a schedule and put it on the bathroom door: seven minutes for each person. It worked for two days. On the third day, my father-in-law fell asleep in there. So we asked a builder about a second bathroom. He came, looked around our small house, and asked only one question: \"Where?\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How many people share the bathroom?",
+     "options": [
+      "Two",
+      "Four",
+      "Six"
+     ],
+     "answer": "Six"
+    },
+    {
+     "q": "Who takes the longest?",
+     "options": [
+      "The daughter",
+      "The father-in-law",
+      "The husband"
+     ],
+     "answer": "The daughter"
+    },
+    {
+     "q": "What did the son put on the bathroom door?",
+     "options": [
+      "A clock",
+      "A schedule",
+      "A new lock"
+     ],
+     "answer": "A schedule"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chúng tôi chia nhau làm việc nhà.",
+    "answers": [
+     "We share the housework."
+    ]
+   },
+   {
+    "vi": "Bạn có hòa thuận với hàng xóm không?",
+    "answers": [
+     "Do you get along with your neighbors?",
+     "Do you get along well with your neighbors?"
+    ]
+   },
+   {
+    "audio_id": "e176-d01",
+    "answers": [
+     "What's a normal evening like in your home?"
+    ]
+   },
+   {
+    "audio_id": "e176-d04",
+    "answers": [
+     "He does the dishes. We share the housework."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Tả một buổi tối bình thường ở nhà bạn: ai làm gì.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể về một buổi tối của gia đình mình",
+  "role": "một người bạn sống một mình rất tò mò"
+ },
+ "pron": {
+  "title": "Ôn âm cuối -s và -ed",
+  "explain": "-s đọc /s/, /z/ hoặc /ɪz/; -ed đọc /t/, /d/ hoặc /ɪd/. Đây là hai lỗi người Việt hay mắc nhất, hãy đọc chậm và đủ.",
+  "words": [
+   {
+    "id": "w30-01",
+    "en": "books",
+    "ipa": "bʊks"
+   },
+   {
+    "id": "w30-02",
+    "en": "dogs",
+    "ipa": "dɑːɡz"
+   },
+   {
+    "id": "w30-03",
+    "en": "buses",
+    "ipa": "ˈbʌsɪz"
+   },
+   {
+    "id": "w30-04",
+    "en": "walked",
+    "ipa": "wɔːkt"
+   },
+   {
+    "id": "w30-05",
+    "en": "played",
+    "ipa": "pleɪd"
+   },
+   {
+    "id": "w30-06",
+    "en": "wanted",
+    "ipa": "ˈwɑːntɪd"
+   }
+  ]
+ }
 }

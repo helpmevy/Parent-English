@@ -1,231 +1,466 @@
 {
-  "day": 158,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Chen lời lịch sự",
-  "hero": "✋",
-  "goal": "Cuối ngày bạn có thể: ngắt lời lịch sự và quay lại ý chính.",
-  "vocab": [
-    {
-      "id": "d158-v01",
-      "en": "sorry to interrupt",
-      "vi": "xin lỗi vì ngắt lời",
-      "emoji": "✋"
-    },
-    {
-      "id": "d158-v02",
-      "en": "can I add something",
-      "vi": "tôi bổ sung được không",
-      "emoji": "✋"
-    },
-    {
-      "id": "d158-v03",
-      "en": "may I say",
-      "vi": "tôi xin nói",
-      "emoji": "✋"
-    },
-    {
-      "id": "d158-v04",
-      "en": "going back to",
-      "vi": "quay lại chuyện",
-      "emoji": "✋"
-    },
-    {
-      "id": "d158-v05",
-      "en": "as I was saying",
-      "vi": "như tôi đang nói",
-      "emoji": "✋"
-    },
-    {
-      "id": "d158-v06",
-      "en": "let me finish",
-      "vi": "để tôi nói hết",
-      "emoji": "✋"
-    },
-    {
-      "id": "d158-v07",
-      "en": "hold on",
-      "vi": "chờ một chút",
-      "emoji": "✋"
-    },
-    {
-      "id": "d158-v08",
-      "en": "one more thing",
-      "vi": "thêm một điều nữa",
-      "emoji": "✋"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d158-p01",
-      "en": "Sorry to interrupt, but can I ask a question?",
-      "vi": "Xin lỗi vì ngắt lời, tôi hỏi một câu được không?",
-      "reply_en": "Of course."
-    },
-    {
-      "id": "d158-p02",
-      "en": "Can I add something?",
-      "vi": "Tôi bổ sung một điều được không?",
-      "reply_en": "Please do."
-    },
-    {
-      "id": "d158-p03",
-      "en": "Going back to what you said earlier...",
-      "vi": "Quay lại điều bạn nói lúc nãy...",
-      "reply_en": "Yes?"
-    },
-    {
-      "id": "d158-p04",
-      "en": "As I was saying, I think we should wait.",
-      "vi": "Như tôi đang nói, tôi nghĩ ta nên đợi.",
-      "reply_en": "OK, go on."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Chen lời lịch sự",
-    "explain_vi": "Sorry to interrupt, but... / Can I just add...? / May I say something? Luôn xin lỗi trước, sau đó nêu ý ngắn gọn.",
-    "examples": [
-      "Sorry to interrupt, but..."
-    ]
+ "day": 158,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Gọi tổng đài chăm sóc khách hàng",
+ "hero": "🎧",
+ "goal": "Nêu vấn đề, xác minh thông tin và chờ máy.",
+ "vocab": [
+  {
+   "id": "e158-v01",
+   "en": "hotline",
+   "vi": "đường dây nóng",
+   "emoji": "📞",
+   "ipa": "ˈhɑːtlaɪn"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d158-v08",
-      "options": [
-        "let me finish",
-        "one more thing",
-        "sorry to interrupt"
-      ],
-      "answer": "one more thing"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d158-v06",
-      "options": [
-        "as I was saying",
-        "one more thing",
-        "let me finish"
-      ],
-      "answer": "let me finish"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d158-v03",
-      "options": [
-        "going back to",
-        "let me finish",
-        "may I say"
-      ],
-      "answer": "may I say"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d158-v02",
-      "options": [
-        "going back to",
-        "can I add something",
-        "hold on"
-      ],
-      "answer": "can I add something"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "let me finish",
-          "để tôi nói hết"
-        ],
-        [
-          "as I was saying",
-          "như tôi đang nói"
-        ],
-        [
-          "sorry to interrupt",
-          "xin lỗi vì ngắt lời"
-        ],
-        [
-          "may I say",
-          "tôi xin nói"
-        ],
-        [
-          "one more thing",
-          "thêm một điều nữa"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "như tôi đang nói",
-      "options": [
-        "as I was saying",
-        "can I add something",
-        "sorry to interrupt"
-      ],
-      "answer": "as I was saying"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tôi bổ sung được không",
-      "options": [
-        "can I add something",
-        "sorry to interrupt",
-        "let me finish"
-      ],
-      "answer": "can I add something"
-    },
-    {
-      "type": "arrange",
-      "vi": "Xin lỗi vì ngắt lời, tôi hỏi một câu được không?",
-      "words": [
-        "ask",
-        "to",
-        "I",
-        "can",
-        "question?",
-        "but",
-        "Sorry",
-        "a",
-        "interrupt,"
-      ],
-      "answer": "Sorry to interrupt, but can I ask a question?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi bổ sung một điều được không?",
-      "words": [
-        "I",
-        "Can",
-        "something?",
-        "add"
-      ],
-      "answer": "Can I add something?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Như tôi đang nói, tôi nghĩ ta nên đợi.",
-      "words": [
-        "As",
-        "I",
-        "think",
-        "we",
-        "I",
-        "wait.",
-        "saying,",
-        "was",
-        "should"
-      ],
-      "answer": "As I was saying, I think we should wait."
-    }
-  ],
-  "review_from": [
-    155,
-    157
-  ],
-  "speaking": {
-    "scenario_vi": "Ngắt lời lịch sự và quay lại ý chính",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 158/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Ngắt lời lịch sự và quay lại ý chính\nTÌNH HUỐNG: Ngắt lời lịch sự và quay lại ý chính. Bạn đóng vai người nói nhiều; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Sorry to interrupt, but can I ask a question?; Can I add something?; Going back to what you said earlier...; As I was saying, I think we should wait.; sorry to interrupt; can I add something; may I say; going back to\nCỤM CŨ CẦN GÀI LẠI: Really? Tell me more.; How come you moved here?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e158-v02",
+   "en": "keypad",
+   "vi": "bàn phím số",
+   "emoji": "🔢",
+   "ipa": "ˈkiːpæd"
+  },
+  {
+   "id": "e158-v03",
+   "en": "put through",
+   "vi": "chuyển máy",
+   "emoji": "🔀",
+   "ipa": "pʊt θruː"
+  },
+  {
+   "id": "e158-v04",
+   "en": "account number",
+   "vi": "số tài khoản",
+   "emoji": "🏦",
+   "ipa": "əˈkaʊnt ˈnʌmbər"
+  },
+  {
+   "id": "e158-v05",
+   "en": "charge twice",
+   "vi": "tính tiền hai lần",
+   "emoji": "💳",
+   "ipa": "tʃɑːrdʒ twaɪs"
+  },
+  {
+   "id": "e158-v06",
+   "en": "transaction",
+   "vi": "giao dịch",
+   "emoji": "💱",
+   "ipa": "trænˈsækʃən"
+  },
+  {
+   "id": "e158-v07",
+   "en": "records",
+   "vi": "hồ sơ lưu",
+   "emoji": "🗃️",
+   "ipa": "ˈrɛkərdz"
+  },
+  {
+   "id": "e158-v08",
+   "en": "dial",
+   "vi": "bấm số",
+   "emoji": "☎️",
+   "ipa": "daɪəl"
+  },
+  {
+   "id": "e158-v09",
+   "en": "verify",
+   "vi": "xác minh",
+   "emoji": "✔️",
+   "ipa": "ˈvɛrɪˌfaɪ"
+  },
+  {
+   "id": "e158-v10",
+   "en": "representative",
+   "vi": "nhân viên hỗ trợ",
+   "emoji": "🧑‍💼",
+   "ipa": "ˌrɛprɪˈzɛntəˌtɪv"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e158-p01",
+   "en": "I'm calling about a problem with my bill.",
+   "vi": "Tôi gọi vì hóa đơn có vấn đề.",
+   "reply_en": "Can I have your account number?"
+  },
+  {
+   "id": "e158-p02",
+   "en": "I've been charged twice.",
+   "vi": "Tôi bị tính tiền hai lần.",
+   "reply_en": "Let me check our records."
+  },
+  {
+   "id": "e158-p03",
+   "en": "Could you hold on for a moment?",
+   "vi": "Bạn giữ máy một lát được không?",
+   "reply_en": "Sure."
+  },
+  {
+   "id": "e158-p04",
+   "en": "Could you put me through to a manager?",
+   "vi": "Bạn chuyển máy cho tôi gặp quản lý được không?",
+   "reply_en": "One moment, please."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Nói qua điện thoại",
+  "explain_vi": "I'm calling about... This is ... speaking. Không nghe rõ: Sorry, could you repeat that? Could you speak more slowly?",
+  "examples": [
+   "This is Lan speaking.",
+   "Sorry, I didn't catch that."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e158-v05",
+   "say": "charge twice",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đường dây nóng",
+    "hồ sơ lưu",
+    "tính tiền hai lần"
+   ],
+   "answer": "tính tiền hai lần",
+   "show": "charge twice: tính tiền hai lần"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e158-v02",
+   "say": "keypad",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bấm số",
+    "tính tiền hai lần",
+    "bàn phím số"
+   ],
+   "answer": "bàn phím số",
+   "show": "keypad: bàn phím số"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e158-v09",
+   "say": "verify",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "records",
+    "charge twice",
+    "verify"
+   ],
+   "answer": "verify",
+   "show": "verify: xác minh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e158-v04",
+   "say": "account number",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "hotline",
+    "account number",
+    "charge twice"
+   ],
+   "answer": "account number",
+   "show": "account number: số tài khoản"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "charge twice",
+     "tính tiền hai lần"
+    ],
+    [
+     "records",
+     "hồ sơ lưu"
+    ],
+    [
+     "put through",
+     "chuyển máy"
+    ],
+    [
+     "dial",
+     "bấm số"
+    ],
+    [
+     "transaction",
+     "giao dịch"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chuyển máy",
+   "options": [
+    "representative",
+    "dial",
+    "put through"
+   ],
+   "answer": "put through"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giao dịch",
+   "options": [
+    "verify",
+    "dial",
+    "transaction"
+   ],
+   "answer": "transaction"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could you hold ___ a moment?",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "on",
+   "show": "Could you hold on a moment?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'll put you ___ to the billing team.",
+   "options": [
+    "through",
+    "across",
+    "along"
+   ],
+   "answer": "through",
+   "show": "I'll put you through to the billing team."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm calling ___ my last bill.",
+   "options": [
+    "about",
+    "to",
+    "at"
+   ],
+   "answer": "about",
+   "show": "I'm calling about my last bill."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could you spell your name ___ me?",
+   "options": [
+    "of",
+    "at",
+    "for"
+   ],
+   "answer": "for",
+   "show": "Could you spell your name for me?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn giữ máy một lát được không?",
+   "words": [
+    "hold",
+    "Could",
+    "on",
+    "a",
+    "moment",
+    "for",
+    "you"
+   ],
+   "answer": "Could you hold on for a moment",
+   "show": "Could you hold on for a moment?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi gọi vì hóa đơn có vấn đề.",
+   "words": [
+    "with",
+    "bill",
+    "a",
+    "problem",
+    "about",
+    "calling",
+    "I'm",
+    "my"
+   ],
+   "answer": "I'm calling about a problem with my bill",
+   "show": "I'm calling about a problem with my bill."
+  },
+  {
+   "type": "type",
+   "audio_id": "e158-p02",
+   "say": "I've been charged twice.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I've been charged twice."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e158-d01",
+     "who": "A",
+     "en": "Thank you for calling. How can I help?",
+     "vi": "Cảm ơn quý khách đã gọi. Tôi giúp gì được ạ?"
+    },
+    {
+     "id": "e158-d02",
+     "who": "B",
+     "en": "Hi. I've been charged twice for my internet.",
+     "vi": "Chào anh. Tôi bị tính tiền mạng hai lần."
+    },
+    {
+     "id": "e158-d03",
+     "who": "A",
+     "en": "I'm sorry about that. May I have your phone number?",
+     "vi": "Rất xin lỗi. Cho tôi xin số điện thoại."
+    },
+    {
+     "id": "e158-d04",
+     "who": "B",
+     "en": "It's zero nine one two, three four five, six seven eight.",
+     "vi": "0912 345 678."
+    },
+    {
+     "id": "e158-d05",
+     "who": "A",
+     "en": "Thank you. Could you hold on while I check?",
+     "vi": "Cảm ơn. Chị giữ máy để tôi kiểm tra nhé."
+    },
+    {
+     "id": "e158-d06",
+     "who": "B",
+     "en": "Yes, but please hurry. I've waited twenty minutes already.",
+     "vi": "Được, nhưng nhanh giúp. Tôi đợi hai mươi phút rồi."
+    },
+    {
+     "id": "e158-d07",
+     "who": "A",
+     "en": "You're right: two payments. We'll return one within three days.",
+     "vi": "Đúng là có hai giao dịch. Chúng tôi sẽ hoàn một khoản trong ba ngày."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the problem?",
+     "options": [
+      "No internet",
+      "A wrong address",
+      "A double charge"
+     ],
+     "answer": "A double charge"
+    },
+    {
+     "q": "When will the money be returned?",
+     "options": [
+      "Immediately",
+      "Within three days",
+      "Next month"
+     ],
+     "answer": "Within three days"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r158",
+   "text": "Dear customer, we have checked your account. You were charged twice on May 3rd. We have already returned 220,000 dong to your bank card. It may take up to five working days to appear. To thank you for your patience, your next month is half price. I read this message twice. One call, one polite conversation, and my money is back! My husband didn't believe me. He always shouts on the phone, and he has never gotten a refund in his life. \"How did you do it?\" he asked. \"I wrote down three things before I called,\" I said. \"What happened, when it happened, and what I wanted. Then I said please.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How much has been returned?",
+     "options": [
+      "220,000 dong",
+      "22,000 dong",
+      "2,200,000 dong"
+     ],
+     "answer": "220,000 dong"
+    },
+    {
+     "q": "What extra offer is there?",
+     "options": [
+      "A new card",
+      "A free phone",
+      "Next month at half price"
+     ],
+     "answer": "Next month at half price"
+    },
+    {
+     "q": "What did the writer do before calling?",
+     "options": [
+      "Wrote down three things",
+      "Went to the bank",
+      "Shouted at someone"
+     ],
+     "answer": "Wrote down three things"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi gọi về hóa đơn của tôi.",
+    "answers": [
+     "I am calling about my bill."
+    ]
+   },
+   {
+    "vi": "Bạn nói chậm hơn được không?",
+    "answers": [
+     "Could you speak more slowly?",
+     "Can you speak more slowly?",
+     "Could you speak a bit more slowly?",
+     "Could you speak a little more slowly?",
+     "Could you speak slower?",
+     "Can you speak slower?"
+    ]
+   },
+   {
+    "audio_id": "e158-d01",
+    "answers": [
+     "Thank you for calling. How can I help?"
+    ]
+   },
+   {
+    "audio_id": "e158-d02",
+    "answers": [
+     "Hi. I've been charged twice for my internet."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết cho ngân hàng: bạn bị trừ tiền hai lần. Nêu ngày, số tiền, điều bạn muốn.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Gọi tổng đài vì bị trừ tiền sai",
+  "role": "nhân viên tổng đài"
+ },
+ "pron": {
+  "title": "want to, have to nói nhanh",
+  "explain": "Nói nhanh, want to thường thành wanna, have to thành hafta, has to thành hasta. Cần nghe ra, không bắt buộc phải nói như vậy.",
+  "words": [
+   {
+    "id": "w27-01",
+    "en": "want to",
+    "ipa": "wɑːnt tuː"
+   },
+   {
+    "id": "w27-02",
+    "en": "have to",
+    "ipa": "hæv tuː"
+   },
+   {
+    "id": "w27-03",
+    "en": "has to",
+    "ipa": "hæz tuː"
+   },
+   {
+    "id": "w27-04",
+    "en": "I want to go",
+    "ipa": "aɪ wɑːnt tuː ɡoʊ"
+   }
+  ]
+ }
 }

@@ -1,260 +1,453 @@
 {
-  "day": 79,
-  "month": 3,
-  "type": "learn",
-  "level": "A2",
-  "title": "Bộ phận cơ thể",
-  "hero": "🧍",
-  "goal": "Cuối ngày bạn có thể: gọi tên bộ phận cơ thể và chỉ vào chỗ đau.",
-  "vocab": [
-    {
-      "id": "d079-v01",
-      "en": "head",
-      "vi": "đầu",
-      "pron_vi": "hét",
-      "emoji": "🧑"
-    },
-    {
-      "id": "d079-v02",
-      "en": "eye",
-      "vi": "mắt",
-      "pron_vi": "ai",
-      "emoji": "👁️"
-    },
-    {
-      "id": "d079-v03",
-      "en": "ear",
-      "vi": "tai",
-      "pron_vi": "i-ơ",
-      "emoji": "👂"
-    },
-    {
-      "id": "d079-v04",
-      "en": "nose",
-      "vi": "mũi",
-      "pron_vi": "nâuz",
-      "emoji": "👃"
-    },
-    {
-      "id": "d079-v05",
-      "en": "mouth",
-      "vi": "miệng",
-      "pron_vi": "mao-th",
-      "emoji": "👄"
-    },
-    {
-      "id": "d079-v06",
-      "en": "hand",
-      "vi": "bàn tay",
-      "pron_vi": "hánd",
-      "emoji": "✋"
-    },
-    {
-      "id": "d079-v07",
-      "en": "leg",
-      "vi": "chân",
-      "pron_vi": "lég",
-      "emoji": "🦵"
-    },
-    {
-      "id": "d079-v08",
-      "en": "back",
-      "vi": "lưng",
-      "pron_vi": "bác",
-      "emoji": "🔙"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d079-p01",
-      "en": "This is my head.",
-      "vi": "Đây là đầu tôi.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d079-p02",
-      "en": "My eyes are tired.",
-      "vi": "Mắt tôi mỏi.",
-      "reply_en": "Rest them."
-    },
-    {
-      "id": "d079-p03",
-      "en": "My back hurts.",
-      "vi": "Lưng tôi đau.",
-      "reply_en": "Since when?"
-    },
-    {
-      "id": "d079-p04",
-      "en": "Please open your mouth.",
-      "vi": "Làm ơn mở miệng ra.",
-      "reply_en": "Like this?"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Bộ phận số nhiều",
-    "explain_vi": "Hand, eye, ear, leg có số nhiều: hands, eyes. Dùng my/your trước bộ phận: my head, your eyes. Teeth là số nhiều của tooth.",
-    "examples": [
-      "two hands",
-      "my eyes"
-    ]
+ "day": 79,
+ "month": 3,
+ "type": "learn",
+ "level": "A1+",
+ "title": "Của ai? Whose và mine, yours",
+ "hero": "🎒",
+ "goal": "Hỏi và nói đồ vật thuộc về ai.",
+ "vocab": [
+  {
+   "id": "e079-v01",
+   "en": "whose",
+   "vi": "của ai",
+   "emoji": "❓",
+   "ipa": "huːz"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d079-v08",
-      "options": [
-        "back",
-        "eye",
-        "mouth"
-      ],
-      "answer": "back"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d079-v02",
-      "options": [
-        "hand",
-        "eye",
-        "ear"
-      ],
-      "answer": "eye"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d079-v07",
-      "options": [
-        "leg",
-        "eye",
-        "nose"
-      ],
-      "answer": "leg"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d079-v01",
-      "options": [
-        "back",
-        "ear",
-        "head"
-      ],
-      "answer": "head"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "hand",
-          "bàn tay"
-        ],
-        [
-          "head",
-          "đầu"
-        ],
-        [
-          "nose",
-          "mũi"
-        ],
-        [
-          "leg",
-          "chân"
-        ],
-        [
-          "mouth",
-          "miệng"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chân",
-      "options": [
-        "leg",
-        "nose",
-        "mouth"
-      ],
-      "answer": "leg"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tai",
-      "options": [
-        "head",
-        "hand",
-        "ear"
-      ],
-      "answer": "ear"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đây là đầu tôi.",
-      "words": [
-        "This",
-        "head.",
-        "my",
-        "is"
-      ],
-      "answer": "This is my head."
-    },
-    {
-      "type": "arrange",
-      "vi": "Mắt tôi mỏi.",
-      "words": [
-        "eyes",
-        "tired.",
-        "are",
-        "My"
-      ],
-      "answer": "My eyes are tired."
-    },
-    {
-      "type": "arrange",
-      "vi": "Lưng tôi đau.",
-      "words": [
-        "hurts.",
-        "My",
-        "back"
-      ],
-      "answer": "My back hurts."
-    },
-    {
-      "type": "arrange",
-      "vi": "Làm ơn mở miệng ra.",
-      "words": [
-        "Please",
-        "mouth.",
-        "your",
-        "open"
-      ],
-      "answer": "Please open your mouth."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "This is my ____.",
-      "options": [
-        "leg",
-        "head",
-        "nose"
-      ],
-      "answer": "head"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "My ____ are tired.",
-      "options": [
-        "leg",
-        "eyes",
-        "head"
-      ],
-      "answer": "eyes"
-    }
-  ],
-  "review_from": [
-    76,
-    77
-  ],
-  "speaking": {
-    "scenario_vi": "Gọi tên bộ phận cơ thể và chỉ vào chỗ đau",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 79/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Gọi tên bộ phận cơ thể và chỉ vào chỗ đau\nTÌNH HUỐNG: Gọi tên bộ phận cơ thể và chỉ vào chỗ đau. Bạn đóng vai bác sĩ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): This is my head.; My eyes are tired.; My back hurts.; Please open your mouth.; head; eye; ear; nose\nCỤM CŨ CẦN GÀI LẠI: First, I woke up late.; Then I took a taxi to work.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e079-v02",
+   "en": "mine",
+   "vi": "của tôi",
+   "emoji": "🙋",
+   "ipa": "maɪn"
+  },
+  {
+   "id": "e079-v03",
+   "en": "yours",
+   "vi": "của bạn",
+   "emoji": "👉",
+   "ipa": "jɔːrz"
+  },
+  {
+   "id": "e079-v04",
+   "en": "his",
+   "vi": "của anh ấy",
+   "emoji": "👨",
+   "ipa": "hɪz"
+  },
+  {
+   "id": "e079-v05",
+   "en": "hers",
+   "vi": "của cô ấy",
+   "emoji": "👩",
+   "ipa": "hɜːrz"
+  },
+  {
+   "id": "e079-v06",
+   "en": "ours",
+   "vi": "của chúng tôi",
+   "emoji": "👥",
+   "ipa": "aʊərz"
+  },
+  {
+   "id": "e079-v07",
+   "en": "theirs",
+   "vi": "của họ",
+   "emoji": "👪",
+   "ipa": "ðɛrz"
+  },
+  {
+   "id": "e079-v08",
+   "en": "suitcase",
+   "vi": "va li",
+   "emoji": "🧳",
+   "ipa": "ˈsuːtkeɪs"
+  },
+  {
+   "id": "e079-v09",
+   "en": "wallet",
+   "vi": "cái ví",
+   "emoji": "👛",
+   "ipa": "ˈwɑːlɪt"
+  },
+  {
+   "id": "e079-v10",
+   "en": "belong to",
+   "vi": "thuộc về",
+   "emoji": "🔗",
+   "ipa": "bɪˈlɔːŋ tuː"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e079-p01",
+   "en": "Whose suitcase is this?",
+   "vi": "Va li này của ai?",
+   "reply_en": "It's mine."
+  },
+  {
+   "id": "e079-p02",
+   "en": "Is this wallet yours?",
+   "vi": "Ví này của bạn à?",
+   "reply_en": "No, it's hers."
+  },
+  {
+   "id": "e079-p03",
+   "en": "The blue bags are ours.",
+   "vi": "Mấy túi xanh là của chúng tôi.",
+   "reply_en": "And the red ones?"
+  },
+  {
+   "id": "e079-p04",
+   "en": "This house belongs to my uncle.",
+   "vi": "Nhà này là của chú tôi.",
+   "reply_en": "It's very nice."
+  }
+ ],
+ "grammar_tip": {
+  "title": "my và mine",
+  "explain_vi": "my, your, his, her, our, their đứng trước danh từ. mine, yours, his, hers, ours, theirs đứng một mình.",
+  "examples": [
+   "This is my bag. It's mine.",
+   "That's her seat. It's hers."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e079-v09",
+   "say": "wallet",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thuộc về",
+    "cái ví",
+    "va li"
+   ],
+   "answer": "cái ví",
+   "show": "wallet: cái ví"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e079-v08",
+   "say": "suitcase",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "của chúng tôi",
+    "của anh ấy",
+    "va li"
+   ],
+   "answer": "va li",
+   "show": "suitcase: va li"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e079-v01",
+   "say": "whose",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "his",
+    "whose",
+    "ours"
+   ],
+   "answer": "whose",
+   "show": "whose: của ai"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e079-v06",
+   "say": "ours",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "ours",
+    "yours",
+    "whose"
+   ],
+   "answer": "ours",
+   "show": "ours: của chúng tôi"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "mine",
+     "của tôi"
+    ],
+    [
+     "wallet",
+     "cái ví"
+    ],
+    [
+     "hers",
+     "của cô ấy"
+    ],
+    [
+     "suitcase",
+     "va li"
+    ],
+    [
+     "belong to",
+     "thuộc về"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "của tôi",
+   "options": [
+    "his",
+    "suitcase",
+    "mine"
+   ],
+   "answer": "mine"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "của cô ấy",
+   "options": [
+    "hers",
+    "yours",
+    "suitcase"
+   ],
+   "answer": "hers"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ phone is ringing?",
+   "options": [
+    "Whose",
+    "Who's",
+    "Who"
+   ],
+   "answer": "Whose",
+   "show": "Whose phone is ringing?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Is that umbrella ___?",
+   "options": [
+    "hers",
+    "she",
+    "her"
+   ],
+   "answer": "hers",
+   "show": "Is that umbrella hers?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Their car is new, but ___ is old.",
+   "options": [
+    "us",
+    "ours",
+    "our"
+   ],
+   "answer": "ours",
+   "show": "Their car is new, but ours is old."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This book isn't yours. It's ___.",
+   "options": [
+    "mine",
+    "me",
+    "my"
+   ],
+   "answer": "mine",
+   "show": "This book isn't yours. It's mine."
+  },
+  {
+   "type": "arrange",
+   "vi": "Va li này của ai?",
+   "words": [
+    "Whose",
+    "is",
+    "this",
+    "suitcase"
+   ],
+   "answer": "Whose suitcase is this",
+   "show": "Whose suitcase is this?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Ví này của bạn à?",
+   "words": [
+    "this",
+    "is",
+    "yours",
+    "wallet"
+   ],
+   "answer": "is this wallet yours",
+   "show": "Is this wallet yours?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e079-p03",
+   "say": "The blue bags are ours.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The blue bags are ours."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e079-d01",
+     "who": "A",
+     "en": "Whose jacket is this?",
+     "vi": "Áo khoác này của ai?"
+    },
+    {
+     "id": "e079-d02",
+     "who": "B",
+     "en": "It's not mine. Is it yours, Lan?",
+     "vi": "Không phải của mình. Của bạn à Lan?"
+    },
+    {
+     "id": "e079-d03",
+     "who": "A",
+     "en": "No, mine is black. Maybe it's David's.",
+     "vi": "Không, của mình màu đen. Chắc của David."
+    },
+    {
+     "id": "e079-d04",
+     "who": "B",
+     "en": "Yes, it's his. And this camera?",
+     "vi": "Ừ, của anh ấy. Còn máy ảnh này?"
+    },
+    {
+     "id": "e079-d05",
+     "who": "A",
+     "en": "That's ours! Thank you.",
+     "vi": "Của tụi mình đấy! Cảm ơn."
+    },
+    {
+     "id": "e079-d06",
+     "who": "B",
+     "en": "You're welcome. Don't forget your wallet.",
+     "vi": "Không có gì. Đừng quên ví."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Áo khoác là của ai?",
+     "options": [
+      "Lan",
+      "người hỏi",
+      "David"
+     ],
+     "answer": "David"
+    },
+    {
+     "q": "Cái gì \"của tụi mình\"?",
+     "options": [
+      "máy ảnh",
+      "ví",
+      "va li"
+     ],
+     "answer": "máy ảnh"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r079",
+   "text": "After the party, there were many things on the table. A phone: whose is it? It's Minh's, it's his. Two pairs of glasses: my parents say they're theirs. A red scarf: Aunt Hoa says it's hers. And a big cake? Nobody says it's theirs. So it's mine!",
+   "vi": "Sau tiệc, trên bàn còn nhiều đồ. Điện thoại của ai? Của Minh. Hai cặp kính: bố mẹ bảo của họ. Khăn đỏ: cô Hoa bảo của cô. Còn cái bánh to? Không ai nhận. Vậy là của tôi!",
+   "questions": [
+    {
+     "q": "Khăn đỏ của ai?",
+     "options": [
+      "cô Hoa",
+      "Minh",
+      "bố mẹ"
+     ],
+     "answer": "cô Hoa"
+    },
+    {
+     "q": "Người viết lấy gì?",
+     "options": [
+      "cái bánh",
+      "điện thoại",
+      "cái khăn"
+     ],
+     "answer": "cái bánh"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cái này của ai?",
+    "answers": [
+     "Whose is this?"
+    ]
+   },
+   {
+    "vi": "Nó không phải của tôi.",
+    "answers": [
+     "It is not mine."
+    ]
+   },
+   {
+    "audio_id": "e079-d03",
+    "answers": [
+     "No, mine is black. Maybe it's David's."
+    ]
+   },
+   {
+    "audio_id": "e079-d01",
+    "answers": [
+     "Whose jacket is this?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "The blue bags are ours.",
+    "This house belongs to my uncle."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Phân đồ bị lẫn sau chuyến đi chung",
+  "role": "bạn cùng đoàn đang dỡ hành lý"
+ },
+ "pron": {
+  "title": "Âm /ɜːr/",
+  "explain": "work, bird, first đọc như nhau: lưỡi cong nhẹ lên, giữ dài. Đừng đọc thành o hay ơ ngắn.",
+  "words": [
+   {
+    "id": "w14-01",
+    "en": "work",
+    "ipa": "wɜːrk"
+   },
+   {
+    "id": "w14-02",
+    "en": "word",
+    "ipa": "wɜːrd"
+   },
+   {
+    "id": "w14-03",
+    "en": "first",
+    "ipa": "fɜːrst"
+   },
+   {
+    "id": "w14-04",
+    "en": "shirt",
+    "ipa": "ʃɜːrt"
+   },
+   {
+    "id": "w14-05",
+    "en": "bird",
+    "ipa": "bɜːrd"
+   },
+   {
+    "id": "w14-06",
+    "en": "nurse",
+    "ipa": "nɜːrs"
+   }
+  ]
+ }
 }

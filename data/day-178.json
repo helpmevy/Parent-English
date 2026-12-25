@@ -1,267 +1,469 @@
 {
-  "day": 178,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Tổng ôn lỗi hay sai của chính mình",
-  "hero": "🔍",
-  "goal": "Cuối ngày bạn có thể: ôn lại các lỗi bản thân hay mắc.",
-  "vocab": [
-    {
-      "id": "d178-v01",
-      "en": "common mistake",
-      "vi": "lỗi hay gặp",
-      "emoji": "🔍"
-    },
-    {
-      "id": "d178-v02",
-      "en": "correct",
-      "vi": "đúng, sửa",
-      "emoji": "🔍"
-    },
-    {
-      "id": "d178-v03",
-      "en": "I keep saying",
-      "vi": "tôi cứ nói sai",
-      "emoji": "🔍"
-    },
-    {
-      "id": "d178-v04",
-      "en": "should be",
-      "vi": "đáng lẽ là",
-      "emoji": "🔍"
-    },
-    {
-      "id": "d178-v05",
-      "en": "grammar",
-      "vi": "ngữ pháp",
-      "emoji": "🔍"
-    },
-    {
-      "id": "d178-v06",
-      "en": "pronunciation",
-      "vi": "phát âm",
-      "emoji": "🔍"
-    },
-    {
-      "id": "d178-v07",
-      "en": "practice",
-      "vi": "luyện tập",
-      "emoji": "🔍"
-    },
-    {
-      "id": "d178-v08",
-      "en": "improve",
-      "vi": "cải thiện",
-      "emoji": "🔍"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d178-p01",
-      "en": "I keep saying he go instead of he goes.",
-      "vi": "Tôi cứ nói he go thay vì he goes.",
-      "reply_en": "Let's practice it."
-    },
-    {
-      "id": "d178-p02",
-      "en": "My pronunciation of this word is wrong.",
-      "vi": "Phát âm từ này của tôi bị sai.",
-      "reply_en": "Say it again slowly."
-    },
-    {
-      "id": "d178-p03",
-      "en": "It should be \"I went\", not \"I goed\".",
-      "vi": "Phải là I went, không phải I goed.",
-      "reply_en": "Exactly."
-    },
-    {
-      "id": "d178-p04",
-      "en": "I want to improve my speaking speed.",
-      "vi": "Tôi muốn cải thiện tốc độ nói.",
-      "reply_en": "Let's try some drills."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Tự sửa lỗi",
-    "explain_vi": "Ghi lại 5 lỗi hay mắc nhất (từ ghi chú các ngày trước). Tự đặt 3 câu đúng cho mỗi lỗi, đọc to. Lặp lại 3 ngày liên tiếp là nhớ.",
-    "examples": [
-      "It should be..."
-    ]
+ "day": 178,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Kế hoạch cho tương lai",
+ "hero": "🚀",
+ "goal": "Nói dự định, dự đoán và điều kiện về sau.",
+ "vocab": [
+  {
+   "id": "e178-v01",
+   "en": "retirement",
+   "vi": "tuổi hưu",
+   "emoji": "🪑",
+   "ipa": "rɪˈtaɪərmənt"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d178-v02",
-      "options": [
-        "pronunciation",
-        "should be",
-        "correct"
-      ],
-      "answer": "correct"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d178-v04",
-      "options": [
-        "practice",
-        "should be",
-        "grammar"
-      ],
-      "answer": "should be"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d178-v01",
-      "options": [
-        "pronunciation",
-        "common mistake",
-        "practice"
-      ],
-      "answer": "common mistake"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d178-v03",
-      "options": [
-        "should be",
-        "common mistake",
-        "I keep saying"
-      ],
-      "answer": "I keep saying"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "practice",
-          "luyện tập"
-        ],
-        [
-          "should be",
-          "đáng lẽ là"
-        ],
-        [
-          "common mistake",
-          "lỗi hay gặp"
-        ],
-        [
-          "improve",
-          "cải thiện"
-        ],
-        [
-          "correct",
-          "đúng, sửa"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đúng, sửa",
-      "options": [
-        "pronunciation",
-        "improve",
-        "correct"
-      ],
-      "answer": "correct"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "luyện tập",
-      "options": [
-        "practice",
-        "grammar",
-        "common mistake"
-      ],
-      "answer": "practice"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi cứ nói he go thay vì he goes.",
-      "words": [
-        "saying",
-        "goes.",
-        "keep",
-        "of",
-        "he",
-        "go",
-        "instead",
-        "I",
-        "he"
-      ],
-      "answer": "I keep saying he go instead of he goes."
-    },
-    {
-      "type": "arrange",
-      "vi": "Phát âm từ này của tôi bị sai.",
-      "words": [
-        "word",
-        "wrong.",
-        "of",
-        "pronunciation",
-        "is",
-        "My",
-        "this"
-      ],
-      "answer": "My pronunciation of this word is wrong."
-    },
-    {
-      "type": "arrange",
-      "vi": "Phải là I went, không phải I goed.",
-      "words": [
-        "It",
-        "went\",",
-        "not",
-        "be",
-        "\"I",
-        "\"I",
-        "goed\".",
-        "should"
-      ],
-      "answer": "It should be \"I went\", not \"I goed\"."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn cải thiện tốc độ nói.",
-      "words": [
-        "speed.",
-        "want",
-        "improve",
-        "to",
-        "I",
-        "speaking",
-        "my"
-      ],
-      "answer": "I want to improve my speaking speed."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I keep ____ he go instead of he goes.",
-      "options": [
-        "improve",
-        "saying",
-        "pronunciation"
-      ],
-      "answer": "saying"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "My pronunciation of this ____ is wrong.",
-      "options": [
-        "practice",
-        "pronunciation",
-        "word"
-      ],
-      "answer": "word"
-    }
-  ],
-  "review_from": [
-    176,
-    177
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn lại các lỗi bản thân hay mắc",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 178/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Ôn lại các lỗi bản thân hay mắc\nTÌNH HUỐNG: Ôn lại các lỗi bản thân hay mắc. Bạn đóng vai giáo viên; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I keep saying he go instead of he goes.; My pronunciation of this word is wrong.; It should be \"I went\", not \"I goed\".; I want to improve my speaking speed.; common mistake; correct; I keep saying; should be\nCỤM CŨ CẦN GÀI LẠI: By the way, how was your weekend?; Speaking of weekends, I went to the beach.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e178-v02",
+   "en": "investment",
+   "vi": "khoản đầu tư",
+   "emoji": "💹",
+   "ipa": "ɪnˈvɛstmənt"
+  },
+  {
+   "id": "e178-v03",
+   "en": "renovate",
+   "vi": "tu sửa nhà",
+   "emoji": "🏗️",
+   "ipa": "ˈrɛnəˌveɪt"
+  },
+  {
+   "id": "e178-v04",
+   "en": "travel the world",
+   "vi": "đi khắp thế giới",
+   "emoji": "🌍",
+   "ipa": "ˈtrævəl ðə wɜːrld"
+  },
+  {
+   "id": "e178-v05",
+   "en": "volunteer work",
+   "vi": "công việc thiện nguyện",
+   "emoji": "🤲",
+   "ipa": "ˌvɑːlənˈtɪr wɜːrk"
+  },
+  {
+   "id": "e178-v06",
+   "en": "stay in shape",
+   "vi": "giữ vóc dáng",
+   "emoji": "🍎",
+   "ipa": "steɪ ɪn ʃeɪp"
+  },
+  {
+   "id": "e178-v07",
+   "en": "in five years",
+   "vi": "trong năm năm nữa",
+   "emoji": "🗓️",
+   "ipa": "ɪn faɪv jɪrz"
+  },
+  {
+   "id": "e178-v08",
+   "en": "eventually",
+   "vi": "rồi cũng đến lúc",
+   "emoji": "⌛",
+   "ipa": "ɪˈvɛntʃuːəli"
+  },
+  {
+   "id": "e178-v09",
+   "en": "realistic",
+   "vi": "thực tế",
+   "emoji": "🎯",
+   "ipa": "riːəˈlɪstɪk"
+  },
+  {
+   "id": "e178-v10",
+   "en": "backup plan",
+   "vi": "phương án dự phòng",
+   "emoji": "☂️",
+   "ipa": "ˈbækʌp plæn"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e178-p01",
+   "en": "In five years, I'll probably be retired.",
+   "vi": "Năm năm nữa chắc tôi đã nghỉ hưu.",
+   "reply_en": "What will you do then?"
+  },
+  {
+   "id": "e178-p02",
+   "en": "We're going to renovate the kitchen.",
+   "vi": "Chúng tôi định sửa lại bếp.",
+   "reply_en": "That'll be nice."
+  },
+  {
+   "id": "e178-p03",
+   "en": "If I save enough, I'll travel to Europe.",
+   "vi": "Nếu để dành đủ, tôi sẽ đi châu Âu.",
+   "reply_en": "Which country first?"
+  },
+  {
+   "id": "e178-p04",
+   "en": "I'd like to do volunteer work eventually.",
+   "vi": "Rồi tôi cũng muốn làm thiện nguyện.",
+   "reply_en": "That's generous."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Chọn cách nói tương lai",
+  "explain_vi": "going to: đã định. will: đoán, quyết ngay. Hiện tại tiếp diễn: đã hẹn. hope to, would like to: mong muốn. If + hiện tại: điều kiện. Sẽ làm được thì nói will be able to, không nói will can.",
+  "examples": [
+   "We're flying on Monday.",
+   "It'll probably rain.",
+   "I'll be able to travel more."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e178-v10",
+   "say": "backup plan",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "rồi cũng đến lúc",
+    "trong năm năm nữa",
+    "phương án dự phòng"
+   ],
+   "answer": "phương án dự phòng",
+   "show": "backup plan: phương án dự phòng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e178-v08",
+   "say": "eventually",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "rồi cũng đến lúc",
+    "tuổi hưu",
+    "khoản đầu tư"
+   ],
+   "answer": "rồi cũng đến lúc",
+   "show": "eventually: rồi cũng đến lúc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e178-v06",
+   "say": "stay in shape",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "retirement",
+    "travel the world",
+    "stay in shape"
+   ],
+   "answer": "stay in shape",
+   "show": "stay in shape: giữ vóc dáng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e178-v07",
+   "say": "in five years",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "renovate",
+    "in five years",
+    "travel the world"
+   ],
+   "answer": "in five years",
+   "show": "in five years: trong năm năm nữa"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "renovate",
+     "tu sửa nhà"
+    ],
+    [
+     "stay in shape",
+     "giữ vóc dáng"
+    ],
+    [
+     "realistic",
+     "thực tế"
+    ],
+    [
+     "eventually",
+     "rồi cũng đến lúc"
+    ],
+    [
+     "travel the world",
+     "đi khắp thế giới"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tu sửa nhà",
+   "options": [
+    "investment",
+    "renovate",
+    "volunteer work"
+   ],
+   "answer": "renovate"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thực tế",
+   "options": [
+    "volunteer work",
+    "realistic",
+    "backup plan"
+   ],
+   "answer": "realistic"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I think life ___ be easier in the future.",
+   "options": [
+    "is",
+    "will",
+    "goes"
+   ],
+   "answer": "will",
+   "show": "I think life will be easier in the future."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Next year you'll ___ to understand fast speech.",
+   "options": [
+    "able",
+    "be able",
+    "can"
+   ],
+   "answer": "be able",
+   "show": "Next year you'll be able to understand fast speech."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I hope ___ healthy.",
+   "options": [
+    "to stay",
+    "stay",
+    "staying"
+   ],
+   "answer": "to stay",
+   "show": "I hope to stay healthy."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If I ___ enough money, I'll buy a boat.",
+   "options": [
+    "have",
+    "will have",
+    "had"
+   ],
+   "answer": "have",
+   "show": "If I have enough money, I'll buy a boat."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chúng tôi định sửa lại bếp.",
+   "words": [
+    "renovate",
+    "kitchen",
+    "the",
+    "to",
+    "going",
+    "we're"
+   ],
+   "answer": "we're going to renovate the kitchen",
+   "show": "We're going to renovate the kitchen."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nếu để dành đủ, tôi sẽ đi châu Âu.",
+   "words": [
+    "enough",
+    "travel",
+    "I",
+    "I'll",
+    "to",
+    "Europe",
+    "If",
+    "save"
+   ],
+   "answer": "If I save enough I'll travel to Europe",
+   "show": "If I save enough, I'll travel to Europe."
+  },
+  {
+   "type": "type",
+   "audio_id": "e178-p01",
+   "say": "In five years, I'll probably be retired.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "In five years, I'll probably be retired."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e178-d01",
+     "who": "A",
+     "en": "What do you want your life to be like in five years?",
+     "vi": "Năm năm nữa bạn muốn cuộc sống thế nào?"
+    },
+    {
+     "id": "e178-d02",
+     "who": "B",
+     "en": "Slower. I'm going to work four days a week.",
+     "vi": "Chậm lại. Mình định làm bốn ngày một tuần."
+    },
+    {
+     "id": "e178-d03",
+     "who": "A",
+     "en": "Can you afford that?",
+     "vi": "Có đủ tiền không?"
+    },
+    {
+     "id": "e178-d04",
+     "who": "B",
+     "en": "If I rent out one room, I'll be fine.",
+     "vi": "Cho thuê một phòng là ổn."
+    },
+    {
+     "id": "e178-d05",
+     "who": "A",
+     "en": "What if nobody rents it?",
+     "vi": "Nhỡ không ai thuê thì sao?"
+    },
+    {
+     "id": "e178-d06",
+     "who": "B",
+     "en": "Then I'll sell my cakes. I always have a backup plan.",
+     "vi": "Thì mình bán bánh. Lúc nào mình cũng có phương án dự phòng."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How many days a week will the speaker work?",
+     "options": [
+      "Four",
+      "Three",
+      "Five"
+     ],
+     "answer": "Four"
+    },
+    {
+     "q": "What is the backup plan?",
+     "options": [
+      "Finding a second job",
+      "Moving to a smaller house",
+      "Selling cakes"
+     ],
+     "answer": "Selling cakes"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r178",
+   "text": "My husband has a plan for retirement: he is going to fish every day. I also have a plan: he is going to paint the house first. After that, if his back is all right, we'll visit our son in Japan. If his back is not all right, I'll go alone and send him photos. Last night I showed him the paint: twelve cans of light yellow. He looked at them for a while and said, \"If I paint one wall a month, I'll finish in a year.\" I told him that fish are patient, but tickets to Japan aren't. This morning I heard a noise outside. It was six o'clock, and he was already on the ladder, singing. I made him a very big breakfast.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What does the husband want to do?",
+     "options": [
+      "Paint every day",
+      "Fish every day",
+      "Move to Japan"
+     ],
+     "answer": "Fish every day"
+    },
+    {
+     "q": "What will the writer do if his back is bad?",
+     "options": [
+      "Stay at home",
+      "Paint the house",
+      "Go alone"
+     ],
+     "answer": "Go alone"
+    },
+    {
+     "q": "What was the husband doing at six this morning?",
+     "options": [
+      "Painting the house",
+      "Making breakfast",
+      "Fishing"
+     ],
+     "answer": "Painting the house"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Năm sau tôi định sửa nhà.",
+    "answers": [
+     "I am going to renovate my house next year.",
+     "Next year I am going to renovate my house.",
+     "I plan to renovate my house next year."
+    ]
+   },
+   {
+    "vi": "Nếu khỏe, tôi sẽ đi du lịch.",
+    "answers": [
+     "If I am healthy, I will travel.",
+     "I will travel if I am healthy.",
+     "If I am well, I will travel."
+    ]
+   },
+   {
+    "audio_id": "e178-d05",
+    "answers": [
+     "What if nobody rents it?"
+    ]
+   },
+   {
+    "audio_id": "e178-d02",
+    "answers": [
+     "Slower. I'm going to work four days a week."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết kế hoạch năm tới của bạn và một câu \"nếu... thì...\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nói về năm tới và trả lời các câu \"nếu... thì sao\"",
+  "role": "một người tư vấn hay hỏi vặn"
+ },
+ "pron": {
+  "title": "Ôn âm cuối -s và -ed",
+  "explain": "-s đọc /s/, /z/ hoặc /ɪz/; -ed đọc /t/, /d/ hoặc /ɪd/. Đây là hai lỗi người Việt hay mắc nhất, hãy đọc chậm và đủ.",
+  "words": [
+   {
+    "id": "w30-01",
+    "en": "books",
+    "ipa": "bʊks"
+   },
+   {
+    "id": "w30-02",
+    "en": "dogs",
+    "ipa": "dɑːɡz"
+   },
+   {
+    "id": "w30-03",
+    "en": "buses",
+    "ipa": "ˈbʌsɪz"
+   },
+   {
+    "id": "w30-04",
+    "en": "walked",
+    "ipa": "wɔːkt"
+   },
+   {
+    "id": "w30-05",
+    "en": "played",
+    "ipa": "pleɪd"
+   },
+   {
+    "id": "w30-06",
+    "en": "wanted",
+    "ipa": "ˈwɑːntɪd"
+   }
+  ]
+ }
 }

@@ -1,260 +1,466 @@
 {
-  "day": 57,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Thời tiết",
-  "hero": "⛅",
-  "goal": "Cuối ngày bạn có thể: hỏi và nói về thời tiết hôm nay.",
-  "vocab": [
-    {
-      "id": "d057-v01",
-      "en": "sunny",
-      "vi": "có nắng",
-      "pron_vi": "xăn-ni",
-      "emoji": "☀️"
-    },
-    {
-      "id": "d057-v02",
-      "en": "rainy",
-      "vi": "có mưa",
-      "pron_vi": "rây-ni",
-      "emoji": "🌧️"
-    },
-    {
-      "id": "d057-v03",
-      "en": "cloudy",
-      "vi": "nhiều mây",
-      "pron_vi": "clao-đi",
-      "emoji": "☁️"
-    },
-    {
-      "id": "d057-v04",
-      "en": "windy",
-      "vi": "có gió",
-      "pron_vi": "guin-đi",
-      "emoji": "💨"
-    },
-    {
-      "id": "d057-v05",
-      "en": "hot",
-      "vi": "nóng",
-      "pron_vi": "hót",
-      "emoji": "🥵"
-    },
-    {
-      "id": "d057-v06",
-      "en": "cold",
-      "vi": "lạnh",
-      "pron_vi": "cổuld",
-      "emoji": "🥶"
-    },
-    {
-      "id": "d057-v07",
-      "en": "storm",
-      "vi": "bão, giông",
-      "pron_vi": "xtom",
-      "emoji": "⛈️"
-    },
-    {
-      "id": "d057-v08",
-      "en": "umbrella",
-      "vi": "cái ô",
-      "pron_vi": "ăm-bre-lờ",
-      "emoji": "☂️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d057-p01",
-      "en": "It's sunny today.",
-      "vi": "Hôm nay trời nắng.",
-      "reply_en": "It's beautiful."
-    },
-    {
-      "id": "d057-p02",
-      "en": "What's the weather like?",
-      "vi": "Thời tiết thế nào?",
-      "reply_en": "It's cloudy."
-    },
-    {
-      "id": "d057-p03",
-      "en": "It's raining now.",
-      "vi": "Bây giờ đang mưa.",
-      "reply_en": "Take an umbrella."
-    },
-    {
-      "id": "d057-p04",
-      "en": "It's very hot in summer.",
-      "vi": "Mùa hè rất nóng.",
-      "reply_en": "I know."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Dùng it nói thời tiết",
-    "explain_vi": "Nói thời tiết luôn dùng it: It's sunny. It's raining. Hỏi: What's the weather like? hoặc How's the weather?",
-    "examples": [
-      "It's cold today.",
-      "It's windy."
-    ]
+ "day": 57,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Rủ rê và lời mời",
+ "hero": "🎉",
+ "goal": "Rủ, mời, nhận lời và từ chối lịch sự.",
+ "vocab": [
+  {
+   "id": "e057-v01",
+   "en": "let's",
+   "vi": "chúng ta hãy",
+   "emoji": "🙌",
+   "ipa": "lɛts"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d057-v06",
-      "options": [
-        "storm",
-        "cloudy",
-        "cold"
-      ],
-      "answer": "cold"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d057-v03",
-      "options": [
-        "windy",
-        "cloudy",
-        "hot"
-      ],
-      "answer": "cloudy"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d057-v08",
-      "options": [
-        "cold",
-        "storm",
-        "umbrella"
-      ],
-      "answer": "umbrella"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d057-v01",
-      "options": [
-        "rainy",
-        "cold",
-        "sunny"
-      ],
-      "answer": "sunny"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "storm",
-          "bão, giông"
-        ],
-        [
-          "umbrella",
-          "cái ô"
-        ],
-        [
-          "cold",
-          "lạnh"
-        ],
-        [
-          "hot",
-          "nóng"
-        ],
-        [
-          "rainy",
-          "có mưa"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "cái ô",
-      "options": [
-        "sunny",
-        "windy",
-        "umbrella"
-      ],
-      "answer": "umbrella"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "có mưa",
-      "options": [
-        "rainy",
-        "cloudy",
-        "windy"
-      ],
-      "answer": "rainy"
-    },
-    {
-      "type": "arrange",
-      "vi": "Hôm nay trời nắng.",
-      "words": [
-        "today.",
-        "It's",
-        "sunny"
-      ],
-      "answer": "It's sunny today."
-    },
-    {
-      "type": "arrange",
-      "vi": "Thời tiết thế nào?",
-      "words": [
-        "What's",
-        "weather",
-        "the",
-        "like?"
-      ],
-      "answer": "What's the weather like?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bây giờ đang mưa.",
-      "words": [
-        "now.",
-        "It's",
-        "raining"
-      ],
-      "answer": "It's raining now."
-    },
-    {
-      "type": "arrange",
-      "vi": "Mùa hè rất nóng.",
-      "words": [
-        "very",
-        "hot",
-        "in",
-        "It's",
-        "summer."
-      ],
-      "answer": "It's very hot in summer."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "It's sunny ____.",
-      "options": [
-        "cloudy",
-        "today",
-        "hot"
-      ],
-      "answer": "today"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What's the weather ____?",
-      "options": [
-        "like",
-        "cold",
-        "umbrella"
-      ],
-      "answer": "like"
-    }
-  ],
-  "review_from": [
-    55,
-    56
-  ],
-  "speaking": {
-    "scenario_vi": "Hỏi và nói về thời tiết hôm nay",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 57/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Hỏi và nói về thời tiết hôm nay\nTÌNH HUỐNG: Hỏi và nói về thời tiết hôm nay. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): It's sunny today.; What's the weather like?; It's raining now.; It's very hot in summer.; sunny; rainy; cloudy; windy\nCỤM CŨ CẦN GÀI LẠI: Can I try this on?; Do you have this in a larger size?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e057-v02",
+   "en": "how about",
+   "vi": "thế còn... thì sao",
+   "emoji": "🤔",
+   "ipa": "haʊ əˈbaʊt"
+  },
+  {
+   "id": "e057-v03",
+   "en": "invite",
+   "vi": "mời",
+   "emoji": "💌",
+   "ipa": "ɪnˈvaɪt"
+  },
+  {
+   "id": "e057-v04",
+   "en": "party",
+   "vi": "bữa tiệc",
+   "emoji": "🎊",
+   "ipa": "ˈpɑːrti"
+  },
+  {
+   "id": "e057-v05",
+   "en": "picnic",
+   "vi": "dã ngoại",
+   "emoji": "🧺",
+   "ipa": "ˈpɪknɪk"
+  },
+  {
+   "id": "e057-v06",
+   "en": "idea",
+   "vi": "ý kiến",
+   "emoji": "💡",
+   "ipa": "aɪˈdiə"
+  },
+  {
+   "id": "e057-v07",
+   "en": "sounds good",
+   "vi": "nghe hay đấy",
+   "emoji": "👍",
+   "ipa": "saʊndz ɡʊd"
+  },
+  {
+   "id": "e057-v08",
+   "en": "maybe next time",
+   "vi": "để lần sau nhé",
+   "emoji": "🔜",
+   "ipa": "ˈmeɪbiː nɛkst taɪm"
+  },
+  {
+   "id": "e057-v09",
+   "en": "join",
+   "vi": "tham gia cùng",
+   "emoji": "🤝",
+   "ipa": "dʒɔɪn"
+  },
+  {
+   "id": "e057-v10",
+   "en": "free",
+   "vi": "rảnh",
+   "emoji": "🆓",
+   "ipa": "friː"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e057-p01",
+   "en": "Would you like to come to my party?",
+   "vi": "Bạn đến dự tiệc của tôi nhé?",
+   "reply_en": "I'd love to. When is it?"
+  },
+  {
+   "id": "e057-p02",
+   "en": "Let's have a picnic on Sunday.",
+   "vi": "Chủ nhật đi dã ngoại đi.",
+   "reply_en": "Sounds good!"
+  },
+  {
+   "id": "e057-p03",
+   "en": "How about going to the movies?",
+   "vi": "Đi xem phim thì sao?",
+   "reply_en": "Sorry, I can't. Maybe next time."
+  },
+  {
+   "id": "e057-p04",
+   "en": "Are you free tonight?",
+   "vi": "Tối nay bạn rảnh không?",
+   "reply_en": "Yes. Why?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Rủ và mời",
+  "explain_vi": "Let's + động từ. How about + V-ing? Would you like to + động từ? Nhận: I'd love to. Từ chối: I'm sorry, I can't.",
+  "examples": [
+   "Let's go.",
+   "How about eating out?",
+   "Would you like to join us?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e057-v09",
+   "say": "join",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ý kiến",
+    "tham gia cùng",
+    "chúng ta hãy"
+   ],
+   "answer": "tham gia cùng",
+   "show": "join: tham gia cùng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e057-v10",
+   "say": "free",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "rảnh",
+    "nghe hay đấy",
+    "để lần sau nhé"
+   ],
+   "answer": "rảnh",
+   "show": "free: rảnh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e057-v03",
+   "say": "invite",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "picnic",
+    "free",
+    "invite"
+   ],
+   "answer": "invite",
+   "show": "invite: mời"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e057-v04",
+   "say": "party",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "how about",
+    "party",
+    "idea"
+   ],
+   "answer": "party",
+   "show": "party: bữa tiệc"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "how about",
+     "thế còn... thì sao"
+    ],
+    [
+     "let's",
+     "chúng ta hãy"
+    ],
+    [
+     "party",
+     "bữa tiệc"
+    ],
+    [
+     "idea",
+     "ý kiến"
+    ],
+    [
+     "invite",
+     "mời"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "để lần sau nhé",
+   "options": [
+    "maybe next time",
+    "free",
+    "join"
+   ],
+   "answer": "maybe next time"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thế còn... thì sao",
+   "options": [
+    "invite",
+    "how about",
+    "picnic"
+   ],
+   "answer": "how about"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Would you like ___ with us?",
+   "options": [
+    "coming",
+    "to come",
+    "come"
+   ],
+   "answer": "to come",
+   "show": "Would you like to come with us?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How about ___ coffee?",
+   "options": [
+    "have",
+    "having",
+    "to have"
+   ],
+   "answer": "having",
+   "show": "How about having coffee?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let's ___ to the park.",
+   "options": [
+    "going",
+    "go",
+    "to go"
+   ],
+   "answer": "go",
+   "show": "Let's go to the park."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm sorry, I ___. I have to work.",
+   "options": [
+    "don't",
+    "can't",
+    "am not"
+   ],
+   "answer": "can't",
+   "show": "I'm sorry, I can't. I have to work."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chủ nhật đi dã ngoại đi.",
+   "words": [
+    "let's",
+    "a",
+    "picnic",
+    "Sunday",
+    "on",
+    "have"
+   ],
+   "answer": "let's have a picnic on Sunday",
+   "show": "Let's have a picnic on Sunday.",
+   "also": [
+    "on sunday let's have a picnic"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn đến dự tiệc của tôi nhé?",
+   "words": [
+    "my",
+    "come",
+    "to",
+    "party",
+    "like",
+    "to",
+    "you",
+    "Would"
+   ],
+   "answer": "Would you like to come to my party",
+   "show": "Would you like to come to my party?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e057-p03",
+   "say": "How about going to the movies?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "How about going to the movies?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e057-d01",
+     "who": "A",
+     "en": "Are you free on Saturday?",
+     "vi": "Thứ Bảy bạn rảnh không?"
+    },
+    {
+     "id": "e057-d02",
+     "who": "B",
+     "en": "I think so. Why?",
+     "vi": "Chắc rảnh. Sao thế?"
+    },
+    {
+     "id": "e057-d03",
+     "who": "A",
+     "en": "Let's have a picnic by the lake.",
+     "vi": "Tụi mình đi dã ngoại bên hồ đi."
+    },
+    {
+     "id": "e057-d04",
+     "who": "B",
+     "en": "Sounds good! How about inviting Hoa, too?",
+     "vi": "Hay đấy! Rủ cả Hoa nữa nhé?"
+    },
+    {
+     "id": "e057-d05",
+     "who": "A",
+     "en": "Sure. Can you bring some drinks?",
+     "vi": "Được. Bạn mang đồ uống được không?"
+    },
+    {
+     "id": "e057-d06",
+     "who": "B",
+     "en": "No problem. What time?",
+     "vi": "Được thôi. Mấy giờ?"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Họ định đi đâu?",
+     "options": [
+      "dã ngoại bên hồ",
+      "xem phim",
+      "ăn nhà hàng"
+     ],
+     "answer": "dã ngoại bên hồ"
+    },
+    {
+     "q": "Người thứ hai mang gì?",
+     "options": [
+      "bánh",
+      "đồ uống",
+      "thảm"
+     ],
+     "answer": "đồ uống"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r057",
+   "text": "Hi Tom, would you like to come to dinner on Friday? My mother is making spring rolls. Come at seven. You don't need to bring anything. Just bring your smile! Lan",
+   "vi": "Chào Tom, thứ Sáu bạn đến ăn tối nhé? Mẹ mình làm nem. 7 giờ đến nha. Không cần mang gì, mang nụ cười thôi! Lan",
+   "questions": [
+    {
+     "q": "Lan mời Tom làm gì?",
+     "options": [
+      "đi dã ngoại",
+      "đi xem phim",
+      "đến ăn tối"
+     ],
+     "answer": "đến ăn tối"
+    },
+    {
+     "q": "Tom cần mang gì?",
+     "options": [
+      "đồ uống",
+      "không cần gì",
+      "nem"
+     ],
+     "answer": "không cần gì"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Chúng ta đi ăn đi.",
+    "answers": [
+     "Let's go eat.",
+     "Let's go and eat.",
+     "Let's go out to eat.",
+     "Let's eat."
+    ]
+   },
+   {
+    "vi": "Bạn muốn đi cùng chúng tôi không?",
+    "answers": [
+     "Would you like to come with us?",
+     "Would you like to join us?"
+    ]
+   },
+   {
+    "audio_id": "e057-d01",
+    "answers": [
+     "Are you free on Saturday?"
+    ]
+   },
+   {
+    "audio_id": "e057-d03",
+    "answers": [
+     "Let's have a picnic by the lake."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "Let's have a picnic on Sunday."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Rủ nhau đi chơi cuối tuần",
+  "role": "một người bạn muốn rủ tôi đi chơi"
+ },
+ "pron": {
+  "title": "Âm dài /iː/ và âm ngắn /ɪ/",
+  "explain": "sheep đọc dài, miệng cười; ship đọc ngắn, miệng thả lỏng. Nhầm là đổi nghĩa: leave và live, feel và fill.",
+  "words": [
+   {
+    "id": "w10-01",
+    "en": "leave",
+    "ipa": "liːv"
+   },
+   {
+    "id": "w10-02",
+    "en": "live",
+    "ipa": "lɪv"
+   },
+   {
+    "id": "w10-03",
+    "en": "sheep",
+    "ipa": "ʃiːp"
+   },
+   {
+    "id": "w10-04",
+    "en": "ship",
+    "ipa": "ʃɪp"
+   },
+   {
+    "id": "w10-05",
+    "en": "feel",
+    "ipa": "fiːl"
+   },
+   {
+    "id": "w10-06",
+    "en": "fill",
+    "ipa": "fɪl"
+   }
+  ]
+ }
 }

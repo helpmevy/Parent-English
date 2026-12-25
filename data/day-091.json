@@ -1,261 +1,469 @@
 {
-  "day": 91,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Hỏi đường",
-  "hero": "🧭",
-  "goal": "Cuối ngày bạn có thể: hỏi đường người lạ một cách lịch sự.",
-  "vocab": [
-    {
-      "id": "d091-v01",
-      "en": "excuse me",
-      "vi": "xin lỗi (để hỏi)",
-      "emoji": "🙋"
-    },
-    {
-      "id": "d091-v02",
-      "en": "far",
-      "vi": "xa",
-      "emoji": "📏"
-    },
-    {
-      "id": "d091-v03",
-      "en": "near",
-      "vi": "gần",
-      "emoji": "📍"
-    },
-    {
-      "id": "d091-v04",
-      "en": "station",
-      "vi": "nhà ga, trạm",
-      "emoji": "🚉"
-    },
-    {
-      "id": "d091-v05",
-      "en": "bank",
-      "vi": "ngân hàng",
-      "emoji": "🏦"
-    },
-    {
-      "id": "d091-v06",
-      "en": "pharmacy",
-      "vi": "hiệu thuốc",
-      "emoji": "💊"
-    },
-    {
-      "id": "d091-v07",
-      "en": "hospital",
-      "vi": "bệnh viện",
-      "emoji": "🏥"
-    },
-    {
-      "id": "d091-v08",
-      "en": "map",
-      "vi": "bản đồ",
-      "emoji": "🗺️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d091-p01",
-      "en": "Excuse me, where is the bank?",
-      "vi": "Xin lỗi, ngân hàng ở đâu?",
-      "reply_en": "It's on the next street."
-    },
-    {
-      "id": "d091-p02",
-      "en": "Is it far from here?",
-      "vi": "Chỗ đó có xa không?",
-      "reply_en": "No, it's five minutes on foot."
-    },
-    {
-      "id": "d091-p03",
-      "en": "How can I get to the station?",
-      "vi": "Tôi đến nhà ga bằng cách nào?",
-      "reply_en": "Go straight."
-    },
-    {
-      "id": "d091-p04",
-      "en": "Could you show me on the map?",
-      "vi": "Bạn chỉ giúp tôi trên bản đồ được không?",
-      "reply_en": "Sure."
-    }
-  ],
-  "grammar_tip": {
-    "title": "How can I get to...?",
-    "explain_vi": "Hỏi đường: Where is...? / How can I get to...? / Is there a... near here? Mở đầu bằng Excuse me cho lịch sự.",
-    "examples": [
-      "How can I get to the airport?"
-    ]
+ "day": 91,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Dự định: going to",
+ "hero": "🎯",
+ "goal": "Nói dự định đã tính trước.",
+ "vocab": [
+  {
+   "id": "e091-v01",
+   "en": "plan",
+   "vi": "kế hoạch",
+   "emoji": "📋",
+   "ipa": "plæn"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d091-v07",
-      "options": [
-        "bank",
-        "far",
-        "hospital"
-      ],
-      "answer": "hospital"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d091-v08",
-      "options": [
-        "map",
-        "pharmacy",
-        "bank"
-      ],
-      "answer": "map"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d091-v05",
-      "options": [
-        "far",
-        "hospital",
-        "bank"
-      ],
-      "answer": "bank"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d091-v03",
-      "options": [
-        "pharmacy",
-        "map",
-        "near"
-      ],
-      "answer": "near"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "map",
-          "bản đồ"
-        ],
-        [
-          "excuse me",
-          "xin lỗi (để hỏi)"
-        ],
-        [
-          "hospital",
-          "bệnh viện"
-        ],
-        [
-          "station",
-          "nhà ga, trạm"
-        ],
-        [
-          "near",
-          "gần"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "xin lỗi (để hỏi)",
-      "options": [
-        "station",
-        "far",
-        "excuse me"
-      ],
-      "answer": "excuse me"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nhà ga, trạm",
-      "options": [
-        "pharmacy",
-        "bank",
-        "station"
-      ],
-      "answer": "station"
-    },
-    {
-      "type": "arrange",
-      "vi": "Xin lỗi, ngân hàng ở đâu?",
-      "words": [
-        "bank?",
-        "is",
-        "where",
-        "me,",
-        "the",
-        "Excuse"
-      ],
-      "answer": "Excuse me, where is the bank?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Chỗ đó có xa không?",
-      "words": [
-        "here?",
-        "from",
-        "it",
-        "far",
-        "Is"
-      ],
-      "answer": "Is it far from here?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đến nhà ga bằng cách nào?",
-      "words": [
-        "get",
-        "to",
-        "can",
-        "I",
-        "station?",
-        "How",
-        "the"
-      ],
-      "answer": "How can I get to the station?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn chỉ giúp tôi trên bản đồ được không?",
-      "words": [
-        "me",
-        "you",
-        "Could",
-        "show",
-        "map?",
-        "on",
-        "the"
-      ],
-      "answer": "Could you show me on the map?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Excuse me, ____ is the bank?",
-      "options": [
-        "bank",
-        "where",
-        "pharmacy"
-      ],
-      "answer": "where"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Is it far from ____?",
-      "options": [
-        "hospital",
-        "bank",
-        "here"
-      ],
-      "answer": "here"
-    }
-  ],
-  "review_from": [
-    88,
-    89
-  ],
-  "speaking": {
-    "scenario_vi": "Hỏi đường người lạ một cách lịch sự",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 91/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Hỏi đường người lạ một cách lịch sự\nTÌNH HUỐNG: Hỏi đường người lạ một cách lịch sự. Bạn đóng vai người qua đường; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Excuse me, where is the bank?; Is it far from here?; How can I get to the station?; Could you show me on the map?; excuse me; far; near; station\nCỤM CŨ CẦN GÀI LẠI: Excuse me, I have a problem.; I'm afraid this food is cold.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e091-v02",
+   "en": "next week",
+   "vi": "tuần sau",
+   "emoji": "⏭️",
+   "ipa": "nɛkst wiːk"
+  },
+  {
+   "id": "e091-v03",
+   "en": "next month",
+   "vi": "tháng sau",
+   "emoji": "📅",
+   "ipa": "nɛkst mʌnθ"
+  },
+  {
+   "id": "e091-v04",
+   "en": "holiday",
+   "vi": "ngày lễ, kỳ nghỉ lễ",
+   "emoji": "🏖️",
+   "ipa": "ˈhɑːlɪˌdeɪ"
+  },
+  {
+   "id": "e091-v05",
+   "en": "save money",
+   "vi": "để dành tiền",
+   "emoji": "🐖",
+   "ipa": "seɪv ˈmʌni"
+  },
+  {
+   "id": "e091-v06",
+   "en": "move",
+   "vi": "chuyển nhà",
+   "emoji": "🚚",
+   "ipa": "muːv"
+  },
+  {
+   "id": "e091-v07",
+   "en": "take a course",
+   "vi": "học một khóa",
+   "emoji": "🎓",
+   "ipa": "teɪk ə kɔːrs"
+  },
+  {
+   "id": "e091-v08",
+   "en": "look for",
+   "vi": "tìm kiếm",
+   "emoji": "🔎",
+   "ipa": "lʊk fɔːr"
+  },
+  {
+   "id": "e091-v09",
+   "en": "decide",
+   "vi": "quyết định",
+   "emoji": "✅",
+   "ipa": "dɪˈsaɪd"
+  },
+  {
+   "id": "e091-v10",
+   "en": "soon",
+   "vi": "sớm, sắp tới",
+   "emoji": "🔜",
+   "ipa": "suːn"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e091-p01",
+   "en": "What are you going to do this weekend?",
+   "vi": "Cuối tuần này bạn định làm gì?",
+   "reply_en": "I'm going to visit my parents."
+  },
+  {
+   "id": "e091-p02",
+   "en": "We're going to move next month.",
+   "vi": "Tháng sau chúng tôi sẽ chuyển nhà.",
+   "reply_en": "Where to?"
+  },
+  {
+   "id": "e091-p03",
+   "en": "I'm not going to work on Saturday.",
+   "vi": "Thứ Bảy tôi không định đi làm.",
+   "reply_en": "Good for you!"
+  },
+  {
+   "id": "e091-p04",
+   "en": "Are you going to take the course?",
+   "vi": "Bạn có định học khóa đó không?",
+   "reply_en": "Yes, I am. It starts on Monday."
+  }
+ ],
+ "grammar_tip": {
+  "title": "be going to + nguyên mẫu",
+  "explain_vi": "Dùng cho dự định đã quyết từ trước, hoặc điều sắp xảy ra thấy rõ. Chia am, is, are theo chủ ngữ. Nghe nhanh thường thành gonna.",
+  "examples": [
+   "I'm going to study.",
+   "Look at the clouds. It's going to rain."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e091-v06",
+   "say": "move",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "để dành tiền",
+    "học một khóa",
+    "chuyển nhà"
+   ],
+   "answer": "chuyển nhà",
+   "show": "move: chuyển nhà"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e091-v01",
+   "say": "plan",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ngày lễ, kỳ nghỉ lễ",
+    "chuyển nhà",
+    "kế hoạch"
+   ],
+   "answer": "kế hoạch",
+   "show": "plan: kế hoạch"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e091-v05",
+   "say": "save money",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "save money",
+    "next month",
+    "soon"
+   ],
+   "answer": "save money",
+   "show": "save money: để dành tiền"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e091-v07",
+   "say": "take a course",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "next month",
+    "decide",
+    "take a course"
+   ],
+   "answer": "take a course",
+   "show": "take a course: học một khóa"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "look for",
+     "tìm kiếm"
+    ],
+    [
+     "next month",
+     "tháng sau"
+    ],
+    [
+     "plan",
+     "kế hoạch"
+    ],
+    [
+     "decide",
+     "quyết định"
+    ],
+    [
+     "move",
+     "chuyển nhà"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sớm, sắp tới",
+   "options": [
+    "soon",
+    "next month",
+    "next week"
+   ],
+   "answer": "soon"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "quyết định",
+   "options": [
+    "look for",
+    "next week",
+    "decide"
+   ],
+   "answer": "decide"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We ___ going to visit Da Nang.",
+   "options": [
+    "is",
+    "am",
+    "are"
+   ],
+   "answer": "are",
+   "show": "We are going to visit Da Nang."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She is going to ___ a new job.",
+   "options": [
+    "looks for",
+    "looking for",
+    "look for"
+   ],
+   "answer": "look for",
+   "show": "She is going to look for a new job."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Look at those black clouds. It ___ rain.",
+   "options": [
+    "will going to",
+    "is going to",
+    "goes to"
+   ],
+   "answer": "is going to",
+   "show": "Look at those black clouds. It is going to rain."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ you going to call him?",
+   "options": [
+    "Will",
+    "Do",
+    "Are"
+   ],
+   "answer": "Are",
+   "show": "Are you going to call him?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Thứ Bảy tôi không định đi làm.",
+   "words": [
+    "going",
+    "not",
+    "to",
+    "on",
+    "work",
+    "Saturday",
+    "I'm"
+   ],
+   "answer": "I'm not going to work on Saturday",
+   "show": "I'm not going to work on Saturday.",
+   "also": [
+    "on saturday i'm not going to work"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn có định học khóa đó không?",
+   "words": [
+    "you",
+    "the",
+    "take",
+    "going",
+    "Are",
+    "course",
+    "to"
+   ],
+   "answer": "Are you going to take the course",
+   "show": "Are you going to take the course?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e091-p04",
+   "say": "Are you going to take the course?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Are you going to take the course?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e091-d01",
+     "who": "A",
+     "en": "Do you have any plans for the holiday?",
+     "vi": "Bạn có kế hoạch gì cho kỳ nghỉ chưa?"
+    },
+    {
+     "id": "e091-d02",
+     "who": "B",
+     "en": "Yes. We're going to drive to Nha Trang.",
+     "vi": "Có. Nhà mình định lái xe đi Nha Trang."
+    },
+    {
+     "id": "e091-d03",
+     "who": "A",
+     "en": "Drive? That's a long way.",
+     "vi": "Lái xe? Xa lắm đấy."
+    },
+    {
+     "id": "e091-d04",
+     "who": "B",
+     "en": "We're going to stop in Da Nang for one night.",
+     "vi": "Tụi mình sẽ nghỉ lại Đà Nẵng một đêm."
+    },
+    {
+     "id": "e091-d05",
+     "who": "A",
+     "en": "Are you going to take your parents?",
+     "vi": "Có đưa bố mẹ đi không?"
+    },
+    {
+     "id": "e091-d06",
+     "who": "B",
+     "en": "Not this time. They're going to stay with my sister.",
+     "vi": "Lần này thì không. Ông bà sẽ ở với chị mình."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How are they going to travel?",
+     "options": [
+      "By plane",
+      "By train",
+      "By car"
+     ],
+     "answer": "By car"
+    },
+    {
+     "q": "Where are the parents going to stay?",
+     "options": [
+      "In Nha Trang",
+      "In a hotel",
+      "With the speaker's sister"
+     ],
+     "answer": "With the speaker's sister"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r091",
+   "text": "Next year is going to be a big year for Mai. She is going to take an English course at night. She is going to save some money every month. In December, she and her husband are going to open a small flower shop. She isn't going to stop working at the office yet. First, they are going to look for a good place near the market. Mai's brother is going to help them paint the walls. He isn't going to ask for money, but he wants free flowers for his wife every week! Mai is a little nervous. \"It's going to be hard,\" she says, \"but it's going to be our shop.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "When are Mai and her husband going to open a shop?",
+     "options": [
+      "In January",
+      "In December",
+      "Next week"
+     ],
+     "answer": "In December"
+    },
+    {
+     "q": "Is Mai going to leave her office job now?",
+     "options": [
+      "Yes, tomorrow",
+      "No, not yet",
+      "She already left"
+     ],
+     "answer": "No, not yet"
+    },
+    {
+     "q": "What does Mai's brother want?",
+     "options": [
+      "A job at the office",
+      "Free flowers every week",
+      "A lot of money"
+     ],
+     "answer": "Free flowers every week"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn định làm gì vào tuần sau?",
+    "answers": [
+     "What are you going to do next week?"
+    ]
+   },
+   {
+    "vi": "Chúng tôi sẽ không chuyển nhà.",
+    "answers": [
+     "We are not going to move.",
+     "We are not moving.",
+     "We will not move."
+    ]
+   },
+   {
+    "audio_id": "e091-d02",
+    "answers": [
+     "Yes. We're going to drive to Nha Trang."
+    ]
+   },
+   {
+    "audio_id": "e091-d05",
+    "answers": [
+     "Are you going to take your parents?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kỳ nghỉ sắp tới bạn định đi đâu, làm gì, với ai? Dùng \"going to\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể kế hoạch cho kỳ nghỉ sắp tới",
+  "role": "một người bạn tò mò về kế hoạch của tôi"
+ },
+ "pron": {
+  "title": "Cụm phụ âm cuối -nd, -st, -ks",
+  "explain": "and, last, thanks: đọc đủ cả hai âm cuối. Người Việt hay đọc thiếu một âm, ví dụ last thành las.",
+  "words": [
+   {
+    "id": "w16-01",
+    "en": "and",
+    "ipa": "ænd"
+   },
+   {
+    "id": "w16-02",
+    "en": "last",
+    "ipa": "læst"
+   },
+   {
+    "id": "w16-03",
+    "en": "next",
+    "ipa": "nɛkst"
+   },
+   {
+    "id": "w16-04",
+    "en": "thanks",
+    "ipa": "θæŋks"
+   },
+   {
+    "id": "w16-05",
+    "en": "friend",
+    "ipa": "frɛnd"
+   },
+   {
+    "id": "w16-06",
+    "en": "books",
+    "ipa": "bʊks"
+   }
+  ]
+ }
 }

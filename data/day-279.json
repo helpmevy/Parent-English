@@ -1,0 +1,480 @@
+{
+ "day": 279,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Giá mà hồi đó: câu điều kiện loại 3",
+ "hero": "🔀",
+ "goal": "Tưởng tượng quá khứ khác đi và kết quả của nó.",
+ "vocab": [
+  {
+   "id": "e279-v01",
+   "en": "turning point",
+   "vi": "bước ngoặt",
+   "emoji": "🔀",
+   "ipa": "ˈtɜːrnɪŋ pɔɪnt"
+  },
+  {
+   "id": "e279-v02",
+   "en": "fate",
+   "vi": "số phận",
+   "emoji": "🌠",
+   "ipa": "feɪt"
+  },
+  {
+   "id": "e279-v03",
+   "en": "what if",
+   "vi": "giả sử như",
+   "emoji": "🤔",
+   "ipa": "wʌt ɪf"
+  },
+  {
+   "id": "e279-v04",
+   "en": "missed chance",
+   "vi": "cơ hội bỏ lỡ",
+   "emoji": "🚪",
+   "ipa": "mɪst tʃæns"
+  },
+  {
+   "id": "e279-v05",
+   "en": "influence",
+   "vi": "ảnh hưởng tới",
+   "emoji": "🌊",
+   "ipa": "ˈɪnfluːəns"
+  },
+  {
+   "id": "e279-v06",
+   "en": "differently",
+   "vi": "theo một cách khác",
+   "emoji": "🔄",
+   "ipa": "ˈdɪfrəntli"
+  },
+  {
+   "id": "e279-v07",
+   "en": "path in life",
+   "vi": "đường đời",
+   "emoji": "🛤️",
+   "ipa": "pæθ ɪn laɪf"
+  },
+  {
+   "id": "e279-v08",
+   "en": "matchmaker",
+   "vi": "người mai mối",
+   "emoji": "💞",
+   "ipa": "ˈmætʃmeɪkər"
+  },
+  {
+   "id": "e279-v09",
+   "en": "complete stranger",
+   "vi": "người hoàn toàn xa lạ",
+   "emoji": "👤",
+   "ipa": "kəmˈpliːt ˈstreɪndʒər"
+  },
+  {
+   "id": "e279-v10",
+   "en": "thanks to",
+   "vi": "nhờ có",
+   "emoji": "🙏",
+   "ipa": "θæŋks tuː"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e279-p01",
+   "en": "If I had known, I would have come.",
+   "vi": "Nếu biết thì tôi đã đến.",
+   "reply_en": "I should have told you."
+  },
+  {
+   "id": "e279-p02",
+   "en": "If it hadn't rained, we wouldn't have met.",
+   "vi": "Nếu trời không mưa thì chúng tôi đã chẳng gặp nhau.",
+   "reply_en": "What a coincidence."
+  },
+  {
+   "id": "e279-p03",
+   "en": "I would have done it differently.",
+   "vi": "Tôi thì đã làm khác đi.",
+   "reply_en": "How?"
+  },
+  {
+   "id": "e279-p04",
+   "en": "Thanks to her, I didn't give up.",
+   "vi": "Nhờ có cô ấy mà tôi không bỏ cuộc.",
+   "reply_en": "You were lucky."
+  }
+ ],
+ "grammar_tip": {
+  "title": "If + had done, would have done",
+  "explain_vi": "Điều kiện loại 3: cả điều kiện lẫn kết quả đều trái với quá khứ có thật. Vế if không dùng would.",
+  "examples": [
+   "If you had asked, I would have helped.",
+   "We would have won if he had played."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e279-v08",
+   "say": "matchmaker",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "người mai mối",
+    "đường đời",
+    "theo một cách khác"
+   ],
+   "answer": "người mai mối",
+   "show": "matchmaker: người mai mối"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e279-v06",
+   "say": "differently",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "giả sử như",
+    "theo một cách khác",
+    "ảnh hưởng tới"
+   ],
+   "answer": "theo một cách khác",
+   "show": "differently: theo một cách khác"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e279-v09",
+   "say": "complete stranger",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "thanks to",
+    "complete stranger",
+    "missed chance"
+   ],
+   "answer": "complete stranger",
+   "show": "complete stranger: người hoàn toàn xa lạ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e279-v03",
+   "say": "what if",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "thanks to",
+    "what if",
+    "turning point"
+   ],
+   "answer": "what if",
+   "show": "what if: giả sử như"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "turning point",
+     "bước ngoặt"
+    ],
+    [
+     "matchmaker",
+     "người mai mối"
+    ],
+    [
+     "missed chance",
+     "cơ hội bỏ lỡ"
+    ],
+    [
+     "what if",
+     "giả sử như"
+    ],
+    [
+     "differently",
+     "theo một cách khác"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bước ngoặt",
+   "options": [
+    "fate",
+    "matchmaker",
+    "turning point"
+   ],
+   "answer": "turning point"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhờ có",
+   "options": [
+    "turning point",
+    "fate",
+    "thanks to"
+   ],
+   "answer": "thanks to"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If I ___ the alarm, I would have woken up.",
+   "options": [
+    "would hear",
+    "had heard",
+    "have heard"
+   ],
+   "answer": "had heard",
+   "show": "If I had heard the alarm, I would have woken up."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If we had left earlier, we ___ the bus.",
+   "options": [
+    "would have caught",
+    "had caught",
+    "would catch"
+   ],
+   "answer": "would have caught",
+   "show": "If we had left earlier, we would have caught the bus."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She wouldn't have known if you ___ told her.",
+   "options": [
+    "hadn't",
+    "wouldn't",
+    "haven't"
+   ],
+   "answer": "hadn't",
+   "show": "She wouldn't have known if you hadn't told her."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ to his advice, we avoided a big mistake.",
+   "options": [
+    "Thankful",
+    "Thanks",
+    "Thank"
+   ],
+   "answer": "Thanks",
+   "show": "Thanks to his advice, we avoided a big mistake."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nếu biết thì tôi đã đến.",
+   "words": [
+    "I",
+    "known",
+    "If",
+    "I",
+    "had",
+    "come",
+    "would",
+    "have"
+   ],
+   "answer": "If I had known I would have come",
+   "show": "If I had known, I would have come."
+  },
+  {
+   "type": "arrange",
+   "vi": "Nếu trời không mưa thì chúng tôi đã chẳng gặp nhau.",
+   "words": [
+    "it",
+    "met",
+    "If",
+    "hadn't",
+    "rained",
+    "wouldn't",
+    "have",
+    "we"
+   ],
+   "answer": "If it hadn't rained we wouldn't have met",
+   "show": "If it hadn't rained, we wouldn't have met."
+  },
+  {
+   "type": "type",
+   "audio_id": "e279-p03",
+   "say": "I would have done it differently.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I would have done it differently."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e279-d01",
+     "who": "A",
+     "en": "How did you meet your husband?",
+     "vi": ""
+    },
+    {
+     "id": "e279-d02",
+     "who": "B",
+     "en": "Completely by chance. I got on the wrong bus.",
+     "vi": ""
+    },
+    {
+     "id": "e279-d03",
+     "who": "A",
+     "en": "And he was on it?",
+     "vi": ""
+    },
+    {
+     "id": "e279-d04",
+     "who": "B",
+     "en": "He was driving it.",
+     "vi": ""
+    },
+    {
+     "id": "e279-d05",
+     "who": "A",
+     "en": "So if you had read the number properly, you'd never have met.",
+     "vi": ""
+    },
+    {
+     "id": "e279-d06",
+     "who": "B",
+     "en": "I'd have arrived on time and married someone sensible.",
+     "vi": ""
+    },
+    {
+     "id": "e279-d07",
+     "who": "A",
+     "en": "Do you wish you'd taken the right bus?",
+     "vi": ""
+    },
+    {
+     "id": "e279-d08",
+     "who": "B",
+     "en": "Only on the days when he drives me crazy.",
+     "vi": ""
+    }
+   ],
+   "cast": "MF",
+   "questions": [
+    {
+     "q": "How did they meet?",
+     "options": [
+      "At a wedding",
+      "Through a matchmaker",
+      "The speaker got on the wrong bus"
+     ],
+     "answer": "The speaker got on the wrong bus"
+    },
+    {
+     "q": "What was the man doing when they met?",
+     "options": [
+      "Waiting at a stop",
+      "Selling tickets",
+      "Driving the bus"
+     ],
+     "answer": "Driving the bus"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r279",
+   "text": "Our whole family exists because of a broken sandal. In 1971 my grandfather was walking to join some friends who were taking a boat down the river. His strap broke. If it had not broken, he would not have stopped at a roadside stall. If he had not stopped, he would not have borrowed a needle from the girl who was selling tea. He was so slow with the needle that she took the sandal and mended it herself, and gave him a cup of tea while he waited. By the time she had finished, the boat had gone. He walked back past the stall the next day, although it was not on his way, and the day after that. My grandmother keeps the sandal in a box. My grandfather says that she could have mended it much faster, and that he has always had his suspicions.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What broke?",
+     "options": [
+      "A teacup",
+      "A sandal strap",
+      "A boat"
+     ],
+     "answer": "A sandal strap"
+    },
+    {
+     "q": "What does the grandfather suspect?",
+     "options": [
+      "The tea was magic",
+      "She broke the strap herself",
+      "She took her time on purpose"
+     ],
+     "answer": "She took her time on purpose"
+    },
+    {
+     "q": "Why did the grandfather miss the boat?",
+     "options": [
+      "He had no money for a ticket",
+      "He couldn't swim",
+      "He waited while the sandal was mended"
+     ],
+     "answer": "He waited while the sandal was mended"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Nếu tôi biết, tôi đã gọi cho bạn.",
+    "answers": [
+     "If I had known, I would have called you.",
+     "I would have called you if I had known."
+    ]
+   },
+   {
+    "vi": "Nếu trời không mưa, chúng tôi đã đi biển.",
+    "answers": [
+     "If it had not rained, we would have gone to the beach.",
+     "We would have gone to the beach if it had not rained."
+    ]
+   },
+   {
+    "audio_id": "e279-d01",
+    "answers": [
+     "How did you meet your husband?"
+    ]
+   },
+   {
+    "audio_id": "e279-d06",
+    "answers": [
+     "I'd have arrived on time and married someone sensible."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một bước ngoặt đời bạn. Nếu khi đó khác đi thì giờ ra sao?",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể bước ngoặt đời mình và thử hình dung nếu khác đi",
+  "role": "một người bạn thích chuyện \"giá mà\""
+ },
+ "pron": {
+  "title": "should have nghe như should've",
+  "explain": "Trong lời nói, have sau should, could, would, must đọc rất nhẹ thành /əv/. Đừng đọc rõ thành \"háp\", cũng đừng viết nhầm thành of.",
+  "words": [
+   {
+    "id": "w47-01",
+    "en": "should have",
+    "ipa": "ʃʊd hæv"
+   },
+   {
+    "id": "w47-02",
+    "en": "could have",
+    "ipa": "kʊd hæv"
+   },
+   {
+    "id": "w47-03",
+    "en": "would have",
+    "ipa": "wʊd hæv"
+   },
+   {
+    "id": "w47-04",
+    "en": "must have",
+    "ipa": "mʌst hæv"
+   },
+   {
+    "id": "w47-05",
+    "en": "might have",
+    "ipa": "maɪt hæv"
+   },
+   {
+    "id": "w47-06",
+    "en": "I should have known",
+    "ipa": "aɪ ʃʊd hæv noʊn"
+   }
+  ]
+ }
+}

@@ -1,0 +1,602 @@
+{
+ "day": 264,
+ "month": 9,
+ "type": "review",
+ "level": "B1",
+ "title": "Ôn tuần 4: Nối ý cho chặt",
+ "hero": "🪆",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 10 từ có hình: trò chơi.",
+ "vocab": [
+  {
+   "id": "e264-v01",
+   "en": "doll",
+   "vi": "búp bê",
+   "emoji": "🪆",
+   "ipa": "dɑːl"
+  },
+  {
+   "id": "e264-v02",
+   "en": "yo-yo",
+   "vi": "con quay yo-yo",
+   "emoji": "🪀",
+   "ipa": "joʊ joʊ"
+  },
+  {
+   "id": "e264-v03",
+   "en": "dice",
+   "vi": "xúc xắc",
+   "emoji": "🎲",
+   "ipa": "daɪs"
+  },
+  {
+   "id": "e264-v04",
+   "en": "playing cards",
+   "vi": "bộ bài",
+   "emoji": "🃏",
+   "ipa": "pleɪɪŋ kɑːrdz"
+  },
+  {
+   "id": "e264-v05",
+   "en": "chess",
+   "vi": "cờ vua",
+   "emoji": "♟️",
+   "ipa": "tʃɛs"
+  },
+  {
+   "id": "e264-v06",
+   "en": "darts",
+   "vi": "ném phi tiêu",
+   "emoji": "🎯",
+   "ipa": "dɑːrts"
+  },
+  {
+   "id": "e264-v07",
+   "en": "bowling",
+   "vi": "bô-linh",
+   "emoji": "🎳",
+   "ipa": "ˈboʊlɪŋ"
+  },
+  {
+   "id": "e264-v08",
+   "en": "video game",
+   "vi": "trò chơi điện tử",
+   "emoji": "🎮",
+   "ipa": "ˈvɪdioʊ ɡeɪm"
+  },
+  {
+   "id": "e264-v09",
+   "en": "slide",
+   "vi": "cầu trượt",
+   "emoji": "🛝",
+   "ipa": "slaɪd"
+  },
+  {
+   "id": "e264-v10",
+   "en": "merry-go-round",
+   "vi": "đu quay ngựa gỗ",
+   "emoji": "🎠",
+   "ipa": "ˈmɛri ɡoʊ raʊnd"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e261-p04",
+   "en": "They succeeded against all the odds.",
+   "vi": "Họ thành công ngoài mọi dự đoán.",
+   "reply_en": "Tell me how."
+  },
+  {
+   "id": "e262-p02",
+   "en": "She walks to work in order to stay in shape.",
+   "vi": "Cô ấy đi bộ đi làm cho khỏe người.",
+   "reply_en": "How far is it?"
+  },
+  {
+   "id": "e263-p03",
+   "en": "Have you weighed the pros and cons?",
+   "vi": "Bạn đã cân nhắc được mất chưa?",
+   "reply_en": "I've made a list."
+  },
+  {
+   "id": "e262-p01",
+   "en": "I get up early so that I can study.",
+   "vi": "Tôi dậy sớm để còn học.",
+   "reply_en": "How early?"
+  },
+  {
+   "id": "e259-p01",
+   "en": "The elevator is old. However, it still works.",
+   "vi": "Thang máy cũ rồi. Tuy nhiên vẫn chạy.",
+   "reply_en": "For how long?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "Từ nối trang trọng • although + mệnh đề • despite + danh từ hoặc V-ing • to, in order to, so that • Khung cân nhắc hai mặt",
+  "examples": [
+   "It was late. However, we continued.",
+   "Although he's rich, he lives simply.",
+   "Despite the noise, he slept.",
+   "I saved to buy it.",
+   "One benefit is the free time."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e264-v05",
+   "say": "chess",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🎠",
+    "🃏",
+    "♟️",
+    "🪀"
+   ],
+   "answer": "♟️",
+   "show": "chess: cờ vua"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e264-v06",
+   "say": "darts",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🎯",
+    "🪀",
+    "🪆",
+    "🛝"
+   ],
+   "answer": "🎯",
+   "show": "darts: ném phi tiêu"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e264-v07",
+   "say": "bowling",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🎯",
+    "🪆",
+    "🎳",
+    "🎲"
+   ],
+   "answer": "🎳",
+   "show": "bowling: bô-linh"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trò chơi điện tử",
+   "options": [
+    "chess",
+    "slide",
+    "video game"
+   ],
+   "answer": "video game"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "video game",
+     "trò chơi điện tử"
+    ],
+    [
+     "bowling",
+     "bô-linh"
+    ],
+    [
+     "slide",
+     "cầu trượt"
+    ],
+    [
+     "yo-yo",
+     "con quay yo-yo"
+    ],
+    [
+     "dice",
+     "xúc xắc"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e259-v04",
+   "say": "nevertheless",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "dẫu vậy",
+    "lý lẽ",
+    "trụ qua được"
+   ],
+   "answer": "dẫu vậy",
+   "show": "nevertheless: dẫu vậy"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e260-v02",
+   "say": "even though",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cân nhắc",
+    "lời nhắc",
+    "dù cho"
+   ],
+   "answer": "dù cho",
+   "show": "even though: dù cho"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e259-v06",
+   "say": "consequently",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "consequently",
+    "succeed",
+    "downside"
+   ],
+   "answer": "consequently",
+   "show": "consequently: hệ quả là"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "argument",
+     "lý lẽ"
+    ],
+    [
+     "nevertheless",
+     "dẫu vậy"
+    ],
+    [
+     "reminder",
+     "lời nhắc"
+    ],
+    [
+     "succeed",
+     "thành công"
+    ],
+    [
+     "criticism",
+     "lời chê trách"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mạo hiểm",
+   "options": [
+    "weigh",
+    "nevertheless",
+    "risky"
+   ],
+   "answer": "risky"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cân nhắc",
+   "options": [
+    "weigh",
+    "criticism",
+    "consequently"
+   ],
+   "answer": "weigh"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Although she is young, ___ very wise.",
+   "options": [
+    "she is",
+    "but she is",
+    "so she is"
+   ],
+   "answer": "she is",
+   "show": "Although she is young, she is very wise."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm studying ___ get a better job.",
+   "options": [
+    "to",
+    "for",
+    "so that"
+   ],
+   "answer": "to",
+   "show": "I'm studying to get a better job."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Although ___, he went out.",
+   "options": [
+    "his illness",
+    "he was sick",
+    "of being sick"
+   ],
+   "answer": "he was sick",
+   "show": "Although he was sick, he went out."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I wrote it down ___ I wouldn't forget.",
+   "options": [
+    "in order to",
+    "because of",
+    "so that"
+   ],
+   "answer": "so that",
+   "show": "I wrote it down so that I wouldn't forget."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I like tea, ___ my husband likes coffee.",
+   "options": [
+    "whereas",
+    "despite",
+    "unless"
+   ],
+   "answer": "whereas",
+   "show": "I like tea, whereas my husband likes coffee."
+  },
+  {
+   "type": "arrange",
+   "vi": "Thang máy cũ rồi. Tuy nhiên vẫn chạy.",
+   "words": [
+    "old.",
+    "it",
+    "is",
+    "the",
+    "still",
+    "elevator",
+    "However",
+    "works"
+   ],
+   "answer": "the elevator is old. However it still works",
+   "show": "The elevator is old. However, it still works."
+  },
+  {
+   "type": "arrange",
+   "vi": "Họ thành công ngoài mọi dự đoán.",
+   "words": [
+    "all",
+    "odds",
+    "the",
+    "against",
+    "they",
+    "succeeded"
+   ],
+   "answer": "they succeeded against all the odds",
+   "show": "They succeeded against all the odds."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn đã cân nhắc được mất chưa?",
+   "words": [
+    "and",
+    "you",
+    "weighed",
+    "the",
+    "pros",
+    "cons",
+    "Have"
+   ],
+   "answer": "Have you weighed the pros and cons",
+   "show": "Have you weighed the pros and cons?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e261-p04",
+   "say": "They succeeded against all the odds.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "They succeeded against all the odds."
+  }
+ ],
+ "review_from": [
+  259,
+  260,
+  261,
+  262,
+  263
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e259-d01",
+     "who": "A",
+     "en": "You wished to speak about the elevator.",
+     "vi": ""
+    },
+    {
+     "id": "e259-d02",
+     "who": "B",
+     "en": "Yes. It has stopped four times this month.",
+     "vi": ""
+    },
+    {
+     "id": "e259-d03",
+     "who": "A",
+     "en": "It was repaired last week, however.",
+     "vi": ""
+    },
+    {
+     "id": "e259-d04",
+     "who": "B",
+     "en": "It was. Nevertheless, my neighbor was stuck in it on Sunday.",
+     "vi": ""
+    },
+    {
+     "id": "e259-d05",
+     "who": "A",
+     "en": "For how long?",
+     "vi": ""
+    },
+    {
+     "id": "e259-d06",
+     "who": "B",
+     "en": "Two hours, with a durian. I therefore suggest a proper inspection.",
+     "vi": ""
+    },
+    {
+     "id": "e259-d07",
+     "who": "A",
+     "en": "That will cost money.",
+     "vi": ""
+    },
+    {
+     "id": "e259-d08",
+     "who": "B",
+     "en": "So will the next rescue. Moreover, people are now afraid of it.",
+     "vi": ""
+    }
+   ],
+   "questions": [
+    {
+     "q": "How often has the elevator stopped this month?",
+     "options": [
+      "Once",
+      "Twice",
+      "Four times"
+     ],
+     "answer": "Four times"
+    },
+    {
+     "q": "What does the resident suggest?",
+     "options": [
+      "Removing the elevator",
+      "Banning durians",
+      "A proper inspection"
+     ],
+     "answer": "A proper inspection"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r264",
+   "text": "Mr. Quang, although he was sixty, decided to take the university entrance exam. His children were against it. They said that it was expensive, tiring and, in spite of their respect for him, a little embarrassing. He listened politely. He had left school at fifteen in order to feed his younger sisters, and he had never stopped wondering what happens in the next year of mathematics. Despite bad eyes and a worse memory, he studied every night. On the day of the exam, the guard would not let him in, because parents had to wait outside. Mr. Quang showed his exam card with his own photo on it. The guard looked at it for a long time, and then he found him a chair with a back. He passed, although not by much. His grandson now helps him with his homework.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Why did Mr. Quang leave school at fifteen?",
+     "options": [
+      "He disliked mathematics",
+      "To feed his younger sisters",
+      "He had failed an exam"
+     ],
+     "answer": "To feed his younger sisters"
+    },
+    {
+     "q": "Why did the guard stop him at first?",
+     "options": [
+      "He had no card",
+      "He was late",
+      "The guard thought he was a parent"
+     ],
+     "answer": "The guard thought he was a parent"
+    },
+    {
+     "q": "Who helps him with his homework now?",
+     "options": [
+      "The guard",
+      "His grandson",
+      "His daughter"
+     ],
+     "answer": "His grandson"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Vì vậy, tôi đề nghị thay thang máy.",
+    "answers": [
+     "Therefore, I suggest replacing the elevator.",
+     "Therefore, I suggest that we replace the elevator.",
+     "Therefore, I suggest replacing the lift."
+    ]
+   },
+   {
+    "vi": "Dù mệt, cô ấy vẫn làm xong.",
+    "answers": [
+     "Although she was tired, she still finished.",
+     "Even though she was tired, she still finished.",
+     "Although she was tired, she finished it.",
+     "Even though she was tired, she finished it.",
+     "Despite being tired, she finished it.",
+     "Despite being tired, she still finished.",
+     "Despite being tired, she finished the work.",
+     "She still finished despite being tired."
+    ]
+   },
+   {
+    "vi": "Nói nhỏ để em bé khỏi thức.",
+    "answers": [
+     "Speak quietly so that the baby does not wake up.",
+     "Speak quietly so that the baby will not wake up.",
+     "Speak quietly so the baby does not wake up."
+    ]
+   },
+   {
+    "vi": "Bất chấp trời mưa, họ vẫn đến.",
+    "answers": [
+     "Despite the rain, they still came.",
+     "Despite the rain, they came.",
+     "In spite of the rain, they came.",
+     "In spite of the rain, they still came."
+    ]
+   },
+   {
+    "audio_id": "e259-d02",
+    "answers": [
+     "Yes. It has stopped four times this month."
+    ]
+   },
+   {
+    "audio_id": "e259-d05",
+    "answers": [
+     "For how long?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Tuy nhiên, vì vậy, Mặc dù: although, Bất chấp: despite, Để mà: so that, in order to, Được và mất",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Trò chơi",
+ "pron": {
+  "title": "Trọng âm với đuôi -ic và -ity",
+  "explain": "Trọng âm thường rơi ngay trước -ic và -ity: ecoNOMic, elecTRIcity. Thêm đuôi vào là trọng âm có thể nhảy sang chỗ khác.",
+  "words": [
+   {
+    "id": "w44-01",
+    "en": "economy",
+    "ipa": "ɪˈkɑːnəmi"
+   },
+   {
+    "id": "w44-02",
+    "en": "economic",
+    "ipa": "ˌiːkəˈnɑːmɪk"
+   },
+   {
+    "id": "w44-03",
+    "en": "electric",
+    "ipa": "ɪˈlɛktrɪk"
+   },
+   {
+    "id": "w44-04",
+    "en": "electricity",
+    "ipa": "ɪlɛkˈtrɪsɪti"
+   },
+   {
+    "id": "w44-05",
+    "en": "possible",
+    "ipa": "ˈpɑːsɪbəl"
+   },
+   {
+    "id": "w44-06",
+    "en": "possibility",
+    "ipa": "ˌpɑːsəˈbɪlɪti"
+   }
+  ]
+ }
+}

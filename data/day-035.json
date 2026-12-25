@@ -1,270 +1,461 @@
 {
-  "day": 35,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Buổi tối, đi ngủ",
-  "hero": "🌙",
-  "goal": "Cuối ngày bạn có thể: kể buổi tối của mình và giờ đi ngủ.",
-  "vocab": [
-    {
-      "id": "d035-v01",
-      "en": "come home",
-      "vi": "về nhà",
-      "pron_vi": "căm hôm",
-      "emoji": "🏡"
-    },
-    {
-      "id": "d035-v02",
-      "en": "relax",
-      "vi": "thư giãn",
-      "pron_vi": "ri-láx",
-      "emoji": "🛋️"
-    },
-    {
-      "id": "d035-v03",
-      "en": "watch TV",
-      "vi": "xem ti vi",
-      "pron_vi": "goát ti-vi",
-      "emoji": "📺"
-    },
-    {
-      "id": "d035-v04",
-      "en": "read a book",
-      "vi": "đọc sách",
-      "pron_vi": "rít ờ búc",
-      "emoji": "📖"
-    },
-    {
-      "id": "d035-v05",
-      "en": "go to bed",
-      "vi": "đi ngủ",
-      "pron_vi": "gô tu bét",
-      "emoji": "🛏️"
-    },
-    {
-      "id": "d035-v06",
-      "en": "fall asleep",
-      "vi": "ngủ thiếp đi",
-      "pron_vi": "phôl ờ-xlíp",
-      "emoji": "😴"
-    },
-    {
-      "id": "d035-v07",
-      "en": "tired",
-      "vi": "mệt",
-      "pron_vi": "tai-ợt",
-      "emoji": "😩"
-    },
-    {
-      "id": "d035-v08",
-      "en": "sleepy",
-      "vi": "buồn ngủ",
-      "pron_vi": "xlí-pi",
-      "emoji": "🥱"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d035-p01",
-      "en": "I come home at six.",
-      "vi": "Tôi về nhà lúc sáu giờ.",
-      "reply_en": "Me too."
-    },
-    {
-      "id": "d035-p02",
-      "en": "I usually relax after dinner.",
-      "vi": "Tôi thường thư giãn sau bữa tối.",
-      "reply_en": "Good idea."
-    },
-    {
-      "id": "d035-p03",
-      "en": "What time do you go to bed?",
-      "vi": "Mấy giờ bạn đi ngủ?",
-      "reply_en": "About ten."
-    },
-    {
-      "id": "d035-p04",
-      "en": "I'm tired, so I go to bed early.",
-      "vi": "Tôi mệt nên đi ngủ sớm.",
-      "reply_en": "Sleep well!"
-    }
-  ],
-  "grammar_tip": {
-    "title": "so và because",
-    "explain_vi": "so chỉ kết quả (nên), because chỉ lý do (vì). I'm tired, so I go to bed. = I go to bed because I'm tired.",
-    "examples": [
-      "I'm hungry, so I eat.",
-      "I stay home because it rains."
-    ]
+ "day": 35,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Cuối tuần của tôi",
+ "hero": "🏖️",
+ "goal": "Kể một ngày cuối tuần bằng hiện tại đơn.",
+ "vocab": [
+  {
+   "id": "e035-v01",
+   "en": "stay home",
+   "vi": "ở nhà",
+   "emoji": "🏠",
+   "ipa": "steɪ hoʊm"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d035-v03",
-      "options": [
-        "come home",
-        "watch TV",
-        "relax"
-      ],
-      "answer": "watch TV"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d035-v01",
-      "options": [
-        "come home",
-        "read a book",
-        "tired"
-      ],
-      "answer": "come home"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d035-v07",
-      "options": [
-        "go to bed",
-        "come home",
-        "tired"
-      ],
-      "answer": "tired"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d035-v02",
-      "options": [
-        "come home",
-        "read a book",
-        "relax"
-      ],
-      "answer": "relax"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "relax",
-          "thư giãn"
-        ],
-        [
-          "sleepy",
-          "buồn ngủ"
-        ],
-        [
-          "tired",
-          "mệt"
-        ],
-        [
-          "fall asleep",
-          "ngủ thiếp đi"
-        ],
-        [
-          "read a book",
-          "đọc sách"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "ngủ thiếp đi",
-      "options": [
-        "fall asleep",
-        "go to bed",
-        "relax"
-      ],
-      "answer": "fall asleep"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "mệt",
-      "options": [
-        "fall asleep",
-        "tired",
-        "watch TV"
-      ],
-      "answer": "tired"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi về nhà lúc sáu giờ.",
-      "words": [
-        "at",
-        "I",
-        "come",
-        "home",
-        "six."
-      ],
-      "answer": "I come home at six."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thường thư giãn sau bữa tối.",
-      "words": [
-        "dinner.",
-        "I",
-        "usually",
-        "after",
-        "relax"
-      ],
-      "answer": "I usually relax after dinner."
-    },
-    {
-      "type": "arrange",
-      "vi": "Mấy giờ bạn đi ngủ?",
-      "words": [
-        "to",
-        "What",
-        "go",
-        "time",
-        "do",
-        "bed?",
-        "you"
-      ],
-      "answer": "What time do you go to bed?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi mệt nên đi ngủ sớm.",
-      "words": [
-        "bed",
-        "tired,",
-        "go",
-        "I'm",
-        "to",
-        "early.",
-        "so",
-        "I"
-      ],
-      "answer": "I'm tired, so I go to bed early."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I come home at ____.",
-      "options": [
-        "sleepy",
-        "tired",
-        "six"
-      ],
-      "answer": "six"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I usually relax ____ dinner.",
-      "options": [
-        "tired",
-        "relax",
-        "after"
-      ],
-      "answer": "after"
-    }
-  ],
-  "review_from": [
-    33,
-    34
-  ],
-  "speaking": {
-    "scenario_vi": "Kể buổi tối của mình và giờ đi ngủ",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 35/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Kể buổi tối của mình và giờ đi ngủ\nTÌNH HUỐNG: Kể buổi tối của mình và giờ đi ngủ. Bạn đóng vai người bạn cùng phòng; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I come home at six.; I usually relax after dinner.; What time do you go to bed?; I'm tired, so I go to bed early.; come home; relax; watch TV; read a book\nCỤM CŨ CẦN GÀI LẠI: How do you go to work?; It takes thirty minutes.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e035-v02",
+   "en": "sleep in",
+   "vi": "ngủ nướng",
+   "emoji": "😴",
+   "ipa": "sliːp ɪn"
+  },
+  {
+   "id": "e035-v03",
+   "en": "go out",
+   "vi": "đi ra ngoài",
+   "emoji": "🚶",
+   "ipa": "ɡoʊ aʊt"
+  },
+  {
+   "id": "e035-v04",
+   "en": "meet friends",
+   "vi": "gặp bạn bè",
+   "emoji": "🤝",
+   "ipa": "miːt frɛndz"
+  },
+  {
+   "id": "e035-v05",
+   "en": "go to the park",
+   "vi": "đi công viên",
+   "emoji": "🌳",
+   "ipa": "ɡoʊ tuː ðə pɑːrk"
+  },
+  {
+   "id": "e035-v06",
+   "en": "go to church",
+   "vi": "đi nhà thờ",
+   "emoji": "⛪",
+   "ipa": "ɡoʊ tuː tʃɜːrtʃ"
+  },
+  {
+   "id": "e035-v07",
+   "en": "visit a temple",
+   "vi": "đi chùa",
+   "emoji": "🛕",
+   "ipa": "ˈvɪzɪt ə ˈtɛmpəl"
+  },
+  {
+   "id": "e035-v08",
+   "en": "eat out",
+   "vi": "ăn ngoài",
+   "emoji": "🍽️",
+   "ipa": "iːt aʊt"
+  },
+  {
+   "id": "e035-v09",
+   "en": "rest",
+   "vi": "nghỉ ngơi",
+   "emoji": "🛌",
+   "ipa": "rɛst"
+  },
+  {
+   "id": "e035-v10",
+   "en": "together",
+   "vi": "cùng nhau",
+   "emoji": "👨‍👩‍👧",
+   "ipa": "təˈɡɛðər"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e035-p01",
+   "en": "What do you do on weekends?",
+   "vi": "Cuối tuần bạn làm gì?",
+   "reply_en": "I usually stay home and rest."
+  },
+  {
+   "id": "e035-p02",
+   "en": "We sometimes eat out.",
+   "vi": "Thỉnh thoảng chúng tôi ăn ngoài.",
+   "reply_en": "Where do you go?"
+  },
+  {
+   "id": "e035-p03",
+   "en": "On Sunday morning, I sleep in.",
+   "vi": "Sáng Chủ nhật tôi ngủ nướng.",
+   "reply_en": "Lucky you!"
+  },
+  {
+   "id": "e035-p04",
+   "en": "Do you want to join us?",
+   "vi": "Bạn muốn đi cùng chúng tôi không?",
+   "reply_en": "Yes, I'd love to."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Kể trình tự",
+  "explain_vi": "Dùng first, then, after that, finally để nối các việc theo thứ tự.",
+  "examples": [
+   "First I clean the house.",
+   "Then I go to the market.",
+   "After that I rest."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e035-v08",
+   "say": "eat out",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ăn ngoài",
+    "ở nhà",
+    "gặp bạn bè"
+   ],
+   "answer": "ăn ngoài",
+   "show": "eat out: ăn ngoài"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e035-v03",
+   "say": "go out",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đi nhà thờ",
+    "đi chùa",
+    "đi ra ngoài"
+   ],
+   "answer": "đi ra ngoài",
+   "show": "go out: đi ra ngoài"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e035-v05",
+   "say": "go to the park",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "together",
+    "go to the park",
+    "visit a temple"
+   ],
+   "answer": "go to the park",
+   "show": "go to the park: đi công viên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e035-v02",
+   "say": "sleep in",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "sleep in",
+    "visit a temple",
+    "eat out"
+   ],
+   "answer": "sleep in",
+   "show": "sleep in: ngủ nướng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "stay home",
+     "ở nhà"
+    ],
+    [
+     "meet friends",
+     "gặp bạn bè"
+    ],
+    [
+     "together",
+     "cùng nhau"
+    ],
+    [
+     "sleep in",
+     "ngủ nướng"
+    ],
+    [
+     "eat out",
+     "ăn ngoài"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ở nhà",
+   "options": [
+    "stay home",
+    "meet friends",
+    "go to church"
+   ],
+   "answer": "stay home"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đi nhà thờ",
+   "options": [
+    "stay home",
+    "go out",
+    "go to church"
+   ],
+   "answer": "go to church"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "First I get up, ___ I take a shower.",
+   "options": [
+    "them",
+    "then",
+    "than"
+   ],
+   "answer": "then",
+   "show": "First I get up, then I take a shower."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He ___ his friends every weekend.",
+   "options": [
+    "meet",
+    "meets",
+    "meeting"
+   ],
+   "answer": "meets",
+   "show": "He meets his friends every weekend."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We go out ___ Saturday evening.",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "on",
+   "show": "We go out on Saturday evening."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ home on Sundays.",
+   "options": [
+    "staying",
+    "stays",
+    "stay"
+   ],
+   "answer": "stay",
+   "show": "I stay home on Sundays."
+  },
+  {
+   "type": "arrange",
+   "vi": "Thỉnh thoảng chúng tôi ăn ngoài.",
+   "words": [
+    "out",
+    "eat",
+    "we",
+    "sometimes"
+   ],
+   "answer": "we sometimes eat out",
+   "show": "We sometimes eat out.",
+   "also": [
+    "sometimes we eat out"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Cuối tuần bạn làm gì?",
+   "words": [
+    "do",
+    "weekends",
+    "on",
+    "do",
+    "you",
+    "what"
+   ],
+   "answer": "what do you do on weekends",
+   "show": "What do you do on weekends?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e035-p04",
+   "say": "Do you want to join us?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Do you want to join us?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e035-d01",
+     "who": "A",
+     "en": "What do you usually do on Saturday?",
+     "vi": "Thứ Bảy chị thường làm gì?"
+    },
+    {
+     "id": "e035-d02",
+     "who": "B",
+     "en": "First I clean the house. Then I go to the market.",
+     "vi": "Đầu tiên tôi dọn nhà. Rồi đi chợ."
+    },
+    {
+     "id": "e035-d03",
+     "who": "A",
+     "en": "And on Sunday?",
+     "vi": "Còn Chủ nhật?"
+    },
+    {
+     "id": "e035-d04",
+     "who": "B",
+     "en": "I sleep in, and after that we visit a temple.",
+     "vi": "Tôi ngủ nướng, sau đó cả nhà đi chùa."
+    },
+    {
+     "id": "e035-d05",
+     "who": "A",
+     "en": "Do you eat out?",
+     "vi": "Nhà chị có ăn ngoài không?"
+    },
+    {
+     "id": "e035-d06",
+     "who": "B",
+     "en": "Sometimes, when my husband doesn't want to cook.",
+     "vi": "Thỉnh thoảng, khi chồng tôi không muốn nấu."
+    }
+   ],
+   "cast": "MF",
+   "questions": [
+    {
+     "q": "Thứ Bảy người phụ nữ làm gì đầu tiên?",
+     "options": [
+      "đi chùa",
+      "dọn nhà",
+      "đi chợ"
+     ],
+     "answer": "dọn nhà"
+    },
+    {
+     "q": "Ai đôi khi không muốn nấu?",
+     "options": [
+      "người chồng",
+      "người phụ nữ",
+      "các con"
+     ],
+     "answer": "người chồng"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r035",
+   "text": "I love weekends. On Saturday I meet my friends at a coffee shop. We talk and laugh for two hours. On Sunday my family goes to the park. The children play, and my wife and I rest under a big tree. In the evening we eat out together.",
+   "vi": "Tôi thích cuối tuần. Thứ Bảy tôi gặp bạn ở quán cà phê, nói cười hai tiếng. Chủ nhật cả nhà ra công viên. Bọn trẻ chơi, vợ chồng tôi nghỉ dưới gốc cây to. Tối cả nhà đi ăn ngoài.",
+   "questions": [
+    {
+     "q": "Người viết gặp bạn ở đâu?",
+     "options": [
+      "công viên",
+      "quán cà phê",
+      "nhà hàng"
+     ],
+     "answer": "quán cà phê"
+    },
+    {
+     "q": "Buổi tối Chủ nhật gia đình làm gì?",
+     "options": [
+      "ở nhà ngủ",
+      "xem phim",
+      "ăn ngoài"
+     ],
+     "answer": "ăn ngoài"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cuối tuần bạn làm gì?",
+    "answers": [
+     "What do you do on weekends?",
+     "What do you do on the weekend?"
+    ]
+   },
+   {
+    "vi": "Chúng tôi thường ở nhà.",
+    "answers": [
+     "We usually stay home.",
+     "We usually stay at home."
+    ]
+   },
+   {
+    "audio_id": "e035-d06",
+    "answers": [
+     "Sometimes, when my husband doesn't want to cook."
+    ]
+   },
+   {
+    "audio_id": "e035-d01",
+    "answers": [
+     "What do you usually do on Saturday?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "We sometimes eat out.",
+    "On Sunday morning, I sleep in."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi nhau cuối tuần thường làm gì",
+  "role": "một đồng nghiệp vào sáng thứ Sáu"
+ },
+ "pron": {
+  "title": "Đuôi -s của động từ",
+  "explain": "He works đọc /s/, she lives đọc /z/, he watches thêm âm /ɪz/. Đừng nuốt đuôi này, người nghe sẽ tưởng sai ngữ pháp.",
+  "words": [
+   {
+    "id": "w06-01",
+    "en": "works",
+    "ipa": "wɜːrks"
+   },
+   {
+    "id": "w06-02",
+    "en": "lives",
+    "ipa": "lɪvz"
+   },
+   {
+    "id": "w06-03",
+    "en": "watches",
+    "ipa": "ˈwɑːtʃɪz"
+   },
+   {
+    "id": "w06-04",
+    "en": "goes",
+    "ipa": "ɡoʊz"
+   },
+   {
+    "id": "w06-05",
+    "en": "likes",
+    "ipa": "laɪks"
+   },
+   {
+    "id": "w06-06",
+    "en": "washes",
+    "ipa": "ˈwɑːʃɪz"
+   }
+  ]
+ }
 }

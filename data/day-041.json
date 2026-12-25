@@ -1,266 +1,456 @@
 {
-  "day": 41,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Hàng xóm, khu phố",
-  "hero": "🏘️",
-  "goal": "Cuối ngày bạn có thể: giới thiệu khu mình sống và nói về hàng xóm.",
-  "vocab": [
-    {
-      "id": "d041-v01",
-      "en": "neighbor",
-      "vi": "hàng xóm",
-      "pron_vi": "nây-bơ",
-      "emoji": "🏘️"
-    },
-    {
-      "id": "d041-v02",
-      "en": "street",
-      "vi": "con đường",
-      "pron_vi": "xtrít",
-      "emoji": "🛣️"
-    },
-    {
-      "id": "d041-v03",
-      "en": "building",
-      "vi": "tòa nhà",
-      "pron_vi": "bil-đinh",
-      "emoji": "🏢"
-    },
-    {
-      "id": "d041-v04",
-      "en": "quiet",
-      "vi": "yên tĩnh",
-      "pron_vi": "quai-ợt",
-      "emoji": "🤫"
-    },
-    {
-      "id": "d041-v05",
-      "en": "noisy",
-      "vi": "ồn ào",
-      "pron_vi": "noi-zi",
-      "emoji": "🔊"
-    },
-    {
-      "id": "d041-v06",
-      "en": "safe",
-      "vi": "an toàn",
-      "pron_vi": "xêif",
-      "emoji": "🛡️"
-    },
-    {
-      "id": "d041-v07",
-      "en": "nearby",
-      "vi": "gần đây",
-      "pron_vi": "ni-ờ-bai",
-      "emoji": "📍"
-    },
-    {
-      "id": "d041-v08",
-      "en": "corner",
-      "vi": "góc đường",
-      "pron_vi": "co-nơ",
-      "emoji": "↪️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d041-p01",
-      "en": "I live on a quiet street.",
-      "vi": "Tôi sống trên một con đường yên tĩnh.",
-      "reply_en": "Lucky you."
-    },
-    {
-      "id": "d041-p02",
-      "en": "Is there a market near here?",
-      "vi": "Gần đây có chợ không?",
-      "reply_en": "Yes, on the corner."
-    },
-    {
-      "id": "d041-p03",
-      "en": "My neighbor is very friendly.",
-      "vi": "Hàng xóm của tôi rất thân thiện.",
-      "reply_en": "That's good."
-    },
-    {
-      "id": "d041-p04",
-      "en": "It's a safe area.",
-      "vi": "Đây là khu an toàn.",
-      "reply_en": "I like it."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Mô tả nơi chốn",
-    "explain_vi": "Dùng it's + tính từ để mô tả khu vực: It's quiet. It's safe. Dùng There is/are để nói có gì ở đó.",
-    "examples": [
-      "It's a noisy street.",
-      "There is a park nearby."
-    ]
+ "day": 41,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Đi lại bằng gì?",
+ "hero": "🚌",
+ "goal": "Nói cách mình đi lại và mất bao lâu.",
+ "vocab": [
+  {
+   "id": "e041-v01",
+   "en": "bus",
+   "vi": "xe buýt",
+   "emoji": "🚌",
+   "ipa": "bʌs"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d041-v05",
-      "options": [
-        "corner",
-        "safe",
-        "noisy"
-      ],
-      "answer": "noisy"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d041-v02",
-      "options": [
-        "noisy",
-        "street",
-        "building"
-      ],
-      "answer": "street"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d041-v01",
-      "options": [
-        "neighbor",
-        "corner",
-        "nearby"
-      ],
-      "answer": "neighbor"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d041-v06",
-      "options": [
-        "building",
-        "street",
-        "safe"
-      ],
-      "answer": "safe"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "building",
-          "tòa nhà"
-        ],
-        [
-          "quiet",
-          "yên tĩnh"
-        ],
-        [
-          "safe",
-          "an toàn"
-        ],
-        [
-          "corner",
-          "góc đường"
-        ],
-        [
-          "nearby",
-          "gần đây"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "an toàn",
-      "options": [
-        "safe",
-        "noisy",
-        "street"
-      ],
-      "answer": "safe"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tòa nhà",
-      "options": [
-        "nearby",
-        "corner",
-        "building"
-      ],
-      "answer": "building"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi sống trên một con đường yên tĩnh.",
-      "words": [
-        "live",
-        "street.",
-        "a",
-        "I",
-        "quiet",
-        "on"
-      ],
-      "answer": "I live on a quiet street."
-    },
-    {
-      "type": "arrange",
-      "vi": "Gần đây có chợ không?",
-      "words": [
-        "a",
-        "market",
-        "near",
-        "here?",
-        "Is",
-        "there"
-      ],
-      "answer": "Is there a market near here?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Hàng xóm của tôi rất thân thiện.",
-      "words": [
-        "friendly.",
-        "My",
-        "very",
-        "neighbor",
-        "is"
-      ],
-      "answer": "My neighbor is very friendly."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đây là khu an toàn.",
-      "words": [
-        "area.",
-        "a",
-        "safe",
-        "It's"
-      ],
-      "answer": "It's a safe area."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I live on a ____ street.",
-      "options": [
-        "quiet",
-        "building",
-        "safe"
-      ],
-      "answer": "quiet"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Is there a ____ near here?",
-      "options": [
-        "market",
-        "nearby",
-        "noisy"
-      ],
-      "answer": "market"
-    }
-  ],
-  "review_from": [
-    39,
-    40
-  ],
-  "speaking": {
-    "scenario_vi": "Giới thiệu khu mình sống và nói về hàng xóm",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 41/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Giới thiệu khu mình sống và nói về hàng xóm\nTÌNH HUỐNG: Giới thiệu khu mình sống và nói về hàng xóm. Bạn đóng vai hàng xóm mới chuyển đến; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I live on a quiet street.; Is there a market near here?; My neighbor is very friendly.; It's a safe area.; neighbor; street; building; quiet\nCỤM CŨ CẦN GÀI LẠI: The light doesn't work.; There is a leak in the kitchen.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e041-v02",
+   "en": "train",
+   "vi": "tàu hỏa",
+   "emoji": "🚆",
+   "ipa": "treɪn"
+  },
+  {
+   "id": "e041-v03",
+   "en": "taxi",
+   "vi": "xe taxi",
+   "emoji": "🚕",
+   "ipa": "ˈtæksi"
+  },
+  {
+   "id": "e041-v04",
+   "en": "plane",
+   "vi": "máy bay",
+   "emoji": "✈️",
+   "ipa": "pleɪn"
+  },
+  {
+   "id": "e041-v05",
+   "en": "boat",
+   "vi": "thuyền",
+   "emoji": "⛵",
+   "ipa": "boʊt"
+  },
+  {
+   "id": "e041-v06",
+   "en": "on foot",
+   "vi": "đi bộ",
+   "emoji": "🚶",
+   "ipa": "ɔːn fʊt"
+  },
+  {
+   "id": "e041-v07",
+   "en": "by car",
+   "vi": "bằng ô tô",
+   "emoji": "🚗",
+   "ipa": "baɪ kɑːr"
+  },
+  {
+   "id": "e041-v08",
+   "en": "take",
+   "vi": "đi (xe buýt, taxi), mất (thời gian)",
+   "emoji": "🚏",
+   "ipa": "teɪk"
+  },
+  {
+   "id": "e041-v09",
+   "en": "minute",
+   "vi": "phút",
+   "emoji": "⏱️",
+   "ipa": "ˈmɪnɪt"
+  },
+  {
+   "id": "e041-v10",
+   "en": "hour",
+   "vi": "giờ (khoảng thời gian)",
+   "emoji": "⌛",
+   "ipa": "aʊər"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e041-p01",
+   "en": "How do you get to work?",
+   "vi": "Bạn đi làm bằng gì?",
+   "reply_en": "I go by bus."
+  },
+  {
+   "id": "e041-p02",
+   "en": "It takes about thirty minutes.",
+   "vi": "Mất khoảng ba mươi phút.",
+   "reply_en": "That's not bad."
+  },
+  {
+   "id": "e041-p03",
+   "en": "I usually walk to the market.",
+   "vi": "Tôi thường đi bộ ra chợ.",
+   "reply_en": "Is it near?"
+  },
+  {
+   "id": "e041-p04",
+   "en": "How long does it take?",
+   "vi": "Mất bao lâu?",
+   "reply_en": "About an hour by train."
+  }
+ ],
+ "grammar_tip": {
+  "title": "by + phương tiện, take + thời gian",
+  "explain_vi": "by bus, by train, by motorbike, nhưng on foot. How long does it take? It takes + thời gian.",
+  "examples": [
+   "I go by taxi.",
+   "It takes ten minutes."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e041-v08",
+   "say": "take",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "phút",
+    "máy bay",
+    "đi (xe buýt, taxi), mất (thời gian)"
+   ],
+   "answer": "đi (xe buýt, taxi), mất (thời gian)",
+   "show": "take: đi (xe buýt, taxi), mất (thời gian)"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e041-v03",
+   "say": "taxi",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thuyền",
+    "phút",
+    "xe taxi"
+   ],
+   "answer": "xe taxi",
+   "show": "taxi: xe taxi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e041-v10",
+   "say": "hour",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "bus",
+    "hour",
+    "boat"
+   ],
+   "answer": "hour",
+   "show": "hour: giờ (khoảng thời gian)"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e041-v04",
+   "say": "plane",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "minute",
+    "train",
+    "plane"
+   ],
+   "answer": "plane",
+   "show": "plane: máy bay"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "by car",
+     "bằng ô tô"
+    ],
+    [
+     "plane",
+     "máy bay"
+    ],
+    [
+     "take",
+     "đi (xe buýt, taxi), mất (thời gian)"
+    ],
+    [
+     "boat",
+     "thuyền"
+    ],
+    [
+     "taxi",
+     "xe taxi"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "xe buýt",
+   "options": [
+    "bus",
+    "on foot",
+    "hour"
+   ],
+   "answer": "bus"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tàu hỏa",
+   "options": [
+    "by car",
+    "taxi",
+    "train"
+   ],
+   "answer": "train"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She goes to work ___ foot.",
+   "options": [
+    "on",
+    "by",
+    "with"
+   ],
+   "answer": "on",
+   "show": "She goes to work on foot."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It ___ twenty minutes.",
+   "options": [
+    "take",
+    "takes",
+    "taking"
+   ],
+   "answer": "takes",
+   "show": "It takes twenty minutes."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How ___ does it take?",
+   "options": [
+    "long",
+    "far",
+    "many"
+   ],
+   "answer": "long",
+   "show": "How long does it take?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I go to school ___ bus.",
+   "options": [
+    "by",
+    "on",
+    "with"
+   ],
+   "answer": "by",
+   "show": "I go to school by bus."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mất khoảng ba mươi phút.",
+   "words": [
+    "it",
+    "about",
+    "minutes",
+    "thirty",
+    "takes"
+   ],
+   "answer": "it takes about thirty minutes",
+   "show": "It takes about thirty minutes."
+  },
+  {
+   "type": "arrange",
+   "vi": "Mất bao lâu?",
+   "words": [
+    "how",
+    "long",
+    "it",
+    "does",
+    "take"
+   ],
+   "answer": "how long does it take",
+   "show": "How long does it take?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e041-p03",
+   "say": "I usually walk to the market.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I usually walk to the market."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e041-d01",
+     "who": "A",
+     "en": "How do you get to the office?",
+     "vi": "Bạn đến cơ quan bằng gì?"
+    },
+    {
+     "id": "e041-d02",
+     "who": "B",
+     "en": "By motorbike. It takes twenty minutes.",
+     "vi": "Xe máy. Mất hai mươi phút."
+    },
+    {
+     "id": "e041-d03",
+     "who": "A",
+     "en": "I take the bus. It takes an hour!",
+     "vi": "Mình đi xe buýt. Mất cả tiếng!"
+    },
+    {
+     "id": "e041-d04",
+     "who": "B",
+     "en": "An hour? Where do you live?",
+     "vi": "Một tiếng? Bạn ở đâu vậy?"
+    },
+    {
+     "id": "e041-d05",
+     "who": "A",
+     "en": "Very far. But I can read on the bus.",
+     "vi": "Xa lắm. Nhưng trên xe mình đọc sách được."
+    },
+    {
+     "id": "e041-d06",
+     "who": "B",
+     "en": "That's a good idea.",
+     "vi": "Ý hay đấy."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người thứ hai đi mất bao lâu?",
+     "options": [
+      "1 tiếng",
+      "30 phút",
+      "20 phút"
+     ],
+     "answer": "20 phút"
+    },
+    {
+     "q": "Người hỏi làm gì trên xe buýt?",
+     "options": [
+      "ngủ",
+      "đọc sách",
+      "nghe điện thoại"
+     ],
+     "answer": "đọc sách"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r041",
+   "text": "My sister lives in Da Nang, and I live in Hanoi. When I visit her, I don't go by train because it takes too long. I take a plane. It takes about one hour. Then I take a taxi to her house.",
+   "vi": "Chị tôi ở Đà Nẵng, tôi ở Hà Nội. Đi thăm chị tôi không đi tàu vì lâu quá. Tôi đi máy bay, mất khoảng một tiếng. Rồi bắt taxi về nhà chị.",
+   "questions": [
+    {
+     "q": "Vì sao không đi tàu?",
+     "options": [
+      "vì vé đắt",
+      "vì không có tàu",
+      "vì mất quá lâu"
+     ],
+     "answer": "vì mất quá lâu"
+    },
+    {
+     "q": "Từ sân bay đến nhà chị đi bằng gì?",
+     "options": [
+      "taxi",
+      "xe buýt",
+      "đi bộ"
+     ],
+     "answer": "taxi"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn đi làm bằng gì?",
+    "answers": [
+     "How do you get to work?",
+     "How do you go to work?"
+    ]
+   },
+   {
+    "vi": "Mất khoảng mười phút.",
+    "answers": [
+     "It takes about ten minutes."
+    ]
+   },
+   {
+    "audio_id": "e041-d06",
+    "answers": [
+     "That's a good idea."
+    ]
+   },
+   {
+    "audio_id": "e041-d03",
+    "answers": [
+     "I take the bus. It takes an hour!"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "It takes about thirty minutes.",
+    "I usually walk to the market."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nói chuyện về đường đi làm, đi học",
+  "role": "một đồng nghiệp mới"
+ },
+ "pron": {
+  "title": "can và can't",
+  "explain": "Can trong câu khẳng định đọc nhẹ /kən/, nhấn vào động từ. Can't đọc rõ và dài /kænt/. Nghe nhầm hai từ này là nghĩa ngược hẳn.",
+  "words": [
+   {
+    "id": "w07-01",
+    "en": "can",
+    "ipa": "kæn"
+   },
+   {
+    "id": "w07-02",
+    "en": "can't",
+    "ipa": "kænt"
+   },
+   {
+    "id": "w07-03",
+    "en": "swim",
+    "ipa": "swɪm"
+   },
+   {
+    "id": "w07-04",
+    "en": "drive",
+    "ipa": "draɪv"
+   },
+   {
+    "id": "w07-05",
+    "en": "left",
+    "ipa": "lɛft"
+   },
+   {
+    "id": "w07-06",
+    "en": "right",
+    "ipa": "raɪt"
+   }
+  ]
+ }
 }

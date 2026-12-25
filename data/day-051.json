@@ -1,262 +1,460 @@
 {
-  "day": 51,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Công thức đơn giản",
-  "hero": "📖",
-  "goal": "Cuối ngày bạn có thể: hướng dẫn từng bước làm một món đơn giản.",
-  "vocab": [
-    {
-      "id": "d051-v01",
-      "en": "first",
-      "vi": "đầu tiên",
-      "pron_vi": "phớt",
-      "emoji": "1️⃣"
-    },
-    {
-      "id": "d051-v02",
-      "en": "then",
-      "vi": "sau đó",
-      "pron_vi": "đen",
-      "emoji": "2️⃣"
-    },
-    {
-      "id": "d051-v03",
-      "en": "next",
-      "vi": "tiếp theo",
-      "pron_vi": "nếch-xt",
-      "emoji": "➡️"
-    },
-    {
-      "id": "d051-v04",
-      "en": "after that",
-      "vi": "sau đó nữa",
-      "pron_vi": "áp-tơ đát",
-      "emoji": "⏭️"
-    },
-    {
-      "id": "d051-v05",
-      "en": "finally",
-      "vi": "cuối cùng",
-      "pron_vi": "phai-nờ-li",
-      "emoji": "🏁"
-    },
-    {
-      "id": "d051-v06",
-      "en": "mix",
-      "vi": "trộn",
-      "pron_vi": "míc-x",
-      "emoji": "🥄"
-    },
-    {
-      "id": "d051-v07",
-      "en": "add",
-      "vi": "thêm",
-      "pron_vi": "át",
-      "emoji": "➕"
-    },
-    {
-      "id": "d051-v08",
-      "en": "serve",
-      "vi": "dọn ra",
-      "pron_vi": "xơv",
-      "emoji": "🍽️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d051-p01",
-      "en": "First, wash the rice.",
-      "vi": "Đầu tiên, vo gạo.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d051-p02",
-      "en": "Then add some water.",
-      "vi": "Sau đó thêm ít nước.",
-      "reply_en": "How much?"
-    },
-    {
-      "id": "d051-p03",
-      "en": "After that, wait for ten minutes.",
-      "vi": "Sau đó đợi mười phút.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d051-p04",
-      "en": "Finally, serve it hot.",
-      "vi": "Cuối cùng, dọn ra khi còn nóng.",
-      "reply_en": "Looks great!"
-    }
-  ],
-  "grammar_tip": {
-    "title": "Từ nối thứ tự",
-    "explain_vi": "first, then, next, after that, finally giúp kể các bước theo thứ tự. Sau first/then thường có dấu phẩy.",
-    "examples": [
-      "First, cut the onion. Then fry it."
-    ]
+ "day": 51,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Bao nhiêu? How much, How many",
+ "hero": "🔢",
+ "goal": "Hỏi số lượng và nói đơn vị: cân, chai, hộp.",
+ "vocab": [
+  {
+   "id": "e051-v01",
+   "en": "how many",
+   "vi": "bao nhiêu (đếm được)",
+   "emoji": "🔢",
+   "ipa": "haʊ ˈmɛni"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d051-v04",
-      "options": [
-        "next",
-        "mix",
-        "after that"
-      ],
-      "answer": "after that"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d051-v05",
-      "options": [
-        "mix",
-        "after that",
-        "finally"
-      ],
-      "answer": "finally"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d051-v01",
-      "options": [
-        "serve",
-        "next",
-        "first"
-      ],
-      "answer": "first"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d051-v06",
-      "options": [
-        "mix",
-        "first",
-        "next"
-      ],
-      "answer": "mix"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "finally",
-          "cuối cùng"
-        ],
-        [
-          "after that",
-          "sau đó nữa"
-        ],
-        [
-          "first",
-          "đầu tiên"
-        ],
-        [
-          "mix",
-          "trộn"
-        ],
-        [
-          "serve",
-          "dọn ra"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "dọn ra",
-      "options": [
-        "serve",
-        "after that",
-        "mix"
-      ],
-      "answer": "serve"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tiếp theo",
-      "options": [
-        "after that",
-        "next",
-        "mix"
-      ],
-      "answer": "next"
-    },
-    {
-      "type": "arrange",
-      "vi": "Đầu tiên, vo gạo.",
-      "words": [
-        "wash",
-        "rice.",
-        "First,",
-        "the"
-      ],
-      "answer": "First, wash the rice."
-    },
-    {
-      "type": "arrange",
-      "vi": "Sau đó thêm ít nước.",
-      "words": [
-        "some",
-        "Then",
-        "add",
-        "water."
-      ],
-      "answer": "Then add some water."
-    },
-    {
-      "type": "arrange",
-      "vi": "Sau đó đợi mười phút.",
-      "words": [
-        "wait",
-        "minutes.",
-        "that,",
-        "for",
-        "ten",
-        "After"
-      ],
-      "answer": "After that, wait for ten minutes."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cuối cùng, dọn ra khi còn nóng.",
-      "words": [
-        "hot.",
-        "serve",
-        "it",
-        "Finally,"
-      ],
-      "answer": "Finally, serve it hot."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "First, wash ____ rice.",
-      "options": [
-        "then",
-        "the",
-        "mix"
-      ],
-      "answer": "the"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Then add some ____.",
-      "options": [
-        "next",
-        "finally",
-        "water"
-      ],
-      "answer": "water"
-    }
-  ],
-  "review_from": [
-    49,
-    50
-  ],
-  "speaking": {
-    "scenario_vi": "Hướng dẫn từng bước làm một món đơn giản",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 51/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Hướng dẫn từng bước làm một món đơn giản\nTÌNH HUỐNG: Hướng dẫn từng bước làm một món đơn giản. Bạn đóng vai người bạn muốn học nấu; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): First, wash the rice.; Then add some water.; After that, wait for ten minutes.; Finally, serve it hot.; first; then; next; after that\nCỤM CŨ CẦN GÀI LẠI: I'd like some beef.; Is the soup salty?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e051-v02",
+   "en": "a kilo of",
+   "vi": "một cân",
+   "emoji": "⚖️",
+   "ipa": "ə ˈkiːloʊ ʌv"
+  },
+  {
+   "id": "e051-v03",
+   "en": "a bottle of",
+   "vi": "một chai",
+   "emoji": "🍾",
+   "ipa": "ə ˈbɑːtəl ʌv"
+  },
+  {
+   "id": "e051-v04",
+   "en": "a box of",
+   "vi": "một hộp",
+   "emoji": "📦",
+   "ipa": "ə bɑːks ʌv"
+  },
+  {
+   "id": "e051-v05",
+   "en": "a bag of",
+   "vi": "một túi",
+   "emoji": "🛍️",
+   "ipa": "ə bæɡ ʌv"
+  },
+  {
+   "id": "e051-v06",
+   "en": "a can of",
+   "vi": "một lon",
+   "emoji": "🥫",
+   "ipa": "ə kæn ʌv"
+  },
+  {
+   "id": "e051-v07",
+   "en": "a loaf of bread",
+   "vi": "một ổ bánh mì",
+   "emoji": "🍞",
+   "ipa": "ə loʊf ʌv brɛd"
+  },
+  {
+   "id": "e051-v08",
+   "en": "a dozen",
+   "vi": "một tá (12 cái)",
+   "emoji": "🥚",
+   "ipa": "ə ˈdʌzən"
+  },
+  {
+   "id": "e051-v09",
+   "en": "a little",
+   "vi": "một chút",
+   "emoji": "🤏",
+   "ipa": "ə ˈlɪtəl"
+  },
+  {
+   "id": "e051-v10",
+   "en": "a lot of",
+   "vi": "rất nhiều",
+   "emoji": "🏔️",
+   "ipa": "ə lɑːt ʌv"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e051-p01",
+   "en": "How many apples do you want?",
+   "vi": "Bạn muốn mấy quả táo?",
+   "reply_en": "Six, please."
+  },
+  {
+   "id": "e051-p02",
+   "en": "How much rice do we need?",
+   "vi": "Mình cần bao nhiêu gạo?",
+   "reply_en": "About five kilos."
+  },
+  {
+   "id": "e051-p03",
+   "en": "I'd like a kilo of oranges.",
+   "vi": "Cho tôi một cân cam.",
+   "reply_en": "Anything else?"
+  },
+  {
+   "id": "e051-p04",
+   "en": "We drink a lot of water.",
+   "vi": "Chúng tôi uống nhiều nước.",
+   "reply_en": "That's healthy."
+  }
+ ],
+ "grammar_tip": {
+  "title": "How much và How many",
+  "explain_vi": "How many + danh từ số nhiều đếm được. How much + danh từ không đếm được. a lot of dùng cho cả hai.",
+  "examples": [
+   "How many eggs?",
+   "How much milk?",
+   "a lot of people"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e051-v01",
+   "say": "how many",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "một chút",
+    "bao nhiêu (đếm được)",
+    "một túi"
+   ],
+   "answer": "bao nhiêu (đếm được)",
+   "show": "how many: bao nhiêu (đếm được)"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e051-v02",
+   "say": "a kilo of",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "một tá (12 cái)",
+    "một cân",
+    "một chút"
+   ],
+   "answer": "một cân",
+   "show": "a kilo of: một cân"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e051-v05",
+   "say": "a bag of",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "a bottle of",
+    "a bag of",
+    "a lot of"
+   ],
+   "answer": "a bag of",
+   "show": "a bag of: một túi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e051-v04",
+   "say": "a box of",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "a kilo of",
+    "a bottle of",
+    "a box of"
+   ],
+   "answer": "a box of",
+   "show": "a box of: một hộp"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "a bottle of",
+     "một chai"
+    ],
+    [
+     "a little",
+     "một chút"
+    ],
+    [
+     "a dozen",
+     "một tá (12 cái)"
+    ],
+    [
+     "a kilo of",
+     "một cân"
+    ],
+    [
+     "a can of",
+     "một lon"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "một lon",
+   "options": [
+    "a lot of",
+    "a can of",
+    "a little"
+   ],
+   "answer": "a can of"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "một chút",
+   "options": [
+    "a dozen",
+    "a little",
+    "a bag of"
+   ],
+   "answer": "a little"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How ___ sugar do you take?",
+   "options": [
+    "many",
+    "lot",
+    "much"
+   ],
+   "answer": "much",
+   "show": "How much sugar do you take?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd like two bottles ___ water.",
+   "options": [
+    "for",
+    "with",
+    "of"
+   ],
+   "answer": "of",
+   "show": "I'd like two bottles of water."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How ___ bananas are there?",
+   "options": [
+    "many",
+    "much",
+    "little"
+   ],
+   "answer": "many",
+   "show": "How many bananas are there?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There are a ___ of people in the market.",
+   "options": [
+    "much",
+    "lot",
+    "many"
+   ],
+   "answer": "lot",
+   "show": "There are a lot of people in the market."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cho tôi một cân cam.",
+   "words": [
+    "a",
+    "of",
+    "like",
+    "I'd",
+    "kilo",
+    "oranges"
+   ],
+   "answer": "I'd like a kilo of oranges",
+   "show": "I'd like a kilo of oranges."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn muốn mấy quả táo?",
+   "words": [
+    "apples",
+    "you",
+    "do",
+    "many",
+    "how",
+    "want"
+   ],
+   "answer": "how many apples do you want",
+   "show": "How many apples do you want?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e051-p03",
+   "say": "I'd like a kilo of oranges.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'd like a kilo of oranges."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e051-d01",
+     "who": "A",
+     "en": "Good morning! How much are the oranges?",
+     "vi": "Chào cô! Cam bao nhiêu ạ?"
+    },
+    {
+     "id": "e051-d02",
+     "who": "B",
+     "en": "Two dollars a kilo. How many kilos?",
+     "vi": "Hai đô một cân. Lấy mấy cân?"
+    },
+    {
+     "id": "e051-d03",
+     "who": "A",
+     "en": "Just one, please. And a dozen eggs.",
+     "vi": "Một cân thôi. Và một tá trứng."
+    },
+    {
+     "id": "e051-d04",
+     "who": "B",
+     "en": "Here you are. Anything else?",
+     "vi": "Của cô đây. Còn gì nữa không?"
+    },
+    {
+     "id": "e051-d05",
+     "who": "A",
+     "en": "A bottle of fish sauce, please. How much is it all?",
+     "vi": "Cho một chai nước mắm. Tất cả bao nhiêu?"
+    },
+    {
+     "id": "e051-d06",
+     "who": "B",
+     "en": "Seven dollars.",
+     "vi": "Bảy đô."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Một cân cam giá bao nhiêu?",
+     "options": [
+      "2 đô",
+      "1 đô",
+      "7 đô"
+     ],
+     "answer": "2 đô"
+    },
+    {
+     "q": "Khách không mua thứ gì?",
+     "options": [
+      "bánh mì",
+      "nước mắm",
+      "trứng"
+     ],
+     "answer": "bánh mì"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r051",
+   "text": "For our party, we need a lot of food. We need two kilos of chicken, three loaves of bread, a box of tea and ten cans of cola. How much money do we need? A lot!",
+   "vi": "Tiệc cần nhiều đồ ăn: hai cân gà, ba ổ bánh mì, một hộp trà và mười lon cô-la. Cần bao nhiêu tiền? Nhiều lắm!",
+   "questions": [
+    {
+     "q": "Cần mấy ổ bánh mì?",
+     "options": [
+      "2",
+      "10",
+      "3"
+     ],
+     "answer": "3"
+    },
+    {
+     "q": "Cần mấy lon cô-la?",
+     "options": [
+      "2",
+      "10",
+      "3"
+     ],
+     "answer": "10"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn cần bao nhiêu trứng?",
+    "answers": [
+     "How many eggs do you need?"
+    ]
+   },
+   {
+    "vi": "Cho tôi một chai nước.",
+    "answers": [
+     "A bottle of water, please.",
+     "Can I have a bottle of water, please?",
+     "I would like a bottle of water."
+    ]
+   },
+   {
+    "audio_id": "e051-d04",
+    "answers": [
+     "Here you are. Anything else?"
+    ]
+   },
+   {
+    "audio_id": "e051-d02",
+    "answers": [
+     "Two dollars a kilo. How many kilos?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I'd like a kilo of oranges.",
+    "We drink a lot of water."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Mua đồ ở sạp chợ, hỏi số lượng và giá",
+  "role": "người bán rau ở chợ"
+ },
+ "pron": {
+  "title": "Âm /ʃ/, /tʃ/, /dʒ/",
+  "explain": "she đọc /ʃ/ (chu môi, hơi kéo dài), cheap đọc /tʃ/ (bật hơi), juice đọc /dʒ/ (bật, có rung). Đừng đọc cả ba thành một âm.",
+  "words": [
+   {
+    "id": "w09-01",
+    "en": "she",
+    "ipa": "ʃiː"
+   },
+   {
+    "id": "w09-02",
+    "en": "shop",
+    "ipa": "ʃɑːp"
+   },
+   {
+    "id": "w09-03",
+    "en": "cheap",
+    "ipa": "tʃiːp"
+   },
+   {
+    "id": "w09-04",
+    "en": "chicken",
+    "ipa": "ˈtʃɪkɪn"
+   },
+   {
+    "id": "w09-05",
+    "en": "juice",
+    "ipa": "dʒuːs"
+   },
+   {
+    "id": "w09-06",
+    "en": "orange",
+    "ipa": "ˈɔːrɪndʒ"
+   }
+  ]
+ }
 }

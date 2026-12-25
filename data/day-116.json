@@ -1,256 +1,479 @@
 {
-  "day": 116,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Hỏi hỗ trợ kỹ thuật",
-  "hero": "🛠️",
-  "goal": "Cuối ngày bạn có thể: gọi và mô tả vấn đề kỹ thuật.",
-  "vocab": [
-    {
-      "id": "d116-v01",
-      "en": "technical support",
-      "vi": "hỗ trợ kỹ thuật",
-      "emoji": "🛠️"
-    },
-    {
-      "id": "d116-v02",
-      "en": "problem",
-      "vi": "vấn đề",
-      "emoji": "⚠️"
-    },
-    {
-      "id": "d116-v03",
-      "en": "restart",
-      "vi": "khởi động lại",
-      "emoji": "🔄"
-    },
-    {
-      "id": "d116-v04",
-      "en": "error",
-      "vi": "lỗi",
-      "emoji": "❌"
-    },
-    {
-      "id": "d116-v05",
-      "en": "install",
-      "vi": "cài đặt",
-      "emoji": "💿"
-    },
-    {
-      "id": "d116-v06",
-      "en": "reset",
-      "vi": "đặt lại",
-      "emoji": "♻️"
-    },
-    {
-      "id": "d116-v07",
-      "en": "connect",
-      "vi": "kết nối",
-      "emoji": "🔗"
-    },
-    {
-      "id": "d116-v08",
-      "en": "internet",
-      "vi": "mạng internet",
-      "emoji": "🌐"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d116-p01",
-      "en": "I have a problem with my internet.",
-      "vi": "Tôi gặp vấn đề với mạng internet.",
-      "reply_en": "What's the problem?"
-    },
-    {
-      "id": "d116-p02",
-      "en": "It doesn't connect.",
-      "vi": "Nó không kết nối được.",
-      "reply_en": "Have you restarted it?"
-    },
-    {
-      "id": "d116-p03",
-      "en": "An error message appears.",
-      "vi": "Có thông báo lỗi hiện lên.",
-      "reply_en": "What does it say?"
-    },
-    {
-      "id": "d116-p04",
-      "en": "Could you help me fix it?",
-      "vi": "Bạn giúp tôi sửa được không?",
-      "reply_en": "Of course."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Mô tả vấn đề",
-    "explain_vi": "Nói rõ: What's wrong (nó không...), When (từ lúc nào), What you tried (bạn đã thử gì). It doesn't work since yesterday. I tried restarting it.",
-    "examples": [
-      "I tried restarting it."
-    ]
+ "day": 116,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Khi nào xong thì: when, before, after",
+ "hero": "⏱️",
+ "goal": "Nối hai việc trong tương lai.",
+ "vocab": [
+  {
+   "id": "e116-v01",
+   "en": "whenever",
+   "vi": "mỗi khi",
+   "emoji": "🔁",
+   "ipa": "wɛˈnɛvər"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d116-v07",
-      "options": [
-        "install",
-        "connect",
-        "error"
-      ],
-      "answer": "connect"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d116-v04",
-      "options": [
-        "error",
-        "internet",
-        "restart"
-      ],
-      "answer": "error"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d116-v05",
-      "options": [
-        "install",
-        "restart",
-        "error"
-      ],
-      "answer": "install"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d116-v02",
-      "options": [
-        "connect",
-        "restart",
-        "problem"
-      ],
-      "answer": "problem"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "technical support",
-          "hỗ trợ kỹ thuật"
-        ],
-        [
-          "install",
-          "cài đặt"
-        ],
-        [
-          "internet",
-          "mạng internet"
-        ],
-        [
-          "reset",
-          "đặt lại"
-        ],
-        [
-          "restart",
-          "khởi động lại"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đặt lại",
-      "options": [
-        "reset",
-        "error",
-        "technical support"
-      ],
-      "answer": "reset"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "kết nối",
-      "options": [
-        "install",
-        "technical support",
-        "connect"
-      ],
-      "answer": "connect"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi gặp vấn đề với mạng internet.",
-      "words": [
-        "my",
-        "problem",
-        "have",
-        "I",
-        "a",
-        "with",
-        "internet."
-      ],
-      "answer": "I have a problem with my internet."
-    },
-    {
-      "type": "arrange",
-      "vi": "Nó không kết nối được.",
-      "words": [
-        "connect.",
-        "It",
-        "doesn't"
-      ],
-      "answer": "It doesn't connect."
-    },
-    {
-      "type": "arrange",
-      "vi": "Có thông báo lỗi hiện lên.",
-      "words": [
-        "An",
-        "message",
-        "error",
-        "appears."
-      ],
-      "answer": "An error message appears."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn giúp tôi sửa được không?",
-      "words": [
-        "me",
-        "it?",
-        "help",
-        "you",
-        "fix",
-        "Could"
-      ],
-      "answer": "Could you help me fix it?"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I have a ____ with my internet.",
-      "options": [
-        "problem",
-        "reset",
-        "restart"
-      ],
-      "answer": "problem"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "It doesn't ____.",
-      "options": [
-        "install",
-        "restart",
-        "connect"
-      ],
-      "answer": "connect"
-    }
-  ],
-  "review_from": [
-    113,
-    115
-  ],
-  "speaking": {
-    "scenario_vi": "Gọi và mô tả vấn đề kỹ thuật",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 116/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Gọi và mô tả vấn đề kỹ thuật\nTÌNH HUỐNG: Gọi và mô tả vấn đề kỹ thuật. Bạn đóng vai nhân viên hỗ trợ kỹ thuật; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I have a problem with my internet.; It doesn't connect.; An error message appears.; Could you help me fix it?; technical support; problem; restart; error\nCỤM CŨ CẦN GÀI LẠI: My battery is low.; Can I use the wifi here?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e116-v02",
+   "en": "as soon as",
+   "vi": "ngay khi",
+   "emoji": "⚡",
+   "ipa": "æz suːn æz"
+  },
+  {
+   "id": "e116-v03",
+   "en": "right after",
+   "vi": "ngay sau khi",
+   "emoji": "⏱️",
+   "ipa": "raɪt ˈæftər"
+  },
+  {
+   "id": "e116-v04",
+   "en": "after",
+   "vi": "sau khi",
+   "emoji": "⏭️",
+   "ipa": "ˈæftər"
+  },
+  {
+   "id": "e116-v05",
+   "en": "until",
+   "vi": "cho đến khi",
+   "emoji": "⏳",
+   "ipa": "ʌnˈtɪl"
+  },
+  {
+   "id": "e116-v06",
+   "en": "feed the dog",
+   "vi": "cho chó ăn",
+   "emoji": "🐕",
+   "ipa": "fiːd ðə dɑːɡ"
+  },
+  {
+   "id": "e116-v07",
+   "en": "lock the door",
+   "vi": "khóa cửa",
+   "emoji": "🔐",
+   "ipa": "lɑːk ðə dɔːr"
+  },
+  {
+   "id": "e116-v08",
+   "en": "turn off",
+   "vi": "tắt",
+   "emoji": "📴",
+   "ipa": "tɜːrn ɔːf"
+  },
+  {
+   "id": "e116-v09",
+   "en": "leave home",
+   "vi": "rời nhà",
+   "emoji": "🚪",
+   "ipa": "liːv hoʊm"
+  },
+  {
+   "id": "e116-v10",
+   "en": "get back",
+   "vi": "quay về",
+   "emoji": "🔙",
+   "ipa": "ɡɛt bæk"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e116-p01",
+   "en": "I'll call you as soon as I arrive.",
+   "vi": "Đến nơi là tôi gọi ngay.",
+   "reply_en": "Don't forget!"
+  },
+  {
+   "id": "e116-p02",
+   "en": "Lock the door before you go to bed.",
+   "vi": "Khóa cửa trước khi đi ngủ.",
+   "reply_en": "I always do."
+  },
+  {
+   "id": "e116-p03",
+   "en": "We'll wait until you get back.",
+   "vi": "Chúng tôi sẽ đợi đến khi bạn về.",
+   "reply_en": "I won't be long."
+  },
+  {
+   "id": "e116-p04",
+   "en": "After I finish work, I'll pick you up.",
+   "vi": "Tan làm tôi sẽ đón bạn.",
+   "reply_en": "I'll be ready."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Không dùng will sau when",
+  "explain_vi": "Sau when, as soon as, before, after, until, nói về tương lai vẫn dùng hiện tại đơn. will chỉ ở vế chính.",
+  "examples": [
+   "When I get home, I'll eat.",
+   "I'll stay until she comes."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e116-v10",
+   "say": "get back",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "quay về",
+    "ngay sau khi",
+    "mỗi khi"
+   ],
+   "answer": "quay về",
+   "show": "get back: quay về"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e116-v07",
+   "say": "lock the door",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "khóa cửa",
+    "cho đến khi",
+    "ngay khi"
+   ],
+   "answer": "khóa cửa",
+   "show": "lock the door: khóa cửa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e116-v05",
+   "say": "until",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "after",
+    "until",
+    "turn off"
+   ],
+   "answer": "until",
+   "show": "until: cho đến khi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e116-v06",
+   "say": "feed the dog",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "leave home",
+    "whenever",
+    "feed the dog"
+   ],
+   "answer": "feed the dog",
+   "show": "feed the dog: cho chó ăn"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "turn off",
+     "tắt"
+    ],
+    [
+     "lock the door",
+     "khóa cửa"
+    ],
+    [
+     "after",
+     "sau khi"
+    ],
+    [
+     "feed the dog",
+     "cho chó ăn"
+    ],
+    [
+     "leave home",
+     "rời nhà"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tắt",
+   "options": [
+    "turn off",
+    "after",
+    "whenever"
+   ],
+   "answer": "turn off"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mỗi khi",
+   "options": [
+    "get back",
+    "whenever",
+    "leave home"
+   ],
+   "answer": "whenever"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "As soon as the rain ___, we'll go.",
+   "options": [
+    "stops",
+    "will stop",
+    "stopped"
+   ],
+   "answer": "stops",
+   "show": "As soon as the rain stops, we'll go."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Don't start ___ I come back.",
+   "options": [
+    "until",
+    "since",
+    "during"
+   ],
+   "answer": "until",
+   "show": "Don't start until I come back."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'll text you when I ___ there.",
+   "options": [
+    "get",
+    "got",
+    "will get"
+   ],
+   "answer": "get",
+   "show": "I'll text you when I get there."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please turn off the lights before you ___.",
+   "options": [
+    "left",
+    "leave",
+    "will leave"
+   ],
+   "answer": "leave",
+   "show": "Please turn off the lights before you leave."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đến nơi là tôi gọi ngay.",
+   "words": [
+    "as",
+    "as",
+    "I",
+    "call",
+    "I'll",
+    "soon",
+    "arrive",
+    "you"
+   ],
+   "answer": "I'll call you as soon as I arrive",
+   "show": "I'll call you as soon as I arrive."
+  },
+  {
+   "type": "arrange",
+   "vi": "Khóa cửa trước khi đi ngủ.",
+   "words": [
+    "go",
+    "the",
+    "before",
+    "you",
+    "bed",
+    "lock",
+    "door",
+    "to"
+   ],
+   "answer": "lock the door before you go to bed",
+   "show": "Lock the door before you go to bed."
+  },
+  {
+   "type": "type",
+   "audio_id": "e116-p03",
+   "say": "We'll wait until you get back.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We'll wait until you get back."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e116-d01",
+     "who": "A",
+     "en": "I'm leaving for three days. Listen carefully.",
+     "vi": "Em đi ba ngày. Anh nghe kỹ nhé."
+    },
+    {
+     "id": "e116-d02",
+     "who": "B",
+     "en": "I'm listening.",
+     "vi": "Anh nghe đây."
+    },
+    {
+     "id": "e116-d03",
+     "who": "A",
+     "en": "Feed the dog before you go to work.",
+     "vi": "Cho chó ăn trước khi đi làm."
+    },
+    {
+     "id": "e116-d04",
+     "who": "B",
+     "en": "Okay. And after work?",
+     "vi": "Được. Còn sau giờ làm?"
+    },
+    {
+     "id": "e116-d05",
+     "who": "A",
+     "en": "Water the plants. And don't watch TV until the kids finish their homework.",
+     "vi": "Tưới cây. Và đừng xem ti vi đến khi con làm xong bài."
+    },
+    {
+     "id": "e116-d06",
+     "who": "B",
+     "en": "Will you call us?",
+     "vi": "Em có gọi về không?"
+    },
+    {
+     "id": "e116-d07",
+     "who": "A",
+     "en": "As soon as I land.",
+     "vi": "Vừa hạ cánh là em gọi."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "When should he feed the dog?",
+     "options": [
+      "At midnight",
+      "Before going to work",
+      "After dinner"
+     ],
+     "answer": "Before going to work"
+    },
+    {
+     "q": "When will she call?",
+     "options": [
+      "Before she leaves",
+      "As soon as she lands",
+      "After three days"
+     ],
+     "answer": "As soon as she lands"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r116",
+   "text": "Note on the fridge: \"Hi! There is soup in the fridge. Heat it before you eat it. When you finish, please wash the pot. Your sister has a piano lesson at four, so walk with her and wait until it ends. There is some money under the blue vase. Buy some fruit on the way home, not ice cream! If the neighbor's cat comes in, please don't feed it. It is fat enough. Don't open the windows after six, because of the mosquitoes. I'll be back as soon as my meeting ends. Love, Mom.\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What should you do before eating the soup?",
+     "options": [
+      "Wash it",
+      "Add water",
+      "Heat it"
+     ],
+     "answer": "Heat it"
+    },
+    {
+     "q": "Why keep the windows closed in the evening?",
+     "options": [
+      "Noise",
+      "Mosquitoes",
+      "Rain"
+     ],
+     "answer": "Mosquitoes"
+    },
+    {
+     "q": "What should they buy on the way home?",
+     "options": [
+      "A blue vase",
+      "Some fruit",
+      "Some ice cream"
+     ],
+     "answer": "Some fruit"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đến nơi tôi sẽ gọi cho bạn.",
+    "answers": [
+     "I will call you when I arrive.",
+     "When I arrive, I will call you.",
+     "I will call you when I get there.",
+     "When I get there, I will call you.",
+     "I will call you as soon as I arrive.",
+     "I will call you as soon as I get there."
+    ]
+   },
+   {
+    "vi": "Tắt đèn trước khi đi.",
+    "answers": [
+     "Turn off the lights before you go.",
+     "Turn off the light before you leave.",
+     "Turn off the lights before you leave."
+    ]
+   },
+   {
+    "audio_id": "e116-d06",
+    "answers": [
+     "Will you call us?"
+    ]
+   },
+   {
+    "audio_id": "e116-d03",
+    "answers": [
+     "Feed the dog before you go to work."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Bạn sắp đi xa ba ngày. Viết lời dặn cho người ở nhà. Dùng \"when\", \"before\" hoặc \"after\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Dặn dò trước khi đi xa vài ngày",
+  "role": "người nhà ở lại trông nhà"
+ },
+ "pron": {
+  "title": "Âm 'll rút gọn",
+  "explain": "I'll, we'll, it'll: thêm một âm /l/ rất ngắn sau đại từ. Nghe kỹ để không nhầm I go với I'll go.",
+  "words": [
+   {
+    "id": "w20-01",
+    "en": "I'll",
+    "ipa": "aɪl"
+   },
+   {
+    "id": "w20-02",
+    "en": "we'll",
+    "ipa": "wiːl"
+   },
+   {
+    "id": "w20-03",
+    "en": "it'll",
+    "ipa": "ˈɪtəl"
+   },
+   {
+    "id": "w20-04",
+    "en": "you'll",
+    "ipa": "juːl"
+   },
+   {
+    "id": "w20-05",
+    "en": "they'll",
+    "ipa": "ðeɪl"
+   },
+   {
+    "id": "w20-06",
+    "en": "he'll",
+    "ipa": "hiːl"
+   }
+  ]
+ }
 }

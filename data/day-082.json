@@ -1,269 +1,459 @@
 {
-  "day": 82,
-  "month": 3,
-  "type": "learn",
-  "level": "A2",
-  "title": "Hiệu thuốc (should)",
-  "hero": "💊",
-  "goal": "Cuối ngày bạn có thể: mua thuốc và hỏi cách dùng.",
-  "vocab": [
-    {
-      "id": "d082-v01",
-      "en": "pharmacy",
-      "vi": "hiệu thuốc",
-      "pron_vi": "pha-ma-xi",
-      "emoji": "💊"
-    },
-    {
-      "id": "d082-v02",
-      "en": "pill",
-      "vi": "viên thuốc",
-      "pron_vi": "pil",
-      "emoji": "💊"
-    },
-    {
-      "id": "d082-v03",
-      "en": "cough syrup",
-      "vi": "siro ho",
-      "pron_vi": "cóf xi-rờp",
-      "emoji": "🧴"
-    },
-    {
-      "id": "d082-v04",
-      "en": "painkiller",
-      "vi": "thuốc giảm đau",
-      "pron_vi": "pêin-ki-lơ",
-      "emoji": "💊"
-    },
-    {
-      "id": "d082-v05",
-      "en": "twice a day",
-      "vi": "hai lần một ngày",
-      "pron_vi": "tuai-x ờ đây",
-      "emoji": "2️⃣"
-    },
-    {
-      "id": "d082-v06",
-      "en": "after meals",
-      "vi": "sau bữa ăn",
-      "pron_vi": "áp-tơ mi-ồz",
-      "emoji": "🍽️"
-    },
-    {
-      "id": "d082-v07",
-      "en": "drink water",
-      "vi": "uống nhiều nước",
-      "pron_vi": "đrinh-k guo-tơ",
-      "emoji": "💧"
-    },
-    {
-      "id": "d082-v08",
-      "en": "should",
-      "vi": "nên",
-      "pron_vi": "sút",
-      "emoji": "👍"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d082-p01",
-      "en": "Do you have something for a cough?",
-      "vi": "Bạn có thuốc ho không?",
-      "reply_en": "Yes, try this syrup."
-    },
-    {
-      "id": "d082-p02",
-      "en": "How often should I take it?",
-      "vi": "Tôi nên uống bao lâu một lần?",
-      "reply_en": "Twice a day."
-    },
-    {
-      "id": "d082-p03",
-      "en": "Should I take it after meals?",
-      "vi": "Tôi nên uống sau bữa ăn không?",
-      "reply_en": "Yes, you should."
-    },
-    {
-      "id": "d082-p04",
-      "en": "You should drink more water.",
-      "vi": "Bạn nên uống nhiều nước hơn.",
-      "reply_en": "OK, thank you."
-    }
-  ],
-  "grammar_tip": {
-    "title": "should / shouldn't",
-    "explain_vi": "should + động từ = nên. shouldn't = không nên. Dùng để khuyên: You should rest. You shouldn't smoke.",
-    "examples": [
-      "You should sleep more.",
-      "You shouldn't eat late."
-    ]
+ "day": 82,
+ "month": 3,
+ "type": "learn",
+ "level": "A1+",
+ "title": "Ở ngân hàng",
+ "hero": "🏦",
+ "goal": "Đổi tiền, rút tiền và mở tài khoản.",
+ "vocab": [
+  {
+   "id": "e082-v01",
+   "en": "account",
+   "vi": "tài khoản",
+   "emoji": "📒",
+   "ipa": "əˈkaʊnt"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d082-v07",
-      "options": [
-        "drink water",
-        "after meals",
-        "twice a day"
-      ],
-      "answer": "drink water"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d082-v01",
-      "options": [
-        "pharmacy",
-        "twice a day",
-        "drink water"
-      ],
-      "answer": "pharmacy"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d082-v08",
-      "options": [
-        "painkiller",
-        "pharmacy",
-        "should"
-      ],
-      "answer": "should"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d082-v06",
-      "options": [
-        "should",
-        "pharmacy",
-        "after meals"
-      ],
-      "answer": "after meals"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "pharmacy",
-          "hiệu thuốc"
-        ],
-        [
-          "after meals",
-          "sau bữa ăn"
-        ],
-        [
-          "pill",
-          "viên thuốc"
-        ],
-        [
-          "should",
-          "nên"
-        ],
-        [
-          "cough syrup",
-          "siro ho"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "sau bữa ăn",
-      "options": [
-        "pill",
-        "after meals",
-        "painkiller"
-      ],
-      "answer": "after meals"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "viên thuốc",
-      "options": [
-        "painkiller",
-        "pill",
-        "pharmacy"
-      ],
-      "answer": "pill"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn có thuốc ho không?",
-      "words": [
-        "something",
-        "for",
-        "have",
-        "Do",
-        "cough?",
-        "a",
-        "you"
-      ],
-      "answer": "Do you have something for a cough?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi nên uống bao lâu một lần?",
-      "words": [
-        "it?",
-        "should",
-        "How",
-        "take",
-        "often",
-        "I"
-      ],
-      "answer": "How often should I take it?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi nên uống sau bữa ăn không?",
-      "words": [
-        "take",
-        "it",
-        "I",
-        "meals?",
-        "after",
-        "Should"
-      ],
-      "answer": "Should I take it after meals?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn nên uống nhiều nước hơn.",
-      "words": [
-        "more",
-        "drink",
-        "You",
-        "should",
-        "water."
-      ],
-      "answer": "You should drink more water."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Do you ____ something for a cough?",
-      "options": [
-        "pharmacy",
-        "painkiller",
-        "have"
-      ],
-      "answer": "have"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How often should I ____ it?",
-      "options": [
-        "should",
-        "painkiller",
-        "take"
-      ],
-      "answer": "take"
-    }
-  ],
-  "review_from": [
-    80,
-    81
-  ],
-  "speaking": {
-    "scenario_vi": "Mua thuốc và hỏi cách dùng",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 82/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Mua thuốc và hỏi cách dùng\nTÌNH HUỐNG: Mua thuốc và hỏi cách dùng. Bạn đóng vai dược sĩ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Do you have something for a cough?; How often should I take it?; Should I take it after meals?; You should drink more water.; pharmacy; pill; cough syrup; painkiller\nCỤM CŨ CẦN GÀI LẠI: I'd like to see a doctor.; How long have you been sick?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e082-v02",
+   "en": "withdraw",
+   "vi": "rút tiền",
+   "emoji": "🏧",
+   "ipa": "wɪθˈdrɔː"
+  },
+  {
+   "id": "e082-v03",
+   "en": "deposit",
+   "vi": "gửi tiền vào",
+   "emoji": "💰",
+   "ipa": "dɪˈpɑːzɪt"
+  },
+  {
+   "id": "e082-v04",
+   "en": "transfer",
+   "vi": "chuyển khoản",
+   "emoji": "📤",
+   "ipa": "ˈtrænsfɜːr"
+  },
+  {
+   "id": "e082-v05",
+   "en": "exchange rate",
+   "vi": "tỷ giá",
+   "emoji": "💱",
+   "ipa": "ɪksˈtʃeɪndʒ reɪt"
+  },
+  {
+   "id": "e082-v06",
+   "en": "passport",
+   "vi": "hộ chiếu",
+   "emoji": "🛂",
+   "ipa": "ˈpæspɔːrt"
+  },
+  {
+   "id": "e082-v07",
+   "en": "ID card",
+   "vi": "căn cước",
+   "emoji": "🪪",
+   "ipa": "aɪˈdiː kɑːrd"
+  },
+  {
+   "id": "e082-v08",
+   "en": "sign",
+   "vi": "ký tên",
+   "emoji": "✍️",
+   "ipa": "saɪn"
+  },
+  {
+   "id": "e082-v09",
+   "en": "form",
+   "vi": "tờ khai",
+   "emoji": "📋",
+   "ipa": "fɔːrm"
+  },
+  {
+   "id": "e082-v10",
+   "en": "PIN",
+   "vi": "mã PIN",
+   "emoji": "🔢",
+   "ipa": "pɪn"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e082-p01",
+   "en": "I'd like to open an account.",
+   "vi": "Tôi muốn mở tài khoản.",
+   "reply_en": "May I see your ID card?"
+  },
+  {
+   "id": "e082-p02",
+   "en": "What's the exchange rate today?",
+   "vi": "Tỷ giá hôm nay bao nhiêu?",
+   "reply_en": "Let me check for you."
+  },
+  {
+   "id": "e082-p03",
+   "en": "Please sign here.",
+   "vi": "Xin ký vào đây.",
+   "reply_en": "Here?"
+  },
+  {
+   "id": "e082-p04",
+   "en": "I want to transfer money to my son.",
+   "vi": "Tôi muốn chuyển tiền cho con trai.",
+   "reply_en": "Please fill in this form."
+  }
+ ],
+ "grammar_tip": {
+  "title": "I'd like to + động từ",
+  "explain_vi": "Cách nói muốn làm gì một cách lịch sự: I'd like to open, I'd like to change. May I...? là xin phép rất trang trọng.",
+  "examples": [
+   "I'd like to withdraw some cash.",
+   "May I see your passport?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e082-v04",
+   "say": "transfer",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tài khoản",
+    "gửi tiền vào",
+    "chuyển khoản"
+   ],
+   "answer": "chuyển khoản",
+   "show": "transfer: chuyển khoản"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e082-v09",
+   "say": "form",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tờ khai",
+    "mã PIN",
+    "rút tiền"
+   ],
+   "answer": "tờ khai",
+   "show": "form: tờ khai"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e082-v01",
+   "say": "account",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "deposit",
+    "exchange rate",
+    "account"
+   ],
+   "answer": "account",
+   "show": "account: tài khoản"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e082-v06",
+   "say": "passport",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "passport",
+    "transfer",
+    "deposit"
+   ],
+   "answer": "passport",
+   "show": "passport: hộ chiếu"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "exchange rate",
+     "tỷ giá"
+    ],
+    [
+     "passport",
+     "hộ chiếu"
+    ],
+    [
+     "account",
+     "tài khoản"
+    ],
+    [
+     "form",
+     "tờ khai"
+    ],
+    [
+     "withdraw",
+     "rút tiền"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mã PIN",
+   "options": [
+    "ID card",
+    "withdraw",
+    "PIN"
+   ],
+   "answer": "PIN"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "gửi tiền vào",
+   "options": [
+    "deposit",
+    "sign",
+    "transfer"
+   ],
+   "answer": "deposit"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please ___ in this form.",
+   "options": [
+    "feel",
+    "full",
+    "fill"
+   ],
+   "answer": "fill",
+   "show": "Please fill in this form."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'd like to ___ some money.",
+   "options": [
+    "changed",
+    "change",
+    "changing"
+   ],
+   "answer": "change",
+   "show": "I'd like to change some money."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Can you ___ your name here?",
+   "options": [
+    "sing",
+    "sign",
+    "signal"
+   ],
+   "answer": "sign",
+   "show": "Can you sign your name here?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I need to ___ cash from the ATM.",
+   "options": [
+    "withdraw",
+    "transfer",
+    "deposit"
+   ],
+   "answer": "withdraw",
+   "show": "I need to withdraw cash from the ATM."
+  },
+  {
+   "type": "arrange",
+   "vi": "Xin ký vào đây.",
+   "words": [
+    "sign",
+    "here",
+    "Please"
+   ],
+   "answer": "Please sign here",
+   "show": "Please sign here.",
+   "also": [
+    "sign here please"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi muốn mở tài khoản.",
+   "words": [
+    "I'd",
+    "open",
+    "to",
+    "an",
+    "account",
+    "like"
+   ],
+   "answer": "I'd like to open an account",
+   "show": "I'd like to open an account."
+  },
+  {
+   "type": "type",
+   "audio_id": "e082-p02",
+   "say": "What's the exchange rate today?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "What's the exchange rate today?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e082-d01",
+     "who": "A",
+     "en": "Good afternoon. How can I help you?",
+     "vi": "Chào anh. Tôi giúp gì được ạ?"
+    },
+    {
+     "id": "e082-d02",
+     "who": "B",
+     "en": "I'd like to change some dollars into dong.",
+     "vi": "Tôi muốn đổi đô sang tiền Việt."
+    },
+    {
+     "id": "e082-d03",
+     "who": "A",
+     "en": "How much would you like to change?",
+     "vi": "Anh muốn đổi bao nhiêu ạ?"
+    },
+    {
+     "id": "e082-d04",
+     "who": "B",
+     "en": "Two hundred dollars. What's the rate?",
+     "vi": "Hai trăm đô. Tỷ giá bao nhiêu?"
+    },
+    {
+     "id": "e082-d05",
+     "who": "A",
+     "en": "I'll check. May I see your passport?",
+     "vi": "Để tôi xem. Cho tôi xem hộ chiếu được không?"
+    },
+    {
+     "id": "e082-d06",
+     "who": "B",
+     "en": "Sure. Here you are.",
+     "vi": "Được. Đây."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Khách muốn làm gì?",
+     "options": [
+      "đổi đô sang tiền Việt",
+      "rút tiền",
+      "mở tài khoản"
+     ],
+     "answer": "đổi đô sang tiền Việt"
+    },
+    {
+     "q": "Khách đổi bao nhiêu?",
+     "options": [
+      "200 đô",
+      "100 đô",
+      "2000 đô"
+     ],
+     "answer": "200 đô"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r082",
+   "text": "Yesterday I opened my first bank account. I showed my ID card and filled in a long form. I signed my name five times! Then I got a card and a new PIN. I wrote the PIN on the card. The woman at the bank said, \"Please don't do that!\"",
+   "vi": "Hôm qua tôi mở tài khoản ngân hàng đầu tiên. Tôi đưa căn cước, điền tờ khai dài, ký tên năm lần! Rồi nhận thẻ và mã PIN mới. Tôi ghi mã PIN lên thẻ. Chị nhân viên bảo: \"Đừng làm thế ạ!\"",
+   "questions": [
+    {
+     "q": "Người viết ký mấy lần?",
+     "options": [
+      "2",
+      "1",
+      "5"
+     ],
+     "answer": "5"
+    },
+    {
+     "q": "Vì sao chị nhân viên can?",
+     "options": [
+      "ký sai chỗ",
+      "quên căn cước",
+      "ghi mã PIN lên thẻ"
+     ],
+     "answer": "ghi mã PIN lên thẻ"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi muốn mở tài khoản.",
+    "answers": [
+     "I would like to open an account.",
+     "I want to open an account."
+    ]
+   },
+   {
+    "vi": "Tôi ký ở đâu?",
+    "answers": [
+     "Where do I sign?",
+     "Where should I sign?"
+    ]
+   },
+   {
+    "audio_id": "e082-d04",
+    "answers": [
+     "Two hundred dollars. What's the rate?"
+    ]
+   },
+   {
+    "audio_id": "e082-d06",
+    "answers": [
+     "Sure. Here you are."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I'd like to open an account.",
+    "Please sign here."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Ra ngân hàng mở tài khoản hoặc đổi tiền",
+  "role": "giao dịch viên ngân hàng"
+ },
+ "pron": {
+  "title": "Âm /ɜːr/",
+  "explain": "work, bird, first đọc như nhau: lưỡi cong nhẹ lên, giữ dài. Đừng đọc thành o hay ơ ngắn.",
+  "words": [
+   {
+    "id": "w14-01",
+    "en": "work",
+    "ipa": "wɜːrk"
+   },
+   {
+    "id": "w14-02",
+    "en": "word",
+    "ipa": "wɜːrd"
+   },
+   {
+    "id": "w14-03",
+    "en": "first",
+    "ipa": "fɜːrst"
+   },
+   {
+    "id": "w14-04",
+    "en": "shirt",
+    "ipa": "ʃɜːrt"
+   },
+   {
+    "id": "w14-05",
+    "en": "bird",
+    "ipa": "bɜːrd"
+   },
+   {
+    "id": "w14-06",
+    "en": "nurse",
+    "ipa": "nɜːrs"
+   }
+  ]
+ }
 }

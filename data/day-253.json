@@ -1,0 +1,492 @@
+{
+ "day": 253,
+ "month": 9,
+ "type": "learn",
+ "level": "B1",
+ "title": "Tiết kiệm và chi tiêu",
+ "hero": "🐖",
+ "goal": "Nói thói quen tiền bạc và điều mình đang dành dụm.",
+ "vocab": [
+  {
+   "id": "e253-v01",
+   "en": "save up",
+   "vi": "dành dụm",
+   "emoji": "🐖",
+   "ipa": "seɪv ʌp"
+  },
+  {
+   "id": "e253-v02",
+   "en": "piggy bank",
+   "vi": "heo đất",
+   "emoji": "🐷",
+   "ipa": "ˈpɪɡi bæŋk"
+  },
+  {
+   "id": "e253-v03",
+   "en": "put aside",
+   "vi": "để riêng ra",
+   "emoji": "🗄️",
+   "ipa": "pʊt əˈsaɪd"
+  },
+  {
+   "id": "e253-v04",
+   "en": "emergency fund",
+   "vi": "quỹ phòng thân",
+   "emoji": "🛟",
+   "ipa": "ɪˈmɜːrdʒənsi fʌnd"
+  },
+  {
+   "id": "e253-v05",
+   "en": "interest",
+   "vi": "tiền lãi",
+   "emoji": "📈",
+   "ipa": "ˈɪntrɛst"
+  },
+  {
+   "id": "e253-v06",
+   "en": "impulse buy",
+   "vi": "món mua theo hứng",
+   "emoji": "🛍️",
+   "ipa": "ˈɪmpʌls baɪ"
+  },
+  {
+   "id": "e253-v07",
+   "en": "thrifty",
+   "vi": "tằn tiện",
+   "emoji": "🪙",
+   "ipa": "ˈθrɪfti"
+  },
+  {
+   "id": "e253-v08",
+   "en": "waste money",
+   "vi": "phung phí tiền",
+   "emoji": "🗑️",
+   "ipa": "weɪst ˈmʌni"
+  },
+  {
+   "id": "e253-v09",
+   "en": "make ends meet",
+   "vi": "xoay đủ sống",
+   "emoji": "⚖️",
+   "ipa": "meɪk ɛndz miːt"
+  },
+  {
+   "id": "e253-v10",
+   "en": "payday",
+   "vi": "ngày lĩnh lương",
+   "emoji": "💵",
+   "ipa": "ˈpeɪdeɪ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e253-p01",
+   "en": "I'm saving up for a new fridge.",
+   "vi": "Tôi đang dành tiền mua tủ lạnh mới.",
+   "reply_en": "How much do you need?"
+  },
+  {
+   "id": "e253-p02",
+   "en": "I can't afford it this month.",
+   "vi": "Tháng này tôi không kham nổi.",
+   "reply_en": "Maybe next month."
+  },
+  {
+   "id": "e253-p03",
+   "en": "I try to put aside a little every payday.",
+   "vi": "Lĩnh lương là tôi cố để riêng một ít.",
+   "reply_en": "That's wise."
+  },
+  {
+   "id": "e253-p04",
+   "en": "I'm terrible at saving.",
+   "vi": "Tôi giữ tiền dở lắm.",
+   "reply_en": "You're not the only one."
+  }
+ ],
+ "grammar_tip": {
+  "title": "stop, try, remember + V-ing hay to",
+  "explain_vi": "stop smoking: bỏ thuốc; stop to smoke: dừng lại để hút. try to save: cố; try saving: thử cách đó. remember to pay: nhớ mà trả.",
+  "examples": [
+   "I stopped buying coffee out.",
+   "Remember to pay the bill."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e253-v04",
+   "say": "emergency fund",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "xoay đủ sống",
+    "quỹ phòng thân",
+    "phung phí tiền"
+   ],
+   "answer": "quỹ phòng thân",
+   "show": "emergency fund: quỹ phòng thân"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e253-v03",
+   "say": "put aside",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tằn tiện",
+    "để riêng ra",
+    "tiền lãi"
+   ],
+   "answer": "để riêng ra",
+   "show": "put aside: để riêng ra"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e253-v07",
+   "say": "thrifty",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "thrifty",
+    "interest",
+    "piggy bank"
+   ],
+   "answer": "thrifty",
+   "show": "thrifty: tằn tiện"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e253-v02",
+   "say": "piggy bank",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "impulse buy",
+    "thrifty",
+    "piggy bank"
+   ],
+   "answer": "piggy bank",
+   "show": "piggy bank: heo đất"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "thrifty",
+     "tằn tiện"
+    ],
+    [
+     "emergency fund",
+     "quỹ phòng thân"
+    ],
+    [
+     "put aside",
+     "để riêng ra"
+    ],
+    [
+     "piggy bank",
+     "heo đất"
+    ],
+    [
+     "make ends meet",
+     "xoay đủ sống"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dành dụm",
+   "options": [
+    "payday",
+    "thrifty",
+    "save up"
+   ],
+   "answer": "save up"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ngày lĩnh lương",
+   "options": [
+    "save up",
+    "piggy bank",
+    "payday"
+   ],
+   "answer": "payday"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've stopped ___ coffee outside. It costs too much.",
+   "options": [
+    "buying",
+    "buy",
+    "bought"
+   ],
+   "answer": "buying",
+   "show": "I've stopped buying coffee outside. It costs too much."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She is saving ___ for a trip.",
+   "options": [
+    "on",
+    "off",
+    "up"
+   ],
+   "answer": "up",
+   "show": "She is saving up for a trip."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I can't afford ___ a new one.",
+   "options": [
+    "buy",
+    "to buy",
+    "buying"
+   ],
+   "answer": "to buy",
+   "show": "I can't afford to buy a new one."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Don't forget ___ the electricity bill.",
+   "options": [
+    "paying",
+    "pay",
+    "to pay"
+   ],
+   "answer": "to pay",
+   "show": "Don't forget to pay the electricity bill."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi đang dành tiền mua tủ lạnh mới.",
+   "words": [
+    "I'm",
+    "fridge",
+    "up",
+    "for",
+    "new",
+    "a",
+    "saving"
+   ],
+   "answer": "I'm saving up for a new fridge",
+   "show": "I'm saving up for a new fridge."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tháng này tôi không kham nổi.",
+   "words": [
+    "this",
+    "month",
+    "can't",
+    "afford",
+    "I",
+    "it"
+   ],
+   "answer": "I can't afford it this month",
+   "show": "I can't afford it this month.",
+   "also": [
+    "this month i can't afford it"
+   ]
+  },
+  {
+   "type": "type",
+   "audio_id": "e253-p02",
+   "say": "I can't afford it this month.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I can't afford it this month."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e253-d01",
+     "who": "A",
+     "en": "How do you manage to save anything?",
+     "vi": ""
+    },
+    {
+     "id": "e253-d02",
+     "who": "B",
+     "en": "I put some aside the day I'm paid, before I can look at it.",
+     "vi": ""
+    },
+    {
+     "id": "e253-d03",
+     "who": "A",
+     "en": "I try, but by the twentieth it's all gone.",
+     "vi": ""
+    },
+    {
+     "id": "e253-d04",
+     "who": "B",
+     "en": "What do you spend it on?",
+     "vi": ""
+    },
+    {
+     "id": "e253-d05",
+     "who": "A",
+     "en": "Little things. Snacks, delivery food, things on sale.",
+     "vi": ""
+    },
+    {
+     "id": "e253-d06",
+     "who": "B",
+     "en": "Things on sale aren't cheap if you don't need them.",
+     "vi": ""
+    },
+    {
+     "id": "e253-d07",
+     "who": "A",
+     "en": "So I've been told. By you. Often.",
+     "vi": ""
+    },
+    {
+     "id": "e253-d08",
+     "who": "B",
+     "en": "And have you started an emergency fund?",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "When does the second speaker save money?",
+     "options": [
+      "On the day they are paid",
+      "At the end of the month",
+      "Only at Tet"
+     ],
+     "answer": "On the day they are paid"
+    },
+    {
+     "q": "What does the first speaker spend money on?",
+     "options": [
+      "Foreign travel",
+      "Small things like snacks and sales",
+      "A new house"
+     ],
+     "answer": "Small things like snacks and sales"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r253",
+   "text": "My parents never used the word budget. They used jars. There was a jar for rice, a jar for school, a jar for weddings and funerals, and a very small jar for anything nice. Money was moved between jars only after a long discussion. When I got my first salary, I laughed at the jars and opened a bank account with a beautiful app. Three months later I had no idea where my money had gone. I now have four jars on a shelf and one on my phone. My mother visited last week and saw them. She didn't say anything. She picked up the smallest one, shook it next to her ear, and smiled. Then she put a coin in it.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How did the parents manage their money?",
+     "options": [
+      "With a bank app",
+      "With jars for different purposes",
+      "With one big box"
+     ],
+     "answer": "With jars for different purposes"
+    },
+    {
+     "q": "What did the writer do in the end?",
+     "options": [
+      "Went back to using jars",
+      "Spent everything",
+      "Asked the parents for money"
+     ],
+     "answer": "Went back to using jars"
+    },
+    {
+     "q": "What did the mother do with the smallest jar?",
+     "options": [
+      "Broke it",
+      "Put a coin in it",
+      "Took it home"
+     ],
+     "answer": "Put a coin in it"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi đang dành tiền mua xe máy.",
+    "answers": [
+     "I am saving up for a motorbike.",
+     "I am saving to buy a motorbike.",
+     "I am saving money for a motorbike.",
+     "I am saving up to buy a motorbike."
+    ]
+   },
+   {
+    "vi": "Tháng này tôi không đủ tiền mua nó.",
+    "answers": [
+     "I cannot afford it this month.",
+     "I cannot afford to buy it this month."
+    ]
+   },
+   {
+    "audio_id": "e253-d05",
+    "answers": [
+     "Little things. Snacks, delivery food, things on sale."
+    ]
+   },
+   {
+    "audio_id": "e253-d07",
+    "answers": [
+     "So I've been told. By you. Often."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Bạn tiêu tiền thế nào? Viết thật về một thói quen tốt và một thói quen xấu.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trò chuyện thật lòng về cách tiêu tiền",
+  "role": "một người bạn rất biết dành dụm"
+ },
+ "pron": {
+  "title": "Âm /f/ và /v/",
+  "explain": "Cả hai đều chạm răng trên vào môi dưới. /f/ chỉ có hơi, còn /v/ rung dây thanh. Đặt tay lên cổ để cảm nhận sự khác nhau.",
+  "words": [
+   {
+    "id": "w43-01",
+    "en": "fan",
+    "ipa": "fæn"
+   },
+   {
+    "id": "w43-02",
+    "en": "van",
+    "ipa": "væn"
+   },
+   {
+    "id": "w43-03",
+    "en": "fine",
+    "ipa": "faɪn"
+   },
+   {
+    "id": "w43-04",
+    "en": "vine",
+    "ipa": "vaɪn"
+   },
+   {
+    "id": "w43-05",
+    "en": "safe",
+    "ipa": "seɪf"
+   },
+   {
+    "id": "w43-06",
+    "en": "save",
+    "ipa": "seɪv"
+   },
+   {
+    "id": "w43-07",
+    "en": "leaf",
+    "ipa": "liːf"
+   },
+   {
+    "id": "w43-08",
+    "en": "leave",
+    "ipa": "liːv"
+   }
+  ]
+ }
+}

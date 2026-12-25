@@ -1,0 +1,462 @@
+{
+ "day": 315,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Câu phỏng vấn hóc búa",
+ "hero": "🧨",
+ "goal": "Trả lời câu hỏi tình huống theo khung rõ ràng.",
+ "vocab": [
+  {
+   "id": "e315-v01",
+   "en": "scenario",
+   "vi": "tình huống giả định",
+   "emoji": "🎬",
+   "ipa": "səˈnæriˌoʊ"
+  },
+  {
+   "id": "e315-v02",
+   "en": "conflict",
+   "vi": "mâu thuẫn",
+   "emoji": "⚔️",
+   "ipa": "ˈkɑːnflɪkt"
+  },
+  {
+   "id": "e315-v03",
+   "en": "resolve",
+   "vi": "dàn xếp ổn thỏa",
+   "emoji": "🕊️",
+   "ipa": "rɪˈzɑːlv"
+  },
+  {
+   "id": "e315-v04",
+   "en": "setback",
+   "vi": "cú vấp bất ngờ",
+   "emoji": "🪨",
+   "ipa": "ˈsɛtbæk"
+  },
+  {
+   "id": "e315-v05",
+   "en": "initiative",
+   "vi": "sự chủ động",
+   "emoji": "💡",
+   "ipa": "ɪˈnɪʃiəˌtɪv"
+  },
+  {
+   "id": "e315-v06",
+   "en": "under pressure",
+   "vi": "khi bị thúc ép",
+   "emoji": "🥵",
+   "ipa": "ˈʌndər ˈprɛʃər"
+  },
+  {
+   "id": "e315-v07",
+   "en": "outcome",
+   "vi": "kết cục",
+   "emoji": "🏁",
+   "ipa": "ˈaʊtkʌm"
+  },
+  {
+   "id": "e315-v08",
+   "en": "reflect on",
+   "vi": "ngẫm lại",
+   "emoji": "🪞",
+   "ipa": "rɪˈflɛkt ɔːn"
+  },
+  {
+   "id": "e315-v09",
+   "en": "employment gap",
+   "vi": "quãng nghỉ việc",
+   "emoji": "🕳️",
+   "ipa": "ɪmˈplɔɪmənt ɡæp"
+  },
+  {
+   "id": "e315-v10",
+   "en": "self-awareness",
+   "vi": "sự tự hiểu mình",
+   "emoji": "🧠",
+   "ipa": "sɛlf əˈwɛrnəs"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e315-p01",
+   "en": "Can you tell me about a time you failed?",
+   "vi": "Bạn kể một lần mình thất bại được không?",
+   "reply_en": "Yes, I can think of one."
+  },
+  {
+   "id": "e315-p02",
+   "en": "The situation was quite difficult.",
+   "vi": "Tình thế lúc đó khá gay.",
+   "reply_en": "What did you do?"
+  },
+  {
+   "id": "e315-p03",
+   "en": "So I took the initiative and called the client.",
+   "vi": "Thế là tôi chủ động gọi cho khách.",
+   "reply_en": "And the result?"
+  },
+  {
+   "id": "e315-p04",
+   "en": "In five years, I hope to run my own team.",
+   "vi": "Năm năm nữa tôi mong được dẫn dắt một nhóm.",
+   "reply_en": "That's ambitious."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Khung kể tình huống",
+  "explain_vi": "Bối cảnh, việc của mình, điều mình làm, kết quả, bài học: The situation was..., My job was..., I decided to..., As a result..., I learned...",
+  "examples": [
+   "As a result, we kept the customer.",
+   "Since then, I always check twice."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e315-v07",
+   "say": "outcome",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "quãng nghỉ việc",
+    "mâu thuẫn",
+    "kết cục"
+   ],
+   "answer": "kết cục",
+   "show": "outcome: kết cục"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e315-v05",
+   "say": "initiative",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sự tự hiểu mình",
+    "quãng nghỉ việc",
+    "sự chủ động"
+   ],
+   "answer": "sự chủ động",
+   "show": "initiative: sự chủ động"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e315-v10",
+   "say": "self-awareness",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "self-awareness",
+    "scenario",
+    "resolve"
+   ],
+   "answer": "self-awareness",
+   "show": "self-awareness: sự tự hiểu mình"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e315-v06",
+   "say": "under pressure",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "under pressure",
+    "employment gap",
+    "self-awareness"
+   ],
+   "answer": "under pressure",
+   "show": "under pressure: khi bị thúc ép"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "conflict",
+     "mâu thuẫn"
+    ],
+    [
+     "employment gap",
+     "quãng nghỉ việc"
+    ],
+    [
+     "under pressure",
+     "khi bị thúc ép"
+    ],
+    [
+     "scenario",
+     "tình huống giả định"
+    ],
+    [
+     "self-awareness",
+     "sự tự hiểu mình"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ngẫm lại",
+   "options": [
+    "reflect on",
+    "conflict",
+    "self-awareness"
+   ],
+   "answer": "reflect on"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mâu thuẫn",
+   "options": [
+    "setback",
+    "resolve",
+    "conflict"
+   ],
+   "answer": "conflict"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Tell me about a time ___ you solved a problem.",
+   "options": [
+    "who",
+    "when",
+    "which"
+   ],
+   "answer": "when",
+   "show": "Tell me about a time when you solved a problem."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I had to deal ___ an angry customer.",
+   "options": [
+    "to",
+    "about",
+    "with"
+   ],
+   "answer": "with",
+   "show": "I had to deal with an angry customer."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I learned a lot from ___ mistake.",
+   "options": [
+    "that",
+    "those",
+    "these"
+   ],
+   "answer": "that",
+   "show": "I learned a lot from that mistake."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "In the end, we managed ___ the problem.",
+   "options": [
+    "to solve",
+    "solving",
+    "solve"
+   ],
+   "answer": "to solve",
+   "show": "In the end, we managed to solve the problem."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tình thế lúc đó khá gay.",
+   "words": [
+    "the",
+    "difficult",
+    "situation",
+    "quite",
+    "was"
+   ],
+   "answer": "the situation was quite difficult",
+   "show": "The situation was quite difficult."
+  },
+  {
+   "type": "type",
+   "audio_id": "e315-p02",
+   "say": "The situation was quite difficult.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "The situation was quite difficult."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e315-d01",
+     "who": "A",
+     "en": "Why is there a two-year gap in your work history?",
+     "vi": ""
+    },
+    {
+     "id": "e315-d02",
+     "who": "B",
+     "en": "I was looking after my mother, who had had a stroke.",
+     "vi": ""
+    },
+    {
+     "id": "e315-d03",
+     "who": "A",
+     "en": "I'm sorry. What did you do during that time, apart from caring for her?",
+     "vi": ""
+    },
+    {
+     "id": "e315-d04",
+     "who": "B",
+     "en": "I managed her medicines, her money and three brothers with opinions.",
+     "vi": ""
+    },
+    {
+     "id": "e315-d05",
+     "who": "A",
+     "en": "Tell me about a conflict you solved.",
+     "vi": ""
+    },
+    {
+     "id": "e315-d06",
+     "who": "B",
+     "en": "My brothers wanted to send her away. I made a weekly schedule.",
+     "vi": ""
+    },
+    {
+     "id": "e315-d07",
+     "who": "A",
+     "en": "Did it work?",
+     "vi": ""
+    },
+    {
+     "id": "e315-d08",
+     "who": "B",
+     "en": "She stayed at home. Two of them even show up.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What explains the gap?",
+     "options": [
+      "Traveling abroad",
+      "Studying at university",
+      "Caring for a sick mother"
+     ],
+     "answer": "Caring for a sick mother"
+    },
+    {
+     "q": "How was the family conflict solved?",
+     "options": [
+      "With a weekly schedule",
+      "By sending the mother away",
+      "By selling the house"
+     ],
+     "answer": "With a weekly schedule"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r315",
+   "text": "The question that I dread is \"Where do you see yourself in five years?\" I have been asked it for a job as a night guard, where the honest answer was \"In the same chair.\" Nobody wants that answer, although a good night guard is precisely someone who is still in the chair. For some time I tried to sound ambitious. I announced that I would like to be in management, and saw the man's eyes move to his own chair with alarm. What I say now is true and has been well received. \"I'd like to know this job so well that you ask me to show new people how it's done.\" It promises that I will stay, that I will learn and that I am not after anybody's desk. My neighbor, who is twenty-two, says that she intends to own the company. She has also been hired.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Which question does the writer dread?",
+     "options": [
+      "The one about weaknesses",
+      "The one about five years ahead",
+      "The one about salary"
+     ],
+     "answer": "The one about five years ahead"
+    },
+    {
+     "q": "Why is the writer's new answer good?",
+     "options": [
+      "It asks for the boss's job",
+      "It avoids the question",
+      "It shows loyalty and learning, not a threat"
+     ],
+     "answer": "It shows loyalty and learning, not a threat"
+    },
+    {
+     "q": "What job had the writer applied for?",
+     "options": [
+      "A teacher",
+      "A company director",
+      "A night guard"
+     ],
+     "answer": "A night guard"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi đã học được nhiều từ sai lầm đó.",
+    "answers": [
+     "I learned a lot from that mistake.",
+     "I have learned a lot from that mistake."
+    ]
+   },
+   {
+    "vi": "Chúng tôi đã giải quyết được vấn đề.",
+    "answers": [
+     "We managed to solve the problem.",
+     "We were able to solve the problem.",
+     "We solved the problem."
+    ]
+   },
+   {
+    "audio_id": "e315-d05",
+    "answers": [
+     "Tell me about a conflict you solved."
+    ]
+   },
+   {
+    "audio_id": "e315-d07",
+    "answers": [
+     "Did it work?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Kể một lần gặp khó ở chỗ làm: tình huống, việc bạn làm, kết quả.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể một lần gặp khó và cách mình xử lý",
+  "role": "người phỏng vấn đào sâu từng chi tiết"
+ },
+ "pron": {
+  "title": "Nối âm với you",
+  "explain": "Khi nói nhanh, did you thành /ˈdɪdʒə/, would you thành /ˈwʊdʒə/. Nghe quen để không bị hụt; lúc nói thì nối nhẹ là đủ.",
+  "words": [
+   {
+    "id": "w53-01",
+    "en": "did you",
+    "ipa": "dɪd juː"
+   },
+   {
+    "id": "w53-02",
+    "en": "would you",
+    "ipa": "wʊd juː"
+   },
+   {
+    "id": "w53-03",
+    "en": "could you",
+    "ipa": "kʊd juː"
+   },
+   {
+    "id": "w53-04",
+    "en": "don't you",
+    "ipa": "doʊnt juː"
+   },
+   {
+    "id": "w53-05",
+    "en": "can't you",
+    "ipa": "kænt juː"
+   },
+   {
+    "id": "w53-06",
+    "en": "what did you do",
+    "ipa": "wʌt dɪd juː duː"
+   }
+  ]
+ }
+}

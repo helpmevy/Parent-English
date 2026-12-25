@@ -1,0 +1,477 @@
+{
+ "day": 199,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Cụm động từ việc nhà",
+ "hero": "🧹",
+ "goal": "Dùng cụm động từ quen thuộc khi dọn dẹp.",
+ "vocab": [
+  {
+   "id": "e199-v01",
+   "en": "tidy up",
+   "vi": "dọn cho gọn",
+   "emoji": "🧺",
+   "ipa": "ˈtaɪdi ʌp"
+  },
+  {
+   "id": "e199-v02",
+   "en": "put away",
+   "vi": "cất đi",
+   "emoji": "🗄️",
+   "ipa": "pʊt əˈweɪ"
+  },
+  {
+   "id": "e199-v03",
+   "en": "fill up",
+   "vi": "đổ cho đầy",
+   "emoji": "🫗",
+   "ipa": "fɪl ʌp"
+  },
+  {
+   "id": "e199-v04",
+   "en": "hang up",
+   "vi": "treo lên",
+   "emoji": "🧥",
+   "ipa": "hæŋ ʌp"
+  },
+  {
+   "id": "e199-v05",
+   "en": "wipe down",
+   "vi": "lau sạch bề mặt",
+   "emoji": "🧽",
+   "ipa": "waɪp daʊn"
+  },
+  {
+   "id": "e199-v06",
+   "en": "throw away",
+   "vi": "vứt bỏ",
+   "emoji": "🚮",
+   "ipa": "θroʊ əˈweɪ"
+  },
+  {
+   "id": "e199-v07",
+   "en": "run out of",
+   "vi": "dùng hết sạch",
+   "emoji": "🫙",
+   "ipa": "rʌn aʊt ʌv"
+  },
+  {
+   "id": "e199-v08",
+   "en": "switch on",
+   "vi": "bật công tắc",
+   "emoji": "💡",
+   "ipa": "swɪtʃ ɔːn"
+  },
+  {
+   "id": "e199-v09",
+   "en": "sort out",
+   "vi": "xếp đâu vào đấy",
+   "emoji": "🗂️",
+   "ipa": "sɔːrt aʊt"
+  },
+  {
+   "id": "e199-v10",
+   "en": "fold clothes",
+   "vi": "gấp quần áo",
+   "emoji": "👕",
+   "ipa": "foʊld kloʊðz"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e199-p01",
+   "en": "Can you put away the shoes?",
+   "vi": "Bạn cất giày đi được không?",
+   "reply_en": "Where do they go?"
+  },
+  {
+   "id": "e199-p02",
+   "en": "We've run out of laundry detergent.",
+   "vi": "Nhà hết bột giặt rồi.",
+   "reply_en": "I'll get some."
+  },
+  {
+   "id": "e199-p03",
+   "en": "Don't throw away that box.",
+   "vi": "Đừng vứt cái hộp đó.",
+   "reply_en": "What's it for?"
+  },
+  {
+   "id": "e199-p04",
+   "en": "Let's tidy up before they arrive.",
+   "vi": "Dọn trước khi khách đến đi.",
+   "reply_en": "How much time do we have?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Cụm động từ là gì",
+  "explain_vi": "Động từ + tiểu từ tạo nghĩa mới: run out of = hết. Học thuộc cả cụm. Nếu tân ngữ là đại từ thì đặt vào giữa: put it away.",
+  "examples": [
+   "Take it out.",
+   "Switch them on."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e199-v02",
+   "say": "put away",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đổ cho đầy",
+    "cất đi",
+    "treo lên"
+   ],
+   "answer": "cất đi",
+   "show": "put away: cất đi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e199-v09",
+   "say": "sort out",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "gấp quần áo",
+    "lau sạch bề mặt",
+    "xếp đâu vào đấy"
+   ],
+   "answer": "xếp đâu vào đấy",
+   "show": "sort out: xếp đâu vào đấy"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e199-v04",
+   "say": "hang up",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "hang up",
+    "tidy up",
+    "run out of"
+   ],
+   "answer": "hang up",
+   "show": "hang up: treo lên"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e199-v08",
+   "say": "switch on",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "fill up",
+    "switch on",
+    "tidy up"
+   ],
+   "answer": "switch on",
+   "show": "switch on: bật công tắc"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "fill up",
+     "đổ cho đầy"
+    ],
+    [
+     "hang up",
+     "treo lên"
+    ],
+    [
+     "put away",
+     "cất đi"
+    ],
+    [
+     "wipe down",
+     "lau sạch bề mặt"
+    ],
+    [
+     "switch on",
+     "bật công tắc"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dọn cho gọn",
+   "options": [
+    "put away",
+    "tidy up",
+    "run out of"
+   ],
+   "answer": "tidy up"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dùng hết sạch",
+   "options": [
+    "tidy up",
+    "run out of",
+    "wipe down"
+   ],
+   "answer": "run out of"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We've run ___ of milk.",
+   "options": [
+    "off",
+    "away",
+    "out"
+   ],
+   "answer": "out",
+   "show": "We've run out of milk."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could you take ___ the trash?",
+   "options": [
+    "out",
+    "off",
+    "up"
+   ],
+   "answer": "out",
+   "show": "Could you take out the trash?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "These old newspapers? Throw ___.",
+   "options": [
+    "it away",
+    "away them",
+    "them away"
+   ],
+   "answer": "them away",
+   "show": "These old newspapers? Throw them away."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Please hang ___ your coat.",
+   "options": [
+    "up",
+    "on",
+    "down"
+   ],
+   "answer": "up",
+   "show": "Please hang up your coat."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đừng vứt cái hộp đó.",
+   "words": [
+    "throw",
+    "Don't",
+    "away",
+    "that",
+    "box"
+   ],
+   "answer": "Don't throw away that box",
+   "show": "Don't throw away that box."
+  },
+  {
+   "type": "arrange",
+   "vi": "Dọn trước khi khách đến đi.",
+   "words": [
+    "let's",
+    "up",
+    "before",
+    "they",
+    "arrive",
+    "tidy"
+   ],
+   "answer": "let's tidy up before they arrive",
+   "show": "Let's tidy up before they arrive."
+  },
+  {
+   "type": "type",
+   "audio_id": "e199-p03",
+   "say": "Don't throw away that box.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Don't throw away that box."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e199-d01",
+     "who": "A",
+     "en": "Your mother will be here in half an hour!",
+     "vi": ""
+    },
+    {
+     "id": "e199-d02",
+     "who": "B",
+     "en": "Half an hour? The house is a mess.",
+     "vi": ""
+    },
+    {
+     "id": "e199-d03",
+     "who": "A",
+     "en": "You take out the trash and I'll wipe down the kitchen.",
+     "vi": ""
+    },
+    {
+     "id": "e199-d04",
+     "who": "B",
+     "en": "What about all these clothes on the sofa?",
+     "vi": ""
+    },
+    {
+     "id": "e199-d05",
+     "who": "A",
+     "en": "Fold them and put them away.",
+     "vi": ""
+    },
+    {
+     "id": "e199-d06",
+     "who": "B",
+     "en": "Can't I just throw a blanket over them?",
+     "vi": ""
+    },
+    {
+     "id": "e199-d07",
+     "who": "A",
+     "en": "She'll pick it up. She always picks it up.",
+     "vi": ""
+    },
+    {
+     "id": "e199-d08",
+     "who": "B",
+     "en": "All right. I'll sort them out properly.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Who is coming?",
+     "options": [
+      "The boss",
+      "A neighbor",
+      "The second speaker's mother"
+     ],
+     "answer": "The second speaker's mother"
+    },
+    {
+     "q": "Why not hide the clothes under a blanket?",
+     "options": [
+      "There is no blanket",
+      "The mother always looks under it",
+      "The blanket is dirty"
+     ],
+     "answer": "The mother always looks under it"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r199",
+   "text": "Before guests arrive, my family has a system. My husband tidies up the living room by moving everything into the bedroom. My son puts away his toys by pushing them under the bed. I wipe down the table, switch on the best lamp and close the bedroom door. No guest has ever asked to see the bedroom. If one does, we will have to move. Last month my mother-in-law came early. Nothing was ready. She looked at the sofa, the shoes, and the plates, and she didn't say a word. Then she turned on some music and told everyone where to start. In forty minutes the whole house was clean, even the bedroom. \"This is also a system,\" she said.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How does the husband tidy up?",
+     "options": [
+      "By cleaning everything",
+      "By calling a cleaner",
+      "By moving things into the bedroom"
+     ],
+     "answer": "By moving things into the bedroom"
+    },
+    {
+     "q": "What does the writer close?",
+     "options": [
+      "The bedroom door",
+      "The window",
+      "The front door"
+     ],
+     "answer": "The bedroom door"
+    },
+    {
+     "q": "What happened when the mother-in-law came early?",
+     "options": [
+      "She slept in the bedroom",
+      "Everyone cleaned the house together",
+      "She went home angry"
+     ],
+     "answer": "Everyone cleaned the house together"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Nhà hết gạo rồi.",
+    "answers": [
+     "We have run out of rice.",
+     "We are out of rice.",
+     "We ran out of rice."
+    ]
+   },
+   {
+    "vi": "Bạn cất nó đi được không?",
+    "answers": [
+     "Can you put it away?",
+     "Could you put it away?",
+     "Can you put that away?"
+    ]
+   },
+   {
+    "audio_id": "e199-d07",
+    "answers": [
+     "She'll pick it up. She always picks it up."
+    ]
+   },
+   {
+    "audio_id": "e199-d02",
+    "answers": [
+     "Half an hour? The house is a mess."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Phân công cả nhà dọn dẹp trước khi khách đến. Dùng ít nhất ba cụm động từ.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chia nhau dọn nhà gấp trước khi khách đến",
+  "role": "người nhà cùng dọn"
+ },
+ "pron": {
+  "title": "Nối phụ âm cuối với nguyên âm",
+  "explain": "Từ trước hết bằng phụ âm, từ sau bắt đầu bằng nguyên âm thì đọc dính liền: turn it off nghe như tur-ni-toff, pick it up nghe như pi-ki-tup. Đọc rời từng từ nghe rất cứng.",
+  "words": [
+   {
+    "id": "w34-01",
+    "en": "turn it off",
+    "ipa": "tɜːrn ɪt ɔːf"
+   },
+   {
+    "id": "w34-02",
+    "en": "pick it up",
+    "ipa": "pɪk ɪt ʌp"
+   },
+   {
+    "id": "w34-03",
+    "en": "put it on",
+    "ipa": "pʊt ɪt ɔːn"
+   },
+   {
+    "id": "w34-04",
+    "en": "look it up",
+    "ipa": "lʊk ɪt ʌp"
+   },
+   {
+    "id": "w34-05",
+    "en": "think about it",
+    "ipa": "θɪŋk əˈbaʊt ɪt"
+   },
+   {
+    "id": "w34-06",
+    "en": "run out of it",
+    "ipa": "rʌn aʊt ʌv ɪt"
+   }
+  ]
+ }
+}

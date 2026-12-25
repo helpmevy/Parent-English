@@ -1,0 +1,480 @@
+{
+ "day": 185,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Đồng nghiệp và sếp",
+ "hero": "🧑‍💼",
+ "goal": "Nhận xét người ở chỗ làm một cách khéo léo.",
+ "vocab": [
+  {
+   "id": "e185-v01",
+   "en": "team leader",
+   "vi": "trưởng nhóm",
+   "emoji": "🧭",
+   "ipa": "tiːm ˈliːdər"
+  },
+  {
+   "id": "e185-v02",
+   "en": "supportive",
+   "vi": "hay giúp đỡ",
+   "emoji": "🤝",
+   "ipa": "səˈpɔːrtɪv"
+  },
+  {
+   "id": "e185-v03",
+   "en": "demanding",
+   "vi": "đòi hỏi cao",
+   "emoji": "📏",
+   "ipa": "dɪˈmændɪŋ"
+  },
+  {
+   "id": "e185-v04",
+   "en": "gossip",
+   "vi": "ngồi lê đôi mách",
+   "emoji": "🗣️",
+   "ipa": "ˈɡɑːsɪp"
+  },
+  {
+   "id": "e185-v05",
+   "en": "praise",
+   "vi": "khen ngợi",
+   "emoji": "👏",
+   "ipa": "preɪz"
+  },
+  {
+   "id": "e185-v06",
+   "en": "blame",
+   "vi": "đổ lỗi",
+   "emoji": "👉",
+   "ipa": "bleɪm"
+  },
+  {
+   "id": "e185-v07",
+   "en": "teamwork",
+   "vi": "tinh thần đồng đội",
+   "emoji": "🤜",
+   "ipa": "ˈtiːmwɜːrk"
+  },
+  {
+   "id": "e185-v08",
+   "en": "feedback",
+   "vi": "ý kiến góp ý",
+   "emoji": "💬",
+   "ipa": "ˈfiːdbæk"
+  },
+  {
+   "id": "e185-v09",
+   "en": "respect",
+   "vi": "tôn trọng",
+   "emoji": "🙇",
+   "ipa": "rɪˈspɛkt"
+  },
+  {
+   "id": "e185-v10",
+   "en": "bossy",
+   "vi": "thích sai bảo",
+   "emoji": "☝️",
+   "ipa": "ˈbɔːsi"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e185-p01",
+   "en": "My team leader is demanding but fair.",
+   "vi": "Trưởng nhóm của tôi đòi hỏi cao nhưng công bằng.",
+   "reply_en": "That's the best kind."
+  },
+  {
+   "id": "e185-p02",
+   "en": "She always praises us in front of others.",
+   "vi": "Chị ấy luôn khen chúng tôi trước mặt người khác.",
+   "reply_en": "How motivating."
+  },
+  {
+   "id": "e185-p03",
+   "en": "He tends to blame the new people.",
+   "vi": "Anh ấy hay đổ lỗi cho người mới.",
+   "reply_en": "That's not fair."
+  },
+  {
+   "id": "e185-p04",
+   "en": "I'd rather not gossip about it.",
+   "vi": "Tôi không muốn bàn tán chuyện đó.",
+   "reply_en": "Fair enough."
+  }
+ ],
+ "grammar_tip": {
+  "title": "tend to và cách nói giảm",
+  "explain_vi": "tend to + động từ: có xu hướng. a bit, sometimes, not very làm lời nhận xét nhẹ đi: He isn't very patient.",
+  "examples": [
+   "She tends to be late.",
+   "He can be a bit bossy."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e185-v05",
+   "say": "praise",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ngồi lê đôi mách",
+    "hay giúp đỡ",
+    "khen ngợi"
+   ],
+   "answer": "khen ngợi",
+   "show": "praise: khen ngợi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e185-v01",
+   "say": "team leader",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hay giúp đỡ",
+    "tôn trọng",
+    "trưởng nhóm"
+   ],
+   "answer": "trưởng nhóm",
+   "show": "team leader: trưởng nhóm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e185-v02",
+   "say": "supportive",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "supportive",
+    "teamwork",
+    "respect"
+   ],
+   "answer": "supportive",
+   "show": "supportive: hay giúp đỡ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e185-v07",
+   "say": "teamwork",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "demanding",
+    "blame",
+    "teamwork"
+   ],
+   "answer": "teamwork",
+   "show": "teamwork: tinh thần đồng đội"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "bossy",
+     "thích sai bảo"
+    ],
+    [
+     "respect",
+     "tôn trọng"
+    ],
+    [
+     "gossip",
+     "ngồi lê đôi mách"
+    ],
+    [
+     "praise",
+     "khen ngợi"
+    ],
+    [
+     "team leader",
+     "trưởng nhóm"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ngồi lê đôi mách",
+   "options": [
+    "gossip",
+    "demanding",
+    "respect"
+   ],
+   "answer": "gossip"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thích sai bảo",
+   "options": [
+    "bossy",
+    "gossip",
+    "supportive"
+   ],
+   "answer": "bossy"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She gave me some useful ___.",
+   "options": [
+    "feedbacks",
+    "a feedback",
+    "feedback"
+   ],
+   "answer": "feedback",
+   "show": "She gave me some useful feedback."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "They blamed me ___ the mistake.",
+   "options": [
+    "at",
+    "for",
+    "of"
+   ],
+   "answer": "for",
+   "show": "They blamed me for the mistake."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He isn't ___ patient with new staff.",
+   "options": [
+    "too much",
+    "much",
+    "very"
+   ],
+   "answer": "very",
+   "show": "He isn't very patient with new staff."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My boss tends ___ long meetings.",
+   "options": [
+    "hold",
+    "to hold",
+    "holding"
+   ],
+   "answer": "to hold",
+   "show": "My boss tends to hold long meetings."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chị ấy luôn khen chúng tôi trước mặt người khác.",
+   "words": [
+    "always",
+    "she",
+    "in",
+    "front",
+    "praises",
+    "of",
+    "others",
+    "us"
+   ],
+   "answer": "she always praises us in front of others",
+   "show": "She always praises us in front of others."
+  },
+  {
+   "type": "arrange",
+   "vi": "Trưởng nhóm của tôi đòi hỏi cao nhưng công bằng.",
+   "words": [
+    "is",
+    "team",
+    "demanding",
+    "leader",
+    "my",
+    "but",
+    "fair"
+   ],
+   "answer": "my team leader is demanding but fair",
+   "show": "My team leader is demanding but fair."
+  },
+  {
+   "type": "type",
+   "audio_id": "e185-p03",
+   "say": "He tends to blame the new people.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "He tends to blame the new people."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e185-d01",
+     "who": "A",
+     "en": "How are things with your new team leader?",
+     "vi": ""
+    },
+    {
+     "id": "e185-d02",
+     "who": "B",
+     "en": "Mixed. She's very good at her job.",
+     "vi": ""
+    },
+    {
+     "id": "e185-d03",
+     "who": "A",
+     "en": "But?",
+     "vi": ""
+    },
+    {
+     "id": "e185-d04",
+     "who": "B",
+     "en": "But she can be a bit demanding. She sends messages at midnight.",
+     "vi": ""
+    },
+    {
+     "id": "e185-d05",
+     "who": "A",
+     "en": "Have you talked to her about it?",
+     "vi": ""
+    },
+    {
+     "id": "e185-d06",
+     "who": "B",
+     "en": "Not yet. I've been waiting for the right moment.",
+     "vi": ""
+    },
+    {
+     "id": "e185-d07",
+     "who": "A",
+     "en": "Try saying that you work better after a good sleep.",
+     "vi": ""
+    },
+    {
+     "id": "e185-d08",
+     "who": "B",
+     "en": "That's clever. I'll practice it tonight.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the problem with the team leader?",
+     "options": [
+      "She sends messages at midnight",
+      "She is lazy",
+      "She gossips a lot"
+     ],
+     "answer": "She sends messages at midnight"
+    },
+    {
+     "q": "What does the friend suggest saying?",
+     "options": [
+      "That the job is too hard",
+      "That you want to leave",
+      "That sleep helps you work better"
+     ],
+     "answer": "That sleep helps you work better"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r185",
+   "text": "A good colleague does not have to be your best friend. Mine is a quiet man called Tien. He never gossips. When I make a mistake, he tells me privately. When I do something well, he tells the manager. We have worked side by side for six years, and I still don't know his wife's name. I do know that I can trust him completely. Once, our whole team had lunch together, and somebody asked him about his life outside work. He thought for a moment and said, \"I have a garden.\" That was all. A week later there was a bag of fresh tomatoes on every desk, with no note. Nobody said anything, but everyone looked at Tien, and he looked at his computer. I think that is how he talks.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What does Tien do when the writer makes a mistake?",
+     "options": [
+      "Says nothing",
+      "Tells the writer privately",
+      "Tells the manager"
+     ],
+     "answer": "Tells the writer privately"
+    },
+    {
+     "q": "How long have they worked together?",
+     "options": [
+      "One year",
+      "Six months",
+      "Six years"
+     ],
+     "answer": "Six years"
+    },
+    {
+     "q": "What did everyone find on their desks?",
+     "options": [
+      "A letter",
+      "Fresh tomatoes",
+      "A photo of his wife"
+     ],
+     "answer": "Fresh tomatoes"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Sếp tôi khó tính nhưng công bằng.",
+    "answers": [
+     "My boss is strict but fair.",
+     "My boss is demanding but fair."
+    ]
+   },
+   {
+    "vi": "Tôi không thích ngồi lê đôi mách.",
+    "answers": [
+     "I do not like gossiping.",
+     "I do not like to gossip.",
+     "I do not like gossip."
+    ]
+   },
+   {
+    "audio_id": "e185-d06",
+    "answers": [
+     "Not yet. I've been waiting for the right moment."
+    ]
+   },
+   {
+    "audio_id": "e185-d01",
+    "answers": [
+     "How are things with your new team leader?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Tả một người từng làm chung với bạn: điểm hay và điều hơi khó chịu.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Tâm sự chuyện công ty với người tin cậy",
+  "role": "một người bạn thân ngoài công ty"
+ },
+ "pron": {
+  "title": "Trọng âm đổi theo từ",
+  "explain": "PHOtograph, phoTOgrapher. REcord là danh từ, reCORD là động từ. Sai trọng âm khiến người nghe khó hiểu hơn sai một âm.",
+  "words": [
+   {
+    "id": "w31-01",
+    "en": "photograph",
+    "ipa": "ˈfoʊtəˌɡræf"
+   },
+   {
+    "id": "w31-02",
+    "en": "photographer",
+    "ipa": "fəˈtɑːɡrəfər"
+   },
+   {
+    "id": "w31-03",
+    "en": "a record",
+    "ipa": "ə ˈrɛkərd"
+   },
+   {
+    "id": "w31-04",
+    "en": "to record",
+    "ipa": "tuː ˈrɛkərd"
+   },
+   {
+    "id": "w31-05",
+    "en": "a present",
+    "ipa": "ə ˈprɛzənt"
+   },
+   {
+    "id": "w31-06",
+    "en": "to present",
+    "ipa": "tuː ˈprɛzənt"
+   }
+  ]
+ }
+}

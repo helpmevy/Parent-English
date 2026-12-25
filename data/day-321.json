@@ -1,0 +1,470 @@
+{
+ "day": 321,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Luật lệ và quyền lợi",
+ "hero": "📜",
+ "goal": "Nói điều được phép, điều bị cấm và quyền của mình.",
+ "vocab": [
+  {
+   "id": "e321-v01",
+   "en": "law",
+   "vi": "luật pháp",
+   "emoji": "⚖️",
+   "ipa": "lɔː"
+  },
+  {
+   "id": "e321-v02",
+   "en": "regulation",
+   "vi": "quy định quản lý",
+   "emoji": "📏",
+   "ipa": "ˌrɛɡjʊˈleɪʃən"
+  },
+  {
+   "id": "e321-v03",
+   "en": "consumer rights",
+   "vi": "quyền người tiêu dùng",
+   "emoji": "🛍️",
+   "ipa": "kənˈsuːmər raɪts"
+  },
+  {
+   "id": "e321-v04",
+   "en": "entitled to",
+   "vi": "được quyền hưởng",
+   "emoji": "🎫",
+   "ipa": "ɪnˈtaɪtəld tuː"
+  },
+  {
+   "id": "e321-v05",
+   "en": "obey",
+   "vi": "tuân theo",
+   "emoji": "🫡",
+   "ipa": "oʊˈbeɪ"
+  },
+  {
+   "id": "e321-v06",
+   "en": "illegal",
+   "vi": "trái pháp luật",
+   "emoji": "🚫",
+   "ipa": "ɪˈliːɡəl"
+  },
+  {
+   "id": "e321-v07",
+   "en": "warning",
+   "vi": "lời cảnh cáo",
+   "emoji": "⚠️",
+   "ipa": "ˈwɔːrnɪŋ"
+  },
+  {
+   "id": "e321-v08",
+   "en": "expire",
+   "vi": "hết hạn",
+   "emoji": "⌛",
+   "ipa": "ɪkˈspaɪər"
+  },
+  {
+   "id": "e321-v09",
+   "en": "permit",
+   "vi": "giấy phép",
+   "emoji": "🪪",
+   "ipa": "ˈpɜːrmɪt"
+  },
+  {
+   "id": "e321-v10",
+   "en": "apply to",
+   "vi": "áp dụng cho",
+   "emoji": "🎯",
+   "ipa": "əˈplaɪ tuː"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e321-p01",
+   "en": "Am I entitled to a refund?",
+   "vi": "Tôi có được quyền nhận lại tiền không?",
+   "reply_en": "Do you have the receipt?"
+  },
+  {
+   "id": "e321-p02",
+   "en": "The warranty is valid for one year.",
+   "vi": "Bảo hành có hiệu lực một năm.",
+   "reply_en": "Good."
+  },
+  {
+   "id": "e321-p03",
+   "en": "It's against the rules to park here.",
+   "vi": "Đỗ xe ở đây là sai quy định.",
+   "reply_en": "I didn't see the sign."
+  },
+  {
+   "id": "e321-p04",
+   "en": "The same rule applies to everyone.",
+   "vi": "Quy định đó áp dụng cho tất cả.",
+   "reply_en": "Even the boss?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "mustn't, don't have to, be entitled to",
+  "explain_vi": "mustn't: cấm. don't have to: không bắt buộc. be entitled to + danh từ hoặc động từ: có quyền được hưởng.",
+  "examples": [
+   "You mustn't smoke here.",
+   "You don't have to pay."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e321-v09",
+   "say": "permit",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "luật pháp",
+    "áp dụng cho",
+    "giấy phép"
+   ],
+   "answer": "giấy phép",
+   "show": "permit: giấy phép"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e321-v08",
+   "say": "expire",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "hết hạn",
+    "giấy phép",
+    "trái pháp luật"
+   ],
+   "answer": "hết hạn",
+   "show": "expire: hết hạn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e321-v04",
+   "say": "entitled to",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "entitled to",
+    "regulation",
+    "permit"
+   ],
+   "answer": "entitled to",
+   "show": "entitled to: được quyền hưởng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e321-v02",
+   "say": "regulation",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "regulation",
+    "entitled to",
+    "illegal"
+   ],
+   "answer": "regulation",
+   "show": "regulation: quy định quản lý"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "apply to",
+     "áp dụng cho"
+    ],
+    [
+     "consumer rights",
+     "quyền người tiêu dùng"
+    ],
+    [
+     "regulation",
+     "quy định quản lý"
+    ],
+    [
+     "law",
+     "luật pháp"
+    ],
+    [
+     "obey",
+     "tuân theo"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trái pháp luật",
+   "options": [
+    "consumer rights",
+    "regulation",
+    "illegal"
+   ],
+   "answer": "illegal"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "quyền người tiêu dùng",
+   "options": [
+    "expire",
+    "entitled to",
+    "consumer rights"
+   ],
+   "answer": "consumer rights"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's free, so you ___ pay anything.",
+   "options": [
+    "don't have to",
+    "must",
+    "have to"
+   ],
+   "answer": "don't have to",
+   "show": "It's free, so you don't have to pay anything."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You ___ park in front of the gate. It's forbidden.",
+   "options": [
+    "don't need to",
+    "don't have to",
+    "mustn't"
+   ],
+   "answer": "mustn't",
+   "show": "You mustn't park in front of the gate. It's forbidden."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This rule applies ___ all staff.",
+   "options": [
+    "of",
+    "to",
+    "at"
+   ],
+   "answer": "to",
+   "show": "This rule applies to all staff."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You are entitled ___ a replacement.",
+   "options": [
+    "for",
+    "of",
+    "to"
+   ],
+   "answer": "to",
+   "show": "You are entitled to a replacement."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi có được quyền nhận lại tiền không?",
+   "words": [
+    "entitled",
+    "to",
+    "am",
+    "refund",
+    "I",
+    "a"
+   ],
+   "answer": "am I entitled to a refund",
+   "show": "Am I entitled to a refund?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Đỗ xe ở đây là sai quy định.",
+   "words": [
+    "rules",
+    "against",
+    "park",
+    "here",
+    "it's",
+    "the",
+    "to"
+   ],
+   "answer": "it's against the rules to park here",
+   "show": "It's against the rules to park here."
+  },
+  {
+   "type": "type",
+   "audio_id": "e321-p03",
+   "say": "It's against the rules to park here.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It's against the rules to park here."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e321-d01",
+     "who": "A",
+     "en": "I bought this fan on Monday, and it's already stopped.",
+     "vi": ""
+    },
+    {
+     "id": "e321-d02",
+     "who": "B",
+     "en": "I'm sorry. We don't give refunds on electrical goods.",
+     "vi": ""
+    },
+    {
+     "id": "e321-d03",
+     "who": "A",
+     "en": "The sign says no refunds if you change your mind. I haven't. It's broken.",
+     "vi": ""
+    },
+    {
+     "id": "e321-d04",
+     "who": "B",
+     "en": "You could send it to the manufacturer for repair.",
+     "vi": ""
+    },
+    {
+     "id": "e321-d05",
+     "who": "A",
+     "en": "My receipt promises an exchange within seven days for faults.",
+     "vi": ""
+    },
+    {
+     "id": "e321-d06",
+     "who": "B",
+     "en": "Let me see. Ah. So it does.",
+     "vi": ""
+    },
+    {
+     "id": "e321-d07",
+     "who": "A",
+     "en": "And today is Friday.",
+     "vi": ""
+    },
+    {
+     "id": "e321-d08",
+     "who": "B",
+     "en": "Then I'll get you a new one.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is wrong with the fan?",
+     "options": [
+      "It has stopped working",
+      "It is too noisy",
+      "It is the wrong color"
+     ],
+     "answer": "It has stopped working"
+    },
+    {
+     "q": "Why does the customer get a new one?",
+     "options": [
+      "The shop refunds anything",
+      "The receipt promises an exchange within seven days",
+      "The customer knows the manager"
+     ],
+     "answer": "The receipt promises an exchange within seven days"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r321",
+   "text": "Notice to all market traders. New regulations will apply from the first of March. Each stall must display its prices clearly. Scales must be checked once a year and carry a valid sticker. Gas burners are not permitted within two meters of cloth or paper goods. Traders are entitled to one month's notice before any change in rent, and may appeal in writing to the management board. Those who do not obey the rules will receive a warning the first time and a fine the second. You do not have to attend the information session on Tuesday, but you are strongly advised to, since \"I did not know\" will not be accepted as a reason. Tea will be provided. This notice replaces the notice of January, which contained an error concerning ducks.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What must each stall display?",
+     "options": [
+      "A map",
+      "Its prices",
+      "The owner's photo"
+     ],
+     "answer": "Its prices"
+    },
+    {
+     "q": "Is the Tuesday session compulsory?",
+     "options": [
+      "Yes, for everyone",
+      "No, but it is advised",
+      "Only for new traders"
+     ],
+     "answer": "No, but it is advised"
+    },
+    {
+     "q": "What happens the first time someone breaks the rules?",
+     "options": [
+      "They pay a fine",
+      "They get a warning",
+      "They lose their stall"
+     ],
+     "answer": "They get a warning"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn không được hút thuốc ở đây.",
+    "answers": [
+     "You must not smoke here.",
+     "You are not allowed to smoke here.",
+     "You cannot smoke here."
+    ]
+   },
+   {
+    "vi": "Tôi có được hoàn tiền không?",
+    "answers": [
+     "Can I get a refund?",
+     "Am I entitled to a refund?",
+     "Can I have a refund?",
+     "Will I get a refund?"
+    ]
+   },
+   {
+    "audio_id": "e321-d07",
+    "answers": [
+     "And today is Friday."
+    ]
+   },
+   {
+    "audio_id": "e321-d04",
+    "answers": [
+     "You could send it to the manufacturer for repair."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Món hàng mới mua bị hỏng. Viết cho cửa hàng về quyền lợi của bạn.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Hỏi quyền lợi khi món hàng mới mua đã hỏng",
+  "role": "nhân viên chăm sóc khách hàng"
+ },
+ "pron": {
+  "title": "Ngữ điệu câu hỏi đuôi",
+  "explain": "Xuống giọng ở đuôi khi chỉ mong người nghe đồng tình, lên giọng khi thật sự muốn hỏi. Cùng một câu mà thành hai ý khác nhau.",
+  "words": [
+   {
+    "id": "w54-01",
+    "en": "it's cold, isn't it",
+    "ipa": "ɪts koʊld ˈɪzənt ɪt"
+   },
+   {
+    "id": "w54-02",
+    "en": "you are coming, aren't you",
+    "ipa": "juː ɑːr ˈkʌmɪŋ ɑːrnt juː"
+   },
+   {
+    "id": "w54-03",
+    "en": "he didn't call, did he",
+    "ipa": "hiː dɪdnt kɔːl dɪd hiː"
+   },
+   {
+    "id": "w54-04",
+    "en": "we have met, haven't we",
+    "ipa": "wiː hæv mɛt ˈhævənt wiː"
+   }
+  ]
+ }
+}

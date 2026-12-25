@@ -1,0 +1,481 @@
+{
+ "day": 188,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Trong cuộc họp",
+ "hero": "🗳️",
+ "goal": "Xin nói, nêu gợi ý và chốt việc.",
+ "vocab": [
+  {
+   "id": "e188-v01",
+   "en": "agenda",
+   "vi": "chương trình họp",
+   "emoji": "📋",
+   "ipa": "əˈdʒɛndə"
+  },
+  {
+   "id": "e188-v02",
+   "en": "minutes",
+   "vi": "biên bản họp",
+   "emoji": "📝",
+   "ipa": "ˈmɪnɪts"
+  },
+  {
+   "id": "e188-v03",
+   "en": "chair a meeting",
+   "vi": "chủ trì họp",
+   "emoji": "🪑",
+   "ipa": "tʃɛr ə ˈmiːtɪŋ"
+  },
+  {
+   "id": "e188-v04",
+   "en": "proposal",
+   "vi": "bản đề nghị",
+   "emoji": "📄",
+   "ipa": "prəˈpoʊzəl"
+  },
+  {
+   "id": "e188-v05",
+   "en": "vote",
+   "vi": "biểu quyết",
+   "emoji": "🗳️",
+   "ipa": "voʊt"
+  },
+  {
+   "id": "e188-v06",
+   "en": "budget",
+   "vi": "ngân sách",
+   "emoji": "💰",
+   "ipa": "ˈbʌdʒɪt"
+  },
+  {
+   "id": "e188-v07",
+   "en": "raise a point",
+   "vi": "nêu một ý kiến",
+   "emoji": "☝️",
+   "ipa": "reɪz ə pɔɪnt"
+  },
+  {
+   "id": "e188-v08",
+   "en": "sum up",
+   "vi": "tổng kết lại",
+   "emoji": "🧮",
+   "ipa": "sʌm ʌp"
+  },
+  {
+   "id": "e188-v09",
+   "en": "in favor",
+   "vi": "tán thành",
+   "emoji": "🙋",
+   "ipa": "ɪn ˈfeɪvər"
+  },
+  {
+   "id": "e188-v10",
+   "en": "attendance",
+   "vi": "việc tham dự",
+   "emoji": "👥",
+   "ipa": "əˈtɛndəns"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e188-p01",
+   "en": "Can I just add something?",
+   "vi": "Tôi xin bổ sung một ý được không?",
+   "reply_en": "Please go ahead."
+  },
+  {
+   "id": "e188-p02",
+   "en": "Shall we move on to the next point?",
+   "vi": "Ta sang mục tiếp theo nhé?",
+   "reply_en": "Yes, let's."
+  },
+  {
+   "id": "e188-p03",
+   "en": "What if we held it in June?",
+   "vi": "Hay là mình tổ chức vào tháng Sáu?",
+   "reply_en": "That might work."
+  },
+  {
+   "id": "e188-p04",
+   "en": "To sum up, we're going to the beach.",
+   "vi": "Tóm lại là mình đi biển.",
+   "reply_en": "Agreed."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ngôn ngữ cuộc họp",
+  "explain_vi": "Xin nói: Can I add something? Gợi ý: What if we...? Shall we...? How about...? Chốt: So we've agreed that...",
+  "examples": [
+   "How about Friday?",
+   "So we've agreed on the budget."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e188-v10",
+   "say": "attendance",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "nêu một ý kiến",
+    "chủ trì họp",
+    "việc tham dự"
+   ],
+   "answer": "việc tham dự",
+   "show": "attendance: việc tham dự"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e188-v09",
+   "say": "in favor",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "việc tham dự",
+    "tán thành",
+    "nêu một ý kiến"
+   ],
+   "answer": "tán thành",
+   "show": "in favor: tán thành"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e188-v02",
+   "say": "minutes",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "budget",
+    "minutes",
+    "vote"
+   ],
+   "answer": "minutes",
+   "show": "minutes: biên bản họp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e188-v04",
+   "say": "proposal",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "proposal",
+    "vote",
+    "chair a meeting"
+   ],
+   "answer": "proposal",
+   "show": "proposal: bản đề nghị"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "budget",
+     "ngân sách"
+    ],
+    [
+     "proposal",
+     "bản đề nghị"
+    ],
+    [
+     "sum up",
+     "tổng kết lại"
+    ],
+    [
+     "in favor",
+     "tán thành"
+    ],
+    [
+     "attendance",
+     "việc tham dự"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nêu một ý kiến",
+   "options": [
+    "budget",
+    "raise a point",
+    "in favor"
+   ],
+   "answer": "raise a point"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "ngân sách",
+   "options": [
+    "budget",
+    "in favor",
+    "chair a meeting"
+   ],
+   "answer": "budget"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What if we ___ it next month?",
+   "options": [
+    "to hold",
+    "held",
+    "holding"
+   ],
+   "answer": "held",
+   "show": "What if we held it next month?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How about ___ a smaller room?",
+   "options": [
+    "book",
+    "booking",
+    "to book"
+   ],
+   "answer": "booking",
+   "show": "How about booking a smaller room?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Let's ___ a vote on it.",
+   "options": [
+    "say",
+    "tell",
+    "take"
+   ],
+   "answer": "take",
+   "show": "Let's take a vote on it."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Shall we ___ on to the next item?",
+   "options": [
+    "to move",
+    "moving",
+    "move"
+   ],
+   "answer": "move",
+   "show": "Shall we move on to the next item?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Ta sang mục tiếp theo nhé?",
+   "words": [
+    "we",
+    "move",
+    "on",
+    "point",
+    "next",
+    "the",
+    "to",
+    "shall"
+   ],
+   "answer": "shall we move on to the next point",
+   "show": "Shall we move on to the next point?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Hay là mình tổ chức vào tháng Sáu?",
+   "words": [
+    "it",
+    "June",
+    "we",
+    "what",
+    "held",
+    "if",
+    "in"
+   ],
+   "answer": "what if we held it in June",
+   "show": "What if we held it in June?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e188-p03",
+   "say": "What if we held it in June?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "What if we held it in June?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e188-d01",
+     "who": "A",
+     "en": "Right, the first item on the agenda is the company trip.",
+     "vi": ""
+    },
+    {
+     "id": "e188-d02",
+     "who": "B",
+     "en": "Can I raise a point about the budget?",
+     "vi": ""
+    },
+    {
+     "id": "e188-d03",
+     "who": "A",
+     "en": "Go ahead.",
+     "vi": ""
+    },
+    {
+     "id": "e188-d04",
+     "who": "B",
+     "en": "Last year we spent too much on the bus.",
+     "vi": ""
+    },
+    {
+     "id": "e188-d05",
+     "who": "A",
+     "en": "What are you suggesting?",
+     "vi": ""
+    },
+    {
+     "id": "e188-d06",
+     "who": "B",
+     "en": "What if we took the train this time? It's cheaper, and people can walk around.",
+     "vi": ""
+    },
+    {
+     "id": "e188-d07",
+     "who": "A",
+     "en": "That's an idea. Shall we take a vote?",
+     "vi": ""
+    },
+    {
+     "id": "e188-d08",
+     "who": "B",
+     "en": "Yes. And let's put the result in the minutes.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the first item?",
+     "options": [
+      "A new product",
+      "Salaries",
+      "The company trip"
+     ],
+     "answer": "The company trip"
+    },
+    {
+     "q": "What does the second speaker suggest?",
+     "options": [
+      "Taking the train",
+      "Staying in the office",
+      "Flying"
+     ],
+     "answer": "Taking the train"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r188",
+   "text": "Minutes of Monday's meeting. Present: eight people. One: the company trip will be on June 14th and 15th. We voted for the train, six to two. Two: the budget stays the same. Three: Ms. Lan raised the problem of the broken fan. Nobody wanted to deal with it, so the job was given to Mr. Bao, who was not at the meeting. Next meeting: Monday at nine. Attendance is strongly recommended. Four: the coffee machine. Mr. Dung asked for a better one. Ms. Vy asked who washes the old one. Nobody answered. We will discuss a new machine after somebody has cleaned the old one. Five: birthdays. From now on, we will celebrate all the birthdays of the month on the last Friday, with one big cake.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How did people vote about the train?",
+     "options": [
+      "Everyone was against",
+      "Eight to zero",
+      "Six to two in favor"
+     ],
+     "answer": "Six to two in favor"
+    },
+    {
+     "q": "Why did Mr. Bao get the fan job?",
+     "options": [
+      "He asked for it",
+      "He is an electrician",
+      "He was not there"
+     ],
+     "answer": "He was not there"
+    },
+    {
+     "q": "When will they talk about a new coffee machine?",
+     "options": [
+      "On the company trip",
+      "After someone cleans the old one",
+      "Next Monday at nine"
+     ],
+     "answer": "After someone cleans the old one"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi xin bổ sung một ý được không?",
+    "answers": [
+     "Can I add something?",
+     "May I add something?",
+     "Could I add something?"
+    ]
+   },
+   {
+    "vi": "Chúng ta sang mục tiếp theo nhé.",
+    "answers": [
+     "Let's move on to the next point.",
+     "Let's move on to the next item.",
+     "Shall we move on to the next point?"
+    ]
+   },
+   {
+    "audio_id": "e188-d07",
+    "answers": [
+     "That's an idea. Shall we take a vote?"
+    ]
+   },
+   {
+    "audio_id": "e188-d08",
+    "answers": [
+     "Yes. And let's put the result in the minutes."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết biên bản ngắn một cuộc họp: đã bàn gì, chốt gì, ai làm gì.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Họp nhóm chọn nơi cho chuyến đi công ty",
+  "role": "người chủ trì cuộc họp"
+ },
+ "pron": {
+  "title": "Đuôi -tion và -sion",
+  "explain": "-tion đọc /ʃən/. -sion đọc /ʒən/ khi đứng sau nguyên âm (decision), đọc /ʃən/ khi đứng sau phụ âm (extension). Riêng question đọc /tʃən/. Trọng âm rơi ngay trước đuôi: inforMAtion, deCIsion.",
+  "words": [
+   {
+    "id": "w32-01",
+    "en": "information",
+    "ipa": "ˌɪnfərˈmeɪʃən"
+   },
+   {
+    "id": "w32-02",
+    "en": "decision",
+    "ipa": "dɪˈsɪʒən"
+   },
+   {
+    "id": "w32-03",
+    "en": "position",
+    "ipa": "pəˈzɪʃən"
+   },
+   {
+    "id": "w32-04",
+    "en": "extension",
+    "ipa": "ɪkˈstɛnʃən"
+   },
+   {
+    "id": "w32-05",
+    "en": "question",
+    "ipa": "ˈkwɛstʃən"
+   },
+   {
+    "id": "w32-06",
+    "en": "attention",
+    "ipa": "əˈtɛnʃən"
+   }
+  ]
+ }
+}

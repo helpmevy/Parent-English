@@ -1,0 +1,480 @@
+{
+ "day": 181,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Công việc của tôi",
+ "hero": "💼",
+ "goal": "Tả công việc: làm ở đâu, làm gì, thích gì và khó ở đâu.",
+ "vocab": [
+  {
+   "id": "e181-v01",
+   "en": "position",
+   "vi": "vị trí công việc",
+   "emoji": "🪑",
+   "ipa": "pəˈzɪʃən"
+  },
+  {
+   "id": "e181-v02",
+   "en": "department",
+   "vi": "phòng ban",
+   "emoji": "🏢",
+   "ipa": "dɪˈpɑːrtmənt"
+  },
+  {
+   "id": "e181-v03",
+   "en": "full-time",
+   "vi": "làm toàn thời gian",
+   "emoji": "🕘",
+   "ipa": "fʊl taɪm"
+  },
+  {
+   "id": "e181-v04",
+   "en": "part-time",
+   "vi": "làm bán thời gian",
+   "emoji": "🕐",
+   "ipa": "pɑːrt taɪm"
+  },
+  {
+   "id": "e181-v05",
+   "en": "self-employed",
+   "vi": "tự làm chủ",
+   "emoji": "🧑‍🌾",
+   "ipa": "sɛlf ɪmˈplɔɪd"
+  },
+  {
+   "id": "e181-v06",
+   "en": "earn a living",
+   "vi": "kiếm sống",
+   "emoji": "💵",
+   "ipa": "ɜːrn ə ˈlɪvɪŋ"
+  },
+  {
+   "id": "e181-v07",
+   "en": "staff",
+   "vi": "đội ngũ nhân viên",
+   "emoji": "👥",
+   "ipa": "stæf"
+  },
+  {
+   "id": "e181-v08",
+   "en": "workload",
+   "vi": "khối lượng công việc",
+   "emoji": "📚",
+   "ipa": "ˈwɜːrkloʊd"
+  },
+  {
+   "id": "e181-v09",
+   "en": "in charge of",
+   "vi": "phụ trách",
+   "emoji": "📌",
+   "ipa": "ɪn tʃɑːrdʒ ʌv"
+  },
+  {
+   "id": "e181-v10",
+   "en": "coworker",
+   "vi": "đồng nghiệp",
+   "emoji": "🧑‍🤝‍🧑",
+   "ipa": "ˈkoʊwɜːrkər"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e181-p01",
+   "en": "I work in the sales department.",
+   "vi": "Tôi làm ở phòng kinh doanh.",
+   "reply_en": "What do you sell?"
+  },
+  {
+   "id": "e181-p02",
+   "en": "I've been in this position for two years.",
+   "vi": "Tôi giữ vị trí này hai năm rồi.",
+   "reply_en": "Do you enjoy it?"
+  },
+  {
+   "id": "e181-p03",
+   "en": "I'm self-employed, so I choose my own hours.",
+   "vi": "Tôi tự làm chủ nên tự chọn giờ giấc.",
+   "reply_en": "That sounds nice."
+  },
+  {
+   "id": "e181-p04",
+   "en": "The best part is meeting new people.",
+   "vi": "Phần hay nhất là được gặp người mới.",
+   "reply_en": "And the worst part?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "Nói về công việc",
+  "explain_vi": "What do you do? Trả lời: I'm a + nghề, I work as..., I work for + công ty, I work in + lĩnh vực, I'm in charge of...",
+  "examples": [
+   "I work as a cook.",
+   "I work for a bank."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e181-v06",
+   "say": "earn a living",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "kiếm sống",
+    "đội ngũ nhân viên",
+    "tự làm chủ"
+   ],
+   "answer": "kiếm sống",
+   "show": "earn a living: kiếm sống"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e181-v02",
+   "say": "department",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "làm bán thời gian",
+    "phòng ban",
+    "tự làm chủ"
+   ],
+   "answer": "phòng ban",
+   "show": "department: phòng ban"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e181-v10",
+   "say": "coworker",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "coworker",
+    "department",
+    "workload"
+   ],
+   "answer": "coworker",
+   "show": "coworker: đồng nghiệp"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e181-v07",
+   "say": "staff",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "workload",
+    "in charge of",
+    "staff"
+   ],
+   "answer": "staff",
+   "show": "staff: đội ngũ nhân viên"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "earn a living",
+     "kiếm sống"
+    ],
+    [
+     "in charge of",
+     "phụ trách"
+    ],
+    [
+     "position",
+     "vị trí công việc"
+    ],
+    [
+     "department",
+     "phòng ban"
+    ],
+    [
+     "coworker",
+     "đồng nghiệp"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "phụ trách",
+   "options": [
+    "in charge of",
+    "full-time",
+    "part-time"
+   ],
+   "answer": "in charge of"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "làm toàn thời gian",
+   "options": [
+    "earn a living",
+    "full-time",
+    "staff"
+   ],
+   "answer": "full-time"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He works ___ a large company.",
+   "options": [
+    "to",
+    "for",
+    "as"
+   ],
+   "answer": "for",
+   "show": "He works for a large company."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm in charge ___ the new staff.",
+   "options": [
+    "of",
+    "for",
+    "about"
+   ],
+   "answer": "of",
+   "show": "I'm in charge of the new staff."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She works ___ a nurse.",
+   "options": [
+    "on",
+    "at",
+    "as"
+   ],
+   "answer": "as",
+   "show": "She works as a nurse."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What do you do ___ a living?",
+   "options": [
+    "as",
+    "to",
+    "for"
+   ],
+   "answer": "for",
+   "show": "What do you do for a living?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi tự làm chủ nên tự chọn giờ giấc.",
+   "words": [
+    "I'm",
+    "I",
+    "hours",
+    "self-employed",
+    "my",
+    "choose",
+    "own",
+    "so"
+   ],
+   "answer": "I'm self-employed so I choose my own hours",
+   "show": "I'm self-employed, so I choose my own hours."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi giữ vị trí này hai năm rồi.",
+   "words": [
+    "this",
+    "years",
+    "for",
+    "in",
+    "I've",
+    "been",
+    "two",
+    "position"
+   ],
+   "answer": "I've been in this position for two years",
+   "show": "I've been in this position for two years."
+  },
+  {
+   "type": "type",
+   "audio_id": "e181-p01",
+   "say": "I work in the sales department.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I work in the sales department."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e181-d01",
+     "who": "A",
+     "en": "So, what do you do?",
+     "vi": ""
+    },
+    {
+     "id": "e181-d02",
+     "who": "B",
+     "en": "I work for a company that makes school uniforms.",
+     "vi": ""
+    },
+    {
+     "id": "e181-d03",
+     "who": "A",
+     "en": "Interesting. What's your position there?",
+     "vi": ""
+    },
+    {
+     "id": "e181-d04",
+     "who": "B",
+     "en": "I'm in charge of the sewing department.",
+     "vi": ""
+    },
+    {
+     "id": "e181-d05",
+     "who": "A",
+     "en": "How many people are on your team?",
+     "vi": ""
+    },
+    {
+     "id": "e181-d06",
+     "who": "B",
+     "en": "Twelve, mostly women from my own town.",
+     "vi": ""
+    },
+    {
+     "id": "e181-d07",
+     "who": "A",
+     "en": "What's the hardest part of the job?",
+     "vi": ""
+    },
+    {
+     "id": "e181-d08",
+     "who": "B",
+     "en": "The weeks before September. Nobody sleeps!",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the company make?",
+     "options": [
+      "School uniforms",
+      "Office chairs",
+      "Shoes"
+     ],
+     "answer": "School uniforms"
+    },
+    {
+     "q": "When is the busiest time?",
+     "options": [
+      "In the middle of winter",
+      "At Tet",
+      "Before September"
+     ],
+     "answer": "Before September"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r181",
+   "text": "I'm a tour driver. I start at five, when the streets are still quiet, and pick up my first guests from their hotel. I'm not a guide, but after fifteen years I know more stories than some guides do. The hardest part isn't the traffic. It's the waiting. I can wait three hours outside a temple, so I've learned to sleep, read and practice English in my car. Last week a visitor told me my English was better than my driving. I'm still not sure whether that was a compliment. In the evening, I write down one new story from my guests in a small notebook. My wife says I should become a writer. I tell her I already have the best office in the world: it has four wheels and a new view every day.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What is the hardest part of the writer's job?",
+     "options": [
+      "The waiting",
+      "Getting up early",
+      "The traffic"
+     ],
+     "answer": "The waiting"
+    },
+    {
+     "q": "What does the writer do while waiting?",
+     "options": [
+      "Washes the car",
+      "Calls home",
+      "Sleeps, reads and practices English"
+     ],
+     "answer": "Sleeps, reads and practices English"
+    },
+    {
+     "q": "What does the writer do in the evening?",
+     "options": [
+      "Goes to English class",
+      "Drives a taxi",
+      "Writes down guests' stories"
+     ],
+     "answer": "Writes down guests' stories"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi làm việc cho một công ty du lịch.",
+    "answers": [
+     "I work for a travel company.",
+     "I work for a tourism company.",
+     "I work for a tour company."
+    ]
+   },
+   {
+    "vi": "Cô ấy phụ trách đội bán hàng.",
+    "answers": [
+     "She is in charge of the sales team."
+    ]
+   },
+   {
+    "audio_id": "e181-d08",
+    "answers": [
+     "The weeks before September. Nobody sleeps!"
+    ]
+   },
+   {
+    "audio_id": "e181-d02",
+    "answers": [
+     "I work for a company that makes school uniforms."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Tả công việc của bạn (hoặc việc nhà hằng ngày): làm gì, với ai, phần nào thích nhất.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trò chuyện về nghề nghiệp ở một bữa tiệc",
+  "role": "một người làm ngành khác muốn hiểu việc của tôi"
+ },
+ "pron": {
+  "title": "Trọng âm đổi theo từ",
+  "explain": "PHOtograph, phoTOgrapher. REcord là danh từ, reCORD là động từ. Sai trọng âm khiến người nghe khó hiểu hơn sai một âm.",
+  "words": [
+   {
+    "id": "w31-01",
+    "en": "photograph",
+    "ipa": "ˈfoʊtəˌɡræf"
+   },
+   {
+    "id": "w31-02",
+    "en": "photographer",
+    "ipa": "fəˈtɑːɡrəfər"
+   },
+   {
+    "id": "w31-03",
+    "en": "a record",
+    "ipa": "ə ˈrɛkərd"
+   },
+   {
+    "id": "w31-04",
+    "en": "to record",
+    "ipa": "tuː ˈrɛkərd"
+   },
+   {
+    "id": "w31-05",
+    "en": "a present",
+    "ipa": "ə ˈprɛzənt"
+   },
+   {
+    "id": "w31-06",
+    "en": "to present",
+    "ipa": "tuː ˈprɛzənt"
+   }
+  ]
+ }
+}

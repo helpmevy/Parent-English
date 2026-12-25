@@ -1,273 +1,456 @@
 {
-  "day": 64,
-  "month": 3,
-  "type": "learn",
-  "level": "A2",
-  "title": "Hiện tại đơn vs tiếp diễn",
-  "hero": "⚖️",
-  "goal": "Cuối ngày bạn có thể: phân biệt thói quen và việc đang làm.",
-  "vocab": [
-    {
-      "id": "d064-v01",
-      "en": "usually",
-      "vi": "thường",
-      "pron_vi": "iu-gi-ờ-li",
-      "emoji": "🔁"
-    },
-    {
-      "id": "d064-v02",
-      "en": "now",
-      "vi": "bây giờ",
-      "pron_vi": "nao",
-      "emoji": "⏱️"
-    },
-    {
-      "id": "d064-v03",
-      "en": "today",
-      "vi": "hôm nay",
-      "pron_vi": "tu-đây",
-      "emoji": "📆"
-    },
-    {
-      "id": "d064-v04",
-      "en": "these days",
-      "vi": "dạo này",
-      "pron_vi": "đíz đêyz",
-      "emoji": "🗓️"
-    },
-    {
-      "id": "d064-v05",
-      "en": "always",
-      "vi": "luôn luôn",
-      "pron_vi": "ôn-guêyz",
-      "emoji": "💯"
-    },
-    {
-      "id": "d064-v06",
-      "en": "tonight",
-      "vi": "tối nay",
-      "pron_vi": "tu-nai-t",
-      "emoji": "🌙"
-    },
-    {
-      "id": "d064-v07",
-      "en": "work from home",
-      "vi": "làm việc ở nhà",
-      "pron_vi": "guớc phờ-rôm hôm",
-      "emoji": "💻"
-    },
-    {
-      "id": "d064-v08",
-      "en": "look for",
-      "vi": "tìm kiếm",
-      "pron_vi": "lúc pho",
-      "emoji": "🔍"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d064-p01",
-      "en": "I usually walk, but today I'm taking a taxi.",
-      "vi": "Tôi thường đi bộ, nhưng hôm nay tôi đi taxi.",
-      "reply_en": "Why?"
-    },
-    {
-      "id": "d064-p02",
-      "en": "She works at a bank, but she's studying now.",
-      "vi": "Cô ấy làm ở ngân hàng, nhưng bây giờ đang học.",
-      "reply_en": "Interesting."
-    },
-    {
-      "id": "d064-p03",
-      "en": "Are you working today?",
-      "vi": "Hôm nay bạn đi làm không?",
-      "reply_en": "No, I'm at home."
-    },
-    {
-      "id": "d064-p04",
-      "en": "I'm working from home these days.",
-      "vi": "Dạo này tôi làm việc ở nhà.",
-      "reply_en": "That's convenient."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Thói quen và việc đang làm",
-    "explain_vi": "Hiện tại đơn: thói quen, sự thật (I work). Hiện tại tiếp diễn: đang xảy ra, tạm thời (I'm working now). Dấu hiệu: usually, every day và now, today.",
-    "examples": [
-      "I cook every day.",
-      "I'm cooking now."
-    ]
+ "day": 64,
+ "month": 3,
+ "type": "learn",
+ "level": "A1+",
+ "title": "Ngày xưa ở đó có gì: there was, there were",
+ "hero": "🏚️",
+ "goal": "Tả ngôi nhà và khu phố cũ.",
+ "vocab": [
+  {
+   "id": "e064-v01",
+   "en": "rice field",
+   "vi": "cánh đồng lúa",
+   "emoji": "🌾",
+   "ipa": "raɪs fiːld"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d064-v05",
-      "options": [
-        "tonight",
-        "always",
-        "usually"
-      ],
-      "answer": "always"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d064-v03",
-      "options": [
-        "these days",
-        "tonight",
-        "today"
-      ],
-      "answer": "today"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d064-v08",
-      "options": [
-        "today",
-        "look for",
-        "usually"
-      ],
-      "answer": "look for"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d064-v02",
-      "options": [
-        "work from home",
-        "these days",
-        "now"
-      ],
-      "answer": "now"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "these days",
-          "dạo này"
-        ],
-        [
-          "look for",
-          "tìm kiếm"
-        ],
-        [
-          "today",
-          "hôm nay"
-        ],
-        [
-          "work from home",
-          "làm việc ở nhà"
-        ],
-        [
-          "tonight",
-          "tối nay"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tối nay",
-      "options": [
-        "usually",
-        "tonight",
-        "always"
-      ],
-      "answer": "tonight"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "dạo này",
-      "options": [
-        "work from home",
-        "these days",
-        "tonight"
-      ],
-      "answer": "these days"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thường đi bộ, nhưng hôm nay tôi đi taxi.",
-      "words": [
-        "today",
-        "a",
-        "I",
-        "usually",
-        "taking",
-        "walk,",
-        "but",
-        "taxi.",
-        "I'm"
-      ],
-      "answer": "I usually walk, but today I'm taking a taxi."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cô ấy làm ở ngân hàng, nhưng bây giờ đang học.",
-      "words": [
-        "she's",
-        "bank,",
-        "studying",
-        "at",
-        "a",
-        "works",
-        "She",
-        "but",
-        "now."
-      ],
-      "answer": "She works at a bank, but she's studying now."
-    },
-    {
-      "type": "arrange",
-      "vi": "Hôm nay bạn đi làm không?",
-      "words": [
-        "you",
-        "today?",
-        "working",
-        "Are"
-      ],
-      "answer": "Are you working today?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Dạo này tôi làm việc ở nhà.",
-      "words": [
-        "I'm",
-        "home",
-        "days.",
-        "from",
-        "working",
-        "these"
-      ],
-      "answer": "I'm working from home these days."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I usually walk, but today I'm ____ a taxi.",
-      "options": [
-        "now",
-        "usually",
-        "taking"
-      ],
-      "answer": "taking"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "She works at a bank, ____ she's studying now.",
-      "options": [
-        "today",
-        "tonight",
-        "but"
-      ],
-      "answer": "but"
-    }
-  ],
-  "review_from": [
-    62,
-    63
-  ],
-  "speaking": {
-    "scenario_vi": "Phân biệt thói quen và việc đang làm",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 64/180, trình độ A2.\n\nMỤC TIÊU HÔM NAY: Phân biệt thói quen và việc đang làm\nTÌNH HUỐNG: Phân biệt thói quen và việc đang làm. Bạn đóng vai một người bạn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I usually walk, but today I'm taking a taxi.; She works at a bank, but she's studying now.; Are you working today?; I'm working from home these days.; usually; now; today; these days\nCỤM CŨ CẦN GÀI LẠI: Can you hear me?; I can't see you.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e064-v02",
+   "en": "river",
+   "vi": "con sông",
+   "emoji": "🏞️",
+   "ipa": "ˈrɪvər"
+  },
+  {
+   "id": "e064-v03",
+   "en": "tree",
+   "vi": "cái cây",
+   "emoji": "🌳",
+   "ipa": "triː"
+  },
+  {
+   "id": "e064-v04",
+   "en": "chicken",
+   "vi": "con gà",
+   "emoji": "🐔",
+   "ipa": "ˈtʃɪkɪn"
+  },
+  {
+   "id": "e064-v05",
+   "en": "well",
+   "vi": "cái giếng",
+   "emoji": "🪣",
+   "ipa": "wɛl"
+  },
+  {
+   "id": "e064-v06",
+   "en": "electricity",
+   "vi": "điện",
+   "emoji": "⚡",
+   "ipa": "ɪlɛkˈtrɪsɪti"
+  },
+  {
+   "id": "e064-v07",
+   "en": "internet",
+   "vi": "mạng internet",
+   "emoji": "🌐",
+   "ipa": "ˈɪntərˌnɛt"
+  },
+  {
+   "id": "e064-v08",
+   "en": "dirt road",
+   "vi": "đường đất",
+   "emoji": "🛤️",
+   "ipa": "dɜːrt roʊd"
+  },
+  {
+   "id": "e064-v09",
+   "en": "roof",
+   "vi": "mái nhà",
+   "emoji": "🛖",
+   "ipa": "ruːf"
+  },
+  {
+   "id": "e064-v10",
+   "en": "peaceful",
+   "vi": "thanh bình",
+   "emoji": "🕊️",
+   "ipa": "ˈpiːsfəl"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e064-p01",
+   "en": "There was a river behind our house.",
+   "vi": "Sau nhà có một con sông.",
+   "reply_en": "Could you swim in it?"
+  },
+  {
+   "id": "e064-p02",
+   "en": "There were many trees.",
+   "vi": "Có rất nhiều cây.",
+   "reply_en": "It sounds lovely."
+  },
+  {
+   "id": "e064-p03",
+   "en": "There wasn't any internet.",
+   "vi": "Hồi đó không có internet.",
+   "reply_en": "What did you do then?"
+  },
+  {
+   "id": "e064-p04",
+   "en": "Was there electricity?",
+   "vi": "Hồi đó có điện không?",
+   "reply_en": "Only at night."
+  }
+ ],
+ "grammar_tip": {
+  "title": "there was, there were",
+  "explain_vi": "Quá khứ của there is là there was, của there are là there were. Phủ định: there wasn't, there weren't.",
+  "examples": [
+   "There was a well.",
+   "There weren't any cars.",
+   "Was there a school?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e064-v04",
+   "say": "chicken",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "con gà",
+    "mạng internet",
+    "điện"
+   ],
+   "answer": "con gà",
+   "show": "chicken: con gà"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e064-v01",
+   "say": "rice field",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "con gà",
+    "cánh đồng lúa",
+    "đường đất"
+   ],
+   "answer": "cánh đồng lúa",
+   "show": "rice field: cánh đồng lúa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e064-v06",
+   "say": "electricity",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "chicken",
+    "electricity",
+    "internet"
+   ],
+   "answer": "electricity",
+   "show": "electricity: điện"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e064-v05",
+   "say": "well",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "well",
+    "electricity",
+    "tree"
+   ],
+   "answer": "well",
+   "show": "well: cái giếng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "peaceful",
+     "thanh bình"
+    ],
+    [
+     "dirt road",
+     "đường đất"
+    ],
+    [
+     "tree",
+     "cái cây"
+    ],
+    [
+     "internet",
+     "mạng internet"
+    ],
+    [
+     "rice field",
+     "cánh đồng lúa"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "con sông",
+   "options": [
+    "chicken",
+    "river",
+    "tree"
+   ],
+   "answer": "river"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "thanh bình",
+   "options": [
+    "peaceful",
+    "electricity",
+    "tree"
+   ],
+   "answer": "peaceful"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There ___ a big tree in front of the house.",
+   "options": [
+    "was",
+    "are",
+    "were"
+   ],
+   "answer": "was",
+   "show": "There was a big tree in front of the house."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ there a school near your house?",
+   "options": [
+    "Was",
+    "Did",
+    "Were"
+   ],
+   "answer": "Was",
+   "show": "Was there a school near your house?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There ___ any cars in our village.",
+   "options": [
+    "weren't",
+    "wasn't",
+    "didn't"
+   ],
+   "answer": "weren't",
+   "show": "There weren't any cars in our village."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "There ___ many chickens in the garden.",
+   "options": [
+    "were",
+    "be",
+    "was"
+   ],
+   "answer": "were",
+   "show": "There were many chickens in the garden."
+  },
+  {
+   "type": "arrange",
+   "vi": "Có rất nhiều cây.",
+   "words": [
+    "were",
+    "many",
+    "trees",
+    "There"
+   ],
+   "answer": "There were many trees",
+   "show": "There were many trees."
+  },
+  {
+   "type": "arrange",
+   "vi": "Hồi đó có điện không?",
+   "words": [
+    "electricity",
+    "there",
+    "Was"
+   ],
+   "answer": "Was there electricity",
+   "show": "Was there electricity?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e064-p01",
+   "say": "There was a river behind our house.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "There was a river behind our house."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e064-d01",
+     "who": "A",
+     "en": "Grandpa, what was your house like?",
+     "vi": "Ông ơi, nhà ông hồi xưa thế nào?"
+    },
+    {
+     "id": "e064-d02",
+     "who": "B",
+     "en": "It was small. There was a well in the yard.",
+     "vi": "Nhỏ thôi. Ngoài sân có cái giếng."
+    },
+    {
+     "id": "e064-d03",
+     "who": "A",
+     "en": "Was there a TV?",
+     "vi": "Có ti vi không ạ?"
+    },
+    {
+     "id": "e064-d04",
+     "who": "B",
+     "en": "No! There wasn't even electricity.",
+     "vi": "Không! Đến điện còn chẳng có."
+    },
+    {
+     "id": "e064-d05",
+     "who": "A",
+     "en": "So what did you have?",
+     "vi": "Thế nhà mình có gì ạ?"
+    },
+    {
+     "id": "e064-d06",
+     "who": "B",
+     "en": "There were rice fields, a river and a lot of friends.",
+     "vi": "Có ruộng lúa, con sông và rất nhiều bạn."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Ngoài sân có gì?",
+     "options": [
+      "cây to",
+      "con sông",
+      "cái giếng"
+     ],
+     "answer": "cái giếng"
+    },
+    {
+     "q": "Hồi đó không có gì?",
+     "options": [
+      "bạn bè",
+      "điện",
+      "ruộng lúa"
+     ],
+     "answer": "điện"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r064",
+   "text": "When I was a child, there was only one shop in my village. There weren't any supermarkets. There was a dirt road to the school, and there were buffaloes in the fields. It was very peaceful.",
+   "vi": "Hồi tôi nhỏ, làng chỉ có một cửa hàng. Không có siêu thị nào. Có con đường đất đến trường, ngoài đồng có trâu. Thanh bình lắm.",
+   "questions": [
+    {
+     "q": "Làng có mấy cửa hàng?",
+     "options": [
+      "một",
+      "hai",
+      "không có"
+     ],
+     "answer": "một"
+    },
+    {
+     "q": "Đường đến trường thế nào?",
+     "options": [
+      "đường nhựa",
+      "đường đất",
+      "đường đá"
+     ],
+     "answer": "đường đất"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Ngày xưa có một con sông gần nhà tôi.",
+    "answers": [
+     "There was a river near my house.",
+     "There used to be a river near my house."
+    ]
+   },
+   {
+    "vi": "Hồi đó không có điện.",
+    "answers": [
+     "There was no electricity.",
+     "There was not any electricity.",
+     "There was no electricity then."
+    ]
+   },
+   {
+    "audio_id": "e064-d03",
+    "answers": [
+     "Was there a TV?"
+    ]
+   },
+   {
+    "audio_id": "e064-d04",
+    "answers": [
+     "No! There wasn't even electricity."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "There was a river behind our house.",
+    "There were many trees."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể về ngôi nhà thời nhỏ",
+  "role": "một đứa cháu tò mò hỏi chuyện ngày xưa"
+ },
+ "pron": {
+  "title": "was và were đọc nhẹ",
+  "explain": "Trong câu, was đọc /wəz/, were đọc /wər/, lướt nhanh. Chỉ đọc mạnh khi trả lời ngắn hoặc phủ định.",
+  "words": [
+   {
+    "id": "w11-01",
+    "en": "was",
+    "ipa": "wʌz"
+   },
+   {
+    "id": "w11-02",
+    "en": "were",
+    "ipa": "wɜːr"
+   },
+   {
+    "id": "w11-03",
+    "en": "wasn't",
+    "ipa": "wʌznt"
+   },
+   {
+    "id": "w11-04",
+    "en": "weren't",
+    "ipa": "wɜːrnt"
+   },
+   {
+    "id": "w11-05",
+    "en": "born",
+    "ipa": "bɔːrn"
+   },
+   {
+    "id": "w11-06",
+    "en": "before",
+    "ipa": "bɪˈfɔːr"
+   }
+  ]
+ }
 }

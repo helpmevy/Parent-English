@@ -1,267 +1,424 @@
 {
-  "day": 2,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Giới thiệu tên và quê hương",
-  "hero": "🪪",
-  "goal": "Cuối ngày bạn có thể: Nói và hỏi tên, nơi đến, nơi sống.",
-  "vocab": [
-    {
-      "id": "d002-v01",
-      "en": "name",
-      "vi": "tên",
-      "pron_vi": "nêm",
-      "emoji": "🏷️"
-    },
-    {
-      "id": "d002-v02",
-      "en": "my",
-      "vi": "của tôi",
-      "pron_vi": "mai",
-      "emoji": "🙋"
-    },
-    {
-      "id": "d002-v03",
-      "en": "from",
-      "vi": "từ, đến từ",
-      "pron_vi": "phrom",
-      "emoji": "📍"
-    },
-    {
-      "id": "d002-v04",
-      "en": "Vietnam",
-      "vi": "Việt Nam",
-      "pron_vi": "việt-nam",
-      "emoji": "🇻🇳"
-    },
-    {
-      "id": "d002-v05",
-      "en": "Vietnamese",
-      "vi": "người/tiếng Việt",
-      "pron_vi": "việt-na-mít",
-      "emoji": "🇻🇳"
-    },
-    {
-      "id": "d002-v06",
-      "en": "live",
-      "vi": "sống, ở",
-      "pron_vi": "liv",
-      "emoji": "🏠"
-    },
-    {
-      "id": "d002-v07",
-      "en": "speak",
-      "vi": "nói",
-      "pron_vi": "xpích",
-      "emoji": "🗣️"
-    },
-    {
-      "id": "d002-v08",
-      "en": "English",
-      "vi": "tiếng Anh",
-      "pron_vi": "ing-lít",
-      "emoji": "🇬🇧"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d002-p01",
-      "en": "What's your name?",
-      "vi": "Tên bạn là gì?",
-      "reply_en": "My name is Linh."
-    },
-    {
-      "id": "d002-p02",
-      "en": "My name is ...",
-      "vi": "Tên tôi là ...",
-      "reply_en": "Nice to meet you."
-    },
-    {
-      "id": "d002-p03",
-      "en": "Where are you from?",
-      "vi": "Bạn đến từ đâu?",
-      "reply_en": "I'm from Vietnam."
-    },
-    {
-      "id": "d002-p04",
-      "en": "I live in Vietnam.",
-      "vi": "Tôi sống ở Việt Nam.",
-      "reply_en": "Great!"
-    },
-    {
-      "id": "d002-p05",
-      "en": "I speak a little English.",
-      "vi": "Tôi nói được một chút tiếng Anh.",
-      "reply_en": "That's good!"
-    }
-  ],
-  "grammar_tip": {
-    "title": "am / is / are",
-    "explain_vi": "I đi với am, he/she/it đi với is, you/we/they đi với are. Hay nói tắt: I'm, he's, she's, you're.",
-    "examples": [
-      "I am Linh. = I'm Linh.",
-      "She is Lan. = She's Lan.",
-      "You are kind. = You're kind."
-    ]
+ "day": 2,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Giới thiệu tên và quê hương",
+ "hero": "🪪",
+ "goal": "Cuối ngày bạn có thể: Nói và hỏi tên, nơi đến, nơi sống.",
+ "vocab": [
+  {
+   "id": "d002-v01",
+   "en": "name",
+   "vi": "tên",
+   "pron_vi": "nêm",
+   "emoji": "🏷️",
+   "ipa": "neɪm"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d002-v01",
-      "options": [
-        "name",
-        "my",
-        "Vietnamese"
-      ],
-      "answer": "name"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d002-v08",
-      "options": [
-        "name",
-        "English",
-        "speak"
-      ],
-      "answer": "English"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d002-v05",
-      "options": [
-        "English",
-        "my",
-        "Vietnamese"
-      ],
-      "answer": "Vietnamese"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d002-v07",
-      "options": [
-        "speak",
-        "live",
-        "Vietnam"
-      ],
-      "answer": "speak"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "my",
-          "của tôi"
-        ],
-        [
-          "Vietnamese",
-          "người/tiếng Việt"
-        ],
-        [
-          "live",
-          "sống, ở"
-        ],
-        [
-          "English",
-          "tiếng Anh"
-        ],
-        [
-          "from",
-          "từ, đến từ"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "sống, ở",
-      "options": [
-        "English",
-        "from",
-        "live"
-      ],
-      "answer": "live"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "tên",
-      "options": [
-        "English",
-        "my",
-        "name"
-      ],
-      "answer": "name"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tên bạn là gì?",
-      "words": [
-        "your",
-        "What's",
-        "name?"
-      ],
-      "answer": "What's your name?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn đến từ đâu?",
-      "words": [
-        "you",
-        "are",
-        "from?",
-        "Where"
-      ],
-      "answer": "Where are you from?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi sống ở Việt Nam.",
-      "words": [
-        "live",
-        "in",
-        "I",
-        "Vietnam."
-      ],
-      "answer": "I live in Vietnam."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi nói được một chút tiếng Anh.",
-      "words": [
-        "English.",
-        "I",
-        "a",
-        "speak",
-        "little"
-      ],
-      "answer": "I speak a little English."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What's your ____?",
-      "options": [
-        "Vietnamese",
-        "speak",
-        "name"
-      ],
-      "answer": "name"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Where are ____ from?",
-      "options": [
-        "you",
-        "name",
-        "Vietnam"
-      ],
-      "answer": "you"
-    }
-  ],
-  "review_from": [
-    1
-  ],
-  "speaking": {
-    "scenario_vi": "Làm quen: hỏi và nói tên, nơi đến, nơi sống",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 2/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Nói và hỏi tên, nơi đến, nơi sống.\nTÌNH HUỐNG: Làm quen: hỏi và nói tên, nơi đến, nơi sống. Bạn đóng vai một người bạn mới quen ở câu lạc bộ; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What's your name?; My name is ...; Where are you from?; I live in Vietnam.; I speak a little English.; name; my; from; Vietnam\nCỤM CŨ CẦN GÀI LẠI: How are you?; Nice to meet you.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "d002-v02",
+   "en": "my",
+   "vi": "của tôi",
+   "pron_vi": "mai",
+   "emoji": "🙋",
+   "ipa": "maɪ"
+  },
+  {
+   "id": "d002-v03",
+   "en": "from",
+   "vi": "từ, đến từ",
+   "pron_vi": "phrom",
+   "emoji": "📍",
+   "ipa": "frʌm"
+  },
+  {
+   "id": "d002-v04",
+   "en": "Vietnam",
+   "vi": "Việt Nam",
+   "pron_vi": "việt-nam",
+   "emoji": "🇻🇳",
+   "ipa": "ˌviːətˈnɑːm"
+  },
+  {
+   "id": "d002-v05",
+   "en": "Vietnamese",
+   "vi": "người/tiếng Việt",
+   "pron_vi": "việt-na-mít",
+   "emoji": "🇻🇳",
+   "ipa": "ˌviːɛtnəˈmiːz"
+  },
+  {
+   "id": "d002-v06",
+   "en": "live",
+   "vi": "sống, ở",
+   "pron_vi": "liv",
+   "emoji": "🏠",
+   "ipa": "lɪv"
+  },
+  {
+   "id": "d002-v07",
+   "en": "speak",
+   "vi": "nói",
+   "pron_vi": "xpích",
+   "emoji": "🗣️",
+   "ipa": "spiːk"
+  },
+  {
+   "id": "d002-v08",
+   "en": "English",
+   "vi": "tiếng Anh",
+   "pron_vi": "ing-lít",
+   "emoji": "🇬🇧",
+   "ipa": "ˈɪŋɡlɪʃ"
   }
+ ],
+ "patterns": [
+  {
+   "id": "d002-p01",
+   "en": "What's your name?",
+   "vi": "Tên bạn là gì?",
+   "reply_en": "My name is Linh."
+  },
+  {
+   "id": "d002-p02",
+   "en": "My name is ...",
+   "vi": "Tên tôi là ...",
+   "reply_en": "Nice to meet you."
+  },
+  {
+   "id": "d002-p03",
+   "en": "Where are you from?",
+   "vi": "Bạn đến từ đâu?",
+   "reply_en": "I'm from Vietnam."
+  },
+  {
+   "id": "d002-p04",
+   "en": "I live in Vietnam.",
+   "vi": "Tôi sống ở Việt Nam.",
+   "reply_en": "Great!"
+  },
+  {
+   "id": "d002-p05",
+   "en": "I speak a little English.",
+   "vi": "Tôi nói được một chút tiếng Anh.",
+   "reply_en": "That's good!"
+  }
+ ],
+ "grammar_tip": {
+  "title": "am / is / are",
+  "explain_vi": "I đi với am, he/she/it đi với is, you/we/they đi với are. Hay nói tắt: I'm, he's, she's, you're.",
+  "examples": [
+   "I am Linh. = I'm Linh.",
+   "She is Lan. = She's Lan.",
+   "You are kind. = You're kind."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "d002-v01",
+   "options": [
+    "name",
+    "my",
+    "Vietnamese"
+   ],
+   "answer": "name"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "d002-v08",
+   "options": [
+    "name",
+    "English",
+    "speak"
+   ],
+   "answer": "English"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "d002-v05",
+   "options": [
+    "English",
+    "my",
+    "Vietnamese"
+   ],
+   "answer": "Vietnamese"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "d002-v07",
+   "options": [
+    "speak",
+    "live",
+    "Vietnam"
+   ],
+   "answer": "speak"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "my",
+     "của tôi"
+    ],
+    [
+     "Vietnamese",
+     "người/tiếng Việt"
+    ],
+    [
+     "live",
+     "sống, ở"
+    ],
+    [
+     "English",
+     "tiếng Anh"
+    ],
+    [
+     "from",
+     "từ, đến từ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "sống, ở",
+   "options": [
+    "English",
+    "from",
+    "live"
+   ],
+   "answer": "live"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tên",
+   "options": [
+    "English",
+    "my",
+    "name"
+   ],
+   "answer": "name"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tên bạn là gì?",
+   "words": [
+    "your",
+    "What's",
+    "name?"
+   ],
+   "answer": "What's your name?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn đến từ đâu?",
+   "words": [
+    "you",
+    "are",
+    "from?",
+    "Where"
+   ],
+   "answer": "Where are you from?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi sống ở Việt Nam.",
+   "words": [
+    "live",
+    "in",
+    "I",
+    "Vietnam."
+   ],
+   "answer": "I live in Vietnam."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi nói được một chút tiếng Anh.",
+   "words": [
+    "English.",
+    "I",
+    "a",
+    "speak",
+    "little"
+   ],
+   "answer": "I speak a little English."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "What's your ____?",
+   "options": [
+    "Vietnamese",
+    "speak",
+    "name"
+   ],
+   "answer": "name"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Where are ____ from?",
+   "options": [
+    "you",
+    "name",
+    "Vietnam"
+   ],
+   "answer": "you"
+  }
+ ],
+ "review_from": [
+  1
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e002-d01",
+     "who": "A",
+     "en": "Hello! What's your name?",
+     "vi": "Xin chào! Bạn tên gì?"
+    },
+    {
+     "id": "e002-d02",
+     "who": "B",
+     "en": "My name is Lan. And you?",
+     "vi": "Mình tên Lan. Còn bạn?"
+    },
+    {
+     "id": "e002-d03",
+     "who": "A",
+     "en": "I'm Tom. Where are you from?",
+     "vi": "Mình là Tom. Bạn đến từ đâu?"
+    },
+    {
+     "id": "e002-d04",
+     "who": "B",
+     "en": "I'm from Vietnam. I live in Hanoi.",
+     "vi": "Mình đến từ Việt Nam. Mình sống ở Hà Nội."
+    },
+    {
+     "id": "e002-d05",
+     "who": "A",
+     "en": "Great! I speak a little Vietnamese.",
+     "vi": "Tuyệt! Mình nói được một chút tiếng Việt."
+    },
+    {
+     "id": "e002-d06",
+     "who": "B",
+     "en": "And I speak a little English.",
+     "vi": "Còn mình nói được một chút tiếng Anh."
+    }
+   ],
+   "cast": "MF",
+   "questions": [
+    {
+     "q": "Tom hỏi Lan điều gì đầu tiên?",
+     "options": [
+      "tên",
+      "tuổi",
+      "nghề"
+     ],
+     "answer": "tên"
+    },
+    {
+     "q": "Lan sống ở đâu?",
+     "options": [
+      "Huế",
+      "Đà Nẵng",
+      "Hà Nội"
+     ],
+     "answer": "Hà Nội"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r002",
+   "text": "Hi! My name is Minh. I am from Vietnam. I live in Hue. I speak Vietnamese and a little English.",
+   "vi": "Chào! Mình tên Minh. Mình đến từ Việt Nam. Mình sống ở Huế. Mình nói tiếng Việt và một chút tiếng Anh.",
+   "questions": [
+    {
+     "q": "Minh sống ở đâu?",
+     "options": [
+      "Đà Lạt",
+      "Hà Nội",
+      "Huế"
+     ],
+     "answer": "Huế"
+    },
+    {
+     "q": "Minh nói tiếng Anh thế nào?",
+     "options": [
+      "không biết",
+      "một chút",
+      "rất giỏi"
+     ],
+     "answer": "một chút"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tên bạn là gì?",
+    "answers": [
+     "What is your name?"
+    ]
+   },
+   {
+    "vi": "Tôi đến từ Việt Nam.",
+    "answers": [
+     "I am from Vietnam."
+    ]
+   },
+   {
+    "audio_id": "e002-d06",
+    "answers": [
+     "And I speak a little English."
+    ]
+   },
+   {
+    "audio_id": "e002-d05",
+    "answers": [
+     "Great! I speak a little Vietnamese."
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Làm quen: hỏi và nói tên, quê, nơi sống",
+  "role": "một người bạn nước ngoài tên Tom"
+ },
+ "pron": {
+  "title": "Đừng nuốt âm cuối",
+  "explain": "Người Việt hay bỏ âm cuối. Đọc đủ /t/, /d/, /k/, /s/ ở cuối từ: nhẹ nhưng phải có.",
+  "words": [
+   {
+    "id": "w01-01",
+    "en": "nice",
+    "ipa": "naɪs"
+   },
+   {
+    "id": "w01-02",
+    "en": "meet",
+    "ipa": "miːt"
+   },
+   {
+    "id": "w01-03",
+    "en": "good",
+    "ipa": "ɡʊd"
+   },
+   {
+    "id": "w01-04",
+    "en": "eight",
+    "ipa": "eɪt"
+   },
+   {
+    "id": "w01-05",
+    "en": "what",
+    "ipa": "wʌt"
+   },
+   {
+    "id": "w01-06",
+    "en": "thank",
+    "ipa": "θæŋk"
+   }
+  ]
+ }
 }

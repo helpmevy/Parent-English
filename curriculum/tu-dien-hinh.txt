@@ -1,0 +1,597 @@
+# Từ điển hình: từ cơ bản theo chủ đề, học ở phiên A của các ngày ôn (6, 12, 18, 24 mỗi tháng).
+# Mỗi dòng: V tiếng Anh|nghĩa|hình. Hình bắt đầu bằng ~ là hình vẽ sẵn trong ui/drawings.js.
+
+@SET 6|Hoa quả
+V apple|quả táo|🍎
+V banana|quả chuối|🍌
+V orange|quả cam, màu cam|🍊
+V mango|quả xoài|🥭
+V grapes|quả nho|🍇
+V watermelon|quả dưa hấu|🍉
+V pineapple|quả dứa|🍍
+V strawberry|quả dâu tây|🍓
+V lemon|quả chanh vàng|🍋
+V coconut|quả dừa|🥥
+
+@SET 12|Những người quanh ta
+V people|mọi người, người ta|👥
+V man|người đàn ông|👨
+V woman|người phụ nữ|👩
+V boy|bé trai|👦
+V girl|bé gái|👧
+V friend|người bạn|🧑‍🤝‍🧑
+V parents|bố mẹ|👪
+V uncle|chú, bác trai, cậu|🧔
+V aunt|cô, dì, bác gái|👩‍🦱
+V cousin|anh chị em họ|🧒
+
+@SET 18|Đồ dùng học tập
+V student|học sinh, sinh viên|🧑‍🎓
+V pen|cái bút bi|🖊️
+V pencil|cái bút chì|✏️
+V eraser|cục tẩy|~eraser
+V notebook|quyển vở|📓
+V paper|tờ giấy|📄
+V scissors|cái kéo|✂️
+V dictionary|quyển từ điển|📘
+V newspaper|tờ báo|📰
+V picture|bức tranh|🖼️
+V clock|đồng hồ treo tường|🕰️
+
+@SET 24|Con vật quanh nhà
+V animal|con vật|🐾
+V bird|con chim|🐦
+V duck|con vịt|🦆
+V pig|con lợn|🐷
+V cow|con bò|🐮
+V goat|con dê|🐐
+V rabbit|con thỏ|🐰
+V mouse|con chuột|🐭
+V frog|con ếch|🐸
+V bee|con ong|🐝
+V butterfly|con bướm|🦋
+
+@SET 36|Mặt mũi, tay chân
+V face|khuôn mặt|🙂
+V ear|cái tai|👂
+V nose|cái mũi|👃
+V mouth|cái miệng|👄
+V tongue|cái lưỡi|👅
+V hand|bàn tay|✋
+V finger|ngón tay|☝️
+V arm|cánh tay|💪
+V leg|cẳng chân|🦵
+V foot|bàn chân|🦶
+
+@SET 42|Phòng tắm và dọn nhà
+V soap|xà phòng|🧼
+V shampoo|dầu gội đầu|🧴
+V toothpaste|kem đánh răng|~toothpaste
+V comb|cái lược|~comb
+V mirror|cái gương|🪞
+V sink|bồn rửa|~sink
+V faucet|vòi nước|🚰
+V bathtub|bồn tắm|🛁
+V toilet paper|giấy vệ sinh|🧻
+V broom|cái chổi|🧹
+V trash can|thùng rác|🗑️
+
+@SET 48|Rau củ và hải sản
+V carrot|củ cà rốt|🥕
+V cucumber|quả dưa chuột|🥒
+V corn|bắp ngô|🌽
+V cabbage|bắp cải|🥬
+V mushroom|cây nấm|🍄
+V chili pepper|quả ớt|🌶️
+V eggplant|quả cà tím|🍆
+V pork|thịt lợn|🐖
+V shrimp|con tôm|🦐
+V crab|con cua|🦀
+
+@SET 54|Đồ ăn vặt
+V snack|đồ ăn vặt|🍿
+V sandwich|bánh mì kẹp|🥪
+V hamburger|bánh hăm-bơ-gơ|🍔
+V pizza|bánh pi-da|🍕
+V cake|bánh ngọt, bánh ga-tô|🍰
+V cookie|bánh quy|🍪
+V candy|kẹo|🍬
+V chocolate|sô-cô-la|🍫
+V ice cream|kem|🍦
+V ice|đá lạnh|🧊
+V beer|bia|🍺
+
+@SET 66|Thiên nhiên
+V sun|mặt trời|☀️
+V moon|mặt trăng|🌙
+V star|ngôi sao|⭐
+V sky|bầu trời|🌤️
+V cloud|đám mây|☁️
+V sea|biển|🌊
+V forest|khu rừng|🌳
+V flower|bông hoa|🌸
+V grass|cỏ|🌿
+V leaf|chiếc lá|🍃
+
+@SET 72|Nơi chốn trong thành phố
+V building|tòa nhà|🏢
+V store|cửa hàng|🏪
+V mall|trung tâm mua sắm|🛍️
+V library|thư viện|📚
+V bookstore|hiệu sách|📖
+V university|trường đại học|🎓
+V airport|sân bay|🛫
+V train station|ga tàu|🚉
+V subway|tàu điện ngầm|🚇
+V parking lot|bãi đỗ xe|🅿️
+
+@SET 78|Tâm trạng và tính nết
+V sad|buồn|😢
+V angry|tức giận|😠
+V scared|sợ hãi|😨
+V worried|lo lắng|😟
+V bored|buồn chán|🥱
+V funny|hài hước, buồn cười|😄
+V lazy|lười biếng|🦥
+V smart|thông minh|🧠
+V brave|dũng cảm|🦸
+V careful|cẩn thận|🧐
+
+@SET 84|Ở phía nào?
+V above|ở phía trên|~prep:above
+V below|ở phía dưới|~prep:below
+V inside|bên trong|~prep:inside
+V outside|bên ngoài|~prep:outside
+V in front of|ở phía trước|~prep:front
+V around|vòng quanh|~prep:around
+V through|xuyên qua|~prep:through
+V against|tựa vào|~prep:against
+V up|lên trên|⬆️
+V down|xuống dưới|⬇️
+
+@SET 96|Phòng ngủ và phòng khách
+V furniture|đồ đạc trong nhà|🛋️
+V bed|cái giường|🛏️
+V pillow|cái gối|~pillow
+V blanket|cái chăn|~blanket
+V closet|tủ quần áo|~closet
+V curtain|rèm cửa|~curtain
+V carpet|tấm thảm|~carpet
+V lamp|cây đèn bàn|~lamp
+V door|cánh cửa|🚪
+V wall|bức tường|🧱
+
+@SET 102|Phương tiện đi lại
+V truck|xe tải|🚚
+V van|xe van, xe thùng nhỏ|🚐
+V scooter|xe tay ga|🛵
+V police car|xe cảnh sát|🚓
+V ship|tàu thủy|🚢
+V ferry|chuyến phà|⛴️
+V helicopter|máy bay trực thăng|🚁
+V tire|lốp xe|🛞
+V pilot|phi công|🧑‍✈️
+V passenger|hành khách|🧳
+
+@SET 108|Từ nhỏ hay gặp
+V something|một cái gì đó|🎁
+V nothing|không có gì|~num:0
+V someone|một ai đó|👤
+V nobody|không một ai|🚷
+V alone|một mình|🧍
+V only|chỉ, duy nhất|☝️
+V another|thêm một cái nữa|~num:+1
+V each|mỗi một|~num:1·1·1
+V almost|gần như, suýt|~num:99%
+V really|thật sự, rất|❗
+V more|nhiều hơn|➕
+V less|ít hơn|➖
+
+@SET 114|Động từ hay dùng
+V believe|tin|🙏
+V hate|ghét|😤
+V show|cho xem, chỉ cho|👉
+V build|xây dựng|🏗️
+V smell|ngửi, có mùi|👃
+V taste|nếm, có vị|😋
+V add|thêm vào|➕
+V measure|đo|📏
+V steal|ăn trộm|🥷
+V die|chết, mất|🥀
+
+@SET 126|Thể thao
+V soccer|bóng đá|⚽
+V basketball|bóng rổ|🏀
+V volleyball|bóng chuyền|🏐
+V badminton|cầu lông|🏸
+V tennis|quần vợt|🎾
+V table tennis|bóng bàn|🏓
+V run|chạy|🏃
+V jump|nhảy lên|🦘
+V throw|ném|🤾
+V kick|đá bằng chân|🦵 ⚽
+
+@SET 132|Nghề nghiệp
+V boss|sếp|🧑‍💼
+V police officer|cảnh sát|👮
+V firefighter|lính cứu hỏa|🧑‍🚒
+V construction worker|thợ xây|👷
+V barber|thợ cắt tóc nam|💈
+V singer|ca sĩ|🧑‍🎤
+V actor|diễn viên|🎭
+V artist|họa sĩ, nghệ sĩ|🧑‍🎨
+V writer|nhà văn|✍️
+V lawyer|luật sư|⚖️
+V accountant|kế toán|🧮
+
+@SET 138|Quần áo và phụ kiện
+V shorts|quần đùi|🩳
+V sneakers|giày thể thao|👟
+V sandals|dép quai hậu|👡
+V boots|giày bốt, ủng|👢
+V cap|mũ lưỡi trai|🧢
+V belt|thắt lưng|~belt
+V scarf|khăn quàng cổ|🧣
+V handbag|túi xách tay|👜
+V watch|đồng hồ đeo tay|⌚
+V sunglasses|kính râm|🕶️
+V ring|cái nhẫn|💍
+V necklace|dây chuyền|📿
+
+@SET 144|Nặng nhẹ, dày mỏng
+V heavy|nặng|🏋️
+V light|nhẹ|🪶
+V thick|dày|📚
+V thin|mỏng|📄
+V wide|rộng bề ngang|🛣️
+V narrow|hẹp|~narrow
+V deep|sâu|🕳️
+V sharp|sắc, nhọn|🔪
+V round|tròn|🌕
+V empty|trống không|~empty
+V rich|giàu|🤑
+V poor|nghèo|~num:$0
+
+@SET 156|Cơ thể và cơn đau
+V neck|cái cổ|~body:neck
+V shoulder|bả vai|~body:shoulder
+V chest|lồng ngực|~body:chest
+V elbow|khuỷu tay|~body:elbow
+V skin|làn da|~body:skin
+V bone|xương|🦴
+V heart|trái tim|🫀
+V brain|bộ não|🧠
+V stomachache|đau bụng|~body:stomachache
+V backache|đau lưng|~body:backache
+
+@SET 162|Thiết bị quanh ta
+V laptop|máy tính xách tay|💻
+V keyboard|bàn phím|⌨️
+V computer mouse|chuột máy tính|🖱️
+V printer|máy in|🖨️
+V camera|máy ảnh|📷
+V headphones|tai nghe|🎧
+V video|đoạn phim quay|🎥
+V website|trang web|🌐
+V email|thư điện tử|📧
+V credit card|thẻ tín dụng|💳
+
+@SET 168|Nấu nướng
+V oven|lò nướng|~oven
+V microwave|lò vi sóng|~microwave
+V kettle|ấm đun nước|~kettle
+V rice cooker|nồi cơm điện|~ricecooker
+V pot|cái nồi|🍲
+V boil|luộc, đun sôi|♨️
+V fry|rán, chiên|🍳
+V bake|nướng bánh|🧁
+V chop|thái, băm|🔪
+V mix|trộn|🥣
+
+@SET 174|Tính từ hay dùng
+V comfortable|thoải mái, êm ái|🛋️
+V modern|hiện đại|🏙️
+V traditional|theo lối truyền thống|🏯
+V similar|gần giống nhau|👯
+V necessary|cần thiết|❗
+V dangerous|nguy hiểm|☠️
+V safe|an toàn|🛡️
+V wonderful|tuyệt vời|🤩
+V terrible|kinh khủng, tồi tệ|😖
+V simple|đơn giản|👌
+V serious|nghiêm trọng, nghiêm túc|😐
+V polite|lịch sự|🙇
+
+@SET 186|Động tác
+V push|đẩy|~act:push
+V pull|kéo|~act:pull
+V catch|bắt lấy|🧤
+V lift|nhấc lên|🏋️
+V hide|trốn, giấu đi|🙈
+V stand up|đứng dậy|🧍
+V lie down|nằm xuống|🛌
+V crawl|bò bằng tay và gối|👶
+V kneel|quỳ gối|🧎
+V spin|quay tròn|🌀
+
+@SET 192|Thời tiết và thiên tai
+V wind|cơn gió|🌬️
+V fog|sương mù|🌫️
+V thunder|tiếng sấm|⛈️
+V lightning|tia chớp|⚡
+V rainbow|cầu vồng|🌈
+V degree|độ (nhiệt độ)|🌡️
+V snowman|người tuyết|⛄
+V tornado|lốc xoáy|🌪️
+V volcano|núi lửa|🌋
+V earthquake|động đất|🏚️
+
+@SET 198|Dụng cụ sửa chữa
+V hammer|cái búa|🔨
+V screwdriver|tua vít|🪛
+V wrench|cờ lê|🔧
+V saw|cái cưa|🪚
+V ladder|cái thang|🪜
+V rope|dây thừng|🪢
+V needle|cái kim|🪡
+V thread|sợi chỉ|🧵
+V paintbrush|chổi sơn, cọ vẽ|🖌️
+V toolbox|hộp đồ nghề|🧰
+
+@SET 204|Thú hoang dã
+V lion|sư tử|🦁
+V tiger|con hổ|🐯
+V elephant|con voi|🐘
+V monkey|con khỉ|🐵
+V bear|con gấu|🐻
+V wolf|chó sói|🐺
+V snake|con rắn|🐍
+V crocodile|cá sấu|🐊
+V giraffe|hươu cao cổ|🦒
+V turtle|con rùa|🐢
+
+@SET 216|Tiệc và ngày lễ
+V birthday cake|bánh sinh nhật|🎂
+V balloon|bóng bay|🎈
+V gift|món quà|🎁
+V party hat|mũ dự tiệc|🥳
+V rose|hoa hồng|🌹
+V teddy bear|gấu bông|🧸
+V crown|vương miện|👑
+V pumpkin|quả bí ngô|🎃
+V Christmas tree|cây thông Nô-en|🎄
+V Santa Claus|ông già Nô-en|🎅
+
+@SET 222|Trái Đất và vũ trụ
+V Earth|Trái Đất|🌍
+V planet|hành tinh|🪐
+V space|vũ trụ|🌌
+V rocket|tên lửa|🚀
+V astronaut|phi hành gia|🧑‍🚀
+V satellite|vệ tinh|🛰️
+V telescope|kính thiên văn|🔭
+V continent|châu lục|🗺️
+V desert|sa mạc|🏜️
+V jungle|rừng rậm|🌴
+
+@SET 228|Nhạc cụ và nghệ thuật
+V art|nghệ thuật|🎨
+V painting|bức tranh sơn|🖼️
+V statue|bức tượng|🗿
+V piano|đàn pi-a-nô|🎹
+V violin|đàn vi-ô-lông|🎻
+V drum|cái trống|🥁
+V trumpet|kèn trôm-pét|🎺
+V flute|cây sáo|🪈
+V ballet|múa ba-lê|🩰
+V puzzle|trò ghép hình|🧩
+
+@SET 234|Quanh ngôi nhà
+V yard|cái sân|🏡
+V garage|nhà để xe|~garage
+V fence|hàng rào|~fence
+V mailbox|hòm thư|📬
+V doorbell|chuông cửa|🔔
+V ceiling|trần nhà|~ceiling
+V light bulb|bóng đèn|💡
+V outlet|ổ cắm điện|🔌
+V fire extinguisher|bình cứu hỏa|🧯
+V swimming pool|bể bơi|🏊
+
+@SET 246|Món ăn bốn phương
+V steak|bít tết|🥩
+V bacon|thịt xông khói|🥓
+V sausage|xúc xích|🌭
+V dumpling|há cảo, bánh xếp|🥟
+V curry|món cà ri|🍛
+V pancake|bánh kếp|🥞
+V pie|bánh nướng có nhân|🥧
+V popcorn|bỏng ngô|🍿
+V nut|hạt có vỏ cứng|🌰
+V avocado|quả bơ|🥑
+V wine|rượu vang|🍷
+
+@SET 252|Côn trùng và sinh vật biển
+V ant|con kiến|🐜
+V fly|con ruồi|🪰
+V spider|con nhện|🕷️
+V cockroach|con gián|🪳
+V snail|con ốc sên|🐌
+V lizard|con thằn lằn|🦎
+V shark|cá mập|🦈
+V whale|cá voi|🐋
+V octopus|bạch tuộc|🐙
+V squid|con mực|🦑
+V jellyfish|con sứa|🪼
+V penguin|chim cánh cụt|🐧
+
+@SET 258|Cử chỉ
+V hug|ôm|🤗
+V kiss|hôn|😘
+V wave|vẫy tay|👋
+V clap|vỗ tay|👏
+V point at|chỉ tay vào|👉
+V nod|gật đầu|🙂 ↕️
+V shake your head|lắc đầu|🙂 ↔️
+V sneeze|hắt hơi|🤧
+V yawn|ngáp ngủ|🥱
+V cross your fingers|bắt chéo ngón tay cầu may|🤞
+
+@SET 264|Trò chơi
+V doll|búp bê|🪆
+V yo-yo|con quay yo-yo|🪀
+V dice|xúc xắc|🎲
+V playing cards|bộ bài|🃏
+V chess|cờ vua|♟️
+V darts|ném phi tiêu|🎯
+V bowling|bô-linh|🎳
+V video game|trò chơi điện tử|🎮
+V slide|cầu trượt|🛝
+V merry-go-round|đu quay ngựa gỗ|🎠
+
+@SET 276|Đồ dùng y tế
+V thermometer|nhiệt kế|🌡️
+V stethoscope|ống nghe khám bệnh|🩺
+V syringe|ống tiêm|💉
+V face mask|khẩu trang|😷
+V crutches|đôi nạng|🩼
+V Band-Aid|băng cá nhân|🩹
+V germ|vi trùng|🦠
+V blood|máu|🩸
+V lungs|hai lá phổi|🫁
+V muscle|cơ bắp|💪
+
+@SET 282|Xã hội
+V society|xã hội|👥
+V education|nền giáo dục|🎓
+V religion|tôn giáo|🛕
+V nationality|quốc tịch|🛂
+V peace|hòa bình|🕊️
+V war|chiến tranh|⚔️
+V soldier|người lính|🪖
+V election|cuộc bầu cử|🗳️
+V court|tòa án|🏛️
+V prison|nhà tù|⛓️
+
+@SET 288|Nông trại
+V farm|nông trại|🧑‍🌾
+V tractor|máy kéo|🚜
+V wheat|lúa mì|🌾
+V seed|hạt giống|🌱
+V beans|hạt đậu, hạt đỗ|🫘
+V sheep|con cừu|🐑
+V rooster|gà trống|🐓
+V turkey|gà tây|🦃
+V donkey|con lừa|🫏
+V nest|tổ chim|🪺
+
+@SET 294|Khoa học
+V laboratory|phòng thí nghiệm|🧪
+V microscope|kính hiển vi|🔬
+V robot|rô-bốt|🤖
+V magnet|nam châm|🧲
+V atom|nguyên tử|⚛️
+V DNA|vật chất di truyền|🧬
+V solar power|điện mặt trời|🌞
+V invention|phát minh|💡
+V dinosaur|khủng long|🦖
+V fossil|hóa thạch|🦴
+
+@SET 306|Văn phòng phẩm
+V folder|bìa đựng hồ sơ|📁
+V paper clip|ghim cài giấy|📎
+V stapler|cái dập ghim|~stapler
+V thumbtack|đinh bấm|📌
+V clipboard|bảng kẹp giấy|📋
+V calculator|máy tính bỏ túi|🧮
+V sticky note|giấy nhớ|🗒️
+V highlighter|bút dạ quang|🖍️
+V business card|danh thiếp|📇
+V file cabinet|tủ hồ sơ|🗄️
+
+@SET 312|Công trình và đường phố
+V highway|đường cao tốc|🛣️
+V intersection|ngã tư|🚦
+V tunnel|đường hầm|🚇
+V stop sign|biển dừng xe|🛑
+V construction site|công trường|🏗️
+V tow truck|xe kéo cứu hộ|🛻
+V fountain|đài phun nước|⛲
+V tower|tòa tháp|🗼
+V castle|lâu đài|🏰
+V mosque|nhà thờ Hồi giáo|🕌
+V Ferris wheel|vòng đu quay|🎡
+
+@SET 318|Chất liệu và hoa văn
+V gold|vàng|🥇
+V silver|bạc|🥈
+V diamond|kim cương|💎
+V steel|thép|🔩
+V rubber|cao su|🛞
+V stone|đá tảng|🪨
+V clay|đất sét|🏺
+V striped|kẻ sọc|~pattern:stripes
+V plaid|kẻ ca-rô|~pattern:plaid
+V polka-dot|chấm bi|~pattern:dots
+
+@SET 324|Nét mặt
+V grin|cười toe toét|😁
+V wink|nháy mắt|😉
+V frown|cau mày|🙁
+V blush|đỏ mặt|☺️
+V stare|nhìn chằm chằm|👀
+V scream|hét lên|😱
+V sigh|thở dài|😮‍💨
+V sob|khóc nức nở|😭
+V snore|ngáy|😴
+V shrug|nhún vai|🤷
+
+@SET 336|Từ trừu tượng
+V success|sự thành công|🏆
+V failure|sự thất bại|📉
+V luck|sự may mắn|🍀
+V hope|niềm hy vọng|🌅
+V trust|lòng tin|🤝
+V power|sức mạnh, quyền lực|⚡
+V wisdom|sự khôn ngoan|🦉
+V silence|sự im lặng|🤫
+V beauty|vẻ đẹp|🌹
+V energy|năng lượng|🔋
+
+@SET 342|Cắm trại và cây cỏ
+V tent|cái lều|⛺
+V campfire|lửa trại|🔥
+V compass|la bàn|🧭
+V log|khúc gỗ|🪵
+V path|lối mòn|👣
+V lake|cái hồ|🏞️
+V hill|ngọn đồi|⛰️
+V sand|cát|🏖️
+V shell|vỏ sò|🐚
+V bamboo|cây tre|🎋
+V lotus|hoa sen|🪷
+V cactus|cây xương rồng|🌵
+
+@SET 348|Truyện cổ tích
+V dragon|con rồng|🐉
+V fairy|cô tiên|🧚
+V witch|mụ phù thủy|🧙‍♀️
+V giant|người khổng lồ|🧌
+V mermaid|nàng tiên cá|🧜‍♀️
+V superhero|siêu anh hùng|🦸
+V monster|quái vật|👾
+V alien|người ngoài hành tinh|👽
+V unicorn|ngựa một sừng|🦄
+V magic|phép thuật|🪄
+
+@SET 354|Biển báo nơi công cộng
+V ATM|cây rút tiền|🏧
+V restroom|nhà vệ sinh công cộng|🚻
+V information desk|quầy thông tin|ℹ️
+V lockers|tủ gửi đồ|🛅
+V wheelchair access|lối cho xe lăn|♿
+V emergency exit|lối thoát hiểm|🚪 🏃
+V drinking water|nước uống được|🚰
+V recycling bin|thùng rác tái chế|♻️
+V smoking area|khu vực hút thuốc|🚬
+V no pets|cấm mang vật nuôi|🐕 🚫

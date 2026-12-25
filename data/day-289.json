@@ -1,0 +1,466 @@
+{
+ "day": 289,
+ "month": 10,
+ "type": "learn",
+ "level": "B1",
+ "title": "Trí tuệ nhân tạo quanh ta",
+ "hero": "🤖",
+ "goal": "Nói mình dùng AI làm gì, được gì và cần coi chừng gì.",
+ "vocab": [
+  {
+   "id": "e289-v01",
+   "en": "artificial intelligence",
+   "vi": "trí tuệ nhân tạo",
+   "emoji": "🤖",
+   "ipa": "ˌɑːrtɪˈfɪʃəl ɪnˈtɛlɪdʒəns"
+  },
+  {
+   "id": "e289-v02",
+   "en": "chatbot",
+   "vi": "trợ lý trò chuyện",
+   "emoji": "💬",
+   "ipa": "ˈtʃætbɑːt"
+  },
+  {
+   "id": "e289-v03",
+   "en": "voice command",
+   "vi": "lệnh bằng giọng nói",
+   "emoji": "🎙️",
+   "ipa": "vɔɪs kəˈmænd"
+  },
+  {
+   "id": "e289-v04",
+   "en": "automate",
+   "vi": "tự động hóa",
+   "emoji": "⚙️",
+   "ipa": "ˈɔːtəˌmeɪt"
+  },
+  {
+   "id": "e289-v05",
+   "en": "accurate",
+   "vi": "chính xác",
+   "emoji": "🎯",
+   "ipa": "ˈækjʊrət"
+  },
+  {
+   "id": "e289-v06",
+   "en": "rely on",
+   "vi": "dựa vào",
+   "emoji": "🧷",
+   "ipa": "rɪˈlaɪ ɔːn"
+  },
+  {
+   "id": "e289-v07",
+   "en": "algorithm",
+   "vi": "thuật toán",
+   "emoji": "🧮",
+   "ipa": "ˈælɡəˌrɪθəm"
+  },
+  {
+   "id": "e289-v08",
+   "en": "generate",
+   "vi": "tự tạo ra",
+   "emoji": "✨",
+   "ipa": "ˈdʒɛnəˌreɪt"
+  },
+  {
+   "id": "e289-v09",
+   "en": "data",
+   "vi": "dữ liệu",
+   "emoji": "💾",
+   "ipa": "ˈdeɪtə"
+  },
+  {
+   "id": "e289-v10",
+   "en": "privacy",
+   "vi": "quyền riêng tư",
+   "emoji": "🔒",
+   "ipa": "ˈpraɪvəsi"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e289-p01",
+   "en": "I use it to practice speaking.",
+   "vi": "Tôi dùng nó để luyện nói.",
+   "reply_en": "Does it correct you?"
+  },
+  {
+   "id": "e289-p02",
+   "en": "It isn't always accurate, so I check.",
+   "vi": "Nó không phải lúc nào cũng đúng nên tôi kiểm tra lại.",
+   "reply_en": "Very wise."
+  },
+  {
+   "id": "e289-p03",
+   "en": "Some jobs may be automated.",
+   "vi": "Một số công việc có thể bị tự động hóa.",
+   "reply_en": "Is yours one of them?"
+  },
+  {
+   "id": "e289-p04",
+   "en": "I don't want to rely on it too much.",
+   "vi": "Tôi không muốn dựa vào nó quá nhiều.",
+   "reply_en": "Neither do I."
+  }
+ ],
+ "grammar_tip": {
+  "title": "may, might, could khi bàn tương lai",
+  "explain_vi": "Điều chưa chắc: It may change jobs. Thêm well cho khả năng cao: It may well happen. Dùng will khi tin chắc.",
+  "examples": [
+   "It could save time.",
+   "It might not work."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e289-v10",
+   "say": "privacy",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "quyền riêng tư",
+    "tự tạo ra",
+    "dựa vào"
+   ],
+   "answer": "quyền riêng tư",
+   "show": "privacy: quyền riêng tư"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e289-v08",
+   "say": "generate",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trí tuệ nhân tạo",
+    "tự tạo ra",
+    "thuật toán"
+   ],
+   "answer": "tự tạo ra",
+   "show": "generate: tự tạo ra"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e289-v04",
+   "say": "automate",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "algorithm",
+    "automate",
+    "generate"
+   ],
+   "answer": "automate",
+   "show": "automate: tự động hóa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e289-v09",
+   "say": "data",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "generate",
+    "automate",
+    "data"
+   ],
+   "answer": "data",
+   "show": "data: dữ liệu"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "voice command",
+     "lệnh bằng giọng nói"
+    ],
+    [
+     "data",
+     "dữ liệu"
+    ],
+    [
+     "generate",
+     "tự tạo ra"
+    ],
+    [
+     "algorithm",
+     "thuật toán"
+    ],
+    [
+     "rely on",
+     "dựa vào"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lệnh bằng giọng nói",
+   "options": [
+    "voice command",
+    "privacy",
+    "algorithm"
+   ],
+   "answer": "voice command"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trí tuệ nhân tạo",
+   "options": [
+    "generate",
+    "rely on",
+    "artificial intelligence"
+   ],
+   "answer": "artificial intelligence"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You should always ___ important information.",
+   "options": [
+    "verifying",
+    "verify",
+    "very"
+   ],
+   "answer": "verify",
+   "show": "You should always verify important information."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Some work could ___ done by machines.",
+   "options": [
+    "being",
+    "been",
+    "be"
+   ],
+   "answer": "be",
+   "show": "Some work could be done by machines."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's good at ___ ideas.",
+   "options": [
+    "to generate",
+    "generate",
+    "generating"
+   ],
+   "answer": "generating",
+   "show": "It's good at generating ideas."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I rely ___ it for translations.",
+   "options": [
+    "on",
+    "of",
+    "in"
+   ],
+   "answer": "on",
+   "show": "I rely on it for translations."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi dùng nó để luyện nói.",
+   "words": [
+    "use",
+    "it",
+    "practice",
+    "I",
+    "speaking",
+    "to"
+   ],
+   "answer": "I use it to practice speaking",
+   "show": "I use it to practice speaking."
+  },
+  {
+   "type": "arrange",
+   "vi": "Một số công việc có thể bị tự động hóa.",
+   "words": [
+    "may",
+    "jobs",
+    "automated",
+    "be",
+    "some"
+   ],
+   "answer": "some jobs may be automated",
+   "show": "Some jobs may be automated."
+  },
+  {
+   "type": "type",
+   "audio_id": "e289-p02",
+   "say": "It isn't always accurate, so I check.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It isn't always accurate, so I check."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e289-d01",
+     "who": "A",
+     "en": "Do you really talk to your phone in English?",
+     "vi": ""
+    },
+    {
+     "id": "e289-d02",
+     "who": "B",
+     "en": "Every evening. It never gets bored of my mistakes.",
+     "vi": ""
+    },
+    {
+     "id": "e289-d03",
+     "who": "A",
+     "en": "Isn't it strange, talking to a machine?",
+     "vi": ""
+    },
+    {
+     "id": "e289-d04",
+     "who": "B",
+     "en": "A little. But I'd be much shyer with a person at the start.",
+     "vi": ""
+    },
+    {
+     "id": "e289-d05",
+     "who": "A",
+     "en": "Does it ever get things wrong?",
+     "vi": ""
+    },
+    {
+     "id": "e289-d06",
+     "who": "B",
+     "en": "Sometimes it says things very confidently that aren't true.",
+     "vi": ""
+    },
+    {
+     "id": "e289-d07",
+     "who": "A",
+     "en": "So why trust it?",
+     "vi": ""
+    },
+    {
+     "id": "e289-d08",
+     "who": "B",
+     "en": "I don't, completely. I practice with it, and I check facts somewhere else.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the second speaker use the phone for?",
+     "options": [
+      "Practicing English",
+      "Playing games",
+      "Paying bills"
+     ],
+     "answer": "Practicing English"
+    },
+    {
+     "q": "What problem does the speaker mention?",
+     "options": [
+      "It can be wrong but sound sure",
+      "It costs too much",
+      "It is too slow"
+     ],
+     "answer": "It can be wrong but sound sure"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r289",
+   "text": "My mother, who grows mushrooms, was not impressed by artificial intelligence until a white spot appeared on her best trays. She took a photo and asked the program on my phone what it was. It named a disease at once, in a calm and friendly voice, and told her to throw everything away. She stared at the screen. Then she took the phone to the window, turned the tray to the light and took a second photo. This time the program said that it was probably nothing and that the growth looked healthy. \"Which are you?\" she asked it. It apologized and explained that it could not be certain from a picture, and that a specialist should look. \"That,\" said my mother, \"is the first sensible thing it has said.\" She now consults it often, in the way she consults my uncle: with interest, and without obeying.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the first answer tell her to do?",
+     "options": [
+      "Do nothing",
+      "Add more water",
+      "Throw everything away"
+     ],
+     "answer": "Throw everything away"
+    },
+    {
+     "q": "How does she use the program now?",
+     "options": [
+      "She does whatever it says",
+      "She never uses it",
+      "She listens but does not simply obey"
+     ],
+     "answer": "She listens but does not simply obey"
+    },
+    {
+     "q": "What did the program say about the second photo?",
+     "options": [
+      "It showed the same disease",
+      "It was probably nothing",
+      "It was too dark"
+     ],
+     "answer": "It was probably nothing"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi dùng AI để luyện tiếng Anh.",
+    "answers": [
+     "I use AI to practice English.",
+     "I use AI to practice my English.",
+     "I am using AI to practice English."
+    ]
+   },
+   {
+    "vi": "Bạn không nên tin hết mọi điều nó nói.",
+    "answers": [
+     "You should not believe everything it says.",
+     "You should not trust everything it says."
+    ]
+   },
+   {
+    "audio_id": "e289-d03",
+    "answers": [
+     "Isn't it strange, talking to a machine?"
+    ]
+   },
+   {
+    "audio_id": "e289-d02",
+    "answers": [
+     "Every evening. It never gets bored of my mistakes."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Bạn dùng AI vào việc gì? Điều gì hay, điều gì đáng lo?",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trò chuyện về việc dùng AI để học và làm",
+  "role": "một người còn hoài nghi công nghệ"
+ },
+ "pron": {
+  "title": "Ngữ điệu khi không đồng tình",
+  "explain": "Nói chậm và mềm ở phần công nhận, nghỉ một nhịp rồi mới tới but. Nói cụt ngủn dễ nghe như gắt, dù chữ nghĩa rất lịch sự.",
+  "words": [
+   {
+    "id": "w49-01",
+    "en": "I see your point, but",
+    "ipa": "aɪ siː jʊr pɔɪnt bʌt"
+   },
+   {
+    "id": "w49-02",
+    "en": "that's true, but",
+    "ipa": "ðæts truː bʌt"
+   },
+   {
+    "id": "w49-03",
+    "en": "I'm not so sure",
+    "ipa": "aɪm nɑːt soʊ ʃʊr"
+   },
+   {
+    "id": "w49-04",
+    "en": "do you really think so",
+    "ipa": "duː juː ˈriəli θɪŋk soʊ"
+   }
+  ]
+ }
+}

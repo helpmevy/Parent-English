@@ -1,269 +1,459 @@
 {
-  "day": 34,
-  "month": 2,
-  "type": "learn",
-  "level": "A1+",
-  "title": "Đi làm, đi học, phương tiện",
-  "hero": "🛵",
-  "goal": "Cuối ngày bạn có thể: hỏi và nói cách đi lại hằng ngày.",
-  "vocab": [
-    {
-      "id": "d034-v01",
-      "en": "bus",
-      "vi": "xe buýt",
-      "pron_vi": "bắs",
-      "emoji": "🚌"
-    },
-    {
-      "id": "d034-v02",
-      "en": "motorbike",
-      "vi": "xe máy",
-      "pron_vi": "mô-tơ-baik",
-      "emoji": "🛵"
-    },
-    {
-      "id": "d034-v03",
-      "en": "car",
-      "vi": "ô tô",
-      "pron_vi": "ca",
-      "emoji": "🚗"
-    },
-    {
-      "id": "d034-v04",
-      "en": "bicycle",
-      "vi": "xe đạp",
-      "pron_vi": "bai-xi-cồ",
-      "emoji": "🚲"
-    },
-    {
-      "id": "d034-v05",
-      "en": "on foot",
-      "vi": "đi bộ",
-      "pron_vi": "ôn phút",
-      "emoji": "🚶"
-    },
-    {
-      "id": "d034-v06",
-      "en": "traffic",
-      "vi": "giao thông, kẹt xe",
-      "pron_vi": "tra-phíc",
-      "emoji": "🚦"
-    },
-    {
-      "id": "d034-v07",
-      "en": "ride",
-      "vi": "đi (xe máy, xe đạp)",
-      "pron_vi": "rai-đ",
-      "emoji": "🏍️"
-    },
-    {
-      "id": "d034-v08",
-      "en": "take",
-      "vi": "mất (thời gian), đi (xe)",
-      "pron_vi": "têik",
-      "emoji": "⏱️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d034-p01",
-      "en": "How do you go to work?",
-      "vi": "Bạn đi làm bằng gì?",
-      "reply_en": "I go by motorbike."
-    },
-    {
-      "id": "d034-p02",
-      "en": "It takes thirty minutes.",
-      "vi": "Mất ba mươi phút.",
-      "reply_en": "That's not far."
-    },
-    {
-      "id": "d034-p03",
-      "en": "I go to school on foot.",
-      "vi": "Tôi đi học bằng chân.",
-      "reply_en": "Good exercise."
-    },
-    {
-      "id": "d034-p04",
-      "en": "The traffic is bad in the morning.",
-      "vi": "Buổi sáng kẹt xe lắm.",
-      "reply_en": "I know."
-    }
-  ],
-  "grammar_tip": {
-    "title": "by + phương tiện",
-    "explain_vi": "Dùng by + phương tiện: by bus, by car, by bike (không có a/the). Đi bộ nói on foot.",
-    "examples": [
-      "by bus",
-      "by motorbike",
-      "on foot"
-    ]
+ "day": 34,
+ "month": 2,
+ "type": "learn",
+ "level": "A1",
+ "title": "Đại từ tân ngữ: me, him, her, us, them",
+ "hero": "🤲",
+ "goal": "Dùng đúng me, him, her, us, them sau động từ và giới từ.",
+ "vocab": [
+  {
+   "id": "e034-v01",
+   "en": "me",
+   "vi": "tôi (tân ngữ)",
+   "emoji": "🙋",
+   "ipa": "miː"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d034-v04",
-      "options": [
-        "bicycle",
-        "take",
-        "bus"
-      ],
-      "answer": "bicycle"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d034-v01",
-      "options": [
-        "bus",
-        "on foot",
-        "traffic"
-      ],
-      "answer": "bus"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d034-v08",
-      "options": [
-        "take",
-        "car",
-        "bicycle"
-      ],
-      "answer": "take"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d034-v06",
-      "options": [
-        "motorbike",
-        "traffic",
-        "car"
-      ],
-      "answer": "traffic"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "ride",
-          "đi (xe máy, xe đạp)"
-        ],
-        [
-          "take",
-          "mất (thời gian), đi (xe)"
-        ],
-        [
-          "traffic",
-          "giao thông, kẹt xe"
-        ],
-        [
-          "bicycle",
-          "xe đạp"
-        ],
-        [
-          "car",
-          "ô tô"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "đi bộ",
-      "options": [
-        "bicycle",
-        "bus",
-        "on foot"
-      ],
-      "answer": "on foot"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "giao thông, kẹt xe",
-      "options": [
-        "traffic",
-        "take",
-        "motorbike"
-      ],
-      "answer": "traffic"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn đi làm bằng gì?",
-      "words": [
-        "you",
-        "do",
-        "work?",
-        "go",
-        "to",
-        "How"
-      ],
-      "answer": "How do you go to work?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Mất ba mươi phút.",
-      "words": [
-        "takes",
-        "thirty",
-        "It",
-        "minutes."
-      ],
-      "answer": "It takes thirty minutes."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đi học bằng chân.",
-      "words": [
-        "on",
-        "school",
-        "foot.",
-        "go",
-        "I",
-        "to"
-      ],
-      "answer": "I go to school on foot."
-    },
-    {
-      "type": "arrange",
-      "vi": "Buổi sáng kẹt xe lắm.",
-      "words": [
-        "the",
-        "traffic",
-        "in",
-        "is",
-        "morning.",
-        "bad",
-        "The"
-      ],
-      "answer": "The traffic is bad in the morning."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How do ____ go to work?",
-      "options": [
-        "bus",
-        "traffic",
-        "you"
-      ],
-      "answer": "you"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "It takes thirty ____.",
-      "options": [
-        "car",
-        "minutes",
-        "ride"
-      ],
-      "answer": "minutes"
-    }
-  ],
-  "review_from": [
-    32,
-    33
-  ],
-  "speaking": {
-    "scenario_vi": "Hỏi và nói cách đi lại hằng ngày",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 34/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: Hỏi và nói cách đi lại hằng ngày\nTÌNH HUỐNG: Hỏi và nói cách đi lại hằng ngày. Bạn đóng vai đồng nghiệp; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): How do you go to work?; It takes thirty minutes.; I go to school on foot.; The traffic is bad in the morning.; bus; motorbike; car; bicycle\nCỤM CŨ CẦN GÀI LẠI: What time do you have lunch?; My mother cooks dinner.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e034-v02",
+   "en": "him",
+   "vi": "anh ấy (tân ngữ)",
+   "emoji": "👨",
+   "ipa": "hɪm"
+  },
+  {
+   "id": "e034-v03",
+   "en": "her",
+   "vi": "cô ấy (tân ngữ)",
+   "emoji": "👩",
+   "ipa": "hɜːr"
+  },
+  {
+   "id": "e034-v04",
+   "en": "us",
+   "vi": "chúng tôi (tân ngữ)",
+   "emoji": "👥",
+   "ipa": "ʌs"
+  },
+  {
+   "id": "e034-v05",
+   "en": "them",
+   "vi": "họ (tân ngữ)",
+   "emoji": "👪",
+   "ipa": "ðɛm"
+  },
+  {
+   "id": "e034-v06",
+   "en": "know",
+   "vi": "biết, quen",
+   "emoji": "🧠",
+   "ipa": "noʊ"
+  },
+  {
+   "id": "e034-v07",
+   "en": "need",
+   "vi": "cần",
+   "emoji": "🆘",
+   "ipa": "niːd"
+  },
+  {
+   "id": "e034-v08",
+   "en": "tell",
+   "vi": "kể, bảo",
+   "emoji": "💬",
+   "ipa": "tɛl"
+  },
+  {
+   "id": "e034-v09",
+   "en": "give",
+   "vi": "đưa, cho",
+   "emoji": "🎁",
+   "ipa": "ɡɪv"
+  },
+  {
+   "id": "e034-v10",
+   "en": "miss",
+   "vi": "nhớ (ai đó)",
+   "emoji": "💭",
+   "ipa": "mɪs"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e034-p01",
+   "en": "Can you help me?",
+   "vi": "Bạn giúp tôi được không?",
+   "reply_en": "Sure. What do you need?"
+  },
+  {
+   "id": "e034-p02",
+   "en": "I call her every night.",
+   "vi": "Tối nào tôi cũng gọi cho cô ấy.",
+   "reply_en": "That's sweet."
+  },
+  {
+   "id": "e034-p03",
+   "en": "Do you know them?",
+   "vi": "Bạn có quen họ không?",
+   "reply_en": "Yes, they live near us."
+  },
+  {
+   "id": "e034-p04",
+   "en": "Please give it to him.",
+   "vi": "Làm ơn đưa nó cho anh ấy.",
+   "reply_en": "Okay, I will."
+  }
+ ],
+ "grammar_tip": {
+  "title": "me, him, her, us, them",
+  "explain_vi": "Đứng trước động từ là I, he, she, we, they. Đứng sau động từ hoặc giới từ là me, him, her, us, them.",
+  "examples": [
+   "I love him.",
+   "She helps us.",
+   "This is for them."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e034-v01",
+   "say": "me",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "kể, bảo",
+    "họ (tân ngữ)",
+    "tôi (tân ngữ)"
+   ],
+   "answer": "tôi (tân ngữ)",
+   "show": "me: tôi (tân ngữ)"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e034-v02",
+   "say": "him",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "anh ấy (tân ngữ)",
+    "tôi (tân ngữ)",
+    "biết, quen"
+   ],
+   "answer": "anh ấy (tân ngữ)",
+   "show": "him: anh ấy (tân ngữ)"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e034-v09",
+   "say": "give",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "them",
+    "give",
+    "him"
+   ],
+   "answer": "give",
+   "show": "give: đưa, cho"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e034-v10",
+   "say": "miss",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "me",
+    "them",
+    "miss"
+   ],
+   "answer": "miss",
+   "show": "miss: nhớ (ai đó)"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "give",
+     "đưa, cho"
+    ],
+    [
+     "need",
+     "cần"
+    ],
+    [
+     "tell",
+     "kể, bảo"
+    ],
+    [
+     "miss",
+     "nhớ (ai đó)"
+    ],
+    [
+     "know",
+     "biết, quen"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "chúng tôi (tân ngữ)",
+   "options": [
+    "miss",
+    "tell",
+    "us"
+   ],
+   "answer": "us"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "cần",
+   "options": [
+    "us",
+    "need",
+    "her"
+   ],
+   "answer": "need"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My mother is far away. I miss ___.",
+   "options": [
+    "her",
+    "she",
+    "hers"
+   ],
+   "answer": "her",
+   "show": "My mother is far away. I miss her."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He is my friend. I often call ___.",
+   "options": [
+    "him",
+    "his",
+    "he"
+   ],
+   "answer": "him",
+   "show": "He is my friend. I often call him."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We are hungry. Can you cook for ___?",
+   "options": [
+    "we",
+    "our",
+    "us"
+   ],
+   "answer": "us",
+   "show": "We are hungry. Can you cook for us?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "These are my parents. I love ___.",
+   "options": [
+    "they",
+    "them",
+    "their"
+   ],
+   "answer": "them",
+   "show": "These are my parents. I love them."
+  },
+  {
+   "type": "arrange",
+   "vi": "Làm ơn đưa nó cho anh ấy.",
+   "words": [
+    "to",
+    "Please",
+    "it",
+    "him",
+    "give"
+   ],
+   "answer": "Please give it to him",
+   "show": "Please give it to him.",
+   "also": [
+    "give it to him please"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn có quen họ không?",
+   "words": [
+    "you",
+    "do",
+    "know",
+    "them"
+   ],
+   "answer": "do you know them",
+   "show": "Do you know them?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e034-p01",
+   "say": "Can you help me?",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Can you help me?"
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e034-d01",
+     "who": "A",
+     "en": "Who is that man? Do you know him?",
+     "vi": "Người đàn ông kia là ai? Bạn quen không?"
+    },
+    {
+     "id": "e034-d02",
+     "who": "B",
+     "en": "Yes. He's my neighbor. I often help him.",
+     "vi": "Có. Hàng xóm của mình đấy. Mình hay giúp chú ấy."
+    },
+    {
+     "id": "e034-d03",
+     "who": "A",
+     "en": "And his wife?",
+     "vi": "Còn vợ chú ấy?"
+    },
+    {
+     "id": "e034-d04",
+     "who": "B",
+     "en": "I like her very much. She gives us vegetables.",
+     "vi": "Mình quý cô ấy lắm. Cô hay cho nhà mình rau."
+    },
+    {
+     "id": "e034-d05",
+     "who": "A",
+     "en": "That's kind of her.",
+     "vi": "Cô ấy tốt quá."
+    },
+    {
+     "id": "e034-d06",
+     "who": "B",
+     "en": "Yes, and we often invite them for dinner.",
+     "vi": "Ừ, nhà mình hay mời cô chú ăn tối."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Người đàn ông đó là ai?",
+     "options": [
+      "thầy giáo",
+      "bố",
+      "hàng xóm"
+     ],
+     "answer": "hàng xóm"
+    },
+    {
+     "q": "Người vợ hay cho gì?",
+     "options": [
+      "hoa",
+      "cá",
+      "rau"
+     ],
+     "answer": "rau"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r034",
+   "text": "My daughter studies in another city. I miss her very much. I call her every Sunday and she tells me about her week. Her friends are nice. She likes them. Her teacher helps her, too.",
+   "vi": "Con gái tôi học ở thành phố khác. Tôi nhớ con lắm. Chủ nhật nào tôi cũng gọi và con kể cho tôi nghe cả tuần. Bạn bè con dễ thương, con quý họ. Thầy giáo cũng giúp con.",
+   "questions": [
+    {
+     "q": "Người viết gọi con khi nào?",
+     "options": [
+      "mỗi ngày",
+      "thứ Bảy",
+      "Chủ nhật"
+     ],
+     "answer": "Chủ nhật"
+    },
+    {
+     "q": "Ai giúp cô con gái?",
+     "options": [
+      "hàng xóm",
+      "bố",
+      "thầy giáo"
+     ],
+     "answer": "thầy giáo"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn giúp tôi được không?",
+    "answers": [
+     "Can you help me?",
+     "Could you help me?"
+    ]
+   },
+   {
+    "vi": "Tôi nhớ họ.",
+    "answers": [
+     "I miss them."
+    ]
+   },
+   {
+    "audio_id": "e034-d03",
+    "answers": [
+     "And his wife?"
+    ]
+   },
+   {
+    "audio_id": "e034-d06",
+    "answers": [
+     "Yes, and we often invite them for dinner."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "I call her every night.",
+    "Please give it to him."
+   ],
+   "size": "3 câu",
+   "words": 14
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể về người thân: giúp ai, gọi ai, nhớ ai",
+  "role": "một người bạn thân"
+ },
+ "pron": {
+  "title": "Đuôi -s của động từ",
+  "explain": "He works đọc /s/, she lives đọc /z/, he watches thêm âm /ɪz/. Đừng nuốt đuôi này, người nghe sẽ tưởng sai ngữ pháp.",
+  "words": [
+   {
+    "id": "w06-01",
+    "en": "works",
+    "ipa": "wɜːrks"
+   },
+   {
+    "id": "w06-02",
+    "en": "lives",
+    "ipa": "lɪvz"
+   },
+   {
+    "id": "w06-03",
+    "en": "watches",
+    "ipa": "ˈwɑːtʃɪz"
+   },
+   {
+    "id": "w06-04",
+    "en": "goes",
+    "ipa": "ɡoʊz"
+   },
+   {
+    "id": "w06-05",
+    "en": "likes",
+    "ipa": "laɪks"
+   },
+   {
+    "id": "w06-06",
+    "en": "washes",
+    "ipa": "ˈwɑːʃɪz"
+   }
+  ]
+ }
 }

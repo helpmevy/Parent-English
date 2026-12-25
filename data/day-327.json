@@ -1,0 +1,476 @@
+{
+ "day": 327,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Giới thiệu món Việt",
+ "hero": "🥢",
+ "goal": "Tả nguyên liệu, hương vị, cách ăn và hỏi dị ứng.",
+ "vocab": [
+  {
+   "id": "e327-v01",
+   "en": "chewy",
+   "vi": "dai dai",
+   "emoji": "🍡",
+   "ipa": "tʃuːi"
+  },
+  {
+   "id": "e327-v02",
+   "en": "crispy",
+   "vi": "giòn rụm",
+   "emoji": "🥓",
+   "ipa": "ˈkrɪspi"
+  },
+  {
+   "id": "e327-v03",
+   "en": "savory",
+   "vi": "đậm đà vị mặn",
+   "emoji": "🧂",
+   "ipa": "ˈseɪvəri"
+  },
+  {
+   "id": "e327-v04",
+   "en": "tangy",
+   "vi": "chua thanh",
+   "emoji": "🍋",
+   "ipa": "ˈtæŋi"
+  },
+  {
+   "id": "e327-v05",
+   "en": "fermented",
+   "vi": "được ủ lên men",
+   "emoji": "🫙",
+   "ipa": "fɜːrˈmɛntɪd"
+  },
+  {
+   "id": "e327-v06",
+   "en": "steamed",
+   "vi": "được hấp chín",
+   "emoji": "♨️",
+   "ipa": "stiːmd"
+  },
+  {
+   "id": "e327-v07",
+   "en": "wrap",
+   "vi": "cuốn lại",
+   "emoji": "🌯",
+   "ipa": "ræp"
+  },
+  {
+   "id": "e327-v08",
+   "en": "garnish",
+   "vi": "rau bày trên món",
+   "emoji": "🌱",
+   "ipa": "ˈɡɑːrnɪʃ"
+  },
+  {
+   "id": "e327-v09",
+   "en": "herbs",
+   "vi": "rau thơm",
+   "emoji": "🌿",
+   "ipa": "ɜːrbz"
+  },
+  {
+   "id": "e327-v10",
+   "en": "local specialty",
+   "vi": "đặc sản vùng",
+   "emoji": "🏵️",
+   "ipa": "ˈloʊkəl ˈspɛʃəlti"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e327-p01",
+   "en": "It's a kind of rice pancake with shrimp.",
+   "vi": "Đó là một loại bánh bột gạo có tôm.",
+   "reply_en": "Is it fried?"
+  },
+  {
+   "id": "e327-p02",
+   "en": "You wrap it in lettuce and dip it in the sauce.",
+   "vi": "Cuốn trong xà lách rồi chấm nước mắm.",
+   "reply_en": "With my hands?"
+  },
+  {
+   "id": "e327-p03",
+   "en": "It tastes sour and a little sweet.",
+   "vi": "Vị chua chua, hơi ngọt.",
+   "reply_en": "I like that."
+  },
+  {
+   "id": "e327-p04",
+   "en": "Are you allergic to anything?",
+   "vi": "Anh chị có dị ứng món gì không?",
+   "reply_en": "Only peanuts."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Tả món ăn",
+  "explain_vi": "It's a kind of... made from... served with... It tastes + tính từ. You eat it by + V-ing.",
+  "examples": [
+   "It's made from sticky rice.",
+   "It's usually served cold."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e327-v04",
+   "say": "tangy",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chua thanh",
+    "rau bày trên món",
+    "được ủ lên men"
+   ],
+   "answer": "chua thanh",
+   "show": "tangy: chua thanh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e327-v09",
+   "say": "herbs",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chua thanh",
+    "giòn rụm",
+    "rau thơm"
+   ],
+   "answer": "rau thơm",
+   "show": "herbs: rau thơm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e327-v06",
+   "say": "steamed",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "steamed",
+    "wrap",
+    "savory"
+   ],
+   "answer": "steamed",
+   "show": "steamed: được hấp chín"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e327-v08",
+   "say": "garnish",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "herbs",
+    "garnish",
+    "savory"
+   ],
+   "answer": "garnish",
+   "show": "garnish: rau bày trên món"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "steamed",
+     "được hấp chín"
+    ],
+    [
+     "herbs",
+     "rau thơm"
+    ],
+    [
+     "tangy",
+     "chua thanh"
+    ],
+    [
+     "wrap",
+     "cuốn lại"
+    ],
+    [
+     "garnish",
+     "rau bày trên món"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "được ủ lên men",
+   "options": [
+    "wrap",
+    "herbs",
+    "fermented"
+   ],
+   "answer": "fermented"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "dai dai",
+   "options": [
+    "chewy",
+    "tangy",
+    "steamed"
+   ],
+   "answer": "chewy"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The soup ___ sour and spicy.",
+   "options": [
+    "taste",
+    "tastes",
+    "tasting"
+   ],
+   "answer": "tastes",
+   "show": "The soup tastes sour and spicy."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's usually served ___ fresh herbs.",
+   "options": [
+    "with",
+    "from",
+    "by"
+   ],
+   "answer": "with",
+   "show": "It's usually served with fresh herbs."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It's a kind of cake made ___ rice flour.",
+   "options": [
+    "at",
+    "from",
+    "by"
+   ],
+   "answer": "from",
+   "show": "It's a kind of cake made from rice flour."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm allergic ___ shellfish.",
+   "options": [
+    "of",
+    "to",
+    "with"
+   ],
+   "answer": "to",
+   "show": "I'm allergic to shellfish."
+  },
+  {
+   "type": "arrange",
+   "vi": "Anh chị có dị ứng món gì không?",
+   "words": [
+    "to",
+    "you",
+    "anything",
+    "Are",
+    "allergic"
+   ],
+   "answer": "Are you allergic to anything",
+   "show": "Are you allergic to anything?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Đó là một loại bánh bột gạo có tôm.",
+   "words": [
+    "shrimp",
+    "with",
+    "of",
+    "a",
+    "rice",
+    "pancake",
+    "kind",
+    "it's"
+   ],
+   "answer": "it's a kind of rice pancake with shrimp",
+   "show": "It's a kind of rice pancake with shrimp."
+  },
+  {
+   "type": "type",
+   "audio_id": "e327-p03",
+   "say": "It tastes sour and a little sweet.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It tastes sour and a little sweet."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e327-d01",
+     "who": "A",
+     "en": "What's this one, in the banana leaf?",
+     "vi": ""
+    },
+    {
+     "id": "e327-d02",
+     "who": "B",
+     "en": "That's fermented pork. It's a local specialty.",
+     "vi": ""
+    },
+    {
+     "id": "e327-d03",
+     "who": "A",
+     "en": "Fermented. Is it cooked?",
+     "vi": ""
+    },
+    {
+     "id": "e327-d04",
+     "who": "B",
+     "en": "Not with heat. The salt and time do the work.",
+     "vi": ""
+    },
+    {
+     "id": "e327-d05",
+     "who": "A",
+     "en": "How does it taste?",
+     "vi": ""
+    },
+    {
+     "id": "e327-d06",
+     "who": "B",
+     "en": "Sour and salty, with a bit of garlic and chili.",
+     "vi": ""
+    },
+    {
+     "id": "e327-d07",
+     "who": "A",
+     "en": "I'll be brave. How do I eat it?",
+     "vi": ""
+    },
+    {
+     "id": "e327-d08",
+     "who": "B",
+     "en": "Unwrap it, put it on a herb leaf and eat it with your drink. Slowly, the first time.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What is the dish wrapped in?",
+     "options": [
+      "A banana leaf",
+      "Plastic",
+      "Paper"
+     ],
+     "answer": "A banana leaf"
+    },
+    {
+     "q": "Is it cooked with heat?",
+     "options": [
+      "No, salt and time prepare it",
+      "Yes, it is steamed",
+      "Yes, it is fried"
+     ],
+     "answer": "No, salt and time prepare it"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r327",
+   "text": "My guest from Canada wished to know what was in everything. This is a reasonable wish until one arrives at a bowl of noodle soup from Hue. I began with confidence. Beef, pork, thick round noodles. Lemongrass. Then there was the small cube of something dark. I considered several words and chose honesty. \"It's blood,\" I said, \"which has been cooked until it is firm.\" There was a pause. He asked whether it was compulsory. I said that it was not, and moved it to my own bowl, where it was very welcome. He then told me about a dish from his mother's side that is made from the stomach of a sheep. I asked him what was in it, and it emerged that he did not know either, having refused to find out since the age of seven. After that we ate in great friendship.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the guest not want to eat?",
+     "options": [
+      "The beef",
+      "The noodles",
+      "The cube of cooked blood"
+     ],
+     "answer": "The cube of cooked blood"
+    },
+    {
+     "q": "What did the writer learn about the guest?",
+     "options": [
+      "He is a cook",
+      "He dislikes Vietnam",
+      "He too avoids knowing what is in one dish"
+     ],
+     "answer": "He too avoids knowing what is in one dish"
+    },
+    {
+     "q": "What is the Canadian family dish made from?",
+     "options": [
+      "Blood",
+      "The stomach of a sheep",
+      "Noodles"
+     ],
+     "answer": "The stomach of a sheep"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Món này được làm từ gạo nếp.",
+    "answers": [
+     "This dish is made from sticky rice.",
+     "This is made from sticky rice."
+    ]
+   },
+   {
+    "vi": "Bạn có bị dị ứng với đậu phộng không?",
+    "answers": [
+     "Are you allergic to peanuts?"
+    ]
+   },
+   {
+    "audio_id": "e327-d07",
+    "answers": [
+     "I'll be brave. How do I eat it?"
+    ]
+   },
+   {
+    "audio_id": "e327-d03",
+    "answers": [
+     "Fermented. Is it cooked?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Giới thiệu ba món Việt cho người chưa từng ăn: vị, nguyên liệu, cách ăn.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Gọi món giúp khách và giải thích từng món",
+  "role": "vị khách tò mò nhưng hơi kén ăn"
+ },
+ "pron": {
+  "title": "Âm /ʒ/",
+  "explain": "Chu môi như /ʃ/ nhưng rung dây thanh. Hay gặp trong usually, decision, pleasure. Tiếng Việt không có âm này nên phải nghe thật kỹ.",
+  "words": [
+   {
+    "id": "w55-01",
+    "en": "usually",
+    "ipa": "ˈjuːʒuːəli"
+   },
+   {
+    "id": "w55-02",
+    "en": "measure",
+    "ipa": "ˈmɛʒər"
+   },
+   {
+    "id": "w55-03",
+    "en": "decision",
+    "ipa": "dɪˈsɪʒən"
+   },
+   {
+    "id": "w55-04",
+    "en": "pleasure",
+    "ipa": "ˈplɛʒər"
+   },
+   {
+    "id": "w55-05",
+    "en": "television",
+    "ipa": "ˈtɛlɪˌvɪʒən"
+   },
+   {
+    "id": "w55-06",
+    "en": "Asia",
+    "ipa": "ˈeɪʒə"
+   }
+  ]
+ }
+}

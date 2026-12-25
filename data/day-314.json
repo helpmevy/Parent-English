@@ -1,0 +1,479 @@
+{
+ "day": 314,
+ "month": 11,
+ "type": "learn",
+ "level": "B1+",
+ "title": "Kinh nghiệm và thành tích",
+ "hero": "🏅",
+ "goal": "Kể việc đã làm bằng con số và kết quả cụ thể.",
+ "vocab": [
+  {
+   "id": "e314-v01",
+   "en": "experience",
+   "vi": "kinh nghiệm",
+   "emoji": "🧓",
+   "ipa": "ɪkˈspɪriəns"
+  },
+  {
+   "id": "e314-v02",
+   "en": "responsibility",
+   "vi": "trách nhiệm",
+   "emoji": "🎒",
+   "ipa": "rɪˌspɑːnsəˈbɪlɪti"
+  },
+  {
+   "id": "e314-v03",
+   "en": "qualification",
+   "vi": "bằng cấp chuyên môn",
+   "emoji": "🎓",
+   "ipa": "ˌkwɑːlɪfɪˈkeɪʃən"
+  },
+  {
+   "id": "e314-v04",
+   "en": "get promoted",
+   "vi": "được thăng chức",
+   "emoji": "🪜",
+   "ipa": "ɡɛt prəˈmoʊtɪd"
+  },
+  {
+   "id": "e314-v05",
+   "en": "lead a team",
+   "vi": "dẫn dắt một nhóm",
+   "emoji": "🧭",
+   "ipa": "liːd ə tiːm"
+  },
+  {
+   "id": "e314-v06",
+   "en": "cut costs",
+   "vi": "giảm chi phí",
+   "emoji": "✂️",
+   "ipa": "kʌt kɔːsts"
+  },
+  {
+   "id": "e314-v07",
+   "en": "launch",
+   "vi": "cho ra mắt",
+   "emoji": "🚀",
+   "ipa": "lɑːntʃ"
+  },
+  {
+   "id": "e314-v08",
+   "en": "track record",
+   "vi": "bề dày thành tích",
+   "emoji": "🛤️",
+   "ipa": "træk ˈrɛkərd"
+  },
+  {
+   "id": "e314-v09",
+   "en": "award",
+   "vi": "giải thưởng",
+   "emoji": "🥇",
+   "ipa": "əˈwɔːrd"
+  },
+  {
+   "id": "e314-v10",
+   "en": "reference",
+   "vi": "người giới thiệu",
+   "emoji": "📇",
+   "ipa": "ˈrɛfrəns"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e314-p01",
+   "en": "I have eight years of experience in catering.",
+   "vi": "Tôi có tám năm kinh nghiệm nấu tiệc.",
+   "reply_en": "In what role?"
+  },
+  {
+   "id": "e314-p02",
+   "en": "I got promoted after two years.",
+   "vi": "Làm hai năm thì tôi được thăng chức.",
+   "reply_en": "To what?"
+  },
+  {
+   "id": "e314-p03",
+   "en": "We cut waste by a third.",
+   "vi": "Chúng tôi giảm được một phần ba lãng phí.",
+   "reply_en": "How did you do it?"
+  },
+  {
+   "id": "e314-p04",
+   "en": "I'm proud of what the team achieved.",
+   "vi": "Tôi tự hào về điều cả nhóm làm được.",
+   "reply_en": "And what was your part?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "have done và did khi kể kinh nghiệm",
+  "explain_vi": "Nói chung chung dùng hiện tại hoàn thành: I've led teams. Việc cụ thể có mốc thời gian dùng quá khứ đơn: In 2024 I led six cooks.",
+  "examples": [
+   "I've worked in three kitchens.",
+   "I joined in 2022."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e314-v07",
+   "say": "launch",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "người giới thiệu",
+    "cho ra mắt",
+    "giải thưởng"
+   ],
+   "answer": "cho ra mắt",
+   "show": "launch: cho ra mắt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e314-v01",
+   "say": "experience",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "người giới thiệu",
+    "kinh nghiệm",
+    "cho ra mắt"
+   ],
+   "answer": "kinh nghiệm",
+   "show": "experience: kinh nghiệm"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e314-v10",
+   "say": "reference",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "reference",
+    "experience",
+    "responsibility"
+   ],
+   "answer": "reference",
+   "show": "reference: người giới thiệu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e314-v05",
+   "say": "lead a team",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "launch",
+    "qualification",
+    "lead a team"
+   ],
+   "answer": "lead a team",
+   "show": "lead a team: dẫn dắt một nhóm"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "qualification",
+     "bằng cấp chuyên môn"
+    ],
+    [
+     "track record",
+     "bề dày thành tích"
+    ],
+    [
+     "experience",
+     "kinh nghiệm"
+    ],
+    [
+     "responsibility",
+     "trách nhiệm"
+    ],
+    [
+     "get promoted",
+     "được thăng chức"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "giảm chi phí",
+   "options": [
+    "award",
+    "launch",
+    "cut costs"
+   ],
+   "answer": "cut costs"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "được thăng chức",
+   "options": [
+    "get promoted",
+    "reference",
+    "experience"
+   ],
+   "answer": "get promoted"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Sales increased ___ twenty percent.",
+   "options": [
+    "of",
+    "with",
+    "by"
+   ],
+   "answer": "by",
+   "show": "Sales increased by twenty percent."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I was responsible for ___ new staff.",
+   "options": [
+    "train",
+    "to train",
+    "training"
+   ],
+   "answer": "training",
+   "show": "I was responsible for training new staff."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ worked in sales since 2020.",
+   "options": [
+    "have",
+    "am",
+    "did"
+   ],
+   "answer": "have",
+   "show": "I have worked in sales since 2020."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "In 2023 I ___ a new menu.",
+   "options": [
+    "launched",
+    "launching",
+    "have launched"
+   ],
+   "answer": "launched",
+   "show": "In 2023 I launched a new menu."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi tự hào về điều cả nhóm làm được.",
+   "words": [
+    "of",
+    "I'm",
+    "what",
+    "the",
+    "proud",
+    "team",
+    "achieved"
+   ],
+   "answer": "I'm proud of what the team achieved",
+   "show": "I'm proud of what the team achieved."
+  },
+  {
+   "type": "arrange",
+   "vi": "Làm hai năm thì tôi được thăng chức.",
+   "words": [
+    "got",
+    "I",
+    "after",
+    "promoted",
+    "two",
+    "years"
+   ],
+   "answer": "I got promoted after two years",
+   "show": "I got promoted after two years."
+  },
+  {
+   "type": "type",
+   "audio_id": "e314-p03",
+   "say": "We cut waste by a third.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We cut waste by a third."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e314-d01",
+     "who": "A",
+     "en": "Tell me about your last job.",
+     "vi": ""
+    },
+    {
+     "id": "e314-d02",
+     "who": "B",
+     "en": "I managed a small hotel kitchen for four years.",
+     "vi": ""
+    },
+    {
+     "id": "e314-d03",
+     "who": "A",
+     "en": "What did you achieve there?",
+     "vi": ""
+    },
+    {
+     "id": "e314-d04",
+     "who": "B",
+     "en": "We cut food waste by nearly half.",
+     "vi": ""
+    },
+    {
+     "id": "e314-d05",
+     "who": "A",
+     "en": "How?",
+     "vi": ""
+    },
+    {
+     "id": "e314-d06",
+     "who": "B",
+     "en": "We started counting what came back on the plates. Nobody was eating the cucumber.",
+     "vi": ""
+    },
+    {
+     "id": "e314-d07",
+     "who": "A",
+     "en": "Did you save much money?",
+     "vi": ""
+    },
+    {
+     "id": "e314-d08",
+     "who": "B",
+     "en": "About five million a month, and made some very unhappy cucumber farmers.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What did the speaker manage?",
+     "options": [
+      "A shop",
+      "A hotel kitchen",
+      "A cucumber farm"
+     ],
+     "answer": "A hotel kitchen"
+    },
+    {
+     "q": "How was waste reduced?",
+     "options": [
+      "By closing on Mondays",
+      "By serving less rice",
+      "By checking what was left on plates"
+     ],
+     "answer": "By checking what was left on plates"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r314",
+   "text": "When I applied to be the manager of a guesthouse, I believed that I had no experience at all. I had left school early and had spent eighteen years \"at home\". My friend, who is a nurse, made me sit down with a pencil. For eighteen years, she pointed out, I had run a household of nine people. I had planned every meal on a small budget, looked after two very old people, settled quarrels, kept accounts in a notebook and organized a wedding for four hundred guests when the original caterer disappeared on the morning itself. \"Put the wedding first,\" she said. I wrote it in clear sentences with numbers: four hundred guests, six hours' notice, no complaints. The owner read my letter and asked only about that line. He did not ask where I had gone to school. I start on Monday.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the writer first believe?",
+     "options": [
+      "School mattered very little",
+      "The job was too easy",
+      "There was no experience to write about"
+     ],
+     "answer": "There was no experience to write about"
+    },
+    {
+     "q": "Which achievement interested the owner?",
+     "options": [
+      "Keeping a notebook",
+      "Organizing a large wedding at short notice",
+      "Training as a nurse"
+     ],
+     "answer": "Organizing a large wedding at short notice"
+    },
+    {
+     "q": "How many people did the writer cook for at the wedding?",
+     "options": [
+      "Eighteen",
+      "Four hundred",
+      "Nine"
+     ],
+     "answer": "Four hundred"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi có năm năm kinh nghiệm làm bếp.",
+    "answers": [
+     "I have five years of experience as a cook.",
+     "I have five years of kitchen experience.",
+     "I have five years of experience working in kitchens.",
+     "I have five years of experience in cooking."
+    ]
+   },
+   {
+    "vi": "Tôi làm việc ở đó từ năm 2020.",
+    "answers": [
+     "I have worked there since 2020.",
+     "I have been working there since 2020."
+    ]
+   },
+   {
+    "audio_id": "e314-d02",
+    "answers": [
+     "I managed a small hotel kitchen for four years."
+    ]
+   },
+   {
+    "audio_id": "e314-d01",
+    "answers": [
+     "Tell me about your last job."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết về một thành tích của bạn, có con số hoặc kết quả cụ thể.",
+   "size": "80–100 từ",
+   "words": 75
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Trình bày kinh nghiệm cho người tuyển dụng",
+  "role": "một quản lý muốn thấy bằng chứng"
+ },
+ "pron": {
+  "title": "Nối âm với you",
+  "explain": "Khi nói nhanh, did you thành /ˈdɪdʒə/, would you thành /ˈwʊdʒə/. Nghe quen để không bị hụt; lúc nói thì nối nhẹ là đủ.",
+  "words": [
+   {
+    "id": "w53-01",
+    "en": "did you",
+    "ipa": "dɪd juː"
+   },
+   {
+    "id": "w53-02",
+    "en": "would you",
+    "ipa": "wʊd juː"
+   },
+   {
+    "id": "w53-03",
+    "en": "could you",
+    "ipa": "kʊd juː"
+   },
+   {
+    "id": "w53-04",
+    "en": "don't you",
+    "ipa": "doʊnt juː"
+   },
+   {
+    "id": "w53-05",
+    "en": "can't you",
+    "ipa": "kænt juː"
+   },
+   {
+    "id": "w53-06",
+    "en": "what did you do",
+    "ipa": "wʌt dɪd juː duː"
+   }
+  ]
+ }
+}

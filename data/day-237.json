@@ -1,0 +1,473 @@
+{
+ "day": 237,
+ "month": 8,
+ "type": "learn",
+ "level": "B1",
+ "title": "Trao đổi với giáo viên",
+ "hero": "🧑‍🏫",
+ "goal": "Hỏi tình hình con, nêu lo ngại và cùng tìm cách.",
+ "vocab": [
+  {
+   "id": "e237-v01",
+   "en": "concern",
+   "vi": "mối băn khoăn",
+   "emoji": "😟",
+   "ipa": "kənˈsɜːrn"
+  },
+  {
+   "id": "e237-v02",
+   "en": "withdrawn",
+   "vi": "thu mình lại",
+   "emoji": "🐚",
+   "ipa": "wɪθˈdrɔːn"
+  },
+  {
+   "id": "e237-v03",
+   "en": "bully",
+   "vi": "kẻ bắt nạt",
+   "emoji": "😡",
+   "ipa": "ˈbʊli"
+  },
+  {
+   "id": "e237-v04",
+   "en": "concentrate",
+   "vi": "tập trung",
+   "emoji": "🎯",
+   "ipa": "ˈkɑːnsənˌtreɪt"
+  },
+  {
+   "id": "e237-v05",
+   "en": "confidence",
+   "vi": "lòng tự tin",
+   "emoji": "😎",
+   "ipa": "ˈkɑːnfɪdəns"
+  },
+  {
+   "id": "e237-v06",
+   "en": "participate",
+   "vi": "tham gia phát biểu",
+   "emoji": "🙋",
+   "ipa": "pɑːrˈtɪsɪˌpeɪt"
+  },
+  {
+   "id": "e237-v07",
+   "en": "improvement",
+   "vi": "sự tiến bộ rõ",
+   "emoji": "📈",
+   "ipa": "ɪmˈpruːvmənt"
+  },
+  {
+   "id": "e237-v08",
+   "en": "homeroom teacher",
+   "vi": "giáo viên chủ nhiệm",
+   "emoji": "👩‍🏫",
+   "ipa": "ˈhoʊmruːm ˈtiːtʃər"
+  },
+  {
+   "id": "e237-v09",
+   "en": "keep an eye on",
+   "vi": "để mắt tới",
+   "emoji": "👀",
+   "ipa": "kiːp æn aɪ ɔːn"
+  },
+  {
+   "id": "e237-v10",
+   "en": "group project",
+   "vi": "bài tập nhóm",
+   "emoji": "🧩",
+   "ipa": "ɡruːp ˈprɑːdʒɛkt"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e237-p01",
+   "en": "I'm a bit concerned about Khoa.",
+   "vi": "Tôi hơi băn khoăn về cháu Khoa.",
+   "reply_en": "What have you noticed?"
+  },
+  {
+   "id": "e237-p02",
+   "en": "He doesn't seem to enjoy school lately.",
+   "vi": "Dạo này cháu có vẻ không thích đi học.",
+   "reply_en": "Since when?"
+  },
+  {
+   "id": "e237-p03",
+   "en": "Is there anything we can do at home?",
+   "vi": "Ở nhà chúng tôi làm được gì không?",
+   "reply_en": "Read with him."
+  },
+  {
+   "id": "e237-p04",
+   "en": "Thank you for keeping an eye on him.",
+   "vi": "Cảm ơn cô đã để mắt tới cháu.",
+   "reply_en": "Of course."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Nêu lo ngại cho khéo",
+  "explain_vi": "I'm a bit concerned that..., I've noticed that..., He doesn't seem to... Đừng trách ngay, hãy hỏi: Have you noticed anything at school?",
+  "examples": [
+   "I've noticed he's very quiet.",
+   "Is there anything I should know?"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e237-v03",
+   "say": "bully",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "kẻ bắt nạt",
+    "tập trung",
+    "bài tập nhóm"
+   ],
+   "answer": "kẻ bắt nạt",
+   "show": "bully: kẻ bắt nạt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e237-v07",
+   "say": "improvement",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "bài tập nhóm",
+    "sự tiến bộ rõ",
+    "lòng tự tin"
+   ],
+   "answer": "sự tiến bộ rõ",
+   "show": "improvement: sự tiến bộ rõ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e237-v05",
+   "say": "confidence",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "concentrate",
+    "confidence",
+    "improvement"
+   ],
+   "answer": "confidence",
+   "show": "confidence: lòng tự tin"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e237-v02",
+   "say": "withdrawn",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "concern",
+    "withdrawn",
+    "confidence"
+   ],
+   "answer": "withdrawn",
+   "show": "withdrawn: thu mình lại"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "keep an eye on",
+     "để mắt tới"
+    ],
+    [
+     "bully",
+     "kẻ bắt nạt"
+    ],
+    [
+     "group project",
+     "bài tập nhóm"
+    ],
+    [
+     "withdrawn",
+     "thu mình lại"
+    ],
+    [
+     "confidence",
+     "lòng tự tin"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "để mắt tới",
+   "options": [
+    "homeroom teacher",
+    "withdrawn",
+    "keep an eye on"
+   ],
+   "answer": "keep an eye on"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bài tập nhóm",
+   "options": [
+    "group project",
+    "homeroom teacher",
+    "improvement"
+   ],
+   "answer": "group project"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Could you keep an ___ on her?",
+   "options": [
+    "look",
+    "eye",
+    "view"
+   ],
+   "answer": "eye",
+   "show": "Could you keep an eye on her?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I've noticed that he ___ very tired.",
+   "options": [
+    "is",
+    "to be",
+    "being"
+   ],
+   "answer": "is",
+   "show": "I've noticed that he is very tired."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She doesn't seem ___ happy at the moment.",
+   "options": [
+    "be",
+    "to be",
+    "being"
+   ],
+   "answer": "to be",
+   "show": "She doesn't seem to be happy at the moment."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I'm worried ___ my son's reading.",
+   "options": [
+    "about",
+    "of",
+    "for"
+   ],
+   "answer": "about",
+   "show": "I'm worried about my son's reading."
+  },
+  {
+   "type": "arrange",
+   "vi": "Ở nhà chúng tôi làm được gì không?",
+   "words": [
+    "we",
+    "do",
+    "can",
+    "is",
+    "home",
+    "at",
+    "there",
+    "anything"
+   ],
+   "answer": "is there anything we can do at home",
+   "show": "Is there anything we can do at home?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi hơi băn khoăn về cháu Khoa.",
+   "words": [
+    "about",
+    "I'm",
+    "Khoa",
+    "bit",
+    "a",
+    "concerned"
+   ],
+   "answer": "I'm a bit concerned about Khoa",
+   "show": "I'm a bit concerned about Khoa."
+  },
+  {
+   "type": "type",
+   "audio_id": "e237-p01",
+   "say": "I'm a bit concerned about Khoa.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I'm a bit concerned about Khoa."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e237-d01",
+     "who": "A",
+     "en": "Thank you for coming in. How can I help?",
+     "vi": ""
+    },
+    {
+     "id": "e237-d02",
+     "who": "B",
+     "en": "I'm a bit concerned. Mai says she hates school now.",
+     "vi": ""
+    },
+    {
+     "id": "e237-d03",
+     "who": "A",
+     "en": "I've noticed she's been quieter. When did it start?",
+     "vi": ""
+    },
+    {
+     "id": "e237-d04",
+     "who": "B",
+     "en": "About a month ago. Has anything happened?",
+     "vi": ""
+    },
+    {
+     "id": "e237-d05",
+     "who": "A",
+     "en": "Her best friend moved to another class.",
+     "vi": ""
+    },
+    {
+     "id": "e237-d06",
+     "who": "B",
+     "en": "I didn't know that. Does she play with anyone?",
+     "vi": ""
+    },
+    {
+     "id": "e237-d07",
+     "who": "A",
+     "en": "She usually reads by herself. I could put her in a group project.",
+     "vi": ""
+    },
+    {
+     "id": "e237-d08",
+     "who": "B",
+     "en": "That would help. And I'll invite a classmate over on Sunday.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why is Mai probably unhappy?",
+     "options": [
+      "The teacher is strict",
+      "She has too much homework",
+      "Her best friend changed class"
+     ],
+     "answer": "Her best friend changed class"
+    },
+    {
+     "q": "What will the teacher do?",
+     "options": [
+      "Give her extra homework",
+      "Put her in a group project",
+      "Move her to another class"
+     ],
+     "answer": "Put her in a group project"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r237",
+   "text": "Note from school: \"Dear parents, I am pleased to say that Bao has made real improvement this semester. He concentrates better and now raises his hand, sometimes before I have asked a question. His confidence is growing. In our last group project, he made sure that everybody had a job, and he helped a new classmate who didn't know anyone. He is still in a hurry when he writes, so please ask him to read his work again before he hands it in. I would also ask you to make sure he sleeps enough. On Monday he took a short rest on his math book, and none of us wanted to wake him. With best wishes, Ms. Hanh\"",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What has improved?",
+     "options": [
+      "His concentration and confidence",
+      "Only his handwriting",
+      "Nothing at all"
+     ],
+     "answer": "His concentration and confidence"
+    },
+    {
+     "q": "What does the teacher ask for?",
+     "options": [
+      "A new math book",
+      "Enough sleep for him",
+      "Daily visits to school"
+     ],
+     "answer": "Enough sleep for him"
+    },
+    {
+     "q": "What did Bao do in the group project?",
+     "options": [
+      "He brought food for everyone",
+      "He made sure everyone had a job",
+      "He did all the work alone"
+     ],
+     "answer": "He made sure everyone had a job"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi hơi lo về việc học của con.",
+    "answers": [
+     "I am a bit worried about my child's studies.",
+     "I am a little concerned about my child's learning.",
+     "I am a bit concerned about my child's schoolwork."
+    ]
+   },
+   {
+    "vi": "Cô có nhận thấy điều gì không ạ?",
+    "answers": [
+     "Have you noticed anything?"
+    ]
+   },
+   {
+    "audio_id": "e237-d03",
+    "answers": [
+     "I've noticed she's been quieter. When did it start?"
+    ]
+   },
+   {
+    "audio_id": "e237-d04",
+    "answers": [
+     "About a month ago. Has anything happened?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết cho cô giáo: bạn lo điều gì về con và muốn trao đổi khi nào.",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Gặp cô chủ nhiệm vì con dạo này chán học",
+  "role": "cô giáo chủ nhiệm"
+ },
+ "pron": {
+  "title": "Nhịp điệu câu tiếng Anh",
+  "explain": "Âm nhấn cách nhau khá đều, âm không nhấn bị dồn nhanh vào giữa. Đừng đọc mọi âm tiết dài bằng nhau.",
+  "words": [
+   {
+    "id": "w40-01",
+    "en": "cats chase mice",
+    "ipa": "kæts tʃeɪs maɪs"
+   },
+   {
+    "id": "w40-02",
+    "en": "the cats are chasing the mice",
+    "ipa": "ðə kæts ɑːr ˈtʃeɪsɪŋ ðə maɪs"
+   },
+   {
+    "id": "w40-03",
+    "en": "I want to go",
+    "ipa": "aɪ wɑːnt tuː ɡoʊ"
+   },
+   {
+    "id": "w40-04",
+    "en": "tell me what you think",
+    "ipa": "tɛl miː wʌt juː θɪŋk"
+   },
+   {
+    "id": "w40-05",
+    "en": "what do you do",
+    "ipa": "wʌt duː juː duː"
+   }
+  ]
+ }
+}

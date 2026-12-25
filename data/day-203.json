@@ -1,0 +1,479 @@
+{
+ "day": 203,
+ "month": 7,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Đặt đại từ vào giữa cụm động từ",
+ "hero": "✂️",
+ "goal": "Đặt tân ngữ đúng chỗ khi nhờ vả.",
+ "vocab": [
+  {
+   "id": "e203-v01",
+   "en": "turn it down",
+   "vi": "vặn nhỏ nó đi",
+   "emoji": "🔉",
+   "ipa": "tɜːrn ɪt daʊn"
+  },
+  {
+   "id": "e203-v02",
+   "en": "pick it up",
+   "vi": "nhấc nó lên",
+   "emoji": "🤲",
+   "ipa": "pɪk ɪt ʌp"
+  },
+  {
+   "id": "e203-v03",
+   "en": "put it on",
+   "vi": "mặc nó vào",
+   "emoji": "🧥",
+   "ipa": "pʊt ɪt ɔːn"
+  },
+  {
+   "id": "e203-v04",
+   "en": "take it off",
+   "vi": "cởi nó ra",
+   "emoji": "🩳",
+   "ipa": "teɪk ɪt ɔːf"
+  },
+  {
+   "id": "e203-v05",
+   "en": "write it down",
+   "vi": "chép nó ra giấy",
+   "emoji": "📝",
+   "ipa": "raɪt ɪt daʊn"
+  },
+  {
+   "id": "e203-v06",
+   "en": "look it up",
+   "vi": "tra cứu nó",
+   "emoji": "🔎",
+   "ipa": "lʊk ɪt ʌp"
+  },
+  {
+   "id": "e203-v07",
+   "en": "give it back",
+   "vi": "trả nó lại",
+   "emoji": "↩️",
+   "ipa": "ɡɪv ɪt bæk"
+  },
+  {
+   "id": "e203-v08",
+   "en": "try it on",
+   "vi": "mặc thử nó",
+   "emoji": "👗",
+   "ipa": "traɪ ɪt ɔːn"
+  },
+  {
+   "id": "e203-v09",
+   "en": "fill it out",
+   "vi": "điền cho đầy đủ",
+   "emoji": "🖊️",
+   "ipa": "fɪl ɪt aʊt"
+  },
+  {
+   "id": "e203-v10",
+   "en": "think it over",
+   "vi": "cân nhắc kỹ",
+   "emoji": "🤔",
+   "ipa": "θɪŋk ɪt ˈoʊvər"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "e203-p01",
+   "en": "It's cold. Put your jacket on.",
+   "vi": "Lạnh đấy, mặc áo khoác vào.",
+   "reply_en": "In a minute."
+  },
+  {
+   "id": "e203-p02",
+   "en": "I don't know that word. I'll look it up.",
+   "vi": "Tôi không biết từ đó, để tôi tra.",
+   "reply_en": "Good habit."
+  },
+  {
+   "id": "e203-p03",
+   "en": "Here's the form. Please fill it out.",
+   "vi": "Đây là tờ khai, xin điền vào.",
+   "reply_en": "In English?"
+  },
+  {
+   "id": "e203-p04",
+   "en": "Let me think it over.",
+   "vi": "Để tôi cân nhắc đã.",
+   "reply_en": "Take your time."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Danh từ và đại từ",
+  "explain_vi": "Danh từ đặt được hai chỗ: turn off the TV hoặc turn the TV off. Đại từ chỉ đặt giữa: turn it off.",
+  "examples": [
+   "Try them on.",
+   "Give it back to me."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e203-v04",
+   "say": "take it off",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cởi nó ra",
+    "chép nó ra giấy",
+    "điền cho đầy đủ"
+   ],
+   "answer": "cởi nó ra",
+   "show": "take it off: cởi nó ra"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e203-v06",
+   "say": "look it up",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "cởi nó ra",
+    "tra cứu nó",
+    "mặc nó vào"
+   ],
+   "answer": "tra cứu nó",
+   "show": "look it up: tra cứu nó"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e203-v03",
+   "say": "put it on",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "take it off",
+    "put it on",
+    "try it on"
+   ],
+   "answer": "put it on",
+   "show": "put it on: mặc nó vào"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e203-v09",
+   "say": "fill it out",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "fill it out",
+    "pick it up",
+    "put it on"
+   ],
+   "answer": "fill it out",
+   "show": "fill it out: điền cho đầy đủ"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "take it off",
+     "cởi nó ra"
+    ],
+    [
+     "try it on",
+     "mặc thử nó"
+    ],
+    [
+     "turn it down",
+     "vặn nhỏ nó đi"
+    ],
+    [
+     "pick it up",
+     "nhấc nó lên"
+    ],
+    [
+     "write it down",
+     "chép nó ra giấy"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mặc thử nó",
+   "options": [
+    "try it on",
+    "give it back",
+    "fill it out"
+   ],
+   "answer": "try it on"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "trả nó lại",
+   "options": [
+    "put it on",
+    "give it back",
+    "look it up"
+   ],
+   "answer": "give it back"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "You've borrowed my pen. Please ___.",
+   "options": [
+    "give again it",
+    "give it back",
+    "give back it"
+   ],
+   "answer": "give it back",
+   "show": "You've borrowed my pen. Please give it back."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "If you don't know the word, ___.",
+   "options": [
+    "look it on",
+    "look up it",
+    "look it up"
+   ],
+   "answer": "look it up",
+   "show": "If you don't know the word, look it up."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The radio is too loud. Could you turn ___?",
+   "options": [
+    "down it",
+    "it under",
+    "it down"
+   ],
+   "answer": "it down",
+   "show": "The radio is too loud. Could you turn it down?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "These shoes look nice. Can I try ___?",
+   "options": [
+    "them on",
+    "it on",
+    "on them"
+   ],
+   "answer": "them on",
+   "show": "These shoes look nice. Can I try them on?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Đây là tờ khai, xin điền vào.",
+   "words": [
+    "here's",
+    "fill",
+    "Please",
+    "form.",
+    "the",
+    "it",
+    "out"
+   ],
+   "answer": "here's the form. Please fill it out",
+   "show": "Here's the form. Please fill it out."
+  },
+  {
+   "type": "arrange",
+   "vi": "Lạnh đấy, mặc áo khoác vào.",
+   "words": [
+    "Put",
+    "jacket",
+    "it's",
+    "cold.",
+    "your",
+    "on"
+   ],
+   "answer": "it's cold. Put your jacket on",
+   "show": "It's cold. Put your jacket on."
+  },
+  {
+   "type": "type",
+   "audio_id": "e203-p03",
+   "say": "Here's the form. Please fill it out.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Here's the form. Please fill it out."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e203-d01",
+     "who": "A",
+     "en": "Can you do me a few favors? My hands are covered in flour.",
+     "vi": ""
+    },
+    {
+     "id": "e203-d02",
+     "who": "B",
+     "en": "Sure. What do you need?",
+     "vi": ""
+    },
+    {
+     "id": "e203-d03",
+     "who": "A",
+     "en": "The phone's ringing. Can you pick it up?",
+     "vi": ""
+    },
+    {
+     "id": "e203-d04",
+     "who": "B",
+     "en": "Too late. It was your sister.",
+     "vi": ""
+    },
+    {
+     "id": "e203-d05",
+     "who": "A",
+     "en": "Write her number down for me, would you?",
+     "vi": ""
+    },
+    {
+     "id": "e203-d06",
+     "who": "B",
+     "en": "Done. Now the oven's beeping.",
+     "vi": ""
+    },
+    {
+     "id": "e203-d07",
+     "who": "A",
+     "en": "Turn it off, take the cake out and don't try it.",
+     "vi": ""
+    },
+    {
+     "id": "e203-d08",
+     "who": "B",
+     "en": "I'm just checking it. Somebody has to.",
+     "vi": ""
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Why can't the first speaker answer the phone?",
+     "options": [
+      "They are asleep",
+      "Their hands are covered in flour",
+      "The phone is upstairs"
+     ],
+     "answer": "Their hands are covered in flour"
+    },
+    {
+     "q": "What does the second speaker want to do with the cake?",
+     "options": [
+      "Taste it",
+      "Sell it",
+      "Throw it away"
+     ],
+     "answer": "Taste it"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r203",
+   "text": "My father's doctor gave him some advice and a form. \"Think it over,\" said the doctor, \"and fill it out when you're ready.\" My father took the form home. He put it on the table, picked it up, put it down again and looked up every word. Then he called me. We filled it out together, and afterwards we went out for ice cream. He said it was part of the treatment. On the way home, he asked me to write the whole day down for him. \"Everything?\" I asked. \"Everything,\" he said. \"The form, the doctor's tie, and the two kinds of ice cream. My memory is not what it used to be.\" So I wrote it down, and he put the paper in his wallet. Last week he opened that wallet, and I saw nine more pages, all in his own handwriting.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the doctor ask him to do?",
+     "options": [
+      "Stop eating candy",
+      "Stay in the hospital",
+      "Think about it and fill out a form"
+     ],
+     "answer": "Think about it and fill out a form"
+    },
+    {
+     "q": "What did they do after filling out the form?",
+     "options": [
+      "Went out for ice cream",
+      "Went to bed",
+      "Called the doctor"
+     ],
+     "answer": "Went out for ice cream"
+    },
+    {
+     "q": "Why did the father want the day written down?",
+     "options": [
+      "His memory was getting weaker",
+      "He wanted to send a letter",
+      "The doctor asked for it"
+     ],
+     "answer": "His memory was getting weaker"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tắt nó đi.",
+    "answers": [
+     "Turn it off.",
+     "Switch it off.",
+     "Please turn it off."
+    ]
+   },
+   {
+    "vi": "Tôi sẽ tra từ đó.",
+    "answers": [
+     "I will look it up.",
+     "I will look that word up.",
+     "I will look up that word."
+    ]
+   },
+   {
+    "audio_id": "e203-d04",
+    "answers": [
+     "Too late. It was your sister."
+    ]
+   },
+   {
+    "audio_id": "e203-d06",
+    "answers": [
+     "Done. Now the oven's beeping."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Nhờ người nhà làm bốn việc vặt. Dùng \"pick it up\", \"turn it off\"...",
+   "size": "5–6 câu",
+   "words": 45
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nhờ nhau một loạt việc vặt khi đang bận tay",
+  "role": "người nhà đang rảnh"
+ },
+ "pron": {
+  "title": "Nối phụ âm cuối với nguyên âm",
+  "explain": "Từ trước hết bằng phụ âm, từ sau bắt đầu bằng nguyên âm thì đọc dính liền: turn it off nghe như tur-ni-toff, pick it up nghe như pi-ki-tup. Đọc rời từng từ nghe rất cứng.",
+  "words": [
+   {
+    "id": "w34-01",
+    "en": "turn it off",
+    "ipa": "tɜːrn ɪt ɔːf"
+   },
+   {
+    "id": "w34-02",
+    "en": "pick it up",
+    "ipa": "pɪk ɪt ʌp"
+   },
+   {
+    "id": "w34-03",
+    "en": "put it on",
+    "ipa": "pʊt ɪt ɔːn"
+   },
+   {
+    "id": "w34-04",
+    "en": "look it up",
+    "ipa": "lʊk ɪt ʌp"
+   },
+   {
+    "id": "w34-05",
+    "en": "think about it",
+    "ipa": "θɪŋk əˈbaʊt ɪt"
+   },
+   {
+    "id": "w34-06",
+    "en": "run out of it",
+    "ipa": "rʌn aʊt ʌv ɪt"
+   }
+  ]
+ }
+}

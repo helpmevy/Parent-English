@@ -1,264 +1,468 @@
 {
-  "day": 169,
-  "month": 6,
-  "type": "learn",
-  "level": "B1",
-  "title": "Mô phỏng: ngày đầu ở nước ngoài",
-  "hero": "🌏",
-  "goal": "Cuối ngày bạn có thể: mô phỏng ngày đầu tiên sống ở nước ngoài.",
-  "vocab": [
-    {
-      "id": "d169-v01",
-      "en": "settle in",
-      "vi": "ổn định cuộc sống",
-      "emoji": "🌏"
-    },
-    {
-      "id": "d169-v02",
-      "en": "SIM card",
-      "vi": "thẻ SIM",
-      "emoji": "🌏"
-    },
-    {
-      "id": "d169-v03",
-      "en": "local bank",
-      "vi": "ngân hàng địa phương",
-      "emoji": "🌏"
-    },
-    {
-      "id": "d169-v04",
-      "en": "public transport",
-      "vi": "giao thông công cộng",
-      "emoji": "🌏"
-    },
-    {
-      "id": "d169-v05",
-      "en": "neighborhood",
-      "vi": "khu dân cư",
-      "emoji": "🌏"
-    },
-    {
-      "id": "d169-v06",
-      "en": "get used to",
-      "vi": "làm quen với",
-      "emoji": "🌏"
-    },
-    {
-      "id": "d169-v07",
-      "en": "homesick",
-      "vi": "nhớ nhà",
-      "emoji": "🌏"
-    },
-    {
-      "id": "d169-v08",
-      "en": "culture shock",
-      "vi": "sốc văn hóa",
-      "emoji": "🌏"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d169-p01",
-      "en": "I just arrived. Where can I buy a SIM card?",
-      "vi": "Tôi vừa đến. Tôi mua thẻ SIM ở đâu?",
-      "reply_en": "There's a shop over there."
-    },
-    {
-      "id": "d169-p02",
-      "en": "How does public transport work here?",
-      "vi": "Giao thông công cộng ở đây hoạt động thế nào?",
-      "reply_en": "You need a card."
-    },
-    {
-      "id": "d169-p03",
-      "en": "I'm still getting used to the food.",
-      "vi": "Tôi vẫn đang làm quen với món ăn.",
-      "reply_en": "It takes time."
-    },
-    {
-      "id": "d169-p04",
-      "en": "I feel a bit homesick.",
-      "vi": "Tôi hơi nhớ nhà.",
-      "reply_en": "That's normal."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Làm quen nơi mới",
-    "explain_vi": "Hỏi: Where can I...? How does ... work? Nói cảm giác: I'm getting used to..., I feel... Dùng get used to + V-ing/danh từ.",
-    "examples": [
-      "I'm getting used to the weather."
-    ]
+ "day": 169,
+ "month": 6,
+ "type": "learn",
+ "level": "A2+",
+ "title": "Thích, tránh, gợi ý: + V-ing",
+ "hero": "🎣",
+ "goal": "Nói sở thích và thói quen với động từ đi kèm V-ing.",
+ "vocab": [
+  {
+   "id": "e169-v01",
+   "en": "can't stand",
+   "vi": "không chịu nổi",
+   "emoji": "😖",
+   "ipa": "kænt stænd"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d169-v05",
-      "options": [
-        "neighborhood",
-        "homesick",
-        "culture shock"
-      ],
-      "answer": "neighborhood"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d169-v08",
-      "options": [
-        "get used to",
-        "culture shock",
-        "public transport"
-      ],
-      "answer": "culture shock"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d169-v03",
-      "options": [
-        "homesick",
-        "local bank",
-        "settle in"
-      ],
-      "answer": "local bank"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d169-v01",
-      "options": [
-        "settle in",
-        "culture shock",
-        "SIM card"
-      ],
-      "answer": "settle in"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "get used to",
-          "làm quen với"
-        ],
-        [
-          "SIM card",
-          "thẻ SIM"
-        ],
-        [
-          "culture shock",
-          "sốc văn hóa"
-        ],
-        [
-          "public transport",
-          "giao thông công cộng"
-        ],
-        [
-          "settle in",
-          "ổn định cuộc sống"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "khu dân cư",
-      "options": [
-        "settle in",
-        "neighborhood",
-        "get used to"
-      ],
-      "answer": "neighborhood"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "ngân hàng địa phương",
-      "options": [
-        "local bank",
-        "get used to",
-        "culture shock"
-      ],
-      "answer": "local bank"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi vừa đến. Tôi mua thẻ SIM ở đâu?",
-      "words": [
-        "I",
-        "SIM",
-        "I",
-        "a",
-        "Where",
-        "card?",
-        "buy",
-        "can",
-        "arrived.",
-        "just"
-      ],
-      "answer": "I just arrived. Where can I buy a SIM card?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Giao thông công cộng ở đây hoạt động thế nào?",
-      "words": [
-        "How",
-        "does",
-        "transport",
-        "public",
-        "work",
-        "here?"
-      ],
-      "answer": "How does public transport work here?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi vẫn đang làm quen với món ăn.",
-      "words": [
-        "the",
-        "food.",
-        "I'm",
-        "getting",
-        "used",
-        "to",
-        "still"
-      ],
-      "answer": "I'm still getting used to the food."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi hơi nhớ nhà.",
-      "words": [
-        "I",
-        "bit",
-        "a",
-        "homesick.",
-        "feel"
-      ],
-      "answer": "I feel a bit homesick."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I ____ arrived. Where can I buy a SIM card?",
-      "options": [
-        "neighborhood",
-        "just",
-        "homesick"
-      ],
-      "answer": "just"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "How does ____ transport work here?",
-      "options": [
-        "homesick",
-        "public",
-        "neighborhood"
-      ],
-      "answer": "public"
-    }
-  ],
-  "review_from": [
-    166,
-    167
-  ],
-  "speaking": {
-    "scenario_vi": "Mô phỏng ngày đầu tiên sống ở nước ngoài",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 169/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Mô phỏng ngày đầu tiên sống ở nước ngoài\nTÌNH HUỐNG: Mô phỏng ngày đầu tiên sống ở nước ngoài. Bạn đóng vai người địa phương thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I just arrived. Where can I buy a SIM card?; How does public transport work here?; I'm still getting used to the food.; I feel a bit homesick.; settle in; SIM card; local bank; public transport\nCỤM CŨ CẦN GÀI LẠI: I'm disappointed with the service.; I expected the room to be cleaner.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói gần như hoàn toàn bằng tiếng Anh như giao tiếp thật. Chỉ dùng tiếng Việt khi học viên thực sự không hiểu.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Nói với tốc độ gần tự nhiên, dùng cách nói đời thường. Thỉnh thoảng thử học viên bằng câu hỏi bất ngờ để luyện phản xạ."
+  {
+   "id": "e169-v02",
+   "en": "avoid",
+   "vi": "né tránh",
+   "emoji": "🚧",
+   "ipa": "əˈvɔɪd"
+  },
+  {
+   "id": "e169-v03",
+   "en": "imagine",
+   "vi": "tưởng tượng",
+   "emoji": "💭",
+   "ipa": "ɪˈmædʒɪn"
+  },
+  {
+   "id": "e169-v04",
+   "en": "suggest",
+   "vi": "đề xuất",
+   "emoji": "💡",
+   "ipa": "səˈdʒɛst"
+  },
+  {
+   "id": "e169-v05",
+   "en": "knitting",
+   "vi": "đan len",
+   "emoji": "🧶",
+   "ipa": "ˈnɪtɪŋ"
+  },
+  {
+   "id": "e169-v06",
+   "en": "window shopping",
+   "vi": "đi ngắm hàng",
+   "emoji": "🛍️",
+   "ipa": "ˈwɪndoʊ ˈʃɑːpɪŋ"
+  },
+  {
+   "id": "e169-v07",
+   "en": "ironing",
+   "vi": "là quần áo",
+   "emoji": "👕",
+   "ipa": "ˈaɪərnɪŋ"
+  },
+  {
+   "id": "e169-v08",
+   "en": "doing the dishes",
+   "vi": "rửa bát",
+   "emoji": "🍽️",
+   "ipa": "duːɪŋ ðə ˈdɪʃɪz"
+  },
+  {
+   "id": "e169-v09",
+   "en": "crossword",
+   "vi": "trò ô chữ",
+   "emoji": "🧩",
+   "ipa": "ˈkrɔːswɜːrd"
+  },
+  {
+   "id": "e169-v10",
+   "en": "wool",
+   "vi": "len sợi",
+   "emoji": "🐑",
+   "ipa": "wʊl"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e169-p01",
+   "en": "I enjoy cooking for other people.",
+   "vi": "Tôi thích nấu cho người khác ăn.",
+   "reply_en": "What do you cook?"
+  },
+  {
+   "id": "e169-p02",
+   "en": "I avoid driving at night.",
+   "vi": "Tôi tránh lái xe ban đêm.",
+   "reply_en": "That's sensible."
+  },
+  {
+   "id": "e169-p03",
+   "en": "Can you imagine living without a phone?",
+   "vi": "Bạn tưởng tượng nổi cảnh sống không điện thoại không?",
+   "reply_en": "Not really!"
+  },
+  {
+   "id": "e169-p04",
+   "en": "I suggest leaving early.",
+   "vi": "Tôi đề xuất đi sớm.",
+   "reply_en": "Good idea."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Động từ + V-ing",
+  "explain_vi": "enjoy, avoid, finish, keep, imagine, suggest, mind đi với V-ing, không dùng to phía sau.",
+  "examples": [
+   "I finished reading it.",
+   "He keeps asking."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e169-v01",
+   "say": "can't stand",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đi ngắm hàng",
+    "không chịu nổi",
+    "tưởng tượng"
+   ],
+   "answer": "không chịu nổi",
+   "show": "can't stand: không chịu nổi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e169-v09",
+   "say": "crossword",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "đan len",
+    "trò ô chữ",
+    "rửa bát"
+   ],
+   "answer": "trò ô chữ",
+   "show": "crossword: trò ô chữ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e169-v02",
+   "say": "avoid",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "avoid",
+    "imagine",
+    "ironing"
+   ],
+   "answer": "avoid",
+   "show": "avoid: né tránh"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e169-v03",
+   "say": "imagine",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "ironing",
+    "doing the dishes",
+    "imagine"
+   ],
+   "answer": "imagine",
+   "show": "imagine: tưởng tượng"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "crossword",
+     "trò ô chữ"
+    ],
+    [
+     "imagine",
+     "tưởng tượng"
+    ],
+    [
+     "can't stand",
+     "không chịu nổi"
+    ],
+    [
+     "ironing",
+     "là quần áo"
+    ],
+    [
+     "suggest",
+     "đề xuất"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "đi ngắm hàng",
+   "options": [
+    "imagine",
+    "window shopping",
+    "doing the dishes"
+   ],
+   "answer": "window shopping"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "rửa bát",
+   "options": [
+    "doing the dishes",
+    "imagine",
+    "avoid"
+   ],
+   "answer": "doing the dishes"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I enjoy ___ in the morning.",
+   "options": [
+    "walking",
+    "to walk",
+    "walk"
+   ],
+   "answer": "walking",
+   "show": "I enjoy walking in the morning."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She avoids ___ sugar.",
+   "options": [
+    "eating",
+    "to eat",
+    "eat"
+   ],
+   "answer": "eating",
+   "show": "She avoids eating sugar."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Have you finished ___ your report?",
+   "options": [
+    "wrote",
+    "writing",
+    "to write"
+   ],
+   "answer": "writing",
+   "show": "Have you finished writing your report?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He suggested ___ a taxi.",
+   "options": [
+    "taking",
+    "take",
+    "to take"
+   ],
+   "answer": "taking",
+   "show": "He suggested taking a taxi."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn tưởng tượng nổi cảnh sống không điện thoại không?",
+   "words": [
+    "Can",
+    "living",
+    "without",
+    "a",
+    "you",
+    "phone",
+    "imagine"
+   ],
+   "answer": "Can you imagine living without a phone",
+   "show": "Can you imagine living without a phone?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Tôi đề xuất đi sớm.",
+   "words": [
+    "suggest",
+    "leaving",
+    "early",
+    "I"
+   ],
+   "answer": "I suggest leaving early",
+   "show": "I suggest leaving early."
+  },
+  {
+   "type": "type",
+   "audio_id": "e169-p02",
+   "say": "I avoid driving at night.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "I avoid driving at night."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e169-d01",
+     "who": "A",
+     "en": "What do you enjoy doing on weekends?",
+     "vi": "Cuối tuần bạn thích làm gì?"
+    },
+    {
+     "id": "e169-d02",
+     "who": "B",
+     "en": "I love fishing. I can't imagine living far from the river.",
+     "vi": "Mình mê câu cá. Không tưởng tượng nổi cảnh sống xa sông."
+    },
+    {
+     "id": "e169-d03",
+     "who": "A",
+     "en": "Is there anything you avoid?",
+     "vi": "Có việc gì bạn né không?"
+    },
+    {
+     "id": "e169-d04",
+     "who": "B",
+     "en": "Ironing. I avoid wearing shirts because of it.",
+     "vi": "Là quần áo. Mình né mặc sơ mi vì nó."
+    },
+    {
+     "id": "e169-d05",
+     "who": "A",
+     "en": "My husband keeps suggesting buying a new iron.",
+     "vi": "Chồng mình cứ gợi ý mua bàn là mới."
+    },
+    {
+     "id": "e169-d06",
+     "who": "B",
+     "en": "Does he enjoy using it?",
+     "vi": "Anh ấy có thích là đồ không?"
+    },
+    {
+     "id": "e169-d07",
+     "who": "A",
+     "en": "He has never tried!",
+     "vi": "Anh ấy chưa thử bao giờ!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the second speaker love?",
+     "options": [
+      "Knitting",
+      "Crosswords",
+      "Fishing"
+     ],
+     "answer": "Fishing"
+    },
+    {
+     "q": "What does the second speaker avoid?",
+     "options": [
+      "Fishing",
+      "Cooking",
+      "Ironing"
+     ],
+     "answer": "Ironing"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r169",
+   "text": "My doctor suggested spending less time on my phone, so I started knitting. At first I kept dropping stitches and wanted to stop. Now I really enjoy sitting by the window with my wool. I've finished one scarf. It is very long, because I couldn't imagine how to end it. My husband suggested giving it to our tall neighbor, but I have a better plan. I'm going to keep knitting until it goes around the whole house! My granddaughter loves watching me. Yesterday she asked, \"Can you teach me?\" We sat together for two hours, and nobody touched a phone. She made something small and strange with three corners. She says it's a hat for the cat. The cat avoids wearing it.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did the doctor suggest?",
+     "options": [
+      "Sitting by the window",
+      "Using the phone less",
+      "Knitting a scarf"
+     ],
+     "answer": "Using the phone less"
+    },
+    {
+     "q": "Why is the scarf so long?",
+     "options": [
+      "It is for two people",
+      "The writer didn't know how to finish it",
+      "The writer is very tall"
+     ],
+     "answer": "The writer didn't know how to finish it"
+    },
+    {
+     "q": "What did the granddaughter make?",
+     "options": [
+      "A long scarf",
+      "A hat for the cat",
+      "A bag for her phone"
+     ],
+     "answer": "A hat for the cat"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Tôi thích đọc sách.",
+    "answers": [
+     "I enjoy reading books.",
+     "I enjoy reading."
+    ]
+   },
+   {
+    "vi": "Cô ấy tránh ra ngoài lúc trưa.",
+    "answers": [
+     "She avoids going out at noon."
+    ]
+   },
+   {
+    "audio_id": "e169-d05",
+    "answers": [
+     "My husband keeps suggesting buying a new iron."
+    ]
+   },
+   {
+    "audio_id": "e169-d04",
+    "answers": [
+     "Ironing. I avoid wearing shirts because of it."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết ba việc bạn thích làm và một việc bạn luôn né. Dùng động từ + V-ing.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Nói việc thích làm và việc né tránh",
+  "role": "một người bạn đang làm khảo sát vui"
+ },
+ "pron": {
+  "title": "Chữ câm",
+  "explain": "hour, honest không đọc h. know, write, walk, listen có chữ câm k, w, l, t. Đừng đọc theo mặt chữ.",
+  "words": [
+   {
+    "id": "w29-01",
+    "en": "hour",
+    "ipa": "aʊər"
+   },
+   {
+    "id": "w29-02",
+    "en": "honest",
+    "ipa": "ˈɑːnɪst"
+   },
+   {
+    "id": "w29-03",
+    "en": "know",
+    "ipa": "noʊ"
+   },
+   {
+    "id": "w29-04",
+    "en": "write",
+    "ipa": "raɪt"
+   },
+   {
+    "id": "w29-05",
+    "en": "walk",
+    "ipa": "wɔːk"
+   },
+   {
+    "id": "w29-06",
+    "en": "listen",
+    "ipa": "ˈlɪsən"
+   }
+  ]
+ }
 }

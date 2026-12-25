@@ -1,265 +1,468 @@
 {
-  "day": 136,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Kế hoạch nghề nghiệp",
-  "hero": "🚀",
-  "goal": "Cuối ngày bạn có thể: nói về mục tiêu nghề nghiệp.",
-  "vocab": [
-    {
-      "id": "d136-v01",
-      "en": "goal",
-      "vi": "mục tiêu",
-      "emoji": "🚀"
-    },
-    {
-      "id": "d136-v02",
-      "en": "career",
-      "vi": "sự nghiệp",
-      "emoji": "🚀"
-    },
-    {
-      "id": "d136-v03",
-      "en": "improve",
-      "vi": "cải thiện",
-      "emoji": "🚀"
-    },
-    {
-      "id": "d136-v04",
-      "en": "promotion",
-      "vi": "thăng chức",
-      "emoji": "🚀"
-    },
-    {
-      "id": "d136-v05",
-      "en": "I'm planning to",
-      "vi": "tôi đang dự định",
-      "emoji": "🚀"
-    },
-    {
-      "id": "d136-v06",
-      "en": "in five years",
-      "vi": "trong năm năm nữa",
-      "emoji": "🚀"
-    },
-    {
-      "id": "d136-v07",
-      "en": "hope to",
-      "vi": "hy vọng sẽ",
-      "emoji": "🚀"
-    },
-    {
-      "id": "d136-v08",
-      "en": "open my own business",
-      "vi": "mở doanh nghiệp riêng",
-      "emoji": "🚀"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d136-p01",
-      "en": "What are your goals for the future?",
-      "vi": "Mục tiêu tương lai của bạn là gì?",
-      "reply_en": "I want to improve my English."
-    },
-    {
-      "id": "d136-p02",
-      "en": "I'm planning to change jobs.",
-      "vi": "Tôi đang dự định đổi việc.",
-      "reply_en": "Really?"
-    },
-    {
-      "id": "d136-p03",
-      "en": "In five years, I hope to open my own shop.",
-      "vi": "Năm năm nữa tôi hy vọng mở cửa hàng riêng.",
-      "reply_en": "That's a good goal."
-    },
-    {
-      "id": "d136-p04",
-      "en": "I'm working hard to get a promotion.",
-      "vi": "Tôi đang cố gắng để được thăng chức.",
-      "reply_en": "Good luck."
-    }
-  ],
-  "grammar_tip": {
-    "title": "hope to / plan to / want to",
-    "explain_vi": "Các động từ + to + V: hope to, plan to, want to, would like to. Dùng để nói dự định: I hope to travel next year.",
-    "examples": [
-      "I plan to learn more."
-    ]
+ "day": 136,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Nơi mà: where",
+ "hero": "📍",
+ "goal": "Tả nơi chốn bằng việc diễn ra ở đó.",
+ "vocab": [
+  {
+   "id": "e136-v01",
+   "en": "bakery",
+   "vi": "tiệm bánh mì",
+   "emoji": "🥖",
+   "ipa": "ˈbeɪkəri"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d136-v05",
-      "options": [
-        "goal",
-        "I'm planning to",
-        "improve"
-      ],
-      "answer": "I'm planning to"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d136-v08",
-      "options": [
-        "open my own business",
-        "career",
-        "hope to"
-      ],
-      "answer": "open my own business"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d136-v06",
-      "options": [
-        "in five years",
-        "open my own business",
-        "I'm planning to"
-      ],
-      "answer": "in five years"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d136-v07",
-      "options": [
-        "in five years",
-        "promotion",
-        "hope to"
-      ],
-      "answer": "hope to"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "improve",
-          "cải thiện"
-        ],
-        [
-          "in five years",
-          "trong năm năm nữa"
-        ],
-        [
-          "goal",
-          "mục tiêu"
-        ],
-        [
-          "hope to",
-          "hy vọng sẽ"
-        ],
-        [
-          "open my own business",
-          "mở doanh nghiệp riêng"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "hy vọng sẽ",
-      "options": [
-        "promotion",
-        "improve",
-        "hope to"
-      ],
-      "answer": "hope to"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "cải thiện",
-      "options": [
-        "improve",
-        "goal",
-        "I'm planning to"
-      ],
-      "answer": "improve"
-    },
-    {
-      "type": "arrange",
-      "vi": "Mục tiêu tương lai của bạn là gì?",
-      "words": [
-        "the",
-        "goals",
-        "What",
-        "for",
-        "are",
-        "future?",
-        "your"
-      ],
-      "answer": "What are your goals for the future?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đang dự định đổi việc.",
-      "words": [
-        "I'm",
-        "jobs.",
-        "to",
-        "change",
-        "planning"
-      ],
-      "answer": "I'm planning to change jobs."
-    },
-    {
-      "type": "arrange",
-      "vi": "Năm năm nữa tôi hy vọng mở cửa hàng riêng.",
-      "words": [
-        "hope",
-        "five",
-        "to",
-        "shop.",
-        "years,",
-        "open",
-        "own",
-        "my",
-        "In",
-        "I"
-      ],
-      "answer": "In five years, I hope to open my own shop."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đang cố gắng để được thăng chức.",
-      "words": [
-        "working",
-        "get",
-        "promotion.",
-        "I'm",
-        "to",
-        "a",
-        "hard"
-      ],
-      "answer": "I'm working hard to get a promotion."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "What are your ____ for the future?",
-      "options": [
-        "goals",
-        "career",
-        "goal"
-      ],
-      "answer": "goals"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I'm planning to change ____.",
-      "options": [
-        "improve",
-        "promotion",
-        "jobs"
-      ],
-      "answer": "jobs"
-    }
-  ],
-  "review_from": [
-    134,
-    135
-  ],
-  "speaking": {
-    "scenario_vi": "Nói về mục tiêu nghề nghiệp",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 136/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Nói về mục tiêu nghề nghiệp\nTÌNH HUỐNG: Nói về mục tiêu nghề nghiệp. Bạn đóng vai một người bạn hỏi tương lai; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): What are your goals for the future?; I'm planning to change jobs.; In five years, I hope to open my own shop.; I'm working hard to get a promotion.; goal; career; improve; promotion\nCỤM CŨ CẦN GÀI LẠI: Tell me about yourself.; Why do you want this job?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e136-v02",
+   "en": "stadium",
+   "vi": "sân vận động",
+   "emoji": "🏟️",
+   "ipa": "ˈsteɪdiəm"
+  },
+  {
+   "id": "e136-v03",
+   "en": "preschool",
+   "vi": "trường mẫu giáo",
+   "emoji": "🧸",
+   "ipa": "ˈpriːskuːl"
+  },
+  {
+   "id": "e136-v04",
+   "en": "factory",
+   "vi": "nhà máy",
+   "emoji": "🏭",
+   "ipa": "ˈfæktəri"
+  },
+  {
+   "id": "e136-v05",
+   "en": "harbor",
+   "vi": "bến cảng",
+   "emoji": "⚓",
+   "ipa": "ˈhɑːrbər"
+  },
+  {
+   "id": "e136-v06",
+   "en": "church",
+   "vi": "nhà thờ",
+   "emoji": "⛪",
+   "ipa": "tʃɜːrtʃ"
+  },
+  {
+   "id": "e136-v07",
+   "en": "dry cleaner",
+   "vi": "tiệm giặt là",
+   "emoji": "👔",
+   "ipa": "draɪ ˈkliːnər"
+  },
+  {
+   "id": "e136-v08",
+   "en": "gym",
+   "vi": "phòng tập thể hình",
+   "emoji": "🏋️",
+   "ipa": "dʒɪm"
+  },
+  {
+   "id": "e136-v09",
+   "en": "playground",
+   "vi": "sân chơi",
+   "emoji": "🛝",
+   "ipa": "ˈpleɪɡraʊnd"
+  },
+  {
+   "id": "e136-v10",
+   "en": "town square",
+   "vi": "quảng trường thị trấn",
+   "emoji": "⛲",
+   "ipa": "taʊn skwɛr"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e136-p01",
+   "en": "This is the village where I was born.",
+   "vi": "Đây là ngôi làng nơi tôi sinh ra.",
+   "reply_en": "It's so green."
+  },
+  {
+   "id": "e136-p02",
+   "en": "It's a place where you can buy bread.",
+   "vi": "Đó là nơi mua được bánh mì.",
+   "reply_en": "A bakery!"
+  },
+  {
+   "id": "e136-p03",
+   "en": "Do you know a gym where I can do yoga?",
+   "vi": "Bạn biết phòng tập nào có tập yoga không?",
+   "reply_en": "There's one near the market."
+  },
+  {
+   "id": "e136-p04",
+   "en": "That's the school where my children study.",
+   "vi": "Đó là trường các con tôi học.",
+   "reply_en": "Is it a good one?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "where nối với nơi chốn",
+  "explain_vi": "where nghĩa là \"nơi mà\": the house where I live. Dùng để định nghĩa: It's a place where people...",
+  "examples": [
+   "a shop where they sell flowers",
+   "the city where we met"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e136-v01",
+   "say": "bakery",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "sân vận động",
+    "tiệm bánh mì",
+    "sân chơi"
+   ],
+   "answer": "tiệm bánh mì",
+   "show": "bakery: tiệm bánh mì"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e136-v10",
+   "say": "town square",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "quảng trường thị trấn",
+    "bến cảng",
+    "nhà thờ"
+   ],
+   "answer": "quảng trường thị trấn",
+   "show": "town square: quảng trường thị trấn"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e136-v05",
+   "say": "harbor",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "harbor",
+    "bakery",
+    "factory"
+   ],
+   "answer": "harbor",
+   "show": "harbor: bến cảng"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e136-v03",
+   "say": "preschool",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "harbor",
+    "preschool",
+    "church"
+   ],
+   "answer": "preschool",
+   "show": "preschool: trường mẫu giáo"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "town square",
+     "quảng trường thị trấn"
+    ],
+    [
+     "bakery",
+     "tiệm bánh mì"
+    ],
+    [
+     "factory",
+     "nhà máy"
+    ],
+    [
+     "playground",
+     "sân chơi"
+    ],
+    [
+     "preschool",
+     "trường mẫu giáo"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tiệm giặt là",
+   "options": [
+    "town square",
+    "church",
+    "dry cleaner"
+   ],
+   "answer": "dry cleaner"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "nhà thờ",
+   "options": [
+    "dry cleaner",
+    "gym",
+    "church"
+   ],
+   "answer": "church"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "A preschool is a place ___ small children learn and play.",
+   "options": [
+    "where",
+    "which",
+    "who"
+   ],
+   "answer": "where",
+   "show": "A preschool is a place where small children learn and play."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "This is the café ___ we first met.",
+   "options": [
+    "which",
+    "where",
+    "who"
+   ],
+   "answer": "where",
+   "show": "This is the café where we first met."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "A harbor is a place where ___ stop.",
+   "options": [
+    "trains",
+    "planes",
+    "ships"
+   ],
+   "answer": "ships",
+   "show": "A harbor is a place where ships stop."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The factory ___ my uncle works makes shoes.",
+   "options": [
+    "which",
+    "what",
+    "where"
+   ],
+   "answer": "where",
+   "show": "The factory where my uncle works makes shoes."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đó là trường các con tôi học.",
+   "words": [
+    "children",
+    "school",
+    "where",
+    "study",
+    "the",
+    "my",
+    "That's"
+   ],
+   "answer": "That's the school where my children study",
+   "show": "That's the school where my children study."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đó là nơi mua được bánh mì.",
+   "words": [
+    "can",
+    "where",
+    "a",
+    "buy",
+    "place",
+    "you",
+    "it's",
+    "bread"
+   ],
+   "answer": "it's a place where you can buy bread",
+   "show": "It's a place where you can buy bread."
+  },
+  {
+   "type": "type",
+   "audio_id": "e136-p04",
+   "say": "That's the school where my children study.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "That's the school where my children study."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e136-d01",
+     "who": "A",
+     "en": "Let's play a guessing game. It's a place where people go to get fit.",
+     "vi": "Chơi đoán nhé. Là nơi người ta đến để khỏe đẹp."
+    },
+    {
+     "id": "e136-d02",
+     "who": "B",
+     "en": "A gym! My turn. It's a place where ships stop.",
+     "vi": "Phòng tập! Đến mình. Là nơi tàu dừng."
+    },
+    {
+     "id": "e136-d03",
+     "who": "A",
+     "en": "A harbor. Now a hard one.",
+     "vi": "Bến cảng. Giờ câu khó."
+    },
+    {
+     "id": "e136-d04",
+     "who": "B",
+     "en": "I'm ready.",
+     "vi": "Mình sẵn sàng."
+    },
+    {
+     "id": "e136-d05",
+     "who": "A",
+     "en": "It's a place where you are always welcome, and the food is free.",
+     "vi": "Là nơi lúc nào cũng đón bạn, ăn không mất tiền."
+    },
+    {
+     "id": "e136-d06",
+     "who": "B",
+     "en": "That's my mother's house!",
+     "vi": "Nhà mẹ mình!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Where do people go to get fit?",
+     "options": [
+      "To a bakery",
+      "To a gym",
+      "To a harbor"
+     ],
+     "answer": "To a gym"
+    },
+    {
+     "q": "What is the answer to the hard question?",
+     "options": [
+      "Mother's house",
+      "A restaurant",
+      "A church"
+     ],
+     "answer": "Mother's house"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r136",
+   "text": "I grew up in a town where everyone knew everyone. There was a square where old men played chess, and a river where we swam every afternoon. The bakery where my mother worked is now a phone shop. I don't go back often, but it is still the place where I feel at home. Last spring I took my husband there for the first time. He is from a big city where nobody says hello. A woman who was selling vegetables looked at me and called my name. She remembered my school, my bike, and even my first dog. \"How does she know all that?\" he asked. \"This is a place where people remember,\" I said. He was very quiet on the way home.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "What did old men do in the square?",
+     "options": [
+      "Sold bread",
+      "Played chess",
+      "Swam"
+     ],
+     "answer": "Played chess"
+    },
+    {
+     "q": "What is in the old bakery now?",
+     "options": [
+      "A phone shop",
+      "Nothing",
+      "A café"
+     ],
+     "answer": "A phone shop"
+    },
+    {
+     "q": "Who called the writer's name?",
+     "options": [
+      "A woman selling vegetables",
+      "An old man in the square",
+      "A phone seller"
+     ],
+     "answer": "A woman selling vegetables"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Đây là nơi tôi làm việc.",
+    "answers": [
+     "This is where I work.",
+     "This is the place where I work."
+    ]
+   },
+   {
+    "vi": "Tôi cần một chỗ yên tĩnh để đọc sách.",
+    "answers": [
+     "I need a quiet place where I can read.",
+     "I need a quiet place to read.",
+     "I need somewhere quiet to read."
+    ]
+   },
+   {
+    "audio_id": "e136-d06",
+    "answers": [
+     "That's my mother's house!"
+    ]
+   },
+   {
+    "audio_id": "e136-d03",
+    "answers": [
+     "A harbor. Now a hard one."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Tả một nơi bạn hay đến. Dùng \"the place where...\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Chơi đoán địa điểm qua mô tả",
+  "role": "một người bạn chơi đoán chữ cùng tôi"
+ },
+ "pron": {
+  "title": "Phân biệt /v/, /w/, /b/",
+  "explain": "v: răng trên chạm nhẹ môi dưới rồi rung. w: chu tròn môi rồi mở. b: mím hai môi rồi bật.",
+  "words": [
+   {
+    "id": "w23-01",
+    "en": "vest",
+    "ipa": "vɛst"
+   },
+   {
+    "id": "w23-02",
+    "en": "west",
+    "ipa": "wɛst"
+   },
+   {
+    "id": "w23-03",
+    "en": "best",
+    "ipa": "bɛst"
+   },
+   {
+    "id": "w23-04",
+    "en": "vet",
+    "ipa": "vɛt"
+   },
+   {
+    "id": "w23-05",
+    "en": "wet",
+    "ipa": "wɛt"
+   },
+   {
+    "id": "w23-06",
+    "en": "bet",
+    "ipa": "bɛt"
+   }
+  ]
+ }
 }

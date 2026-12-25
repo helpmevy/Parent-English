@@ -1,262 +1,454 @@
 {
-  "day": 26,
-  "month": 1,
-  "type": "learn",
-  "level": "A1",
-  "title": "Đồ ăn thức uống",
-  "hero": "🍚",
-  "goal": "Cuối ngày bạn có thể: Nói thích và muốn ăn uống gì.",
-  "vocab": [
-    {
-      "id": "d026-v01",
-      "en": "rice",
-      "vi": "cơm, gạo",
-      "pron_vi": "rai-x",
-      "emoji": "🍚"
-    },
-    {
-      "id": "d026-v02",
-      "en": "bread",
-      "vi": "bánh mì",
-      "pron_vi": "bret",
-      "emoji": "🍞"
-    },
-    {
-      "id": "d026-v03",
-      "en": "egg",
-      "vi": "trứng",
-      "pron_vi": "eg",
-      "emoji": "🥚"
-    },
-    {
-      "id": "d026-v04",
-      "en": "chicken",
-      "vi": "thịt gà",
-      "pron_vi": "chi-kần",
-      "emoji": "🍗"
-    },
-    {
-      "id": "d026-v05",
-      "en": "fish",
-      "vi": "cá",
-      "pron_vi": "phis",
-      "emoji": "🐟"
-    },
-    {
-      "id": "d026-v06",
-      "en": "water",
-      "vi": "nước",
-      "pron_vi": "guo-tơ",
-      "emoji": "💧"
-    },
-    {
-      "id": "d026-v07",
-      "en": "coffee",
-      "vi": "cà phê",
-      "pron_vi": "cóp-phi",
-      "emoji": "☕"
-    },
-    {
-      "id": "d026-v08",
-      "en": "tea",
-      "vi": "trà",
-      "pron_vi": "ti",
-      "emoji": "🍵"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d026-p01",
-      "en": "I want some water.",
-      "vi": "Tôi muốn uống nước.",
-      "reply_en": "Here you are."
-    },
-    {
-      "id": "d026-p02",
-      "en": "I like rice and fish.",
-      "vi": "Tôi thích cơm và cá.",
-      "reply_en": "Me too!"
-    },
-    {
-      "id": "d026-p03",
-      "en": "Do you want tea or coffee?",
-      "vi": "Bạn muốn trà hay cà phê?",
-      "reply_en": "Coffee, please."
-    },
-    {
-      "id": "d026-p04",
-      "en": "I'm hungry.",
-      "vi": "Tôi đói.",
-      "reply_en": "Let's eat!"
-    }
-  ],
-  "grammar_tip": {
-    "title": "I want / I like",
-    "explain_vi": "I want + danh từ = tôi muốn. I like + danh từ = tôi thích. Dùng some cho đồ ăn uống không đếm được: some water.",
-    "examples": [
-      "I want some tea.",
-      "I like fish."
-    ]
+ "day": 26,
+ "month": 1,
+ "type": "learn",
+ "level": "A1",
+ "title": "Anh ấy, cô ấy làm gì? Thêm -s",
+ "hero": "👩‍🍳",
+ "goal": "Kể thói quen của người khác với -s và does.",
+ "vocab": [
+  {
+   "id": "e026-v01",
+   "en": "works",
+   "vi": "làm việc",
+   "emoji": "💼",
+   "ipa": "wɜːrks"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d026-v08",
-      "options": [
-        "water",
-        "coffee",
-        "tea"
-      ],
-      "answer": "tea"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d026-v01",
-      "options": [
-        "rice",
-        "tea",
-        "coffee"
-      ],
-      "answer": "rice"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d026-v04",
-      "options": [
-        "water",
-        "chicken",
-        "tea"
-      ],
-      "answer": "chicken"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d026-v02",
-      "options": [
-        "bread",
-        "tea",
-        "egg"
-      ],
-      "answer": "bread"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "rice",
-          "cơm, gạo"
-        ],
-        [
-          "bread",
-          "bánh mì"
-        ],
-        [
-          "fish",
-          "cá"
-        ],
-        [
-          "chicken",
-          "thịt gà"
-        ],
-        [
-          "tea",
-          "trà"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "cà phê",
-      "options": [
-        "fish",
-        "egg",
-        "coffee"
-      ],
-      "answer": "coffee"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "bánh mì",
-      "options": [
-        "water",
-        "bread",
-        "egg"
-      ],
-      "answer": "bread"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi muốn uống nước.",
-      "words": [
-        "want",
-        "water.",
-        "some",
-        "I"
-      ],
-      "answer": "I want some water."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi thích cơm và cá.",
-      "words": [
-        "like",
-        "I",
-        "rice",
-        "fish.",
-        "and"
-      ],
-      "answer": "I like rice and fish."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn muốn trà hay cà phê?",
-      "words": [
-        "Do",
-        "you",
-        "or",
-        "coffee?",
-        "want",
-        "tea"
-      ],
-      "answer": "Do you want tea or coffee?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đói.",
-      "words": [
-        "hungry.",
-        "I'm"
-      ],
-      "answer": "I'm hungry."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I want some ____.",
-      "options": [
-        "water",
-        "fish",
-        "rice"
-      ],
-      "answer": "water"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I like rice and ____.",
-      "options": [
-        "egg",
-        "rice",
-        "fish"
-      ],
-      "answer": "fish"
-    }
-  ],
-  "review_from": [
-    23,
-    25
-  ],
-  "speaking": {
-    "scenario_vi": "Bạn mời đi ăn: nói muốn ăn uống gì, đói hay khát",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh từ đầu, đang ở NGÀY 26/180 của lộ trình, trình độ A1.\n\nMỤC TIÊU HÔM NAY: Nói thích và muốn ăn uống gì.\nTÌNH HUỐNG: Bạn mời đi ăn: nói muốn ăn uống gì, đói hay khát. Bạn đóng vai người bạn mời đi ăn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I want some water.; I like rice and fish.; Do you want tea or coffee?; I'm hungry.; rice; bread; egg; chicken\nCỤM CŨ CẦN GÀI LẠI: How much is this?; That's too expensive.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Tháng này người học còn rất mới: giải thích gần như hoàn toàn bằng tiếng Việt. Chỉ phần đóng vai mới nói tiếng Anh, câu thật ngắn.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu bằng tiếng Việt, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e026-v02",
+   "en": "lives",
+   "vi": "sinh sống",
+   "emoji": "🏡",
+   "ipa": "lɪvz"
+  },
+  {
+   "id": "e026-v03",
+   "en": "studies",
+   "vi": "học tập",
+   "emoji": "📖",
+   "ipa": "ˈstʌdiz"
+  },
+  {
+   "id": "e026-v04",
+   "en": "watches TV",
+   "vi": "xem ti vi",
+   "emoji": "📺",
+   "ipa": "ˈwɑːtʃɪz ˌtiːˈviː"
+  },
+  {
+   "id": "e026-v05",
+   "en": "washes",
+   "vi": "rửa, giặt",
+   "emoji": "🧼",
+   "ipa": "ˈwɑːʃɪz"
+  },
+  {
+   "id": "e026-v06",
+   "en": "cleans",
+   "vi": "lau dọn",
+   "emoji": "🧹",
+   "ipa": "kliːnz"
+  },
+  {
+   "id": "e026-v07",
+   "en": "drives",
+   "vi": "lái xe",
+   "emoji": "🚙",
+   "ipa": "draɪvz"
+  },
+  {
+   "id": "e026-v08",
+   "en": "plays",
+   "vi": "chơi",
+   "emoji": "🎲",
+   "ipa": "pleɪz"
+  },
+  {
+   "id": "e026-v09",
+   "en": "helps",
+   "vi": "giúp đỡ",
+   "emoji": "🤝",
+   "ipa": "hɛlps"
+  },
+  {
+   "id": "e026-v10",
+   "en": "sleeps",
+   "vi": "ngủ",
+   "emoji": "🛌",
+   "ipa": "sliːps"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e026-p01",
+   "en": "Where does she live?",
+   "vi": "Cô ấy sống ở đâu?",
+   "reply_en": "She lives in Da Nang."
+  },
+  {
+   "id": "e026-p02",
+   "en": "He works in a hotel.",
+   "vi": "Anh ấy làm ở khách sạn.",
+   "reply_en": "Does he like it?"
+  },
+  {
+   "id": "e026-p03",
+   "en": "She doesn't watch TV.",
+   "vi": "Cô ấy không xem ti vi.",
+   "reply_en": "What does she do at night?"
+  },
+  {
+   "id": "e026-p04",
+   "en": "Does your son help at home?",
+   "vi": "Con trai bạn có giúp việc nhà không?",
+   "reply_en": "Yes, he washes the dishes."
+  }
+ ],
+ "grammar_tip": {
+  "title": "He, she, it + động từ có -s",
+  "explain_vi": "Câu khẳng định thêm -s hoặc -es: works, watches, studies. Hỏi và phủ định dùng does, doesn't, động từ trở về nguyên dạng.",
+  "examples": [
+   "She studies English.",
+   "Does he drive?",
+   "He doesn't smoke."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e026-v01",
+   "say": "works",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "ngủ",
+    "làm việc",
+    "lái xe"
+   ],
+   "answer": "làm việc",
+   "show": "works: làm việc"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e026-v08",
+   "say": "plays",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "chơi",
+    "sinh sống",
+    "giúp đỡ"
+   ],
+   "answer": "chơi",
+   "show": "plays: chơi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e026-v05",
+   "say": "washes",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "studies",
+    "sleeps",
+    "washes"
+   ],
+   "answer": "washes",
+   "show": "washes: rửa, giặt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e026-v04",
+   "say": "watches TV",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "washes",
+    "studies",
+    "watches TV"
+   ],
+   "answer": "watches TV",
+   "show": "watches TV: xem ti vi"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "cleans",
+     "lau dọn"
+    ],
+    [
+     "studies",
+     "học tập"
+    ],
+    [
+     "plays",
+     "chơi"
+    ],
+    [
+     "lives",
+     "sinh sống"
+    ],
+    [
+     "drives",
+     "lái xe"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "lau dọn",
+   "options": [
+    "cleans",
+    "plays",
+    "drives"
+   ],
+   "answer": "cleans"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "học tập",
+   "options": [
+    "plays",
+    "washes",
+    "studies"
+   ],
+   "answer": "studies"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ your father drive?",
+   "options": [
+    "Does",
+    "Is",
+    "Do"
+   ],
+   "answer": "Does",
+   "show": "Does your father drive?"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "My wife ___ in a school.",
+   "options": [
+    "working",
+    "works",
+    "work"
+   ],
+   "answer": "works",
+   "show": "My wife works in a school."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He ___ the dishes every night.",
+   "options": [
+    "washes",
+    "washing",
+    "wash"
+   ],
+   "answer": "washes",
+   "show": "He washes the dishes every night."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "She doesn't ___ TV.",
+   "options": [
+    "watches",
+    "watch",
+    "watching"
+   ],
+   "answer": "watch",
+   "show": "She doesn't watch TV."
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy sống ở đâu?",
+   "words": [
+    "does",
+    "she",
+    "live",
+    "Where"
+   ],
+   "answer": "Where does she live",
+   "show": "Where does she live?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Cô ấy không xem ti vi.",
+   "words": [
+    "watch",
+    "she",
+    "doesn't",
+    "TV"
+   ],
+   "answer": "she doesn't watch TV",
+   "show": "She doesn't watch TV."
+  },
+  {
+   "type": "type",
+   "audio_id": "e026-p03",
+   "say": "She doesn't watch TV.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "She doesn't watch TV."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e026-d01",
+     "who": "A",
+     "en": "What does your wife do?",
+     "vi": "Vợ anh làm gì?"
+    },
+    {
+     "id": "e026-d02",
+     "who": "B",
+     "en": "She's a nurse. She works at night.",
+     "vi": "Cô ấy là y tá. Cô ấy làm ca đêm."
+    },
+    {
+     "id": "e026-d03",
+     "who": "A",
+     "en": "Who cooks dinner?",
+     "vi": "Vậy ai nấu bữa tối?"
+    },
+    {
+     "id": "e026-d04",
+     "who": "B",
+     "en": "I cook, and my son washes the dishes.",
+     "vi": "Tôi nấu, con trai rửa bát."
+    },
+    {
+     "id": "e026-d05",
+     "who": "A",
+     "en": "Does your daughter help?",
+     "vi": "Con gái có giúp không?"
+    },
+    {
+     "id": "e026-d06",
+     "who": "B",
+     "en": "No, she doesn't. She's only two!",
+     "vi": "Không. Cháu mới hai tuổi!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "Vợ làm việc khi nào?",
+     "options": [
+      "ban đêm",
+      "buổi sáng",
+      "cuối tuần"
+     ],
+     "answer": "ban đêm"
+    },
+    {
+     "q": "Ai rửa bát?",
+     "options": [
+      "con trai",
+      "người chồng",
+      "con gái"
+     ],
+     "answer": "con trai"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r026",
+   "text": "Anna lives with her parents. Her father drives a taxi. Her mother works in a shop. Anna studies at a college. At night, she helps her mother and then watches a movie.",
+   "vi": "Anna sống với bố mẹ. Bố lái taxi. Mẹ làm ở cửa hàng. Anna học cao đẳng. Buổi tối em giúp mẹ rồi xem phim.",
+   "questions": [
+    {
+     "q": "Bố Anna làm gì?",
+     "options": [
+      "dạy học",
+      "lái taxi",
+      "bán hàng"
+     ],
+     "answer": "lái taxi"
+    },
+    {
+     "q": "Buổi tối Anna làm gì trước?",
+     "options": [
+      "đi ngủ",
+      "giúp mẹ",
+      "xem phim"
+     ],
+     "answer": "giúp mẹ"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Cô ấy sống ở Huế.",
+    "answers": [
+     "She lives in Hue."
+    ]
+   },
+   {
+    "vi": "Anh ấy có lái xe không?",
+    "answers": [
+     "Does he drive?"
+    ]
+   },
+   {
+    "audio_id": "e026-d03",
+    "answers": [
+     "Who cooks dinner?"
+    ]
+   },
+   {
+    "audio_id": "e026-d01",
+    "answers": [
+     "What does your wife do?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
+   "models": [
+    "He works in a hotel.",
+    "She doesn't watch TV."
+   ],
+   "size": "2 câu",
+   "words": 8
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Kể về một ngày của người thân",
+  "role": "một người bạn hỏi về gia đình tôi"
+ },
+ "pron": {
+  "title": "Trọng âm của từ",
+  "explain": "Mỗi từ dài có một âm tiết đọc to, rõ và dài hơn. Đọc sai trọng âm thì người nghe khó hiểu.",
+  "words": [
+   {
+    "id": "w05-01",
+    "en": "today",
+    "ipa": "təˈdeɪ"
+   },
+   {
+    "id": "w05-02",
+    "en": "teacher",
+    "ipa": "ˈtiːtʃər"
+   },
+   {
+    "id": "w05-03",
+    "en": "hotel",
+    "ipa": "hoʊˈtɛl"
+   },
+   {
+    "id": "w05-04",
+    "en": "banana",
+    "ipa": "bəˈnænə"
+   },
+   {
+    "id": "w05-05",
+    "en": "thirteen",
+    "ipa": "θɜːrˈtiːn"
+   },
+   {
+    "id": "w05-06",
+    "en": "thirty",
+    "ipa": "ˈθɜːrti"
+   }
+  ]
+ }
 }

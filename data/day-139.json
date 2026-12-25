@@ -1,261 +1,477 @@
 {
-  "day": 139,
-  "month": 5,
-  "type": "learn",
-  "level": "B1",
-  "title": "Đưa lời khuyên (should)",
-  "hero": "💡",
-  "goal": "Cuối ngày bạn có thể: cho và nhận lời khuyên.",
-  "vocab": [
-    {
-      "id": "d139-v01",
-      "en": "should",
-      "vi": "nên",
-      "emoji": "💡"
-    },
-    {
-      "id": "d139-v02",
-      "en": "shouldn't",
-      "vi": "không nên",
-      "emoji": "💡"
-    },
-    {
-      "id": "d139-v03",
-      "en": "had better",
-      "vi": "tốt hơn là nên",
-      "emoji": "💡"
-    },
-    {
-      "id": "d139-v04",
-      "en": "if I were you",
-      "vi": "nếu tôi là bạn",
-      "emoji": "💡"
-    },
-    {
-      "id": "d139-v05",
-      "en": "advice",
-      "vi": "lời khuyên",
-      "emoji": "💡"
-    },
-    {
-      "id": "d139-v06",
-      "en": "try",
-      "vi": "thử",
-      "emoji": "💡"
-    },
-    {
-      "id": "d139-v07",
-      "en": "I suggest",
-      "vi": "tôi đề nghị",
-      "emoji": "💡"
-    },
-    {
-      "id": "d139-v08",
-      "en": "it's a good idea to",
-      "vi": "nên thử là ý hay",
-      "emoji": "💡"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d139-p01",
-      "en": "You should talk to him.",
-      "vi": "Bạn nên nói chuyện với anh ấy.",
-      "reply_en": "Maybe you're right."
-    },
-    {
-      "id": "d139-p02",
-      "en": "If I were you, I would take a rest.",
-      "vi": "Nếu tôi là bạn, tôi sẽ nghỉ ngơi.",
-      "reply_en": "Thanks for the advice."
-    },
-    {
-      "id": "d139-p03",
-      "en": "You'd better not drive tonight.",
-      "vi": "Tối nay bạn không nên lái xe.",
-      "reply_en": "OK, I'll take a taxi."
-    },
-    {
-      "id": "d139-p04",
-      "en": "I suggest trying a different way.",
-      "vi": "Tôi đề nghị thử cách khác.",
-      "reply_en": "Good idea."
-    }
-  ],
-  "grammar_tip": {
-    "title": "If I were you...",
-    "explain_vi": "If I were you, I would + động từ: nếu tôi là bạn thì tôi sẽ... (đưa lời khuyên nhẹ nhàng). Dùng were cho mọi chủ ngữ trong mẫu này.",
-    "examples": [
-      "If I were you, I'd wait."
-    ]
+ "day": 139,
+ "month": 5,
+ "type": "learn",
+ "level": "A2",
+ "title": "Quá, đủ, đến mức: too, enough, so, such",
+ "hero": "🌡️",
+ "goal": "Nói mức độ và hệ quả của nó.",
+ "vocab": [
+  {
+   "id": "e139-v01",
+   "en": "spacious",
+   "vi": "rộng rãi",
+   "emoji": "🏠",
+   "ipa": "ˈspeɪʃəs"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d139-v03",
-      "options": [
-        "if I were you",
-        "shouldn't",
-        "had better"
-      ],
-      "answer": "had better"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d139-v04",
-      "options": [
-        "it's a good idea to",
-        "if I were you",
-        "I suggest"
-      ],
-      "answer": "if I were you"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d139-v05",
-      "options": [
-        "I suggest",
-        "advice",
-        "try"
-      ],
-      "answer": "advice"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d139-v01",
-      "options": [
-        "if I were you",
-        "should",
-        "had better"
-      ],
-      "answer": "should"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "I suggest",
-          "tôi đề nghị"
-        ],
-        [
-          "advice",
-          "lời khuyên"
-        ],
-        [
-          "try",
-          "thử"
-        ],
-        [
-          "if I were you",
-          "nếu tôi là bạn"
-        ],
-        [
-          "should",
-          "nên"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "lời khuyên",
-      "options": [
-        "should",
-        "advice",
-        "I suggest"
-      ],
-      "answer": "advice"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "nên",
-      "options": [
-        "if I were you",
-        "try",
-        "should"
-      ],
-      "answer": "should"
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn nên nói chuyện với anh ấy.",
-      "words": [
-        "talk",
-        "should",
-        "him.",
-        "to",
-        "You"
-      ],
-      "answer": "You should talk to him."
-    },
-    {
-      "type": "arrange",
-      "vi": "Nếu tôi là bạn, tôi sẽ nghỉ ngơi.",
-      "words": [
-        "you,",
-        "take",
-        "I",
-        "I",
-        "were",
-        "would",
-        "a",
-        "rest.",
-        "If"
-      ],
-      "answer": "If I were you, I would take a rest."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tối nay bạn không nên lái xe.",
-      "words": [
-        "You'd",
-        "not",
-        "drive",
-        "tonight.",
-        "better"
-      ],
-      "answer": "You'd better not drive tonight."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi đề nghị thử cách khác.",
-      "words": [
-        "suggest",
-        "I",
-        "a",
-        "different",
-        "trying",
-        "way."
-      ],
-      "answer": "I suggest trying a different way."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "You should talk to ____.",
-      "options": [
-        "try",
-        "advice",
-        "him"
-      ],
-      "answer": "him"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "If I were you, I would ____ a rest.",
-      "options": [
-        "should",
-        "take",
-        "try"
-      ],
-      "answer": "take"
-    }
-  ],
-  "review_from": [
-    136,
-    137
-  ],
-  "speaking": {
-    "scenario_vi": "Cho và nhận lời khuyên",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 139/180, trình độ B1.\n\nMỤC TIÊU HÔM NAY: Cho và nhận lời khuyên\nTÌNH HUỐNG: Cho và nhận lời khuyên. Bạn đóng vai một người bạn đang gặp khó khăn; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): You should talk to him.; If I were you, I would take a rest.; You'd better not drive tonight.; I suggest trying a different way.; should; shouldn't; had better; if I were you\nCỤM CŨ CẦN GÀI LẠI: I'm good at solving problems.; I'm not good at speaking in public.\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Nói chủ yếu bằng tiếng Anh. Chỉ dùng tiếng Việt khi học viên bí hoặc cần giải thích ngữ pháp.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Tăng dần tốc độ nói tự nhiên của bạn trong buổi. Thỉnh thoảng hỏi thêm Why? hoặc Can you give an example? để học viên nói dài hơn."
+  {
+   "id": "e139-v02",
+   "en": "cramped",
+   "vi": "chật chội",
+   "emoji": "🥫",
+   "ipa": "kræmpt"
+  },
+  {
+   "id": "e139-v03",
+   "en": "bright",
+   "vi": "sáng sủa",
+   "emoji": "☀️",
+   "ipa": "braɪt"
+  },
+  {
+   "id": "e139-v04",
+   "en": "damp",
+   "vi": "ẩm thấp",
+   "emoji": "💧",
+   "ipa": "dæmp"
+  },
+  {
+   "id": "e139-v05",
+   "en": "rent",
+   "vi": "tiền thuê nhà",
+   "emoji": "💵",
+   "ipa": "rɛnt"
+  },
+  {
+   "id": "e139-v06",
+   "en": "balcony",
+   "vi": "ban công",
+   "emoji": "🌿",
+   "ipa": "ˈbælkəni"
+  },
+  {
+   "id": "e139-v07",
+   "en": "stairs",
+   "vi": "cầu thang",
+   "emoji": "🪜",
+   "ipa": "stɛrz"
+  },
+  {
+   "id": "e139-v08",
+   "en": "traffic noise",
+   "vi": "tiếng xe cộ",
+   "emoji": "🚗",
+   "ipa": "ˈtræfɪk nɔɪz"
+  },
+  {
+   "id": "e139-v09",
+   "en": "affordable",
+   "vi": "vừa túi tiền",
+   "emoji": "🪙",
+   "ipa": "əˈfɔːrdəbəl"
+  },
+  {
+   "id": "e139-v10",
+   "en": "lake view",
+   "vi": "cảnh nhìn ra hồ",
+   "emoji": "🌊",
+   "ipa": "leɪk vjuː"
+  },
+  {
+   "id": "e139-v11",
+   "en": "apartment",
+   "vi": "căn hộ",
+   "emoji": "🏢",
+   "ipa": "əˈpɑːrtmənt"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e139-p01",
+   "en": "The room is so small that I can't fit a desk.",
+   "vi": "Phòng nhỏ đến mức không kê nổi cái bàn.",
+   "reply_en": "Let's see another one."
+  },
+  {
+   "id": "e139-p02",
+   "en": "It's such a nice apartment.",
+   "vi": "Đúng là một căn hộ đẹp.",
+   "reply_en": "I'm glad you like it."
+  },
+  {
+   "id": "e139-p03",
+   "en": "It isn't big enough for four people.",
+   "vi": "Không đủ rộng cho bốn người.",
+   "reply_en": "How about this one?"
+  },
+  {
+   "id": "e139-p04",
+   "en": "The rent is too high for us.",
+   "vi": "Tiền thuê quá cao với chúng tôi.",
+   "reply_en": "What can you pay?"
+  }
+ ],
+ "grammar_tip": {
+  "title": "so, such, too, enough",
+  "explain_vi": "so + tính từ: so hot that... such a + tính từ + danh từ: such a hot day. too + tính từ + to: quá... không thể. tính từ + enough: đủ.",
+  "examples": [
+   "too heavy to carry",
+   "old enough to drive"
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e139-v02",
+   "say": "cramped",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tiếng xe cộ",
+    "chật chội",
+    "ban công"
+   ],
+   "answer": "chật chội",
+   "show": "cramped: chật chội"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e139-v08",
+   "say": "traffic noise",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "tiếng xe cộ",
+    "vừa túi tiền",
+    "ban công"
+   ],
+   "answer": "tiếng xe cộ",
+   "show": "traffic noise: tiếng xe cộ"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e139-v03",
+   "say": "bright",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "stairs",
+    "bright",
+    "apartment"
+   ],
+   "answer": "bright",
+   "show": "bright: sáng sủa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e139-v04",
+   "say": "damp",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "damp",
+    "affordable",
+    "apartment"
+   ],
+   "answer": "damp",
+   "show": "damp: ẩm thấp"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "cramped",
+     "chật chội"
+    ],
+    [
+     "bright",
+     "sáng sủa"
+    ],
+    [
+     "spacious",
+     "rộng rãi"
+    ],
+    [
+     "traffic noise",
+     "tiếng xe cộ"
+    ],
+    [
+     "lake view",
+     "cảnh nhìn ra hồ"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tiền thuê nhà",
+   "options": [
+    "rent",
+    "cramped",
+    "apartment"
+   ],
+   "answer": "rent"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "rộng rãi",
+   "options": [
+    "cramped",
+    "spacious",
+    "balcony"
+   ],
+   "answer": "spacious"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He is too young ___ drive.",
+   "options": [
+    "for",
+    "that",
+    "to"
+   ],
+   "answer": "to",
+   "show": "He is too young to drive."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The apartment isn't ___ for us.",
+   "options": [
+    "enough big",
+    "big enough",
+    "too enough"
+   ],
+   "answer": "big enough",
+   "show": "The apartment isn't big enough for us."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The soup is ___ hot that I can't eat it.",
+   "options": [
+    "very",
+    "so",
+    "such"
+   ],
+   "answer": "so",
+   "show": "The soup is so hot that I can't eat it."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "It was ___ a beautiful day that we walked home.",
+   "options": [
+    "such",
+    "very",
+    "so"
+   ],
+   "answer": "such",
+   "show": "It was such a beautiful day that we walked home."
+  },
+  {
+   "type": "arrange",
+   "vi": "Đúng là một căn hộ đẹp.",
+   "words": [
+    "apartment",
+    "nice",
+    "it's",
+    "a",
+    "such"
+   ],
+   "answer": "it's such a nice apartment",
+   "show": "It's such a nice apartment."
+  },
+  {
+   "type": "arrange",
+   "vi": "Tiền thuê quá cao với chúng tôi.",
+   "words": [
+    "rent",
+    "too",
+    "us",
+    "is",
+    "the",
+    "for",
+    "high"
+   ],
+   "answer": "the rent is too high for us",
+   "show": "The rent is too high for us."
+  },
+  {
+   "type": "type",
+   "audio_id": "e139-p03",
+   "say": "It isn't big enough for four people.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "It isn't big enough for four people."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e139-d01",
+     "who": "A",
+     "en": "What do you think of the apartment?",
+     "vi": "Anh thấy căn hộ thế nào?"
+    },
+    {
+     "id": "e139-d02",
+     "who": "B",
+     "en": "It's so bright! I love the balcony.",
+     "vi": "Sáng quá! Tôi thích cái ban công."
+    },
+    {
+     "id": "e139-d03",
+     "who": "A",
+     "en": "And the bedroom?",
+     "vi": "Còn phòng ngủ?"
+    },
+    {
+     "id": "e139-d04",
+     "who": "B",
+     "en": "It's too small for a big bed.",
+     "vi": "Nhỏ quá, không kê được giường lớn."
+    },
+    {
+     "id": "e139-d05",
+     "who": "A",
+     "en": "But the rent is affordable.",
+     "vi": "Nhưng giá thuê vừa phải."
+    },
+    {
+     "id": "e139-d06",
+     "who": "B",
+     "en": "True. Is it quiet enough at night?",
+     "vi": "Đúng. Ban đêm có đủ yên tĩnh không?"
+    },
+    {
+     "id": "e139-d07",
+     "who": "A",
+     "en": "Well, there's such a lovely market downstairs.",
+     "vi": "Ừm, ngay dưới nhà có cái chợ vui lắm."
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "What does the visitor love?",
+     "options": [
+      "The bedroom",
+      "The balcony",
+      "The market"
+     ],
+     "answer": "The balcony"
+    },
+    {
+     "q": "What is wrong with the bedroom?",
+     "options": [
+      "It is too dark",
+      "It is too small",
+      "It is too damp"
+     ],
+     "answer": "It is too small"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r139",
+   "text": "Our first house was so small that the table lived outside. The kitchen wasn't big enough for two people, so my husband waited at the door while I cooked. It was such a happy time that we still talk about it. Now we have three bedrooms, and we can never find each other. Last week our daughter rented her first room. It is so small that she can touch both walls at the same time. \"It's too tiny to live in,\" my husband said. But she was so excited that she didn't hear him. She put one plant on the window and made us tea in two different cups. I looked at my husband, and he smiled. We remembered the table outside.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "Where was the table?",
+     "options": [
+      "In the kitchen",
+      "In a bedroom",
+      "Outside"
+     ],
+     "answer": "Outside"
+    },
+    {
+     "q": "How does the writer remember the first house?",
+     "options": [
+      "As a happy time",
+      "As a terrible time",
+      "As a sad place"
+     ],
+     "answer": "As a happy time"
+    },
+    {
+     "q": "What is the daughter's new room like?",
+     "options": [
+      "Very small",
+      "Very expensive",
+      "Very bright"
+     ],
+     "answer": "Very small"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Trà nóng quá không uống được.",
+    "answers": [
+     "The tea is too hot to drink.",
+     "The tea is so hot that I can't drink it."
+    ]
+   },
+   {
+    "vi": "Phòng này không đủ sáng.",
+    "answers": [
+     "This room is not bright enough.",
+     "This room does not have enough light."
+    ]
+   },
+   {
+    "audio_id": "e139-d07",
+    "answers": [
+     "Well, there's such a lovely market downstairs."
+    ]
+   },
+   {
+    "audio_id": "e139-d01",
+    "answers": [
+     "What do you think of the apartment?"
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Nhà bạn ở có gì vừa đủ, có gì quá nhỏ hay quá ồn? Dùng \"too\" và \"enough\".",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Đi xem nhà thuê và bàn xem có phù hợp không",
+  "role": "người cho thuê nhà"
+ },
+ "pron": {
+  "title": "Âm nhẹ /ə/",
+  "explain": "Âm không nhấn trong tiếng Anh thường thành /ə/, như a trong about, er trong teacher. Đừng đọc rõ mọi âm như tiếng Việt.",
+  "words": [
+   {
+    "id": "w24-01",
+    "en": "about",
+    "ipa": "əˈbaʊt"
+   },
+   {
+    "id": "w24-02",
+    "en": "teacher",
+    "ipa": "ˈtiːtʃər"
+   },
+   {
+    "id": "w24-03",
+    "en": "today",
+    "ipa": "təˈdeɪ"
+   },
+   {
+    "id": "w24-04",
+    "en": "banana",
+    "ipa": "bəˈnænə"
+   },
+   {
+    "id": "w24-05",
+    "en": "problem",
+    "ipa": "ˈprɑːbləm"
+   },
+   {
+    "id": "w24-06",
+    "en": "support",
+    "ipa": "səˈpɔːrt"
+   }
+  ]
+ }
 }

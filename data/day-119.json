@@ -1,259 +1,476 @@
 {
-  "day": 119,
-  "month": 4,
-  "type": "learn",
-  "level": "A2+",
-  "title": "Email, tin nhắn đơn giản",
-  "hero": "✉️",
-  "goal": "Cuối ngày bạn có thể: viết tin nhắn và email ngắn lịch sự.",
-  "vocab": [
-    {
-      "id": "d119-v01",
-      "en": "subject",
-      "vi": "tiêu đề",
-      "emoji": "🏷️"
-    },
-    {
-      "id": "d119-v02",
-      "en": "dear",
-      "vi": "kính gửi",
-      "emoji": "💌"
-    },
-    {
-      "id": "d119-v03",
-      "en": "regards",
-      "vi": "trân trọng",
-      "emoji": "🤝"
-    },
-    {
-      "id": "d119-v04",
-      "en": "attach",
-      "vi": "đính kèm",
-      "emoji": "📎"
-    },
-    {
-      "id": "d119-v05",
-      "en": "reply",
-      "vi": "trả lời",
-      "emoji": "↩️"
-    },
-    {
-      "id": "d119-v06",
-      "en": "send",
-      "vi": "gửi",
-      "emoji": "📤"
-    },
-    {
-      "id": "d119-v07",
-      "en": "as soon as possible",
-      "vi": "càng sớm càng tốt",
-      "emoji": "⏩"
-    },
-    {
-      "id": "d119-v08",
-      "en": "thank you for",
-      "vi": "cảm ơn vì",
-      "emoji": "🙏"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d119-p01",
-      "en": "Dear Ms. Lan, I hope you are well.",
-      "vi": "Kính gửi cô Lan, tôi hy vọng cô khỏe.",
-      "reply_en": "Hello."
-    },
-    {
-      "id": "d119-p02",
-      "en": "Please find the file attached.",
-      "vi": "Vui lòng xem file đính kèm.",
-      "reply_en": "Thank you."
-    },
-    {
-      "id": "d119-p03",
-      "en": "Could you reply as soon as possible?",
-      "vi": "Bạn trả lời sớm được không?",
-      "reply_en": "Yes, I will."
-    },
-    {
-      "id": "d119-p04",
-      "en": "Best regards, Linh",
-      "vi": "Trân trọng, Linh",
-      "reply_en": "OK."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Cấu trúc email ngắn",
-    "explain_vi": "Dear + tên, lý do viết, yêu cầu hoặc thông tin chính, Thank you, Best regards + tên. Câu ngắn, lịch sự.",
-    "examples": [
-      "I'm writing to ask about..."
-    ]
+ "day": 119,
+ "month": 4,
+ "type": "learn",
+ "level": "A2",
+ "title": "Giới thiệu Việt Nam",
+ "hero": "🇻🇳",
+ "goal": "Nói về đất nước, món ăn và nơi nên đến.",
+ "vocab": [
+  {
+   "id": "e119-v01",
+   "en": "country",
+   "vi": "đất nước",
+   "emoji": "🗺️",
+   "ipa": "ˈkʌntri"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d119-v07",
-      "options": [
-        "dear",
-        "thank you for",
-        "as soon as possible"
-      ],
-      "answer": "as soon as possible"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d119-v08",
-      "options": [
-        "reply",
-        "thank you for",
-        "subject"
-      ],
-      "answer": "thank you for"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d119-v06",
-      "options": [
-        "as soon as possible",
-        "send",
-        "dear"
-      ],
-      "answer": "send"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d119-v03",
-      "options": [
-        "dear",
-        "regards",
-        "reply"
-      ],
-      "answer": "regards"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "attach",
-          "đính kèm"
-        ],
-        [
-          "dear",
-          "kính gửi"
-        ],
-        [
-          "send",
-          "gửi"
-        ],
-        [
-          "reply",
-          "trả lời"
-        ],
-        [
-          "regards",
-          "trân trọng"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "gửi",
-      "options": [
-        "thank you for",
-        "dear",
-        "send"
-      ],
-      "answer": "send"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "trả lời",
-      "options": [
-        "dear",
-        "reply",
-        "attach"
-      ],
-      "answer": "reply"
-    },
-    {
-      "type": "arrange",
-      "vi": "Kính gửi cô Lan, tôi hy vọng cô khỏe.",
-      "words": [
-        "I",
-        "Dear",
-        "Ms.",
-        "are",
-        "Lan,",
-        "hope",
-        "well.",
-        "you"
-      ],
-      "answer": "Dear Ms. Lan, I hope you are well."
-    },
-    {
-      "type": "arrange",
-      "vi": "Vui lòng xem file đính kèm.",
-      "words": [
-        "file",
-        "the",
-        "Please",
-        "find",
-        "attached."
-      ],
-      "answer": "Please find the file attached."
-    },
-    {
-      "type": "arrange",
-      "vi": "Bạn trả lời sớm được không?",
-      "words": [
-        "Could",
-        "soon",
-        "possible?",
-        "you",
-        "as",
-        "as",
-        "reply"
-      ],
-      "answer": "Could you reply as soon as possible?"
-    },
-    {
-      "type": "arrange",
-      "vi": "Trân trọng, Linh",
-      "words": [
-        "Linh",
-        "regards,",
-        "Best"
-      ],
-      "answer": "Best regards, Linh"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Dear Ms. ____, I hope you are well.",
-      "options": [
-        "dear",
-        "Lan",
-        "attach"
-      ],
-      "answer": "Lan"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "Please ____ the file attached.",
-      "options": [
-        "reply",
-        "dear",
-        "find"
-      ],
-      "answer": "find"
-    }
-  ],
-  "review_from": [
-    117,
-    118
-  ],
-  "speaking": {
-    "scenario_vi": "Viết tin nhắn và email ngắn lịch sự",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 119/180, trình độ A2+.\n\nMỤC TIÊU HÔM NAY: Viết tin nhắn và email ngắn lịch sự\nTÌNH HUỐNG: Viết tin nhắn và email ngắn lịch sự. Bạn đóng vai người nhận email; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): Dear Ms. Lan, I hope you are well.; Please find the file attached.; Could you reply as soon as possible?; Best regards, Linh; subject; dear; regards; attach\nCỤM CŨ CẦN GÀI LẠI: Could I speak to Mr. Nam, please?; He isn't available. Can I take a message?\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Dùng khoảng nửa tiếng Anh, nửa tiếng Việt: đóng vai và hướng dẫn bằng tiếng Anh đơn giản; giải thích lỗi và ngữ pháp bằng tiếng Việt.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng.\n8. Thỉnh thoảng hỏi thêm một câu nối tiếp (Why? Tell me more) để học viên nói dài hơn."
+  {
+   "id": "e119-v02",
+   "en": "capital",
+   "vi": "thủ đô",
+   "emoji": "🏛️",
+   "ipa": "ˈkæpɪtəl"
+  },
+  {
+   "id": "e119-v03",
+   "en": "coast",
+   "vi": "bờ biển",
+   "emoji": "🏖️",
+   "ipa": "koʊst"
+  },
+  {
+   "id": "e119-v04",
+   "en": "climate",
+   "vi": "khí hậu",
+   "emoji": "🌡️",
+   "ipa": "ˈklaɪmət"
+  },
+  {
+   "id": "e119-v05",
+   "en": "population",
+   "vi": "dân số",
+   "emoji": "👥",
+   "ipa": "ˌpɑːpjʊˈleɪʃən"
+  },
+  {
+   "id": "e119-v06",
+   "en": "friendly",
+   "vi": "thân thiện",
+   "emoji": "😊",
+   "ipa": "ˈfrɛndli"
+  },
+  {
+   "id": "e119-v07",
+   "en": "bay",
+   "vi": "vịnh",
+   "emoji": "⛵",
+   "ipa": "beɪ"
+  },
+  {
+   "id": "e119-v08",
+   "en": "delta",
+   "vi": "đồng bằng châu thổ",
+   "emoji": "🌾",
+   "ipa": "ˈdɛltə"
+  },
+  {
+   "id": "e119-v09",
+   "en": "culture",
+   "vi": "văn hóa",
+   "emoji": "🎭",
+   "ipa": "ˈkʌltʃər"
+  },
+  {
+   "id": "e119-v10",
+   "en": "proud of",
+   "vi": "tự hào về",
+   "emoji": "🏅",
+   "ipa": "praʊd ʌv"
+  },
+  {
+   "id": "e119-v11",
+   "en": "million",
+   "vi": "triệu",
+   "emoji": "~num:1,000,000",
+   "ipa": "ˈmɪliən"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e119-p01",
+   "en": "Hanoi is the capital of Vietnam.",
+   "vi": "Hà Nội là thủ đô Việt Nam.",
+   "reply_en": "Is it a big city?"
+  },
+  {
+   "id": "e119-p02",
+   "en": "Vietnam is famous for its food.",
+   "vi": "Việt Nam nổi tiếng về ẩm thực.",
+   "reply_en": "Yes, I love pho!"
+  },
+  {
+   "id": "e119-p03",
+   "en": "The best time to visit is from October to April.",
+   "vi": "Thời điểm đẹp nhất là từ tháng 10 đến tháng 4.",
+   "reply_en": "Thanks, I'll remember that."
+  },
+  {
+   "id": "e119-p04",
+   "en": "We're very proud of our culture.",
+   "vi": "Chúng tôi rất tự hào về văn hóa của mình.",
+   "reply_en": "You should be."
+  }
+ ],
+ "grammar_tip": {
+  "title": "famous for, proud of",
+  "explain_vi": "famous for: nổi tiếng về. proud of: tự hào về. Tên sông, vịnh, biển có the: the Mekong River, the East Sea.",
+  "examples": [
+   "Hue is famous for its food.",
+   "I'm proud of my daughter."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "listen_choose",
+   "audio_id": "e119-v01",
+   "say": "country",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "thân thiện",
+    "đất nước",
+    "dân số"
+   ],
+   "answer": "đất nước",
+   "show": "country: đất nước"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e119-v09",
+   "say": "culture",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "văn hóa",
+    "tự hào về",
+    "vịnh"
+   ],
+   "answer": "văn hóa",
+   "show": "culture: văn hóa"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e119-v11",
+   "say": "million",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "country",
+    "population",
+    "million"
+   ],
+   "answer": "million",
+   "show": "million: triệu"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e119-v05",
+   "say": "population",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "proud of",
+    "population",
+    "million"
+   ],
+   "answer": "population",
+   "show": "population: dân số"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "proud of",
+     "tự hào về"
+    ],
+    [
+     "population",
+     "dân số"
+    ],
+    [
+     "climate",
+     "khí hậu"
+    ],
+    [
+     "culture",
+     "văn hóa"
+    ],
+    [
+     "country",
+     "đất nước"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "tự hào về",
+   "options": [
+    "million",
+    "proud of",
+    "country"
+   ],
+   "answer": "proud of"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "vịnh",
+   "options": [
+    "delta",
+    "bay",
+    "million"
+   ],
+   "answer": "bay"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "We are proud ___ our country.",
+   "options": [
+    "with",
+    "of",
+    "for"
+   ],
+   "answer": "of",
+   "show": "We are proud of our country."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "The best time ___ visit is spring.",
+   "options": [
+    "for",
+    "to",
+    "of"
+   ],
+   "answer": "to",
+   "show": "The best time to visit is spring."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "___ Mekong Delta is very green.",
+   "options": [
+    "The",
+    "A",
+    "An"
+   ],
+   "answer": "The",
+   "show": "The Mekong Delta is very green."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Da Lat is famous ___ flowers.",
+   "options": [
+    "about",
+    "of",
+    "for"
+   ],
+   "answer": "for",
+   "show": "Da Lat is famous for flowers."
+  },
+  {
+   "type": "arrange",
+   "vi": "Việt Nam nổi tiếng về ẩm thực.",
+   "words": [
+    "for",
+    "famous",
+    "its",
+    "Vietnam",
+    "food",
+    "is"
+   ],
+   "answer": "Vietnam is famous for its food",
+   "show": "Vietnam is famous for its food."
+  },
+  {
+   "type": "arrange",
+   "vi": "Chúng tôi rất tự hào về văn hóa của mình.",
+   "words": [
+    "culture",
+    "of",
+    "we're",
+    "our",
+    "proud",
+    "very"
+   ],
+   "answer": "we're very proud of our culture",
+   "show": "We're very proud of our culture."
+  },
+  {
+   "type": "type",
+   "audio_id": "e119-p04",
+   "say": "We're very proud of our culture.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "We're very proud of our culture."
+  }
+ ],
+ "review_from": [],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e119-d01",
+     "who": "A",
+     "en": "This is my first time in Vietnam. What should I see?",
+     "vi": "Lần đầu tôi đến Việt Nam. Nên đi đâu?"
+    },
+    {
+     "id": "e119-d02",
+     "who": "B",
+     "en": "Do you like mountains or the sea?",
+     "vi": "Bạn thích núi hay biển?"
+    },
+    {
+     "id": "e119-d03",
+     "who": "A",
+     "en": "Both, actually.",
+     "vi": "Thật ra là cả hai."
+    },
+    {
+     "id": "e119-d04",
+     "who": "B",
+     "en": "Go to Sa Pa for mountains, and Ha Long Bay for the sea.",
+     "vi": "Núi thì đi Sa Pa, biển thì vịnh Hạ Long."
+    },
+    {
+     "id": "e119-d05",
+     "who": "A",
+     "en": "I only have one week.",
+     "vi": "Tôi chỉ có một tuần."
+    },
+    {
+     "id": "e119-d06",
+     "who": "B",
+     "en": "Then start in Hanoi. It's close to both places.",
+     "vi": "Vậy xuất phát từ Hà Nội. Gần cả hai nơi."
+    },
+    {
+     "id": "e119-d07",
+     "who": "A",
+     "en": "Great advice. Thank you!",
+     "vi": "Khuyên hay quá. Cảm ơn!"
+    }
+   ],
+   "cast": "FM",
+   "questions": [
+    {
+     "q": "How long is the visitor staying?",
+     "options": [
+      "One month",
+      "One day",
+      "One week"
+     ],
+     "answer": "One week"
+    },
+    {
+     "q": "Why start in Hanoi?",
+     "options": [
+      "It is close to both places",
+      "It is the cheapest city",
+      "It is on the coast"
+     ],
+     "answer": "It is close to both places"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r119",
+   "text": "Vietnam is a long, narrow country in Southeast Asia. It has a coast of more than three thousand kilometers. About one hundred million people live here. The north has four seasons, while the south has only two: dry and rainy. Visitors often say the best things are the food and the friendly people. In the Mekong Delta, many people sell fruit from small boats. In the north, farmers grow rice on the sides of high mountains. The Vietnamese language has six tones, so one small word like \"ma\" can mean a ghost, a mother, or a young rice plant. Don't worry if you make mistakes. We will smile, and we will help you.",
+   "vi": "",
+   "questions": [
+    {
+     "q": "How many seasons does the south have?",
+     "options": [
+      "Three",
+      "Two",
+      "Four"
+     ],
+     "answer": "Two"
+    },
+    {
+     "q": "About how many people live in Vietnam?",
+     "options": [
+      "Ten million",
+      "One billion",
+      "A hundred million"
+     ],
+     "answer": "A hundred million"
+    },
+    {
+     "q": "What is special about the word \"ma\"?",
+     "options": [
+      "It can have different meanings",
+      "It means hello",
+      "It is the name of a river"
+     ],
+     "answer": "It can have different meanings"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Hà Nội là thủ đô của Việt Nam.",
+    "answers": [
+     "Hanoi is the capital of Vietnam."
+    ]
+   },
+   {
+    "vi": "Việt Nam nổi tiếng về đồ ăn.",
+    "answers": [
+     "Vietnam is famous for its food.",
+     "Vietnam is famous for food."
+    ]
+   },
+   {
+    "audio_id": "e119-d02",
+    "answers": [
+     "Do you like mountains or the sea?"
+    ]
+   },
+   {
+    "audio_id": "e119-d06",
+    "answers": [
+     "Then start in Hanoi. It's close to both places."
+    ]
+   }
+  ],
+  "free": {
+   "vi": "Giới thiệu Việt Nam cho người chưa từng đến: nổi tiếng vì gì, nên thử gì.",
+   "size": "3–4 câu",
+   "words": 25
+  }
+ },
+ "speaking": {
+  "scenario_vi": "Một du khách hỏi về Việt Nam, tôi làm người giới thiệu",
+  "role": "một du khách lần đầu đến Việt Nam"
+ },
+ "pron": {
+  "title": "Âm 'll rút gọn",
+  "explain": "I'll, we'll, it'll: thêm một âm /l/ rất ngắn sau đại từ. Nghe kỹ để không nhầm I go với I'll go.",
+  "words": [
+   {
+    "id": "w20-01",
+    "en": "I'll",
+    "ipa": "aɪl"
+   },
+   {
+    "id": "w20-02",
+    "en": "we'll",
+    "ipa": "wiːl"
+   },
+   {
+    "id": "w20-03",
+    "en": "it'll",
+    "ipa": "ˈɪtəl"
+   },
+   {
+    "id": "w20-04",
+    "en": "you'll",
+    "ipa": "juːl"
+   },
+   {
+    "id": "w20-05",
+    "en": "they'll",
+    "ipa": "ðeɪl"
+   },
+   {
+    "id": "w20-06",
+    "en": "he'll",
+    "ipa": "hiːl"
+   }
+  ]
+ }
 }

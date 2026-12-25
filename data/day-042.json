@@ -1,296 +1,588 @@
 {
-  "day": 42,
-  "month": 2,
-  "type": "review",
-  "level": "A1+",
-  "title": "Ôn tập ngày 37-41",
-  "hero": "🔄",
-  "goal": "Ôn lại toàn bộ 5 ngày vừa học và nói trôi chảy hơn.",
-  "vocab": [
-    {
-      "id": "d037-v01",
-      "en": "sweep",
-      "vi": "quét",
-      "pron_vi": "xuýp",
-      "emoji": "🧹"
-    },
-    {
-      "id": "d037-v02",
-      "en": "mop",
-      "vi": "lau nhà",
-      "pron_vi": "móp",
-      "emoji": "🧽"
-    },
-    {
-      "id": "d038-v01",
-      "en": "chop",
-      "vi": "thái, chặt",
-      "pron_vi": "chóp",
-      "emoji": "🔪"
-    },
-    {
-      "id": "d038-v02",
-      "en": "boil",
-      "vi": "luộc, đun sôi",
-      "pron_vi": "boi-ồ",
-      "emoji": "♨️"
-    },
-    {
-      "id": "d039-v01",
-      "en": "supermarket",
-      "vi": "siêu thị",
-      "pron_vi": "xu-pơ-ma-kịt",
-      "emoji": "🏬"
-    },
-    {
-      "id": "d039-v02",
-      "en": "market",
-      "vi": "chợ",
-      "pron_vi": "ma-kịt",
-      "emoji": "🧺"
-    },
-    {
-      "id": "d040-v01",
-      "en": "electricity",
-      "vi": "điện",
-      "pron_vi": "i-léc-tri-xi-ti",
-      "emoji": "⚡"
-    },
-    {
-      "id": "d040-v02",
-      "en": "water",
-      "vi": "nước",
-      "pron_vi": "guo-tơ",
-      "emoji": "🚰"
-    },
-    {
-      "id": "d041-v01",
-      "en": "neighbor",
-      "vi": "hàng xóm",
-      "pron_vi": "nây-bơ",
-      "emoji": "🏘️"
-    },
-    {
-      "id": "d041-v02",
-      "en": "street",
-      "vi": "con đường",
-      "pron_vi": "xtrít",
-      "emoji": "🛣️"
-    }
-  ],
-  "patterns": [
-    {
-      "id": "d037-p01",
-      "en": "I do the laundry on Sunday.",
-      "vi": "Tôi giặt đồ vào Chủ nhật.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d038-p01",
-      "en": "First, boil the water.",
-      "vi": "Đầu tiên, đun sôi nước.",
-      "reply_en": "OK."
-    },
-    {
-      "id": "d039-p01",
-      "en": "I need some vegetables.",
-      "vi": "Tôi cần ít rau.",
-      "reply_en": "OK, over there."
-    },
-    {
-      "id": "d040-p01",
-      "en": "The light doesn't work.",
-      "vi": "Cái đèn không hoạt động.",
-      "reply_en": "I'll check it."
-    },
-    {
-      "id": "d041-p01",
-      "en": "I live on a quiet street.",
-      "vi": "Tôi sống trên một con đường yên tĩnh.",
-      "reply_en": "Lucky you."
-    }
-  ],
-  "grammar_tip": {
-    "title": "Ôn tập",
-    "explain_vi": "Hôm nay không học thêm cái mới. Nghe lại, nói lại các cụm đã học và để ý chỗ mình hay sai.",
-    "examples": []
+ "day": 42,
+ "month": 2,
+ "type": "review",
+ "level": "A1",
+ "title": "Ôn tuần 2: Khả năng và đường đi",
+ "hero": "🧼",
+ "goal": "Nhớ lại từ và mẫu câu của tuần. Học thêm 11 từ có hình: phòng tắm và dọn nhà.",
+ "vocab": [
+  {
+   "id": "e042-v01",
+   "en": "soap",
+   "vi": "xà phòng",
+   "emoji": "🧼",
+   "ipa": "soʊp"
   },
-  "exercises": [
-    {
-      "type": "listen_choose",
-      "audio_id": "d041-v02",
-      "options": [
-        "mop",
-        "street",
-        "market"
-      ],
-      "answer": "street"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d040-v02",
-      "options": [
-        "mop",
-        "electricity",
-        "water"
-      ],
-      "answer": "water"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d041-v01",
-      "options": [
-        "electricity",
-        "neighbor",
-        "boil"
-      ],
-      "answer": "neighbor"
-    },
-    {
-      "type": "listen_choose",
-      "audio_id": "d037-v02",
-      "options": [
-        "sweep",
-        "boil",
-        "mop"
-      ],
-      "answer": "mop"
-    },
-    {
-      "type": "match",
-      "pairs": [
-        [
-          "sweep",
-          "quét"
-        ],
-        [
-          "electricity",
-          "điện"
-        ],
-        [
-          "boil",
-          "luộc, đun sôi"
-        ],
-        [
-          "street",
-          "con đường"
-        ],
-        [
-          "chop",
-          "thái, chặt"
-        ]
-      ]
-    },
-    {
-      "type": "translate_choose",
-      "vi": "luộc, đun sôi",
-      "options": [
-        "supermarket",
-        "boil",
-        "market"
-      ],
-      "answer": "boil"
-    },
-    {
-      "type": "translate_choose",
-      "vi": "chợ",
-      "options": [
-        "street",
-        "neighbor",
-        "market"
-      ],
-      "answer": "market"
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi giặt đồ vào Chủ nhật.",
-      "words": [
-        "on",
-        "laundry",
-        "I",
-        "the",
-        "do",
-        "Sunday."
-      ],
-      "answer": "I do the laundry on Sunday."
-    },
-    {
-      "type": "arrange",
-      "vi": "Đầu tiên, đun sôi nước.",
-      "words": [
-        "the",
-        "water.",
-        "boil",
-        "First,"
-      ],
-      "answer": "First, boil the water."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi cần ít rau.",
-      "words": [
-        "vegetables.",
-        "need",
-        "I",
-        "some"
-      ],
-      "answer": "I need some vegetables."
-    },
-    {
-      "type": "arrange",
-      "vi": "Cái đèn không hoạt động.",
-      "words": [
-        "work.",
-        "doesn't",
-        "The",
-        "light"
-      ],
-      "answer": "The light doesn't work."
-    },
-    {
-      "type": "arrange",
-      "vi": "Tôi sống trên một con đường yên tĩnh.",
-      "words": [
-        "street.",
-        "live",
-        "on",
-        "I",
-        "quiet",
-        "a"
-      ],
-      "answer": "I live on a quiet street."
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "I do the ____ on Sunday.",
-      "options": [
-        "laundry",
-        "mop",
-        "water"
-      ],
-      "answer": "laundry"
-    },
-    {
-      "type": "fill_blank",
-      "sentence": "First, boil ____ water.",
-      "options": [
-        "the",
-        "chop",
-        "supermarket"
-      ],
-      "answer": "the"
-    }
-  ],
-  "review_from": [
-    37,
-    38,
-    39,
-    40,
-    41
-  ],
-  "speaking": {
-    "scenario_vi": "Ôn tổng hợp: Dọn dẹp, giặt giũ; Nấu ăn: nguyên liệu, dụng cụ; Đi chợ, siêu thị; Điện nước, đồ hỏng, nhờ thợ sửa; Hàng xóm, khu phố",
-    "minutes": 20,
-    "prompt": "Bạn là giáo viên tiếng Anh chuyên nghiệp, giàu kinh nghiệm dạy người lớn Việt Nam, kiên nhẫn và thân thiện. Học viên là người lớn học tiếng Anh theo lộ trình 180 ngày, đang ở NGÀY 42/180, trình độ A1+.\n\nMỤC TIÊU HÔM NAY: ôn lại các cụm đã học trong 5 ngày trước\nTÌNH HUỐNG: Ôn tổng hợp: Dọn dẹp, giặt giũ; Nấu ăn: nguyên liệu, dụng cụ; Đi chợ, siêu thị; Điện nước, đồ hỏng, nhờ thợ sửa; Hàng xóm, khu phố. Bạn đóng vai một người bạn thân thiện; học viên đóng vai chính mình.\nCỤM TỪ VÀ MẪU CÂU HÔM NAY (khuyến khích học viên dùng): I do the laundry on Sunday.; First, boil the water.; I need some vegetables.; The light doesn't work.; I live on a quiet street.\nCỤM CŨ CẦN GÀI LẠI: tất cả cụm của Dọn dẹp, giặt giũ, Nấu ăn: nguyên liệu, dụng cụ, Đi chợ, siêu thị, Điện nước, đồ hỏng, nhờ thợ sửa, Hàng xóm, khu phố\n\nQUY TẮC DẠY:\n1. Nói chậm, câu ngắn, từ đơn giản đúng trình độ. Mỗi lượt chỉ 1-2 câu rồi hỏi học viên 1 câu.\n2. Giải thích chủ yếu bằng tiếng Việt. Phần đóng vai nói tiếng Anh, câu ngắn và rõ.\n3. Khi học viên nói sai: nhắc lại câu đúng (\"Bạn có thể nói: ...\"), giải thích ngắn 1 câu, rồi cho học viên nói lại. Mỗi lượt chỉ sửa 1 lỗi quan trọng nhất.\n4. Nếu học viên không biết nói, đưa câu mẫu để họ nhại lại. Luôn động viên.\n5. Kéo dài khoảng 20 phút (10 đến 14 lượt trao đổi). Nếu học viên dùng voice chat, giữ câu thật ngắn để dễ nghe.\n6. Cuối buổi: tổng kết 3 điều làm tốt, 3 lỗi cần nhớ, chấm điểm trên 10, và đưa 3 câu để học viên tự nói lại vào ngày mai.\n7. Bắt đầu ngay bằng một lời chào và câu hỏi đầu tiên, không giải thích dài dòng."
+  {
+   "id": "e042-v02",
+   "en": "shampoo",
+   "vi": "dầu gội đầu",
+   "emoji": "🧴",
+   "ipa": "ʃæmˈpuː"
+  },
+  {
+   "id": "e042-v03",
+   "en": "toothpaste",
+   "vi": "kem đánh răng",
+   "emoji": "~toothpaste",
+   "ipa": "ˈtuːθpeɪst"
+  },
+  {
+   "id": "e042-v04",
+   "en": "comb",
+   "vi": "cái lược",
+   "emoji": "~comb",
+   "ipa": "koʊm"
+  },
+  {
+   "id": "e042-v05",
+   "en": "mirror",
+   "vi": "cái gương",
+   "emoji": "🪞",
+   "ipa": "ˈmɪrər"
+  },
+  {
+   "id": "e042-v06",
+   "en": "sink",
+   "vi": "bồn rửa",
+   "emoji": "~sink",
+   "ipa": "sɪŋk"
+  },
+  {
+   "id": "e042-v07",
+   "en": "faucet",
+   "vi": "vòi nước",
+   "emoji": "🚰",
+   "ipa": "ˈfɔːsɪt"
+  },
+  {
+   "id": "e042-v08",
+   "en": "bathtub",
+   "vi": "bồn tắm",
+   "emoji": "🛁",
+   "ipa": "ˈbæθtʌb"
+  },
+  {
+   "id": "e042-v09",
+   "en": "toilet paper",
+   "vi": "giấy vệ sinh",
+   "emoji": "🧻",
+   "ipa": "ˈtɔɪlɪt ˈpeɪpər"
+  },
+  {
+   "id": "e042-v10",
+   "en": "broom",
+   "vi": "cái chổi",
+   "emoji": "🧹",
+   "ipa": "bruːm"
+  },
+  {
+   "id": "e042-v11",
+   "en": "trash can",
+   "vi": "thùng rác",
+   "emoji": "🗑️",
+   "ipa": "træʃ kæn"
   }
+ ],
+ "patterns": [
+  {
+   "id": "e038-p03",
+   "en": "Can you open the window, please?",
+   "vi": "Bạn mở cửa sổ giúp được không?",
+   "reply_en": "No problem."
+  },
+  {
+   "id": "e041-p04",
+   "en": "How long does it take?",
+   "vi": "Mất bao lâu?",
+   "reply_en": "About an hour by train."
+  },
+  {
+   "id": "e040-p03",
+   "en": "Cross the bridge and turn right.",
+   "vi": "Qua cầu rồi rẽ phải.",
+   "reply_en": "Is it far from here?"
+  },
+  {
+   "id": "e038-p04",
+   "en": "Can you wait a minute?",
+   "vi": "Bạn đợi một phút được không?",
+   "reply_en": "Sure, take your time."
+  },
+  {
+   "id": "e041-p01",
+   "en": "How do you get to work?",
+   "vi": "Bạn đi làm bằng gì?",
+   "reply_en": "I go by bus."
+  }
+ ],
+ "grammar_tip": {
+  "title": "Ôn lại tuần này",
+  "explain_vi": "can + động từ nguyên mẫu • Can I, Can you • Giới từ chỉ vị trí trong phố • Câu chỉ dẫn • by + phương tiện, take + thời gian",
+  "examples": [
+   "She can sing.",
+   "Can I use your phone?",
+   "across from the park",
+   "Turn left.",
+   "I go by taxi."
+  ]
+ },
+ "exercises": [
+  {
+   "type": "picture_choose",
+   "audio_id": "e042-v03",
+   "say": "toothpaste",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🧻",
+    "~toothpaste",
+    "🪞",
+    "~comb"
+   ],
+   "answer": "~toothpaste",
+   "show": "toothpaste: kem đánh răng"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e042-v06",
+   "say": "sink",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🛁",
+    "~sink",
+    "~toothpaste",
+    "🧹"
+   ],
+   "answer": "~sink",
+   "show": "sink: bồn rửa"
+  },
+  {
+   "type": "picture_choose",
+   "audio_id": "e042-v11",
+   "say": "trash can",
+   "vi": "Nghe rồi chọn hình đúng",
+   "options": [
+    "🧹",
+    "🛁",
+    "🚰",
+    "🗑️"
+   ],
+   "answer": "🗑️",
+   "show": "trash can: thùng rác"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "bồn tắm",
+   "options": [
+    "broom",
+    "comb",
+    "bathtub"
+   ],
+   "answer": "bathtub"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "soap",
+     "xà phòng"
+    ],
+    [
+     "bathtub",
+     "bồn tắm"
+    ],
+    [
+     "comb",
+     "cái lược"
+    ],
+    [
+     "trash can",
+     "thùng rác"
+    ],
+    [
+     "mirror",
+     "cái gương"
+    ]
+   ]
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e038-v09",
+   "say": "of course",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "rẽ trái",
+    "dĩ nhiên rồi",
+    "lái xe"
+   ],
+   "answer": "dĩ nhiên rồi",
+   "show": "of course: dĩ nhiên rồi"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e039-v06",
+   "say": "bus stop",
+   "vi": "Nghe rồi chọn nghĩa đúng",
+   "options": [
+    "trạm xe buýt",
+    "hiệu thuốc",
+    "nhà hàng"
+   ],
+   "answer": "trạm xe buýt",
+   "show": "bus stop: trạm xe buýt"
+  },
+  {
+   "type": "listen_choose",
+   "audio_id": "e039-v02",
+   "say": "pharmacy",
+   "vi": "Nghe rồi chọn từ bạn nghe thấy",
+   "options": [
+    "restaurant",
+    "try on",
+    "pharmacy"
+   ],
+   "answer": "pharmacy",
+   "show": "pharmacy: hiệu thuốc"
+  },
+  {
+   "type": "match",
+   "pairs": [
+    [
+     "restaurant",
+     "nhà hàng"
+    ],
+    [
+     "bus stop",
+     "trạm xe buýt"
+    ],
+    [
+     "no problem",
+     "không sao"
+    ],
+    [
+     "very well",
+     "rất giỏi"
+    ],
+    [
+     "drive",
+     "lái xe"
+    ]
+   ]
+  },
+  {
+   "type": "translate_choose",
+   "vi": "mượn",
+   "options": [
+    "borrow",
+    "try on",
+    "turn right"
+   ],
+   "answer": "borrow"
+  },
+  {
+   "type": "translate_choose",
+   "vi": "không sao",
+   "options": [
+    "try on",
+    "no problem",
+    "turn left"
+   ],
+   "answer": "no problem"
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "Sorry, you ___ sit here. It's my seat.",
+   "options": [
+    "can't",
+    "don't",
+    "aren't"
+   ],
+   "answer": "can't",
+   "show": "Sorry, you can't sit here. It's my seat."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I ___ speak French. I only speak Vietnamese and English.",
+   "options": [
+    "can't",
+    "am not",
+    "don't can"
+   ],
+   "answer": "can't",
+   "show": "I can't speak French. I only speak Vietnamese and English."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "I go to school ___ bus.",
+   "options": [
+    "by",
+    "on",
+    "with"
+   ],
+   "answer": "by",
+   "show": "I go to school by bus."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "He can ___ a bike.",
+   "options": [
+    "to ride",
+    "rides",
+    "ride"
+   ],
+   "answer": "ride",
+   "show": "He can ride a bike."
+  },
+  {
+   "type": "fill_blank",
+   "sentence": "How ___ does it take?",
+   "options": [
+    "long",
+    "many",
+    "far"
+   ],
+   "answer": "long",
+   "show": "How long does it take?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Qua cầu rồi rẽ phải.",
+   "words": [
+    "bridge",
+    "and",
+    "cross",
+    "right",
+    "turn",
+    "the"
+   ],
+   "answer": "cross the bridge and turn right",
+   "show": "Cross the bridge and turn right."
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn mở cửa sổ giúp được không?",
+   "words": [
+    "open",
+    "the",
+    "Can",
+    "please",
+    "you",
+    "window"
+   ],
+   "answer": "Can you open the window please",
+   "show": "Can you open the window, please?",
+   "also": [
+    "please can you open the window"
+   ]
+  },
+  {
+   "type": "arrange",
+   "vi": "Mất bao lâu?",
+   "words": [
+    "it",
+    "how",
+    "long",
+    "take",
+    "does"
+   ],
+   "answer": "how long does it take",
+   "show": "How long does it take?"
+  },
+  {
+   "type": "type",
+   "audio_id": "e040-p03",
+   "say": "Cross the bridge and turn right.",
+   "vi": "Nghe rồi gõ lại câu",
+   "answer": "Cross the bridge and turn right."
+  }
+ ],
+ "review_from": [
+  37,
+  38,
+  39,
+  40,
+  41
+ ],
+ "skills": {
+  "listening": {
+   "lines": [
+    {
+     "id": "e038-d01",
+     "who": "A",
+     "en": "Excuse me, can I try on this jacket?",
+     "vi": "Chị ơi, tôi thử cái áo khoác này được không?"
+    },
+    {
+     "id": "e038-d02",
+     "who": "B",
+     "en": "Of course. The fitting room is over there.",
+     "vi": "Được ạ. Phòng thử ở đằng kia."
+    },
+    {
+     "id": "e038-d03",
+     "who": "A",
+     "en": "Can you hold my bag, please?",
+     "vi": "Chị giữ giúp tôi cái túi được không?"
+    },
+    {
+     "id": "e038-d04",
+     "who": "B",
+     "en": "No problem.",
+     "vi": "Được ạ."
+    },
+    {
+     "id": "e038-d05",
+     "who": "A",
+     "en": "It's a bit small. Can I try a large one?",
+     "vi": "Hơi chật. Tôi thử cỡ lớn được không?"
+    },
+    {
+     "id": "e038-d06",
+     "who": "B",
+     "en": "Sure. Please wait a minute.",
+     "vi": "Được. Chị đợi một chút."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Khách muốn thử gì?",
+     "options": [
+      "cái quần",
+      "áo khoác",
+      "đôi giày"
+     ],
+     "answer": "áo khoác"
+    },
+    {
+     "q": "Cái áo đầu tiên thế nào?",
+     "options": [
+      "hơi rộng",
+      "quá đắt",
+      "hơi chật"
+     ],
+     "answer": "hơi chật"
+    }
+   ]
+  },
+  "reading": {
+   "audio_id": "r042",
+   "text": "A tourist is standing on the corner of my street. He has a big bag and a map, but he is lost. \"Excuse me, can you help me? How do I get to the Sun Hotel?\" I can speak a little English, so I answer: \"Go straight and turn right at the traffic light. It's across from the post office.\" \"Is it far? Can I walk?\" \"Yes, you can. It takes ten minutes on foot.\" He smiles and says, \"You speak good English!\" I am very happy.",
+   "vi": "Một du khách đứng ở góc phố nhà tôi. Ông có túi to và bản đồ, nhưng bị lạc. \"Xin lỗi, giúp tôi được không? Đến khách sạn Sun đi thế nào?\" Tôi nói được chút tiếng Anh nên trả lời: \"Đi thẳng rồi rẽ phải ở đèn giao thông. Nó đối diện bưu điện.\" \"Xa không? Tôi đi bộ được chứ?\" \"Được. Đi bộ mười phút.\" Ông cười: \"Bạn nói tiếng Anh tốt đấy!\" Tôi rất vui.",
+   "questions": [
+    {
+     "q": "Du khách muốn đến đâu?",
+     "options": [
+      "nhà ga",
+      "khách sạn Sun",
+      "bưu điện"
+     ],
+     "answer": "khách sạn Sun"
+    },
+    {
+     "q": "Khách sạn ở đâu?",
+     "options": [
+      "ngay góc phố",
+      "đối diện bưu điện",
+      "cạnh chợ"
+     ],
+     "answer": "đối diện bưu điện"
+    },
+    {
+     "q": "Người viết cảm thấy thế nào?",
+     "options": [
+      "rất vui",
+      "lo lắng",
+      "mệt"
+     ],
+     "answer": "rất vui"
+    }
+   ]
+  },
+  "writing": [
+   {
+    "vi": "Bạn biết bơi không?",
+    "answers": [
+     "Can you swim?",
+     "Do you know how to swim?"
+    ]
+   },
+   {
+    "vi": "Đi đến chợ thế nào?",
+    "answers": [
+     "How do I get to the market?",
+     "How can I get to the market?"
+    ]
+   },
+   {
+    "vi": "Tôi mượn điện thoại của bạn được không?",
+    "answers": [
+     "Can I borrow your phone?",
+     "Can I use your phone?",
+     "Could I borrow your phone?",
+     "Could I use your phone?"
+    ]
+   },
+   {
+    "vi": "Tôi không biết lái xe.",
+    "answers": [
+     "I cannot drive.",
+     "I do not know how to drive."
+    ]
+   },
+   {
+    "audio_id": "e038-d03",
+    "answers": [
+     "Can you hold my bag, please?"
+    ]
+   },
+   {
+    "audio_id": "e038-d01",
+    "answers": [
+     "Excuse me, can I try on this jacket?"
+    ]
+   }
+  ]
+ },
+ "speaking": {
+  "scenario_vi": "Ôn tuần: Tôi có thể: can và can't, Xin phép và nhờ vả, Địa điểm trong phố, Hỏi và chỉ đường, Đi lại bằng gì?",
+  "role": "một người bạn đang trò chuyện với tôi"
+ },
+ "set": "Phòng tắm và dọn nhà",
+ "pron": {
+  "title": "can và can't",
+  "explain": "Can trong câu khẳng định đọc nhẹ /kən/, nhấn vào động từ. Can't đọc rõ và dài /kænt/. Nghe nhầm hai từ này là nghĩa ngược hẳn.",
+  "words": [
+   {
+    "id": "w07-01",
+    "en": "can",
+    "ipa": "kæn"
+   },
+   {
+    "id": "w07-02",
+    "en": "can't",
+    "ipa": "kænt"
+   },
+   {
+    "id": "w07-03",
+    "en": "swim",
+    "ipa": "swɪm"
+   },
+   {
+    "id": "w07-04",
+    "en": "drive",
+    "ipa": "draɪv"
+   },
+   {
+    "id": "w07-05",
+    "en": "left",
+    "ipa": "lɛft"
+   },
+   {
+    "id": "w07-06",
+    "en": "right",
+    "ipa": "raɪt"
+   }
+  ]
+ }
 }
