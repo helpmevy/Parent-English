@@ -335,9 +335,9 @@ aside:empty{display:none}
 .pe-avatar{display:grid;place-items:center;width:42px;height:42px;flex:none;border:1px solid var(--line);border-radius:50%;padding:0;color:var(--accent);background:var(--pale);font-size:14px;font-weight:800;overflow:hidden}
 .pe-avatar img{width:100%;height:100%;object-fit:cover}
 #fire{white-space:nowrap}
-#pe-settings{width:100%;padding:16px 20px;text-align:left;justify-content:flex-start;margin-bottom:16px;gap:14px}
-#pe-settings small,.pe-m{overflow-wrap:anywhere}
-#pe-settings span:last-child{margin-left:auto;font-size:1.6rem;color:var(--accent)}
+.pe-row{width:100%;padding:16px 20px;text-align:left;justify-content:flex-start;margin-bottom:16px;gap:14px}
+.pe-row small,.pe-m{overflow-wrap:anywhere}
+.pe-row span:last-child{margin-left:auto;font-size:1.6rem;color:var(--accent)}
 #pe-profile{width:min(420px,94vw);max-width:none;max-height:90vh;max-height:90dvh;padding:20px 22px;border:1px solid var(--line);border-radius:24px;background:var(--paper);color:var(--ink);box-shadow:0 16px 60px #10173533;overscroll-behavior:contain}
 #pe-profile::backdrop{background:#10173575;backdrop-filter:blur(3px)}
 body:has(#pe-profile[open]),body:has(#pe-auth){overflow:hidden}
@@ -351,10 +351,10 @@ body:has(#pe-profile[open]),body:has(#pe-auth){overflow:hidden}
 #pe-remove[hidden]{display:none}
 #pe-profile label{font-size:.88rem;letter-spacing:0;color:var(--ink);margin:12px 0}
 #pe-profile input:not([hidden]){display:block;margin-top:5px;width:100%;font:inherit;font-weight:400;font-size:16px;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:12px;border-radius:12px}
-#pe-profile .primary,#pe-switch,#pe-out{width:100%;margin-top:10px}
+#pe-profile .primary,#pe-switch,#pe-more,#pe-out{width:100%;margin-top:10px}
 #pe-profile details{margin:16px 0 4px;border-radius:14px;padding:10px 12px}
 #pe-profile summary{font-size:.95rem;font-weight:600}
-#pe-switch{color:var(--accent)}
+#pe-switch,#pe-more{color:var(--accent)}
 .pe-now{display:flex;align-items:center;gap:14px;margin:16px 0 6px}
 .pe-now .pe-avatar{width:54px;height:54px;font-size:18px}
 .pe-now strong{display:block;font-size:1.08rem;overflow-wrap:anywhere}
@@ -390,6 +390,21 @@ body:has(#pe-profile[open]),body:has(#pe-auth){overflow:hidden}
  .brand{font-size:13px}
  #pe-profile{padding:16px}
 }
+
+/* The app on another phone */
+.shareTop{display:flex;align-items:center;gap:16px}
+.shareTop p,.shareTop ol{margin:0}
+.shareTop ol{padding-left:1.2em}
+.shareTop li+li{margin-top:6px}
+.qr{flex:none;width:136px;height:136px;border:1px solid var(--line);border-radius:16px;background:white;overflow:hidden}
+.qr svg{display:block;width:100%;height:100%;stroke:none}
+.qr path{fill:#101a3c}
+.linkRow{display:flex;align-items:center;gap:10px;margin-top:14px}
+.linkRow .link,#pe-profile .linkRow .link{flex:1;width:auto;min-width:0;margin:0;font:inherit;font-size:.86rem;font-weight:400;padding:11px 13px;border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);text-overflow:ellipsis}
+.linkRow button{flex:none;color:var(--accent)}
+.install p{margin:14px 0 0;font-size:.88rem;line-height:1.5;color:var(--muted)}
+.install button{margin-top:14px;color:var(--accent)}
+#pe-card .install p{margin:12px 0 0;padding-top:12px;border-top:1px solid #e4e8f7;color:#5c6482}
 
 /* Whose progress, and everyone's */
 .who{display:block;margin-top:3px;font-size:.82rem;font-weight:600;letter-spacing:0;color:var(--muted);overflow-wrap:anywhere}

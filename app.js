@@ -810,11 +810,52 @@ window.peShowFamily=()=>{
  box.outerHTML=familyBox()
  document.querySelectorAll('.family progress').forEach(p=>p.classList.add('progress'))
 }
+// ---------- the app on another phone ----------
+const homeLink=()=>new URL('./',location.href).href
+// Drawn from the address in use, so each copy of the app leads to itself.
+async function drawQR(link=homeLink()){
+ if(!window.qrcode)await new Promise(done=>{
+ const s=document.createElement('script')
+ s.src='ui/qrcode.js?v=362';s.onload=s.onerror=done
+ document.head.append(s)
+ })
+ if(!window.qrcode)return
+ const code=qrcode(0,'M')
+ code.addData(link);code.make()
+ const n=code.getModuleCount(),dark=range(n*n).filter(i=>code.isDark(Math.floor(i/n),i%n))
+ const svg=`<svg viewBox="-4 -4 ${n+8} ${n+8}" shape-rendering="crispEdges"><path d="${dark.map(i=>`M${i%n} ${Math.floor(i/n)}h1v1h-1z`).join('')}"/></svg>`
+ document.querySelectorAll('.qr').forEach(x=>x.innerHTML=svg)
+}
+const copyLabel=()=>icon(23)+' Copy link'
+window.peShare=text=>{
+ queueMicrotask(drawQR)
+ return `<div class="shareTop"><div class="qr" role="img" aria-label="Mã QR mở app"></div><div>${text}</div></div>
+ <div class="linkRow"><input class="link" readonly aria-label="Link cài app" value="${homeLink()}">${btn(copyLabel(),'copyLink(this)')}</div>`
+}
+function copyLink(button){
+ const box=button.previousElementSibling
+ const done=()=>{button.textContent='Đã copy';setTimeout(()=>button.innerHTML=copyLabel(),2000)}
+ const fallback=()=>{box.select();if(document.execCommand('copy'))done()}
+ if(navigator.clipboard?.writeText)navigator.clipboard.writeText(box.value).then(done,fallback)
+ else fallback()
+}
+// Android can offer a real install button; on an iPhone it has to be done from the share menu.
+let installer
+window.peInstall=()=>{
+ if(matchMedia('(display-mode: standalone)').matches||navigator.standalone)return ''
+ const how={ios:'bấm nút <b>Chia sẻ</b> của trình duyệt, chọn <b>Thêm vào MH chính</b>',android:'bấm <b>⋮</b>, chọn <b>Thêm vào màn hình chính</b>'}[platform]
+ return `<div class="install">${installer?btn('Cài app vào máy này','installer.prompt()','wide'):how?`<p>Cài app vào máy này: ${how}, rồi mở từ biểu tượng.</p>`:''}</div>`
+}
+window.addEventListener('beforeinstallprompt',e=>{
+ e.preventDefault();installer=e
+ document.querySelectorAll('.install').forEach(x=>x.outerHTML=peInstall())
+})
 function settings(){
  const account=peAccountRow()
  return `<section class="study"><h1>Cài đặt</h1>${account}<div class="box">
  <div class="row setting">Âm thanh nút bấm<input aria-label="Âm thanh nút bấm" class="toggle" type="checkbox" ${state.muted?"":"checked"} onchange="toggleSound()"></div><div class="row setting">Giao diện ${btn(state.dark?icon(21)+' Tối':icon(22)+' Sáng','state.dark=!state.dark;save();render()')}</div>
  ${[['speed','Giọng đọc',[.75,1]],['size','Cỡ chữ',[16,18,20]]].map(([key,label,values])=>`<div class="row wrap">${label}<select onchange="state.${key}=Number(this.value);save();render()">${values.map(v=>`<option value="${v}" ${state[key]===v?'selected':''}>${v}${key==='speed'?'×':' px'}</option>`).join('')}</select></div>`).join('')}</div>
+ <div class="box"><h2>Cài app trên máy khác</h2>${peShare('<p>Quét mã bằng camera của máy kia. Khi trang mở ra, thêm app vào màn hình chính rồi mở từ biểu tượng.</p>')}${peInstall()}</div>
  <div class="box"><h2>Sao lưu tiến độ</h2><p>${account?'Tiến độ tự lưu vào tài khoản gia đình. Đổi máy chỉ cần đăng nhập lại đúng tên.':'Bản này không có tài khoản, tiến độ chỉ lưu trên máy này. Muốn đăng nhập và xem tiến độ cả nhà, hãy dùng địa chỉ gia đình: bấm Xuất JSON ở đây rồi Nhập JSON ở đó.'}</p>
  <div class="wrap">${btn(icon(24)+' Xuất JSON','backup()','primary')}${btn(icon(25)+' Nhập JSON',"document.getElementById('restore').click()")}</div>
  <input hidden type="file" accept=".json" id="restore" onchange="restoreFile(this.files[0])"></div></section>`

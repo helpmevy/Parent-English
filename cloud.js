@@ -90,8 +90,10 @@
   window.peAccountRow = () => {
     if (!currentUser) return ''
     queueMicrotask(updatePill)
-    return `<button id="pe-settings" onclick="peOpenProfile()"><span class="pe-avatar"></span>
-      <span><b></b><small>Đổi người học, tên, ảnh, mật khẩu</small></span><span aria-hidden="true">›</span></button>`
+    return `<button class="pe-row" id="pe-settings" onclick="peOpenProfile()"><span class="pe-avatar"></span>
+      <span><b></b><small>Tên, ảnh, mật khẩu, đăng xuất</small></span><span aria-hidden="true">›</span></button>
+      <button class="pe-row" onclick="peAddLearner()"><span class="pe-avatar">＋</span>
+      <span><b>Thêm người học</b><small>Tạo tài khoản riêng cho người mới</small></span><span aria-hidden="true">›</span></button>`
   }
   window.peOpenProfile = openProfile
 
@@ -146,7 +148,7 @@
       <div class="pe-ask"><span class="pe-avatar"></span><h2 id="pe-title">Máy này của ai?</h2>
       <p>App đang mở tài khoản <b></b>, ${done ? 'đã học xong ' + done + ' bài' : 'chưa học xong bài nào'}.</p></div>
       <button class="primary" id="pe-yes"></button>
-      <button id="pe-switch">Không phải, đổi người học</button>`)
+      <button id="pe-switch">Không phải tôi</button>`)
     const find = selector => panel.querySelector(selector)
     avatar(find('.pe-avatar'), currentUser)
     find('b').textContent = currentUser.name
@@ -157,14 +159,48 @@
 
   async function switchLearner() {
     try { showAuth((await api('/api/state')).members, true) }
-    catch { alert('Cần có mạng để đổi người học.') }
+    catch { alert('Cần có mạng để chọn lại tài khoản.') }
+  }
+
+  // A new learner gets an account of their own. This phone stays with its owner.
+  window.peAddLearner = () => {
+    const panel = sheet(`
+      <div class="row"><h2 id="pe-title">Thêm người học</h2><button id="pe-close" aria-label="Đóng">×</button></div>
+      <form id="pe-create">
+        <p>Người mới có tài khoản và tiến độ riêng, học từ ngày 1. Máy này vẫn là của <b></b>.</p>
+        <label>Tên người học<input name="who" placeholder="Ví dụ: Ông, Bà, Cô Lan" maxlength="32" required autocomplete="off"></label>
+        <label>Mật khẩu của người đó<input name="pass" type="password" placeholder="Ít nhất 4 ký tự" minlength="4" maxlength="128" required autocomplete="new-password"></label>
+        <button class="primary">Tạo tài khoản</button>
+        <div role="status"></div>
+      </form>`)
+    const find = selector => panel.querySelector(selector), form = find('form')
+    find('#pe-close').onclick = () => panel.close()
+    find('b').textContent = currentUser.name
+    form.elements.who.focus()
+    form.onsubmit = async e => {
+      e.preventDefault()
+      const btn = find('.primary'), status = find('[role=status]'), who = form.elements.who.value.trim()
+      btn.disabled = true
+      status.textContent = ''
+      try {
+        await api('/api/do', {op: 'register', stay: true, name: who, pass: form.elements.pass.value})
+        familyAt = 0
+        form.outerHTML = `<p>Đã tạo tài khoản <b></b>. Làm tiếp trên máy của người đó:</p>` + peShare(`<ol>
+          <li>Quét mã này bằng camera.</li><li>Thêm app vào màn hình chính, mở từ biểu tượng.</li>
+          <li>Chọn tên <b></b>, nhập mật khẩu vừa đặt.</li></ol>`)
+        panel.querySelectorAll('b').forEach(b => b.textContent = who)
+      } catch (e) {
+        status.textContent = e instanceof TypeError ? 'Hãy kiểm tra kết nối mạng.' : e.message
+        status.classList.add('error')
+        btn.disabled = false
+      }
+    }
   }
 
   function openProfile() {
     const panel = sheet(`
       <div class="row"><h2 id="pe-title">Tài khoản</h2><button id="pe-close" aria-label="Đóng" autofocus>×</button></div>
-      <div class="pe-now"><span class="pe-avatar"></span><div><strong></strong><small>Máy này đang học bằng tài khoản này.</small></div></div>
-      <button id="pe-switch">Đổi người học</button>
+      <div class="pe-now"><span class="pe-avatar"></span><div><strong></strong><small>Tài khoản của máy này</small></div></div>
       <details><summary>Sửa tên và ảnh</summary>
       <form id="pe-edit">
         <div class="pe-photo"><span class="pe-avatar"></span>
@@ -186,6 +222,7 @@
           <div role="status"></div>
         </form>
       </details>
+      <button id="pe-more">＋ Thêm người học</button>
       <button id="pe-out">Đăng xuất khỏi máy này</button>`)
     const find = selector => panel.querySelector(selector)
     const edit = find('#pe-edit'), password = find('#pe-password')
@@ -245,7 +282,7 @@
     }
     edit.onsubmit = e => { e.preventDefault(); submit(edit,{op:'profile', name:name.value.trim(), avatar:photo}) }
     password.onsubmit = e => { e.preventDefault(); submit(password,{op:'password', ...Object.fromEntries(new FormData(password))}) }
-    find('#pe-switch').onclick = () => { panel.close(); switchLearner() }
+    find('#pe-more').onclick = () => { panel.close(); peAddLearner() }
     find('#pe-out').onclick = async () => {
       if (!confirm('Đăng xuất khỏi ' + currentUser.name + '?')) return
       await flushSave()
@@ -282,7 +319,9 @@
   function connect(data) {
     currentUser = data.user
     const saved = read()
-    const old = JSON.parse(localStorage.getItem(legacy) || 'null')
+    // Lessons from before signing in belong to the phone's first account, never to someone added later.
+    const first = !Object.keys(localStorage).some(k => k.startsWith('pe.progress.'))
+    const old = first ? JSON.parse(localStorage.getItem(legacy) || 'null') : null
     const local = saved?.dirty ? saved.state : (!saved && !data.state ? old : null)
     const state = local && saved?.updated !== data.updated ? merge(data.state, local) : local || data.state || saved?.state
     write({state, updated: data.updated, dirty: !!local})
@@ -310,8 +349,8 @@
       overlay.innerHTML = `<div id="pe-card">${title('Ai đang học trên máy này?')}
         <p>Chọn tên và nhập mật khẩu một lần. Từ đó máy này luôn mở tài khoản của người đó.</p>
         <div class="pe-members"></div>
-        <button type="button" id="pe-new">＋ Thêm người học</button>
-        ${back ? '<button type="button" id="pe-cancel">Quay lại</button>' : ''}</div>`
+        <button type="button" id="pe-new">＋ Tôi là người mới</button>
+        ${back ? '<button type="button" id="pe-cancel">Quay lại</button>' : ''}${peInstall()}</div>`
       find('.pe-members').append(...members.map(m => {
         const here = m.id === currentUser?.id
         const button = document.createElement('button'), face = document.createElement('span'), name = document.createElement('span')
@@ -337,7 +376,7 @@
     function enter(member) {
       overlay.innerHTML = `<form id="pe-card">
         ${member ? '<div class="pe-me"><span class="pe-avatar"></span><strong></strong></div><input autocomplete="username" readonly hidden>'
-          : title('Thêm người học') + '<p>Mỗi người có tiến độ riêng.</p><label for="pe-name">Tên của bạn</label><input id="pe-name" placeholder="Ví dụ: Bố, Mẹ, Cô Lan..." maxlength="32" required autocomplete="username">'}
+          : title('Người học mới') + '<p>Bạn có tài khoản và tiến độ riêng, học từ ngày 1.</p><label for="pe-name">Tên của bạn</label><input id="pe-name" placeholder="Ví dụ: Bố, Mẹ, Cô Lan..." maxlength="32" required autocomplete="username">'}
         <label for="pe-pass">Mật khẩu${member ? '' : ' (ít nhất 4 ký tự)'}</label>
         <input id="pe-pass" type="password" placeholder="Nhập mật khẩu" minlength="4" maxlength="128" required autocomplete="${member ? 'current-password' : 'new-password'}">
         <div id="pe-err" role="alert"></div>

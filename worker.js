@@ -119,6 +119,8 @@ export class EnglishHome extends DurableObject {
     const {op} = p
 
     if (op === 'register') {
+      // `stay`: added from a phone that already belongs to someone, which then keeps its own account.
+      check(!p.stay || sess, 'Vui lòng đăng nhập lại.', 401)
       const name = String(p.name || '').trim()
       check(name.length >= 1 && name.length <= 32, 'Nhập tên từ 1 đến 32 ký tự.')
       const total = this.run('SELECT count(*) AS n FROM members')[0].n
@@ -128,6 +130,7 @@ export class EnglishHome extends DurableObject {
       const hp = await hashPass(p.pass)
       const mid = uid()
       this.run('INSERT INTO members VALUES (?,?,?,?,?)', mid, name, hp.salt, hp.value, Date.now())
+      if (p.stay) return send({members: this.members()})
       const nextTok = uid() + uid()
       const nextSid = await hash(nextTok)
       if (sid) this.run('DELETE FROM sessions WHERE sid = ?', sid)

@@ -1,7 +1,7 @@
 importScripts('./ui/cache.js?v=360')
 const scope=self.registration.scope,nameKey='parent-english-v6-'+scope
-const files=['./','index.html','style.css?v=361','cloud.js?v=5','app.js?v=361','speaking.js?v=360','ui/cache.js?v=360',...uiFiles,'manifest.json','mascot-192.png','mascot-512.png','data/roadmap.json?v=360']
-files.push('data/day-001.json?v=360')
+const files=['./','index.html','style.css?v=362','cloud.js?v=6','app.js?v=362','speaking.js?v=360','ui/cache.js?v=360',...uiFiles,'manifest.json','mascot-192.png','mascot-512.png','data/roadmap.json?v=360']
+files.push('data/day-001.json?v=360','ui/qrcode.js?v=362')
 self.oninstall=e=>e.waitUntil(caches.open(nameKey).then(c=>c.addAll(files.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting()))
 // Lessons and voices from before the one-year plan are dropped. Progress is not kept here.
 self.onactivate=e=>e.waitUntil((async()=>{

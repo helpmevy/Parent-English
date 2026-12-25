@@ -49,7 +49,9 @@ Nhấp đúp **Mo Parent English.cmd** trong thư mục này. Cần có Python 3
 Bản chạy trên Cloudflare có tài khoản cho từng người (cloud.js trên điện thoại, worker.js trên máy chủ). Bản GitHub Pages không có tài khoản, tiến độ chỉ nằm trên máy.
 
 - Lần đầu mở app, chọn tên và nhập mật khẩu. Từ đó máy luôn mở tài khoản của người đó. Máy đã đăng nhập từ trước được hỏi lại một lần “Máy này của ai?”.
-- **Cài đặt → tên của bạn** để đổi người học, thêm người, sửa tên, ảnh hoặc mật khẩu. App lưu xong tiến độ của người đang học rồi mới đổi.
+- **Cài đặt → tên của bạn** để sửa tên, ảnh, mật khẩu hoặc đăng xuất. Đổi mật khẩu thì các máy khác đang mở tài khoản đó phải đăng nhập lại.
+- **Cài đặt → Thêm người học** tạo tài khoản riêng cho người mới, tối đa 10 tài khoản. Máy đang dùng vẫn giữ tài khoản của mình. Người mới quét mã QR trên máy của họ, thêm app vào màn hình chính rồi chọn tên và nhập mật khẩu.
+- **Cài đặt → Cài app trên máy khác** có mã QR và nút copy link của chính địa chỉ đang mở. Ai có link này đều tạo được tài khoản, nên chỉ gửi cho người trong nhà.
 - **Thống kê → Cả nhà học tới đâu** cho biết mỗi người đã xong bao nhiêu bài, lần học gần nhất và chuỗi ngày. Ghi chú và bài viết của người khác không được gửi về máy.
 
 ## Đóng băng chuỗi điểm danh
@@ -91,6 +93,7 @@ Hội thoại có giọng nam và nữ, đổi giọng từ tháng 4 để quen 
 
 - [daisyUI 5.8.3](https://github.com/saadeghi/daisyui) cho vòng tiến độ, thanh tiến độ, nhãn và công tắc.
 - [Lucide](https://github.com/lucide-icons/lucide) cho biểu tượng điều hướng và hành động.
+- [qrcode-generator 2.0.4](https://github.com/kazuhikoarase/qrcode-generator) vẽ mã QR ngay trên máy, giấy phép MIT.
 - [Microsoft Fluent Emoji](https://github.com/microsoft/fluentui-emoji) bản WebP từ [LobeHub](https://github.com/lobehub/fluent-emoji), giấy phép MIT. Những thứ không có emoji (số, giờ, vị trí, đồ trong nhà) do ui/drawings.js vẽ.
 - Be Vietnam Pro qua Fontsource. Giấy phép của các thư viện nằm trong ui.
 - Linh vật được tạo riêng bằng AI. Hiệu ứng nút bấm dùng Web Audio. Để dùng offline, mở trước khi có mạng và đợi trình duyệt lưu dữ liệu.
