@@ -80,14 +80,17 @@ async function studyMore(){
  state.unlocked=n;save();go(0)
 }
 // Calendar activity is independent of lesson numbers and unlocks.
+// Opening the app counts once the first lesson is finished. Until then only days with a finished session do.
 function checkIn(studying=false){
- const t=today()
- let changed=!state.activity
- if(!state.activity){
+ const t=today(),begun=complete().length>0
+ let changed=false
+ if(!state.activity||!begun){
+   const before=JSON.stringify(state.activity)
    state.activity={}
    for(const lesson of Object.values(state.days)){
      for(const date of Object.values(lesson.parts))state.activity[date]=2
    }
+   changed=JSON.stringify(state.activity)!==before
  }
  // Cover the gap since the last visit, leaving older history intact.
  if(!Number.isInteger(state.freezeFrom)){
@@ -96,19 +99,19 @@ function checkIn(studying=false){
    changed=true
  }
  const level=studying?2:1
- if((state.activity[t]||0)<level){state.activity[t]=level;changed=true}
+ if(begun&&(state.activity[t]||0)<level){state.activity[t]=level;changed=true}
  if(changed)save()
 }
 const freezeLimit=3
 // Derive frozen dates from visits so reopening the app never spends another credit.
-function streakHistory(now=today()){
- const visits=Object.keys(state.activity||{}).map(Number).filter(d=>d<=now).sort((a,b)=>a-b)
+function streakHistory(now=today(),who=state){
+ const visits=Object.keys(who.activity||{}).map(Number).filter(d=>d<=now).sort((a,b)=>a-b)
  const frozen=new Set()
  let run=0,best=0,last=null,left=freezeLimit
  for(const d of visits){
    if(last!==null){
      const gap=d-last-1
-     const protectedDays=last>=state.freezeFrom?Math.min(gap,left):0
+     const protectedDays=last>=who.freezeFrom?Math.min(gap,left):0
      for(let offset=1;offset<=protectedDays;offset++)frozen.add(last+offset)
      left-=protectedDays
      if(gap>protectedDays){run=0;left=freezeLimit}
@@ -117,7 +120,8 @@ function streakHistory(now=today()){
    best=Math.max(run,best)
    last=d
  }
- return {run:last===now?run:0,best,frozen,left}
+ // `alive` is the run that opening the app today would continue.
+ return {run:last===now?run:0,alive:last!==null&&now-last-1<=left?run:0,best,frozen,left}
 }
 function streak(){
  const {run,best}=streakHistory()
@@ -329,7 +333,7 @@ function home(){
  <div class="tasks">${order.map(i=>btn(`<i>${art(taskArt[i])}</i><span class="taskInfo"><small>PHIÊN ${letters[i]}</small><strong>${tasks[i]}</strong><small>${desc[i]}</small></span><span class="duration">${status(i)}</span><span class="open">${icon(12)}</span>`,'openPart('+i+')','task t'+i+(r.parts?.[i]?' done':''))).join('')}</div>
  </section>
  <section class="side"><div class="box tracking">
- <div class="row"><h2>Tiến độ ${day===current()?'hôm nay':'ngày '+day}</h2>${btn(icon(2),'go(2)','flat report')}</div>
+ <div class="row"><h2>Tiến độ ${day===current()?'hôm nay':'ngày '+day}${peWho()}</h2>${btn(icon(2),'go(2)','flat report')}</div>
  <div class="radial-progress" role="progressbar" aria-label="Hoàn thành" aria-valuenow="${k*20}" style="--value:${20*k}"><strong>${20*k}%</strong><small>${done?'Hoàn thành':k+' / '+needed+' phiên'}</small></div>
  ${scoreNote(d)}
  ${studyCalendar()}
@@ -430,7 +434,6 @@ function step(delta){
  edit().steps[session]=index;save();resetQuestion();render();scrollTo(0,0)
 }
 function finish(){
- checkIn(true)
  const r=edit(),fresh=!r.parts[session]
  if(session===2){for(const n of r.queue||[])if(Number.isInteger(n)&&n>0&&n<day)rec(n).reviewed=today();delete r.queue}
  if(session===1||session===4)scorePart(r)
@@ -438,7 +441,7 @@ function finish(){
  if(!r.date)r.v=2
  const win=fresh&&!r.date&&count(day)>=needed
  if(win)r.date=today()
- save();go(0,day)
+ checkIn(true);save();go(0,day)
  tone(win?'finish':'right');if(win){
  toast('🎉 Hoàn thành ngày '+day+'! Tuyệt lắm!')
  for(let i=0;i<64;i++){
@@ -780,15 +783,39 @@ function stats(){
  const cards=[['Ngày hoàn thành',dates.length+' / '+total],['Đúng ngay lần đầu',tried[1]?percent(tried)+'%':'–'],['Từ và cụm đã học',learned],['Phút theo giáo án',studied],['Chuỗi hiện tại',run],['Kỷ lục',best]]
 
  return `<h1>Thống kê</h1><div class="grid">${cards.map(([name,value],i)=>`<div class="box"><div class="metric">${art(["📆","🎯","📚","⏳","🔥","🏆"][i])}<h2>${value}</h2></div><small>${name}</small></div>`).join('')}</div>
- <div class="layout"><div class="box"><h2>Lịch học</h2>${studyCalendar()}<p class="streakHint">Ngày đóng băng giữ chuỗi nhưng không cộng số ngày điểm danh. Hoàn thành đủ ${needed} phiên để mở bài tiếp theo vào ngày mai, hoặc học thêm ngay trong ngày. Học mấy bài thì chuỗi vẫn cộng 1 ngày.</p></div>
+ ${familyBox()}
+ <div class="layout"><div class="box"><h2>Lịch học</h2>${studyCalendar()}<p class="streakHint">Chuỗi bắt đầu tính khi bạn học xong phiên đầu tiên. Ngày đóng băng giữ chuỗi nhưng không cộng số ngày điểm danh. Hoàn thành đủ ${needed} phiên để mở bài tiếp theo vào ngày mai, hoặc học thêm ngay trong ngày. Học mấy bài thì chuỗi vẫn cộng 1 ngày.</p></div>
  <div class="box"><h2>Huy hiệu</h2>${[7,...range(12).map(i=>(i+1)*30)].map(n=>`<p>${dates.length>=n?art('🏅'):icon(15)} Ngày ${n} ${n%30?'':' · '+(dates.length>=n?art('🏆'):icon(15))+' Kiểm tra tháng '+n/30}</p>`).join('')}</div></div>`
+}
+// Everyone's progress, from the account server. The GitHub copy has no accounts, so it shows nothing here.
+function familyBox(){
+ const people=peFamily()
+ if(!people)return ''
+ const now=today()
+ return `<div class="box family"><h2>Cả nhà học tới đâu</h2>${people.map(p=>{
+ const who=p.me?{...summary(),name:p.name,avatar:p.avatar,me:true}:p,ago=now-who.last
+ const when=!who.last?'Chưa học phiên nào':ago<1?'Hôm nay đã xong '+who.parts+' phiên':'Học gần nhất: '+(ago===1?'hôm qua':ago+' ngày trước')
+ return `<div class="member"><span class="pe-avatar">${peFace(who)}</span><div><div class="row"><strong>${escapeHTML(who.name)}</strong>${who.me?'<small class="here">Máy này</small>':''}<b>${who.done}/${total}</b></div>
+ <progress value="${who.done}" max="${total}"></progress>
+ <div class="row"><small>${when}</small><small>${art('🔥')} ${streakHistory(now,who).alive} ngày</small></div></div></div>`}).join('')||'<p>Cần có mạng để xem.</p>'}</div>`
+}
+// The same figures the server keeps for the others.
+function summary(){
+ const dates=Object.values(state.days).flatMap(r=>Object.values(r.parts)),last=Math.max(0,...dates)
+ return {done:complete().length,last,parts:dates.filter(d=>d===last).length,activity:state.activity,freezeFrom:state.freezeFrom}
+}
+window.peShowFamily=()=>{
+ const box=$('.family')
+ if(!box)return
+ box.outerHTML=familyBox()
+ document.querySelectorAll('.family progress').forEach(p=>p.classList.add('progress'))
 }
 function settings(){
  const account=peAccountRow()
  return `<section class="study"><h1>Cài đặt</h1>${account}<div class="box">
  <div class="row setting">Âm thanh nút bấm<input aria-label="Âm thanh nút bấm" class="toggle" type="checkbox" ${state.muted?"":"checked"} onchange="toggleSound()"></div><div class="row setting">Giao diện ${btn(state.dark?icon(21)+' Tối':icon(22)+' Sáng','state.dark=!state.dark;save();render()')}</div>
  ${[['speed','Giọng đọc',[.75,1]],['size','Cỡ chữ',[16,18,20]]].map(([key,label,values])=>`<div class="row wrap">${label}<select onchange="state.${key}=Number(this.value);save();render()">${values.map(v=>`<option value="${v}" ${state[key]===v?'selected':''}>${v}${key==='speed'?'×':' px'}</option>`).join('')}</select></div>`).join('')}</div>
- <div class="box"><h2>Sao lưu tiến độ</h2><p>${account?'Tiến độ tự lưu vào tài khoản gia đình. Đổi máy chỉ cần đăng nhập lại đúng tên.':'Tiến độ chỉ lưu trên máy này. Đổi máy: xuất JSON ở máy cũ, rồi nhập JSON ở máy mới.'}</p>
+ <div class="box"><h2>Sao lưu tiến độ</h2><p>${account?'Tiến độ tự lưu vào tài khoản gia đình. Đổi máy chỉ cần đăng nhập lại đúng tên.':'Bản này không có tài khoản, tiến độ chỉ lưu trên máy này. Muốn đăng nhập và xem tiến độ cả nhà, hãy dùng địa chỉ gia đình: bấm Xuất JSON ở đây rồi Nhập JSON ở đó.'}</p>
  <div class="wrap">${btn(icon(24)+' Xuất JSON','backup()','primary')}${btn(icon(25)+' Nhập JSON',"document.getElementById('restore').click()")}</div>
  <input hidden type="file" accept=".json" id="restore" onchange="restoreFile(this.files[0])"></div></section>`
 }
@@ -830,7 +857,6 @@ function showStreak(){
 function onVisible(){
  if(document.hidden)return
  const changed=stamp!==today()
- if(!changed&&state.activity?.[stamp]&&Number.isInteger(state.freezeFrom))return
  stamp=today()
  checkIn(changed&&session>=0)
  showStreak()

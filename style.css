@@ -351,10 +351,17 @@ body:has(#pe-profile[open]),body:has(#pe-auth){overflow:hidden}
 #pe-remove[hidden]{display:none}
 #pe-profile label{font-size:.88rem;letter-spacing:0;color:var(--ink);margin:12px 0}
 #pe-profile input:not([hidden]){display:block;margin-top:5px;width:100%;font:inherit;font-weight:400;font-size:16px;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:12px;border-radius:12px}
-#pe-profile .primary,#pe-add,#pe-out{width:100%;margin-top:10px}
+#pe-profile .primary,#pe-switch,#pe-out{width:100%;margin-top:10px}
 #pe-profile details{margin:16px 0 4px;border-radius:14px;padding:10px 12px}
 #pe-profile summary{font-size:.95rem;font-weight:600}
-#pe-add{color:var(--accent)}
+#pe-switch{color:var(--accent)}
+.pe-now{display:flex;align-items:center;gap:14px;margin:16px 0 6px}
+.pe-now .pe-avatar{width:54px;height:54px;font-size:18px}
+.pe-now strong{display:block;font-size:1.08rem;overflow-wrap:anywhere}
+.pe-now small{color:var(--muted)}
+.pe-ask{text-align:center;padding-top:6px}
+.pe-ask .pe-avatar{width:76px;height:76px;font-size:25px;margin:0 auto 14px}
+.pe-ask p{margin:8px 0 14px;overflow-wrap:anywhere}
 #pe-out{border-color:transparent;color:var(--muted)}
 #pe-profile [role=status]:not(:empty){font-size:.88rem;margin-top:8px;color:var(--accent);text-align:center}
 #pe-profile [role=status].error:not(:empty){color:#dc4545}
@@ -362,8 +369,9 @@ body:has(#pe-profile[open]),body:has(#pe-auth){overflow:hidden}
 #pe-card{min-width:0}
 #pe-card input,#pe-cancel{background:white;color:#1e2340}
 #pe-card label{letter-spacing:0}
-#pe-others{font-size:.85rem;color:#4058ed;background:transparent;border:0;padding:4px;margin:auto}
-#pe-card .pe-tabs button{padding:10px 4px}
+#pe-card h1{line-height:1.3}
+#pe-new,#pe-card #pe-cancel{width:100%;justify-content:center;background:transparent;border:0;color:#4058ed;padding:12px;margin:0}
+#pe-card #pe-cancel{color:#5c6482;margin-top:4px}
 @media(max-width:540px){
  #pe-pill{width:36px;height:36px;font-size:13px}
  .brand{font-size:min(4vw,16px)}
@@ -382,6 +390,19 @@ body:has(#pe-profile[open]),body:has(#pe-auth){overflow:hidden}
  .brand{font-size:13px}
  #pe-profile{padding:16px}
 }
+
+/* Whose progress, and everyone's */
+.who{display:block;margin-top:3px;font-size:.82rem;font-weight:600;letter-spacing:0;color:var(--muted);overflow-wrap:anywhere}
+.member{display:flex;align-items:center;gap:14px;padding:12px 0}
+.member+.member{border-top:1px solid var(--line)}
+.member>div{flex:1;min-width:0}
+.member .row{gap:8px}
+.member strong{overflow-wrap:anywhere}
+.member b{margin-left:auto;white-space:nowrap}
+.member .here{flex:none;padding:2px 8px;border-radius:99px;color:var(--accent);background:var(--pale);font-size:.72rem;font-weight:600}
+.member small{color:var(--muted)}
+.member small img{width:15px;vertical-align:-2px}
+.member progress{margin:7px 0}
 
 /* Pictures: one soft tile for each word */
 .sky{--a:#e6f2ff;--b:#bfdcff;--c:#3b82f6}

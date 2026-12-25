@@ -65,13 +65,6 @@ export class EnglishHome extends DurableObject {
     check(candidate.value === m.pass, 'Mật khẩu chưa đúng.', 400)
     this.run('DELETE FROM kv WHERE k = ?', bucket)
   }
-  firstLogin() {
-    for (const name of ['Bố Chivas', 'Mẹ Chivas']) {
-      const member = this.run('SELECT id FROM members WHERE name = ?', name)[0]
-      if (member && !this.run('SELECT 1 FROM kv WHERE k = ?', 'claimed:' + member.id).length) return member.id
-    }
-    return null
-  }
   session(sid) {
     return this.run(
       'SELECT s.sid, s.mid, m.name FROM sessions s JOIN members m ON m.id = s.mid WHERE s.sid = ? AND s.expires > ?',
@@ -81,6 +74,20 @@ export class EnglishHome extends DurableObject {
   progress(mid) {
     const row = this.run('SELECT json, updated FROM progress WHERE mid = ?', mid)[0]
     return row ? {state: JSON.parse(row.json), updated: row.updated} : {state: null, updated: 0}
+  }
+  // What the family may see of each other: lessons and attendance, never notes or writing.
+  family() {
+    return this.members().map(({id}) => {
+      const {state} = this.progress(id), days = Object.values(state?.days || {})
+      const dates = days.flatMap(d => Object.values(d.parts || {})), last = Math.max(0, ...dates)
+      const done = days.filter(d => d.date).length
+      return {
+        ...this.profile(id), last, done, parts: dates.filter(d => d === last).length,
+        // Opening the app counts once the first lesson is finished, as in app.js.
+        activity: done ? state.activity || {} : Object.fromEntries(dates.map(d => [d, 2])),
+        freezeFrom: state?.freezeFrom || 0
+      }
+    })
   }
   async fetch(req) {
     try { return await this.handle(req) }
@@ -96,9 +103,13 @@ export class EnglishHome extends DurableObject {
     const sess = sid ? this.session(sid) : null
 
     if (req.method === 'GET' && url.pathname === '/api/state') {
-      if (!sess) return send({user: null, members: this.members(), firstLogin: this.firstLogin()})
+      if (!sess) return send({user: null, members: this.members()})
       const {state, updated} = this.progress(sess.mid)
       return send({user: this.profile(sess.mid), state, updated, members: this.members()})
+    }
+    if (req.method === 'GET' && url.pathname === '/api/family') {
+      check(sess, 'Vui lòng đăng nhập lại.', 401)
+      return send({members: this.family()})
     }
 
     check(req.method === 'POST' && url.pathname === '/api/do')
@@ -117,7 +128,6 @@ export class EnglishHome extends DurableObject {
       const hp = await hashPass(p.pass)
       const mid = uid()
       this.run('INSERT INTO members VALUES (?,?,?,?,?)', mid, name, hp.salt, hp.value, Date.now())
-      if (total >= 2) this.run('INSERT OR REPLACE INTO kv VALUES (?,?)', 'claimed:' + mid, '1')
       const nextTok = uid() + uid()
       const nextSid = await hash(nextTok)
       if (sid) this.run('DELETE FROM sessions WHERE sid = ?', sid)
@@ -128,25 +138,19 @@ export class EnglishHome extends DurableObject {
     if (op === 'login') {
       const m = this.run('SELECT * FROM members WHERE id = ?', String(p.id || ''))[0]
       check(m, 'Không tìm thấy tài khoản.', 404)
-      const first = this.firstLogin()
-      if ((p.firstLogin && first !== p.firstLogin) || (first && m.id === first && !p.firstLogin)) return send({error: 'Tải lại để chọn đúng tài khoản.'}, 409)
       await this.verify(m, p.pass)
       check(this.run('SELECT 1 FROM members WHERE id=? AND pass=?', m.id, m.pass).length, 'Vui lòng đăng nhập lại.')
       const nextTok = uid() + uid()
       const nextSid = await hash(nextTok)
       if (sid) this.run('DELETE FROM sessions WHERE sid = ?', sid)
       this.run('INSERT INTO sessions VALUES (?,?,?)', nextSid, m.id, Date.now() + COOKIE_LIFE * 1000)
-      if (p.firstLogin) {
-        check(this.firstLogin() === m.id, 'Tải lại để chọn đúng tài khoản.', 409)
-        this.run('INSERT OR REPLACE INTO kv VALUES (?,?)', 'claimed:' + m.id, '1')
-      }
       const {state, updated} = this.progress(m.id)
       return send({user: this.profile(m.id), state, updated, members: this.members()}, 200, cookie(nextTok))
     }
 
     if (op === 'logout') {
       if (sid) this.run('DELETE FROM sessions WHERE sid = ?', sid)
-      return send({user: null, members: this.members(), firstLogin: this.firstLogin()}, 200, cookie('', 0))
+      return send({user: null, members: this.members()}, 200, cookie('', 0))
     }
 
     check(sess, 'Vui lòng đăng nhập lại.', 401)

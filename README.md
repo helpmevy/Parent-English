@@ -44,8 +44,17 @@ Nhấp đúp **Mo Parent English.cmd** trong thư mục này. Cần có Python 3
 - Đủ 5 phiên sẽ mở bài tiếp theo vào ngày lịch kế tiếp. Muốn học nhanh hơn, bấm **Học thêm bài** ngay sau khi xong: mỗi ngày học được tối đa 3 bài, chuỗi vẫn cộng 1 ngày. Tiến độ học được giữ lại nếu bạn bận và bỏ qua một hoặc nhiều ngày. Số phút thống kê là thời lượng theo giáo án của các phiên đã hoàn thành.
 - Mỗi tuần vào Cài đặt → Xuất JSON và lưu trong Tệp hoặc ổ đĩa riêng. Đừng xóa dữ liệu trang web trước khi sao lưu. Để khôi phục, mở Cài đặt → Nhập JSON, chọn bản đã lưu rồi xác nhận thay thế. Chỉ dùng bản sao của chính bạn.
 
+## Tài khoản gia đình
+
+Bản chạy trên Cloudflare có tài khoản cho từng người (cloud.js trên điện thoại, worker.js trên máy chủ). Bản GitHub Pages không có tài khoản, tiến độ chỉ nằm trên máy.
+
+- Lần đầu mở app, chọn tên và nhập mật khẩu. Từ đó máy luôn mở tài khoản của người đó. Máy đã đăng nhập từ trước được hỏi lại một lần “Máy này của ai?”.
+- **Cài đặt → tên của bạn** để đổi người học, thêm người, sửa tên, ảnh hoặc mật khẩu. App lưu xong tiến độ của người đang học rồi mới đổi.
+- **Thống kê → Cả nhà học tới đâu** cho biết mỗi người đã xong bao nhiêu bài, lần học gần nhất và chuỗi ngày. Ghi chú và bài viết của người khác không được gửi về máy.
+
 ## Đóng băng chuỗi điểm danh
 
+- Chuỗi bắt đầu tính khi học xong phiên đầu tiên. Trước khi xong bài 1, chỉ ngày học xong ít nhất một phiên mới được tính. Từ bài 2 trở đi, mở app là được điểm danh.
 - Mỗi chuỗi được bảo vệ tối đa 3 ngày bỏ lỡ, liên tiếp hoặc rải rác. Khi bạn quay lại, app tự dùng 1 lượt cho mỗi ngày nghỉ. Không cần bấm trước và không tự nạp lượt khi sang tháng.
 - Ví dụ bạn đã điểm danh 7 ngày, nghỉ 2 ngày rồi quay lại. Chuỗi sẽ là 8 ngày, còn 1 lượt. Nếu hết lượt và bỏ thêm một ngày, lần quay lại sẽ bắt đầu chuỗi mới từ 1 với 3 lượt. Kỷ lục vẫn được lưu.
 - Vào **Hôm nay** hoặc **Thống kê** để xem lịch. Các ô xanh băng có ❄ là ngày được bảo vệ. Chạm ngày để xem chi tiết. Mở **Đóng băng chuỗi** để xem số lượt còn lại. Ngày được bảo vệ không tính là đã học, không mở bài mới và không thay đổi lịch ôn.
