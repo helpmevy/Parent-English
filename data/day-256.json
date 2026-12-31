@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Hỏi mua xe máy trả góp ở cửa hàng",
-  "role": "nhân viên bán xe"
+  "role": "nhân viên bán xe",
+  "scene": "I ask about buying a motorbike with monthly payments",
+  "you": "the motorbike salesperson",
+  "earlier": [
+   "Is electricity included in the rent?",
+   "How much notice do I need to give?",
+   "The bones are simmered for at least six hours.",
+   "The onion and ginger are charred first."
+  ]
  },
  "pron": {
   "title": "Âm /f/ và /v/",
   "explain": "Cả hai đều chạm răng trên vào môi dưới. /f/ chỉ có hơi, còn /v/ rung dây thanh. Đặt tay lên cổ để cảm nhận sự khác nhau.",
+  "coach": "/f/ as in fan and /v/ as in van",
   "words": [
    {
     "id": "w43-01",

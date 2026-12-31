@@ -436,11 +436,20 @@
  },
  "speaking": {
   "scenario_vi": "Đứng trú mưa và bắt chuyện với người lạ",
-  "role": "một người làm ở công ty tầng trên"
+  "role": "một người làm ở công ty tầng trên",
+  "scene": "We make small talk while we wait for the rain to stop",
+  "you": "someone who works on the floor above me",
+  "earlier": [
+   "Sorry, I didn't catch that.",
+   "Do you mean thirteen or thirty?",
+   "I'm responsible for ordering supplies.",
+   "Part of my job is dealing with complaints."
+  ]
  },
  "pron": {
   "title": "Đuôi -tion và -sion",
   "explain": "-tion đọc /ʃən/. -sion đọc /ʒən/ khi đứng sau nguyên âm (decision), đọc /ʃən/ khi đứng sau phụ âm (extension). Riêng question đọc /tʃən/. Trọng âm rơi ngay trước đuôi: inforMAtion, deCIsion.",
+  "coach": "the endings -tion and -sion. The stress falls right before them",
   "words": [
    {
     "id": "w32-01",

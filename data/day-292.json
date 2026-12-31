@@ -441,11 +441,20 @@
  },
  "speaking": {
   "scenario_vi": "Tranh luận có nên cấm điện thoại ở trường",
-  "role": "một người giữ ý ngược lại"
+  "role": "một người giữ ý ngược lại",
+  "scene": "We debate whether schools should ban phones",
+  "you": "someone with the opposite view",
+  "earlier": [
+   "Research shows that sleep helps memory.",
+   "They haven't found a cure yet.",
+   "This chart shows how people get to work.",
+   "On average, they spend thirty minutes a day."
+  ]
  },
  "pron": {
   "title": "Ngữ điệu khi không đồng tình",
   "explain": "Nói chậm và mềm ở phần công nhận, nghỉ một nhịp rồi mới tới but. Nói cụt ngủn dễ nghe như gắt, dù chữ nghĩa rất lịch sự.",
+  "coach": "soft intonation for disagreeing, with a short pause before \"but\"",
   "words": [
    {
     "id": "w49-01",

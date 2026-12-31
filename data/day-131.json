@@ -428,11 +428,20 @@
  },
  "speaking": {
   "scenario_vi": "Gặp lại bạn cũ, hỏi thăm gia đình nhau",
-  "role": "một người bạn cũ lâu ngày gặp lại"
+  "role": "một người bạn cũ lâu ngày gặp lại",
+  "scene": "We meet again after a long time and ask about our families",
+  "you": "an old friend",
+  "earlier": [
+   "How long have you had your cat?",
+   "How long has she played the guitar?",
+   "I've been to Japan. I went in 2019.",
+   "I saw that movie last week."
+  ]
  },
  "pron": {
   "title": "Âm /æ/ và /ɛ/",
   "explain": "/æ/ trong bad: há miệng rộng, kéo khóe môi sang hai bên, đọc hơi dài. /ɛ/ trong bed: miệng mở vừa, đọc gọn như e tiếng Việt. Đừng đọc hai từ giống nhau.",
+  "coach": "/æ/ as in bad and /ɛ/ as in bed",
   "words": [
    {
     "id": "w22-01",

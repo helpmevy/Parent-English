@@ -415,11 +415,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể về ngôi nhà thời nhỏ",
-  "role": "một đứa cháu tò mò hỏi chuyện ngày xưa"
+  "role": "một đứa cháu tò mò hỏi chuyện ngày xưa",
+  "scene": "I describe the home I lived in as a child",
+  "you": "a curious young relative",
+  "earlier": [
+   "Where were you born?",
+   "When were you born?",
+   "Would you like to come to my party?",
+   "Let's have a picnic on Sunday."
+  ]
  },
  "pron": {
   "title": "was và were đọc nhẹ",
   "explain": "Trong câu, was đọc /wəz/, were đọc /wər/, lướt nhanh. Chỉ đọc mạnh khi trả lời ngắn hoặc phủ định.",
+  "coach": "\"was\" and \"were\" are weak and quick inside a sentence",
   "words": [
    {
     "id": "w11-01",

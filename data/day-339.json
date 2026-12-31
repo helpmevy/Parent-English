@@ -440,11 +440,20 @@
  },
  "speaking": {
   "scenario_vi": "Người phố và người quê cãi vui xem đâu sướng hơn",
-  "role": "một người bênh thành phố"
+  "role": "một người bênh thành phố",
+  "scene": "We argue for fun about life in the city and life in the countryside",
+  "you": "someone who loves the city",
+  "earlier": [
+   "I find it hard to unplug after work.",
+   "We try to have one evening without screens.",
+   "I've been in this trade for twenty years.",
+   "My first boss was a real mentor to me."
+  ]
  },
  "pron": {
   "title": "Giữ âm cuối khi nói nhanh",
   "explain": "Nói nhanh vẫn phải giữ âm cuối vì đó là thứ phân biệt nghĩa. Người bản ngữ có thể lướt /t/ kẹp giữa hai phụ âm như last night, nhưng -s, -ed và âm cuối đứng trước nguyên âm thì luôn giữ.",
+  "coach": "keeping the final sounds even in fast speech",
   "words": [
    {
     "id": "w57-01",

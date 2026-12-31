@@ -428,11 +428,20 @@
  },
  "speaking": {
   "scenario_vi": "Nói về năm tới và trả lời các câu \"nếu... thì sao\"",
-  "role": "một người tư vấn hay hỏi vặn"
+  "role": "một người tư vấn hay hỏi vặn",
+  "scene": "We talk about my next year, and you ask many \"what if\" questions",
+  "you": "an adviser who asks tricky questions",
+  "earlier": [
+   "It was held in my parents' garden.",
+   "Everything went well until the rain came.",
+   "I'm good at fixing things.",
+   "Are you interested in joining us?"
+  ]
  },
  "pron": {
   "title": "Ôn âm cuối -s và -ed",
   "explain": "-s đọc /s/, /z/ hoặc /ɪz/; -ed đọc /t/, /d/ hoặc /ɪd/. Đây là hai lỗi người Việt hay mắc nhất, hãy đọc chậm và đủ.",
+  "coach": "the endings -s and -ed again: /s/, /z/, /ɪz/ and /t/, /d/, /ɪd/",
   "words": [
    {
     "id": "w30-01",

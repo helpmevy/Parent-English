@@ -419,11 +419,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể lịch một ngày bình thường của bạn",
-  "role": "một người bạn tò mò về một ngày của tôi"
+  "role": "một người bạn tò mò về một ngày của tôi",
+  "scene": "I tell you about my normal day",
+  "you": "a friend who is curious about my day",
+  "earlier": [
+   "What time is it?",
+   "The class starts at eight.",
+   "There is a park near my house.",
+   "There are two schools on my street."
+  ]
  },
  "pron": {
   "title": "Âm /θ/ và /ð/",
   "explain": "Đặt đầu lưỡi giữa hai hàm răng rồi đẩy hơi. three, thank đọc không rung cổ; this, mother có rung. Đừng đọc thành t, đ, s hay d.",
+  "coach": "the two \"th\" sounds, /θ/ in three and /ð/ in this. I often say t, s, d or z instead",
   "words": [
    {
     "id": "w04-01",

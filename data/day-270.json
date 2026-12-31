@@ -796,11 +796,14 @@
  },
  "speaking": {
   "scenario_vi": "Phỏng vấn kiểm tra tháng 9: Bất chấp: despite, Để mà: so that, in order to, Được và mất, Lên kế hoạch chuyến đi, Khác biệt văn hóa, Phép lịch sự khi làm khách, Sự cố khi ở nước ngoài, Chuyến đi để đời",
-  "role": "giám khảo thân thiện"
+  "role": "giám khảo thân thiện",
+  "scene": "Be a friendly examiner and interview me with situations like these: (1) I tell you about a success in spite of many problems; (2) I explain why I changed my daily routine; (3) We talk about staying in the countryside or moving to the city; (4) We plan a three-day family trip to Da Lat; (5) I answer your questions about life in Vietnam; (6) I prepare you for a family meal in memory of an ancestor; (7) I report a stolen passport at a police station abroad; (8) I tell you about my most memorable trip",
+  "you": ""
  },
  "pron": {
   "title": "Âm cuối làm nguyên âm dài hay ngắn",
   "explain": "Trước âm cuối rung như /b/, /d/, /g/, /v/, /z/, nguyên âm đọc dài hơn: bag dài, back ngắn. Người nghe phân biệt hai từ nhờ độ dài đó, và âm cuối vẫn phải đọc.",
+  "coach": "vowels are longer before voiced endings. \"Bag\" is longer than \"back\"",
   "words": [
    {
     "id": "w45-01",

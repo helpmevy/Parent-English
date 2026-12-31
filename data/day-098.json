@@ -424,11 +424,20 @@
  },
  "speaking": {
   "scenario_vi": "Đến khách sạn nhận phòng và hỏi dịch vụ",
-  "role": "lễ tân khách sạn"
+  "role": "lễ tân khách sạn",
+  "scene": "I check in at a hotel and ask about its services",
+  "you": "the hotel receptionist",
+  "earlier": [
+   "Can I see your passport, please?",
+   "Could I have a window seat?",
+   "What are you going to do this weekend?",
+   "We're going to move next month."
+  ]
  },
  "pron": {
   "title": "Âm /l/ cuối",
   "explain": "call, well, hotel: đầu lưỡi chạm lợi trên và giữ. Đừng bỏ âm l hoặc đọc thành n.",
+  "coach": "final /l/, as in call, well and hotel",
   "words": [
    {
     "id": "w17-01",

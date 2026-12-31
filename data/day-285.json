@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Trình bày kết quả khảo sát bữa trưa ở cơ quan",
-  "role": "sếp hỏi kỹ từng con số"
+  "role": "sếp hỏi kỹ từng con số",
+  "scene": "I present the results of a survey about lunch at work",
+  "you": "a boss who asks about every number",
+  "earlier": [
+   "Sales rose steadily from May to August.",
+   "There was a sharp fall in September.",
+   "You could have been hurt!",
+   "It could have been much worse."
+  ]
  },
  "pron": {
   "title": "Nhấn để đính chính",
   "explain": "Muốn sửa thông tin sai, hãy nhấn đúng từ cần sửa: I said fifTEEN, not FIFty. Từ được nhấn đọc to hơn, cao hơn và dài hơn.",
+  "coach": "strong stress for correcting information: I said fifTEEN, not FIFty",
   "words": [
    {
     "id": "w48-01",

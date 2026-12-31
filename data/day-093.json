@@ -424,11 +424,20 @@
  },
  "speaking": {
   "scenario_vi": "Sắp lịch gặp nhau giữa hai người bận rộn",
-  "role": "một người quen đang muốn hẹn gặp tôi"
+  "role": "một người quen đang muốn hẹn gặp tôi",
+  "scene": "We are both busy and try to find a time to meet",
+  "you": "someone I know who wants to meet me",
+  "earlier": [
+   "I'll carry that for you.",
+   "Don't worry, I won't forget.",
+   "What were you doing at eight last night?",
+   "It was raining when I left."
+  ]
  },
  "pron": {
   "title": "Cụm phụ âm cuối -nd, -st, -ks",
   "explain": "and, last, thanks: đọc đủ cả hai âm cuối. Người Việt hay đọc thiếu một âm, ví dụ last thành las.",
+  "coach": "ending sounds -nd, -st and -ks. I often drop one of them",
   "words": [
    {
     "id": "w16-01",

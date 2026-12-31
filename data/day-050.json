@@ -417,11 +417,20 @@
  },
  "speaking": {
   "scenario_vi": "Kiểm tra tủ lạnh để lập danh sách đi chợ",
-  "role": "người nhà đang ghi danh sách đi chợ"
+  "role": "người nhà đang ghi danh sách đi chợ",
+  "scene": "We check the fridge and make a shopping list",
+  "you": "a family member writing the list",
+  "earlier": [
+   "I need a knife.",
+   "There's a bottle in the fridge. The bottle is empty.",
+   "What are you doing?",
+   "The baby is sleeping."
+  ]
  },
  "pron": {
   "title": "Âm /ʃ/, /tʃ/, /dʒ/",
   "explain": "she đọc /ʃ/ (chu môi, hơi kéo dài), cheap đọc /tʃ/ (bật hơi), juice đọc /dʒ/ (bật, có rung). Đừng đọc cả ba thành một âm.",
+  "coach": "/ʃ/ as in she, /tʃ/ as in cheap and /dʒ/ as in juice",
   "words": [
    {
     "id": "w09-01",

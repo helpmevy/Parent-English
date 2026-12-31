@@ -440,11 +440,20 @@
  },
  "speaking": {
   "scenario_vi": "Chen vào câu chuyện dài của bạn để hỏi và góp ý",
-  "role": "một người bạn nói không dứt"
+  "role": "một người bạn nói không dứt",
+  "scene": "You keep telling a long story, one short sentence at a time, and I practice breaking in politely to ask and comment",
+  "you": "a friend who loves to talk",
+  "earlier": [
+   "No way! What happened next?",
+   "That sounds exciting. Tell me more.",
+   "In Japan, people often bow instead of shaking hands.",
+   "It's common here to ask someone's age."
+  ]
  },
  "pron": {
   "title": "Nói theo cụm ý",
   "explain": "Chia câu dài thành từng cụm ngắn và ngắt rất nhẹ giữa các cụm. Người nghe dễ theo hơn, còn bạn kịp thở và kịp nghĩ.",
+  "coach": "speaking in short groups of words, with a light pause between the groups",
   "words": [
    {
     "id": "w46-01",

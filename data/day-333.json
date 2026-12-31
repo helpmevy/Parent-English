@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Trả lời câu hỏi ai ảnh hưởng đến mình nhiều nhất",
-  "role": "một người phỏng vấn cho sách kỷ niệm"
+  "role": "một người phỏng vấn cho sách kỷ niệm",
+  "scene": "I talk about the person who influenced me most",
+  "you": "someone interviewing me for a book of memories",
+  "earlier": [
+   "I've been in this trade for twenty years.",
+   "My first boss was a real mentor to me.",
+   "This pagoda dates back to the Ly dynasty.",
+   "On your left, you can see the old market."
+  ]
  },
  "pron": {
   "title": "Ngắt nghỉ khi đọc thành tiếng",
   "explain": "Nghỉ một nhịp ở dấu phẩy, hai nhịp ở dấu chấm. Đừng đọc một mạch đến hụt hơi; người nghe cần khoảng lặng để theo kịp.",
+  "coach": "pauses in a story: short at a comma, longer at the end of a sentence",
   "words": [
    {
     "id": "w56-01",

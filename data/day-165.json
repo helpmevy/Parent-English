@@ -425,11 +425,20 @@
  },
  "speaking": {
   "scenario_vi": "Gặp bạn xa cách mười năm, kể những đổi thay",
-  "role": "một người bạn mười năm mới gặp"
+  "role": "một người bạn mười năm mới gặp",
+  "scene": "We meet after ten years and talk about what has changed",
+  "you": "a friend I have not seen for ten years",
+  "earlier": [
+   "We didn't use to have a fridge.",
+   "Did you use to have strict parents?",
+   "I'm calling about a problem with my bill.",
+   "I've been charged twice."
+  ]
  },
  "pron": {
   "title": "Âm t vỗ kiểu Mỹ",
   "explain": "t đứng giữa hai nguyên âm và không nhấn đọc lướt gần như âm đ: water, city, better. Người Mỹ nói vậy rất thường xuyên.",
+  "coach": "the quick American t, as in water, city and better",
   "words": [
    {
     "id": "w28-01",

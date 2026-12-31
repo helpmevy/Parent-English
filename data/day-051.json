@@ -419,11 +419,20 @@
  },
  "speaking": {
   "scenario_vi": "Mua đồ ở sạp chợ, hỏi số lượng và giá",
-  "role": "người bán rau ở chợ"
+  "role": "người bán rau ở chợ",
+  "scene": "I shop at a market stall and ask about amounts and prices",
+  "you": "the vegetable seller",
+  "earlier": [
+   "Do we have any eggs?",
+   "We have some rice.",
+   "What are you wearing?",
+   "She's wearing a red dress."
+  ]
  },
  "pron": {
   "title": "Âm /ʃ/, /tʃ/, /dʒ/",
   "explain": "she đọc /ʃ/ (chu môi, hơi kéo dài), cheap đọc /tʃ/ (bật hơi), juice đọc /dʒ/ (bật, có rung). Đừng đọc cả ba thành một âm.",
+  "coach": "/ʃ/ as in she, /tʃ/ as in cheap and /dʒ/ as in juice",
   "words": [
    {
     "id": "w09-01",

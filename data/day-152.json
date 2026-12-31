@@ -432,11 +432,20 @@
  },
  "speaking": {
   "scenario_vi": "Đến đồn công an trình báo mất túi",
-  "role": "cán bộ trực ở đồn công an"
+  "role": "cán bộ trực ở đồn công an",
+  "scene": "I report a stolen bag at the police station",
+  "you": "the officer on duty",
+  "earlier": [
+   "You'll never believe what happened.",
+   "I bumped into my old teacher at the airport.",
+   "I've had this cough for two weeks.",
+   "I've felt dizzy since yesterday."
+  ]
  },
  "pron": {
   "title": "going to nói nhanh: gonna",
   "explain": "Khi nói nhanh, going to + động từ thường thành gonna. Cần nghe ra; khi viết vẫn viết going to.",
+  "coach": "in fast speech, \"going to\" sounds like \"gonna\". I need to recognize it",
   "words": [
    {
     "id": "w26-01",

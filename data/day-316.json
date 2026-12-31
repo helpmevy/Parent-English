@@ -95,7 +95,7 @@
    "id": "e316-p03",
    "en": "How is overtime paid?",
    "vi": "Làm thêm giờ được tính lương thế nào?",
-   "reply_en": "At one and a half times."
+   "reply_en": "At time and a half."
   },
   {
    "id": "e316-p04",
@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Phần cuối buổi phỏng vấn, đến lượt ứng viên đặt câu hỏi",
-  "role": "người tuyển dụng sẵn lòng giải đáp"
+  "role": "người tuyển dụng sẵn lòng giải đáp",
+  "scene": "At the end of a job interview, it is my turn to ask questions",
+  "you": "a helpful recruiter",
+  "earlier": [
+   "Can you tell me about a time you failed?",
+   "The situation was quite difficult.",
+   "I'm sure we can meet halfway.",
+   "I'll work the first if you take the third."
+  ]
  },
  "pron": {
   "title": "Nối âm với you",
   "explain": "Khi nói nhanh, did you thành /ˈdɪdʒə/, would you thành /ˈwʊdʒə/. Nghe quen để không bị hụt; lúc nói thì nối nhẹ là đủ.",
+  "coach": "linking with \"you\" in fast speech, as in did you and would you",
   "words": [
    {
     "id": "w53-01",

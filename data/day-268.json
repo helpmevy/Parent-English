@@ -437,11 +437,20 @@
  },
  "speaking": {
   "scenario_vi": "Trình báo mất hộ chiếu ở đồn cảnh sát",
-  "role": "cảnh sát trực ban ở nước ngoài"
+  "role": "cảnh sát trực ban ở nước ngoài",
+  "scene": "I report a stolen passport at a police station abroad",
+  "you": "the officer on duty",
+  "earlier": [
+   "Is it all right to bring wine?",
+   "You're expected to wait for the eldest.",
+   "Despite the rain, thousands of people came.",
+   "In spite of his age, he still cycles to work."
+  ]
  },
  "pron": {
   "title": "Âm cuối làm nguyên âm dài hay ngắn",
   "explain": "Trước âm cuối rung như /b/, /d/, /g/, /v/, /z/, nguyên âm đọc dài hơn: bag dài, back ngắn. Người nghe phân biệt hai từ nhờ độ dài đó, và âm cuối vẫn phải đọc.",
+  "coach": "vowels are longer before voiced endings. \"Bag\" is longer than \"back\"",
   "words": [
    {
     "id": "w45-01",

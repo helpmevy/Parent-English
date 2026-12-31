@@ -436,11 +436,20 @@
  },
  "speaking": {
   "scenario_vi": "Nhắn hỏi người bán trước khi đặt mua",
-  "role": "người bán hàng trên mạng"
+  "role": "người bán hàng trên mạng",
+  "scene": "I ask questions before I buy something online",
+  "you": "the online seller",
+  "earlier": [
+   "Don't click on that link.",
+   "Never share your verification code.",
+   "Sorry, I didn't catch that.",
+   "Do you mean thirteen or thirty?"
+  ]
  },
  "pron": {
   "title": "Âm yếu của of, to, for, and",
   "explain": "of /əv/, to /tə/, for /fər/, and /ən/ đọc rất nhẹ và dính vào từ bên cạnh. Nghe quen thì mới theo kịp người bản ngữ.",
+  "coach": "the weak forms of \"of\", \"to\", \"for\" and \"and\"",
   "words": [
    {
     "id": "w33-01",

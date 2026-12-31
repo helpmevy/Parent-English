@@ -437,11 +437,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể một ngày nghỉ đầy việc lớn việc nhỏ",
-  "role": "người trong nhà hỏi hôm nay thế nào"
+  "role": "người trong nhà hỏi hôm nay thế nào",
+  "scene": "I tell you about my day off, which was full of big and small jobs",
+  "you": "a family member asking about my day",
+  "earlier": [
+   "All right, I'll give you that.",
+   "Some jobs may be automated.",
+   "On average, they spend thirty minutes a day.",
+   "The population has doubled since 1990."
+  ]
  },
  "pron": {
   "title": "Những từ hay bị đọc sai",
   "explain": "Nhiều từ quen bị lược âm: comfortable chỉ còn ba âm tiết, vegetable đọc /ˈvedʒtəbəl/, clothes chỉ có một âm tiết, nghe gần như close. Hãy nghe rồi bắt chước, đừng đọc theo mặt chữ.",
+  "coach": "words that are shorter than they look, as in comfortable, vegetable and clothes",
   "words": [
    {
     "id": "w50-01",

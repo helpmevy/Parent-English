@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể về quyết định lớn nhất đời mình trên đài",
-  "role": "một người dẫn chương trình phát thanh"
+  "role": "một người dẫn chương trình phát thanh",
+  "scene": "I talk on the radio about the biggest decision of my life",
+  "you": "the radio host",
+  "earlier": [
+   "Someone must have borrowed it.",
+   "You might have left it at the shop.",
+   "Speaking of food, have you eaten?",
+   "That reminds me, I owe you some money."
+  ]
  },
  "pron": {
   "title": "should have nghe như should've",
   "explain": "Trong lời nói, have sau should, could, would, must đọc rất nhẹ thành /əv/. Đừng đọc rõ thành \"háp\", cũng đừng viết nhầm thành of.",
+  "coach": "the weak \"have\" in should have, could have and must have",
   "words": [
    {
     "id": "w47-01",

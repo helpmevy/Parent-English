@@ -436,11 +436,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể về người mình ngưỡng mộ nhất",
-  "role": "một người bạn mới đến từ nước khác"
+  "role": "một người bạn mới đến từ nước khác",
+  "scene": "I tell you about the person I admire most",
+  "you": "a new friend from another country",
+  "earlier": [
+   "Whose bag is this?",
+   "That's the man whose phone we found.",
+   "We don't let them use phones at dinner.",
+   "My parents made me practice every day."
+  ]
  },
  "pron": {
   "title": "Ngắt nghỉ ở dấu phẩy",
   "explain": "Khi liệt kê, lên giọng nhẹ ở mỗi món và xuống giọng ở món cuối để người nghe biết bạn đã nói xong. Phần thêm vào giữa hai dấu phẩy thì nghỉ ngắn trước và sau, đọc thấp giọng hơn.",
+  "coach": "the intonation of lists. The voice goes up a little on each item and down on the last one",
   "words": [
    {
     "id": "w41-01",

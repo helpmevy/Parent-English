@@ -440,11 +440,20 @@
  },
  "speaking": {
   "scenario_vi": "Giới thiệu một bộ phim cho bạn và được hỏi thêm",
-  "role": "một người bạn đang tìm phim để xem"
+  "role": "một người bạn đang tìm phim để xem",
+  "scene": "I recommend a movie to you",
+  "you": "a friend looking for something to watch",
+  "earlier": [
+   "According to the news, the bridge will close.",
+   "Have you heard about the new market?",
+   "Could you speak up? You're breaking up.",
+   "I couldn't get through this morning."
+  ]
  },
  "pron": {
   "title": "Âm /ŋ/ cuối",
   "explain": "sing, long, going: cuống lưỡi chạm ngạc mềm, không bật thêm g hay k và đừng đọc thành n.",
+  "coach": "final /ŋ/, as in sing, long and going",
   "words": [
    {
     "id": "w35-01",

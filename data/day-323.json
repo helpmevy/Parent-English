@@ -443,11 +443,20 @@
  },
  "speaking": {
   "scenario_vi": "Phát biểu ở họp tổ dân phố để giữ cây đa",
-  "role": "một người muốn đốn cây để mở đường"
+  "role": "một người muốn đốn cây để mở đường",
+  "scene": "I speak at a neighborhood meeting to save an old tree",
+  "you": "someone who wants to cut it down for a new road",
+  "earlier": [
+   "I wish to make a complaint about my service.",
+   "I have contacted you on three occasions.",
+   "Could you describe a typical day?",
+   "Is there a probation period?"
+  ]
  },
  "pron": {
   "title": "Ngữ điệu câu hỏi đuôi",
   "explain": "Xuống giọng ở đuôi khi chỉ mong người nghe đồng tình, lên giọng khi thật sự muốn hỏi. Cùng một câu mà thành hai ý khác nhau.",
+  "coach": "tag questions. The voice goes down when I only expect you to agree, and up when I really ask",
   "words": [
    {
     "id": "w54-01",

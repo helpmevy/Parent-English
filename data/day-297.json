@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Tán gẫu chuyện tuần này bằng giọng thân mật",
-  "role": "một người bạn bản ngữ hay dùng thành ngữ"
+  "role": "một người bạn bản ngữ hay dùng thành ngữ",
+  "scene": "We chat about our week in a casual way",
+  "you": "an American friend who often uses idioms",
+  "earlier": [
+   "Let's take a break. You've done enough.",
+   "Can I have a word with you?",
+   "I spend too much time scrolling at night.",
+   "The video went viral overnight."
+  ]
  },
  "pron": {
   "title": "Những từ hay bị đọc sai",
   "explain": "Nhiều từ quen bị lược âm: comfortable chỉ còn ba âm tiết, vegetable đọc /ˈvedʒtəbəl/, clothes chỉ có một âm tiết, nghe gần như close. Hãy nghe rồi bắt chước, đừng đọc theo mặt chữ.",
+  "coach": "words that are shorter than they look, as in comfortable, vegetable and clothes",
   "words": [
    {
     "id": "w50-01",

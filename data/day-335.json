@@ -443,11 +443,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể một phen quê độ cho bạn bè cười",
-  "role": "một nhóm bạn đang đợi chuyện"
+  "role": "một nhóm bạn đang đợi chuyện",
+  "scene": "I tell a funny story about an embarrassing moment",
+  "you": "a friend who cannot wait to hear it",
+  "earlier": [
+   "I learned the hard way that health matters.",
+   "Don't take your parents for granted.",
+   "I'm so sorry. That's not acceptable.",
+   "I understand why you're upset."
+  ]
  },
  "pron": {
   "title": "Ngắt nghỉ khi đọc thành tiếng",
   "explain": "Nghỉ một nhịp ở dấu phẩy, hai nhịp ở dấu chấm. Đừng đọc một mạch đến hụt hơi; người nghe cần khoảng lặng để theo kịp.",
+  "coach": "pauses in a story: short at a comma, longer at the end of a sentence",
   "words": [
    {
     "id": "w56-01",

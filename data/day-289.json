@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Trò chuyện về việc dùng AI để học và làm",
-  "role": "một người còn hoài nghi công nghệ"
+  "role": "một người còn hoài nghi công nghệ",
+  "scene": "We talk about using AI to study and work",
+  "you": "someone who does not trust technology",
+  "earlier": [
+   "On average, they spend thirty minutes a day.",
+   "The population has doubled since 1990.",
+   "It could have been much worse.",
+   "Someone must have borrowed it."
+  ]
  },
  "pron": {
   "title": "Ngữ điệu khi không đồng tình",
   "explain": "Nói chậm và mềm ở phần công nhận, nghỉ một nhịp rồi mới tới but. Nói cụt ngủn dễ nghe như gắt, dù chữ nghĩa rất lịch sự.",
+  "coach": "soft intonation for disagreeing, with a short pause before \"but\"",
   "words": [
    {
     "id": "w49-01",

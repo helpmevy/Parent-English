@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Vẽ ra một ngày lý tưởng và được hỏi kỹ",
-  "role": "một người bạn tò mò về ước mơ của tôi"
+  "role": "một người bạn tò mò về ước mơ của tôi",
+  "scene": "I describe my perfect day",
+  "you": "a friend who is curious about my dreams",
+  "earlier": [
+   "What would we do if the singer canceled?",
+   "We could rent a generator, just in case.",
+   "It's set in Hue in the 1960s.",
+   "It's about a mother who loses her memory."
+  ]
  },
  "pron": {
   "title": "Rút gọn 'd",
   "explain": "would rút thành 'd, chỉ còn một âm /d/ rất nhẹ sau đại từ. Nghe kỹ để không nhầm I like với I'd like.",
+  "coach": "the light 'd in I'd, you'd and we'd",
   "words": [
    {
     "id": "w36-01",

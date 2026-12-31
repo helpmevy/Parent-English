@@ -433,11 +433,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể lịch sử đình làng cho khách",
-  "role": "một du khách thích hỏi chuyện xưa"
+  "role": "một du khách thích hỏi chuyện xưa",
+  "scene": "I tell you the history of the old meeting house in my village",
+  "you": "a tourist who loves old stories",
+  "earlier": [
+   "She taught me never to give up.",
+   "I've had it for five years and it still works.",
+   "Mom reminded me to call you.",
+   "I'm a bit concerned about Khoa."
+  ]
  },
  "pron": {
   "title": "Âm /s/ và /ʃ/",
   "explain": "/s/ là tiếng xì sắc, đầu lưỡi sát răng. /ʃ/ hơi chu môi, như khi bảo ai giữ im lặng. Đọc lẫn hai âm sẽ đổi nghĩa.",
+  "coach": "/s/ as in see and /ʃ/ as in she",
   "words": [
    {
     "id": "w42-01",

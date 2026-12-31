@@ -424,11 +424,20 @@
  },
  "speaking": {
   "scenario_vi": "Mua quà ở chợ du lịch và trả giá",
-  "role": "người bán hàng lưu niệm"
+  "role": "người bán hàng lưu niệm",
+  "scene": "I buy gifts at a tourist market and bargain",
+  "you": "the souvenir seller",
+  "earlier": [
+   "What is the best food in your city?",
+   "My father is the oldest in my family.",
+   "I didn't sleep well last night.",
+   "We didn't go out because of the rain."
+  ]
  },
  "pron": {
   "title": "Âm /ʊ/ và /uː/",
   "explain": "look, good đọc ngắn, môi hơi tròn; food, two đọc dài, môi tròn và đưa ra trước.",
+  "coach": "short /ʊ/ as in look and long /uː/ as in food",
   "words": [
    {
     "id": "w13-01",

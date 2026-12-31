@@ -539,12 +539,15 @@
  },
  "speaking": {
   "scenario_vi": "Ôn tuần: Ở sân bay, Nhận phòng khách sạn, Phòng có vấn đề, Đi taxi và xe công nghệ, Mua vé tàu, xe",
-  "role": "một người bạn đang trò chuyện với tôi"
+  "role": "một người bạn đang trò chuyện với tôi",
+  "scene": "Use these scenes from this week and play the other person in each one: (1) I check in for a flight; (2) I check in at a hotel and ask about its services; (3) I call the front desk about a problem in my room; (4) I take a taxi from the airport to my hotel and we chat; (5) I buy a train ticket and ask where to change trains",
+  "you": ""
  },
  "set": "Phương tiện đi lại",
  "pron": {
   "title": "Âm /l/ cuối",
   "explain": "call, well, hotel: đầu lưỡi chạm lợi trên và giữ. Đừng bỏ âm l hoặc đọc thành n.",
+  "coach": "final /l/, as in call, well and hotel",
   "words": [
    {
     "id": "w17-01",

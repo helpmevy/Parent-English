@@ -417,11 +417,20 @@
  },
  "speaking": {
   "scenario_vi": "Ở lớp học và ở cửa hàng, xin phép và nhờ giúp",
-  "role": "một nhân viên cửa hàng"
+  "role": "một nhân viên cửa hàng",
+  "scene": "I ask for permission and for help, first in class, then in a store",
+  "you": "my teacher, then a store clerk",
+  "earlier": [
+   "Can you drive?",
+   "I can't swim.",
+   "I always get up early.",
+   "Do you often cook at home?"
+  ]
  },
  "pron": {
   "title": "can và can't",
   "explain": "Can trong câu khẳng định đọc nhẹ /kən/, nhấn vào động từ. Can't đọc rõ và dài /kænt/. Nghe nhầm hai từ này là nghĩa ngược hẳn.",
+  "coach": "\"can\" is weak and short, \"can't\" is strong and long",
   "words": [
    {
     "id": "w07-01",

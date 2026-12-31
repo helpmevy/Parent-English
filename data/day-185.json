@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Tâm sự chuyện công ty với người tin cậy",
-  "role": "một người bạn thân ngoài công ty"
+  "role": "một người bạn thân ngoài công ty",
+  "scene": "I talk about my coworkers and my boss",
+  "you": "a close friend from outside the company",
+  "earlier": [
+   "I'm responsible for ordering supplies.",
+   "Part of my job is dealing with complaints.",
+   "In five years, I'll probably be retired.",
+   "We're going to renovate the kitchen."
+  ]
  },
  "pron": {
   "title": "Trọng âm đổi theo từ",
   "explain": "PHOtograph, phoTOgrapher. REcord là danh từ, reCORD là động từ. Sai trọng âm khiến người nghe khó hiểu hơn sai một âm.",
+  "coach": "stress that moves: PHOtograph and phoTOgrapher, a REcord and to reCORD",
   "words": [
    {
     "id": "w31-01",

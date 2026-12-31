@@ -429,11 +429,20 @@
  },
  "speaking": {
   "scenario_vi": "Làm thủ tục ở quầy check-in",
-  "role": "nhân viên hàng không"
+  "role": "nhân viên hàng không",
+  "scene": "I check in for a flight",
+  "you": "the airline agent",
+  "earlier": [
+   "I'm stuck in a traffic jam.",
+   "What are you going to do this weekend?",
+   "I'll take both of them.",
+   "I want to transfer money to my son."
+  ]
  },
  "pron": {
   "title": "Âm /l/ cuối",
   "explain": "call, well, hotel: đầu lưỡi chạm lợi trên và giữ. Đừng bỏ âm l hoặc đọc thành n.",
+  "coach": "final /l/, as in call, well and hotel",
   "words": [
    {
     "id": "w17-01",

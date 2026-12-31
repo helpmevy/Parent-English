@@ -265,10 +265,7 @@
     "jogging"
    ],
    "answer": "I've started jogging every morning",
-   "show": "I've started jogging every morning.",
-   "also": [
-    "every morning i've started jogging"
-   ]
+   "show": "I've started jogging every morning."
   },
   {
    "type": "arrange",
@@ -431,11 +428,20 @@
  },
  "speaking": {
   "scenario_vi": "Lập kế hoạch sống khỏe hơn",
-  "role": "một huấn luyện viên sức khỏe thân thiện"
+  "role": "một huấn luyện viên sức khỏe thân thiện",
+  "scene": "We make a plan for a healthier life",
+  "you": "a friendly health coach",
+  "earlier": [
+   "I've had this cough for two weeks.",
+   "I've felt dizzy since yesterday.",
+   "The room is so small that I can't fit a desk.",
+   "It's such a nice apartment."
+  ]
  },
  "pron": {
   "title": "Nhấn từ quan trọng trong câu",
   "explain": "Danh từ, động từ, tính từ đọc to và dài hơn; a, the, to, of, and lướt nhanh và nhỏ.",
+  "coach": "sentence stress. Important words are strong and long, small words are weak and quick",
   "words": [
    {
     "id": "w25-01",

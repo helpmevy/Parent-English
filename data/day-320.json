@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Tìm thêm người cho lớp học miễn phí buổi tối",
-  "role": "một người muốn giúp nhưng sợ mình ít chữ"
+  "role": "một người muốn giúp nhưng sợ mình ít chữ",
+  "scene": "I look for more helpers for a free evening class",
+  "you": "someone who wants to help but worries about not knowing enough",
+  "earlier": [
+   "Our community needs a safe playground.",
+   "The broken streetlights affect everyone.",
+   "I'd say I'm organized and calm under pressure.",
+   "I sometimes find it hard to delegate."
+  ]
  },
  "pron": {
   "title": "Ngữ điệu câu hỏi đuôi",
   "explain": "Xuống giọng ở đuôi khi chỉ mong người nghe đồng tình, lên giọng khi thật sự muốn hỏi. Cùng một câu mà thành hai ý khác nhau.",
+  "coach": "tag questions. The voice goes down when I only expect you to agree, and up when I really ask",
   "words": [
    {
     "id": "w54-01",

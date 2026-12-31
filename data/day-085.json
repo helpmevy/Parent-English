@@ -422,11 +422,20 @@
  },
  "speaking": {
   "scenario_vi": "Nhận xét cách mọi người làm việc nhà",
-  "role": "một người bạn đang nhờ hướng dẫn"
+  "role": "một người bạn đang nhờ hướng dẫn",
+  "scene": "We talk about how well or how badly people do housework",
+  "you": "a friend asking me for tips",
+  "earlier": [
+   "I bought this yesterday, but it's broken.",
+   "I want to transfer money to my son.",
+   "This one is more expensive than that one.",
+   "In the end, we didn't want to leave."
+  ]
  },
  "pron": {
   "title": "Cụm phụ âm đầu st, sp, sk",
   "explain": "stop, sport, school: đọc /s/ rồi vào ngay phụ âm sau, không chèn nguyên âm thành sờ-top.",
+  "coach": "starting sounds st, sp and sk. I often put an extra vowel in the middle",
   "words": [
    {
     "id": "w15-01",

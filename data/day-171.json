@@ -426,11 +426,20 @@
  },
  "speaking": {
   "scenario_vi": "Phỏng vấn làm tình nguyện viên",
-  "role": "người tuyển tình nguyện viên"
+  "role": "người tuyển tình nguyện viên",
+  "scene": "I have an interview to become a volunteer",
+  "you": "the person choosing the volunteers",
+  "earlier": [
+   "I've decided to learn to drive.",
+   "We can't afford to buy a car yet.",
+   "We didn't use to have a fridge.",
+   "Did you use to have strict parents?"
+  ]
  },
  "pron": {
   "title": "Chữ câm",
   "explain": "hour, honest không đọc h. know, write, walk, listen có chữ câm k, w, l, t. Đừng đọc theo mặt chữ.",
+  "coach": "silent letters, as in hour, know, walk and listen",
   "words": [
    {
     "id": "w29-01",

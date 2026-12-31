@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Gọi món giúp khách và giải thích từng món",
-  "role": "vị khách tò mò nhưng hơi kén ăn"
+  "role": "vị khách tò mò nhưng hơi kén ăn",
+  "scene": "I order Vietnamese food for you and explain each dish",
+  "you": "a curious guest who is a little picky about food",
+  "earlier": [
+   "This pagoda dates back to the Ly dynasty.",
+   "On your left, you can see the old market.",
+   "Would you be interested in volunteering?",
+   "You don't need any special skills."
+  ]
  },
  "pron": {
   "title": "Âm /ʒ/",
   "explain": "Chu môi như /ʃ/ nhưng rung dây thanh. Hay gặp trong usually, decision, pleasure. Tiếng Việt không có âm này nên phải nghe thật kỹ.",
+  "coach": "/ʒ/, as in usually, decision and pleasure",
   "words": [
    {
     "id": "w55-01",

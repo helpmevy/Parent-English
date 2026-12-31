@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Cùng đoán xem chiếc xe đạp biến đi đâu",
-  "role": "người hàng xóm mê phá án"
+  "role": "người hàng xóm mê phá án",
+  "scene": "We try to work out what happened to a missing bicycle",
+  "you": "a neighbor who loves mysteries",
+  "earlier": [
+   "If I had known, I would have come.",
+   "If it hadn't rained, we wouldn't have met.",
+   "Sorry to interrupt, but your lights are on.",
+   "Can I just jump in here?"
+  ]
  },
  "pron": {
   "title": "should have nghe như should've",
   "explain": "Trong lời nói, have sau should, could, would, must đọc rất nhẹ thành /əv/. Đừng đọc rõ thành \"háp\", cũng đừng viết nhầm thành of.",
+  "coach": "the weak \"have\" in should have, could have and must have",
   "words": [
    {
     "id": "w47-01",

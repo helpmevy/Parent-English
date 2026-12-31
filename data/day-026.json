@@ -413,11 +413,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể về một ngày của người thân",
-  "role": "một người bạn hỏi về gia đình tôi"
+  "role": "một người bạn hỏi về gia đình tôi",
+  "scene": "I tell you about a normal day of someone in my family",
+  "you": "a friend asking about my family",
+  "earlier": [
+   "Do you like coffee?",
+   "I don't like noisy places.",
+   "Do you have a car?",
+   "She has two children."
+  ]
  },
  "pron": {
   "title": "Trọng âm của từ",
   "explain": "Mỗi từ dài có một âm tiết đọc to, rõ và dài hơn. Đọc sai trọng âm thì người nghe khó hiểu.",
+  "coach": "word stress. One syllable is louder, clearer and longer than the others",
   "words": [
    {
     "id": "w05-01",

@@ -431,11 +431,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể một trải nghiệm rồi trả lời khi nào, ở đâu",
-  "role": "một người bạn thích hỏi chi tiết"
+  "role": "một người bạn thích hỏi chi tiết",
+  "scene": "I tell you about an experience, and you ask when and where",
+  "you": "a friend who loves details",
+  "earlier": [
+   "He's gone to lunch.",
+   "I've been to that cave twice.",
+   "My goal is to speak English confidently.",
+   "I hope to open my own shop."
+  ]
  },
  "pron": {
   "title": "Rút gọn 've và 's",
   "explain": "I've, we've: thêm âm /v/ thật nhẹ sau đại từ. he's, she's: thêm âm /z/. Bỏ mất âm này là người nghe tưởng bạn nói thì khác.",
+  "coach": "the light /v/ in I've and we've, and the /z/ in he's and she's",
   "words": [
    {
     "id": "w21-01",

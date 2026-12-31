@@ -420,11 +420,20 @@
  },
  "speaking": {
   "scenario_vi": "Giới thiệu người thân qua tính cách",
-  "role": "một người bạn muốn nghe về gia đình tôi"
+  "role": "một người bạn muốn nghe về gia đình tôi",
+  "scene": "I describe the personalities of people in my family",
+  "you": "a friend who wants to hear about my family",
+  "earlier": [
+   "What does he look like?",
+   "She has long curly hair.",
+   "Have you packed your bags yet?",
+   "I've already booked the hotel."
+  ]
  },
  "pron": {
   "title": "Phân biệt /v/, /w/, /b/",
   "explain": "v: răng trên chạm nhẹ môi dưới rồi rung. w: chu tròn môi rồi mở. b: mím hai môi rồi bật.",
+  "coach": "/v/, /w/ and /b/, as in vest, west and best",
   "words": [
    {
     "id": "w23-01",

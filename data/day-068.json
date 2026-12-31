@@ -423,11 +423,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể một ngày đi chơi xa",
-  "role": "người thân hỏi chuyến đi hôm qua"
+  "role": "người thân hỏi chuyến đi hôm qua",
+  "scene": "I tell you about a day trip",
+  "you": "a relative asking about yesterday's trip",
+  "earlier": [
+   "I worked until nine last night.",
+   "We visited my parents on Sunday.",
+   "I was at home yesterday.",
+   "We were very busy last week."
+  ]
  },
  "pron": {
   "title": "Đuôi -ed: /t/, /d/, /ɪd/",
   "explain": "Sau p, k, s, sh, ch đọc /t/: worked. Sau âm rung và nguyên âm đọc /d/: played. Chỉ sau t và d mới thêm âm tiết /ɪd/: wanted.",
+  "coach": "the -ed ending: /t/ in worked, /d/ in played, /ɪd/ in wanted",
   "words": [
    {
     "id": "w12-01",

@@ -437,11 +437,20 @@
  },
  "speaking": {
   "scenario_vi": "Phát biểu về chuyến dã ngoại ở buổi họp",
-  "role": "trưởng ban phụ huynh chủ tọa"
+  "role": "trưởng ban phụ huynh chủ tọa",
+  "scene": "I speak about a school trip at a parents' meeting",
+  "you": "the parent leading the meeting",
+  "earlier": [
+   "I'm a bit concerned about Khoa.",
+   "He doesn't seem to enjoy school lately.",
+   "We have a few volunteers, but we need more.",
+   "There's little water left in the tank."
+  ]
  },
  "pron": {
   "title": "Nhịp điệu câu tiếng Anh",
   "explain": "Âm nhấn cách nhau khá đều, âm không nhấn bị dồn nhanh vào giữa. Đừng đọc mọi âm tiết dài bằng nhau.",
+  "coach": "sentence rhythm. The strong beats come at regular times, and the small words are squeezed in between",
   "words": [
    {
     "id": "w40-01",

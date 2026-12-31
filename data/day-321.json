@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Hỏi quyền lợi khi món hàng mới mua đã hỏng",
-  "role": "nhân viên chăm sóc khách hàng"
+  "role": "nhân viên chăm sóc khách hàng",
+  "scene": "I ask about my rights because something I just bought is broken",
+  "you": "the customer service agent",
+  "earlier": [
+   "Would you be interested in volunteering?",
+   "You don't need any special skills.",
+   "I have eight years of experience in catering.",
+   "I got promoted after two years."
+  ]
  },
  "pron": {
   "title": "Ngữ điệu câu hỏi đuôi",
   "explain": "Xuống giọng ở đuôi khi chỉ mong người nghe đồng tình, lên giọng khi thật sự muốn hỏi. Cùng một câu mà thành hai ý khác nhau.",
+  "coach": "tag questions. The voice goes down when I only expect you to agree, and up when I really ask",
   "words": [
    {
     "id": "w54-01",

@@ -436,11 +436,20 @@
  },
  "speaking": {
   "scenario_vi": "Bàn một bài viết nói ngủ giúp nhớ lâu",
-  "role": "một người bạn hay nghi ngờ tin khoa học"
+  "role": "một người bạn hay nghi ngờ tin khoa học",
+  "scene": "We discuss an article that says sleep helps memory",
+  "you": "a friend who doubts science news",
+  "earlier": [
+   "I spend too much time scrolling at night.",
+   "The video went viral overnight.",
+   "Sales rose steadily from May to August.",
+   "There was a sharp fall in September."
+  ]
  },
  "pron": {
   "title": "Ngữ điệu khi không đồng tình",
   "explain": "Nói chậm và mềm ở phần công nhận, nghỉ một nhịp rồi mới tới but. Nói cụt ngủn dễ nghe như gắt, dù chữ nghĩa rất lịch sự.",
+  "coach": "soft intonation for disagreeing, with a short pause before \"but\"",
   "words": [
    {
     "id": "w49-01",

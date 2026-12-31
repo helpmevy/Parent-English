@@ -183,7 +183,7 @@
   },
   {
    "id": "e028-p04",
-   "en": "The bill, please.",
+   "en": "The check, please.",
    "vi": "Tính tiền giúp tôi.",
    "reply_en": "That's five dollars."
   },
@@ -534,9 +534,9 @@
   {
    "type": "type",
    "audio_id": "e028-p04",
-   "say": "The bill, please.",
+   "say": "The check, please.",
    "vi": "Nghe rồi gõ lại câu",
-   "answer": "The bill, please."
+   "answer": "The check, please."
   }
  ],
  "review_from": [
@@ -744,11 +744,14 @@
  },
  "speaking": {
   "scenario_vi": "Phỏng vấn kiểm tra tháng 1: Tháng, ngày và sinh nhật, Mấy giờ rồi?, Buổi sáng của tôi, Thích và không thích, Anh ấy, cô ấy làm gì? Thêm -s, Đồ ăn: want, need, would like, Hỏi giá và gọi món, Giới thiệu bản thân trong một phút",
-  "role": "giám khảo thân thiện"
+  "role": "giám khảo thân thiện",
+  "scene": "Be a friendly examiner and interview me with situations like these: (1) You ask when the people in my family have their birthdays; (2) We check the time and plan who picks up our child; (3) I tell you about my normal day; (4) We talk about food and the things we like to do; (5) I tell you about a normal day of someone in my family; (6) We get ready for dinner and plan what to buy; (7) I order food at a small restaurant; (8) I introduce myself for about one minute, then answer your questions",
+  "you": ""
  },
  "pron": {
   "title": "Trọng âm của từ",
   "explain": "Mỗi từ dài có một âm tiết đọc to, rõ và dài hơn. Đọc sai trọng âm thì người nghe khó hiểu.",
+  "coach": "word stress. One syllable is louder, clearer and longer than the others",
   "words": [
    {
     "id": "w05-01",

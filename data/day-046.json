@@ -416,11 +416,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể hôm nay khác mọi ngày thế nào",
-  "role": "một người bạn ghé nhà bất ngờ"
+  "role": "một người bạn ghé nhà bất ngờ",
+  "scene": "I tell you how today is different from other days",
+  "you": "a friend who drops by",
+  "earlier": [
+   "What's the weather like today?",
+   "It's raining. Take an umbrella.",
+   "Excuse me, where is the post office?",
+   "The pharmacy is between the bank and the hotel."
+  ]
  },
  "pron": {
   "title": "Âm /p/ và /b/ đầu từ",
   "explain": "Tiếng Việt ít có /p/ đứng đầu nên hay đọc pen thành ben. /p/: mím môi rồi bật hơi mạnh, để tay trước miệng thấy có gió. /b/: rung cổ, không có gió.",
+  "coach": "/p/ and /b/ at the start of a word. My /p/ needs a strong puff of air",
   "words": [
    {
     "id": "w08-01",

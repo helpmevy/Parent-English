@@ -420,11 +420,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể về đồ vật trong nhà bếp và hỏi mượn",
-  "role": "người nhà đang dọn bếp cùng tôi"
+  "role": "người nhà đang dọn bếp cùng tôi",
+  "scene": "We talk about things in the kitchen and I ask to borrow a few of them",
+  "you": "a family member tidying the kitchen with me",
+  "earlier": [
+   "It's raining. Take an umbrella.",
+   "What are you doing?",
+   "Can you open the window, please?",
+   "How long does it take?"
+  ]
  },
  "pron": {
   "title": "Âm /ʃ/, /tʃ/, /dʒ/",
   "explain": "she đọc /ʃ/ (chu môi, hơi kéo dài), cheap đọc /tʃ/ (bật hơi), juice đọc /dʒ/ (bật, có rung). Đừng đọc cả ba thành một âm.",
+  "coach": "/ʃ/ as in she, /tʃ/ as in cheap and /dʒ/ as in juice",
   "words": [
    {
     "id": "w09-01",

@@ -301,10 +301,7 @@
     "remember"
    ],
    "answer": "I remember crying on the last day",
-   "show": "I remember crying on the last day.",
-   "also": [
-    "last day i remember crying on the"
-   ]
+   "show": "I remember crying on the last day."
   },
   {
    "type": "type",
@@ -446,11 +443,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể về trường học ở Việt Nam cho bạn nước ngoài",
-  "role": "một người bạn nước ngoài tò mò về trường Việt"
+  "role": "một người bạn nước ngoài tò mò về trường Việt",
+  "scene": "I tell you about schools in Vietnam",
+  "you": "a foreign friend who is curious about our schools",
+  "earlier": [
+   "I moved here for work.",
+   "It took me months to settle in.",
+   "I need to reschedule my tour.",
+   "Is the ticket refundable?"
+  ]
  },
  "pron": {
   "title": "Âm t vỗ kiểu Mỹ",
   "explain": "t đứng giữa hai nguyên âm và không nhấn đọc lướt gần như âm đ: water, city, better. Người Mỹ nói vậy rất thường xuyên.",
+  "coach": "the quick American t, as in water, city and better",
   "words": [
    {
     "id": "w28-01",

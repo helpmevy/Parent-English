@@ -429,11 +429,20 @@
  },
  "speaking": {
   "scenario_vi": "Nhờ người lạ chụp ảnh và hỏi thêm thông tin",
-  "role": "một người đi đường thân thiện"
+  "role": "một người đi đường thân thiện",
+  "scene": "I ask a stranger to take my photo and tell me about the place",
+  "you": "a friendly passer-by",
+  "earlier": [
+   "How much is the entrance fee?",
+   "What time does it close?",
+   "What should I pack?",
+   "You shouldn't drink tap water."
+  ]
  },
  "pron": {
   "title": "Ngữ điệu câu hỏi",
   "explain": "Câu hỏi có/không thường lên giọng ở cuối. Câu hỏi có từ để hỏi (what, where) thường xuống giọng.",
+  "coach": "question intonation. The voice goes up in yes/no questions and usually down in wh- questions",
   "words": [
    {
     "id": "w19-01",

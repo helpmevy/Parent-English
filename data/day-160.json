@@ -434,11 +434,20 @@
  },
  "speaking": {
   "scenario_vi": "Gọi công ty du lịch xin dời ngày đi",
-  "role": "nhân viên công ty du lịch"
+  "role": "nhân viên công ty du lịch",
+  "scene": "I call to move my trip to another date",
+  "you": "the travel agent",
+  "earlier": [
+   "The internet has been down since this morning.",
+   "The red light is blinking.",
+   "My suitcase didn't arrive.",
+   "It's a large red suitcase with four wheels."
+  ]
  },
  "pron": {
   "title": "want to, have to nói nhanh",
   "explain": "Nói nhanh, want to thường thành wanna, have to thành hafta, has to thành hasta. Cần nghe ra, không bắt buộc phải nói như vậy.",
+  "coach": "in fast speech, \"want to\" sounds like \"wanna\" and \"have to\" like \"hafta\". I need to recognize them",
   "words": [
    {
     "id": "w27-01",

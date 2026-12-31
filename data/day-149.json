@@ -434,11 +434,20 @@
  },
  "speaking": {
   "scenario_vi": "Hỏi y tá về người thân đang nằm viện",
-  "role": "y tá trực ở bệnh viện"
+  "role": "y tá trực ở bệnh viện",
+  "scene": "I ask about a relative who is in the hospital",
+  "you": "the nurse on duty",
+  "earlier": [
+   "I've been very stressed lately.",
+   "I can't fall asleep at night.",
+   "I agree with you.",
+   "I see your point, but it's too far."
+  ]
  },
  "pron": {
   "title": "Nhấn từ quan trọng trong câu",
   "explain": "Danh từ, động từ, tính từ đọc to và dài hơn; a, the, to, of, and lướt nhanh và nhỏ.",
+  "coach": "sentence stress. Important words are strong and long, small words are weak and quick",
   "words": [
    {
     "id": "w25-01",

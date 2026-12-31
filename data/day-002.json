@@ -383,11 +383,18 @@
  },
  "speaking": {
   "scenario_vi": "Làm quen: hỏi và nói tên, quê, nơi sống",
-  "role": "một người bạn nước ngoài tên Tom"
+  "role": "một người bạn nước ngoài tên Tom",
+  "scene": "We get to know each other: names, hometowns and where we live now",
+  "you": "Tom, a friend from abroad",
+  "earlier": [
+   "How are you?",
+   "Nice to meet you."
+  ]
  },
  "pron": {
   "title": "Đừng nuốt âm cuối",
   "explain": "Người Việt hay bỏ âm cuối. Đọc đủ /t/, /d/, /k/, /s/ ở cuối từ: nhẹ nhưng phải có.",
+  "coach": "final consonants. I often drop the last /t/, /d/, /k/ or /s/",
   "words": [
    {
     "id": "w01-01",

@@ -89,7 +89,7 @@
    "id": "e082-p04",
    "en": "I want to transfer money to my son.",
    "vi": "Tôi muốn chuyển tiền cho con trai.",
-   "reply_en": "Please fill in this form."
+   "reply_en": "Please fill out this form."
   },
   {
    "id": "e083-p04",
@@ -535,12 +535,15 @@
  },
  "speaking": {
   "scenario_vi": "Ôn tuần: Của ai? Whose và mine, yours, Mua quần áo, Đổi trả hàng, Ở ngân hàng, Gửi và nhận hàng",
-  "role": "một người bạn đang trò chuyện với tôi"
+  "role": "một người bạn đang trò chuyện với tôi",
+  "scene": "Use these scenes from this week and play the other person in each one: (1) After a trip our things are mixed up, so we ask whose they are; (2) I buy clothes for myself; (3) I return something that does not work; (4) I open an account or change money at a bank; (5) I send a gift abroad",
+  "you": ""
  },
  "set": "Ở phía nào?",
  "pron": {
   "title": "Âm /ɜːr/",
   "explain": "work, bird, first đọc như nhau: lưỡi cong nhẹ lên, giữ dài. Đừng đọc thành o hay ơ ngắn.",
+  "coach": "the American vowel /ɜːr/, as in work, bird and first",
   "words": [
    {
     "id": "w14-01",

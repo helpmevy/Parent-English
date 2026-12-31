@@ -422,11 +422,20 @@
  },
  "speaking": {
   "scenario_vi": "Mua vé tàu ở ga và hỏi đường chuyển tuyến",
-  "role": "nhân viên bán vé"
+  "role": "nhân viên bán vé",
+  "scene": "I buy a train ticket and ask where to change trains",
+  "you": "the ticket clerk",
+  "earlier": [
+   "Could you take me to this address?",
+   "How long will it take to get there?",
+   "I'd like to make an appointment.",
+   "Do you have anything earlier?"
+  ]
  },
  "pron": {
   "title": "Âm /l/ cuối",
   "explain": "call, well, hotel: đầu lưỡi chạm lợi trên và giữ. Đừng bỏ âm l hoặc đọc thành n.",
+  "coach": "final /l/, as in call, well and hotel",
   "words": [
    {
     "id": "w17-01",

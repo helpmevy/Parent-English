@@ -434,11 +434,20 @@
  },
  "speaking": {
   "scenario_vi": "Về nhà thấy bếp tan hoang và cùng tìm thủ phạm",
-  "role": "người cùng nhà"
+  "role": "người cùng nhà",
+  "scene": "We come home to a terrible mess in the kitchen and work out who did it",
+  "you": "someone who lives with me",
+  "earlier": [
+   "In the foreground, there's a woman selling flowers.",
+   "It looks as if it's early morning.",
+   "She asked me where I lived.",
+   "He wanted to know if I could drive."
+  ]
  },
  "pron": {
   "title": "Nối âm bằng /w/ và /j/",
   "explain": "Giữa hai nguyên âm, người bản ngữ lướt thêm một âm: go out nghe như go-wout, I am nghe như I-yam.",
+  "coach": "linking two vowels smoothly, as in go out and I am",
   "words": [
    {
     "id": "w38-01",

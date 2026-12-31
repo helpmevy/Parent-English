@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Gọi tổng đài vì bị trừ tiền sai",
-  "role": "nhân viên tổng đài"
+  "role": "nhân viên tổng đài",
+  "scene": "I call because I was charged the wrong amount",
+  "you": "the call center agent",
+  "earlier": [
+   "Would you mind turning the TV down?",
+   "Do you mind if I open the window?",
+   "You'll never believe what happened.",
+   "I bumped into my old teacher at the airport."
+  ]
  },
  "pron": {
   "title": "want to, have to nói nhanh",
   "explain": "Nói nhanh, want to thường thành wanna, have to thành hafta, has to thành hasta. Cần nghe ra, không bắt buộc phải nói như vậy.",
+  "coach": "in fast speech, \"want to\" sounds like \"wanna\" and \"have to\" like \"hafta\". I need to recognize them",
   "words": [
    {
     "id": "w27-01",

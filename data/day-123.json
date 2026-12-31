@@ -422,11 +422,20 @@
  },
  "speaking": {
   "scenario_vi": "Hỏi tìm người vắng mặt và kể nơi đã từng đến",
-  "role": "một người khách đang tìm đồng nghiệp của tôi"
+  "role": "một người khách đang tìm đồng nghiệp của tôi",
+  "scene": "You are looking for someone who has gone out. Then we talk about places we have been to",
+  "you": "a visitor looking for my coworker",
+  "earlier": [
+   "I've written a letter to a newspaper.",
+   "She's spoken English on TV.",
+   "I'll call you as soon as I arrive.",
+   "Lock the door before you go to bed."
+  ]
  },
  "pron": {
   "title": "Rút gọn 've và 's",
   "explain": "I've, we've: thêm âm /v/ thật nhẹ sau đại từ. he's, she's: thêm âm /z/. Bỏ mất âm này là người nghe tưởng bạn nói thì khác.",
+  "coach": "the light /v/ in I've and we've, and the /z/ in he's and she's",
   "words": [
    {
     "id": "w21-01",

@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Kiểm lại nguồn lực cho ngày tổng vệ sinh",
-  "role": "trưởng nhóm tình nguyện"
+  "role": "trưởng nhóm tình nguyện",
+  "scene": "We check if we have enough people and tools for a clean-up day",
+  "you": "the leader of the volunteers",
+  "earlier": [
+   "The traffic is terrible at rush hour.",
+   "There's nowhere to walk on the sidewalk.",
+   "He might be stuck in traffic.",
+   "She could have the wrong day."
+  ]
  },
  "pron": {
   "title": "Trọng âm từ ghép",
   "explain": "Danh từ ghép thường nhấn vào từ đầu: BUS stop, TOOTHbrush, PARKing lot. Còn tính từ đi với danh từ thì nhấn từ sau.",
+  "coach": "stress on the first part of compound nouns: BUS stop, TOOTHbrush, PARKing lot",
   "words": [
    {
     "id": "w39-01",

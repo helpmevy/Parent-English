@@ -421,11 +421,20 @@
  },
  "speaking": {
   "scenario_vi": "Trò chuyện về những việc đã từng làm",
-  "role": "một người bạn mới muốn biết trải nghiệm của tôi"
+  "role": "một người bạn mới muốn biết trải nghiệm của tôi",
+  "scene": "We talk about things we have done in our lives",
+  "you": "a new friend asking about my experiences",
+  "earlier": [
+   "Could you take one more, please?",
+   "Could we have a high chair?",
+   "I'd like to reserve a table for six.",
+   "Do you have a private room?"
+  ]
  },
  "pron": {
   "title": "Rút gọn 've và 's",
   "explain": "I've, we've: thêm âm /v/ thật nhẹ sau đại từ. he's, she's: thêm âm /z/. Bỏ mất âm này là người nghe tưởng bạn nói thì khác.",
+  "coach": "the light /v/ in I've and we've, and the /z/ in he's and she's",
   "words": [
    {
     "id": "w21-01",

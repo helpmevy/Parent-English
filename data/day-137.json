@@ -427,11 +427,20 @@
  },
  "speaking": {
   "scenario_vi": "Đến cửa hàng mua món đồ mà không biết tên tiếng Anh",
-  "role": "người bán đồ gia dụng"
+  "role": "người bán đồ gia dụng",
+  "scene": "I want to buy something but do not know its English name, so I describe it",
+  "you": "the clerk in a home goods store",
+  "earlier": [
+   "This is the village where I was born.",
+   "It's a place where you can buy bread.",
+   "How long have you had your cat?",
+   "How long has she played the guitar?"
+  ]
  },
  "pron": {
   "title": "Phân biệt /v/, /w/, /b/",
   "explain": "v: răng trên chạm nhẹ môi dưới rồi rung. w: chu tròn môi rồi mở. b: mím hai môi rồi bật.",
+  "coach": "/v/, /w/ and /b/, as in vest, west and best",
   "words": [
    {
     "id": "w23-01",

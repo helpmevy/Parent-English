@@ -436,11 +436,20 @@
  },
  "speaking": {
   "scenario_vi": "Nghe dặn việc qua điện thoại và hỏi lại cho chắc",
-  "role": "một người sếp nói rất nhanh và vắn tắt"
+  "role": "một người sếp nói rất nhanh và vắn tắt",
+  "scene": "You give me instructions by phone and I check that I understood them",
+  "you": "a boss who talks fast and says little",
+  "earlier": [
+   "We're a little behind schedule.",
+   "Could I have an extension until Monday?",
+   "How long have you been doing pottery?",
+   "I've been teaching myself from videos."
+  ]
  },
  "pron": {
   "title": "Đuôi -tion và -sion",
   "explain": "-tion đọc /ʃən/. -sion đọc /ʒən/ khi đứng sau nguyên âm (decision), đọc /ʃən/ khi đứng sau phụ âm (extension). Riêng question đọc /tʃən/. Trọng âm rơi ngay trước đuôi: inforMAtion, deCIsion.",
+  "coach": "the endings -tion and -sion. The stress falls right before them",
   "words": [
    {
     "id": "w32-01",

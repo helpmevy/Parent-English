@@ -442,11 +442,20 @@
  },
  "speaking": {
   "scenario_vi": "Gọi điện khi người cần gặp đi vắng và sóng kém",
-  "role": "người nghe máy hộ"
+  "role": "người nghe máy hộ",
+  "scene": "I call someone who is out, and the line is bad",
+  "you": "the person who answers the phone",
+  "earlier": [
+   "Can you fill in for me on Monday?",
+   "They've called off the event.",
+   "First, insert your card.",
+   "Then select the language."
+  ]
  },
  "pron": {
   "title": "Nối phụ âm cuối với nguyên âm",
   "explain": "Từ trước hết bằng phụ âm, từ sau bắt đầu bằng nguyên âm thì đọc dính liền: turn it off nghe như tur-ni-toff, pick it up nghe như pi-ki-tup. Đọc rời từng từ nghe rất cứng.",
+  "coach": "linking a final consonant to the next vowel, as in turn it off",
   "words": [
    {
     "id": "w34-01",

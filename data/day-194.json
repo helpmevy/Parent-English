@@ -434,11 +434,20 @@
  },
  "speaking": {
   "scenario_vi": "Chỉ người bạn vụng về cách dùng một cái máy",
-  "role": "một người bạn đang loay hoay trước máy bán vé"
+  "role": "một người bạn đang loay hoay trước máy bán vé",
+  "scene": "I show you how to use a ticket machine",
+  "you": "a clumsy friend who is stuck at the machine",
+  "earlier": [
+   "Tap the green icon at the bottom.",
+   "Swipe up to close it.",
+   "I'm writing regarding your order of May 5th.",
+   "I'm afraid there will be a short delay."
+  ]
  },
  "pron": {
   "title": "Âm yếu của of, to, for, and",
   "explain": "of /əv/, to /tə/, for /fər/, and /ən/ đọc rất nhẹ và dính vào từ bên cạnh. Nghe quen thì mới theo kịp người bản ngữ.",
+  "coach": "the weak forms of \"of\", \"to\", \"for\" and \"and\"",
   "words": [
    {
     "id": "w33-01",

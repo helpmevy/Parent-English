@@ -407,11 +407,18 @@
  },
  "speaking": {
   "scenario_vi": "Trong lớp học, cô giáo nói hơi nhanh, tôi xin nhắc lại và hỏi nghĩa",
-  "role": "một cô giáo tiếng Anh"
+  "role": "một cô giáo tiếng Anh",
+  "scene": "In class you talk a little too fast, so I ask you to repeat and ask what words mean",
+  "you": "my English teacher",
+  "earlier": [
+   "What's your name?",
+   "Where are you from?"
+  ]
  },
  "pron": {
   "title": "Đừng nuốt âm cuối",
   "explain": "Người Việt hay bỏ âm cuối. Đọc đủ /t/, /d/, /k/, /s/ ở cuối từ: nhẹ nhưng phải có.",
+  "coach": "final consonants. I often drop the last /t/, /d/, /k/ or /s/",
   "words": [
    {
     "id": "w01-01",

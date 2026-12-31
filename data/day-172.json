@@ -433,11 +433,20 @@
  },
  "speaking": {
   "scenario_vi": "Giải thích đồ đạc và thói quen trong nhà",
-  "role": "một vị khách tò mò hỏi để làm gì"
+  "role": "một vị khách tò mò hỏi để làm gì",
+  "scene": "I explain what the things in my home are used for",
+  "you": "a curious guest",
+  "earlier": [
+   "I'm good at fixing things.",
+   "Are you interested in joining us?",
+   "My life has changed a lot.",
+   "I've become more confident."
+  ]
  },
  "pron": {
   "title": "Chữ câm",
   "explain": "hour, honest không đọc h. know, write, walk, listen có chữ câm k, w, l, t. Đừng đọc theo mặt chữ.",
+  "coach": "silent letters, as in hour, know, walk and listen",
   "words": [
    {
     "id": "w29-01",

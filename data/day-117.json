@@ -427,11 +427,20 @@
  },
  "speaking": {
   "scenario_vi": "Chia sẻ mục tiêu trong năm và hỏi mục tiêu của người kia",
-  "role": "một người bạn cùng học tiếng Anh"
+  "role": "một người bạn cùng học tiếng Anh",
+  "scene": "We share our goals for the year",
+  "you": "a friend who is also learning English",
+  "earlier": [
+   "I'll call you as soon as I arrive.",
+   "Lock the door before you go to bed.",
+   "This soup is delicious. My compliments to the chef.",
+   "Excuse me, I didn't order this."
+  ]
  },
  "pron": {
   "title": "Âm 'll rút gọn",
   "explain": "I'll, we'll, it'll: thêm một âm /l/ rất ngắn sau đại từ. Nghe kỹ để không nhầm I go với I'll go.",
+  "coach": "the very short 'll in I'll, we'll and it'll",
   "words": [
    {
     "id": "w20-01",

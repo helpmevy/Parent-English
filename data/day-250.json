@@ -434,11 +434,20 @@
  },
  "speaking": {
   "scenario_vi": "Dẫn khách tham quan ngôi nhà cổ của dòng họ",
-  "role": "một vị khách mê kiến trúc"
+  "role": "một vị khách mê kiến trúc",
+  "scene": "I show you around my family's old house",
+  "you": "a guest who loves architecture",
+  "earlier": [
+   "The bones are simmered for at least six hours.",
+   "The onion and ginger are charred first.",
+   "The person I admire most is my mother.",
+   "What I admire about her is her patience."
+  ]
  },
  "pron": {
   "title": "Âm /s/ và /ʃ/",
   "explain": "/s/ là tiếng xì sắc, đầu lưỡi sát răng. /ʃ/ hơi chu môi, như khi bảo ai giữ im lặng. Đọc lẫn hai âm sẽ đổi nghĩa.",
+  "coach": "/s/ as in see and /ʃ/ as in she",
   "words": [
    {
     "id": "w42-01",

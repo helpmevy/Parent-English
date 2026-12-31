@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Trả lời phóng viên về khu mình ở",
-  "role": "phóng viên đài phường"
+  "role": "phóng viên đài phường",
+  "scene": "I answer questions about my neighborhood",
+  "you": "a local radio reporter",
+  "earlier": [
+   "I'd say I'm organized and calm under pressure.",
+   "I am available for an interview at any time.",
+   "I'm stretched a little thin right now.",
+   "Could you do any better on the price?"
+  ]
  },
  "pron": {
   "title": "Ngữ điệu câu hỏi đuôi",
   "explain": "Xuống giọng ở đuôi khi chỉ mong người nghe đồng tình, lên giọng khi thật sự muốn hỏi. Cùng một câu mà thành hai ý khác nhau.",
+  "coach": "tag questions. The voice goes down when I only expect you to agree, and up when I really ask",
   "words": [
    {
     "id": "w54-01",

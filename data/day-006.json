@@ -532,12 +532,15 @@
  },
  "speaking": {
   "scenario_vi": "Ôn tuần: Chào hỏi và cảm ơn, Giới thiệu tên và quê hương, Khi không hiểu: xin nhắc lại, Đánh vần và số điện thoại, Số từ 10 đến 100 và tuổi",
-  "role": "một người bạn đang trò chuyện với tôi"
+  "role": "một người bạn đang trò chuyện với tôi",
+  "scene": "Use these scenes from this week and play the other person in each one: (1) We meet for the first time: greet each other, ask how we are, say thank you and goodbye; (2) We get to know each other: names, hometowns and where we live now; (3) In class you talk a little too fast, so I ask you to repeat and ask what words mean; (4) I sign up for a class: I spell my name and give my phone number; (5) We ask how old the people in our families are and practice numbers",
+  "you": ""
  },
  "set": "Hoa quả",
  "pron": {
   "title": "Đừng nuốt âm cuối",
   "explain": "Người Việt hay bỏ âm cuối. Đọc đủ /t/, /d/, /k/, /s/ ở cuối từ: nhẹ nhưng phải có.",
+  "coach": "final consonants. I often drop the last /t/, /d/, /k/ or /s/",
   "words": [
    {
     "id": "w01-01",

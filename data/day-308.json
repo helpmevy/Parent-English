@@ -437,11 +437,20 @@
  },
  "speaking": {
   "scenario_vi": "Mua sỉ vải ở chợ đầu mối",
-  "role": "chủ sạp vải sành sỏi"
+  "role": "chủ sạp vải sành sỏi",
+  "scene": "I buy a lot of fabric at a wholesale market",
+  "you": "an experienced fabric seller",
+  "earlier": [
+   "We can offer ten percent off bulk orders.",
+   "What did you have in mind?",
+   "Good morning, and thank you for coming.",
+   "Today I'd like to talk about our workshop."
+  ]
  },
  "pron": {
   "title": "Nguyên âm trượt /eɪ/ và /oʊ/",
   "explain": "Đừng đọc cụt như ê và ô. /eɪ/ bắt đầu gần ê rồi trượt lên i: late khác let. /oʊ/ bắt đầu gần ô rồi chụm môi về u: coat, home. Trượt hết rồi mới khép âm cuối.",
+  "coach": "the gliding vowels /eɪ/ as in late and /oʊ/ as in home",
   "words": [
    {
     "id": "w52-01",

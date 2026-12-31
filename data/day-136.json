@@ -427,11 +427,20 @@
  },
  "speaking": {
   "scenario_vi": "Chơi đoán địa điểm qua mô tả",
-  "role": "một người bạn chơi đoán chữ cùng tôi"
+  "role": "một người bạn chơi đoán chữ cùng tôi",
+  "scene": "We describe places and guess them",
+  "you": "a friend playing the guessing game",
+  "earlier": [
+   "The woman who is sitting in the middle is my aunt.",
+   "That's the house that my grandfather built.",
+   "I've lived here for ten years.",
+   "She's worked there since 2015."
+  ]
  },
  "pron": {
   "title": "Phân biệt /v/, /w/, /b/",
   "explain": "v: răng trên chạm nhẹ môi dưới rồi rung. w: chu tròn môi rồi mở. b: mím hai môi rồi bật.",
+  "coach": "/v/, /w/ and /b/, as in vest, west and best",
   "words": [
    {
     "id": "w23-01",

@@ -417,11 +417,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể lại chuyện bất ngờ xảy ra khi đang làm việc khác",
-  "role": "một người bạn đang lo lắng hỏi thăm"
+  "role": "một người bạn đang lo lắng hỏi thăm",
+  "scene": "I tell you about something sudden that happened while I was busy",
+  "you": "a worried friend",
+  "earlier": [
+   "What were you doing at eight last night?",
+   "It was raining when I left.",
+   "I'm looking for a warm sweater.",
+   "It doesn't fit. It's too tight."
+  ]
  },
  "pron": {
   "title": "Cụm phụ âm đầu st, sp, sk",
   "explain": "stop, sport, school: đọc /s/ rồi vào ngay phụ âm sau, không chèn nguyên âm thành sờ-top.",
+  "coach": "starting sounds st, sp and sk. I often put an extra vowel in the middle",
   "words": [
    {
     "id": "w15-01",

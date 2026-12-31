@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Dẫn đoàn khách đi một vòng phố cổ",
-  "role": "du khách tò mò hay tụt lại chụp ảnh"
+  "role": "du khách tò mò hay tụt lại chụp ảnh",
+  "scene": "I lead a walking tour of the old quarter",
+  "you": "a curious tourist who keeps stopping to take photos",
+  "earlier": [
+   "Welcome to Vietnam. How was your flight?",
+   "You must be tired after such a long trip.",
+   "Our community needs a safe playground.",
+   "The broken streetlights affect everyone."
+  ]
  },
  "pron": {
   "title": "Âm /ʒ/",
   "explain": "Chu môi như /ʃ/ nhưng rung dây thanh. Hay gặp trong usually, decision, pleasure. Tiếng Việt không có âm này nên phải nghe thật kỹ.",
+  "coach": "/ʒ/, as in usually, decision and pleasure",
   "words": [
    {
     "id": "w55-01",

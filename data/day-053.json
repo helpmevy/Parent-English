@@ -412,11 +412,20 @@
  },
  "speaking": {
   "scenario_vi": "Đi ăn nhà hàng cùng gia đình",
-  "role": "người phục vụ nhà hàng"
+  "role": "người phục vụ nhà hàng",
+  "scene": "I order a meal at a restaurant with my family",
+  "you": "the server at the restaurant",
+  "earlier": [
+   "Excuse me, where can I find the milk?",
+   "Can I pay by card?",
+   "I usually walk, but today I'm taking a taxi.",
+   "What are you doing this week?"
+  ]
  },
  "pron": {
   "title": "Âm /ʃ/, /tʃ/, /dʒ/",
   "explain": "she đọc /ʃ/ (chu môi, hơi kéo dài), cheap đọc /tʃ/ (bật hơi), juice đọc /dʒ/ (bật, có rung). Đừng đọc cả ba thành một âm.",
+  "coach": "/ʃ/ as in she, /tʃ/ as in cheap and /dʒ/ as in juice",
   "words": [
    {
     "id": "w09-01",

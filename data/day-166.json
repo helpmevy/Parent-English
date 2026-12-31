@@ -423,11 +423,20 @@
  },
  "speaking": {
   "scenario_vi": "Chia sẻ kinh nghiệm với người sắp chuyển thành phố",
-  "role": "một đồng nghiệp sắp chuyển đi"
+  "role": "một đồng nghiệp sắp chuyển đi",
+  "scene": "I share tips about getting used to a new city",
+  "you": "a coworker who will move soon",
+  "earlier": [
+   "My life has changed a lot.",
+   "I've become more confident.",
+   "The internet has been down since this morning.",
+   "The red light is blinking."
+  ]
  },
  "pron": {
   "title": "Âm t vỗ kiểu Mỹ",
   "explain": "t đứng giữa hai nguyên âm và không nhấn đọc lướt gần như âm đ: water, city, better. Người Mỹ nói vậy rất thường xuyên.",
+  "coach": "the quick American t, as in water, city and better",
   "words": [
    {
     "id": "w28-01",

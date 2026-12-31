@@ -426,11 +426,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể lại một chuyến đi đáng nhớ",
-  "role": "một người bạn thích nghe chuyện du lịch"
+  "role": "một người bạn thích nghe chuyện du lịch",
+  "scene": "I tell you about a trip I remember well",
+  "you": "a friend who loves travel stories",
+  "earlier": [
+   "We didn't go out because of the rain.",
+   "She cooked a big meal.",
+   "I was at home yesterday.",
+   "The market was crowded."
+  ]
  },
  "pron": {
   "title": "Âm /ʊ/ và /uː/",
   "explain": "look, good đọc ngắn, môi hơi tròn; food, two đọc dài, môi tròn và đưa ra trước.",
+  "coach": "short /ʊ/ as in look and long /uː/ as in food",
   "words": [
    {
     "id": "w13-01",

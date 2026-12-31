@@ -334,7 +334,7 @@
      "q": "What explains the gap?",
      "options": [
       "Traveling abroad",
-      "Studying at university",
+      "Studying at a university",
       "Caring for a sick mother"
      ],
      "answer": "Caring for a sick mother"
@@ -421,11 +421,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể một lần gặp khó và cách mình xử lý",
-  "role": "người phỏng vấn đào sâu từng chi tiết"
+  "role": "người phỏng vấn đào sâu từng chi tiết",
+  "scene": "I tell you about a problem at work and how I solved it",
+  "you": "an interviewer who asks about every detail",
+  "earlier": [
+   "I have eight years of experience in catering.",
+   "I got promoted after two years.",
+   "That's more than I expected.",
+   "Could you do any better on the price?"
+  ]
  },
  "pron": {
   "title": "Nối âm với you",
   "explain": "Khi nói nhanh, did you thành /ˈdɪdʒə/, would you thành /ˈwʊdʒə/. Nghe quen để không bị hụt; lúc nói thì nối nhẹ là đủ.",
+  "coach": "linking with \"you\" in fast speech, as in did you and would you",
   "words": [
    {
     "id": "w53-01",

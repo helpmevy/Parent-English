@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Báo cáo tình hình bán hàng cho chủ cửa hàng",
-  "role": "chủ cửa hàng muốn biết xu hướng"
+  "role": "chủ cửa hàng muốn biết xu hướng",
+  "scene": "I report how sales are going",
+  "you": "the store owner, who wants to know the trend",
+  "earlier": [
+   "About forty percent of people here farm.",
+   "The population has doubled since 1990.",
+   "I should have called you earlier.",
+   "We shouldn't have left it so late."
+  ]
  },
  "pron": {
   "title": "Nhấn để đính chính",
   "explain": "Muốn sửa thông tin sai, hãy nhấn đúng từ cần sửa: I said fifTEEN, not FIFty. Từ được nhấn đọc to hơn, cao hơn và dài hơn.",
+  "coach": "strong stress for correcting information: I said fifTEEN, not FIFty",
   "words": [
    {
     "id": "w48-01",

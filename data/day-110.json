@@ -427,11 +427,20 @@
  },
  "speaking": {
   "scenario_vi": "Món ăn mang ra bị sai và còn nguội",
-  "role": "người quản lý nhà hàng"
+  "role": "người quản lý nhà hàng",
+  "scene": "My food is wrong and cold, so I complain politely",
+  "you": "the restaurant manager",
+  "earlier": [
+   "I'd like to reserve a table for six.",
+   "Do you have a private room?",
+   "I have to wear a uniform.",
+   "You don't have to cook tonight."
+  ]
  },
  "pron": {
   "title": "Ngữ điệu câu hỏi",
   "explain": "Câu hỏi có/không thường lên giọng ở cuối. Câu hỏi có từ để hỏi (what, where) thường xuống giọng.",
+  "coach": "question intonation. The voice goes up in yes/no questions and usually down in wh- questions",
   "words": [
    {
     "id": "w19-01",

@@ -436,11 +436,20 @@
  },
  "speaking": {
   "scenario_vi": "Chơi trò \"nếu trúng số thì làm gì\"",
-  "role": "một người bạn thích mơ mộng"
+  "role": "một người bạn thích mơ mộng",
+  "scene": "We talk about what we would do if we won the lottery",
+  "you": "a friend who loves to dream",
+  "earlier": [
+   "Could you send us a quote?",
+   "Let's not put it off any longer.",
+   "I'm tired of picking up after everyone.",
+   "We got cut off. I didn't hang up on you!"
+  ]
  },
  "pron": {
   "title": "Rút gọn 'd",
   "explain": "would rút thành 'd, chỉ còn một âm /d/ rất nhẹ sau đại từ. Nghe kỹ để không nhầm I like với I'd like.",
+  "coach": "the light 'd in I'd, you'd and we'd",
   "words": [
    {
     "id": "w36-01",

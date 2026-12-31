@@ -434,11 +434,20 @@
  },
  "speaking": {
   "scenario_vi": "Trấn an người nhà vừa nhận tin nhắn đáng ngờ",
-  "role": "người nhà đang hoảng vì tin nhắn lạ"
+  "role": "người nhà đang hoảng vì tin nhắn lạ",
+  "scene": "You got a suspicious message. I calm you down and tell you what to do",
+  "you": "a worried family member",
+  "earlier": [
+   "Coffee is grown in the highlands.",
+   "The beans are picked by hand.",
+   "We're a little behind schedule.",
+   "Could I have an extension until Monday?"
+  ]
  },
  "pron": {
   "title": "Âm yếu của of, to, for, and",
   "explain": "of /əv/, to /tə/, for /fər/, and /ən/ đọc rất nhẹ và dính vào từ bên cạnh. Nghe quen thì mới theo kịp người bản ngữ.",
+  "coach": "the weak forms of \"of\", \"to\", \"for\" and \"and\"",
   "words": [
    {
     "id": "w33-01",

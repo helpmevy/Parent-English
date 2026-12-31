@@ -414,11 +414,20 @@
  },
  "speaking": {
   "scenario_vi": "Hỏi han đồng nghiệp vừa đi du lịch về",
-  "role": "một đồng nghiệp vừa đi nghỉ về"
+  "role": "một đồng nghiệp vừa đi nghỉ về",
+  "scene": "I ask you about your vacation",
+  "you": "a coworker just back from vacation",
+  "earlier": [
+   "I didn't sleep well last night.",
+   "We didn't go out because of the rain.",
+   "There was a river behind our house.",
+   "There were many trees."
+  ]
  },
  "pron": {
   "title": "Đuôi -ed: /t/, /d/, /ɪd/",
   "explain": "Sau p, k, s, sh, ch đọc /t/: worked. Sau âm rung và nguyên âm đọc /d/: played. Chỉ sau t và d mới thêm âm tiết /ɪd/: wanted.",
+  "coach": "the -ed ending: /t/ in worked, /d/ in played, /ɪd/ in wanted",
   "words": [
    {
     "id": "w12-01",

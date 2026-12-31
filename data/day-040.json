@@ -420,11 +420,20 @@
  },
  "speaking": {
   "scenario_vi": "Chỉ đường cho một người nước ngoài bị lạc",
-  "role": "một du khách bị lạc"
+  "role": "một du khách bị lạc",
+  "scene": "I give you directions",
+  "you": "a lost tourist",
+  "earlier": [
+   "Excuse me, where is the post office?",
+   "The pharmacy is between the bank and the hotel.",
+   "What do you like doing in your free time?",
+   "I love singing."
+  ]
  },
  "pron": {
   "title": "can và can't",
   "explain": "Can trong câu khẳng định đọc nhẹ /kən/, nhấn vào động từ. Can't đọc rõ và dài /kænt/. Nghe nhầm hai từ này là nghĩa ngược hẳn.",
+  "coach": "\"can\" is weak and short, \"can't\" is strong and long",
   "words": [
    {
     "id": "w07-01",

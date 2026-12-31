@@ -421,11 +421,20 @@
  },
  "speaking": {
   "scenario_vi": "Lỡ làm hỏng đồ của hàng xóm và sang xin lỗi",
-  "role": "người hàng xóm có đồ bị hỏng"
+  "role": "người hàng xóm có đồ bị hỏng",
+  "scene": "I broke something of yours by accident and come to say sorry",
+  "you": "the neighbor who owns it",
+  "earlier": [
+   "I was cooking when the phone rang.",
+   "While I was walking home, it started to rain.",
+   "I bought this yesterday, but it's broken.",
+   "I'd like to return this, please."
+  ]
  },
  "pron": {
   "title": "Cụm phụ âm đầu st, sp, sk",
   "explain": "stop, sport, school: đọc /s/ rồi vào ngay phụ âm sau, không chèn nguyên âm thành sờ-top.",
+  "coach": "starting sounds st, sp and sk. I often put an extra vowel in the middle",
   "words": [
    {
     "id": "w15-01",

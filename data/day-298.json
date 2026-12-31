@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Bàn một việc khó bằng giọng thân mật",
-  "role": "một đồng nghiệp lâu năm"
+  "role": "một đồng nghiệp lâu năm",
+  "scene": "We talk in a casual way about a hard job we have to do",
+  "you": "a coworker I have known for years",
+  "earlier": [
+   "The test was a piece of cake.",
+   "I'm feeling a bit under the weather.",
+   "Research shows that sleep helps memory.",
+   "They haven't found a cure yet."
+  ]
  },
  "pron": {
   "title": "Những từ hay bị đọc sai",
   "explain": "Nhiều từ quen bị lược âm: comfortable chỉ còn ba âm tiết, vegetable đọc /ˈvedʒtəbəl/, clothes chỉ có một âm tiết, nghe gần như close. Hãy nghe rồi bắt chước, đừng đọc theo mặt chữ.",
+  "coach": "words that are shorter than they look, as in comfortable, vegetable and clothes",
   "words": [
    {
     "id": "w50-01",

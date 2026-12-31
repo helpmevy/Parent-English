@@ -416,11 +416,20 @@
  },
  "speaking": {
   "scenario_vi": "Giới thiệu những người trong ảnh gia đình",
-  "role": "một người khách tò mò về các tấm ảnh"
+  "role": "một người khách tò mò về các tấm ảnh",
+  "scene": "I tell you about the people in my family photos",
+  "you": "a guest who is curious about the photos",
+  "earlier": [
+   "Mom reminded me to call you.",
+   "I'm a bit concerned about Khoa.",
+   "There's nowhere to walk on the sidewalk.",
+   "We should stop using single-use bags."
+  ]
  },
  "pron": {
   "title": "Ngắt nghỉ ở dấu phẩy",
   "explain": "Khi liệt kê, lên giọng nhẹ ở mỗi món và xuống giọng ở món cuối để người nghe biết bạn đã nói xong. Phần thêm vào giữa hai dấu phẩy thì nghỉ ngắn trước và sau, đọc thấp giọng hơn.",
+  "coach": "the intonation of lists. The voice goes up a little on each item and down on the last one",
   "words": [
    {
     "id": "w41-01",

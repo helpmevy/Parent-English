@@ -418,11 +418,20 @@
  },
  "speaking": {
   "scenario_vi": "Đọc thử email xin phép và được góp ý",
-  "role": "một người bạn giỏi tiếng Anh góp ý thư"
+  "role": "một người bạn giỏi tiếng Anh góp ý thư",
+  "scene": "I read you my email asking for permission and you help me make it better",
+  "you": "a friend who writes good English emails",
+  "earlier": [
+   "I need to reschedule my tour.",
+   "Is the ticket refundable?",
+   "Are you all right? Is anyone hurt?",
+   "There's a scratch on your door."
+  ]
  },
  "pron": {
   "title": "want to, have to nói nhanh",
   "explain": "Nói nhanh, want to thường thành wanna, have to thành hafta, has to thành hasta. Cần nghe ra, không bắt buộc phải nói như vậy.",
+  "coach": "in fast speech, \"want to\" sounds like \"wanna\" and \"have to\" like \"hafta\". I need to recognize them",
   "words": [
    {
     "id": "w27-01",

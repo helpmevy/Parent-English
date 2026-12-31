@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể một phen hú vía",
-  "role": "một người nghe hay xuýt xoa"
+  "role": "một người nghe hay xuýt xoa",
+  "scene": "I tell you about a very close call",
+  "you": "a listener who reacts with a lot of feeling",
+  "earlier": [
+   "I should have called you earlier.",
+   "We shouldn't have left it so late.",
+   "Let me see. I think it was in April.",
+   "To be honest, I didn't enjoy it much."
+  ]
  },
  "pron": {
   "title": "should have nghe như should've",
   "explain": "Trong lời nói, have sau should, could, would, must đọc rất nhẹ thành /əv/. Đừng đọc rõ thành \"háp\", cũng đừng viết nhầm thành of.",
+  "coach": "the weak \"have\" in should have, could have and must have",
   "words": [
    {
     "id": "w47-01",

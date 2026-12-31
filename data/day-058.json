@@ -419,11 +419,20 @@
  },
  "speaking": {
   "scenario_vi": "Phân công việc nhà cuối tuần",
-  "role": "người nhà đang chia việc với tôi"
+  "role": "người nhà đang chia việc với tôi",
+  "scene": "We share the weekend housework",
+  "you": "a family member sharing the work with me",
+  "earlier": [
+   "Would you like to come to my party?",
+   "Let's have a picnic on Sunday.",
+   "How many apples do you want?",
+   "How much rice do we need?"
+  ]
  },
  "pron": {
   "title": "Âm dài /iː/ và âm ngắn /ɪ/",
   "explain": "sheep đọc dài, miệng cười; ship đọc ngắn, miệng thả lỏng. Nhầm là đổi nghĩa: leave và live, feel và fill.",
+  "coach": "long /iː/ and short /ɪ/, as in sheep and ship",
   "words": [
    {
     "id": "w10-01",

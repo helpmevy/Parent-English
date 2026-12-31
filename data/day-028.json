@@ -58,10 +58,10 @@
   },
   {
    "id": "e028-v08",
-   "en": "bill",
-   "vi": "hóa đơn",
+   "en": "check",
+   "vi": "hóa đơn (ở quán ăn)",
    "emoji": "🧾",
-   "ipa": "bɪl"
+   "ipa": "tʃɛk"
   },
   {
    "id": "e028-v09",
@@ -99,14 +99,14 @@
   },
   {
    "id": "e028-p04",
-   "en": "The bill, please.",
+   "en": "The check, please.",
    "vi": "Tính tiền giúp tôi.",
    "reply_en": "That's five dollars."
   }
  ],
  "grammar_tip": {
   "title": "How much",
-  "explain_vi": "How much is it? hỏi một thứ. How much are they? hỏi nhiều thứ. Gọi món lịch sự: Can I have..., please? hoặc I'll have... Người Mỹ hay nói the check thay cho the bill.",
+  "explain_vi": "How much is it? hỏi một thứ. How much are they? hỏi nhiều thứ. Gọi món lịch sự: Can I have..., please? hoặc I'll have... Tính tiền ở quán, người Mỹ nói the check, người Anh nói the bill.",
   "examples": [
    "How much are these?",
    "Can I have some water, please?"
@@ -116,15 +116,15 @@
   {
    "type": "listen_choose",
    "audio_id": "e028-v08",
-   "say": "bill",
+   "say": "check",
    "vi": "Nghe rồi chọn nghĩa đúng",
    "options": [
     "bao nhiêu tiền",
     "ngon",
-    "hóa đơn"
+    "hóa đơn (ở quán ăn)"
    ],
-   "answer": "hóa đơn",
-   "show": "bill: hóa đơn"
+   "answer": "hóa đơn (ở quán ăn)",
+   "show": "check: hóa đơn (ở quán ăn)"
   },
   {
    "type": "listen_choose",
@@ -158,7 +158,7 @@
    "say": "change",
    "vi": "Nghe rồi chọn từ bạn nghe thấy",
    "options": [
-    "expensive",
+    "how much",
     "change",
     "cheap"
    ],
@@ -205,7 +205,7 @@
    "vi": "rẻ",
    "options": [
     "cheap",
-    "bill",
+    "check",
     "money"
    ],
    "answer": "cheap"
@@ -328,7 +328,7 @@
     {
      "id": "e028-d06",
      "who": "B",
-     "en": "No, thank you. Can I have the bill?",
+     "en": "No, thank you. Can I have the check?",
      "vi": "Không, cảm ơn. Cho tôi hóa đơn."
     }
    ],
@@ -390,10 +390,11 @@
    {
     "vi": "Làm ơn tính tiền.",
     "answers": [
-     "The bill, please.",
      "The check, please.",
-     "Can I have the bill, please?",
-     "Can I have the check, please?"
+     "Check, please.",
+     "Can I have the check, please?",
+     "The bill, please.",
+     "Can I have the bill, please?"
     ]
    },
    {
@@ -405,7 +406,7 @@
    {
     "audio_id": "e028-d06",
     "answers": [
-     "No, thank you. Can I have the bill?"
+     "No, thank you. Can I have the check?"
     ]
    }
   ],
@@ -413,7 +414,7 @@
    "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
    "models": [
     "I'll have a bowl of noodles.",
-    "The bill, please."
+    "The check, please."
    ],
    "size": "2 câu",
    "words": 8
@@ -421,11 +422,20 @@
  },
  "speaking": {
   "scenario_vi": "Mua đồ ăn ở quán",
-  "role": "người bán hàng ở quán ăn"
+  "role": "người bán hàng ở quán ăn",
+  "scene": "I order food at a small restaurant",
+  "you": "the person at the counter",
+  "earlier": [
+   "What do you want for dinner?",
+   "We need some eggs.",
+   "When is your birthday?",
+   "My birthday is in September."
+  ]
  },
  "pron": {
   "title": "Trọng âm của từ",
   "explain": "Mỗi từ dài có một âm tiết đọc to, rõ và dài hơn. Đọc sai trọng âm thì người nghe khó hiểu.",
+  "coach": "word stress. One syllable is louder, clearer and longer than the others",
   "words": [
    {
     "id": "w05-01",

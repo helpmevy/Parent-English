@@ -433,11 +433,20 @@
  },
  "speaking": {
   "scenario_vi": "Hỏi chủ nhà trọ chỗ ăn chơi",
-  "role": "chủ nhà trọ nhiệt tình"
+  "role": "chủ nhà trọ nhiệt tình",
+  "scene": "I ask where to eat and what to do in town",
+  "you": "a friendly guesthouse owner",
+  "earlier": [
+   "This soup is delicious. My compliments to the chef.",
+   "Excuse me, I didn't order this.",
+   "You must wear a helmet.",
+   "You mustn't park here."
+  ]
  },
  "pron": {
   "title": "Ngữ điệu câu hỏi",
   "explain": "Câu hỏi có/không thường lên giọng ở cuối. Câu hỏi có từ để hỏi (what, where) thường xuống giọng.",
+  "coach": "question intonation. The voice goes up in yes/no questions and usually down in wh- questions",
   "words": [
    {
     "id": "w19-01",

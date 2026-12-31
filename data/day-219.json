@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể lại buổi phỏng vấn vừa rồi",
-  "role": "một người bạn hỏi dồn về buổi phỏng vấn"
+  "role": "một người bạn hỏi dồn về buổi phỏng vấn",
+  "scene": "I tell you what they asked me in a job interview",
+  "you": "a friend with many questions",
+  "earlier": [
+   "She told me she was moving.",
+   "He said that he'd be late.",
+   "If I were you, I'd talk to him.",
+   "I wouldn't accept it if I were you."
+  ]
  },
  "pron": {
   "title": "said và says",
   "explain": "said đọc /sɛd/, says đọc /sɛz/, không đọc theo mặt chữ. asked phải đọc đủ cả cụm phụ âm cuối.",
+  "coach": "the vowel /ɛ/ in \"said\" and \"says\", and the full ending of \"asked\"",
   "words": [
    {
     "id": "w37-01",

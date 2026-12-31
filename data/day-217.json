@@ -267,10 +267,7 @@
     "said"
    ],
    "answer": "they said they would come on Sunday",
-   "show": "They said they would come on Sunday.",
-   "also": [
-    "on sunday they said they would come"
-   ]
+   "show": "They said they would come on Sunday."
   },
   {
    "type": "arrange",
@@ -439,11 +436,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể cho người nhà nghe bác sĩ đã dặn gì",
-  "role": "người nhà không đi cùng, muốn biết hết"
+  "role": "người nhà không đi cùng, muốn biết hết",
+  "scene": "I tell you what the doctor told me",
+  "you": "a family member who was not there and wants to know everything",
+  "earlier": [
+   "I wish you lived closer.",
+   "I wouldn't accept it if I were you.",
+   "Could you send us a quote?",
+   "Let's not put it off any longer."
+  ]
  },
  "pron": {
   "title": "said và says",
   "explain": "said đọc /sɛd/, says đọc /sɛz/, không đọc theo mặt chữ. asked phải đọc đủ cả cụm phụ âm cuối.",
+  "coach": "the vowel /ɛ/ in \"said\" and \"says\", and the full ending of \"asked\"",
   "words": [
    {
     "id": "w37-01",

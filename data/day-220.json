@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Truyền đạt lời sếp dặn cho đồng nghiệp",
-  "role": "đồng nghiệp vừa đi nghỉ phép về"
+  "role": "đồng nghiệp vừa đi nghỉ phép về",
+  "scene": "I pass on what the boss told us to do",
+  "you": "a coworker just back from leave",
+  "earlier": [
+   "She asked me where I lived.",
+   "He wanted to know if I could drive.",
+   "I wish I had more free time.",
+   "I wish I could play an instrument."
+  ]
  },
  "pron": {
   "title": "said và says",
   "explain": "said đọc /sɛd/, says đọc /sɛz/, không đọc theo mặt chữ. asked phải đọc đủ cả cụm phụ âm cuối.",
+  "coach": "the vowel /ɛ/ in \"said\" and \"says\", and the full ending of \"asked\"",
   "words": [
    {
     "id": "w37-01",

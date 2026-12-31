@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Nhờ nhau một loạt việc vặt khi đang bận tay",
-  "role": "người nhà đang rảnh"
+  "role": "người nhà đang rảnh",
+  "scene": "My hands are full, so I ask you to do many small things",
+  "you": "a family member who is free",
+  "earlier": [
+   "My son takes after his grandfather.",
+   "She's come down with the flu.",
+   "Don't click on that link.",
+   "Never share your verification code."
+  ]
  },
  "pron": {
   "title": "Nối phụ âm cuối với nguyên âm",
   "explain": "Từ trước hết bằng phụ âm, từ sau bắt đầu bằng nguyên âm thì đọc dính liền: turn it off nghe như tur-ni-toff, pick it up nghe như pi-ki-tup. Đọc rời từng từ nghe rất cứng.",
+  "coach": "linking a final consonant to the next vowel, as in turn it off",
   "words": [
    {
     "id": "w34-01",

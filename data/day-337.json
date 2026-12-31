@@ -437,11 +437,20 @@
  },
  "speaking": {
   "scenario_vi": "Trò chuyện về chuyện sau này ai chăm ai",
-  "role": "một người bạn đang lo cho bố mẹ"
+  "role": "một người bạn đang lo cho bố mẹ",
+  "scene": "We talk about who will take care of whom when our parents get old",
+  "you": "a friend who is worried about aging parents",
+  "earlier": [
+   "For me, it's more than a job.",
+   "You'll never believe what happened to me.",
+   "You wrap it in lettuce and dip it in the sauce.",
+   "What matters most to you?"
+  ]
  },
  "pron": {
   "title": "Giữ âm cuối khi nói nhanh",
   "explain": "Nói nhanh vẫn phải giữ âm cuối vì đó là thứ phân biệt nghĩa. Người bản ngữ có thể lướt /t/ kẹp giữa hai phụ âm như last night, nhưng -s, -ed và âm cuối đứng trước nguyên âm thì luôn giữ.",
+  "coach": "keeping the final sounds even in fast speech",
   "words": [
    {
     "id": "w57-01",

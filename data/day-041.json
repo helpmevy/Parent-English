@@ -415,11 +415,20 @@
  },
  "speaking": {
   "scenario_vi": "Nói chuyện về đường đi làm, đi học",
-  "role": "một đồng nghiệp mới"
+  "role": "một đồng nghiệp mới",
+  "scene": "We talk about how we get to work or school",
+  "you": "a new coworker",
+  "earlier": [
+   "How do I get to the station?",
+   "Turn left at the traffic light.",
+   "Can you help me?",
+   "I call her every night."
+  ]
  },
  "pron": {
   "title": "can và can't",
   "explain": "Can trong câu khẳng định đọc nhẹ /kən/, nhấn vào động từ. Can't đọc rõ và dài /kænt/. Nghe nhầm hai từ này là nghĩa ngược hẳn.",
+  "coach": "\"can\" is weak and short, \"can't\" is strong and long",
   "words": [
    {
     "id": "w07-01",

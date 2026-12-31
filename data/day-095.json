@@ -425,11 +425,20 @@
  },
  "speaking": {
   "scenario_vi": "Kẹt xe, phải báo bạn và đổi kế hoạch",
-  "role": "một người bạn đang đợi tôi"
+  "role": "một người bạn đang đợi tôi",
+  "scene": "I am stuck in traffic, so I call you and we change our plan",
+  "you": "a friend waiting for me",
+  "earlier": [
+   "I'd like to make an appointment.",
+   "Do you have anything earlier?",
+   "I'm so sorry. I broke your vase.",
+   "I lost my keys on the way home."
+  ]
  },
  "pron": {
   "title": "Cụm phụ âm cuối -nd, -st, -ks",
   "explain": "and, last, thanks: đọc đủ cả hai âm cuối. Người Việt hay đọc thiếu một âm, ví dụ last thành las.",
+  "coach": "ending sounds -nd, -st and -ks. I often drop one of them",
   "words": [
    {
     "id": "w16-01",

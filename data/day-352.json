@@ -441,11 +441,20 @@
  },
  "speaking": {
   "scenario_vi": "Dự tiệc tối với người bản xứ",
-  "role": "một người cùng bàn thân thiện"
+  "role": "một người cùng bàn thân thiện",
+  "scene": "I am at a dinner party with local people",
+  "you": "a friendly person at my table",
+  "earlier": [
+   "I think I've sprained my ankle.",
+   "Is it available over the counter?",
+   "I listen to a short episode on the bus.",
+   "I usually get the gist, but not every word."
+  ]
  },
  "pron": {
   "title": "Tự ghi âm để chữa lỗi",
   "explain": "Đọc một đoạn, ghi âm, nghe lại rồi so với giọng mẫu. Mỗi lần chỉ sửa một điều, ví dụ âm cuối. Tai mình sẽ thính dần lên.",
+  "coach": "copying a model sentence. I listen, repeat and fix one thing at a time",
   "words": [
    {
     "id": "w59-01",

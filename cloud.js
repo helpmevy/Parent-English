@@ -313,10 +313,17 @@
     const activity = {...remote.activity}
     for (const [d, level] of Object.entries(local.activity || {})) activity[d] = Math.max(activity[d] || 0, level)
     const unlocked = Math.max(remote.unlocked || 0, local.unlocked || 0)
-    return {...remote, ...local, days, activity, ...unlocked && {unlocked}}
+    // Dates studied again: completed ones stay completed, half-done ones keep the parts from both phones.
+    const made = [...new Set([...remote.made || [], ...local.made || []])], redo = {}
+    for (const side of [remote.redo, local.redo]) for (const [d, lessons] of Object.entries(side || {})) {
+      if (made.includes(Number(d))) continue
+      for (const [n, parts] of Object.entries(lessons)) (redo[d] ??= {})[n] = [...new Set([...redo[d]?.[n] || [], ...parts])]
+    }
+    return {...remote, ...local, days, activity, made, redo, ...unlocked && {unlocked}}
   }
 
   function connect(data) {
+    const newcomer = currentUser?.id !== data.user.id // the app then opens at this person's own lesson
     currentUser = data.user
     const saved = read()
     // Lessons from before signing in belong to the phone's first account, never to someone added later.
@@ -328,7 +335,7 @@
     localStorage.setItem(owner, JSON.stringify(currentUser))
     if (old && local === old) localStorage.removeItem(legacy)
     ready = true
-    window.peApplyState(state)
+    window.peApplyState(state, newcomer)
     updatePill()
     flushSave()
     askOwner(state)

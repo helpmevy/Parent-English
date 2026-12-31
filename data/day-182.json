@@ -432,11 +432,20 @@
  },
  "speaking": {
   "scenario_vi": "Giải thích vì sao mình trông mệt và lấm lem",
-  "role": "một người bạn thấy tôi trông lạ"
+  "role": "một người bạn thấy tôi trông lạ",
+  "scene": "I explain why I look tired and dirty",
+  "you": "a friend who notices it",
+  "earlier": [
+   "I work in the sales department.",
+   "I've been in this position for two years.",
+   "Let me tell you a bit about myself.",
+   "I'm originally from Thanh Hoa, but I live in Hanoi."
+  ]
  },
  "pron": {
   "title": "Trọng âm đổi theo từ",
   "explain": "PHOtograph, phoTOgrapher. REcord là danh từ, reCORD là động từ. Sai trọng âm khiến người nghe khó hiểu hơn sai một âm.",
+  "coach": "stress that moves: PHOtograph and phoTOgrapher, a REcord and to reCORD",
   "words": [
    {
     "id": "w31-01",

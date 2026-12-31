@@ -428,11 +428,20 @@
  },
  "speaking": {
   "scenario_vi": "Khuyên một người sắp đến Việt Nam du lịch",
-  "role": "một người bạn nước ngoài sắp sang Việt Nam"
+  "role": "một người bạn nước ngoài sắp sang Việt Nam",
+  "scene": "I give you advice for your trip to Vietnam",
+  "you": "a foreign friend who will visit Vietnam soon",
+  "earlier": [
+   "What's the purpose of your visit?",
+   "How long are you going to stay?",
+   "The air conditioner doesn't work.",
+   "There isn't any hot water."
+  ]
  },
  "pron": {
   "title": "Âm /r/ kiểu Mỹ",
   "explain": "right, around, car: lưỡi cong lên nhưng không chạm, môi hơi tròn. Không rung lưỡi như r tiếng Việt miền Nam.",
+  "coach": "the American /r/, as in right, around and car",
   "words": [
    {
     "id": "w18-01",

@@ -101,7 +101,7 @@
    "id": "e082-p04",
    "en": "I want to transfer money to my son.",
    "vi": "Tôi muốn chuyển tiền cho con trai.",
-   "reply_en": "Please fill in this form."
+   "reply_en": "Please fill out this form."
   }
  ],
  "grammar_tip": {
@@ -212,14 +212,14 @@
   },
   {
    "type": "fill_blank",
-   "sentence": "Please ___ in this form.",
+   "sentence": "Please ___ out this form.",
    "options": [
     "feel",
     "full",
     "fill"
    ],
    "answer": "fill",
-   "show": "Please fill in this form."
+   "show": "Please fill out this form."
   },
   {
    "type": "fill_blank",
@@ -355,7 +355,7 @@
   },
   "reading": {
    "audio_id": "r082",
-   "text": "Yesterday I opened my first bank account. I showed my ID card and filled in a long form. I signed my name five times! Then I got a card and a new PIN. I wrote the PIN on the card. The woman at the bank said, \"Please don't do that!\"",
+   "text": "Yesterday I opened my first bank account. I showed my ID card and filled out a long form. I signed my name five times! Then I got a card and a new PIN. I wrote the PIN on the card. The woman at the bank said, \"Please don't do that!\"",
    "vi": "Hôm qua tôi mở tài khoản ngân hàng đầu tiên. Tôi đưa căn cước, điền tờ khai dài, ký tên năm lần! Rồi nhận thẻ và mã PIN mới. Tôi ghi mã PIN lên thẻ. Chị nhân viên bảo: \"Đừng làm thế ạ!\"",
    "questions": [
     {
@@ -418,11 +418,20 @@
  },
  "speaking": {
   "scenario_vi": "Ra ngân hàng mở tài khoản hoặc đổi tiền",
-  "role": "giao dịch viên ngân hàng"
+  "role": "giao dịch viên ngân hàng",
+  "scene": "I open an account or change money at a bank",
+  "you": "the bank teller",
+  "earlier": [
+   "I bought this yesterday, but it's broken.",
+   "I'd like to return this, please.",
+   "Hanoi is bigger than Hue.",
+   "The countryside is quieter than the city."
+  ]
  },
  "pron": {
   "title": "Âm /ɜːr/",
   "explain": "work, bird, first đọc như nhau: lưỡi cong nhẹ lên, giữ dài. Đừng đọc thành o hay ơ ngắn.",
+  "coach": "the American vowel /ɜːr/, as in work, bird and first",
   "words": [
    {
     "id": "w14-01",

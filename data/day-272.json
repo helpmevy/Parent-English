@@ -332,7 +332,7 @@
     {
      "id": "e272-d07",
      "who": "A",
-     "en": "I've no idea. He asked about you, actually.",
+     "en": "I have no idea. He asked about you, actually.",
      "vi": ""
     },
     {
@@ -436,11 +436,20 @@
  },
  "speaking": {
   "scenario_vi": "Nghe bạn kể chuyện lạ và hưởng ứng",
-  "role": "một người bạn có nhiều chuyện để kể"
+  "role": "một người bạn có nhiều chuyện để kể",
+  "scene": "You tell me strange stories, one short sentence at a time, and I react and ask for more",
+  "you": "a friend with many stories to tell",
+  "earlier": [
+   "Let me see. I think it was in April.",
+   "To be honest, I didn't enjoy it much.",
+   "Let's keep the plan flexible.",
+   "We'd better book the rooms in advance."
+  ]
  },
  "pron": {
   "title": "Nói theo cụm ý",
   "explain": "Chia câu dài thành từng cụm ngắn và ngắt rất nhẹ giữa các cụm. Người nghe dễ theo hơn, còn bạn kịp thở và kịp nghĩ.",
+  "coach": "speaking in short groups of words, with a light pause between the groups",
   "words": [
    {
     "id": "w46-01",

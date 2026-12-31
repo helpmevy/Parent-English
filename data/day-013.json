@@ -421,11 +421,20 @@
  },
  "speaking": {
   "scenario_vi": "Đưa khách đi xem nhà",
-  "role": "một người khách đến thăm nhà tôi"
+  "role": "một người khách đến thăm nhà tôi",
+  "scene": "I show you around my home",
+  "you": "a guest visiting my home",
+  "earlier": [
+   "How are you today?",
+   "Where do you work?",
+   "How are you?",
+   "See you tomorrow."
+  ]
  },
  "pron": {
   "title": "Đuôi số nhiều /s/, /z/, /ɪz/",
   "explain": "Sau p, t, k đọc /s/: cups. Sau nguyên âm và âm rung đọc /z/: chairs. Sau s, ch, sh thêm hẳn một âm /ɪz/: glasses.",
+  "coach": "plural endings /s/, /z/ and /ɪz/, as in cups, chairs and boxes",
   "words": [
    {
     "id": "w03-01",

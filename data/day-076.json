@@ -422,11 +422,20 @@
  },
  "speaking": {
   "scenario_vi": "Giới thiệu những thứ nhất ở quê mình",
-  "role": "một du khách muốn biết chỗ nào nhất"
+  "role": "một du khách muốn biết chỗ nào nhất",
+  "scene": "I tell you about the best, oldest and biggest things in my hometown",
+  "you": "a tourist looking for the best places",
+  "earlier": [
+   "Hanoi is bigger than Hue.",
+   "The countryside is quieter than the city.",
+   "My friends came to my house.",
+   "She gave me a beautiful scarf."
+  ]
  },
  "pron": {
   "title": "Âm /ʊ/ và /uː/",
   "explain": "look, good đọc ngắn, môi hơi tròn; food, two đọc dài, môi tròn và đưa ra trước.",
+  "coach": "short /ʊ/ as in look and long /uː/ as in food",
   "words": [
    {
     "id": "w13-01",

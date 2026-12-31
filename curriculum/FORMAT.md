@@ -14,7 +14,7 @@ Mỗi dòng bắt đầu bằng một nhãn, các trường cách nhau bằng `|
 | `@DAY số` | Bài mới |
 | `@STORY số` | Truyện đọc cho ngày ôn (6, 12, 18, 24) và ngày kiểm tra (30) |
 | `T`, `H`, `G` | Tên bài, emoji chính, mục tiêu |
-| `S tình huống\|vai của AI` | Dùng cho prompt luyện nói |
+| `S tình huống\|vai của AI` | Hiện trong app ở phiên E. Bản tiếng Anh cho AI nằm ở `luyen-noi.txt`, sửa một bên thì sửa cả bên kia |
 | `V tiếng Anh\|nghĩa\|hình` | Từ vựng, ít nhất 8. Mỗi từ trong bài một hình khác nhau |
 | `P mẫu câu\|nghĩa\|câu đáp` | Ít nhất 4 |
 | `N tên\|giải thích\|ví dụ1; ví dụ2` | Ghi nhớ ngữ pháp |
@@ -39,6 +39,7 @@ Bài tập của phiên B được máy tạo ra từ `V`, `P`, `X`.
 
 - `tu-dien-hinh.txt`: 48 khối `@SET số|chủ đề`, mỗi khối 10–12 dòng `V`. Khối thứ n nằm ở ngày ôn thứ n.
 - `tu-viet.txt`: mỗi dòng `ngày|đề bài` cho phần tự viết. Ngày không có dòng riêng thì viết theo mẫu câu của bài.
+- `luyen-noi.txt`: phần tiếng Anh của prompt luyện nói. Mỗi bài mới một dòng `ngày|tình huống|vai của AI`, mỗi tuần một dòng `@WEEK số|điểm phát âm`. Chỉ viết tiếng Anh; `build.py` báo lỗi nếu có chữ tiếng Việt. Ngày ôn và ngày kiểm tra được ghép tự động.
 - `voice.json`: do `voice.py` tạo, nhớ từng tệp âm thanh đang đọc câu gì. Đừng sửa tay.
 
 ## Quy ước

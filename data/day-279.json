@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể bước ngoặt đời mình và thử hình dung nếu khác đi",
-  "role": "một người bạn thích chuyện \"giá mà\""
+  "role": "một người bạn thích chuyện \"giá mà\"",
+  "scene": "I tell you about a turning point in my life and what would have happened without it",
+  "you": "a friend who loves \"what if\" stories",
+  "earlier": [
+   "You could have been hurt!",
+   "It could have been much worse.",
+   "No way! What happened next?",
+   "That sounds exciting. Tell me more."
+  ]
  },
  "pron": {
   "title": "should have nghe như should've",
   "explain": "Trong lời nói, have sau should, could, would, must đọc rất nhẹ thành /əv/. Đừng đọc rõ thành \"háp\", cũng đừng viết nhầm thành of.",
+  "coach": "the weak \"have\" in should have, could have and must have",
   "words": [
    {
     "id": "w47-01",

@@ -762,11 +762,14 @@
  },
  "speaking": {
   "scenario_vi": "Phỏng vấn kiểm tra tháng 5: Nêu ý kiến, Đồng ý và không đồng ý, Thích cái nào hơn: prefer, would rather, Đi khám bác sĩ, Sống lành mạnh, Tình huống khẩn cấp, Căng thẳng và nghỉ ngơi, Chăm sóc người thân",
-  "role": "giám khảo thân thiện"
+  "role": "giám khảo thân thiện",
+  "scene": "Be a friendly examiner and interview me with situations like these: (1) We share opinions about an everyday topic that people talk about a lot; (2) We choose a place for our vacation, but we want different things; (3) We choose what to do together this weekend; (4) I see a doctor about a headache that will not go away; (5) We make a plan for a healthier life; (6) I call the emergency number because my neighbor is hurt; (7) I talk about stress at work; (8) I ask about a relative who is in the hospital",
+  "you": ""
  },
  "pron": {
   "title": "Nhấn từ quan trọng trong câu",
   "explain": "Danh từ, động từ, tính từ đọc to và dài hơn; a, the, to, of, and lướt nhanh và nhỏ.",
+  "coach": "sentence stress. Important words are strong and long, small words are weak and quick",
   "words": [
    {
     "id": "w25-01",

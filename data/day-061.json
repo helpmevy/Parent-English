@@ -417,11 +417,20 @@
  },
  "speaking": {
   "scenario_vi": "Hỏi nhau hôm qua ở đâu, thế nào",
-  "role": "một đồng nghiệp vào sáng thứ Hai"
+  "role": "một đồng nghiệp vào sáng thứ Hai",
+  "scene": "We ask where we were yesterday and how it was",
+  "you": "a coworker on Monday morning",
+  "earlier": [
+   "She enjoys walking in the evening.",
+   "The sun is very hot today.",
+   "We have some rice.",
+   "Are you ready to order?"
+  ]
  },
  "pron": {
   "title": "was và were đọc nhẹ",
   "explain": "Trong câu, was đọc /wəz/, were đọc /wər/, lướt nhanh. Chỉ đọc mạnh khi trả lời ngắn hoặc phủ định.",
+  "coach": "\"was\" and \"were\" are weak and quick inside a sentence",
   "words": [
    {
     "id": "w11-01",

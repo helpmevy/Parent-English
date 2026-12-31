@@ -437,11 +437,20 @@
  },
  "speaking": {
   "scenario_vi": "Tả một nơi mình nhớ để người nghe hình dung ra",
-  "role": "một người vẽ tranh muốn vẽ lại nơi đó"
+  "role": "một người vẽ tranh muốn vẽ lại nơi đó",
+  "scene": "I describe a place I miss so that you can picture it",
+  "you": "an artist who wants to paint that place",
+  "earlier": [
+   "I've had it for five years and it still works.",
+   "It's a good value.",
+   "May I ask a question about the field trip?",
+   "Some parents are worried about safety."
+  ]
  },
  "pron": {
   "title": "Ngắt nghỉ ở dấu phẩy",
   "explain": "Khi liệt kê, lên giọng nhẹ ở mỗi món và xuống giọng ở món cuối để người nghe biết bạn đã nói xong. Phần thêm vào giữa hai dấu phẩy thì nghỉ ngắn trước và sau, đọc thấp giọng hơn.",
+  "coach": "the intonation of lists. The voice goes up a little on each item and down on the last one",
   "words": [
    {
     "id": "w41-01",

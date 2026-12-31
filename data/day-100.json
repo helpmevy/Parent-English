@@ -432,11 +432,20 @@
  },
  "speaking": {
   "scenario_vi": "Đi taxi từ sân bay về khách sạn, trò chuyện với tài xế",
-  "role": "tài xế taxi vui tính"
+  "role": "tài xế taxi vui tính",
+  "scene": "I take a taxi from the airport to my hotel and we chat",
+  "you": "a cheerful taxi driver",
+  "earlier": [
+   "The air conditioner doesn't work.",
+   "There isn't any hot water.",
+   "I'm seeing the dentist on Monday.",
+   "Are you doing anything tonight?"
+  ]
  },
  "pron": {
   "title": "Âm /l/ cuối",
   "explain": "call, well, hotel: đầu lưỡi chạm lợi trên và giữ. Đừng bỏ âm l hoặc đọc thành n.",
+  "coach": "final /l/, as in call, well and hotel",
   "words": [
    {
     "id": "w17-01",

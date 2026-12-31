@@ -414,11 +414,20 @@
  },
  "speaking": {
   "scenario_vi": "Hỏi nhau biết làm gì, chuẩn bị tổ chức bữa tiệc",
-  "role": "một người bạn đang phân công việc"
+  "role": "một người bạn đang phân công việc",
+  "scene": "We plan a party and ask what each of us can do",
+  "you": "a friend giving out the jobs",
+  "earlier": [
+   "She enjoys walking in the evening.",
+   "I always get up early.",
+   "His eyes are brown.",
+   "How are you?"
+  ]
  },
  "pron": {
   "title": "can và can't",
   "explain": "Can trong câu khẳng định đọc nhẹ /kən/, nhấn vào động từ. Can't đọc rõ và dài /kænt/. Nghe nhầm hai từ này là nghĩa ngược hẳn.",
+  "coach": "\"can\" is weak and short, \"can't\" is strong and long",
   "words": [
    {
     "id": "w07-01",

@@ -436,11 +436,20 @@
  },
  "speaking": {
   "scenario_vi": "Bàn xem con cái nên học nghề gì cho chắc",
-  "role": "một phụ huynh lo lắng"
+  "role": "một phụ huynh lo lắng",
+  "scene": "We discuss which jobs will be safe for our children",
+  "you": "a worried parent",
+  "earlier": [
+   "Money can't buy everything.",
+   "Up to a point, more money does help.",
+   "I learned the hard way that health matters.",
+   "Don't take your parents for granted."
+  ]
  },
  "pron": {
   "title": "Giữ âm cuối khi nói nhanh",
   "explain": "Nói nhanh vẫn phải giữ âm cuối vì đó là thứ phân biệt nghĩa. Người bản ngữ có thể lướt /t/ kẹp giữa hai phụ âm như last night, nhưng -s, -ed và âm cuối đứng trước nguyên âm thì luôn giữ.",
+  "coach": "keeping the final sounds even in fast speech",
   "words": [
    {
     "id": "w57-01",

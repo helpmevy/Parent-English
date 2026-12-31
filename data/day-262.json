@@ -440,11 +440,20 @@
  },
  "speaking": {
   "scenario_vi": "Giải thích vì sao mình đổi nếp sinh hoạt",
-  "role": "một người hàng xóm tò mò"
+  "role": "một người hàng xóm tò mò",
+  "scene": "I explain why I changed my daily routine",
+  "you": "a curious neighbor",
+  "earlier": [
+   "Despite the rain, thousands of people came.",
+   "In spite of his age, he still cycles to work.",
+   "Is electricity included in the rent?",
+   "How much notice do I need to give?"
+  ]
  },
  "pron": {
   "title": "Trọng âm với đuôi -ic và -ity",
   "explain": "Trọng âm thường rơi ngay trước -ic và -ity: ecoNOMic, elecTRIcity. Thêm đuôi vào là trọng âm có thể nhảy sang chỗ khác.",
+  "coach": "stress right before -ic and -ity: ecoNOMic, elecTRIcity",
   "words": [
    {
     "id": "w44-01",

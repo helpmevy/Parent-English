@@ -83,7 +83,7 @@
    "id": "e021-p01",
    "en": "When is your birthday?",
    "vi": "Sinh nhật bạn khi nào?",
-   "reply_en": "It's on May the third."
+   "reply_en": "It's on May third."
   },
   {
    "id": "e021-p02",
@@ -407,11 +407,20 @@
  },
  "speaking": {
   "scenario_vi": "Hỏi sinh nhật mọi người trong gia đình",
-  "role": "một người bạn đang ghi lịch sinh nhật"
+  "role": "một người bạn đang ghi lịch sinh nhật",
+  "scene": "You ask when the people in my family have their birthdays",
+  "you": "a friend making a birthday calendar",
+  "earlier": [
+   "What day is it today?",
+   "I'm free on Saturday.",
+   "What is this?",
+   "What are those?"
+  ]
  },
  "pron": {
   "title": "Âm /θ/ và /ð/",
   "explain": "Đặt đầu lưỡi giữa hai hàm răng rồi đẩy hơi. three, thank đọc không rung cổ; this, mother có rung. Đừng đọc thành t, đ, s hay d.",
+  "coach": "the two \"th\" sounds, /θ/ in three and /ð/ in this. I often say t, s, d or z instead",
   "words": [
    {
     "id": "w04-01",

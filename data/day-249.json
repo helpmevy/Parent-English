@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Giải thích cách nấu phở cho đầu bếp nước ngoài",
-  "role": "một đầu bếp muốn học món Việt"
+  "role": "một đầu bếp muốn học món Việt",
+  "scene": "I explain how pho is made",
+  "you": "a foreign chef who wants to learn Vietnamese cooking",
+  "earlier": [
+   "The invitations have been sent.",
+   "The cake hasn't been ordered yet.",
+   "Whose bag is this?",
+   "That's the man whose phone we found."
+  ]
  },
  "pron": {
   "title": "Âm /s/ và /ʃ/",
   "explain": "/s/ là tiếng xì sắc, đầu lưỡi sát răng. /ʃ/ hơi chu môi, như khi bảo ai giữ im lặng. Đọc lẫn hai âm sẽ đổi nghĩa.",
+  "coach": "/s/ as in see and /ʃ/ as in she",
   "words": [
    {
     "id": "w42-01",

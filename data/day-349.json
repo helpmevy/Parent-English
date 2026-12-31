@@ -440,11 +440,20 @@
  },
  "speaking": {
   "scenario_vi": "Buổi sáng đầu tiên ở nước ngoài tại quầy lễ tân",
-  "role": "nhân viên lễ tân nói nhanh"
+  "role": "nhân viên lễ tân nói nhanh",
+  "scene": "On my first morning abroad, I ask for help at the front desk",
+  "you": "a receptionist who talks fast",
+  "earlier": [
+   "Is it all right to publish this?",
+   "What did that feel like?",
+   "I'm taking a course to upskill.",
+   "The main thing is to keep active."
+  ]
  },
  "pron": {
   "title": "Tự ghi âm để chữa lỗi",
   "explain": "Đọc một đoạn, ghi âm, nghe lại rồi so với giọng mẫu. Mỗi lần chỉ sửa một điều, ví dụ âm cuối. Tai mình sẽ thính dần lên.",
+  "coach": "copying a model sentence. I listen, repeat and fix one thing at a time",
   "words": [
    {
     "id": "w59-01",

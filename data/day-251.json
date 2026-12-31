@@ -440,11 +440,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể một ngày chạy đi lo đủ thứ dịch vụ",
-  "role": "một người bạn đang rủ đi chơi"
+  "role": "một người bạn đang rủ đi chơi",
+  "scene": "I tell you about a day of having things fixed, cut and cleaned for me",
+  "you": "a friend who wants to go out with me",
+  "earlier": [
+   "It was originally a rice warehouse.",
+   "It was later converted into a school.",
+   "I've had it for five years and it still works.",
+   "It's a good value."
+  ]
  },
  "pron": {
   "title": "Âm /s/ và /ʃ/",
   "explain": "/s/ là tiếng xì sắc, đầu lưỡi sát răng. /ʃ/ hơi chu môi, như khi bảo ai giữ im lặng. Đọc lẫn hai âm sẽ đổi nghĩa.",
+  "coach": "/s/ as in see and /ʃ/ as in she",
   "words": [
    {
     "id": "w42-01",

@@ -436,11 +436,20 @@
  },
  "speaking": {
   "scenario_vi": "Đi xem nhà thuê và bàn xem có phù hợp không",
-  "role": "người cho thuê nhà"
+  "role": "người cho thuê nhà",
+  "scene": "I look at a home for rent and we discuss if it is right for me",
+  "you": "the landlord",
+  "earlier": [
+   "He's so patient with children.",
+   "It's a place where you can buy bread.",
+   "Guess what! I just got a promotion.",
+   "Let's keep in touch."
+  ]
  },
  "pron": {
   "title": "Âm nhẹ /ə/",
   "explain": "Âm không nhấn trong tiếng Anh thường thành /ə/, như a trong about, er trong teacher. Đừng đọc rõ mọi âm như tiếng Việt.",
+  "coach": "the weak vowel /ə/, as in about and teacher",
   "words": [
    {
     "id": "w24-01",

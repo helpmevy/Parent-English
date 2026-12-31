@@ -413,11 +413,20 @@
  },
  "speaking": {
   "scenario_vi": "Hỏi tên đồ vật xung quanh bằng tiếng Anh",
-  "role": "một người bạn đang giúp tôi học tên đồ vật"
+  "role": "một người bạn đang giúp tôi học tên đồ vật",
+  "scene": "We ask and say the names of the things around us",
+  "you": "a friend helping me learn the names of things",
+  "earlier": [
+   "Come in, please!",
+   "This is the living room.",
+   "Are you hungry?",
+   "He is tired today."
+  ]
  },
  "pron": {
   "title": "Đuôi số nhiều /s/, /z/, /ɪz/",
   "explain": "Sau p, t, k đọc /s/: cups. Sau nguyên âm và âm rung đọc /z/: chairs. Sau s, ch, sh thêm hẳn một âm /ɪz/: glasses.",
+  "coach": "plural endings /s/, /z/ and /ɪz/, as in cups, chairs and boxes",
   "words": [
    {
     "id": "w03-01",

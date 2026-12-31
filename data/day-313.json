@@ -442,11 +442,20 @@
  },
  "speaking": {
   "scenario_vi": "Trả lời phỏng vấn xin việc",
-  "role": "người phỏng vấn hỏi thẳng"
+  "role": "người phỏng vấn hỏi thẳng",
+  "scene": "I have a job interview",
+  "you": "a direct interviewer",
+  "earlier": [
+   "I'm stretched a little thin right now.",
+   "Could you do any better on the price?",
+   "What I want you to notice is the gap.",
+   "As I mentioned earlier, demand is growing."
+  ]
  },
  "pron": {
   "title": "Nối âm với you",
   "explain": "Khi nói nhanh, did you thành /ˈdɪdʒə/, would you thành /ˈwʊdʒə/. Nghe quen để không bị hụt; lúc nói thì nối nhẹ là đủ.",
+  "coach": "linking with \"you\" in fast speech, as in did you and would you",
   "words": [
    {
     "id": "w53-01",

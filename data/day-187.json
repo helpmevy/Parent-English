@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Bàn cách viết email báo khách giao hàng trễ",
-  "role": "một đồng nghiệp giỏi viết thư"
+  "role": "một đồng nghiệp giỏi viết thư",
+  "scene": "We decide how to write an email that tells a customer about a late delivery",
+  "you": "a coworker who writes good emails",
+  "earlier": [
+   "I'm responsible for ordering supplies.",
+   "I took it up after I retired.",
+   "My suitcase didn't arrive.",
+   "The internet has been down since this morning."
+  ]
  },
  "pron": {
   "title": "Đuôi -tion và -sion",
   "explain": "-tion đọc /ʃən/. -sion đọc /ʒən/ khi đứng sau nguyên âm (decision), đọc /ʃən/ khi đứng sau phụ âm (extension). Riêng question đọc /tʃən/. Trọng âm rơi ngay trước đuôi: inforMAtion, deCIsion.",
+  "coach": "the endings -tion and -sion. The stress falls right before them",
   "words": [
    {
     "id": "w32-01",

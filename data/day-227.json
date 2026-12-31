@@ -437,11 +437,20 @@
  },
  "speaking": {
   "scenario_vi": "Dự đoán kết quả trận bóng cuối tuần",
-  "role": "một người bạn mê dự đoán"
+  "role": "một người bạn mê dự đoán",
+  "scene": "We predict the result of this weekend's soccer game",
+  "you": "a friend who loves to predict things",
+  "earlier": [
+   "There must be a simple explanation.",
+   "Someone might have left the window open.",
+   "She asked me to water the plants.",
+   "He told us not to wait."
+  ]
  },
  "pron": {
   "title": "Nối âm bằng /w/ và /j/",
   "explain": "Giữa hai nguyên âm, người bản ngữ lướt thêm một âm: go out nghe như go-wout, I am nghe như I-yam.",
+  "coach": "linking two vowels smoothly, as in go out and I am",
   "words": [
    {
     "id": "w38-01",

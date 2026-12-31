@@ -429,11 +429,20 @@
  },
  "speaking": {
   "scenario_vi": "Chỉ từng người trong ảnh cũ cho bạn xem",
-  "role": "một người bạn xem ảnh cùng tôi"
+  "role": "một người bạn xem ảnh cùng tôi",
+  "scene": "I point out people in an old photo",
+  "you": "a friend looking at the photo with me",
+  "earlier": [
+   "What's she like?",
+   "My father is a bit stubborn.",
+   "Guess what! I just got a promotion.",
+   "She has just graduated."
+  ]
  },
  "pron": {
   "title": "Phân biệt /v/, /w/, /b/",
   "explain": "v: răng trên chạm nhẹ môi dưới rồi rung. w: chu tròn môi rồi mở. b: mím hai môi rồi bật.",
+  "coach": "/v/, /w/ and /b/, as in vest, west and best",
   "words": [
    {
     "id": "w23-01",

@@ -436,11 +436,20 @@
  },
  "speaking": {
   "scenario_vi": "Góp ý với phường về đoạn đường hay kẹt",
-  "role": "cán bộ phường đang lấy ý kiến"
+  "role": "cán bộ phường đang lấy ý kiến",
+  "scene": "I suggest how to fix a street with heavy traffic",
+  "you": "a local official collecting opinions",
+  "earlier": [
+   "There's too much plastic in the river.",
+   "We should stop using single-use bags.",
+   "You must be exhausted.",
+   "That can't be true."
+  ]
  },
  "pron": {
   "title": "Trọng âm từ ghép",
   "explain": "Danh từ ghép thường nhấn vào từ đầu: BUS stop, TOOTHbrush, PARKing lot. Còn tính từ đi với danh từ thì nhấn từ sau.",
+  "coach": "stress on the first part of compound nouns: BUS stop, TOOTHbrush, PARKing lot",
   "words": [
    {
     "id": "w39-01",

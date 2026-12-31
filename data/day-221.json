@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể lại một loạt lời nhắn cho người vừa về",
-  "role": "người vừa đi vắng cả ngày"
+  "role": "người vừa đi vắng cả ngày",
+  "scene": "I give you all the messages that people left for you",
+  "you": "someone who was out all day",
+  "earlier": [
+   "She asked me to water the plants.",
+   "He told us not to wait.",
+   "What would we do if the singer canceled?",
+   "We could rent a generator, just in case."
+  ]
  },
  "pron": {
   "title": "said và says",
   "explain": "said đọc /sɛd/, says đọc /sɛz/, không đọc theo mặt chữ. asked phải đọc đủ cả cụm phụ âm cuối.",
+  "coach": "the vowel /ɛ/ in \"said\" and \"says\", and the full ending of \"asked\"",
   "words": [
    {
     "id": "w37-01",

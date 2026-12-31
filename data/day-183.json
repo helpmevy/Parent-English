@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Trả lời phỏng vấn cho bài viết về sở thích",
-  "role": "phóng viên báo địa phương"
+  "role": "phóng viên báo địa phương",
+  "scene": "I answer questions for an article about hobbies",
+  "you": "a local reporter",
+  "earlier": [
+   "I've been painting all morning.",
+   "She's been working non-stop.",
+   "Three generations live under one roof.",
+   "We take turns cooking dinner."
+  ]
  },
  "pron": {
   "title": "Trọng âm đổi theo từ",
   "explain": "PHOtograph, phoTOgrapher. REcord là danh từ, reCORD là động từ. Sai trọng âm khiến người nghe khó hiểu hơn sai một âm.",
+  "coach": "stress that moves: PHOtograph and phoTOgrapher, a REcord and to reCORD",
   "words": [
    {
     "id": "w31-01",

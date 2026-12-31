@@ -440,11 +440,20 @@
  },
  "speaking": {
   "scenario_vi": "Bàn giao công việc cho người mới vào",
-  "role": "nhân viên mới nhận việc"
+  "role": "nhân viên mới nhận việc",
+  "scene": "I explain my duties to the person who will take over",
+  "you": "a new employee",
+  "earlier": [
+   "How long have you been doing pottery?",
+   "I've been teaching myself from videos.",
+   "It was held in my parents' garden.",
+   "Everything went well until the rain came."
+  ]
  },
  "pron": {
   "title": "Trọng âm đổi theo từ",
   "explain": "PHOtograph, phoTOgrapher. REcord là danh từ, reCORD là động từ. Sai trọng âm khiến người nghe khó hiểu hơn sai một âm.",
+  "coach": "stress that moves: PHOtograph and phoTOgrapher, a REcord and to reCORD",
   "words": [
    {
     "id": "w31-01",

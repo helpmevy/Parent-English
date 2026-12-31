@@ -281,10 +281,7 @@
     "since"
    ],
    "answer": "I've felt dizzy since yesterday",
-   "show": "I've felt dizzy since yesterday.",
-   "also": [
-    "yesterday i've felt dizzy since"
-   ]
+   "show": "I've felt dizzy since yesterday."
   },
   {
    "type": "type",
@@ -434,11 +431,20 @@
  },
  "speaking": {
   "scenario_vi": "Đi khám vì đau đầu kéo dài",
-  "role": "bác sĩ gia đình"
+  "role": "bác sĩ gia đình",
+  "scene": "I see a doctor about a headache that will not go away",
+  "you": "the family doctor",
+  "earlier": [
+   "What do you think about online shopping?",
+   "Although it's tiring, I love my job.",
+   "He's so patient with children.",
+   "It's a place where you can buy bread."
+  ]
  },
  "pron": {
   "title": "Nhấn từ quan trọng trong câu",
   "explain": "Danh từ, động từ, tính từ đọc to và dài hơn; a, the, to, of, and lướt nhanh và nhỏ.",
+  "coach": "sentence stress. Important words are strong and long, small words are weak and quick",
   "words": [
    {
     "id": "w25-01",

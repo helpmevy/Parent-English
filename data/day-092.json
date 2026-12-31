@@ -420,11 +420,20 @@
  },
  "speaking": {
   "scenario_vi": "Chuẩn bị cho buổi tiệc, mỗi người nhận một việc",
-  "role": "người cùng tổ chức tiệc"
+  "role": "người cùng tổ chức tiệc",
+  "scene": "We prepare a party and each of us offers to do something",
+  "you": "the friend planning the party with me",
+  "earlier": [
+   "What are you going to do this weekend?",
+   "We're going to move next month.",
+   "Please speak slowly and clearly.",
+   "He drives very carefully."
+  ]
  },
  "pron": {
   "title": "Cụm phụ âm cuối -nd, -st, -ks",
   "explain": "and, last, thanks: đọc đủ cả hai âm cuối. Người Việt hay đọc thiếu một âm, ví dụ last thành las.",
+  "coach": "ending sounds -nd, -st and -ks. I often drop one of them",
   "words": [
    {
     "id": "w16-01",

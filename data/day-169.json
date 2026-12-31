@@ -427,11 +427,20 @@
  },
  "speaking": {
   "scenario_vi": "Nói việc thích làm và việc né tránh",
-  "role": "một người bạn đang làm khảo sát vui"
+  "role": "một người bạn đang làm khảo sát vui",
+  "scene": "We talk about things we enjoy doing and things we avoid",
+  "you": "a friend doing a fun survey",
+  "earlier": [
+   "I miss my mother's cooking.",
+   "I remember crying on the last day.",
+   "The internet has been down since this morning.",
+   "The red light is blinking."
+  ]
  },
  "pron": {
   "title": "Chữ câm",
   "explain": "hour, honest không đọc h. know, write, walk, listen có chữ câm k, w, l, t. Đừng đọc theo mặt chữ.",
+  "coach": "silent letters, as in hour, know, walk and listen",
   "words": [
    {
     "id": "w29-01",

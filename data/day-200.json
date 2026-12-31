@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Báo nhanh tiến độ đơn hàng cho sếp",
-  "role": "sếp muốn nghe ngắn gọn"
+  "role": "sếp muốn nghe ngắn gọn",
+  "scene": "I give you a quick update on an order",
+  "you": "a boss who wants it short",
+  "earlier": [
+   "Can you put away the shoes?",
+   "We've run out of laundry detergent.",
+   "Tap the green icon at the bottom.",
+   "Swipe up to close it."
+  ]
  },
  "pron": {
   "title": "Nối phụ âm cuối với nguyên âm",
   "explain": "Từ trước hết bằng phụ âm, từ sau bắt đầu bằng nguyên âm thì đọc dính liền: turn it off nghe như tur-ni-toff, pick it up nghe như pi-ki-tup. Đọc rời từng từ nghe rất cứng.",
+  "coach": "linking a final consonant to the next vowel, as in turn it off",
   "words": [
    {
     "id": "w34-01",

@@ -422,11 +422,20 @@
  },
  "speaking": {
   "scenario_vi": "Gọi video cho người thân ở xa, hỏi thời tiết hai nơi",
-  "role": "người thân đang sống ở nước ngoài"
+  "role": "người thân đang sống ở nước ngoài",
+  "scene": "On a video call, we ask about the weather where each of us lives",
+  "you": "a relative who lives abroad",
+  "earlier": [
+   "What are you wearing?",
+   "She's wearing a red dress.",
+   "Can I sit here?",
+   "Can I borrow your pen?"
+  ]
  },
  "pron": {
   "title": "Âm /p/ và /b/ đầu từ",
   "explain": "Tiếng Việt ít có /p/ đứng đầu nên hay đọc pen thành ben. /p/: mím môi rồi bật hơi mạnh, để tay trước miệng thấy có gió. /b/: rung cổ, không có gió.",
+  "coach": "/p/ and /b/ at the start of a word. My /p/ needs a strong puff of air",
   "words": [
    {
     "id": "w08-01",

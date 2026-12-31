@@ -416,11 +416,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể về khu phố nơi mình sống",
-  "role": "một người đang định chuyển đến khu phố của tôi"
+  "role": "một người đang định chuyển đến khu phố của tôi",
+  "scene": "I tell you about my neighborhood",
+  "you": "someone who may move to my neighborhood",
+  "earlier": [
+   "Where is my phone?",
+   "Where are my glasses?",
+   "What do you do?",
+   "Are you a doctor?"
+  ]
  },
  "pron": {
   "title": "Đuôi số nhiều /s/, /z/, /ɪz/",
   "explain": "Sau p, t, k đọc /s/: cups. Sau nguyên âm và âm rung đọc /z/: chairs. Sau s, ch, sh thêm hẳn một âm /ɪz/: glasses.",
+  "coach": "plural endings /s/, /z/ and /ɪz/, as in cups, chairs and boxes",
   "words": [
    {
     "id": "w03-01",

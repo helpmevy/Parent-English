@@ -440,11 +440,20 @@
  },
  "speaking": {
   "scenario_vi": "Bữa cuối trước khi tiễn đối tác ra sân bay",
-  "role": "vị khách sắp về nước"
+  "role": "vị khách sắp về nước",
+  "scene": "We have a last meal before I take you to the airport",
+  "you": "a business guest who is about to fly home",
+  "earlier": [
+   "I'm so sorry. That's not acceptable.",
+   "I understand why you're upset.",
+   "I wish to make a complaint about my service.",
+   "I have contacted you on three occasions."
+  ]
  },
  "pron": {
   "title": "Âm /ʒ/",
   "explain": "Chu môi như /ʃ/ nhưng rung dây thanh. Hay gặp trong usually, decision, pleasure. Tiếng Việt không có âm này nên phải nghe thật kỹ.",
+  "coach": "/ʒ/, as in usually, decision and pleasure",
   "words": [
    {
     "id": "w55-01",

@@ -798,11 +798,14 @@
  },
  "speaking": {
   "scenario_vi": "Phỏng vấn kiểm tra tháng 10: Sức khỏe và khoa học, Tranh luận: trẻ em và điện thoại, Tóm tắt một bài đọc, make hay do, Cụm với take và have, Thành ngữ thông dụng (1), Thành ngữ thông dụng (2), Kể chuyện cho có duyên",
-  "role": "giám khảo thân thiện"
+  "role": "giám khảo thân thiện",
+  "scene": "Be a friendly examiner and interview me with situations like these: (1) We discuss an article that says sleep helps memory; (2) We debate whether schools should ban phones; (3) I summarize an article for you; (4) I tell you about my day off, which was full of big and small jobs; (5) I get you to take a short break; (6) We chat about our week in a casual way; (7) We talk in a casual way about a hard job we have to do; (8) I tell you about a messy day with a happy ending",
+  "you": ""
  },
  "pron": {
   "title": "Những từ hay bị đọc sai",
   "explain": "Nhiều từ quen bị lược âm: comfortable chỉ còn ba âm tiết, vegetable đọc /ˈvedʒtəbəl/, clothes chỉ có một âm tiết, nghe gần như close. Hãy nghe rồi bắt chước, đừng đọc theo mặt chữ.",
+  "coach": "words that are shorter than they look, as in comfortable, vegetable and clothes",
   "words": [
    {
     "id": "w50-01",

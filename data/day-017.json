@@ -429,11 +429,20 @@
  },
  "speaking": {
   "scenario_vi": "Chọn mua một món đồ ở cửa hàng",
-  "role": "người bán hàng"
+  "role": "người bán hàng",
+  "scene": "I choose and buy something in a store",
+  "you": "the salesperson",
+  "earlier": [
+   "There is a park near my house.",
+   "There are two schools on my street.",
+   "This is my family.",
+   "Who is this?"
+  ]
  },
  "pron": {
   "title": "Đuôi số nhiều /s/, /z/, /ɪz/",
   "explain": "Sau p, t, k đọc /s/: cups. Sau nguyên âm và âm rung đọc /z/: chairs. Sau s, ch, sh thêm hẳn một âm /ɪz/: glasses.",
+  "coach": "plural endings /s/, /z/ and /ɪz/, as in cups, chairs and boxes",
   "words": [
    {
     "id": "w03-01",

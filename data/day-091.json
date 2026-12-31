@@ -428,11 +428,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể kế hoạch cho kỳ nghỉ sắp tới",
-  "role": "một người bạn tò mò về kế hoạch của tôi"
+  "role": "một người bạn tò mò về kế hoạch của tôi",
+  "scene": "I tell you my plans for the next vacation",
+  "you": "a friend who is curious about my plans",
+  "earlier": [
+   "I'll take both of them.",
+   "I want to transfer money to my son.",
+   "I bought this yesterday, but it's broken.",
+   "Be careful. It's fragile."
+  ]
  },
  "pron": {
   "title": "Cụm phụ âm cuối -nd, -st, -ks",
   "explain": "and, last, thanks: đọc đủ cả hai âm cuối. Người Việt hay đọc thiếu một âm, ví dụ last thành las.",
+  "coach": "ending sounds -nd, -st and -ks. I often drop one of them",
   "words": [
    {
     "id": "w16-01",

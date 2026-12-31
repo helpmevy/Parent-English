@@ -418,11 +418,20 @@
  },
  "speaking": {
   "scenario_vi": "Một người mới đến hỏi các địa điểm quanh khu bạn ở",
-  "role": "một người khách mới đến khu phố"
+  "role": "một người khách mới đến khu phố",
+  "scene": "You ask me where places are near my home",
+  "you": "a visitor who is new to my area",
+  "earlier": [
+   "Can I sit here?",
+   "Can I borrow your pen?",
+   "How often do you visit your parents?",
+   "I go to the market every day."
+  ]
  },
  "pron": {
   "title": "can và can't",
   "explain": "Can trong câu khẳng định đọc nhẹ /kən/, nhấn vào động từ. Can't đọc rõ và dài /kænt/. Nghe nhầm hai từ này là nghĩa ngược hẳn.",
+  "coach": "\"can\" is weak and short, \"can't\" is strong and long",
   "words": [
    {
     "id": "w07-01",

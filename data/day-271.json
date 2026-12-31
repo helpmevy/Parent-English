@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Trả lời những câu hỏi bất ngờ về bản thân",
-  "role": "một người phỏng vấn thân thiện hỏi toàn câu khó đoán"
+  "role": "một người phỏng vấn thân thiện hỏi toàn câu khó đoán",
+  "scene": "I answer surprising questions about myself",
+  "you": "a friendly interviewer with unexpected questions",
+  "earlier": [
+   "It has my initials on the strap.",
+   "Is it all right to bring wine?",
+   "They succeeded against all the odds.",
+   "She walks to work in order to stay in shape."
+  ]
  },
  "pron": {
   "title": "Nói theo cụm ý",
   "explain": "Chia câu dài thành từng cụm ngắn và ngắt rất nhẹ giữa các cụm. Người nghe dễ theo hơn, còn bạn kịp thở và kịp nghĩ.",
+  "coach": "speaking in short groups of words, with a light pause between the groups",
   "words": [
    {
     "id": "w46-01",

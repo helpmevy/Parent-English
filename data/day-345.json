@@ -441,11 +441,20 @@
  },
  "speaking": {
   "scenario_vi": "Chia sẻ cách luyện nghe với người mới nản",
-  "role": "một người mới thử nghe và không hiểu gì"
+  "role": "một người mới thử nghe và không hiểu gì",
+  "scene": "I share how I practice listening",
+  "you": "a beginner who understands nothing and wants to give up",
+  "earlier": [
+   "Could you tell me how it all began?",
+   "Could you elaborate on that?",
+   "I find it hard to unplug after work.",
+   "We try to have one evening without screens."
+  ]
  },
  "pron": {
   "title": "Ngữ điệu khi trình bày",
   "explain": "Xuống giọng dứt khoát khi hết ý, giữ giọng hơi cao khi còn nói tiếp. Đều đều một giọng khiến người nghe lơ đãng dù câu cú đúng hết.",
+  "coach": "intonation for presenting: down when an idea is finished, a little up when more is coming",
   "words": [
    {
     "id": "w58-01",

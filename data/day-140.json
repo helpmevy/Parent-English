@@ -433,11 +433,20 @@
  },
  "speaking": {
   "scenario_vi": "Giải thích các quyết định của mình",
-  "role": "một người hay hỏi \"tại sao\""
+  "role": "một người hay hỏi \"tại sao\"",
+  "scene": "I explain my decisions",
+  "you": "someone who keeps asking \"why\"",
+  "earlier": [
+   "The room is so small that I can't fit a desk.",
+   "It's such a nice apartment.",
+   "What does he look like?",
+   "She has long curly hair."
+  ]
  },
  "pron": {
   "title": "Âm nhẹ /ə/",
   "explain": "Âm không nhấn trong tiếng Anh thường thành /ə/, như a trong about, er trong teacher. Đừng đọc rõ mọi âm như tiếng Việt.",
+  "coach": "the weak vowel /ə/, as in about and teacher",
   "words": [
    {
     "id": "w24-01",

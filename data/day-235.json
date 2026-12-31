@@ -442,11 +442,20 @@
  },
  "speaking": {
   "scenario_vi": "Chia sẻ chuyện con cái với một phụ huynh khác",
-  "role": "một phụ huynh có con cùng lớp"
+  "role": "một phụ huynh có con cùng lớp",
+  "scene": "We talk about our children and their school",
+  "you": "a parent whose child is in the same class",
+  "earlier": [
+   "There's nowhere to walk on the sidewalk.",
+   "We should stop using single-use bags.",
+   "The cat looks very guilty.",
+   "They seem to be waiting for something."
+  ]
  },
  "pron": {
   "title": "Nhịp điệu câu tiếng Anh",
   "explain": "Âm nhấn cách nhau khá đều, âm không nhấn bị dồn nhanh vào giữa. Đừng đọc mọi âm tiết dài bằng nhau.",
+  "coach": "sentence rhythm. The strong beats come at regular times, and the small words are squeezed in between",
   "words": [
    {
     "id": "w40-01",

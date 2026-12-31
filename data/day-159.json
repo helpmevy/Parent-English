@@ -268,10 +268,7 @@
     "internet"
    ],
    "answer": "the internet has been down since this morning",
-   "show": "The internet has been down since this morning.",
-   "also": [
-    "this morning the internet has been down since"
-   ]
+   "show": "The internet has been down since this morning."
   },
   {
    "type": "arrange",
@@ -436,11 +433,20 @@
  },
  "speaking": {
   "scenario_vi": "Gọi kỹ thuật vì mạng ở nhà chập chờn",
-  "role": "kỹ thuật viên hỗ trợ từ xa"
+  "role": "kỹ thuật viên hỗ trợ từ xa",
+  "scene": "I call because my home internet keeps dropping",
+  "you": "the support technician on the phone",
+  "earlier": [
+   "I'm calling about a problem with my bill.",
+   "I've been charged twice.",
+   "I'd like to report a stolen wallet.",
+   "When did you last have it?"
+  ]
  },
  "pron": {
   "title": "want to, have to nói nhanh",
   "explain": "Nói nhanh, want to thường thành wanna, have to thành hafta, has to thành hasta. Cần nghe ra, không bắt buộc phải nói như vậy.",
+  "coach": "in fast speech, \"want to\" sounds like \"wanna\" and \"have to\" like \"hafta\". I need to recognize them",
   "words": [
    {
     "id": "w27-01",

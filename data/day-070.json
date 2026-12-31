@@ -417,11 +417,20 @@
  },
  "speaking": {
   "scenario_vi": "Giải thích vì sao chưa làm xong việc được giao",
-  "role": "người nhà đang hỏi sao chưa làm việc"
+  "role": "người nhà đang hỏi sao chưa làm việc",
+  "scene": "I explain why I did not finish a job",
+  "you": "a family member asking why it is not done",
+  "earlier": [
+   "My friends came to my house.",
+   "She gave me a beautiful scarf.",
+   "Where were you born?",
+   "When were you born?"
+  ]
  },
  "pron": {
   "title": "Đuôi -ed: /t/, /d/, /ɪd/",
   "explain": "Sau p, k, s, sh, ch đọc /t/: worked. Sau âm rung và nguyên âm đọc /d/: played. Chỉ sau t và d mới thêm âm tiết /ɪd/: wanted.",
+  "coach": "the -ed ending: /t/ in worked, /d/ in played, /ɪd/ in wanted",
   "words": [
    {
     "id": "w12-01",

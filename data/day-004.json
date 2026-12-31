@@ -368,11 +368,18 @@
  },
  "speaking": {
   "scenario_vi": "Đăng ký lớp học: đánh vần tên và đọc số điện thoại",
-  "role": "nhân viên ghi danh ở trung tâm"
+  "role": "nhân viên ghi danh ở trung tâm",
+  "scene": "I sign up for a class: I spell my name and give my phone number",
+  "you": "the clerk at a language center",
+  "earlier": [
+   "Could you say that again, please?",
+   "Can you speak slowly, please?"
+  ]
  },
  "pron": {
   "title": "Đừng nuốt âm cuối",
   "explain": "Người Việt hay bỏ âm cuối. Đọc đủ /t/, /d/, /k/, /s/ ở cuối từ: nhẹ nhưng phải có.",
+  "coach": "final consonants. I often drop the last /t/, /d/, /k/ or /s/",
   "words": [
    {
     "id": "w01-01",

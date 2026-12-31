@@ -40,7 +40,7 @@ Nhấp đúp **Mo Parent English.cmd** trong thư mục này. Cần có Python 3
   - **D. Ôn tập**: gặp lại từ cũ sau 1, 3, 7, 14, 30 ngày và nói lại câu cũ từ nghĩa tiếng Việt.
   - **E. Nói với AI**: luyện nói trong ChatGPT, Claude hoặc Gemini.
 - App ghi lại số câu đúng ngay lần đầu của phiên B và C. Từ 80% thì đi tiếp; dưới 60% nên ôn lại.
-- Ở phiên E, bấm ChatGPT, Claude hoặc Gemini: bài tự chép prompt rồi mở ứng dụng trên điện thoại. Dán vào ô chat, gửi đi, bật chế độ nói. Xong thì quay lại tự đánh giá, dán đoạn GHI CHÚ của AI rồi bấm Tôi đã nói xong. App không tự gửi thông tin sang AI. Trên iPhone cần cài sẵn ứng dụng; nếu chưa có, dùng dòng “Mở bản web” bên dưới.
+- Ở phiên E, bấm ChatGPT hoặc Claude: ứng dụng mở một đoạn chat mới với prompt của bài điền sẵn. Bấm gửi, bật chế độ nói rồi chào “Hello!”. Gemini không nhận prompt qua link nên phải dán: bài đã tự chép prompt, giữ ngón tay ở ô nhập, chọn Dán rồi gửi. ChatGPT hay Claude mở ra mà ô chat trống thì cũng dán như vậy, vào đoạn chat mới (đoạn cũ còn tiếng Việt dễ kéo lệch giọng AI). Nói xong, thoát chế độ nói và nhắn “notes” để AI viết nhận xét. Quay lại app tự đánh giá, dán đoạn NOTES rồi bấm Tôi đã nói xong. App chỉ chuyển prompt sang ứng dụng khi bạn bấm nút. Prompt gồm cả bài tự viết hôm nay và lỗi đã ghi. Trên iPhone cần cài sẵn ứng dụng; nếu chưa có, dùng dòng “Mở bản web” bên dưới.
 - Đủ 5 phiên sẽ mở bài tiếp theo vào ngày lịch kế tiếp. Muốn học nhanh hơn, bấm **Học thêm bài** ngay sau khi xong: mỗi ngày học được tối đa 3 bài, chuỗi vẫn cộng 1 ngày. Tiến độ học được giữ lại nếu bạn bận và bỏ qua một hoặc nhiều ngày. Số phút thống kê là thời lượng theo giáo án của các phiên đã hoàn thành.
 - Mỗi tuần vào Cài đặt → Xuất JSON và lưu trong Tệp hoặc ổ đĩa riêng. Đừng xóa dữ liệu trang web trước khi sao lưu. Để khôi phục, mở Cài đặt → Nhập JSON, chọn bản đã lưu rồi xác nhận thay thế. Chỉ dùng bản sao của chính bạn.
 
@@ -60,6 +60,7 @@ Bản chạy trên Cloudflare có tài khoản cho từng người (cloud.js tr�
 - Mỗi chuỗi được bảo vệ tối đa 3 ngày bỏ lỡ, liên tiếp hoặc rải rác. Khi bạn quay lại, app tự dùng 1 lượt cho mỗi ngày nghỉ. Không cần bấm trước và không tự nạp lượt khi sang tháng.
 - Ví dụ bạn đã điểm danh 7 ngày, nghỉ 2 ngày rồi quay lại. Chuỗi sẽ là 8 ngày, còn 1 lượt. Nếu hết lượt và bỏ thêm một ngày, lần quay lại sẽ bắt đầu chuỗi mới từ 1 với 3 lượt. Kỷ lục vẫn được lưu.
 - Vào **Hôm nay** hoặc **Thống kê** để xem lịch. Các ô xanh băng có ❄ là ngày được bảo vệ. Chạm ngày để xem chi tiết. Mở **Đóng băng chuỗi** để xem số lượt còn lại. Ngày được bảo vệ không tính là đã học, không mở bài mới và không thay đổi lịch ôn.
+- Muốn hoàn thành một ngày còn dở trong lịch, chạm vào ngày đó rồi bấm **Học lại**. Ngày học nhiều bài thì mỗi bài có một nút. Phiên đã xong trong ngày đó được giữ, học nốt các phiên còn lại là ngày chuyển sang Hoàn thành. Ngày đã hoàn thành cũng học lại được, bắt đầu lại từ đầu. Học lại không đổi chuỗi ngày.
 - Khi nâng cấp từ bản cũ, các khoảng nghỉ trước lần điểm danh gần nhất vẫn được giữ nguyên. Sao lưu JSON bao gồm lịch điểm danh và mốc bắt đầu bảo vệ.
 
 ## Cập nhật bài học
@@ -75,7 +76,7 @@ Nội dung nằm trong thư mục curriculum, xem cách ghi ở [curriculum/FORM
 
 3. Commit và push. Khi Pages triển khai xong, mở lại app lúc có mạng.
 
-build.py kiểm tra lỗi rồi tạo bài học, phiên âm và bài tập trong data. voice.py chỉ đọc lại câu mới hoặc câu đã sửa, và xóa âm thanh không còn bài nào dùng. Điện thoại giữ lại âm thanh đã tải: khi đọc lại một câu của bài đã đăng, tăng số trong tên parent-english-v6 ở sw.js để máy tải bản mới. Nếu câu nào chưa có MP3, app dùng giọng đọc của thiết bị.
+build.py kiểm tra lỗi rồi tạo bài học, phiên âm và bài tập trong data. voice.py chỉ đọc lại câu mới hoặc câu đã sửa, và xóa âm thanh không còn bài nào dùng. Điện thoại giữ lại âm thanh đã tải: khi đọc lại một câu của bài đã đăng, tăng số trong tên parent-english-v7 ở sw.js để máy tải bản mới. Nếu câu nào chưa có MP3, app dùng giọng đọc của thiết bị.
 
 ## Âm thanh
 
@@ -100,8 +101,12 @@ Hội thoại có giọng nam và nữ, đổi giọng từ tháng 4 để quen 
 
 ## Buổi luyện nói
 
-Phiên E dài 10 phút ở tháng 1, 15 phút ở tháng 2–3 và 20 phút từ tháng 4. Mỗi chặng có một kế hoạch riêng, nằm trong speaking.js. App ghép chủ đề, tình huống, từ, câu, điểm phát âm, bài tự viết hôm nay và lỗi đã ghi ở các buổi trước thành một prompt.
+Phiên E dài 10 phút ở tháng 1, 15 phút ở tháng 2–3 và 20 phút từ tháng 4. Mỗi chặng có một kế hoạch riêng, nằm trong speaking.js. App ghép tình huống, từ, câu, điểm phát âm, bài tự viết hôm nay và lỗi đã ghi ở các buổi trước thành một prompt.
 
-Prompt yêu cầu AI nói giọng Mỹ, mỗi lượt một câu hỏi rồi chờ, ngắt nghỉ theo dấu câu, lên xuống giọng như người thật, bớt dần tiếng Việt qua từng tháng và sửa lỗi cuối buổi. Giọng thực tế phụ thuộc ứng dụng và chế độ nói.
+Prompt có ba luật chính: AI chỉ nói tiếng Anh, phát âm chuẩn Mỹ (General American), mỗi lượt chỉ nói một câu ngắn rồi chờ người học. Giọng thực tế vẫn phụ thuộc ứng dụng và chế độ nói.
 
-App không chạy đồng hồ. Nếu AI không biết thời gian thực, AI sẽ hỏi bạn đã đủ phút chưa. Phút thống kê tính theo giáo án.
+Prompt viết hoàn toàn bằng tiếng Anh là có chủ ý. Khi prompt có tiếng Việt, AI trả lời trộn hai thứ tiếng trong một câu và dễ đọc “nice to meet you” thành “nai tu mít diu”. Đừng thêm tiếng Việt hay phiên âm bồi vào đó. Phần tiếng Anh của từng ngày nằm ở curriculum/luyen-noi.txt. Ghi chú của người học cũng vậy: app chỉ đưa phần tiếng Anh vào prompt, ví dụ “I fine → I'm fine”; câu tiếng Việt vẫn lưu trên máy nhưng không gửi cho AI.
+
+Người học điều khiển AI bằng bốn câu: “Vietnamese, please.” để nghe một câu giải thích tiếng Việt, “American accent, please.” để AI đọc lại cho chuẩn, “Let's continue.” để nói tiếp khi AI dừng sớm, “Let's stop.” để kết thúc. ChatGPT và Claude có mục chọn ngôn ngữ trong cài đặt giọng nói, nên chọn English.
+
+App không chạy đồng hồ, AI cũng có thể không biết giờ. Cô giáo AI tên Lisa. Hết các phần, Lisa tự mở rộng câu chuyện để bạn nói thêm, chỉ dừng khi bạn yêu cầu. Phút thống kê tính theo giáo án.

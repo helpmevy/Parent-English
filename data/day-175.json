@@ -357,17 +357,17 @@
   },
   "reading": {
    "audio_id": "r175",
-   "text": "Hello, everyone. My name is Tran Van Loc, but please call me Loc. I'm sixty, and I've just retired from the railway, where I worked for thirty-three years. I've never been abroad. My daughter lives in Norway, so next spring I'm going to visit her. I'm nervous about the cold and excited about everything else. In my spare time, I repair old clocks. I have forty-one of them, and my wife has asked me to stop at fifty. My dream is simple. I want to sit in my daughter's kitchen in Oslo and talk with her husband's parents. They don't speak Vietnamese, and I don't speak Norwegian, so English is our bridge. I've already repaired a clock for them as a present.",
+   "text": "Hello, everyone. My name is Tran Van Loc, but please call me Loc. I'm sixty, and I've just retired from the railroad, where I worked for thirty-three years. I've never been abroad. My daughter lives in Norway, so next spring I'm going to visit her. I'm nervous about the cold and excited about everything else. In my spare time, I repair old clocks. I have forty-one of them, and my wife has asked me to stop at fifty. My dream is simple. I want to sit in my daughter's kitchen in Oslo and talk with her husband's parents. They don't speak Vietnamese, and I don't speak Norwegian, so English is our bridge. I've already repaired a clock for them as a present.",
    "vi": "",
    "questions": [
     {
      "q": "Where did Loc work?",
      "options": [
       "In a shop",
-      "On the railway",
+      "On the railroad",
       "At a school"
      ],
-     "answer": "On the railway"
+     "answer": "On the railroad"
     },
     {
      "q": "Where is he going next spring?",
@@ -429,11 +429,20 @@
  },
  "speaking": {
   "scenario_vi": "Tự giới thiệu ở buổi giao lưu quốc tế và trả lời câu hỏi",
-  "role": "người chủ trì buổi giao lưu"
+  "role": "người chủ trì buổi giao lưu",
+  "scene": "I introduce myself at an international meet-up and answer questions",
+  "you": "the host of the meet-up",
+  "earlier": [
+   "I avoid driving at night.",
+   "Thank you for helping me.",
+   "I miss my mother's cooking.",
+   "I remember crying on the last day."
+  ]
  },
  "pron": {
   "title": "Ôn âm cuối -s và -ed",
   "explain": "-s đọc /s/, /z/ hoặc /ɪz/; -ed đọc /t/, /d/ hoặc /ɪd/. Đây là hai lỗi người Việt hay mắc nhất, hãy đọc chậm và đủ.",
+  "coach": "the endings -s and -ed again: /s/, /z/, /ɪz/ and /t/, /d/, /ɪd/",
   "words": [
    {
     "id": "w30-01",

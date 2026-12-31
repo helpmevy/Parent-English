@@ -433,11 +433,20 @@
  },
  "speaking": {
   "scenario_vi": "Tranh luận nhẹ: học thuộc hay học cách nghĩ",
-  "role": "một người theo lối dạy truyền thống"
+  "role": "một người theo lối dạy truyền thống",
+  "scene": "We have a friendly debate: learning by heart or learning to think",
+  "you": "someone who prefers traditional teaching",
+  "earlier": [
+   "May I ask a question about the field trip?",
+   "Some parents are worried about safety.",
+   "We ought to clear the drains.",
+   "You'd better charge your phone."
+  ]
  },
  "pron": {
   "title": "Nhịp điệu câu tiếng Anh",
   "explain": "Âm nhấn cách nhau khá đều, âm không nhấn bị dồn nhanh vào giữa. Đừng đọc mọi âm tiết dài bằng nhau.",
+  "coach": "sentence rhythm. The strong beats come at regular times, and the small words are squeezed in between",
   "words": [
    {
     "id": "w40-01",

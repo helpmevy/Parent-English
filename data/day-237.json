@@ -437,11 +437,20 @@
  },
  "speaking": {
   "scenario_vi": "Gặp cô chủ nhiệm vì con dạo này chán học",
-  "role": "cô giáo chủ nhiệm"
+  "role": "cô giáo chủ nhiệm",
+  "scene": "I talk to the teacher because my child has lost interest in school",
+  "you": "my child's teacher",
+  "earlier": [
+   "We don't let them use phones at dinner.",
+   "My parents made me practice every day.",
+   "The traffic is terrible at rush hour.",
+   "There's nowhere to walk on the sidewalk."
+  ]
  },
  "pron": {
   "title": "Nhịp điệu câu tiếng Anh",
   "explain": "Âm nhấn cách nhau khá đều, âm không nhấn bị dồn nhanh vào giữa. Đừng đọc mọi âm tiết dài bằng nhau.",
+  "coach": "sentence rhythm. The strong beats come at regular times, and the small words are squeezed in between",
   "words": [
    {
     "id": "w40-01",

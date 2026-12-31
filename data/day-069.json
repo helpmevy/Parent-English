@@ -418,11 +418,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể về một bữa tiệc ở nhà",
-  "role": "một người bạn không dự được tiệc"
+  "role": "một người bạn không dự được tiệc",
+  "scene": "I tell you about a party at my home",
+  "you": "a friend who could not come",
+  "earlier": [
+   "I went to the market this morning.",
+   "We had lunch by the sea.",
+   "How was the party?",
+   "Where were you last night?"
+  ]
  },
  "pron": {
   "title": "Đuôi -ed: /t/, /d/, /ɪd/",
   "explain": "Sau p, k, s, sh, ch đọc /t/: worked. Sau âm rung và nguyên âm đọc /d/: played. Chỉ sau t và d mới thêm âm tiết /ɪd/: wanted.",
+  "coach": "the -ed ending: /t/ in worked, /d/ in played, /ɪd/ in wanted",
   "words": [
    {
     "id": "w12-01",

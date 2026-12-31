@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Tả một ngày của mình cho hàng xóm mới",
-  "role": "một người nước ngoài mới dọn đến"
+  "role": "một người nước ngoài mới dọn đến",
+  "scene": "I describe a day in my life",
+  "you": "a foreign neighbor who just moved in",
+  "earlier": [
+   "Is this seat taken?",
+   "What time is breakfast served?",
+   "Is it all right to publish this?",
+   "What did that feel like?"
+  ]
  },
  "pron": {
   "title": "Ôn lại những âm khó",
   "explain": "Đọc lại những thứ đã luyện: âm cuối, /θ/ và /ð/, /ɪ/ và /iː/, /ʃ/ và /ʒ/. Chậm mà rõ vẫn hơn nhanh mà rơi âm.",
+  "coach": "the hard sounds again: final consonants, \"th\", /ɪ/ and /iː/, /ʃ/ and /ʒ/",
   "words": [
    {
     "id": "w60-01",

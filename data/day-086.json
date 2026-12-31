@@ -418,11 +418,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể tối qua lúc mất điện mỗi người đang làm gì",
-  "role": "hàng xóm cùng khu mất điện"
+  "role": "hàng xóm cùng khu mất điện",
+  "scene": "We say what everyone was doing when the power went out last night",
+  "you": "a neighbor who lost power too",
+  "earlier": [
+   "Please speak slowly and clearly.",
+   "He drives very carefully.",
+   "Whose suitcase is this?",
+   "Is this wallet yours?"
+  ]
  },
  "pron": {
   "title": "Cụm phụ âm đầu st, sp, sk",
   "explain": "stop, sport, school: đọc /s/ rồi vào ngay phụ âm sau, không chèn nguyên âm thành sờ-top.",
+  "coach": "starting sounds st, sp and sk. I often put an extra vowel in the middle",
   "words": [
    {
     "id": "w15-01",

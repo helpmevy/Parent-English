@@ -418,11 +418,20 @@
  },
  "speaking": {
   "scenario_vi": "Mua thuốc cảm và hỏi cách uống",
-  "role": "dược sĩ ở hiệu thuốc"
+  "role": "dược sĩ ở hiệu thuốc",
+  "scene": "I buy cold medicine and ask how to take it",
+  "you": "the pharmacist",
+  "earlier": [
+   "What's the matter?",
+   "My back hurts.",
+   "I need a knife.",
+   "There's a bottle in the fridge. The bottle is empty."
+  ]
  },
  "pron": {
   "title": "Âm dài /iː/ và âm ngắn /ɪ/",
   "explain": "sheep đọc dài, miệng cười; ship đọc ngắn, miệng thả lỏng. Nhầm là đổi nghĩa: leave và live, feel và fill.",
+  "coach": "long /iː/ and short /ɪ/, as in sheep and ship",
   "words": [
    {
     "id": "w10-01",

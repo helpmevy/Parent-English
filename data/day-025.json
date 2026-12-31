@@ -407,11 +407,20 @@
  },
  "speaking": {
   "scenario_vi": "Nói chuyện về đồ ăn và việc mình thích làm",
-  "role": "một người bạn mới đang tìm hiểu sở thích của tôi"
+  "role": "một người bạn mới đang tìm hiểu sở thích của tôi",
+  "scene": "We talk about food and the things we like to do",
+  "you": "a new friend getting to know me",
+  "earlier": [
+   "I don't have a dog.",
+   "What time is it?",
+   "Where are my glasses?",
+   "These are my keys."
+  ]
  },
  "pron": {
   "title": "Trọng âm của từ",
   "explain": "Mỗi từ dài có một âm tiết đọc to, rõ và dài hơn. Đọc sai trọng âm thì người nghe khó hiểu.",
+  "coach": "word stress. One syllable is louder, clearer and longer than the others",
   "words": [
    {
     "id": "w05-01",

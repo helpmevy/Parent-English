@@ -440,11 +440,20 @@
  },
  "speaking": {
   "scenario_vi": "Họp nhóm chọn nơi cho chuyến đi công ty",
-  "role": "người chủ trì cuộc họp"
+  "role": "người chủ trì cuộc họp",
+  "scene": "In a meeting, we choose a place for the company trip",
+  "you": "the person leading the meeting",
+  "earlier": [
+   "I'm writing regarding your order of May 5th.",
+   "I'm afraid there will be a short delay.",
+   "I work in the sales department.",
+   "I've been in this position for two years."
+  ]
  },
  "pron": {
   "title": "Đuôi -tion và -sion",
   "explain": "-tion đọc /ʃən/. -sion đọc /ʒən/ khi đứng sau nguyên âm (decision), đọc /ʃən/ khi đứng sau phụ âm (extension). Riêng question đọc /tʃən/. Trọng âm rơi ngay trước đuôi: inforMAtion, deCIsion.",
+  "coach": "the endings -tion and -sion. The stress falls right before them",
   "words": [
    {
     "id": "w32-01",

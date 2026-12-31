@@ -417,11 +417,20 @@
  },
  "speaking": {
   "scenario_vi": "Gọi đến nhà bạn nhưng bạn đi vắng, để lại lời nhắn",
-  "role": "người nhà của bạn tôi nghe máy"
+  "role": "người nhà của bạn tôi nghe máy",
+  "scene": "I call a friend who is out, so I leave a message",
+  "you": "the family member who answers the phone",
+  "earlier": [
+   "I usually walk, but today I'm taking a taxi.",
+   "What are you doing this week?",
+   "How do I get to the station?",
+   "Turn left at the traffic light."
+  ]
  },
  "pron": {
   "title": "Âm /p/ và /b/ đầu từ",
   "explain": "Tiếng Việt ít có /p/ đứng đầu nên hay đọc pen thành ben. /p/: mím môi rồi bật hơi mạnh, để tay trước miệng thấy có gió. /b/: rung cổ, không có gió.",
+  "coach": "/p/ and /b/ at the start of a word. My /p/ needs a strong puff of air",
   "words": [
    {
     "id": "w08-01",

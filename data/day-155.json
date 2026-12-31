@@ -426,11 +426,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể một sự cố từ đầu đến cuối và trả lời câu hỏi",
-  "role": "một người bạn tò mò hỏi dồn"
+  "role": "một người bạn tò mò hỏi dồn",
+  "scene": "I tell you about something that went wrong, from beginning to end",
+  "you": "a curious friend with many questions",
+  "earlier": [
+   "Are you all right? Is anyone hurt?",
+   "There's a scratch on your door.",
+   "I've been very stressed lately.",
+   "I can't fall asleep at night."
+  ]
  },
  "pron": {
   "title": "going to nói nhanh: gonna",
   "explain": "Khi nói nhanh, going to + động từ thường thành gonna. Cần nghe ra; khi viết vẫn viết going to.",
+  "coach": "in fast speech, \"going to\" sounds like \"gonna\". I need to recognize it",
   "words": [
    {
     "id": "w26-01",

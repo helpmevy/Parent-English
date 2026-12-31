@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Dặn dò trước khi đi xa vài ngày",
-  "role": "người nhà ở lại trông nhà"
+  "role": "người nhà ở lại trông nhà",
+  "scene": "Before a short trip, I tell you what to do at home",
+  "you": "the family member who stays home",
+  "earlier": [
+   "If it rains, we'll stay home.",
+   "If you study hard, you'll pass.",
+   "I'd like to reserve a table for six.",
+   "Do you have a private room?"
+  ]
  },
  "pron": {
   "title": "Âm 'll rút gọn",
   "explain": "I'll, we'll, it'll: thêm một âm /l/ rất ngắn sau đại từ. Nghe kỹ để không nhầm I go với I'll go.",
+  "coach": "the very short 'll in I'll, we'll and it'll",
   "words": [
    {
     "id": "w20-01",

@@ -442,11 +442,20 @@
  },
  "speaking": {
   "scenario_vi": "Xin lời khuyên cho một chuyện khó xử",
-  "role": "một người bạn chín chắn"
+  "role": "một người bạn chín chắn",
+  "scene": "I ask for advice about an awkward problem",
+  "you": "a wise friend",
+  "earlier": [
+   "If I won the lottery, I'd build a library.",
+   "What would you do if you had a year off?",
+   "When I arrived, the train had already left.",
+   "I realized I had forgotten my keys."
+  ]
  },
  "pron": {
   "title": "Rút gọn 'd",
   "explain": "would rút thành 'd, chỉ còn một âm /d/ rất nhẹ sau đại từ. Nghe kỹ để không nhầm I like với I'd like.",
+  "coach": "the light 'd in I'd, you'd and we'd",
   "words": [
    {
     "id": "w36-01",

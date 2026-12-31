@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Nhìn lại một bữa tiệc trục trặc",
-  "role": "người cùng đứng ra tổ chức"
+  "role": "người cùng đứng ra tổ chức",
+  "scene": "We look back at a party that went wrong and say what we should have done",
+  "you": "the friend who planned it with me",
+  "earlier": [
+   "Sorry to interrupt, but your lights are on.",
+   "The thing is, I've already promised.",
+   "It has my initials on the strap.",
+   "Is it all right to bring wine?"
+  ]
  },
  "pron": {
   "title": "should have nghe như should've",
   "explain": "Trong lời nói, have sau should, could, would, must đọc rất nhẹ thành /əv/. Đừng đọc rõ thành \"háp\", cũng đừng viết nhầm thành of.",
+  "coach": "the weak \"have\" in should have, could have and must have",
   "words": [
    {
     "id": "w47-01",

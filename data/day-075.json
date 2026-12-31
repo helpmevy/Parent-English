@@ -284,10 +284,7 @@
     "better"
    ],
    "answer": "my English is better than last month",
-   "show": "My English is better than last month.",
-   "also": [
-    "last month my english is better than"
-   ]
+   "show": "My English is better than last month."
   },
   {
    "type": "type",
@@ -424,11 +421,20 @@
  },
  "speaking": {
   "scenario_vi": "So sánh quê và thành phố",
-  "role": "một người đang phân vân nên sống ở đâu"
+  "role": "một người đang phân vân nên sống ở đâu",
+  "scene": "We compare the countryside and the city",
+  "you": "someone who cannot decide where to live",
+  "earlier": [
+   "When I was a child, I was very shy.",
+   "We played hide-and-seek every evening.",
+   "I went to the market this morning.",
+   "We had lunch by the sea."
+  ]
  },
  "pron": {
   "title": "Âm /ʊ/ và /uː/",
   "explain": "look, good đọc ngắn, môi hơi tròn; food, two đọc dài, môi tròn và đưa ra trước.",
+  "coach": "short /ʊ/ as in look and long /uː/ as in food",
   "words": [
    {
     "id": "w13-01",

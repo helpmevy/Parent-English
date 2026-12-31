@@ -414,11 +414,20 @@
  },
  "speaking": {
   "scenario_vi": "Nói chuyện về thời gian rảnh",
-  "role": "một người hàng xóm trong công viên"
+  "role": "một người hàng xóm trong công viên",
+  "scene": "We talk about our free time",
+  "you": "a neighbor in the park",
+  "earlier": [
+   "How often do you visit your parents?",
+   "I go to the market every day.",
+   "Where does she live?",
+   "He works in a hotel."
+  ]
  },
  "pron": {
   "title": "Đuôi -s của động từ",
   "explain": "He works đọc /s/, she lives đọc /z/, he watches thêm âm /ɪz/. Đừng nuốt đuôi này, người nghe sẽ tưởng sai ngữ pháp.",
+  "coach": "the -s ending of verbs: works with /s/, lives with /z/, watches with /ɪz/",
   "words": [
    {
     "id": "w06-01",

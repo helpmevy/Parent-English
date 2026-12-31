@@ -498,7 +498,7 @@
     {
      "q": "How had Mr. Bay learned this?",
      "options": [
-      "By studying at university",
+      "By studying at a university",
       "By noticing who started buying",
       "From the professor"
      ],
@@ -555,12 +555,15 @@
  },
  "speaking": {
   "scenario_vi": "Ôn tuần: Số lớn và phần trăm, Tăng, giảm và xu hướng, Trình bày số liệu, Kinh tế trong nhà, Tin kinh tế",
-  "role": "một người bạn đang trò chuyện với tôi"
+  "role": "một người bạn đang trò chuyện với tôi",
+  "scene": "Use these scenes from this week and play the other person in each one: (1) I give you facts and figures about my hometown; (2) I report how sales are going; (3) I present the results of a survey about lunch at work; (4) We talk about opening a breakfast stall to earn more money; (5) We discuss the news that gas prices will go up",
+  "you": ""
  },
  "set": "Nông trại",
  "pron": {
   "title": "Nhấn để đính chính",
   "explain": "Muốn sửa thông tin sai, hãy nhấn đúng từ cần sửa: I said fifTEEN, not FIFty. Từ được nhấn đọc to hơn, cao hơn và dài hơn.",
+  "coach": "strong stress for correcting information: I said fifTEEN, not FIFty",
   "words": [
    {
     "id": "w48-01",

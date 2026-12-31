@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Né câu hỏi khó đáp ở bữa cỗ Tết",
-  "role": "một người bác hay tò mò chuyện riêng"
+  "role": "một người bác hay tò mò chuyện riêng",
+  "scene": "At a Tet family meal, I politely avoid personal questions",
+  "you": "an older relative who asks about private things",
+  "earlier": [
+   "Sorry to interrupt, but your lights are on.",
+   "Can I just jump in here?",
+   "Is it all right to bring wine?",
+   "You're expected to wait for the eldest."
+  ]
  },
  "pron": {
   "title": "Nói theo cụm ý",
   "explain": "Chia câu dài thành từng cụm ngắn và ngắt rất nhẹ giữa các cụm. Người nghe dễ theo hơn, còn bạn kịp thở và kịp nghĩ.",
+  "coach": "speaking in short groups of words, with a light pause between the groups",
   "words": [
    {
     "id": "w46-01",

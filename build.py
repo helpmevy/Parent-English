@@ -5,7 +5,7 @@
 
 Source format: see curriculum/FORMAT.md
 """
-import json, random, re, sys
+import json, random, re, sys, unicodedata
 from difflib import SequenceMatcher
 from pathlib import Path
 
@@ -126,6 +126,27 @@ def parse_topics():
             continue
         topics[int(n)] = text.strip()
     return topics
+
+
+def parse_talks():
+    """What the AI partner reads, in English: {day: [scene, its role]} and {week: note about the sound}"""
+    talks, coach = {}, {}
+    for where, line in entries('luyen-noi.txt'):
+        f = [x.strip() for x in line.split('|')]
+        week = re.fullmatch(r'@WEEK (\d+)', f[0])
+        store, n = (coach, int(week[1])) if week else (talks, int(f[0]) if f[0].isdigit() else 0)
+        if len(f) != (2 if week else 3) or not all(f) or n in store:
+            fail(where, f'bad line: {line[:60]}')
+            continue
+        # Vietnamese here would bring back the Vietnamese accent.
+        if 'đ' in line.lower() or any(unicodedata.combining(c) for c in unicodedata.normalize('NFD', line)):
+            fail(where, 'write this file in English only')
+        store[n] = f[1] if week else f[1:]
+    if sorted(talks) != [n for n in range(1, TOTAL + 1) if kind_of(n) == 'learn']:
+        fail('luyen-noi.txt', 'needs one scene for every new lesson')
+    if sorted(coach) != list(range(1, 61)):
+        fail('luyen-noi.txt', 'needs one sound note for every week')
+    return talks, coach
 
 
 def kind_of(n):
@@ -350,13 +371,17 @@ def usable(patterns, low=3, high=8):
 TIME = (r'(?:right now|now|today|tonight|tomorrow|yesterday|sometimes|usually|please|at (?:night|noon|home)|after (?:work|lunch|dinner|class|school)|'
         r'(?:every|this|next|last) (?:day|night|morning|afternoon|evening|week|weekend|month|year|summer|sunday|monday|friday|saturday)|'
         r'in the (?:morning|afternoon|evening)|on (?:mon|tues|wednes|thurs|fri|satur|sun)days?|at \w+ o\'clock)')
+# Sentences whose last or first words cannot move: "better than last month", "make yourself at home",
+# "they said they would come on Sunday", "a table for four, please", "please find my résumé attached".
+TIED = re.compile(rf'\b(?:than|since|until|till|by|from|to|for|of|before|after|about|the|shows|yourself) {TIME}$'
+                  rf'|\b(?:said|started) .*{TIME}$|^(?:an?|the) .* please$|^please find ')
 
 
 def same_sentence(answer, asks):
     """Other word orders that are just as right: "tomorrow I work" for "I work tomorrow"."""
     low = answer.lower()
     out = set()
-    if asks and 'please' not in low:
+    if asks and 'please' not in low or TIED.search(low):
         return []
     for pattern, new in ((rf'^(.+) ({TIME})$', r'\2 \1'), (rf'^({TIME}) (?!morning|afternoon|evening|night)(.+)$', r'\2 \1'),
                          (r'^(\w+) (sometimes|usually) (.+)$', r'\2 \1 \3')):
@@ -454,6 +479,7 @@ def words_of(prefix, rows, ipa):
 def main():
     days, weeks, stories = parse()
     sets, topics = parse_sets(), parse_topics()
+    scenes, coach = parse_talks()
     validate(days, weeks, stories, sets, topics)
     missing_days = [n for n in range(1, TOTAL + 1) if kind_of(n) == 'learn' and n not in days]
     missing_stories = [n for n in range(1, TOTAL + 1) if kind_of(n) != 'learn' and n not in stories]
@@ -498,7 +524,7 @@ def main():
         kind = kind_of(n)
         week = (month - 1) * 5 + min(5, ((n - 1) % 30) // 6 + 1)
         wk = weeks[week]
-        pron = {'title': wk['pron']['title'], 'explain': wk['pron']['explain'],
+        pron = {'title': wk['pron']['title'], 'explain': wk['pron']['explain'], 'coach': coach[week],
                 'words': [{'id': f'w{week:02}-{i:02}', 'en': w, 'ipa': ipa.get(w, '')}
                           for i, w in enumerate(wk['pron']['words'], 1)]}
         head = {'day': n, 'month': month, 'type': kind, 'level': MONTHS[month - 1][1]}
@@ -530,7 +556,14 @@ def main():
                 'writing': writing_of(rng, b, lines)}
             if n > 4:
                 lesson['skills']['free'] = free_of(n, lesson['patterns'], topics.get(n))
-            lesson['speaking'] = {'scenario_vi': b['S'][0], 'role': b['S'][1]}
+            # Two sentences from yesterday and two from a week ago, for the warm-up with the AI partner.
+            today, earlier = {p['en'] for p in lesson['patterns']}, []
+            for i in (n - 1, n - 7):
+                if i > 0:
+                    earlier += [p['en'] for p in lessons[i]['patterns']
+                                if '...' not in p['en'] and p['en'] not in today and p['en'] not in earlier][:2]
+            lesson['speaking'] = {'scenario_vi': b['S'][0], 'role': b['S'][1],
+                                  'scene': scenes[n][0], 'you': scenes[n][1], 'earlier': earlier}
         else:
             first = n - 5 if kind == 'review' else (month - 1) * 30 + 1
             source = [lessons[i] for i in range(first, n) if lessons[i]['type'] == 'learn']
@@ -582,7 +615,11 @@ def main():
                           'writing': writing},
                       'speaking': {'scenario_vi': (f'Phỏng vấn kiểm tra tháng {month}: ' if test else 'Ôn tuần: ')
                                    + ', '.join(l['title'] for l in source[-8 if test else -5:]),
-                                   'role': 'giám khảo thân thiện' if test else 'một người bạn đang trò chuyện với tôi'}}
+                                   'role': 'giám khảo thân thiện' if test else 'một người bạn đang trò chuyện với tôi',
+                                   'scene': ('Be a friendly examiner and interview me with situations like these: ' if test else
+                                             'Use these scenes from this week and play the other person in each one: ')
+                                   + '; '.join(f"({i}) {scenes[l['day']][0]}" for i, l in enumerate(source[-8 if test else -5:], 1)),
+                                   'you': ''}}
             if test:
                 lesson['skills']['free'] = free_of(n, patterns, topics[n], True)
             else:

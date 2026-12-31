@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Phỏng vấn một người làm nghề lạ cho đài phường",
-  "role": "người bắt rắn kiệm lời"
+  "role": "người bắt rắn kiệm lời",
+  "scene": "I interview you for local radio about your unusual job",
+  "you": "a snake catcher who says very little",
+  "earlier": [
+   "Here are the main headlines.",
+   "Our reporter is on the ground.",
+   "What will you do when you retire?",
+   "My father refuses to slow down."
+  ]
  },
  "pron": {
   "title": "Ngữ điệu khi trình bày",
   "explain": "Xuống giọng dứt khoát khi hết ý, giữ giọng hơi cao khi còn nói tiếp. Đều đều một giọng khiến người nghe lơ đãng dù câu cú đúng hết.",
+  "coach": "intonation for presenting: down when an idea is finished, a little up when more is coming",
   "words": [
    {
     "id": "w58-01",

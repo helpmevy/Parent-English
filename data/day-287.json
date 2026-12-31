@@ -440,11 +440,20 @@
  },
  "speaking": {
   "scenario_vi": "Bàn tin giá xăng sắp tăng",
-  "role": "một đồng nghiệp hay lo xa"
+  "role": "một đồng nghiệp hay lo xa",
+  "scene": "We discuss the news that gas prices will go up",
+  "you": "a coworker who worries a lot",
+  "earlier": [
+   "Everything is getting more expensive.",
+   "She's the main breadwinner in the family.",
+   "Someone must have borrowed it.",
+   "You might have left it at the shop."
+  ]
  },
  "pron": {
   "title": "Nhấn để đính chính",
   "explain": "Muốn sửa thông tin sai, hãy nhấn đúng từ cần sửa: I said fifTEEN, not FIFty. Từ được nhấn đọc to hơn, cao hơn và dài hơn.",
+  "coach": "strong stress for correcting information: I said fifTEEN, not FIFty",
   "words": [
    {
     "id": "w48-01",

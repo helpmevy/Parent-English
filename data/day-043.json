@@ -412,11 +412,20 @@
  },
  "speaking": {
   "scenario_vi": "Gọi điện hỏi người nhà đang làm gì",
-  "role": "người thân gọi điện cho tôi"
+  "role": "người thân gọi điện cho tôi",
+  "scene": "On the phone, we ask what everyone is doing right now",
+  "you": "a relative calling me",
+  "earlier": [
+   "Can you open the window, please?",
+   "How long does it take?",
+   "She enjoys walking in the evening.",
+   "I always get up early."
+  ]
  },
  "pron": {
   "title": "Âm /p/ và /b/ đầu từ",
   "explain": "Tiếng Việt ít có /p/ đứng đầu nên hay đọc pen thành ben. /p/: mím môi rồi bật hơi mạnh, để tay trước miệng thấy có gió. /b/: rung cổ, không có gió.",
+  "coach": "/p/ and /b/ at the start of a word. My /p/ needs a strong puff of air",
   "words": [
    {
     "id": "w08-01",

@@ -434,11 +434,20 @@
  },
  "speaking": {
   "scenario_vi": "Va quệt xe, hỏi thăm và trao đổi thông tin",
-  "role": "người lái xe bên kia"
+  "role": "người lái xe bên kia",
+  "scene": "My motorbike and your car bump into each other. We check that nobody is hurt and exchange phone numbers",
+  "you": "the driver of the car",
+  "earlier": [
+   "My suitcase didn't arrive.",
+   "It's a large red suitcase with four wheels.",
+   "We need an ambulance, quickly!",
+   "Someone has fallen from a ladder."
+  ]
  },
  "pron": {
   "title": "going to nói nhanh: gonna",
   "explain": "Khi nói nhanh, going to + động từ thường thành gonna. Cần nghe ra; khi viết vẫn viết going to.",
+  "coach": "in fast speech, \"going to\" sounds like \"gonna\". I need to recognize it",
   "words": [
    {
     "id": "w26-01",

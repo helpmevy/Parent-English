@@ -457,7 +457,7 @@
      "q": "What explains the gap?",
      "options": [
       "Traveling abroad",
-      "Studying at university",
+      "Studying at a university",
       "Caring for a sick mother"
      ],
      "answer": "Caring for a sick mother"
@@ -554,12 +554,15 @@
  },
  "speaking": {
   "scenario_vi": "Ôn tuần: Điểm mạnh, điểm yếu, Kinh nghiệm và thành tích, Câu phỏng vấn hóc búa, Đến lượt mình hỏi, Thư xin việc",
-  "role": "một người bạn đang trò chuyện với tôi"
+  "role": "một người bạn đang trò chuyện với tôi",
+  "scene": "Use these scenes from this week and play the other person in each one: (1) I have a job interview; (2) I describe my work experience; (3) I tell you about a problem at work and how I solved it; (4) At the end of a job interview, it is my turn to ask questions; (5) I ask for feedback on my cover letter",
+  "you": ""
  },
  "set": "Chất liệu và hoa văn",
  "pron": {
   "title": "Nối âm với you",
   "explain": "Khi nói nhanh, did you thành /ˈdɪdʒə/, would you thành /ˈwʊdʒə/. Nghe quen để không bị hụt; lúc nói thì nối nhẹ là đủ.",
+  "coach": "linking with \"you\" in fast speech, as in did you and would you",
   "words": [
    {
     "id": "w53-01",

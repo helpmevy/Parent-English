@@ -419,11 +419,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể một ngày của mình và hỏi lại về ngày của người kia",
-  "role": "một người bạn nước ngoài mới quen"
+  "role": "một người bạn nước ngoài mới quen",
+  "scene": "I tell you about my day and ask about yours",
+  "you": "a new friend from abroad",
+  "earlier": [
+   "Who does the dishes in your family?",
+   "Can you take out the trash, please?",
+   "Excuse me, where can I find the milk?",
+   "Can I pay by card?"
+  ]
  },
  "pron": {
   "title": "Âm dài /iː/ và âm ngắn /ɪ/",
   "explain": "sheep đọc dài, miệng cười; ship đọc ngắn, miệng thả lỏng. Nhầm là đổi nghĩa: leave và live, feel và fill.",
+  "coach": "long /iː/ and short /ɪ/, as in sheep and ship",
   "words": [
    {
     "id": "w10-01",

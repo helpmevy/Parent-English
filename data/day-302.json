@@ -442,11 +442,20 @@
  },
  "speaking": {
   "scenario_vi": "Trình bày kế hoạch ba phần và được nhắc nối ý",
-  "role": "một người góp ý khó tính"
+  "role": "một người góp ý khó tính",
+  "scene": "I present a plan in three parts, and you remind me to connect my ideas",
+  "you": "a demanding reviewer",
+  "earlier": [
+   "Good morning, and thank you for coming.",
+   "Today I'd like to talk about our workshop.",
+   "I owe you one. You did me a big favor.",
+   "You've made a lot of progress."
+  ]
  },
  "pron": {
   "title": "Ôn lại /θ/ và /ð/",
   "explain": "Đầu lưỡi chạm nhẹ giữa hai hàm răng. /θ/ chỉ có hơi như trong think, /ð/ rung dây thanh như trong this. Đừng thay bằng t, s, d hay z.",
+  "coach": "the two \"th\" sounds again, /θ/ in think and /ð/ in this",
   "words": [
    {
     "id": "w51-01",

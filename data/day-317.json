@@ -265,10 +265,7 @@
     "résumé"
    ],
    "answer": "Please find my résumé attached",
-   "show": "Please find my résumé attached.",
-   "also": [
-    "find my résumé attached please"
-   ]
+   "show": "Please find my résumé attached."
   },
   {
    "type": "arrange",
@@ -440,11 +437,20 @@
  },
  "speaking": {
   "scenario_vi": "Nhờ người có kinh nghiệm góp ý thư xin việc",
-  "role": "một người từng làm tuyển dụng"
+  "role": "một người từng làm tuyển dụng",
+  "scene": "I ask for feedback on my cover letter",
+  "you": "someone who used to hire people",
+  "earlier": [
+   "Could you describe a typical day?",
+   "Is there a probation period?",
+   "So, just to confirm what we've agreed.",
+   "Could we put that in writing?"
+  ]
  },
  "pron": {
   "title": "Nối âm với you",
   "explain": "Khi nói nhanh, did you thành /ˈdɪdʒə/, would you thành /ˈwʊdʒə/. Nghe quen để không bị hụt; lúc nói thì nối nhẹ là đủ.",
+  "coach": "linking with \"you\" in fast speech, as in did you and would you",
   "words": [
    {
     "id": "w53-01",

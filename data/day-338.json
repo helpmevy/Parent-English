@@ -442,11 +442,20 @@
  },
  "speaking": {
   "scenario_vi": "Khuyên người bạn đang làm việc quên ăn quên ngủ",
-  "role": "một người bạn nghiện việc"
+  "role": "một người bạn nghiện việc",
+  "scene": "I give you advice about working too much",
+  "you": "a friend who works day and night",
+  "earlier": [
+   "What will you do when you retire?",
+   "My father refuses to slow down.",
+   "I was born and raised in a fishing village.",
+   "In my twenties, I moved to the city."
+  ]
  },
  "pron": {
   "title": "Giữ âm cuối khi nói nhanh",
   "explain": "Nói nhanh vẫn phải giữ âm cuối vì đó là thứ phân biệt nghĩa. Người bản ngữ có thể lướt /t/ kẹp giữa hai phụ âm như last night, nhưng -s, -ed và âm cuối đứng trước nguyên âm thì luôn giữ.",
+  "coach": "keeping the final sounds even in fast speech",
   "words": [
    {
     "id": "w57-01",

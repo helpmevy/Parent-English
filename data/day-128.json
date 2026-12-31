@@ -431,11 +431,20 @@
  },
  "speaking": {
   "scenario_vi": "Gọi cho bạn thân ngay sau khi có tin vui",
-  "role": "một người bạn thân vừa nhấc máy"
+  "role": "một người bạn thân vừa nhấc máy",
+  "scene": "I call you right after I get good news",
+  "you": "a close friend answering the phone",
+  "earlier": [
+   "Have you packed your bags yet?",
+   "I've already booked the hotel.",
+   "Have you ever been abroad?",
+   "Have you ever tried sushi?"
+  ]
  },
  "pron": {
   "title": "Âm /æ/ và /ɛ/",
   "explain": "/æ/ trong bad: há miệng rộng, kéo khóe môi sang hai bên, đọc hơi dài. /ɛ/ trong bed: miệng mở vừa, đọc gọn như e tiếng Việt. Đừng đọc hai từ giống nhau.",
+  "coach": "/æ/ as in bad and /ɛ/ as in bed",
   "words": [
    {
     "id": "w22-01",

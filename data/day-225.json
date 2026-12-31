@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Tả một bức ảnh cũ để người kia đoán",
-  "role": "một người không nhìn thấy bức ảnh"
+  "role": "một người không nhìn thấy bức ảnh",
+  "scene": "I describe an old photo and you guess what is going on in it",
+  "you": "someone who cannot see the photo",
+  "earlier": [
+   "He might be stuck in traffic.",
+   "She could have the wrong day.",
+   "She told me she was moving.",
+   "He said that he'd be late."
+  ]
  },
  "pron": {
   "title": "Nối âm bằng /w/ và /j/",
   "explain": "Giữa hai nguyên âm, người bản ngữ lướt thêm một âm: go out nghe như go-wout, I am nghe như I-yam.",
+  "coach": "linking two vowels smoothly, as in go out and I am",
   "words": [
    {
     "id": "w38-01",

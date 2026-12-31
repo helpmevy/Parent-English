@@ -431,11 +431,20 @@
  },
  "speaking": {
   "scenario_vi": "Nói về việc phải làm ở chỗ làm và ở nhà",
-  "role": "một người bạn đang so sánh công việc"
+  "role": "một người bạn đang so sánh công việc",
+  "scene": "We talk about what we have to do at work and at home",
+  "you": "a friend comparing our jobs",
+  "earlier": [
+   "Is it possible to change rooms?",
+   "What time do we check out?",
+   "I'm stuck in a traffic jam.",
+   "What are you going to do this weekend?"
+  ]
  },
  "pron": {
   "title": "Âm /r/ kiểu Mỹ",
   "explain": "right, around, car: lưỡi cong lên nhưng không chạm, môi hơi tròn. Không rung lưỡi như r tiếng Việt miền Nam.",
+  "coach": "the American /r/, as in right, around and car",
   "words": [
    {
     "id": "w18-01",

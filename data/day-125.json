@@ -426,11 +426,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể cho nhau nghe trải nghiệm thú vị nhất",
-  "role": "một người bạn thích nghe chuyện lạ"
+  "role": "một người bạn thích nghe chuyện lạ",
+  "scene": "We share the most interesting things we have ever done",
+  "you": "a friend who likes unusual stories",
+  "earlier": [
+   "I've been to Japan. I went in 2019.",
+   "I saw that movie last week.",
+   "We celebrate Tet with our family.",
+   "Children get lucky money in red envelopes."
+  ]
  },
  "pron": {
   "title": "Rút gọn 've và 's",
   "explain": "I've, we've: thêm âm /v/ thật nhẹ sau đại từ. he's, she's: thêm âm /z/. Bỏ mất âm này là người nghe tưởng bạn nói thì khác.",
+  "coach": "the light /v/ in I've and we've, and the /z/ in he's and she's",
   "words": [
    {
     "id": "w21-01",

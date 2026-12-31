@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Đọc vài số liệu về quê mình cho khách",
-  "role": "một vị khách đang làm khảo cứu"
+  "role": "một vị khách đang làm khảo cứu",
+  "scene": "I give you facts and figures about my hometown",
+  "you": "a visitor doing research",
+  "earlier": [
+   "It could have been much worse.",
+   "Someone must have borrowed it.",
+   "Sorry to interrupt, but your lights are on.",
+   "The thing is, I've already promised."
+  ]
  },
  "pron": {
   "title": "Nhấn để đính chính",
   "explain": "Muốn sửa thông tin sai, hãy nhấn đúng từ cần sửa: I said fifTEEN, not FIFty. Từ được nhấn đọc to hơn, cao hơn và dài hơn.",
+  "coach": "strong stress for correcting information: I said fifTEEN, not FIFty",
   "words": [
    {
     "id": "w48-01",

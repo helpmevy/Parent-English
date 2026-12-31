@@ -425,11 +425,20 @@
  },
  "speaking": {
   "scenario_vi": "Nói về quyết định gần đây và dự tính tiếp theo",
-  "role": "một người hỏi han về kế hoạch của tôi"
+  "role": "một người hỏi han về kế hoạch của tôi",
+  "scene": "I talk about a recent decision and what I plan to do next",
+  "you": "someone asking about my plans",
+  "earlier": [
+   "I enjoy cooking for other people.",
+   "I avoid driving at night.",
+   "I used to smoke, but I quit.",
+   "We used to write letters."
+  ]
  },
  "pron": {
   "title": "Chữ câm",
   "explain": "hour, honest không đọc h. know, write, walk, listen có chữ câm k, w, l, t. Đừng đọc theo mặt chữ.",
+  "coach": "silent letters, as in hour, know, walk and listen",
   "words": [
    {
     "id": "w29-01",

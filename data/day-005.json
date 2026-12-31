@@ -415,11 +415,18 @@
  },
  "speaking": {
   "scenario_vi": "Hỏi tuổi người trong nhà và luyện đọc số",
-  "role": "một người hàng xóm mới chuyển đến"
+  "role": "một người hàng xóm mới chuyển đến",
+  "scene": "We ask how old the people in our families are and practice numbers",
+  "you": "a neighbor who just moved in",
+  "earlier": [
+   "How do you spell your name?",
+   "What's your phone number?"
+  ]
  },
  "pron": {
   "title": "Đừng nuốt âm cuối",
   "explain": "Người Việt hay bỏ âm cuối. Đọc đủ /t/, /d/, /k/, /s/ ở cuối từ: nhẹ nhưng phải có.",
+  "coach": "final consonants. I often drop the last /t/, /d/, /k/ or /s/",
   "words": [
    {
     "id": "w01-01",

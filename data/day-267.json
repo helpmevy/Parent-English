@@ -442,11 +442,20 @@
  },
  "speaking": {
   "scenario_vi": "Dặn bạn nước ngoài trước khi đi ăn giỗ",
-  "role": "một người bạn sợ làm sai phép"
+  "role": "một người bạn sợ làm sai phép",
+  "scene": "I prepare you for a family meal in memory of an ancestor",
+  "you": "a foreign friend who is afraid of being rude",
+  "earlier": [
+   "In Japan, people often bow instead of shaking hands.",
+   "It's common here to ask someone's age.",
+   "Although it was hard, I don't regret it.",
+   "Even though she was tired, she kept going."
+  ]
  },
  "pron": {
   "title": "Âm cuối làm nguyên âm dài hay ngắn",
   "explain": "Trước âm cuối rung như /b/, /d/, /g/, /v/, /z/, nguyên âm đọc dài hơn: bag dài, back ngắn. Người nghe phân biệt hai từ nhờ độ dài đó, và âm cuối vẫn phải đọc.",
+  "coach": "vowels are longer before voiced endings. \"Bag\" is longer than \"back\"",
   "words": [
    {
     "id": "w45-01",

@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Khuyên bạn chọn một món đồ đáng tiền",
-  "role": "một người bạn rất kỹ tính khi mua sắm"
+  "role": "một người bạn rất kỹ tính khi mua sắm",
+  "scene": "I help you choose something that is worth the money",
+  "you": "a very careful shopper",
+  "earlier": [
+   "The person I admire most is my mother.",
+   "What I admire about her is her patience.",
+   "I'm a bit concerned about Khoa.",
+   "He doesn't seem to enjoy school lately."
+  ]
  },
  "pron": {
   "title": "Ngắt nghỉ ở dấu phẩy",
   "explain": "Khi liệt kê, lên giọng nhẹ ở mỗi món và xuống giọng ở món cuối để người nghe biết bạn đã nói xong. Phần thêm vào giữa hai dấu phẩy thì nghỉ ngắn trước và sau, đọc thấp giọng hơn.",
+  "coach": "the intonation of lists. The voice goes up a little on each item and down on the last one",
   "words": [
    {
     "id": "w41-01",

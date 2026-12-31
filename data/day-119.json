@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Một du khách hỏi về Việt Nam, tôi làm người giới thiệu",
-  "role": "một du khách lần đầu đến Việt Nam"
+  "role": "một du khách lần đầu đến Việt Nam",
+  "scene": "You ask about Vietnam and I introduce my country",
+  "you": "a tourist on a first trip to Vietnam",
+  "earlier": [
+   "We celebrate Tet with our family.",
+   "Children get lucky money in red envelopes.",
+   "How much is the entrance fee?",
+   "What time does it close?"
+  ]
  },
  "pron": {
   "title": "Âm 'll rút gọn",
   "explain": "I'll, we'll, it'll: thêm một âm /l/ rất ngắn sau đại từ. Nghe kỹ để không nhầm I go với I'll go.",
+  "coach": "the very short 'll in I'll, we'll and it'll",
   "words": [
    {
     "id": "w20-01",

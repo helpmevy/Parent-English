@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Khách trọ bực vì phòng không đúng như đã đặt",
-  "role": "một vị khách đang nổi nóng"
+  "role": "một vị khách đang nổi nóng",
+  "scene": "I work at a hotel, and you are upset because your room is not what you booked",
+  "you": "an angry guest",
+  "earlier": [
+   "It's a kind of rice pancake with shrimp.",
+   "You wrap it in lettuce and dip it in the sauce.",
+   "Am I entitled to a refund?",
+   "The warranty is valid for one year."
+  ]
  },
  "pron": {
   "title": "Âm /ʒ/",
   "explain": "Chu môi như /ʃ/ nhưng rung dây thanh. Hay gặp trong usually, decision, pleasure. Tiếng Việt không có âm này nên phải nghe thật kỹ.",
+  "coach": "/ʒ/, as in usually, decision and pleasure",
   "words": [
    {
     "id": "w55-01",

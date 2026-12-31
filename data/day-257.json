@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Hỏi tư vấn bảo hiểm sức khỏe cho mẹ",
-  "role": "một nhân viên tư vấn bảo hiểm"
+  "role": "một nhân viên tư vấn bảo hiểm",
+  "scene": "I ask about health insurance for my mother",
+  "you": "an insurance agent",
+  "earlier": [
+   "Can I pay in installments?",
+   "How much is the down payment?",
+   "It was originally a rice warehouse.",
+   "It was later converted into a school."
+  ]
  },
  "pron": {
   "title": "Âm /f/ và /v/",
   "explain": "Cả hai đều chạm răng trên vào môi dưới. /f/ chỉ có hơi, còn /v/ rung dây thanh. Đặt tay lên cổ để cảm nhận sự khác nhau.",
+  "coach": "/f/ as in fan and /v/ as in van",
   "words": [
    {
     "id": "w43-01",

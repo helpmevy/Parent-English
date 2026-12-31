@@ -444,11 +444,20 @@
  },
  "speaking": {
   "scenario_vi": "Mở đầu buổi giới thiệu xưởng với đoàn khách nước ngoài",
-  "role": "trưởng đoàn khách lắng nghe và hỏi thêm"
+  "role": "trưởng đoàn khách lắng nghe và hỏi thêm",
+  "scene": "I open a presentation about our workshop for a group of foreign visitors",
+  "you": "the leader of the visitors, who listens and asks questions",
+  "earlier": [
+   "I should have called you earlier.",
+   "Fuel prices are going up again.",
+   "All right, I'll give you that.",
+   "Some jobs may be automated."
+  ]
  },
  "pron": {
   "title": "Ôn lại /θ/ và /ð/",
   "explain": "Đầu lưỡi chạm nhẹ giữa hai hàm răng. /θ/ chỉ có hơi như trong think, /ð/ rung dây thanh như trong this. Đừng thay bằng t, s, d hay z.",
+  "coach": "the two \"th\" sounds again, /θ/ in think and /ð/ in this",
   "words": [
    {
     "id": "w51-01",

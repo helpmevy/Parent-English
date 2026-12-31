@@ -436,11 +436,20 @@
  },
  "speaking": {
   "scenario_vi": "Tóm tắt bài báo cho người không có giờ đọc",
-  "role": "một người bận rộn chỉ muốn nghe ý chính"
+  "role": "một người bận rộn chỉ muốn nghe ý chính",
+  "scene": "I summarize an article for you",
+  "you": "a busy person who only wants the main points",
+  "earlier": [
+   "I see your point, but I don't agree.",
+   "That's true up to a point.",
+   "Everything is getting more expensive.",
+   "She's the main breadwinner in the family."
+  ]
  },
  "pron": {
   "title": "Ngữ điệu khi không đồng tình",
   "explain": "Nói chậm và mềm ở phần công nhận, nghỉ một nhịp rồi mới tới but. Nói cụt ngủn dễ nghe như gắt, dù chữ nghĩa rất lịch sự.",
+  "coach": "soft intonation for disagreeing, with a short pause before \"but\"",
   "words": [
    {
     "id": "w49-01",

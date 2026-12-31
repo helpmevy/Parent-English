@@ -411,11 +411,20 @@
  },
  "speaking": {
   "scenario_vi": "Tìm đồ bị thất lạc trong nhà",
-  "role": "người nhà đang giúp tôi tìm đồ"
+  "role": "người nhà đang giúp tôi tìm đồ",
+  "scene": "We look for something I lost at home",
+  "you": "a family member helping me look",
+  "earlier": [
+   "What is this?",
+   "What are those?",
+   "Is he tall?",
+   "Are they new?"
+  ]
  },
  "pron": {
   "title": "Đuôi số nhiều /s/, /z/, /ɪz/",
   "explain": "Sau p, t, k đọc /s/: cups. Sau nguyên âm và âm rung đọc /z/: chairs. Sau s, ch, sh thêm hẳn một âm /ɪz/: glasses.",
+  "coach": "plural endings /s/, /z/ and /ɪz/, as in cups, chairs and boxes",
   "words": [
    {
     "id": "w03-01",

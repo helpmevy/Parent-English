@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể về một buổi tối của gia đình mình",
-  "role": "một người bạn sống một mình rất tò mò"
+  "role": "một người bạn sống một mình rất tò mò",
+  "scene": "I describe a normal evening with my family",
+  "you": "a curious friend who lives alone",
+  "earlier": [
+   "Let me tell you a bit about myself.",
+   "I'm originally from Thanh Hoa, but I live in Hanoi.",
+   "I enjoy cooking for other people.",
+   "I avoid driving at night."
+  ]
  },
  "pron": {
   "title": "Ôn âm cuối -s và -ed",
   "explain": "-s đọc /s/, /z/ hoặc /ɪz/; -ed đọc /t/, /d/ hoặc /ɪd/. Đây là hai lỗi người Việt hay mắc nhất, hãy đọc chậm và đủ.",
+  "coach": "the endings -s and -ed again: /s/, /z/, /ɪz/ and /t/, /d/, /ɪd/",
   "words": [
    {
     "id": "w30-01",

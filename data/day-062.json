@@ -412,11 +412,20 @@
  },
  "speaking": {
   "scenario_vi": "Hỏi bạn về buổi tiệc tối qua mà mình không đi được",
-  "role": "bạn tôi vừa dự tiệc tối qua"
+  "role": "bạn tôi vừa dự tiệc tối qua",
+  "scene": "I ask about last night's party, which I missed",
+  "you": "a friend who was at the party",
+  "earlier": [
+   "I was at home yesterday.",
+   "We were very busy last week.",
+   "What's the matter?",
+   "My back hurts."
+  ]
  },
  "pron": {
   "title": "was và were đọc nhẹ",
   "explain": "Trong câu, was đọc /wəz/, were đọc /wər/, lướt nhanh. Chỉ đọc mạnh khi trả lời ngắn hoặc phủ định.",
+  "coach": "\"was\" and \"were\" are weak and quick inside a sentence",
   "words": [
    {
     "id": "w11-01",

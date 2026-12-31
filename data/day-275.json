@@ -440,11 +440,20 @@
  },
  "speaking": {
   "scenario_vi": "Xin phép ra về sau buổi thăm bạn cũ",
-  "role": "chủ nhà cứ muốn giữ khách"
+  "role": "chủ nhà cứ muốn giữ khách",
+  "scene": "I try to leave politely after a visit",
+  "you": "a host who wants me to stay longer",
+  "earlier": [
+   "Speaking of food, have you eaten?",
+   "That reminds me, I owe you some money.",
+   "I'd like to report a theft.",
+   "My passport was stolen on the tram."
+  ]
  },
  "pron": {
   "title": "Nói theo cụm ý",
   "explain": "Chia câu dài thành từng cụm ngắn và ngắt rất nhẹ giữa các cụm. Người nghe dễ theo hơn, còn bạn kịp thở và kịp nghĩ.",
+  "coach": "speaking in short groups of words, with a light pause between the groups",
   "words": [
    {
     "id": "w46-01",

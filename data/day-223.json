@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Đóng vai thám tử đoán chuyện từ dấu hiệu",
-  "role": "một người bạn chơi phá án"
+  "role": "một người bạn chơi phá án",
+  "scene": "We play detectives and guess from the clues what happened",
+  "you": "a friend playing detective",
+  "earlier": [
+   "She asked you to pick her up at six.",
+   "She told me she was moving.",
+   "I wish you lived closer.",
+   "I wouldn't accept it if I were you."
+  ]
  },
  "pron": {
   "title": "Nối âm bằng /w/ và /j/",
   "explain": "Giữa hai nguyên âm, người bản ngữ lướt thêm một âm: go out nghe như go-wout, I am nghe như I-yam.",
+  "coach": "linking two vowels smoothly, as in go out and I am",
   "words": [
    {
     "id": "w38-01",

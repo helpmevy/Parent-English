@@ -431,11 +431,20 @@
  },
  "speaking": {
   "scenario_vi": "Tự giới thiệu khoảng một phút ở buổi gặp mặt rồi trả lời câu hỏi",
-  "role": "người chủ trì buổi gặp mặt"
+  "role": "người chủ trì buổi gặp mặt",
+  "scene": "I introduce myself for about one minute, then answer your questions",
+  "you": "the host of a meet-up",
+  "earlier": [
+   "How much is this?",
+   "Can I have the menu, please?",
+   "What time is it?",
+   "The class starts at eight."
+  ]
  },
  "pron": {
   "title": "Trọng âm của từ",
   "explain": "Mỗi từ dài có một âm tiết đọc to, rõ và dài hơn. Đọc sai trọng âm thì người nghe khó hiểu.",
+  "coach": "word stress. One syllable is louder, clearer and longer than the others",
   "words": [
    {
     "id": "w05-01",

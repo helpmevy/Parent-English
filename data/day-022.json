@@ -411,11 +411,20 @@
  },
  "speaking": {
   "scenario_vi": "Hỏi giờ và sắp xếp giờ đón con",
-  "role": "vợ hoặc chồng đang bàn giờ đón con"
+  "role": "vợ hoặc chồng đang bàn giờ đón con",
+  "scene": "We check the time and plan who picks up our child",
+  "you": "my husband or wife",
+  "earlier": [
+   "When is your birthday?",
+   "My birthday is in September.",
+   "Where is my phone?",
+   "Where are my glasses?"
+  ]
  },
  "pron": {
   "title": "Âm /θ/ và /ð/",
   "explain": "Đặt đầu lưỡi giữa hai hàm răng rồi đẩy hơi. three, thank đọc không rung cổ; this, mother có rung. Đừng đọc thành t, đ, s hay d.",
+  "coach": "the two \"th\" sounds, /θ/ in three and /ð/ in this. I often say t, s, d or z instead",
   "words": [
    {
     "id": "w04-01",

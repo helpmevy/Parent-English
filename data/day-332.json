@@ -442,11 +442,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể chuyện nghề cho một người trẻ sắp đi làm",
-  "role": "một đứa cháu đang phân vân chọn nghề"
+  "role": "một đứa cháu đang phân vân chọn nghề",
+  "scene": "I tell you about my working life",
+  "you": "a young relative who is choosing a career",
+  "earlier": [
+   "I was born and raised in a fishing village.",
+   "In my twenties, I moved to the city.",
+   "Welcome to Vietnam. How was your flight?",
+   "You must be tired after such a long trip."
+  ]
  },
  "pron": {
   "title": "Ngắt nghỉ khi đọc thành tiếng",
   "explain": "Nghỉ một nhịp ở dấu phẩy, hai nhịp ở dấu chấm. Đừng đọc một mạch đến hụt hơi; người nghe cần khoảng lặng để theo kịp.",
+  "coach": "pauses in a story: short at a comma, longer at the end of a sentence",
   "words": [
    {
     "id": "w56-01",

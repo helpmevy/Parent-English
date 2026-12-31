@@ -441,11 +441,20 @@
  },
  "speaking": {
   "scenario_vi": "Đi xem phòng trọ và hỏi cho kỹ",
-  "role": "chủ nhà cho thuê"
+  "role": "chủ nhà cho thuê",
+  "scene": "I look at a room for rent and ask careful questions",
+  "you": "the landlord",
+  "earlier": [
+   "Our biggest expense is the children's classes.",
+   "We need to cut back on eating out.",
+   "The invitations have been sent.",
+   "The cake hasn't been ordered yet."
+  ]
  },
  "pron": {
   "title": "Âm /f/ và /v/",
   "explain": "Cả hai đều chạm răng trên vào môi dưới. /f/ chỉ có hơi, còn /v/ rung dây thanh. Đặt tay lên cổ để cảm nhận sự khác nhau.",
+  "coach": "/f/ as in fan and /v/ as in van",
   "words": [
    {
     "id": "w43-01",

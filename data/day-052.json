@@ -414,11 +414,20 @@
  },
  "speaking": {
   "scenario_vi": "Hỏi nhân viên siêu thị và thanh toán ở quầy",
-  "role": "nhân viên thu ngân siêu thị"
+  "role": "nhân viên thu ngân siêu thị",
+  "scene": "I ask for help in a supermarket, then pay at the checkout",
+  "you": "the supermarket cashier",
+  "earlier": [
+   "How many apples do you want?",
+   "How much rice do we need?",
+   "What's the weather like today?",
+   "It's raining. Take an umbrella."
+  ]
  },
  "pron": {
   "title": "Âm /ʃ/, /tʃ/, /dʒ/",
   "explain": "she đọc /ʃ/ (chu môi, hơi kéo dài), cheap đọc /tʃ/ (bật hơi), juice đọc /dʒ/ (bật, có rung). Đừng đọc cả ba thành một âm.",
+  "coach": "/ʃ/ as in she, /tʃ/ as in cheap and /dʒ/ as in juice",
   "words": [
    {
     "id": "w09-01",

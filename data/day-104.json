@@ -429,11 +429,20 @@
  },
  "speaking": {
   "scenario_vi": "Giải thích quy định cho người mới đến",
-  "role": "một người mới đến chung cư của tôi"
+  "role": "một người mới đến chung cư của tôi",
+  "scene": "I explain the rules of my apartment building",
+  "you": "a new neighbor in the building",
+  "earlier": [
+   "I have to wear a uniform.",
+   "You don't have to cook tonight.",
+   "Can I see your passport, please?",
+   "Could I have a window seat?"
+  ]
  },
  "pron": {
   "title": "Âm /r/ kiểu Mỹ",
   "explain": "right, around, car: lưỡi cong lên nhưng không chạm, môi hơi tròn. Không rung lưỡi như r tiếng Việt miền Nam.",
+  "coach": "the American /r/, as in right, around and car",
   "words": [
    {
     "id": "w18-01",

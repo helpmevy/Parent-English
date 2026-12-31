@@ -426,11 +426,20 @@
  },
  "speaking": {
   "scenario_vi": "Gọi đặt lịch khám răng rồi xin đổi giờ",
-  "role": "lễ tân phòng khám"
+  "role": "lễ tân phòng khám",
+  "scene": "I call to book a dentist appointment, then ask to change the time",
+  "you": "the clinic receptionist",
+  "earlier": [
+   "I'm seeing the dentist on Monday.",
+   "Are you doing anything tonight?",
+   "I was cooking when the phone rang.",
+   "While I was walking home, it started to rain."
+  ]
  },
  "pron": {
   "title": "Cụm phụ âm cuối -nd, -st, -ks",
   "explain": "and, last, thanks: đọc đủ cả hai âm cuối. Người Việt hay đọc thiếu một âm, ví dụ last thành las.",
+  "coach": "ending sounds -nd, -st and -ks. I often drop one of them",
   "words": [
    {
     "id": "w16-01",

@@ -424,11 +424,20 @@
  },
  "speaking": {
   "scenario_vi": "Chơi trò \"tôi chưa bao giờ\" để luyện phân từ",
-  "role": "một người bạn đang chơi trò chơi với tôi"
+  "role": "một người bạn đang chơi trò chơi với tôi",
+  "scene": "We play the game \"Never have I ever\"",
+  "you": "a friend playing the game with me",
+  "earlier": [
+   "Have you ever been abroad?",
+   "Have you ever tried sushi?",
+   "If it rains, we'll stay home.",
+   "If you study hard, you'll pass."
+  ]
  },
  "pron": {
   "title": "Rút gọn 've và 's",
   "explain": "I've, we've: thêm âm /v/ thật nhẹ sau đại từ. he's, she's: thêm âm /z/. Bỏ mất âm này là người nghe tưởng bạn nói thì khác.",
+  "coach": "the light /v/ in I've and we've, and the /z/ in he's and she's",
   "words": [
    {
     "id": "w21-01",

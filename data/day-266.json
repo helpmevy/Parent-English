@@ -440,11 +440,20 @@
  },
  "speaking": {
   "scenario_vi": "Giải đáp thắc mắc cho người mới sang Việt Nam",
-  "role": "một người bạn ngoại quốc đang bỡ ngỡ"
+  "role": "một người bạn ngoại quốc đang bỡ ngỡ",
+  "scene": "I answer your questions about life in Vietnam",
+  "you": "a foreign friend who just moved here",
+  "earlier": [
+   "Let's keep the plan flexible.",
+   "We'd better book the rooms in advance.",
+   "The elevator is old. However, it still works.",
+   "It's unsafe, and therefore we should replace it."
+  ]
  },
  "pron": {
   "title": "Âm cuối làm nguyên âm dài hay ngắn",
   "explain": "Trước âm cuối rung như /b/, /d/, /g/, /v/, /z/, nguyên âm đọc dài hơn: bag dài, back ngắn. Người nghe phân biệt hai từ nhờ độ dài đó, và âm cuối vẫn phải đọc.",
+  "coach": "vowels are longer before voiced endings. \"Bag\" is longer than \"back\"",
   "words": [
    {
     "id": "w45-01",

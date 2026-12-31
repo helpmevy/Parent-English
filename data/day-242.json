@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Nhặt được đồ bỏ quên và tìm chủ nhân",
-  "role": "nhân viên ở bàn lễ tân"
+  "role": "nhân viên ở bàn lễ tân",
+  "scene": "I found something and want to find its owner",
+  "you": "the front desk clerk",
+  "earlier": [
+   "My uncle Nam, who lives in Hue, is a veteran.",
+   "This is our old house, which my grandfather built.",
+   "How is your daughter doing in school?",
+   "She's good at math, but she doesn't pay attention."
+  ]
  },
  "pron": {
   "title": "Ngắt nghỉ ở dấu phẩy",
   "explain": "Khi liệt kê, lên giọng nhẹ ở mỗi món và xuống giọng ở món cuối để người nghe biết bạn đã nói xong. Phần thêm vào giữa hai dấu phẩy thì nghỉ ngắn trước và sau, đọc thấp giọng hơn.",
+  "coach": "the intonation of lists. The voice goes up a little on each item and down on the last one",
   "words": [
    {
     "id": "w41-01",

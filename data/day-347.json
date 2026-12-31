@@ -440,11 +440,20 @@
  },
  "speaking": {
   "scenario_vi": "Chỉ cách đọc sách tiếng Anh mà không bỏ cuộc",
-  "role": "một người muốn đọc nhưng hay nản"
+  "role": "một người muốn đọc nhưng hay nản",
+  "scene": "I explain how to read English books without giving up",
+  "you": "someone who wants to read but often gets discouraged",
+  "earlier": [
+   "I watch with English subtitles.",
+   "The acting was brilliant, but the ending dragged.",
+   "Money can't buy everything.",
+   "Up to a point, more money does help."
+  ]
  },
  "pron": {
   "title": "Ngữ điệu khi trình bày",
   "explain": "Xuống giọng dứt khoát khi hết ý, giữ giọng hơi cao khi còn nói tiếp. Đều đều một giọng khiến người nghe lơ đãng dù câu cú đúng hết.",
+  "coach": "intonation for presenting: down when an idea is finished, a little up when more is coming",
   "words": [
    {
     "id": "w58-01",

@@ -7,7 +7,7 @@ function today(){
 }
 const emptyState=()=>({days:{},backup:today(),speed:1,size:16})
 let state=peRead()||emptyState()
-let lessons={},titles=[],roadmap=null,total=360,day=1,tab=0,session=-1,index=0,chosen=[],left=-1,paired=[],reviews=[],shown=false,playRun=0,timer,stamp=today()
+let lessons={},titles=[],roadmap=null,total=360,day=1,tab=0,session=-1,index=0,chosen=[],left=-1,paired=[],reviews=[],shown=false,playRun=0,timer,stamp=today(),redo=0
 // Part numbers are stored in progress, so they never change. `order` is only how they are shown:
 // A vocabulary (0), B grammar (1), C listen-read-write (4), D review (2), E speaking (3).
 const order=[0,1,4,2,3], letters='ABDEC', needed=order.length
@@ -127,6 +127,38 @@ function streak(){
  const {run,best}=streakHistory()
  return [run,best]
 }
+// ---------- studying a past date again ----------
+// `redo` is the calendar date being studied again, or 0. state.redo keeps the parts done for it, by date and lesson,
+// and state.made lists the dates completed this way. Streaks and the opening of lessons do not depend on them.
+const greenDates=()=>new Set([...complete(),...state.made||[]])
+const shortDate=t=>{const x=new Date(t*86400000);return x.getUTCDate()+'/'+(x.getUTCMonth()+1)}
+// The lessons studied on a date, or the one that was due when the app was only opened.
+function lessonsOn(t){
+ const found=Object.keys(state.days).map(Number).filter(n=>Object.values(rec(n).parts).includes(t))
+ if(found.length||t>=today()||!state.activity?.[t])return found
+ return [Math.min(total,complete().filter(d=>d<t).length+1)]
+}
+// Parts that count for the date: an unfinished lesson keeps all it has, a finished one only what was done that day.
+// A date that is already complete starts again from nothing.
+function redone(t,n){
+ const r=rec(n),parts=Object.keys(r.parts||{}).map(Number)
+ const had=!r.date?parts:greenDates().has(t)?[]:parts.filter(i=>r.parts[i]===t)
+ return new Set([...had,...state.redo?.[t]?.[n]||[]])
+}
+async function relearn(t,n){
+ if(!await load(n))return toast('Cần có mạng để mở bài '+n)
+ if(rec(n).date&&!state.redo?.[t]?.[n])rec(n).steps={}
+ go(0,n,t)
+}
+// Keeps a finished part. Returns true once the whole lesson has been done again.
+function keepRedo(done){
+ const lessonsAgain=((state.redo??={})[redo]??={})
+ if(done.size<needed){lessonsAgain[day]=[...done];return false}
+ delete lessonsAgain[day]
+ if(!Object.keys(lessonsAgain).length)delete state.redo[redo]
+ if(!greenDates().has(redo))(state.made??=[]).push(redo)
+ return true
+}
 const dayLabels=['Chưa vào app','Đã điểm danh','Đang học','Hoàn thành','Đóng băng']
 function freezePanel(left){
  return `<details class="freezePanel">
@@ -142,7 +174,7 @@ function studyCalendar(selected=today()){
  const monthStart=offset=>Date.UTC(year,month+offset,1)/86400000
  const first=monthStart(0),next=monthStart(1)
  const padding=(new Date(first*86400000).getUTCDay()+6)%7
- const completed=new Set(complete())
+ const completed=greenDates()
  const {frozen,left}=streakHistory(now)
  const level=t=>frozen.has(t)?4:completed.has(t)?3:state.activity?.[t]||0
  const days=range(next-first).map(i=>first+i)
@@ -154,11 +186,12 @@ function studyCalendar(selected=today()){
  const cells=days.map(t=>`<button type="button" onclick="browseCalendar(this,${t})"
    aria-label="${fmt(t)} · ${label(t)}" aria-pressed="${t===selected}"
    ${t===now?'aria-current="date"':''} class="${t>now?'future':'status'+level(t)}">${t-first+1}${frozen.has(t)?'<span aria-hidden="true">❄</span>':''}</button>`).join('')
- const parts=[]
- for(const [number,r] of Object.entries(state.days)){
-   const codes=Object.entries(r.parts).filter(([,t])=>t===selected).map(([i])=>letters[i]).sort()
-   if(codes.length)parts.push('Bài '+number+' · Đã xong phiên '+codes.join(', '))
- }
+ const rows=lessonsOn(selected).map(n=>{
+   const r=rec(n),codes=order.filter(i=>r.parts?.[i]===selected).map(i=>letters[i]),again=state.redo?.[selected]?.[n]
+   const note=again?'Đang học lại: '+again.length+'/'+needed+' phiên':state.made?.includes(selected)?'Đã học lại xong':codes.length?'Đã xong phiên '+codes.join(', '):'Chưa xong phiên nào'
+   return `<div class="relearn"><div><strong>Bài ${n} · ${escapeHTML(titles[n-1])}</strong><small>${note}</small></div>
+   ${selected<now||r.date?btn(again?'Học tiếp':'Học lại','relearn('+selected+','+n+')'):''}</div>`
+ }).join('')
  return `<section class="calendar" aria-label="Lịch học">
    <div class="monthBar">${controls(monthStart(-1),'Tháng trước',icon(13))}
    <strong>Tháng ${month+1} năm ${year}</strong>
@@ -167,9 +200,9 @@ function studyCalendar(selected=today()){
    ${'<span></span>'.repeat(padding)}${cells}</div>
    <div class="dayInfo" aria-live="polite"><div><strong>${fmt(selected)}</strong>
    <small>${selected===now?'Hôm nay · ':''}${label(selected)}</small>
-   ${frozen.has(selected)?'<small>Đã dùng 1 lượt giữ chuỗi. Không cộng ngày học.</small>':''}
-   ${parts.map(s=>'<small>'+s+'</small>').join('')}</div>
+   ${frozen.has(selected)?'<small>Đã dùng 1 lượt giữ chuỗi. Không cộng ngày học.</small>':''}</div>
    ${selected===now?'':controls(now,'Về hôm nay','Hôm nay')}</div>
+   ${rows}
    <div class="monthTotals"><span><b>${attended}</b> ngày điểm danh</span><span><b>${finished}</b> ngày hoàn thành</span></div>
    ${calendarLegend()}
    ${freezePanel(left)}
@@ -196,11 +229,16 @@ function slim(){
  for(const r of all.slice(0,-30))delete r.text
  for(const r of all.slice(0,-60))if(r.note?.length>120)r.note=r.note.slice(0,120)
 }
-window.peApplyState=next=>{
+// Progress can arrive at any moment: the network is back, or another phone has saved.
+// A session on screen stays as it is, because drawing it again would wipe the words being typed.
+window.peApplyState=(next,newcomer)=>{
+ const due=current()
  state=next||emptyState()
  checkIn()
  showStreak()
- if(titles.length){if(tab===0&&day!==current())start();else render()}
+ if(!titles.length||session>=0&&!newcomer)return
+ // Move on to the lesson of the day, but stay on an older one that was opened on purpose.
+ if(newcomer||tab===0&&!redo&&day===due&&day!==current())start();else render()
 }
 function toast(s){clearTimeout(timer);$('aside').textContent=s;timer=setTimeout(()=>$('aside').textContent='',3500)}
 const file=n=>'data/day-'+String(n).padStart(3,'0')+'.json?v=360'
@@ -223,8 +261,8 @@ async function start(){
 
  }catch{main.textContent='Không tải được dữ liệu. Hãy mở qua GitHub Pages hoặc máy chủ cục bộ rồi tải lại.'}
 }
-function go(t,n=current()){
- tab=t;day=n;session=-1;render();scrollTo(0,0)
+function go(t,n=current(),again=0){
+ tab=t;day=n;redo=again;session=-1;render();scrollTo(0,0)
  if(t===0)warm().catch(()=>{})
 }
 function needsReview(n,lesson,t){
@@ -234,7 +272,7 @@ function needsReview(n,lesson,t){
  return lesson.review_from.includes(n)||
    [1,3,7,14,30].some(gap=>start+gap<=t&&start+gap>(rec(n).reviewed||0))
 }
-async function warm(first=day){
+async function warm(first=day,updated=false){
  if(!navigator.serviceWorker||!navigator.onLine)return
  const reg=await navigator.serviceWorker.ready
  const target=lessons[first]
@@ -247,7 +285,8 @@ async function warm(first=day){
  const known=lessons[n]
  const d=await load(n)
  if(!d)continue
- if(known&&!await caches.match(new URL(file(n),location.href)))await fetch(file(n)).catch(()=>{})
+ // During an update the store found here can be the old one, which is about to be deleted.
+ if(updated||known&&!await caches.match(new URL(file(n),location.href)))await fetch(file(n)).catch(()=>{})
  const items=[...d.vocab,...d.patterns],pictures=[d.hero,...d.vocab.flatMap(v=>[v.emoji,...v.scene||[]])],extra=[]
  if(n>=first){
    items.push(...d.skills.listening.lines,...d.pron?.words||[])
@@ -316,27 +355,28 @@ function place(n){
 const weekOf=n=>Math.min(5,Math.floor((n-1)%30/6)+1)
 
 function home(){
- const d=lessons[day],r=rec(day),done=!!r.date,k=done?needed:count(day),dates=complete()
+ const d=lessons[day],r=rec(day),again=redo&&redone(redo,day),done=!again&&!!r.date,k=again?again.size:done?needed:count(day),dates=complete()
+ const got=i=>again?again.has(i):r.parts?.[i]
  if(!d)return `<div class="box center empty">${art('🚀')}<h2>Ngày ${day} · ${escapeHTML(titles[day-1])}</h2><p>Chưa tải được bài học. Kiểm tra mạng hoặc thử lại sau.</p>${btn('Tải lại','location.reload()')}${day>1?btn('Xem lại bài trước','go(1)','primary'):''}</div>`
- const next=order.find(i=>!r.parts?.[i]),more=day===current()?extra():0
+ const next=order.find(i=>!got(i)),more=!again&&day===current()?extra():0
  const phrase=quoteFor(d)
  const words=d.set?'từ có hình: '+d.set.toLowerCase():d.type==='test'?'từ của cả tháng':'từ có hình · phát âm'
  const desc=[d.vocab.length+' '+words,d.patterns.length+' mẫu câu · '+d.exercises.length+' bài tập','Ôn lại từ và câu cũ','Luyện nói theo tình huống','Hội thoại, bài đọc, '+(d.skills.free?'tự viết':d.skills.writing.length+' câu viết')]
  const goal=d.type==='test'?'Kiểm tra từ, ngữ pháp, nghe, đọc, viết và nói của cả tháng.':d.goal.replace(/^Cuối ngày bạn có thể: */i,'')
- const status=i=>r.parts?.[i]?icon(14)+' Xong':minutesFor(day,i)+' phút'
+ const status=i=>got(i)?icon(14)+' Xong':minutesFor(day,i)+' phút'
  return `<div class="dashboard"><section>
  <section class="hero"><div class="heroArt"></div>
  <div class="heroText"><div class="eyebrow"><span class="badge">NGÀY ${String(day).padStart(2,'0')} / ${total}</span><span class="level">${d.level}</span></div>
  <h1>${d.title}</h1><p>${goal.charAt(0).toUpperCase()+goal.slice(1)}</p>
- ${btn((more?'Học thêm bài '+more:done?'Xem lộ trình':k||rec(day).steps?.[next]?'Học tiếp':'Bắt đầu học')+icon(10),more?'studyMore()':done?'go(1)':'openPart('+next+')','primary')}</div></section>
- <div class="row heading"><h2>${day===current()?'Phiên học hôm nay':'Các phiên học'}</h2><span>${icon(11)} ${order.reduce((s,i)=>s+minutesFor(day,i),0)} phút</span></div>
- <div class="tasks">${order.map(i=>btn(`<i>${art(taskArt[i])}</i><span class="taskInfo"><small>PHIÊN ${letters[i]}</small><strong>${tasks[i]}</strong><small>${desc[i]}</small></span><span class="duration">${status(i)}</span><span class="open">${icon(12)}</span>`,'openPart('+i+')','task t'+i+(r.parts?.[i]?' done':''))).join('')}</div>
+ ${btn((more?'Học thêm bài '+more:done?'Xem lộ trình':k||rec(day).steps?.[next]?'Học tiếp':again?'Học lại':'Bắt đầu học')+icon(10),more?'studyMore()':done?'go(1)':'openPart('+next+')','primary')}</div></section>
+ <div class="row heading"><h2>${again?'Học lại'+(greenDates().has(redo)?'':' cho ngày '+shortDate(redo)):day===current()?'Phiên học hôm nay':'Các phiên học'}</h2><span>${icon(11)} ${order.reduce((s,i)=>s+minutesFor(day,i),0)} phút</span></div>
+ <div class="tasks">${order.map(i=>btn(`<i>${art(taskArt[i])}</i><span class="taskInfo"><small>PHIÊN ${letters[i]}</small><strong>${tasks[i]}</strong><small>${desc[i]}</small></span><span class="duration">${status(i)}</span><span class="open">${icon(12)}</span>`,'openPart('+i+')','task t'+i+(got(i)?' done':''))).join('')}</div>
  </section>
  <section class="side"><div class="box tracking">
- <div class="row"><h2>Tiến độ ${day===current()?'hôm nay':'ngày '+day}${peWho()}</h2>${btn(icon(2),'go(2)','flat report')}</div>
+ <div class="row"><h2>Tiến độ ${again?'học lại':day===current()?'hôm nay':'ngày '+day}${peWho()}</h2>${btn(icon(2),'go(2)','flat report')}</div>
  <div class="radial-progress" role="progressbar" aria-label="Hoàn thành" aria-valuenow="${k*20}" style="--value:${20*k}"><strong>${20*k}%</strong><small>${done?'Hoàn thành':k+' / '+needed+' phiên'}</small></div>
  ${scoreNote(d)}
- ${studyCalendar()}
+ ${studyCalendar(redo||today())}
  <div class="journey"><div class="row"><strong>Lộ trình 1 năm</strong><small>${dates.length}/${total}</small></div><progress value="${dates.length}" max="${total}"></progress>
  <small>${place(day)}</small>
  ${done?`<small>${day===total?'Bạn đã về đích!':day!==current()?'Đang xem bài đã học.':more?'Hoàn thành! Bài mới mở vào ngày mai. Còn sức thì học thêm luôn.':'Hôm nay đã học đủ '+perDay+' bài. Nghỉ cho nhớ lâu, mai học tiếp nhé.'}</small>`:''}</div></div>
@@ -434,16 +474,19 @@ function step(delta){
  edit().steps[session]=index;save();resetQuestion();render();scrollTo(0,0)
 }
 function finish(){
- const r=edit(),fresh=!r.parts[session]
+ const r=edit(),fresh=!r.parts[session],date=redo,again=redo&&redone(redo,day).add(session)
  if(session===2){for(const n of r.queue||[])if(Number.isInteger(n)&&n>0&&n<day)rec(n).reviewed=today();delete r.queue}
  if(session===1||session===4)scorePart(r)
  r.parts[session]??=today();delete r.steps[session]
  if(!r.date)r.v=2
  const win=fresh&&!r.date&&count(day)>=needed
  if(win)r.date=today()
- checkIn(true);save();go(0,day)
- tone(win?'finish':'right');if(win){
- toast('🎉 Hoàn thành ngày '+day+'! Tuyệt lắm!')
+ const old=!greenDates().has(date),over=again&&keepRedo(again)
+ checkIn(true);save();go(0,day,over?0:date)
+ // Show the date that has just been completed.
+ if(over)$('.calendar').outerHTML=studyCalendar(date)
+ tone(win||over?'finish':'right');if(win||over){
+ toast(over?'🎉 Đã học lại xong bài '+day+(old?'. Ngày '+shortDate(date)+' đã hoàn thành!':'!'):'🎉 Hoàn thành ngày '+day+'! Tuyệt lắm!')
  for(let i=0;i<64;i++){
  let p=document.createElement('i');p.className='confetti'
  p.style.cssText='left:'+Math.random()*98+'%;background:'+['#f5b343','#21b08c','#ed747b','#8a94ec'][i%4]+';animation-delay:'+Math.random()+'s'
@@ -551,35 +594,44 @@ function grammar(d){
 
 // ---------- E: speaking with an AI app ----------
 const platform=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)?'ios':/Android/i.test(navigator.userAgent)?'android':'web'
-// [name, iPhone app scheme, web address, Android package]
-const assistants=[['ChatGPT','chatgpt://','chatgpt.com/','com.openai.chatgpt'],['Claude','claude://','claude.ai/new','com.anthropic.claude'],['Gemini','googlegemini://','gemini.google.com/app','com.google.android.apps.bard']]
-function appLink([,scheme,path,pack]){
- if(platform==='ios')return scheme
+// [name, web address, takes the prompt from the link, iPhone scheme, Android scheme, Android package]
+// Gemini ignores a prompt in its link, so there it still has to be pasted.
+const assistants=[['ChatGPT','chatgpt.com/',true,'chatgpt','https','com.openai.chatgpt'],['Claude','claude.ai/new',true,'claude','claude','com.anthropic.claude'],['Gemini','gemini.google.com/app',false,'googlegemini','https','com.google.android.apps.bard']]
+// A note cut in the middle of an emoji leaves half a character, which cannot go into a link.
+const webLink=([,path,fills],prompt)=>'https://'+path+(fills?'?q='+encodeURIComponent(prompt.replace(/\p{Cs}/gu,'')):'')
+function appLink(a,prompt){
+ const [,,fills,ios,android,pack]=a,web=webLink(a,prompt),rest=web.replace('https://','')
+ if(platform==='ios')return ios+'://'+(fills?rest:'')
  // Android opens the installed app, or the web page when it is missing.
- if(platform==='android')return 'intent://'+path+'#Intent;scheme=https;package='+pack+';S.browser_fallback_url='+encodeURIComponent('https://'+path)+';end'
- return 'https://'+path
+ if(platform==='android')return 'intent://'+rest+'#Intent;scheme='+android+';package='+pack+';S.browser_fallback_url='+encodeURIComponent(web)+';end'
+ return web
 }
 function recentNotes(){
  const notes=[]
- for(let n=day;n>0&&notes.length<3;n--){const note=rec(n).note?.trim();if(note)notes.push('Ngày '+n+': '+note.slice(0,300))}
+ for(let n=day;n>0&&notes.length<3;n--){const note=englishPieces(rec(n).note);if(note)notes.push('Day '+n+': '+note.slice(0,300))}
  return notes
 }
+// The learner asks for help in English too, so the AI never slips into a Vietnamese accent.
+const askAI=[['Vietnamese, please.','Giải thích bằng tiếng Việt'],['American accent, please.','Đọc lại cho chuẩn giọng Mỹ'],["Let's continue.",'Nói tiếp khi AI dừng sớm'],["Let's stop.",'Kết thúc buổi nói']]
 function speaking(d){
- const past=(d.review_from?.length?d.review_from:[day-1,day-7]).filter(n=>n>0&&n<day).map(n=>titles[n-1])
- const talk=speakingSession(d,recentNotes(),past,rec(day).text?.trim())
+ const talk=speakingSession(d,recentNotes(),rec(day).text?.trim())
  return `<div class="box talk"><label>${art('💬')} TÌNH HUỐNG</label><h2>${escapeHTML(talk.scenario)}</h2>
+ ${talk.role?`<p>AI đóng vai ${escapeHTML(talk.role)}.</p>`:''}
  <section class="agenda"><strong>${talk.plan.length} phần · ${talk.minutes} phút</strong>
  ${talk.plan.map(([title,t])=>`<div class="row"><span>${title}</span><b>${t} phút</b></div>`).join('')}</section>
  <h3>1. Mở ứng dụng AI để luyện nói</h3>
- <p>Bấm một nút: bài tự chép prompt rồi mở ứng dụng. Trong ô chat, giữ ngón tay, chọn <b>Dán</b>, gửi đi rồi bật chế độ nói.</p>
- <div class="apps">${assistants.map(a=>`<a class="${a[0]}" href="${appLink(a)}" ${platform==='web'?'target="_blank" rel="noopener"':''} onclick="copyPrompt()">${a[0]} ${icon(35)}</a>`).join('')}</div>
- ${platform==='web'?'':`<p class="fallback"><small>Chưa cài ứng dụng? Mở bản web: ${assistants.map(a=>`<a href="https://${a[2]}" target="_blank" rel="noopener" onclick="copyPrompt()">${a[0]}</a>`).join(' · ')}</small></p>`}
+ <p>Bấm <b>ChatGPT</b> hoặc <b>Claude</b>: prompt của bài tự điền vào ô chat. Bạn bấm gửi, bật chế độ nói rồi chào <b>“Hello!”</b></p>
+ <div class="apps">${assistants.map(a=>`<a class="${a[0]}" href="${appLink(a,talk.prompt)}" ${platform==='web'?'target="_blank" rel="noopener"':''} onclick="copyPrompt(${a[2]})">${a[0]} ${icon(35)}</a>`).join('')}</div>
+ <p><small>Gemini không nhận prompt điền sẵn: giữ ngón tay ở ô nhập, chọn <b>Dán</b> rồi gửi. Ứng dụng khác mở ra mà ô chat trống thì cũng dán như vậy.</small></p>
+ ${platform==='web'?'':`<p class="fallback"><small>Chưa cài ứng dụng? Mở bản web: ${assistants.map(a=>`<a href="${webLink(a,talk.prompt)}" target="_blank" rel="noopener" onclick="copyPrompt(${a[2]})">${a[0]}</a>`).join(' · ')}</small></p>`}
+ <section class="agenda say"><strong>AI chỉ nói tiếng Anh, câu ngắn. Khi cần, bạn nói:</strong>
+ ${askAI.map(([say,why])=>`<div class="row"><b>“${say}”</b><div>${why}</div></div>`).join('')}</section>
+ <p><small>Lần đầu dùng: vào cài đặt giọng nói của ChatGPT hoặc Claude, chọn ngôn ngữ English.</small></p>
  <details><summary>Xem prompt ngày ${day}</summary><textarea id="prompt" rows="9" readonly>${escapeHTML(talk.prompt)}</textarea></details>
- ${btn(icon(23)+' Chỉ sao chép prompt','copyPrompt()','wide')}
- <p><small>Nếu AI dừng khi bạn chưa tập đủ, hãy nói “Tiếp tục và đổi vai nhé”.</small></p></div>
- <div class="box"><h3>2. Tự đánh giá</h3><small>Chọn số sao. Dán đoạn GHI CHÚ của AI vào ô dưới để buổi sau được luyện lại đúng lỗi đó.</small>
+ ${btn(icon(23)+' Chỉ sao chép prompt','copyPrompt()','wide')}</div>
+ <div class="box"><h3>2. Tự đánh giá</h3><small>Chọn số sao. Thoát chế độ nói rồi nhắn “notes”: AI viết nhận xét. Dán đoạn NOTES vào ô dưới để buổi sau được luyện lại đúng lỗi đó.</small>
  <div class="wrap stars">${range(5).map(i=>`<button class="flat" aria-label="${i+1} sao" onclick="rateTalk(${i+1})">${i<(rec(day).stars||0)?art('⭐'):icon(32)}</button>`).join('')}</div>
- <textarea maxlength="500" placeholder="Điều mình hay sai hôm nay" oninput="edit().note=this.value;save()">${escapeHTML(rec(day).note)}</textarea>
+ <textarea maxlength="500" placeholder="Ví dụ: I fine → I’m fine" oninput="edit().note=this.value;save()">${escapeHTML(rec(day).note)}</textarea>
  ${btn(icon(26)+' Tôi đã nói xong','finish()','primary wide')}</div>`
 }
 
@@ -717,14 +769,15 @@ function showAnswer(){
 function study(){
  const d=lessons[day]
  const body=[vocabulary,grammar,review,speaking,skills][session](d)
- return `<section class="study"><div class="row studyTop">${btn(icon(13)+'Ngày '+day,'go(0,day)','flat')}<small>${minutesFor(day,session)} phút</small></div><h1 class="sessionTitle">${art(taskArt[session])}${tasks[session]}</h1>${body}</section>`
+ return `<section class="study"><div class="row studyTop">${btn(icon(13)+'Ngày '+day,'go(0,day,redo)','flat')}<small>${minutesFor(day,session)} phút</small></div><h1 class="sessionTitle">${art(taskArt[session])}${tasks[session]}</h1>${body}</section>`
 }
 function rateTalk(value){
  edit().stars=value;save();tone('star')
  document.querySelectorAll('.stars button').forEach((b,i)=>b.innerHTML=i<value?art('⭐'):icon(32))
 }
-function copyPrompt(){
- const box=$('#prompt'),done=()=>toast('Đã chép prompt. Dán vào ô chat.')
+function copyPrompt(filled){
+ // The copy stays as a safety net for an app that opens with an empty box.
+ const box=$('#prompt'),done=()=>toast(filled?'Prompt đã điền sẵn. Nếu ô chat trống, hãy dán.':'Đã chép prompt. Dán vào ô chat.')
  const fallback=()=>{
  box.closest('details').open=true;box.select()
  if(document.execCommand('copy'))done();else toast('Chọn Sao chép từ vùng văn bản đã chọn')
@@ -874,6 +927,10 @@ async function restoreFile(f){
  if(s.activity!==undefined&&(!s.activity||typeof s.activity!=='object'||Array.isArray(s.activity)||
    Object.entries(s.activity).some(([d,v])=>!/^\d+$/.test(d)||Number(d)<1||Number(d)>today()||![1,2].includes(v))))throw Error()
  if(![16,18,20].includes(s.size)||![1,.75].includes(s.speed)||!Number.isInteger(s.backup)||(s.unlocked!==undefined&&(!Number.isInteger(s.unlocked)||s.unlocked<1||s.unlocked>total))||!s.days||Array.isArray(s.days)||typeof s.days!=='object')throw Error()
+ const dayNumber=d=>Number.isInteger(d)&&d>0&&d<=today()
+ if(s.made!==undefined&&(!Array.isArray(s.made)||!s.made.every(dayNumber)))throw Error()
+ if(s.redo!==undefined&&(!s.redo||typeof s.redo!=='object'||Object.entries(s.redo).some(([d,x])=>!dayNumber(Number(d))||!x||typeof x!=='object'||
+   Object.values(x).some(list=>!Array.isArray(list)||!list.every(i=>order.includes(i))))))throw Error()
  let prev=0,n=0
  for(const [id,r] of Object.entries(s.days)){
  if(id!==String(++n)||n>total||prev===null||!r.steps||!r.parts||Array.isArray(r.parts)||Array.isArray(r.steps)||typeof r.steps!=='object'||typeof r.parts!=='object')throw Error()
@@ -914,6 +971,6 @@ onVisible()
 if('serviceWorker' in navigator){
  navigator.serviceWorker.register('sw.js').catch(()=>toast('Chưa bật được chế độ ngoại tuyến'))
  // An update starts with an empty offline store, so fill it again for the days ahead.
- navigator.serviceWorker.addEventListener('controllerchange',()=>warm().catch(()=>{}))
+ navigator.serviceWorker.addEventListener('controllerchange',()=>warm(day,true).catch(()=>{}))
 }
 start()

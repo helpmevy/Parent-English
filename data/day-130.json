@@ -424,11 +424,20 @@
  },
  "speaking": {
   "scenario_vi": "Làm quen qua sở thích: hỏi bao lâu, từ bao giờ",
-  "role": "một thành viên mới ở câu lạc bộ"
+  "role": "một thành viên mới ở câu lạc bộ",
+  "scene": "We talk about our hobbies: how long, and since when",
+  "you": "a new club member",
+  "earlier": [
+   "I've lived here for ten years.",
+   "She's worked there since 2015.",
+   "He's gone to lunch.",
+   "I've been to that cave twice."
+  ]
  },
  "pron": {
   "title": "Âm /æ/ và /ɛ/",
   "explain": "/æ/ trong bad: há miệng rộng, kéo khóe môi sang hai bên, đọc hơi dài. /ɛ/ trong bed: miệng mở vừa, đọc gọn như e tiếng Việt. Đừng đọc hai từ giống nhau.",
+  "coach": "/æ/ as in bad and /ɛ/ as in bed",
   "words": [
    {
     "id": "w22-01",

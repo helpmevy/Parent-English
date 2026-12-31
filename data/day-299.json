@@ -447,11 +447,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể một ngày rối ren mà kết thúc có hậu",
-  "role": "một người nghe thích chuyện hài"
+  "role": "một người nghe thích chuyện hài",
+  "scene": "I tell you about a messy day with a happy ending",
+  "you": "a listener who loves funny stories",
+  "earlier": [
+   "Let's call it a day.",
+   "Are you pulling my leg?",
+   "I see your point, but I don't agree.",
+   "That's true up to a point."
+  ]
  },
  "pron": {
   "title": "Những từ hay bị đọc sai",
   "explain": "Nhiều từ quen bị lược âm: comfortable chỉ còn ba âm tiết, vegetable đọc /ˈvedʒtəbəl/, clothes chỉ có một âm tiết, nghe gần như close. Hãy nghe rồi bắt chước, đừng đọc theo mặt chữ.",
+  "coach": "words that are shorter than they look, as in comfortable, vegetable and clothes",
   "words": [
    {
     "id": "w50-01",

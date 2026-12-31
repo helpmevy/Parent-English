@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể lần suýt lỡ một việc lớn",
-  "role": "một người bạn cứ hỏi dồn \"rồi sao nữa\""
+  "role": "một người bạn cứ hỏi dồn \"rồi sao nữa\"",
+  "scene": "I tell you how I almost missed something important",
+  "you": "a friend who keeps asking \"And then?\"",
+  "earlier": [
+   "When I arrived, the train had already left.",
+   "I realized I had forgotten my keys.",
+   "Can you put away the shoes?",
+   "We've run out of laundry detergent."
+  ]
  },
  "pron": {
   "title": "Âm /ŋ/ cuối",
   "explain": "sing, long, going: cuống lưỡi chạm ngạc mềm, không bật thêm g hay k và đừng đọc thành n.",
+  "coach": "final /ŋ/, as in sing, long and going",
   "words": [
    {
     "id": "w35-01",

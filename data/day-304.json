@@ -437,11 +437,20 @@
  },
  "speaking": {
   "scenario_vi": "Kết thúc bài trình bày và nhận câu hỏi",
-  "role": "một người nghe có vài câu hỏi"
+  "role": "một người nghe có vài câu hỏi",
+  "scene": "I end a presentation and take questions",
+  "you": "a listener with a few questions",
+  "earlier": [
+   "If you look at the top left, you'll see our sales.",
+   "The dotted line shows last year.",
+   "The test was a piece of cake.",
+   "I'm feeling a bit under the weather."
+  ]
  },
  "pron": {
   "title": "Ôn lại /θ/ và /ð/",
   "explain": "Đầu lưỡi chạm nhẹ giữa hai hàm răng. /θ/ chỉ có hơi như trong think, /ð/ rung dây thanh như trong this. Đừng thay bằng t, s, d hay z.",
+  "coach": "the two \"th\" sounds again, /θ/ in think and /ð/ in this",
   "words": [
    {
     "id": "w51-01",

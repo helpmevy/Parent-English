@@ -439,11 +439,20 @@
  },
  "speaking": {
   "scenario_vi": "Bàn một bộ phim vừa xem với người chưa xem",
-  "role": "một người bạn đang phân vân mua vé"
+  "role": "một người bạn đang phân vân mua vé",
+  "scene": "I talk about a movie I just saw without giving away the ending",
+  "you": "a friend deciding whether to buy a ticket",
+  "earlier": [
+   "I listen to a short episode on the bus.",
+   "I usually get the gist, but not every word.",
+   "The pace of life is much slower here.",
+   "In a close-knit village, everyone knows your business."
+  ]
  },
  "pron": {
   "title": "Ngữ điệu khi trình bày",
   "explain": "Xuống giọng dứt khoát khi hết ý, giữ giọng hơi cao khi còn nói tiếp. Đều đều một giọng khiến người nghe lơ đãng dù câu cú đúng hết.",
+  "coach": "intonation for presenting: down when an idea is finished, a little up when more is coming",
   "words": [
    {
     "id": "w58-01",

@@ -279,10 +279,7 @@
     "the"
    ],
    "answer": "the dotted line shows last year",
-   "show": "The dotted line shows last year.",
-   "also": [
-    "last year the dotted line shows"
-   ]
+   "show": "The dotted line shows last year."
   },
   {
    "type": "type",
@@ -439,11 +436,20 @@
  },
  "speaking": {
   "scenario_vi": "Giải thích biểu đồ cho ban giám đốc",
-  "role": "một giám đốc hay hỏi số đó nghĩa là gì"
+  "role": "một giám đốc hay hỏi số đó nghĩa là gì",
+  "scene": "I explain a chart to the directors",
+  "you": "a director who keeps asking what the numbers mean",
+  "earlier": [
+   "Now let's move on to costs.",
+   "As I mentioned earlier, demand is growing.",
+   "Let's take a break. You've done enough.",
+   "Can I have a word with you?"
+  ]
  },
  "pron": {
   "title": "Ôn lại /θ/ và /ð/",
   "explain": "Đầu lưỡi chạm nhẹ giữa hai hàm răng. /θ/ chỉ có hơi như trong think, /ð/ rung dây thanh như trong this. Đừng thay bằng t, s, d hay z.",
+  "coach": "the two \"th\" sounds again, /θ/ in think and /ð/ in this",
   "words": [
    {
     "id": "w51-01",

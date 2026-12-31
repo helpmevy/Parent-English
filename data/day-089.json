@@ -424,11 +424,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể kỷ niệm đáng nhớ nhất và trả lời câu hỏi",
-  "role": "một người bạn chăm chú lắng nghe"
+  "role": "một người bạn chăm chú lắng nghe",
+  "scene": "I tell you my best memory and answer your questions",
+  "you": "a friend who listens closely",
+  "earlier": [
+   "I'm so sorry. I broke your vase.",
+   "I lost my keys on the way home.",
+   "I'd like to open an account.",
+   "What's the exchange rate today?"
+  ]
  },
  "pron": {
   "title": "Cụm phụ âm đầu st, sp, sk",
   "explain": "stop, sport, school: đọc /s/ rồi vào ngay phụ âm sau, không chèn nguyên âm thành sờ-top.",
+  "coach": "starting sounds st, sp and sk. I often put an extra vowel in the middle",
   "words": [
    {
     "id": "w15-01",

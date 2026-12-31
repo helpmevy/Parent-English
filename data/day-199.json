@@ -436,11 +436,20 @@
  },
  "speaking": {
   "scenario_vi": "Chia nhau dọn nhà gấp trước khi khách đến",
-  "role": "người nhà cùng dọn"
+  "role": "người nhà cùng dọn",
+  "scene": "We clean the house in a hurry before our guests arrive",
+  "you": "a family member cleaning with me",
+  "earlier": [
+   "Most of it is exported.",
+   "Don't click on that link.",
+   "What if we held it in June?",
+   "How was your trip here?"
+  ]
  },
  "pron": {
   "title": "Nối phụ âm cuối với nguyên âm",
   "explain": "Từ trước hết bằng phụ âm, từ sau bắt đầu bằng nguyên âm thì đọc dính liền: turn it off nghe như tur-ni-toff, pick it up nghe như pi-ki-tup. Đọc rời từng từ nghe rất cứng.",
+  "coach": "linking a final consonant to the next vowel, as in turn it off",
   "words": [
    {
     "id": "w34-01",

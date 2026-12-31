@@ -428,11 +428,20 @@
  },
  "speaking": {
   "scenario_vi": "Gọi xuống lễ tân vì phòng có vấn đề",
-  "role": "lễ tân đang trực đêm"
+  "role": "lễ tân đang trực đêm",
+  "scene": "I call the front desk about a problem in my room",
+  "you": "the night receptionist",
+  "earlier": [
+   "I have a reservation under Nguyen.",
+   "Is breakfast included?",
+   "I'll carry that for you.",
+   "Don't worry, I won't forget."
+  ]
  },
  "pron": {
   "title": "Âm /l/ cuối",
   "explain": "call, well, hotel: đầu lưỡi chạm lợi trên và giữ. Đừng bỏ âm l hoặc đọc thành n.",
+  "coach": "final /l/, as in call, well and hotel",
   "words": [
    {
     "id": "w17-01",

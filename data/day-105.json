@@ -446,11 +446,20 @@
  },
  "speaking": {
   "scenario_vi": "Qua cửa nhập cảnh ở nước ngoài",
-  "role": "nhân viên xuất nhập cảnh nghiêm túc"
+  "role": "nhân viên xuất nhập cảnh nghiêm túc",
+  "scene": "I go through immigration in another country",
+  "you": "a serious immigration officer",
+  "earlier": [
+   "You must wear a helmet.",
+   "You mustn't park here.",
+   "I have a reservation under Nguyen.",
+   "Is breakfast included?"
+  ]
  },
  "pron": {
   "title": "Âm /r/ kiểu Mỹ",
   "explain": "right, around, car: lưỡi cong lên nhưng không chạm, môi hơi tròn. Không rung lưỡi như r tiếng Việt miền Nam.",
+  "coach": "the American /r/, as in right, around and car",
   "words": [
    {
     "id": "w18-01",

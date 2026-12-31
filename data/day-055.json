@@ -412,11 +412,20 @@
  },
  "speaking": {
   "scenario_vi": "Gọi điện xin nghỉ vì không khỏe",
-  "role": "sếp của tôi"
+  "role": "sếp của tôi",
+  "scene": "I call to say that I am sick and cannot come to work",
+  "you": "my boss",
+  "earlier": [
+   "We have some rice.",
+   "Are you ready to order?",
+   "It's raining. Take an umbrella.",
+   "What are you doing?"
+  ]
  },
  "pron": {
   "title": "Âm dài /iː/ và âm ngắn /ɪ/",
   "explain": "sheep đọc dài, miệng cười; ship đọc ngắn, miệng thả lỏng. Nhầm là đổi nghĩa: leave và live, feel và fill.",
+  "coach": "long /iː/ and short /ɪ/, as in sheep and ship",
   "words": [
    {
     "id": "w10-01",

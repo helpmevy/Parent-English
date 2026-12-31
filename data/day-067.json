@@ -423,11 +423,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể cuối tuần vừa rồi",
-  "role": "một người bạn hỏi cuối tuần của tôi"
+  "role": "một người bạn hỏi cuối tuần của tôi",
+  "scene": "I tell you about last weekend",
+  "you": "a friend asking about my weekend",
+  "earlier": [
+   "I was at home yesterday.",
+   "The market was crowded.",
+   "She enjoys walking in the evening.",
+   "The sun is very hot today."
+  ]
  },
  "pron": {
   "title": "Đuôi -ed: /t/, /d/, /ɪd/",
   "explain": "Sau p, k, s, sh, ch đọc /t/: worked. Sau âm rung và nguyên âm đọc /d/: played. Chỉ sau t và d mới thêm âm tiết /ɪd/: wanted.",
+  "coach": "the -ed ending: /t/ in worked, /d/ in played, /ɪd/ in wanted",
   "words": [
    {
     "id": "w12-01",

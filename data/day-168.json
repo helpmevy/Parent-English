@@ -377,10 +377,7 @@
     "I"
    ],
    "answer": "I remember crying on the last day",
-   "show": "I remember crying on the last day.",
-   "also": [
-    "last day i remember crying on the"
-   ]
+   "show": "I remember crying on the last day."
   },
   {
    "type": "type",
@@ -534,12 +531,15 @@
  },
  "speaking": {
   "scenario_vi": "Ôn tuần: Ngày xưa hay làm: used to, Ngày xưa làm gì có: didn't use to, Những thay đổi trong đời, Chuyển đến thành phố khác, Kỷ niệm thời đi học",
-  "role": "một người bạn đang trò chuyện với tôi"
+  "role": "một người bạn đang trò chuyện với tôi",
+  "scene": "Use these scenes from this week and play the other person in each one: (1) I compare my life in the past with my life now; (2) You interview me about life in the old days; (3) We meet after ten years and talk about what has changed; (4) I share tips about getting used to a new city; (5) I tell you about schools in Vietnam",
+  "you": ""
  },
  "set": "Nấu nướng",
  "pron": {
   "title": "Âm t vỗ kiểu Mỹ",
   "explain": "t đứng giữa hai nguyên âm và không nhấn đọc lướt gần như âm đ: water, city, better. Người Mỹ nói vậy rất thường xuyên.",
+  "coach": "the quick American t, as in water, city and better",
   "words": [
    {
     "id": "w28-01",

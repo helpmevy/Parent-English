@@ -426,11 +426,20 @@
  },
  "speaking": {
   "scenario_vi": "Chọn nơi đi nghỉ với người có ý khác mình",
-  "role": "người nhà đang chọn chỗ nghỉ hè"
+  "role": "người nhà đang chọn chỗ nghỉ hè",
+  "scene": "We choose a place for our vacation, but we want different things",
+  "you": "a family member choosing with me",
+  "earlier": [
+   "What do you think about online shopping?",
+   "In my opinion, children need more sleep.",
+   "The woman who is sitting in the middle is my aunt.",
+   "That's the house that my grandfather built."
+  ]
  },
  "pron": {
   "title": "Âm nhẹ /ə/",
   "explain": "Âm không nhấn trong tiếng Anh thường thành /ə/, như a trong about, er trong teacher. Đừng đọc rõ mọi âm như tiếng Việt.",
+  "coach": "the weak vowel /ə/, as in about and teacher",
   "words": [
    {
     "id": "w24-01",

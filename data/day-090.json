@@ -159,7 +159,7 @@
    "id": "e082-p04",
    "en": "I want to transfer money to my son.",
    "vi": "Tôi muốn chuyển tiền cho con trai.",
-   "reply_en": "Please fill in this form."
+   "reply_en": "Please fill out this form."
   },
   {
    "id": "e079-p01",
@@ -762,11 +762,14 @@
  },
  "speaking": {
   "scenario_vi": "Phỏng vấn kiểm tra tháng 3: Đổi trả hàng, Ở ngân hàng, Gửi và nhận hàng, Làm thế nào: trạng từ, Lúc đó đang làm gì: was doing, Khi và trong khi: when, while, Sự cố nhỏ, Câu chuyện đáng nhớ",
-  "role": "giám khảo thân thiện"
+  "role": "giám khảo thân thiện",
+  "scene": "Be a friendly examiner and interview me with situations like these: (1) I return something that does not work; (2) I open an account or change money at a bank; (3) I send a gift abroad; (4) We talk about how well or how badly people do housework; (5) We say what everyone was doing when the power went out last night; (6) I tell you about something sudden that happened while I was busy; (7) I broke something of yours by accident and come to say sorry; (8) I tell you my best memory and answer your questions",
+  "you": ""
  },
  "pron": {
   "title": "Cụm phụ âm đầu st, sp, sk",
   "explain": "stop, sport, school: đọc /s/ rồi vào ngay phụ âm sau, không chèn nguyên âm thành sờ-top.",
+  "coach": "starting sounds st, sp and sk. I often put an extra vowel in the middle",
   "words": [
    {
     "id": "w15-01",

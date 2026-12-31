@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Đến quầy hành lý thất lạc ở sân bay",
-  "role": "nhân viên quầy hành lý thất lạc"
+  "role": "nhân viên quầy hành lý thất lạc",
+  "scene": "My suitcase did not arrive, so I ask for help at the airport",
+  "you": "the lost luggage clerk",
+  "earlier": [
+   "I'd like to report a stolen wallet.",
+   "When did you last have it?",
+   "I've started jogging every morning.",
+   "I'm trying to cut down on sugar."
+  ]
  },
  "pron": {
   "title": "going to nói nhanh: gonna",
   "explain": "Khi nói nhanh, going to + động từ thường thành gonna. Cần nghe ra; khi viết vẫn viết going to.",
+  "coach": "in fast speech, \"going to\" sounds like \"gonna\". I need to recognize it",
   "words": [
    {
     "id": "w26-01",

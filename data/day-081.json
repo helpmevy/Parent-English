@@ -417,11 +417,20 @@
  },
  "speaking": {
   "scenario_vi": "Đem trả món đồ bị lỗi",
-  "role": "nhân viên chăm sóc khách hàng"
+  "role": "nhân viên chăm sóc khách hàng",
+  "scene": "I return something that does not work",
+  "you": "the customer service clerk",
+  "earlier": [
+   "I'm looking for a warm sweater.",
+   "It doesn't fit. It's too tight.",
+   "When I was a child, I was very shy.",
+   "We played hide-and-seek every evening."
+  ]
  },
  "pron": {
   "title": "Âm /ɜːr/",
   "explain": "work, bird, first đọc như nhau: lưỡi cong nhẹ lên, giữ dài. Đừng đọc thành o hay ơ ngắn.",
+  "coach": "the American vowel /ɜːr/, as in work, bird and first",
   "words": [
    {
     "id": "w14-01",

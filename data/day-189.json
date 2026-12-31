@@ -433,11 +433,20 @@
  },
  "speaking": {
   "scenario_vi": "Xin lùi hạn nộp việc",
-  "role": "người quản lý đang thúc tiến độ"
+  "role": "người quản lý đang thúc tiến độ",
+  "scene": "I ask for more time to finish my work",
+  "you": "a manager who wants it done soon",
+  "earlier": [
+   "Can I just add something?",
+   "Shall we move on to the next point?",
+   "I've been painting all morning.",
+   "She's been working non-stop."
+  ]
  },
  "pron": {
   "title": "Đuôi -tion và -sion",
   "explain": "-tion đọc /ʃən/. -sion đọc /ʒən/ khi đứng sau nguyên âm (decision), đọc /ʃən/ khi đứng sau phụ âm (extension). Riêng question đọc /tʃən/. Trọng âm rơi ngay trước đuôi: inforMAtion, deCIsion.",
+  "coach": "the endings -tion and -sion. The stress falls right before them",
   "words": [
    {
     "id": "w32-01",

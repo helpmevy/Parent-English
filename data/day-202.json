@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Tâm sự cảnh vừa chăm con vừa chăm cha mẹ",
-  "role": "một người bạn cùng cảnh"
+  "role": "một người bạn cùng cảnh",
+  "scene": "We talk about taking care of children and parents at the same time",
+  "you": "a friend in the same situation",
+  "earlier": [
+   "Could you speak up? You're breaking up.",
+   "I couldn't get through this morning.",
+   "Coffee is grown in the highlands.",
+   "The beans are picked by hand."
+  ]
  },
  "pron": {
   "title": "Nối phụ âm cuối với nguyên âm",
   "explain": "Từ trước hết bằng phụ âm, từ sau bắt đầu bằng nguyên âm thì đọc dính liền: turn it off nghe như tur-ni-toff, pick it up nghe như pi-ki-tup. Đọc rời từng từ nghe rất cứng.",
+  "coach": "linking a final consonant to the next vowel, as in turn it off",
   "words": [
    {
     "id": "w34-01",

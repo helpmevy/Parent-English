@@ -415,11 +415,20 @@
  },
  "speaking": {
   "scenario_vi": "Tả một người để bạn tìm ra trong đám đông",
-  "role": "một người đang tìm bạn của tôi ở bến xe"
+  "role": "một người đang tìm bạn của tôi ở bến xe",
+  "scene": "I describe a friend so that you can find them in a crowd",
+  "you": "someone looking for my friend at the bus station",
+  "earlier": [
+   "What are you doing?",
+   "The baby is sleeping.",
+   "Can you drive?",
+   "I can't swim."
+  ]
  },
  "pron": {
   "title": "Âm /p/ và /b/ đầu từ",
   "explain": "Tiếng Việt ít có /p/ đứng đầu nên hay đọc pen thành ben. /p/: mím môi rồi bật hơi mạnh, để tay trước miệng thấy có gió. /b/: rung cổ, không có gió.",
+  "coach": "/p/ and /b/ at the start of a word. My /p/ needs a strong puff of air",
   "words": [
    {
     "id": "w08-01",

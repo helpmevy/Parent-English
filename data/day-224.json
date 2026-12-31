@@ -437,11 +437,20 @@
  },
  "speaking": {
   "scenario_vi": "Cùng đoán vì sao một người bạn chưa đến",
-  "role": "người đang ngồi chờ cùng tôi"
+  "role": "người đang ngồi chờ cùng tôi",
+  "scene": "We guess why our friend has not arrived",
+  "you": "someone waiting with me",
+  "earlier": [
+   "You must be exhausted.",
+   "That can't be true.",
+   "He said he was tired.",
+   "She explained that the shop was closed."
+  ]
  },
  "pron": {
   "title": "Nối âm bằng /w/ và /j/",
   "explain": "Giữa hai nguyên âm, người bản ngữ lướt thêm một âm: go out nghe như go-wout, I am nghe như I-yam.",
+  "coach": "linking two vowels smoothly, as in go out and I am",
   "words": [
    {
     "id": "w38-01",

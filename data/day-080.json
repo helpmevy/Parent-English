@@ -427,11 +427,20 @@
  },
  "speaking": {
   "scenario_vi": "Mua quần áo cho mình ở cửa hàng",
-  "role": "nhân viên bán quần áo"
+  "role": "nhân viên bán quần áo",
+  "scene": "I buy clothes for myself",
+  "you": "the clerk in a clothing store",
+  "earlier": [
+   "Whose suitcase is this?",
+   "Is this wallet yours?",
+   "Last summer we went to Phu Quoc.",
+   "First we took a flight from Hanoi."
+  ]
  },
  "pron": {
   "title": "Âm /ɜːr/",
   "explain": "work, bird, first đọc như nhau: lưỡi cong nhẹ lên, giữ dài. Đừng đọc thành o hay ơ ngắn.",
+  "coach": "the American vowel /ɜːr/, as in work, bird and first",
   "words": [
    {
     "id": "w14-01",

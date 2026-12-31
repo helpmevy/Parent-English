@@ -412,11 +412,20 @@
  },
  "speaking": {
   "scenario_vi": "Phân đồ bị lẫn sau chuyến đi chung",
-  "role": "bạn cùng đoàn đang dỡ hành lý"
+  "role": "bạn cùng đoàn đang dỡ hành lý",
+  "scene": "After a trip our things are mixed up, so we ask whose they are",
+  "you": "a travel friend unpacking with me",
+  "earlier": [
+   "This one is more expensive than that one.",
+   "In the end, we didn't want to leave.",
+   "We didn't go out because of the rain.",
+   "She cooked a big meal."
+  ]
  },
  "pron": {
   "title": "Âm /ɜːr/",
   "explain": "work, bird, first đọc như nhau: lưỡi cong nhẹ lên, giữ dài. Đừng đọc thành o hay ơ ngắn.",
+  "coach": "the American vowel /ɜːr/, as in work, bird and first",
   "words": [
    {
     "id": "w14-01",

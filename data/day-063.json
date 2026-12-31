@@ -99,14 +99,14 @@
   },
   {
    "id": "e063-p04",
-   "en": "My daughter was born in two thousand and ten.",
+   "en": "My daughter was born in two thousand ten.",
    "vi": "Con gái tôi sinh năm 2010.",
    "reply_en": "She's a big girl now."
   }
  ],
  "grammar_tip": {
   "title": "Đọc năm và was born",
-  "explain_vi": "Năm trước 2000 đọc tách hai số: 1985 là nineteen eighty-five. Từ 2000: two thousand and ten. Sinh ra luôn dùng was born hoặc were born.",
+  "explain_vi": "Năm trước 2000 đọc tách hai số: 1985 là nineteen eighty-five. Từ 2000: two thousand ten. Sinh ra luôn dùng was born hoặc were born.",
   "examples": [
    "in 1990",
    "in 2005",
@@ -257,29 +257,27 @@
   },
   {
    "type": "arrange",
-   "vi": "Bạn sinh ở đâu?",
+   "vi": "Bạn sinh năm nào?",
    "words": [
     "were",
     "born",
     "you",
+    "When"
+   ],
+   "answer": "When were you born",
+   "show": "When were you born?"
+  },
+  {
+   "type": "arrange",
+   "vi": "Bạn sinh ở đâu?",
+   "words": [
+    "were",
+    "you",
+    "born",
     "Where"
    ],
    "answer": "Where were you born",
    "show": "Where were you born?"
-  },
-  {
-   "type": "arrange",
-   "vi": "Tôi lớn lên ở quê.",
-   "words": [
-    "grew",
-    "in",
-    "up",
-    "countryside",
-    "I",
-    "the"
-   ],
-   "answer": "I grew up in the countryside",
-   "show": "I grew up in the countryside."
   },
   {
    "type": "type",
@@ -408,7 +406,7 @@
    "vi": "Viết câu thật về bạn, dựa theo mẫu hôm nay.",
    "models": [
     "I grew up in the countryside.",
-    "My daughter was born in two thousand and ten."
+    "My daughter was born in two thousand ten."
    ],
    "size": "3 câu",
    "words": 14
@@ -416,11 +414,20 @@
  },
  "speaking": {
   "scenario_vi": "Phỏng vấn để viết tiểu sử ngắn",
-  "role": "một người đang làm hồ sơ cho tôi"
+  "role": "một người đang làm hồ sơ cho tôi",
+  "scene": "You interview me to write my short life story",
+  "you": "someone writing my profile",
+  "earlier": [
+   "How was the party?",
+   "Where were you last night?",
+   "Can I have something for a cough?",
+   "How often should I take it?"
+  ]
  },
  "pron": {
   "title": "was và were đọc nhẹ",
   "explain": "Trong câu, was đọc /wəz/, were đọc /wər/, lướt nhanh. Chỉ đọc mạnh khi trả lời ngắn hoặc phủ định.",
+  "coach": "\"was\" and \"were\" are weak and quick inside a sentence",
   "words": [
    {
     "id": "w11-01",

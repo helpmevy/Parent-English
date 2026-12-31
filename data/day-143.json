@@ -427,11 +427,20 @@
  },
  "speaking": {
   "scenario_vi": "Chọn việc làm cuối tuần cùng nhau",
-  "role": "một người bạn đang rủ đi chơi"
+  "role": "một người bạn đang rủ đi chơi",
+  "scene": "We choose what to do together this weekend",
+  "you": "a friend inviting me out",
+  "earlier": [
+   "I agree with you.",
+   "I see your point, but it's too far.",
+   "This is the village where I was born.",
+   "It's a place where you can buy bread."
+  ]
  },
  "pron": {
   "title": "Âm nhẹ /ə/",
   "explain": "Âm không nhấn trong tiếng Anh thường thành /ə/, như a trong about, er trong teacher. Đừng đọc rõ mọi âm như tiếng Việt.",
+  "coach": "the weak vowel /ə/, as in about and teacher",
   "words": [
    {
     "id": "w24-01",

@@ -415,11 +415,20 @@
  },
  "speaking": {
   "scenario_vi": "Nói lần gần nhất làm một việc gì đó",
-  "role": "một người bạn thích hỏi \"lần gần nhất\""
+  "role": "một người bạn thích hỏi \"lần gần nhất\"",
+  "scene": "We talk about the last time we did different things",
+  "you": "a friend who loves to ask about \"the last time\"",
+  "earlier": [
+   "There was a river behind our house.",
+   "There were many trees.",
+   "Who does the dishes in your family?",
+   "Can you take out the trash, please?"
+  ]
  },
  "pron": {
   "title": "was và were đọc nhẹ",
   "explain": "Trong câu, was đọc /wəz/, were đọc /wər/, lướt nhanh. Chỉ đọc mạnh khi trả lời ngắn hoặc phủ định.",
+  "coach": "\"was\" and \"were\" are weak and quick inside a sentence",
   "words": [
    {
     "id": "w11-01",

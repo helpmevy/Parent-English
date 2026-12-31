@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Trình bày kinh nghiệm cho người tuyển dụng",
-  "role": "một quản lý muốn thấy bằng chứng"
+  "role": "một quản lý muốn thấy bằng chứng",
+  "scene": "I describe my work experience",
+  "you": "a hiring manager who wants to see proof",
+  "earlier": [
+   "I'd say I'm organized and calm under pressure.",
+   "I sometimes find it hard to delegate.",
+   "We can offer ten percent off bulk orders.",
+   "What did you have in mind?"
+  ]
  },
  "pron": {
   "title": "Nối âm với you",
   "explain": "Khi nói nhanh, did you thành /ˈdɪdʒə/, would you thành /ˈwʊdʒə/. Nghe quen để không bị hụt; lúc nói thì nối nhẹ là đủ.",
+  "coach": "linking with \"you\" in fast speech, as in did you and would you",
   "words": [
    {
     "id": "w53-01",

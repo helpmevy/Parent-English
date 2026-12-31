@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Trình bày kiến nghị với ban quản lý tòa nhà",
-  "role": "trưởng ban quản lý"
+  "role": "trưởng ban quản lý",
+  "scene": "I present a request to the managers of my building",
+  "you": "the building manager",
+  "earlier": [
+   "What's the total price with interest?",
+   "I can't afford it this month.",
+   "The foam has to be skimmed off.",
+   "She had her hair cut yesterday."
+  ]
  },
  "pron": {
   "title": "Trọng âm với đuôi -ic và -ity",
   "explain": "Trọng âm thường rơi ngay trước -ic và -ity: ecoNOMic, elecTRIcity. Thêm đuôi vào là trọng âm có thể nhảy sang chỗ khác.",
+  "coach": "stress right before -ic and -ity: ecoNOMic, elecTRIcity",
   "words": [
    {
     "id": "w44-01",

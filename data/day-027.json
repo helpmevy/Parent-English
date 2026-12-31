@@ -415,11 +415,20 @@
  },
  "speaking": {
   "scenario_vi": "Chuẩn bị bữa tối và đi chợ",
-  "role": "người nhà đang cùng chuẩn bị bữa tối"
+  "role": "người nhà đang cùng chuẩn bị bữa tối",
+  "scene": "We get ready for dinner and plan what to buy",
+  "you": "a family member cooking with me",
+  "earlier": [
+   "Where does she live?",
+   "He works in a hotel.",
+   "What day is it today?",
+   "I'm free on Saturday."
+  ]
  },
  "pron": {
   "title": "Trọng âm của từ",
   "explain": "Mỗi từ dài có một âm tiết đọc to, rõ và dài hơn. Đọc sai trọng âm thì người nghe khó hiểu.",
+  "coach": "word stress. One syllable is louder, clearer and longer than the others",
   "words": [
    {
     "id": "w05-01",

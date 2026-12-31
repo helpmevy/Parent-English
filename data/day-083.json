@@ -421,11 +421,20 @@
  },
  "speaking": {
   "scenario_vi": "Gửi quà ra nước ngoài ở bưu điện",
-  "role": "nhân viên bưu điện"
+  "role": "nhân viên bưu điện",
+  "scene": "I send a gift abroad",
+  "you": "the post office clerk",
+  "earlier": [
+   "I'd like to open an account.",
+   "What's the exchange rate today?",
+   "What is the best food in your city?",
+   "My father is the oldest in my family."
+  ]
  },
  "pron": {
   "title": "Âm /ɜːr/",
   "explain": "work, bird, first đọc như nhau: lưỡi cong nhẹ lên, giữ dài. Đừng đọc thành o hay ơ ngắn.",
+  "coach": "the American vowel /ɜːr/, as in work, bird and first",
   "words": [
    {
     "id": "w14-01",

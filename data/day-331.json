@@ -438,11 +438,20 @@
  },
  "speaking": {
   "scenario_vi": "Tự giới thiệu đời mình trong hai phút",
-  "role": "một người bạn mới rất chịu khó nghe"
+  "role": "một người bạn mới rất chịu khó nghe",
+  "scene": "I tell you my life story in two minutes",
+  "you": "a new friend who listens well",
+  "earlier": [
+   "You wrap it in lettuce and dip it in the sauce.",
+   "What matters most to you?",
+   "In my view, the tree should stay.",
+   "We've started a petition."
+  ]
  },
  "pron": {
   "title": "Ngắt nghỉ khi đọc thành tiếng",
   "explain": "Nghỉ một nhịp ở dấu phẩy, hai nhịp ở dấu chấm. Đừng đọc một mạch đến hụt hơi; người nghe cần khoảng lặng để theo kịp.",
+  "coach": "pauses in a story: short at a comma, longer at the end of a sentence",
   "words": [
    {
     "id": "w56-01",

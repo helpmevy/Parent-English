@@ -435,11 +435,20 @@
  },
  "speaking": {
   "scenario_vi": "Tâm sự khi bị áp lực công việc",
-  "role": "một người bạn biết lắng nghe"
+  "role": "một người bạn biết lắng nghe",
+  "scene": "I talk about stress at work",
+  "you": "a friend who listens well",
+  "earlier": [
+   "We need an ambulance, quickly!",
+   "Someone has fallen from a ladder.",
+   "What do you think about online shopping?",
+   "In my opinion, children need more sleep."
+  ]
  },
  "pron": {
   "title": "Nhấn từ quan trọng trong câu",
   "explain": "Danh từ, động từ, tính từ đọc to và dài hơn; a, the, to, of, and lướt nhanh và nhỏ.",
+  "coach": "sentence stress. Important words are strong and long, small words are weak and quick",
   "words": [
    {
     "id": "w25-01",

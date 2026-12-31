@@ -424,11 +424,20 @@
  },
  "speaking": {
   "scenario_vi": "Kể mình sống và làm việc ở đây bao lâu rồi",
-  "role": "một người hàng xóm mới quen"
+  "role": "một người hàng xóm mới quen",
+  "scene": "I say how long I have lived and worked here",
+  "you": "a neighbor I just met",
+  "earlier": [
+   "Guess what! I just got a promotion.",
+   "She has just graduated.",
+   "I've written a letter to a newspaper.",
+   "She's spoken English on TV."
+  ]
  },
  "pron": {
   "title": "Âm /æ/ và /ɛ/",
   "explain": "/æ/ trong bad: há miệng rộng, kéo khóe môi sang hai bên, đọc hơi dài. /ɛ/ trong bed: miệng mở vừa, đọc gọn như e tiếng Việt. Đừng đọc hai từ giống nhau.",
+  "coach": "/æ/ as in bad and /ɛ/ as in bed",
   "words": [
    {
     "id": "w22-01",
